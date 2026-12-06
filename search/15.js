@@ -32,5 +32,13 @@ window.BOE_SEARCH_SHARDS["15"] = {
       "art-5",
       "Artículo 5. Reducción de tarifas eléctricas de consumid"
     ]
+  ],
+  "15310ex": [
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-61",
+      "Artículo 61. Fomento de lectura fácil y comprensible pa"
+    ]
   ]
 };

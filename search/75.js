@@ -42,5 +42,13 @@ window.BOE_SEARCH_SHARDS["75"] = {
       "art-4",
       "Artículo 4. Clasificación de las tensiones. Frecuencia "
     ]
+  ],
+  "75m2": [
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-119",
+      "Artículo 119. Determinaciones en suelo urbanizable."
+    ]
   ]
 };

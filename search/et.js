@@ -6071,6 +6071,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-26",
       "Articulo 26. Actividades declaradas de interés general."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones"
     ]
   ],
   "eticos": [
@@ -9001,6 +9007,30 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-5",
       "Artículo 5. Programas formativos."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title3",
+      "art-87",
+      "Artículo 87. Políticas de prevención y equidad en mater"
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores generales de las políti"
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title2",
+      "art-6",
+      "Artículo 6. Empleo, educación, formación y orientación "
+    ],
+    [
+      "BOE-A-2009-807",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos del sistema gallego de servicios "
     ]
   ],
   "etilico": [
@@ -10861,6 +10891,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-18",
       "Artículo 18. Servicios de atención primaria."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title1",
+      "art-3",
+      "Artículo 3. Interés superior de la persona menor de eda"
     ]
   ],
   "etnicidad": [
@@ -11569,6 +11605,36 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-7",
       "Artículo 7. Derechos de las personas destinatarias de l"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-171",
+      "Artículo 171. Derechos de los niños, niñas y adolescent"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title5",
+      "art-219",
+      "Artículo 219. Derechos de las personas menores de edad "
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title3",
+      "art-18",
+      "Artículo 18. Interdicción de la discriminación."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title6",
+      "art-118",
+      "Artículo 118. Derechos fundamentales de la ciudadanía."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores generales de las políti"
     ]
   ],
   "etnicos": [
@@ -12401,6 +12467,36 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title9",
       "art-42",
       "Artículo 42. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title3",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title3",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title6",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title2",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "etologia": [
@@ -12415,6 +12511,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title6",
       "art-67",
       "Artículo 67. Cotos colaboradores."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-63",
+      "Artículo 63. Cotos colaboradores."
     ]
   ],
   "etnograficos": [

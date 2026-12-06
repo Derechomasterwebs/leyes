@@ -126,5 +126,13 @@ window.BOE_SEARCH_SHARDS["12"] = {
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
+  ],
+  "124f": [
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-228",
+      "Artículo 228. Bienes integrantes."
+    ]
   ]
 };

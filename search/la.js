@@ -6003,6 +6003,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title11",
       "art-50",
       "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones"
     ]
   ],
   "laboratorios": [
@@ -9735,6 +9741,42 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title9",
       "art-116",
       "Artículo 116. Vacaciones."
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title2",
+      "art-17",
+      "Artículo 17. Horario general en días laborables."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-48",
+      "Artículo 48. Servicios de comunicación audiovisual."
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos del menor como usuario de los serv"
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title2",
+      "art-16",
+      "Artículo 16. Obligaciones de servicio público."
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title5",
+      "art-28",
+      "Artículo 28. Derechos de los residentes empadronados en"
+    ],
+    [
+      "BOE-A-2000-21563",
+      "title3",
+      "art-28",
+      "Artículo 28. Horario general de apertura y cierre de es"
     ]
   ],
   "laborable": [
@@ -11397,6 +11439,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-118",
       "Artículo 118. Sujetos, objeto y ámbito."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title3",
+      "art-29",
+      "Artículo 29. Competencias."
+    ],
+    [
+      "BOE-A-2026-992",
+      "title2",
+      "art-8",
+      "Artículo 8. Lugares y espacios públicos o de uso públic"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title1",
+      "art-8",
+      "Artículo 8. Definiciones."
     ]
   ],
   "lagunas": [
@@ -15009,6 +15069,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-6-2",
       "Artículo 6 sexties. Deducción por gastos derivados de l"
+    ],
+    [
+      "BOE-A-2009-807",
+      "title12",
+      "art-101",
+      "Artículo 101. Tramitación prioritaria."
     ]
   ],
   "laminados": [
@@ -15853,6 +15919,42 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-40",
       "Artículo 40."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title3",
+      "art-28",
+      "Artículo 28. Personal funcionario interino."
+    ],
+    [
+      "BOE-A-2015-4747",
+      "title6",
+      "art-59-quater",
+      "Artículo 59 quáter. Medidas para evitar los desahucios "
+    ],
+    [
+      "BOE-A-2015-4747",
+      "title6",
+      "art-59-octies",
+      "Artículo 59 octies. Objetivos de la dirección general c"
+    ],
+    [
+      "BOE-A-2015-4747",
+      "title7",
+      "art-63",
+      "Artículo 63. Funciones."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title4",
+      "art-52",
+      "Artículo 52. Contenido y documentación."
     ]
   ],
   "largas": [
@@ -16011,6 +16113,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-21",
       "Artículo 21. Medidas para la juventud."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title4",
+      "art-24",
+      "Artículo 24. Armamento."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-33",
+      "Artículo 33. Armas y municiones."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title11",
+      "art-84",
+      "Artículo 84. Infracciones graves."
     ]
   ],
   "lados": [
@@ -16403,6 +16523,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones legales y clasificación de lín"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title5",
+      "art-92-bis",
+      "Artículo 92 bis. Aprovechamientos madereros sujetos a d"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title4",
+      "art-30",
+      "Artículo 30. Zonas de seguridad."
     ]
   ],
   "lapso": [
@@ -16727,6 +16859,30 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-34",
       "Artículo 34. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title7",
+      "art-243",
+      "Artículo 243. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title10",
+      "art-88-bis",
+      "Artículo 88 bis."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title13",
+      "art-145",
+      "Artículo 145. Multas coercitivas y ejecución subsidiari"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title11",
+      "art-89",
+      "Artículo 89. Multas coercitivas."
     ]
   ],
   "laboratoriales": [
@@ -17243,6 +17399,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-5",
       "Artículo 5. Medidas obligatorias."
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title2",
+      "art-5",
+      "Artículo 5. Laboreo del suelo y erosión."
     ]
   ],
   "lacteos": [
@@ -18643,6 +18805,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-54",
       "Artículo 54. Transporte marítimo y puertos."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title2",
+      "art-14",
+      "Artículo 14. Zonas de acondicionamiento marino."
     ]
   ],
   "largar": [
@@ -19087,6 +19255,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-105",
       "Artículo 105. Cooperativas marítimas, fluviales o lacus"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones"
     ]
   ],
   "largado": [
@@ -19133,6 +19307,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-5",
       "Artículo 5. Medidas obligatorias."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title3",
+      "art-24",
+      "Artículo 24. Pesca con artes menores."
     ]
   ],
   "largando": [
@@ -19217,6 +19397,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title12",
       "art-119",
       "Artículo 119. Modalidades y técnicas de pesca."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title2",
+      "art-9",
+      "Artículo 9. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-34",
+      "Artículo 34. Dispositivos auxiliares."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-50",
+      "Artículo 50. Otras medidas de protección generales."
     ]
   ],
   "lastres": [
@@ -19373,6 +19571,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-66",
       "Artículo 66. Infracciones."
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title2",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title5",
+      "art-61",
+      "Artículo 61. Prohibiciones."
     ]
   ],
   "lazaretos": [
@@ -20845,6 +21061,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-18",
       "Artículo 18. La Dirección de Ciberseguridad."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title15",
+      "art-199",
+      "Artículo 199. Solución extrajudicial de conflictos cole"
     ]
   ],
   "laguna": [
@@ -21003,6 +21225,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-65",
       "Artículo 65. Disposiciones Generales."
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "lanos": [
@@ -21105,6 +21333,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "lavables": [
@@ -21217,6 +21451,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-98",
       "Artículo 98. Deber de protección y conservación."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title5",
+      "art-202",
+      "Artículo 202. Disponibilidad de medios y recursos."
     ]
   ],
   "lavabos": [
@@ -21261,6 +21501,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title7",
       "art-119",
       "Artículo 119. Infracciones graves."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-28",
+      "Artículo 28. Condiciones para el acceso y la utilizació"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-62",
+      "Artículo 62. Condiciones básicas de accesibilidad y no "
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-63",
+      "Artículo 63. Establecimientos comerciales de venta o su"
     ]
   ],
   "ladrillo": [
@@ -22005,6 +22263,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title1",
+      "art-8",
+      "Artículo 8. Definiciones."
     ]
   ],
   "lagar": [
@@ -23413,6 +23677,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-39-bis",
       "Artículo 39 bis. Derecho de acceso a los establecimient"
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title2",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "lavaix": [
@@ -23653,6 +23923,28 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-268",
       "Artículo 268. Deber de conservación."
+    ]
+  ],
+  "lampuguera": [
+    [
+      "BOE-A-2013-12688",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title3",
+      "art-24",
+      "Artículo 24. Pesca con artes menores."
+    ]
+  ],
+  "lanbide": [
+    [
+      "BOE-A-2022-8832",
+      "title1",
+      "art-6",
+      "Artículo 6. Derechos de todas las personas jóvenes."
     ]
   ]
 };

@@ -2303,6 +2303,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-91",
       "Artículo 91. Cuentas de la Tesorería y otras normas de "
+    ],
+    [
+      "BOE-A-2023-353",
+      "title4",
+      "art-39",
+      "Artículo 39. Régimen jurídico aplicable al personal dir"
     ]
   ],
   "uniformes": [
@@ -2851,6 +2857,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-39",
       "Artículo 39. Concesiones de uso de terrenos de vías pec"
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title3",
+      "art-10",
+      "Artículo 10. Funciones de coordinación."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title1",
+      "art-8",
+      "Artículo 8. Definiciones."
     ]
   ],
   "unicamente": [
@@ -5509,6 +5527,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title9",
       "art-188",
       "Artículo 188. Competencia para el ejercicio de la potes"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title5",
+      "art-52",
+      "Artículo 52. Oferta de empleo público."
     ]
   ],
   "universal": [
@@ -18781,6 +18805,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-47",
       "Artículo 47. La Conferencia Sectorial de Servicios Soci"
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title6",
+      "art-91",
+      "Artículo 91. Debate y votaciones plenarios."
+    ],
+    [
+      "BOE-A-1991-7743",
+      "title3",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-201",
+      "Artículo 201. Proyecto de reparcelación."
     ]
   ],
   "unidas": [
@@ -20929,6 +20971,48 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-74",
       "Artículo 74. Participación de las personas usuarias en "
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title3",
+      "art-82",
+      "Artículo 82. Planificación general."
+    ],
+    [
+      "BOE-A-2018-16678",
+      "title1",
+      "art-1",
+      "Articulo 1. Objeto y finalidad de la ley."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-51",
+      "Artículo 51. Centros sanitarios de atención primaria y "
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales de los servicios socia"
+    ],
+    [
+      "BOE-A-2009-807",
+      "title2",
+      "art-10",
+      "Artículo 10. De los servicios sociales comunitarios bás"
     ]
   ],
   "unificacion": [
@@ -21531,6 +21615,36 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-50",
       "Artículo 50. Régimen tarifario."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title3",
+      "art-12",
+      "Artículo 12. Funciones de la consejería competente en m"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title2",
+      "art-12",
+      "Artículo 12. Atribuciones de la Comisión de Coordinació"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title5",
+      "art-60",
+      "Artículo 60. Especialidades."
+    ],
+    [
+      "BOE-A-2012-5539",
+      "title3",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-2000-21563",
+      "title4",
+      "art-33",
+      "Artículo 33. Actividad inspectora y de control."
     ]
   ],
   "unitario": [
@@ -27985,6 +28099,36 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title9",
       "art-120",
       "Artículo 120. Criterios del sistema retributivo."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title3",
+      "art-10",
+      "Artículo 10. Funciones de coordinación."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title4",
+      "art-26",
+      "Artículo 26. Uniformidad."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title6",
+      "art-54",
+      "Artículo 54. Deberes."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title7",
+      "art-70",
+      "Artículo 70. Faltas leves."
+    ],
+    [
+      "BOE-A-2018-16678",
+      "title3",
+      "art-13",
+      "Artículo 13. Presupuesto base de licitación."
     ]
   ],
   "univoca": [
@@ -28427,6 +28571,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title8",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-1991-7743",
+      "title7",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "unifamiliares": [
@@ -28855,6 +29005,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-48",
       "Artículo 48. Enajenación de unidades de alojamiento y o"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-37",
+      "Artículo 37. Accesibilidad en las edificaciones de nuev"
     ]
   ],
   "unir": [
@@ -29195,6 +29351,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 9/2001, de 17 de jul"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title11",
+      "art-269-decies",
+      "Artículo 269 decies. Cancelación y suspensión de la ins"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title11",
+      "art-269-undecies",
+      "Artículo 269 undecies. Infracciones y sanciones de las "
     ]
   ],
   "unvicies": [
@@ -29861,6 +30029,60 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-76",
       "Artículo 76. Impulso de las declaraciones responsables "
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-31",
+      "Artículo 31. Obligaciones de las administraciones públi"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-35",
+      "Artículo 35. Derecho a la prevención y la protección co"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-40",
+      "Artículo 40. Obligaciones de las administraciones públi"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title3",
+      "art-71",
+      "Artículo 71. Competencias del Gobierno de las Illes Bal"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-95",
+      "Artículo 95. Deber de comunicación y denuncia."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-107",
+      "Artículo 107. Actuaciones en situación de riesgo."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-118",
+      "Artículo 118. Cese de la declaración de la situación de"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-125",
+      "Artículo 125. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-196",
+      "Artículo 196. Registro Unificado de Maltrato Infantil."
     ]
   ],
   "unit": [
@@ -31073,6 +31295,42 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-13",
       "Artículo 13. Representación y defensa en juicio."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-4",
+      "Artículo 4. Ordenación general del sistema educativo."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title3",
+      "art-42",
+      "Artículo 42. Colaboración con los ayuntamientos."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title7",
+      "art-141",
+      "Artículo 141. Atención educativa inclusiva."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidades."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores y líneas de actuación."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores de la actuación adminis"
     ]
   ],
   "uniran": [
@@ -33495,6 +33753,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-19",
       "Artículo 19. Reglamento de viajeros."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title6",
+      "art-226",
+      "Artículo 226. Objeto, funciones y composición."
+    ],
+    [
+      "BOE-A-1991-7743",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title5",
+      "art-55",
+      "Artículo 55. Los análisis de puestos de trabajo."
     ]
   ],
   "unira": [
@@ -34705,6 +34981,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-9",
       "Artículo 9. Pliegos."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-144",
+      "Artículo 144. Formas de ejercicio de la guarda."
     ]
   ],
   "unificadas": [
@@ -37193,6 +37475,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-16",
       "Artículo 16. Acceso a la educación pública."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores y líneas de actuación."
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios informadores."
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title2",
+      "art-4-bis",
+      "Artículo 4 bis. Reconocimiento a las personas residente"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-51",
+      "Artículo 51. Centros sanitarios de atención primaria y "
     ]
   ],
   "uns": [
@@ -38251,6 +38557,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-5",
       "Artículo 5. Finalidad y objetivos del sistema educativo"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-7",
+      "Artículo 7. Regulación del primer ciclo de educación in"
     ]
   ],
   "unibertsitatea": [
@@ -38283,6 +38595,14 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ]
+  ],
+  "unimunicipal": [
+    [
+      "BOE-A-2023-2979",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias de los consejos insulares."
     ]
   ]
 };

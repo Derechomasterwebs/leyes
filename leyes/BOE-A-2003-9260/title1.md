@@ -1,0 +1,130 @@
+<!-- ART:art-1 -->
+# Artículo 1. Objeto.
+
+La presente Ley tiene por objeto establecer los principios generales por los cuales ha de regularse la publicidad de las Administraciones Públicas de Aragón a través de contratos de publicidad, difusión publicitaria, creación publicitaria y patrocinio.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2004-01-01 — en vigor desde 2003-05-01 | redacción BOE-A-2003-9260)
+
+# Artículo 1. Objeto.
+
+La presente Ley tiene por objeto establecer los principios generales por los cuales ha de regularse la publicidad institucional a través de contratos de publicidad, difusión publicitaria, creación publicitaria y patrocinio.
+
+<!-- ART:art-2 -->
+# Artículo 2. Ámbito de aplicación.
+
+1. La presente Ley será de aplicación a toda actividad publicitaria que desarrollen las administraciones de Aragón, incluidas las administraciones locales, así como los organismos, entidades de derecho público y empresas públicas vinculadas o dependientes de aquéllas y que estén participadas mayoritariamente de forma directa o indirecta, que no sean de carácter industrial o comercial.
+
+2. Queda excluida del ámbito de esta Ley la publicidad normativa y otros anuncios de actos de la Administración que deban publicarse legalmente.
+
+<!-- ART:art-3 -->
+# Artículo 3. Descripción y objetivos.
+
+1. La publicidad institucional debe promover el ejercicio de derechos o el cumplimiento de deberes en condiciones de igualdad y fomentar comportamientos de los ciudadanos en relación con bienes o servicios públicos de carácter educativo, cultural, social, sanitario, de fomento de empleo u otros de naturaleza análoga.
+
+2. La publicidad institucional está al servicio de los ciudadanos y debe cumplir los siguientes objetivos:
+
+a) Informar a los ciudadanos de sus derechos y obligaciones legales.
+
+b) Informar sobre la existencia, composición y funcionamiento de las instituciones públicas y sobre los servicios prestados por cada Administración Pública en el ámbito de sus atribuciones y competencias.
+
+c) Difundir la imagen de Aragón o del ámbito propio de cada Administración.
+
+d) Constituir un instrumento útil para el desarrollo del territorio al que va dirigida.
+
+e) Promover valores y conductas que consoliden la democracia, la libertad, la convivencia y la solidaridad.
+
+f) Velar por los derechos de los destinatarios de sus mensajes.
+
+g) Implicar a la ciudadanía en el objetivo de lograr una sociedad cohesionada y avanzada en cuanto a conciencia cívica y progreso económico y social.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2012-03-20 — en vigor desde 2003-05-01 | redacción BOE-A-2003-9260)
+
+# Artículo 3. Descripción y objetivos.
+
+1. La publicidad institucional debe promover el ejercicio de derechos o el cumplimiento de deberes en condiciones de igualdad y fomentar comportamientos de los ciudadanos en relación con bienes o servicios públicos de carácter educativo, cultural, social, sanitario, de fomento de empleo u otros de naturaleza análoga.
+
+2. La publicidad institucional está al servicio de los ciudadanos y debe cumplir los siguientes objetivos:
+
+a) Informar a los ciudadanos de sus derechos y obligaciones legales.
+
+b) Informar sobre la existencia, composición y funcionamiento de las instituciones públicas; sobre las actividades y proyectos ejecutados, y sobre los servicios prestados por cada Administración pública en el ámbito de sus atribuciones y competencias.
+
+c) Difundir la imagen de Aragón o del ámbito propio de cada Administración.
+
+d) Constituir un instrumento útil para el desarrollo del territorio al que va dirigida.
+
+e) Promover valores y conductas que consoliden la democracia, la libertad, la convivencia y la solidaridad.
+
+f) Velar por los derechos de los destinatarios de sus mensajes.
+
+g) Implicar a la ciudadanía en el objetivo de lograr una sociedad cohesionada y avanzada en cuanto a conciencia cívica y progreso económico y social.
+
+<!-- ART:art-4 -->
+# Artículo 4. Principios.
+
+1. La publicidad institucional habrá de respetar los siguientes principios:
+
+a) Objetividad y veracidad de los mensajes.
+
+b) La dignidad de la persona y los derechos fundamentales que le son inherentes, en particular los derechos al honor, a la intimidad y a la propia imagen, así como el derecho a la igualdad y a la no discriminación por razón de nacimiento, raza, sexo, religión, opinión o cualquier otra condición o circunstancia personal o social.
+
+c) La protección de la juventud y de la infancia.
+
+d) El respeto al medio ambiente.
+
+2. La comunicación publicitaria institucional deberá respetar la ética publicitaria y las normas establecidas en materia de publicidad engañosa, desleal, subliminal y encubierta.
+
+3. La publicidad institucional ha de diferenciarse claramente de la propaganda partidista.
+
+4. La publicidad institucional debe tener claros elementos de identificación, al objeto de no inducir a confusión a sus destinatarios en cuanto a sus objetivos y contenido.
+
+<!-- ART:art-5 -->
+# Artículo 5. Criterios de contratación.
+
+1. Los contratos de publicidad, difusión publicitaria y creación publicitaria en los que fueren parte las administraciones, los organismos y las empresas públicas comprendidos en el ámbito de aplicación de esta Ley, se ajustarán a los principios contenidos en la misma y a lo dispuesto en la normativa vigente en materia de contratación de las Administración públicas, con respeto a los principios de libre concurrencia e igualdad entre los licitadores.
+
+2. Ninguna empresa informativa podrá ser excluida de la publicidad de las Administraciones Públicas de Aragón o de sus organismos públicos y sociedades por razones distintas a las objetivas que guían la inversión publicitaria, como son la rentabilidad del impacto o la adecuación al público objetivo.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2004-01-01 — en vigor desde 2003-05-01 | redacción BOE-A-2003-9260)
+
+# Artículo 5. Criterios de contratación.
+
+1. Los contratos de publicidad, difusión publicitaria y creación publicitaria en los que fueren parte las administraciones, los organismos y las empresas públicas comprendidos en el ámbito de aplicación de esta Ley, se ajustarán a los principios contenidos en la misma y a lo dispuesto en la normativa vigente en materia de contratación de las Administraciones públicas, con respeto a los principios de libre concurrencia e igualdad entre los licitadores.
+
+2. Las administraciones, organismos y empresas públicas incluidos en el ámbito de aplicación de esta Ley consignarán en sus presupuestos créditos específicos para gastos de publicidad institucional.
+
+3. Los contratos a los que se refiere este artículo no podrán excluir a ningún medio de comunicación, modulándose la cuota de participación en el contrato de los distintos medios utilizando criterios objetivos de ámbito territorial y difusión del medio correspondiente.
+
+En caso de campañas dirigidas sólo a un segmento de la población, se tendrá en cuenta la adaptación de cada medio o soporte al público objetivo de esa acción publicitaria. Se tendrán en cuenta a estos efectos las cifras de tirada y venta, así como la audiencia, conforme a las comprobaciones realizadas por las organizaciones sin fines lucrativos a que hace referencia el artículo 12 de la Ley 34/1988, de 11 de noviembre, General de Publicidad.
+
+4. Todos los contratos de asistencia, de consultoría, de servicios o de difusión o creación publicitarias que se celebren en el marco de la presente Ley harán constar en sus cláusulas que la asignación de las campañas publicitarias se realizará conforme a los criterios del presente artículo.
+
+5. Todos los contratos que infrinjan lo previsto en la presente Ley falseando, impidiendo o restringiendo la competencia tendrán la consideración de prácticas abusivas o restrictivas de la competencia conforme a lo dispuesto en la normativa vigente, sin perjuicio de las responsabilidades penales que fueran exigibles en su caso.
+
+<!-- ART:art-6 -->
+# Artículo 6. Lenguas de redacción.
+
+Para el uso del castellano o de alguna de las modalidades lingüísticas aragonesas, la publicidad institucional regulada en esta Ley se ajustará a lo dispuesto en la normativa vigente.
+
+<!-- ART:art-7 -->
+# Artículo 7. Limitaciones y garantía en período electoral.
+
+1. Al objeto de no influir en la intención de voto de la ciudadanía, la publicidad comprendida en el ámbito de las administraciones, organismos y empresas públicas a que hace referencia el artículo 2 de la presente Ley no podrá realizarse en el período comprendido entre la convocatoria de las elecciones y el día de su celebración, a excepción de la estrictamente necesaria para el normal funcionamiento de los servicios administrativos que se establezcan en la normativa legal y para la salvaguarda del interés general.
+
+2. Lo dispuesto en el punto anterior no es aplicable a la campaña institucional que se encuentra regulada en el artículo 22.2 de la Ley 2/1987, de 16 de febrero, electoral de la Comunidad Autónoma de Aragón, aunque sí hará mención expresa a dicha prohibición el Decreto de convocatoria a que se refiere el artículo 22.1 de la misma Ley.
+
+3. En las campañas institucionales para promover la participación en las elecciones, no se pueden utilizar eslóganes, simbología o elementos publicitarios claramente identificables con un partido político.
+
+4. En todos los contratos suscritos o adjudicados por las administraciones, organismos y empresas públicas comprendidas en el ámbito de la presente Ley se incluirán las cláusulas oportunas para que lo previsto en el apartado primero de este artículo sea efectivo y exigible.

@@ -12515,6 +12515,30 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-53",
       "Artículo 53. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-1997-12054",
+      "title3",
+      "art-18",
+      "Artículo 18. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2026-992",
+      "title4",
+      "art-31",
+      "Artículo 31. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title6",
+      "art-64",
+      "Artículo 64. Régimen de prescripciones."
+    ],
+    [
+      "BOE-A-2000-21563",
+      "title5",
+      "art-51",
+      "Artículo 51. Prescripción."
     ]
   ],
   "votado": [
@@ -13309,6 +13333,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title11",
       "art-395",
       "Artículo 395. Personas responsables."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title6",
+      "art-91",
+      "Artículo 91. Debate y votaciones plenarios."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title6",
+      "art-114",
+      "Artículo 114. Impugnación de actos y de acuerdos locale"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title11",
+      "art-282",
+      "Artículo 282. Sujetos responsables de la infracción."
     ]
   ],
   "vote": [
@@ -13455,6 +13497,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title11",
       "art-370",
       "Artículo 370. Reactivación de la sociedad disuelta."
+    ],
+    [
+      "BOE-A-1983-23788",
+      "title5",
+      "art-47",
+      "Artículo 47."
     ]
   ],
   "votada": [
@@ -13625,6 +13673,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-49",
       "Art. 49."
+    ],
+    [
+      "BOE-A-1983-23788",
+      "title5",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "voluntariado": [
@@ -15521,6 +15575,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-139",
       "Artículo 139. Reglamento de circulación."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title5",
+      "art-219",
+      "Artículo 219. Derechos de las personas menores de edad "
     ]
   ],
   "vocacion": [
@@ -15925,6 +15985,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-3",
       "Artículo 3. Presentación y selección de ofertas de suel"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-20",
+      "Artículo 20. Montes vecinales en mano común."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title4",
+      "art-76",
+      "Artículo 76. Contenido de los planes."
     ]
   ],
   "volcanicas": [
@@ -16559,6 +16631,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title7",
       "art-91",
       "Artículo 91. Cambio de adscripción del puesto de trabaj"
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title4",
+      "art-67",
+      "Artículo 67. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title5",
+      "art-88",
+      "Artículo 88. Provisión de puestos de trabajo mediante c"
     ]
   ],
   "volado": [
@@ -17255,6 +17339,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-111",
       "Artículo 111. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title7",
+      "art-75",
+      "Artículo 75. Prescripción de las faltas."
     ]
   ],
   "voluntarios": [
@@ -18905,6 +18995,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title8",
       "art-127",
       "Artículo 127. Otros derechos y deberes."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title6",
+      "art-71",
+      "Artículo 71. Intervención en debates y votaciones."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title6",
+      "art-92",
+      "Artículo 92. Forma de expresión del voto."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title6",
+      "art-122-bis",
+      "Artículo 122 bis. Participación ciudadana en las sesion"
     ]
   ],
   "votarse": [
@@ -18985,6 +19093,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-91",
       "Artículo 91. Debates sobre la actuación política insula"
+    ],
+    [
+      "BOE-A-1983-23788",
+      "title5",
+      "art-47",
+      "Artículo 47."
     ]
   ],
   "votaran": [
@@ -19089,6 +19203,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-1991-7743",
+      "title6",
+      "art-32",
+      "Artículo 32."
     ]
   ],
   "votara": [
@@ -19395,6 +19515,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-73",
       "Artículo 73. Revocación."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title7",
+      "art-131",
+      "Artículo 131. Desafectación."
     ]
   ],
   "votantes": [
@@ -22811,6 +22937,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title10",
+      "art-243",
+      "Artículo 243. Contenido del pliego de condiciones."
     ]
   ],
   "vota": [
@@ -23637,6 +23769,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-5",
       "Artículo 5. Régimen excepcional de declaración responsa"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title11",
+      "art-264",
+      "Artículo 264. Declaración responsable en materia de urb"
     ]
   ],
   "voladizos": [
@@ -23899,6 +24037,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "articulo-quince-retribuciones-del-personal-de-las-fuerzas-ar",
       "Artículo quince. Retribuciones del personal de las Fuer"
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title2",
+      "art-21",
+      "Artículo 21. Movilidad y turismo."
     ]
   ],
   "votadas": [
@@ -24277,6 +24421,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-36",
       "Artículo 36. Empleo de aves de cetrería, hurones y otro"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-36",
+      "Artículo 36. Utilización de aves de cetrería y hurones."
     ]
   ],
   "volitiva": [
@@ -24323,6 +24473,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title9",
       "art-133",
       "Artículo 133. Modificación del Decreto 10/2021, de 22 d"
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title2",
+      "art-13",
+      "Artículo 13. Criterios generales de ordenación e integr"
     ]
   ],
   "vomiten": [
@@ -24511,6 +24667,48 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-33",
       "Artículo 33. Devolución del saludo a la voz y al cañón."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-17",
+      "Artículo 17. Clasificación de los montes privados."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-19",
+      "Artículo 19. Montes denominados de varas, abertales, de"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-45",
+      "Artículo 45. De los montes denominados de varas, aberta"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title4",
+      "art-77",
+      "Artículo 77. De la ordenación de los montes."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title11",
+      "art-121",
+      "Artículo 121. De las prioridades en las medidas de fome"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title11",
+      "art-123",
+      "Artículo 123. Contratos temporales de gestión pública."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title12",
+      "art-126",
+      "Artículo 126. Sistema registral forestal de Galicia."
     ]
   ],
   "voltreg": [
@@ -24647,6 +24845,50 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-43",
       "Artículo 43. Declaración responsable de inicio y ejerci"
+    ]
+  ],
+  "vocerio": [
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-17",
+      "Artículo 17. Clasificación de los montes privados."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-19",
+      "Artículo 19. Montes denominados de varas, abertales, de"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-45",
+      "Artículo 45. De los montes denominados de varas, aberta"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title4",
+      "art-77",
+      "Artículo 77. De la ordenación de los montes."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title11",
+      "art-121",
+      "Artículo 121. De las prioridades en las medidas de fome"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title11",
+      "art-123",
+      "Artículo 123. Contratos temporales de gestión pública."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title12",
+      "art-126",
+      "Artículo 126. Sistema registral forestal de Galicia."
     ]
   ]
 };

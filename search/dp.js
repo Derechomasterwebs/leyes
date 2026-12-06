@@ -206,5 +206,13 @@ window.BOE_SEARCH_SHARDS["dp"] = {
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
     ]
+  ],
+  "dpsnur": [
+    [
+      "BOE-A-2025-14378",
+      "title2",
+      "art-14",
+      "Artículo 14. Criterios generales para la ordenación pai"
+    ]
   ]
 };

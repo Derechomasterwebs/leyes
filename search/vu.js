@@ -691,6 +691,42 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-26",
       "Artículo 26. Adopción de medidas cautelares."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title7",
+      "art-238",
+      "Artículo 238. Infracciones graves."
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title5",
+      "art-31",
+      "Artículo 31. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-9208",
+      "title3",
+      "art-22",
+      "Artículo 22. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-1998-205",
+      "title4",
+      "art-21",
+      "Artículo 21. Infracciones y sanciones disciplinarias."
+    ],
+    [
+      "BOE-A-2026-992",
+      "title4",
+      "art-24",
+      "Artículo 24. Infracciones."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title6",
+      "art-92",
+      "Artículo 92. Infracciones muy graves."
     ]
   ],
   "vulnerar": [
@@ -1233,6 +1269,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title9",
       "art-128",
       "Artículo 128. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title7",
+      "art-53",
+      "Artículo 53. Infracciones con carácter general en mater"
+    ],
+    [
+      "BOE-A-1983-23788",
+      "title4",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "vulnerado": [
@@ -1505,6 +1553,36 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title11",
       "art-395",
       "Artículo 395. Personas responsables."
+    ],
+    [
+      "BOE-A-1997-12054",
+      "title2",
+      "art-7",
+      "Artículo 7. Actas de Infracción."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title2",
+      "art-11",
+      "Artículo 11. Funciones."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title13",
+      "art-181",
+      "Artículo 181. Criterios para la calificación de las fal"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title11",
+      "art-273",
+      "Artículo 273. Procedimiento."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title11",
+      "art-282",
+      "Artículo 282. Sujetos responsables de la infracción."
     ]
   ],
   "vuelva": [
@@ -3049,6 +3127,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-69",
       "Artículo 69. Modificación del artículo 207 del texto re"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title6",
+      "art-87",
+      "Artículo 87. Tipos de infracciones."
     ]
   ],
   "vulnerables": [
@@ -4811,6 +4895,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-3",
       "Artículo 3. Normas de protección del ámbito terrestre d"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-50",
+      "Artículo 50. Otras medidas de protección generales."
     ]
   ],
   "vuelo": [
@@ -6503,6 +6593,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-74-bis",
       "Artículo 74 bis. Autorizaciones."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title2",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title2",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title13",
+      "art-133",
+      "Artículo 133. Obligación de reparar."
     ]
   ],
   "vulnerabilidad": [
@@ -7645,6 +7753,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title9",
       "art-327",
       "Artículo 327. De la legitimación para el ejercicio de a"
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title6",
+      "art-114",
+      "Artículo 114. Impugnación de actos y de acuerdos locale"
     ]
   ],
   "vulcanologica": [
@@ -7955,6 +8069,30 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-7",
       "Artículo 7. Derechos de las personas destinatarias de l"
+    ],
+    [
+      "BOE-A-1997-12054",
+      "title3",
+      "art-11",
+      "Artículo 11. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title11",
+      "art-281",
+      "Artículo 281. Definición de infracciones urbanísticas."
+    ],
+    [
+      "BOE-A-1998-205",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2026-992",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho de acceso de las personas usuarias"
     ]
   ],
   "vuelvan": [
@@ -8173,6 +8311,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-52",
       "Artículo 52. Procedimiento de notificación de incidente"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title7",
+      "art-244",
+      "Artículo 244. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-51",
+      "Artículo 51. Medidas de protección para determinadas es"
     ]
   ],
   "vuelen": [
@@ -8879,6 +9029,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-10",
       "Artículo 10. Participación ciudadana y colaboración con"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title5",
+      "art-97",
+      "Artículo 97. Medidas de apoyo y protección de la funció"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-108",
+      "Artículo 108. Igualdad de oportunidades y equidad en la"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-52",
+      "Artículo 52. Derecho a la educación y garantías para la"
     ]
   ],
   "vui": [
@@ -9313,6 +9481,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-73",
       "Artículo 73. Agricultura, ganadería, pesca y acuicultur"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "vuelven": [
@@ -9597,6 +9771,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title9",
       "art-42",
       "Artículo 42. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2026-992",
+      "title4",
+      "art-26",
+      "Artículo 26. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title6",
+      "art-103",
+      "Artículo 103. Órganos competentes."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title13",
+      "art-128",
+      "Artículo 128. Infracciones en materia de montes."
     ]
   ],
   "vuelto": [

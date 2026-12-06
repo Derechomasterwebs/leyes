@@ -87,6 +87,12 @@ window.BOE_SEARCH_SHARDS["vp"] = {
       "title2",
       "art-19-quinquies",
       "Artículo 19 quinquies. Bonificación autonómica en escri"
+    ],
+    [
+      "BOE-A-2024-15575",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y régimen jurídico de vivienda de "
     ]
   ]
 };

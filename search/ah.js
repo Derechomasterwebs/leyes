@@ -1887,6 +1887,18 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title5",
       "art-6",
       "Artículo 6. Denominación de venta."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title5",
+      "art-62",
+      "Artículo 62. Concepto de transformación."
     ]
   ],
   "ahogo": [
@@ -1973,6 +1985,12 @@ window.BOE_SEARCH_SHARDS["ah"] = {
     [
       "BOE-A-2026-18282",
       "title6",
+      "art-55",
+      "Artículo 55. Conservación y mejora del hábitat cinegéti"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
       "art-55",
       "Artículo 55. Conservación y mejora del hábitat cinegéti"
     ]
@@ -2073,6 +2091,14 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title5",
       "art-66",
       "Artículo 66. Autorizaciones excepcionales."
+    ]
+  ],
+  "ahonden": [
+    [
+      "BOE-A-2022-8832",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

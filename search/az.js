@@ -2157,6 +2157,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title4",
       "art-30",
       "Artículo 30. Registro Valenciano de Iniciativas de Camb"
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title7",
+      "art-75",
+      "Artículo 75. Zonas de marisqueo, especies permitidas y "
     ]
   ],
   "azudes": [

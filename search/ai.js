@@ -2687,6 +2687,24 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-3",
       "Artículo 3. Destino"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-102",
+      "Artículo 102. Condiciones particulares de los usos perm"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-103",
+      "Artículo 103. Condiciones comunes de los usos autorizab"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title1",
+      "art-8",
+      "Artículo 8. Definiciones."
     ]
   ],
   "aisladamente": [
@@ -3151,6 +3169,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-4",
       "Artículo 4. Clasificación."
+    ],
+    [
+      "BOE-A-2007-13828",
+      "title1",
+      "art-17",
+      "Artículo 17. Financiación de las actividades subvencion"
     ]
   ],
   "aislada": [
@@ -4949,6 +4973,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title2",
       "art-9",
       "Artículo 9. Creación de un municipio por segregación de"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-99",
+      "Artículo 99. Régimen de edificación en suelo urbanizabl"
     ]
   ],
   "aislando": [
@@ -5837,6 +5867,24 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title4",
       "art-29",
       "Artículo 29. Condiciones de posición e implantación."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-137",
+      "Artículo 137. Planes Especiales de protección y gestión"
+    ],
+    [
+      "BOE-A-2022-21019",
+      "title3",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 16/2015, de 23 de a"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-67",
+      "Artículo 67. Condiciones que deben cumplir las repoblac"
     ]
   ],
   "aires": [
@@ -6237,6 +6285,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title5",
       "art-42",
       "Artículo 42. Distancias y emplazamientos."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title2",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "aitat": [
@@ -7009,6 +7063,28 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title7",
       "art-119",
       "Artículo 119. Infracciones graves."
+    ]
+  ],
+  "ait": [
+    [
+      "BOE-A-2012-11414",
+      "title11",
+      "art-122-quater",
+      "Artículo 122 quater. Del reconocimiento de las agrupaci"
+    ]
+  ],
+  "aie": [
+    [
+      "BOE-A-2016-8275",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-8275",
+      "title2",
+      "art-9",
+      "Artículo 9. Contenido."
     ]
   ]
 };

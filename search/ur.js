@@ -12239,6 +12239,72 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-2",
       "Artículo 2. Normas subsidiarias y complementarias de pl"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-82",
+      "Artículo 82. Solar."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title2",
+      "art-15",
+      "Artículo 15. Competencias de las entidades locales."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-24",
+      "Artículo 24. Espacios públicos urbanizados."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-25",
+      "Artículo 25. Garantías de la accesibilidad a los espaci"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-26",
+      "Artículo 26. Elementos de urbanización y mobiliario urb"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title4",
+      "art-76",
+      "Artículo 76. Contenido, objetivos y ámbitos de actuació"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title4",
+      "art-80",
+      "Artículo 80. Definición y fines."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title4",
+      "art-81",
+      "Artículo 81. Contenido y objetivos específicos."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title6",
+      "art-91",
+      "Artículo 91. Infracciones graves."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title6",
+      "art-92",
+      "Artículo 92. Infracciones muy graves."
     ]
   ],
   "url": [
@@ -12885,6 +12951,30 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-140",
       "Artículo 140. Pasos a nivel."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title11",
+      "art-258",
+      "Artículo 258. Garantías de conservación y terminación d"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title11",
+      "art-282",
+      "Artículo 282. Sujetos responsables de la infracción."
+    ],
+    [
+      "BOE-A-2026-992",
+      "title2",
+      "art-11",
+      "Artículo 11. Derecho de acceso a lugares y espacios pri"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-68",
+      "Artículo 68. Distancias de las repoblaciones."
     ]
   ],
   "urbanas": [
@@ -14427,6 +14517,36 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-6",
       "Artículo 6. Situaciones con necesidad de atención prior"
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title3",
+      "art-31",
+      "Artículo 31. Actuaciones de asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title6",
+      "art-80",
+      "Artículo 80. Fines de los servicios públicos asistencia"
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title6",
+      "art-81",
+      "Artículo 81. Atención de las urgencias y emergencias sa"
+    ],
+    [
+      "BOE-A-2026-992",
+      "title2",
+      "art-12",
+      "Artículo 12. Limitaciones del derecho de acceso al ento"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-51",
+      "Artículo 51. Centros sanitarios de atención primaria y "
     ]
   ],
   "urbanizado": [
@@ -14987,6 +15107,24 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-3",
       "Artículo 3. Concepto y finalidad."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-81",
+      "Artículo 81. Categorías del suelo urbano."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-99",
+      "Artículo 99. Régimen de edificación en suelo urbanizabl"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-28",
+      "Artículo 28. Condiciones para el acceso y la utilizació"
     ]
   ],
   "urbanizables": [
@@ -15385,6 +15523,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-16",
       "Artículo 16. Procedimiento de aprobación de los proyect"
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title3",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title3",
+      "art-26",
+      "Artículo 26. Contenido y documentación."
     ]
   ],
   "urbanisticamente": [
@@ -15489,6 +15639,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title6",
       "art-103",
       "Artículo 103. Instalaciones o construcciones indispensa"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-177",
+      "Artículo 177. Publicidad de los planes. Cédula Urbaníst"
     ]
   ],
   "urbanizadas": [
@@ -15593,6 +15749,24 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-6",
       "Artículo 6. Procedimiento urbanístico extraordinario pa"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-80",
+      "Artículo 80. Suelo urbano."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-228",
+      "Artículo 228. Bienes integrantes."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-24",
+      "Artículo 24. Espacios públicos urbanizados."
     ]
   ],
   "urbanizada": [
@@ -15649,6 +15823,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones y siglas."
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title2",
+      "art-11",
+      "Artículo 11. Concepto de establecimiento comercial."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-24",
+      "Artículo 24. Espacios públicos urbanizados."
     ]
   ],
   "urbanizar": [
@@ -16253,6 +16439,174 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-6",
       "Artículo 6. Contenido de los proyectos residenciales es"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-83",
+      "Artículo 83. Suelo no urbanizable."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-88",
+      "Artículo 88. Deberes de los propietarios de suelo urban"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-105",
+      "Artículo 105. Parcelaciones."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-147",
+      "Artículo 147. Planes de iniciativa particular."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-181",
+      "Artículo 181. Órganos de gestión urbanística."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-183",
+      "Artículo 183. Proyectos de urbanización."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-185",
+      "Artículo 185. Garantía de la urbanización."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-188",
+      "Artículo 188. Recepción de obras de urbanización y cons"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-194",
+      "Artículo 194. Proyectos de delimitación de unidades de "
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-195",
+      "Artículo 195. Actuaciones integradas."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-198",
+      "Artículo 198. Programas de actuación."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-200",
+      "Artículo 200. Efectos de los programas de actuación."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-204",
+      "Artículo 204. Sistema de concertación directa."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-205",
+      "Artículo 205. Sistema de concertación indirecta."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-206",
+      "Artículo 206. Sistema de compensación."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-212",
+      "Artículo 212. Características del sistema de cooperació"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-215",
+      "Artículo 215. Características del sistema de concurrenc"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-216",
+      "Artículo 216. Peculiaridades del programa de actuación."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-217",
+      "Artículo 217. Aprobación del Programa de Actuación y co"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-218",
+      "Artículo 218. Atribución de la condición de urbanizador"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-219",
+      "Artículo 219. Participación y otros derechos de los pro"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-220",
+      "Artículo 220. Retribución y otros derechos del urbaniza"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-221",
+      "Artículo 221. Incumplimientos del urbanizador."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-222",
+      "Artículo 222. Características del sistema de expropiaci"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-223",
+      "Artículo 223. Atribución de la condición de urbanizador"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-224",
+      "Artículo 224. Liberación de propiedades."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title10",
+      "art-234",
+      "Artículo 234. Obligaciones relativas a la urbanización."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title10",
+      "art-250",
+      "Artículo 250. Retribución del urbanizador mediante cesi"
     ]
   ],
   "urbanizarse": [
@@ -16407,6 +16761,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title6",
       "art-255",
       "Artículo 255. Ocupación y disposición de bienes y ejecu"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-208",
+      "Artículo 208. Adhesión a la Junta."
     ]
   ],
   "urgentemente": [
@@ -16855,6 +17215,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title6",
       "art-255",
       "Artículo 255. Ocupación y disposición de bienes y ejecu"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title2",
+      "art-12",
+      "Artículo 12. Participación ciudadana."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title10",
+      "art-247",
+      "Artículo 247. Relaciones entre el edificador y las pers"
     ]
   ],
   "urgel": [
@@ -17215,6 +17587,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title5",
       "art-159",
       "Artículo 159. Características del sistema de compensaci"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title10",
+      "art-234",
+      "Artículo 234. Obligaciones relativas a la urbanización."
     ]
   ],
   "urinarios": [
@@ -17293,6 +17671,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title2",
+      "art-14",
+      "Artículo 14. Prohibición del uso de fertilizantes de so"
     ]
   ],
   "urbes": [
@@ -17655,6 +18039,14 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "urbanizatorio": [
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-145",
+      "Artículo 145. Planes Generales Municipales de Ordenació"
     ]
   ]
 };

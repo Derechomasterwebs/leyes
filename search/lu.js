@@ -5951,6 +5951,30 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-4747",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-4747",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias de las entidades locales."
+    ],
+    [
+      "BOE-A-2015-4747",
+      "title6",
+      "art-59",
+      "Artículo 59. Obligaciones de la Administración regional"
+    ],
+    [
+      "BOE-A-2015-4747",
+      "title6",
+      "art-59-octies",
+      "Artículo 59 octies. Objetivos de la dirección general c"
     ]
   ],
   "lugano": [
@@ -6513,6 +6537,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title6",
+      "art-35",
+      "Artículo 35. Iniciativa privada con finalidad lucrativa"
+    ],
+    [
+      "BOE-A-2000-21563",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "lubricantes": [
@@ -8161,6 +8197,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title4",
       "art-16",
       "Artículo 16. Acceso a la educación pública."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title7",
+      "art-238",
+      "Artículo 238. Infracciones graves."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title4",
+      "art-37",
+      "Artículo 37."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title10",
+      "art-81",
+      "Artículo 81. Infracciones graves."
     ]
   ],
   "luminica": [
@@ -8797,6 +8851,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title9",
       "art-103",
       "Artículo 103. Infracciones graves."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title6",
+      "art-72",
+      "Artículo 72. Prohibiciones."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-113",
+      "Artículo 113. Infracciones graves."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-120",
+      "Artículo 120. Infracciones muy graves."
     ]
   ],
   "lucernarios": [
@@ -9091,6 +9163,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones básicas."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-19",
+      "Artículo 19. Acontecimientos accesibles."
     ]
   ],
   "ludicas": [
@@ -9201,6 +9279,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title4",
       "art-26",
       "Artículo 26. Clasificación de las empresas turísticas."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title4",
+      "art-66",
+      "Artículo 66. La junta de delegados del centro."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-43",
+      "Artículo 43. Derecho de acceso a la cultura."
     ]
   ],
   "lujo": [
@@ -9461,6 +9551,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title9",
       "art-41",
       "Artículo 41. Infracciones."
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title6",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "ludicos": [
@@ -9511,6 +9607,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title5",
       "art-92",
       "Artículo 92. Tratamiento de la bolsa de plazas, fondos "
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title7",
+      "art-148",
+      "Artículo 148. Aprendizaje-servicio."
     ]
   ],
   "lusitania": [
@@ -9731,6 +9833,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title4",
       "art-109",
       "Artículo 109. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-34",
+      "Artículo 34. Dispositivos auxiliares."
     ]
   ],
   "luna": [
@@ -9945,6 +10053,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-83",
       "Artículo 83. Tipología de las instalaciones deportivas "
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-174",
+      "Artículo 174. Medidas educativas."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-176",
+      "Artículo 176. Medidas educativas en caso de incumplimie"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-130",
+      "Artículo 130. Plan Especial de protección de vías de co"
     ]
   ],
   "lumbreras": [

@@ -4383,6 +4383,36 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title9",
       "art-108",
       "Artículo 108. Circunstancias agravantes, atenuantes y m"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title1",
+      "art-5",
+      "Artículo 5. Finalidades de la actividad administrativa "
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title5",
+      "art-59",
+      "Artículo 59. Concepto."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title5",
+      "art-66",
+      "Artículo 66. Fines y objetivos."
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios informadores."
     ]
   ],
   "hundimiento": [
@@ -4535,6 +4565,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title7",
       "art-70",
       "Artículo 70. Infracciones graves."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title2",
+      "art-14",
+      "Artículo 14. Zonas de acondicionamiento marino."
     ]
   ],
   "hundido": [
@@ -9917,6 +9959,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-50",
       "Artículo 50. Otras medidas de protección."
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title3",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-50",
+      "Artículo 50. Otras medidas de protección generales."
     ]
   ],
   "humanistico": [
@@ -10057,6 +10111,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-6",
       "Artículo 6. Actividades."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-14",
+      "Artículo 14. Objetivos y características de la educació"
     ]
   ],
   "huelga": [
@@ -10581,6 +10641,42 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title10",
       "art-137",
       "Artículo 137. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title8",
+      "art-156",
+      "Artículo 156. Continuidad de la prestación."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title6",
+      "art-50",
+      "Artículo 50. Incompatibilidades e interdicción del dere"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title2",
+      "art-9",
+      "Artículo 9. El Gobierno Vasco."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title10",
+      "art-133",
+      "Artículo 133. Deducción de retribuciones."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title12",
+      "art-162",
+      "Artículo 162. Derechos individuales ejercidos colectiva"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title13",
+      "art-178",
+      "Artículo 178. Faltas muy graves."
     ]
   ],
   "huespedes": [
@@ -11807,6 +11903,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title7",
       "art-83-bis",
       "Artículo 83 bis. Autorización excepcional para servicio"
+    ],
+    [
+      "BOE-A-2009-807",
+      "title1",
+      "art-5",
+      "Artículo 5. Titulares del derecho de acceso a los servi"
     ]
   ],
   "huelgas": [
@@ -12001,6 +12103,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title10",
       "art-137",
       "Artículo 137. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title7",
+      "art-68",
+      "Artículo 68. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title13",
+      "art-178",
+      "Artículo 178. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2005-13022",
+      "title3",
+      "art-8",
+      "Artículo 8. Suspensión de los plazos máximos de respues"
     ]
   ],
   "humanitarias": [
@@ -12399,6 +12519,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-24",
       "Artículo 24. Reducción por seguros sobre la vida."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title11",
+      "art-138",
+      "Artículo 138. Servicios especiales."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title4",
+      "art-42",
+      "Artículo 42. Cooperación para el desarrollo."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title3",
+      "art-31",
+      "Artículo 31. Fomento de la iniciativa social."
     ]
   ],
   "huevos": [
@@ -13043,6 +13181,54 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title11",
       "art-52",
       "Artículo 52. Tipo de gravamen cero."
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title2",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title3",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title6",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title4",
+      "art-55",
+      "Artículo 55. Medidas reglamentarias."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title5",
+      "art-61",
+      "Artículo 61. Prohibiciones."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-50",
+      "Artículo 50. Otras medidas de protección generales."
     ]
   ],
   "humanidades": [
@@ -13147,6 +13333,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-13",
       "Artículo 13. Preferencias para el acceso a este ciclo f"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-16",
+      "Artículo 16. Estructura del bachillerato."
+    ],
+    [
+      "BOE-A-2007-8712",
+      "title3",
+      "art-19",
+      "Artículo 19. Titulaciones de acceso a las escalas del c"
+    ],
+    [
+      "BOE-A-2007-8712",
+      "title3",
+      "art-20",
+      "Artículo 20. Titulaciones de acceso a las escalas del c"
     ]
   ],
   "humanitarios": [
@@ -13625,6 +13829,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-16",
       "Artículo 16. Colaboración de la Generalitat con otras i"
+    ],
+    [
+      "BOE-A-2007-13828",
+      "title2",
+      "art-19",
+      "Artículo 19. Procedimientos de concesión."
+    ],
+    [
+      "BOE-A-2007-13828",
+      "title2",
+      "art-26",
+      "Artículo 26. Concesión directa."
     ]
   ],
   "humanidad": [
@@ -13897,6 +14113,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-24",
       "Artículo 24. Los recursos turísticos."
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title2",
+      "art-22",
+      "Artículo 22. Circunstancias para la declaración de zona"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-123",
+      "Artículo 123. Currículum educativo."
     ]
   ],
   "humillen": [
@@ -14425,6 +14653,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-29",
       "Artículo 29. Compensación de emisiones difusas."
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title2",
+      "art-9",
+      "Artículo 9. Medidas para la reducción de la contaminaci"
     ]
   ],
   "huerfanos": [
@@ -15161,6 +15395,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-55",
       "Artículo 55. Derechos relacionados con el nacimiento y "
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios informadores."
     ]
   ],
   "humanisticos": [
@@ -15295,6 +15535,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios informadores y objetivos del Sis"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-123",
+      "Artículo 123. Currículum educativo."
     ]
   ],
   "humanistica": [
@@ -15399,6 +15645,42 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title10",
       "art-313",
       "Artículo 313. Formación en el ámbito de la educación su"
+    ],
+    [
+      "BOE-A-2007-8712",
+      "title2",
+      "art-8",
+      "Artículo 8. Escalas del cuerpo facultativo superior."
+    ],
+    [
+      "BOE-A-2007-8712",
+      "title2",
+      "art-9",
+      "Artículo 9. Escalas del cuerpo facultativo técnico."
+    ],
+    [
+      "BOE-A-2007-8712",
+      "title3",
+      "art-19",
+      "Artículo 19. Titulaciones de acceso a las escalas del c"
+    ],
+    [
+      "BOE-A-2007-8712",
+      "title3",
+      "art-20",
+      "Artículo 20. Titulaciones de acceso a las escalas del c"
+    ],
+    [
+      "BOE-A-2007-8712",
+      "title4",
+      "art-31",
+      "Artículo 31. Funciones del cuerpo facultativo superior "
+    ],
+    [
+      "BOE-A-2007-8712",
+      "title4",
+      "art-32",
+      "Artículo 32. Funciones del cuerpo facultativo técnico y"
     ]
   ],
   "humedas": [
@@ -15749,6 +16031,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-5",
       "Artículo 5. Protección de las actividades salineras, ag"
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title2",
+      "art-14",
+      "Artículo 14. Criterios generales para la ordenación pai"
     ]
   ],
   "huerfano": [
@@ -16439,6 +16727,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-50",
       "Artículo 50. Zonas de Seguridad."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-136",
+      "Artículo 136. Planes Especiales de adecuación urbanísti"
     ]
   ],
   "hulla": [
@@ -17831,6 +18125,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-9",
       "Artículo 9. Derecho al buen trato y protección de la in"
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title7",
+      "art-53",
+      "Artículo 53. Infracciones con carácter general en mater"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-35",
+      "Artículo 35. Derecho a la prevención y la protección co"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title6",
+      "art-92",
+      "Artículo 92. Infracciones muy graves."
     ]
   ],
   "hundimientos": [
@@ -18053,6 +18365,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-83",
+      "Artículo 83. Suelo no urbanizable."
     ]
   ],
   "hunda": [
@@ -18387,6 +18705,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title18",
       "art-186",
       "Artículo 186. Decomisos y rescate de medios de captura "
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-32",
+      "Artículo 32. Medios de caza."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-36",
+      "Artículo 36. Utilización de aves de cetrería y hurones."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title11",
+      "art-88",
+      "Artículo 88. Decomisos."
     ]
   ],
   "huron": [
@@ -18401,6 +18737,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-36",
       "Artículo 36. Empleo de aves de cetrería, hurones y otro"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-36",
+      "Artículo 36. Utilización de aves de cetrería y hurones."
     ]
   ],
   "humedo": [
@@ -19119,6 +19461,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-37",
       "Artículo 37. Régimen de gestión urbanística del suelo y"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-81",
+      "Artículo 81. Categorías del suelo urbano."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-84",
+      "Artículo 84. Suelo urbanizable."
     ]
   ],
   "huso": [
@@ -19233,6 +19587,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title6",
+      "art-79",
+      "Artículo 79. Coordinación de otros dispositivos asisten"
     ]
   ],
   "huevo": [
@@ -19881,6 +20241,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-158",
       "Artículo 158. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title7",
+      "art-238",
+      "Artículo 238. Infracciones graves."
     ]
   ],
   "huerga": [
@@ -19929,6 +20295,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-6",
       "Artículo 6. Formas de violencia LGBTI-fóbica."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-175",
+      "Artículo 175. Incumplimientos de deberes gravemente per"
     ]
   ],
   "hunter": [
@@ -19977,6 +20349,14 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-60",
       "Artículo 60. Concepto y clasificación de las actividade"
+    ]
+  ],
+  "huberto": [
+    [
+      "BOE-A-2021-12058",
+      "title9",
+      "art-76",
+      "Artículo 76. Transporte y suelta de piezas de caza viva"
     ]
   ]
 };

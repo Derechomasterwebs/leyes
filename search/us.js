@@ -5365,6 +5365,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4747",
+      "title4",
+      "art-27",
+      "Artículo 27. Destino y uso de las viviendas protegidas."
+    ],
+    [
+      "BOE-A-2015-4747",
+      "title4",
+      "art-35",
+      "Artículo 35. Promoción pública de viviendas."
     ]
   ],
   "usados": [
@@ -7567,6 +7579,30 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-23",
       "Artículo 23. Obligaciones de los espectadores, de los a"
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2000-21563",
+      "title3",
+      "art-25",
+      "Artículo 25. Obligaciones del público."
+    ],
+    [
+      "BOE-A-2000-21563",
+      "title5",
+      "art-42",
+      "Artículo 42. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-34",
+      "Artículo 34. Dispositivos auxiliares."
     ]
   ],
   "usando": [
@@ -7767,6 +7803,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "art-100",
       "Artículo 100. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title7",
+      "art-80",
+      "Artículo 80. Instrumentos de selección."
     ]
   ],
   "usufructo": [
@@ -8817,6 +8859,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-142",
       "Artículo 142. Derechos de los usuarios."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-55",
+      "Artículo 55. Información en materia de consumo."
     ]
   ],
   "usaran": [
@@ -11627,6 +11675,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidad y objetivos."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "usual": [
@@ -12481,6 +12535,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-178",
+      "Artículo 178. Publicidad de desarrollos urbanísticos."
     ]
   ],
   "usabilidad": [
@@ -12555,6 +12615,24 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-22",
+      "Artículo 22. Requisitos de accesibilidad y usabilidad d"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-72",
+      "Artículo 72. Obligación de realizar ajustes razonables "
     ]
   ],
   "usada": [
@@ -12853,6 +12931,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title9",
+      "art-47",
+      "Artículo 47. Otros incentivos."
     ]
   ],
   "usarla": [
@@ -13563,6 +13647,30 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-57",
       "Artículo 57. Adjudicación y gestión del patrimonio públ"
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title7",
+      "art-128",
+      "Artículo 128. Prerrogativas."
+    ],
+    [
+      "BOE-A-2015-4747",
+      "title4",
+      "art-48",
+      "Artículo 48. Requisitos para el acceso."
+    ],
+    [
+      "BOE-A-2015-4747",
+      "title8",
+      "art-66",
+      "Artículo 66. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-4747",
+      "title8",
+      "art-67",
+      "Artículo 67. Infracciones muy graves."
     ]
   ],
   "usurpados": [
@@ -13723,6 +13831,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title11",
       "art-180",
       "Artículo 180. Alteración automática."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title7",
+      "art-129",
+      "Artículo 129. Alteración de la calificación jurídica."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-26",
+      "Artículo 26. De la usucapión o prescripción adquisitiva"
     ]
   ],
   "usuj": [

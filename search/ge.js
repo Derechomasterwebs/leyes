@@ -6211,6 +6211,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-113",
+      "Artículo 113. Autonomía de los centros."
     ]
   ],
   "gestores": [
@@ -10981,6 +10987,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-21",
       "Artículo 21. Los directores, gerentes y otros gestores "
+    ],
+    [
+      "BOE-A-1991-7743",
+      "title2",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "geograficos": [
@@ -18445,6 +18457,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-32",
       "Artículo 32. Creación y objetivo del Fondo para el fome"
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title8",
+      "art-158",
+      "Artículo 158. Gestión directa e indirecta."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title8",
+      "art-163",
+      "Artículo 163. Gestión directa mediante sociedad mercant"
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title8",
+      "art-164",
+      "Artículo 164. Gestión indirecta."
+    ],
+    [
+      "BOE-A-2015-9208",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificación del texto refundido de la Ley"
     ]
   ],
   "gestionan": [
@@ -20095,6 +20131,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Fines."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-18",
+      "Artículo 18. Derecho a la identidad, al nombre, a la na"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-27",
+      "Artículo 27. Declaración de montes de utilidad pública."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title9",
+      "art-111",
+      "Artículo 111. De la conservación y mejora de los recurs"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title9",
+      "art-112",
+      "Artículo 112. Del material forestal de reproducción."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title11",
+      "art-123",
+      "Artículo 123. Contratos temporales de gestión pública."
     ]
   ],
   "genetica": [
@@ -22863,6 +22929,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-17",
       "Artículo 17. Prestación compensatoria por usos y aprove"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title5",
+      "art-202",
+      "Artículo 202. Disponibilidad de medios y recursos."
+    ],
+    [
+      "BOE-A-2015-4747",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias de la Administración de la Com"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title6",
+      "art-90",
+      "Artículo 90. Infracciones leves."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title6",
+      "art-92",
+      "Artículo 92. Infracciones muy graves."
     ]
   ],
   "generador": [
@@ -23943,6 +24033,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title7",
+      "art-52",
+      "Artículo 52. Infracciones en materia administrativa y s"
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title2",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "gestionado": [
@@ -25591,6 +25693,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-76",
       "Artículo 76. Inversión pública en zonas afectadas por l"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title7",
+      "art-238",
+      "Artículo 238. Infracciones graves."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title6",
+      "art-91",
+      "Artículo 91. Infracciones graves."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title6",
+      "art-92",
+      "Artículo 92. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title4",
+      "art-43",
+      "Artículo 43. Definiciones para fomentar la cultura demo"
     ]
   ],
   "geolocalizacion": [
@@ -25835,6 +25967,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title9",
       "art-153",
       "Artículo 153. Excedencia voluntaria por cuidado de fami"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title11",
+      "art-144",
+      "Artículo 144. Excedencia voluntaria por cuidado de fami"
     ]
   ],
   "gestora": [
@@ -28015,6 +28153,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-26",
       "Artículo 26. Adopción de medidas cautelares."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-10",
+      "Artículo 10. Objetivos y principios de la educación bás"
+    ],
+    [
+      "BOE-A-2009-807",
+      "title2",
+      "art-17",
+      "Artículo 17. Tarjeta social gallega."
     ]
   ],
   "generalizado": [
@@ -28479,6 +28629,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-66",
       "Artículo 66. Reducción del precio de los billetes."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title11",
+      "art-271",
+      "Artículo 271. Declaración de ruina."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title4",
+      "art-72",
+      "Artículo 72. Plan forestal de Galicia."
     ]
   ],
   "generada": [
@@ -30063,6 +30225,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del texto refundido de la legi"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-24",
+      "Artículo 24. Condiciones especiales de la solicitud de "
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-40",
+      "Artículo 40. Garantías financieras."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title4",
+      "art-44",
+      "Artículo 44. Obligaciones de los explotadores autorizad"
     ]
   ],
   "generalitat": [
@@ -35489,6 +35681,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-16",
       "Artículo 16. Fomento del emprendimiento en el ámbito de"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title1",
+      "art-5",
+      "Artículo 5. Finalidades de la actividad administrativa "
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-18",
+      "Artículo 18. De la repercusión de las normas y planes s"
     ]
   ],
   "gestiones": [
@@ -36271,6 +36475,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-74",
       "Artículo 74. Las oficinas generales y las oficinas auxi"
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title6",
+      "art-43",
+      "Artículo 43."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title10",
+      "art-244",
+      "Artículo 244. Definición, objeto y función de los Progr"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-21",
+      "Artículo 21. Condiciones de accesibilidad en la comunic"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title4",
+      "art-81",
+      "Artículo 81. Contenido y objetivos específicos."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title4",
+      "art-37",
+      "Artículo 37. Uso de las tecnologías de la información y"
     ]
   ],
   "generica": [
@@ -39849,6 +40083,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-68",
       "Artículo 68."
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title3",
+      "art-29",
+      "Artículo 29. Requisitos generales de las ventas promoci"
+    ],
+    [
+      "BOE-A-2026-992",
+      "title2",
+      "art-11",
+      "Artículo 11. Derecho de acceso a lugares y espacios pri"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title1",
+      "art-8",
+      "Artículo 8. Definiciones."
     ]
   ],
   "geotecnico": [
@@ -39905,6 +40157,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-24",
       "Artículo 24. Documentación."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-15",
+      "Artículo 15. Solicitudes de derechos mineros."
     ]
   ],
   "geometrica": [
@@ -43575,6 +43833,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-89",
       "Artículo 89. Redistribución de efectivos."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title5",
+      "art-214",
+      "Artículo 214. Medidas no privativas de libertad."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title5",
+      "art-37",
+      "Artículo 37. Concurso de méritos."
     ]
   ],
   "gestacion": [
@@ -43931,6 +44201,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Reconocimiento de la condición de familia a"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-148",
+      "Artículo 148. Plan individualizado de protección."
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos de la madre."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "gestiona": [
@@ -44719,6 +45007,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-25",
       "Artículo 25. Modalidad del contrato y adjudicación."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title5",
+      "art-24",
+      "Artículo 24. Personas titulares y administradoras."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title7",
+      "art-80",
+      "Artículo 80. Nombramiento de instructor y secretario."
     ]
   ],
   "geograficamente": [
@@ -44931,6 +45231,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones"
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "genital": [
@@ -45131,6 +45443,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-49",
       "Artículo 49. Unidades de referencia para las personas c"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-35",
+      "Artículo 35. Derecho a la prevención y la protección co"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-20",
+      "Artículo 20. Líneas de intervención de la Estrategia Va"
     ]
   ],
   "genocidio": [
@@ -46493,6 +46817,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-99",
       "Artículo 99. Servicios especiales."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title3",
+      "art-26",
+      "Artículo 26. La gerencia municipal especializada."
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title6",
+      "art-69",
+      "Artículo 69. Estructura y organización."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title2",
+      "art-17",
+      "Artículo 17. Órganos urbanísticos municipales."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-181",
+      "Artículo 181. Órganos de gestión urbanística."
     ]
   ],
   "gestionaran": [
@@ -47005,6 +47353,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-17",
       "Artículo 17. Desafectación de terrenos de vías pecuaria"
+    ],
+    [
+      "BOE-A-2009-807",
+      "title2",
+      "art-12",
+      "Artículo 12. De los servicios sociales comunitarios esp"
     ]
   ],
   "gestoria": [
@@ -47321,6 +47675,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-31",
       "Artículo 31. Configuración de los espacios turísticos s"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-110",
+      "Artículo 110. Procesos de escolarización."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores generales de las políti"
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title2",
+      "art-16",
+      "Artículo 16. Cooperación internacional."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title5",
+      "art-49",
+      "Artículo 49. Definición."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title1",
+      "art-5",
+      "Artículo 5. Función social de los montes."
     ]
   ],
   "generaria": [
@@ -47965,6 +48349,54 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-16",
       "Artículo 16. Funciones de la Dirección General del Inst"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title2",
+      "art-13",
+      "Artículo 13. Publicidad de los instrumentos."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title3",
+      "art-38",
+      "Artículo 38. Actualización y gestión."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title3",
+      "art-39",
+      "Artículo 39. Deber de información y difusión."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title3",
+      "art-40",
+      "Artículo 40. Elaboración, registro y difusión de la car"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title3",
+      "art-41",
+      "Artículo 41. Registro Regional de Cartografía."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title4",
+      "art-50",
+      "Artículo 50. Ejecutividad y efectos."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title5",
+      "art-61",
+      "Artículo 61. Ejecutividad y efectos."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title6",
+      "art-69",
+      "Artículo 69. Disposiciones generales."
     ]
   ],
   "generaliza": [
@@ -47979,6 +48411,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-14",
       "Artículo 14. Protecciones."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title4",
+      "art-37",
+      "Artículo 37. Uso de las tecnologías de la información y"
     ]
   ],
   "gestionabilidad": [
@@ -48213,6 +48651,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-152",
       "Artículo 152. Creación del Instituto Cartográfico y Geo"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title3",
+      "art-40",
+      "Artículo 40. Elaboración, registro y difusión de la car"
     ]
   ],
   "geografia": [
@@ -48401,6 +48845,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-15",
       "Artículo 15. Monumentos naturales."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-12",
+      "Artículo 12. Objetivos y características de la educació"
     ]
   ],
   "geofisicos": [
@@ -48555,6 +49005,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-152",
       "Artículo 152. Creación del Instituto Cartográfico y Geo"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title3",
+      "art-40",
+      "Artículo 40. Elaboración, registro y difusión de la car"
     ]
   ],
   "geoinformacion": [
@@ -48955,6 +49411,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-44",
       "Artículo 44. Dirección gerencial."
+    ],
+    [
+      "BOE-A-2017-10495",
+      "title2",
+      "art-15",
+      "Artículo 15. Finalidades y objetivos."
     ]
   ],
   "geologicas": [
@@ -49793,6 +50255,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-1997-12054",
+      "title1",
+      "art-2",
+      "Artículo 2. Industrias extractivas."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-13",
+      "Artículo 13. Derechos mineros."
+    ],
+    [
+      "BOE-A-2017-10495",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "geologico": [
@@ -50389,6 +50881,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-16",
+      "Artículo 16. Solicitudes de derechos mineros en zonas d"
     ]
   ],
   "generaran": [
@@ -50805,6 +51309,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-40",
       "Artículo 40. Naturaleza de las infracciones."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title2",
+      "art-13",
+      "Artículo 13. Publicidad de los instrumentos."
     ]
   ],
   "generarse": [
@@ -51053,6 +51563,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-34",
       "Artículo 34. Suspensión de la prestación económica."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title10",
+      "art-132",
+      "Artículo 132. Complementos personales transitorios."
     ]
   ],
   "generaron": [
@@ -52023,6 +52539,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title4",
+      "art-37",
+      "Artículo 37. La comisión gestora."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title3",
+      "art-38",
+      "Artículo 38. La Red de Información Juvenil."
     ]
   ],
   "germenes": [
@@ -52195,6 +52723,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-33",
       "Artículo 33. Excedencia por cuidado de familiares."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title5",
+      "art-86",
+      "Artículo 86. Pastoreo."
     ]
   ],
   "geotermicas": [
@@ -52275,6 +52809,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-26",
       "Artículo 26. Fomento y gestión de las energías renovabl"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title2",
+      "art-10",
+      "Artículo 10. Composición."
     ]
   ],
   "generalizadas": [
@@ -52349,6 +52889,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-81",
       "Artículo 81. Inspección en materia turística."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title7",
+      "art-53",
+      "Artículo 53. Infracciones con carácter general en mater"
     ]
   ],
   "geometricos": [
@@ -52701,6 +53247,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-44",
+      "Artículo 44. Gestión de los montes privados."
     ]
   ],
   "generalist": [
@@ -53221,6 +53773,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-15",
       "Artículo 15. Atención sanitaria a las personas trans."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-106",
+      "Artículo 106. Situación de riesgo prenatal."
     ]
   ],
   "generalistas": [
@@ -53519,6 +54077,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-30",
       "Artículo 30."
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title5",
+      "art-60",
+      "Artículo 60. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2012-5539",
+      "title3",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "generalizaran": [
@@ -53555,6 +54125,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-7",
       "Artículo 7. Objetivos."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-6",
+      "Artículo 6. Objetivos y principios de la educación infa"
     ]
   ],
   "geologia": [
@@ -53743,6 +54319,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-176",
       "Artículo 176. Protección de espacios naturales y declar"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-15",
+      "Artículo 15. Solicitudes de derechos mineros."
     ]
   ],
   "ged": [
@@ -54085,6 +54667,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title14",
       "art-139",
       "Artículo 139. Cría de especies autóctonas."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title1",
+      "art-8",
+      "Artículo 8. Definiciones."
     ]
   ],
   "gerontologica": [
@@ -54149,6 +54737,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Especialidades de Enfermería."
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title2",
+      "art-17",
+      "Artículo 17. Derechos específicos de los enfermos menta"
     ]
   ],
   "geometrico": [
@@ -54279,6 +54873,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-62",
       "Artículo 62."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones"
     ]
   ],
   "geoquimicos": [
@@ -55179,6 +55779,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-49-bis",
       "Artículo 49 bis. Historia Social Única."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title9",
+      "art-111",
+      "Artículo 111. De la conservación y mejora de los recurs"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title9",
+      "art-112",
+      "Artículo 112. Del material forestal de reproducción."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title11",
+      "art-119",
+      "Artículo 119. De las acciones de fomento forestal."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-54",
+      "Artículo 54. Protección de la pureza genética."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title11",
+      "art-84",
+      "Artículo 84. Infracciones graves."
     ]
   ],
   "geoespaciales": [
@@ -55829,6 +56459,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Sistema de Referencia Geodésico."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title3",
+      "art-40",
+      "Artículo 40. Elaboración, registro y difusión de la car"
     ]
   ],
   "georreferenciado": [
@@ -56977,6 +57613,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title11",
       "art-205",
       "Artículo 205. Modificación de la Ley 12/1985 (Espacios "
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho a participar en el control de los "
     ]
   ],
   "gelida": [
@@ -57545,6 +58187,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title10",
+      "art-248",
+      "Artículo 248. Facultades del edificador."
     ]
   ],
   "geomecanicas": [
@@ -58411,6 +59059,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-48",
       "Artículo 48. Catálogos de elementos y espacios protegid"
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title2",
+      "art-14",
+      "Artículo 14. Criterios generales para la ordenación pai"
     ]
   ],
   "geriatricas": [
@@ -59391,6 +60045,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-118",
       "Artículo 118. Reparación del daño causado."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title3",
+      "art-26",
+      "Artículo 26. Contenido y documentación."
     ]
   ],
   "georeferenciada": [
@@ -59407,6 +60067,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-257",
       "Artículo 257. Consideraciones generales."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-24",
+      "Artículo 24. Condiciones especiales de la solicitud de "
     ]
   ],
   "geoestacionarias": [
@@ -60461,6 +61133,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-233",
       "Artículo 233. Clasificación de los montes de la Comunid"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-13",
+      "Artículo 13. Clasificación de los montes por su titular"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-20",
+      "Artículo 20. Montes vecinales en mano común."
     ]
   ],
   "gentrificacion": [

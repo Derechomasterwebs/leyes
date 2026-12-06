@@ -6973,6 +6973,24 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-10",
       "Artículo 10. Prestación económica extraordinaria de com"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title4",
+      "art-48",
+      "Artículo 48. Transmisión de los derechos mineros."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title1",
+      "art-9",
+      "Artículo 9. Medidas de control administrativo previo."
+    ],
+    [
+      "BOE-A-2007-13828",
+      "title4",
+      "art-42",
+      "Artículo 42. Competencia para el ejercicio del control "
     ]
   ],
   "otorgue": [
@@ -11031,6 +11049,24 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-70",
       "Artículo 70. Títulos."
+    ],
+    [
+      "BOE-A-2007-13828",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto."
+    ],
+    [
+      "BOE-A-2007-13828",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2007-13828",
+      "title2",
+      "art-23",
+      "Artículo 23. Resolución."
     ]
   ],
   "otorgandole": [
@@ -12755,6 +12791,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title7",
       "art-69-bis",
       "Artículo 69 bis."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title9",
+      "art-179",
+      "Artículo 179. Sujeción a autorizaciones y licencias."
     ]
   ],
   "otorga": [
@@ -13731,6 +13773,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-27",
       "Artículo 27. Reformulación de solicitudes."
+    ],
+    [
+      "BOE-A-2007-13828",
+      "title2",
+      "art-25",
+      "Artículo 25. Reformulación de las solicitudes."
     ]
   ],
   "otan": [
@@ -14545,6 +14593,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title10",
       "art-365",
       "Artículo 365. En actuaciones en curso de ejecución sin "
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title6",
+      "art-70",
+      "Artículo 70. Tramitación de los instrumentos."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-160",
+      "Artículo 160. Tramitación del Plan General Municipal de"
     ]
   ],
   "otorgaren": [
@@ -14753,6 +14813,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title7",
       "art-119",
       "Artículo 119. Infracciones graves."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-138",
+      "Artículo 138. Suspensión condicional y remisión de la s"
+    ],
+    [
+      "BOE-A-2007-13828",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos para el otorgamiento de las subv"
     ]
   ],
   "otorgandose": [
@@ -14869,6 +14941,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title8",
       "art-51",
       "Artículo 51. Composición."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-163",
+      "Artículo 163. Tramitación de las modificaciones no estr"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-166",
+      "Artículo 166. Tramitación de Estudios de Detalle."
     ]
   ],
   "otc": [
@@ -15053,6 +15137,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-50",
       "Artículo 50. Actuaciones para la promoción del derecho "
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-30",
+      "Artículo 30. Autonomía del paciente menor de edad."
     ]
   ],
   "otorgarsele": [
@@ -15147,6 +15237,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-61",
       "Artículo 61. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title5",
+      "art-88",
+      "Artículo 88. Provisión de puestos de trabajo mediante c"
     ]
   ],
   "otorgare": [
@@ -15335,6 +15431,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-51",
       "Artículo 51. Prestación efectiva del servicio de auto-t"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-192",
+      "Artículo 192. Normalización de fincas."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-226",
+      "Artículo 226. Procedimiento de ocupación."
     ]
   ],
   "otorgaba": [

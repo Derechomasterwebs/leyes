@@ -695,6 +695,24 @@ window.BOE_SEARCH_SHARDS["ei"] = {
       "title2",
       "art-14",
       "Artículo 14. Requisitos de los proyectos residenciales "
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title2",
+      "art-14",
+      "Artículo 14. Establecimiento de líneas de interés estra"
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title2",
+      "art-16",
+      "Artículo 16. Obligaciones de servicio público."
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title4",
+      "art-27",
+      "Artículo 27. Obligaciones."
     ]
   ],
   "einecs": [

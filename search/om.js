@@ -2967,6 +2967,30 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title5",
       "art-26",
       "Artículo 26. Infracciones de los grupos de interés."
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title4",
+      "art-61",
+      "Artículo 61. Infracciones leves."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title7",
+      "articulos-55-infracciones-especificas-en-materia-de-activida",
+      "Artículos 55. Infracciones específicas en materia de ac"
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-125",
+      "Artículo 125. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title6",
+      "art-59",
+      "Artículo 59. Infracciones muy graves."
     ]
   ],
   "omitido": [
@@ -3533,6 +3557,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 1/2011, de 21 de ene"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-155-bis",
+      "Artículo 155 bis. Régimen de los informes sectoriales."
     ]
   ],
   "omitida": [
@@ -3791,6 +3821,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title3",
       "art-33",
       "Artículo 33. Informes de resultados."
+    ],
+    [
+      "BOE-A-2015-4747",
+      "title3",
+      "art-12",
+      "Artículo 12. La publicidad de la vivienda."
     ]
   ],
   "omita": [
@@ -4699,6 +4735,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title2",
       "art-13",
       "Artículo 13. Clasificación."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title7",
+      "art-100",
+      "Artículo 100. Devolución del expediente al instructor."
     ]
   ],
   "omnivoros": [
@@ -4945,6 +4987,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title6",
       "art-158",
       "Artículo 158. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title7",
+      "art-238",
+      "Artículo 238. Infracciones graves."
     ]
   ],
   "ombudsperson": [

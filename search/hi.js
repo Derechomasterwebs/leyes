@@ -7909,6 +7909,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-17",
       "Artículo 17. Tipos de gravamen reducidos en determinada"
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title2",
+      "art-9",
+      "Artículo 9. Derechos comunes de las madres y los padres"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title11",
+      "art-144",
+      "Artículo 144. Excedencia voluntaria por cuidado de fami"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title13",
+      "art-186",
+      "Artículo 186. Medidas provisionales."
     ]
   ],
   "historica": [
@@ -10261,6 +10279,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-55",
       "Artículo 55. Objetivos generales para la constitución d"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-60",
+      "Artículo 60. Otros servicios de difusión y exposición d"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-65",
+      "Artículo 65. Restauración hidrológico-forestal."
     ]
   ],
   "hidraulicos": [
@@ -12699,6 +12729,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title3",
+      "art-10",
+      "Artículo 10. Identificación."
     ]
   ],
   "historia": [
@@ -25121,6 +25157,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title7",
       "art-569-33",
       "Artículo 569-33. Hipoteca sobre los derechos resultante"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-187",
+      "Artículo 187. Modos de constitución de garantías."
     ]
   ],
   "hipotecables": [
@@ -26177,6 +26219,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-90",
       "Artículo 90. Trabajo por cuenta ajena y sucesión de emp"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title11",
+      "art-275",
+      "Artículo 275. Actuaciones sin título habilitante o incu"
     ]
   ],
   "hipotecarias": [
@@ -27177,6 +27225,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-38",
       "Artículo 38. Espai de la Memòria i Llibertat."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-81",
+      "Artículo 81. Categorías del suelo urbano."
     ]
   ],
   "hicieren": [
@@ -27961,6 +28015,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-26",
       "Artículo 26. Vigencia del contrato."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-208",
+      "Artículo 208. Adhesión a la Junta."
+    ],
+    [
+      "BOE-A-2007-13828",
+      "title3",
+      "art-36",
+      "Artículo 36. Obligados al reintegro."
     ]
   ],
   "hitos": [
@@ -28803,6 +28869,42 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-56",
       "Artículo 56. Parámetros urbanísticos."
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title2",
+      "art-13",
+      "Artículo 13. Criterios generales de ordenación e integr"
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title3",
+      "art-17",
+      "Artículo 17. Determinación de paisajes relevantes."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-35",
+      "Artículo 35. Proyectos de ordenación y planes de mejora"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-51",
+      "Artículo 51. Amojonamiento."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-55",
+      "Artículo 55. Del amojonamiento de montes vecinales en m"
     ]
   ],
   "hidroelectricos": [
@@ -29695,6 +29797,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-108",
       "Artículo 108. Sucesión de empresas, contratos y concesi"
+    ],
+    [
+      "BOE-A-2009-807",
+      "title12",
+      "art-102",
+      "Artículo 102. Subsanación de la solicitud."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-22",
+      "Artículo 22. Gestión de montes protectores."
+    ],
+    [
+      "BOE-A-2005-13022",
+      "title3",
+      "art-6",
+      "Artículo 6. Pérdida de las garantías."
     ]
   ],
   "hipocarbonicos": [
@@ -30579,6 +30699,54 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title9",
       "art-129",
       "Artículo 129. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title4",
+      "art-26",
+      "Artículo 26. Instrumentos de la política de ordenación "
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title4",
+      "art-27",
+      "Artículo 27. Objetivos."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title5",
+      "art-57",
+      "Artículo 57. Objetivos."
+    ],
+    [
+      "BOE-A-2026-992",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-992",
+      "title2",
+      "art-12",
+      "Artículo 12. Limitaciones del derecho de acceso al ento"
+    ],
+    [
+      "BOE-A-2026-992",
+      "title3",
+      "art-19",
+      "Artículo 19. Condiciones higiénico-sanitarias de los pe"
     ]
   ],
   "hidrologico": [
@@ -33175,6 +33343,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-64",
       "Artículo 64."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-15",
+      "Artículo 15. Solicitudes de derechos mineros."
     ]
   ],
   "hidrologicas": [
@@ -35851,6 +36025,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-9",
       "Artículo 9. Piezas de caza en cautividad."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title2",
+      "art-10",
+      "Artículo 10. Piezas de caza en cautividad."
     ]
   ],
   "hibridos": [
@@ -36375,6 +36555,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title7",
       "art-106",
       "Artículo 106. Base imponible."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title11",
+      "art-83",
+      "Artículo 83. Infracciones muy graves."
     ]
   ],
   "hibridaciones": [
@@ -38223,6 +38409,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-95",
       "Artículo 95. Objetivos."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-140",
+      "Artículo 140. Documentos del Plan General."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-142",
+      "Artículo 142. Documentos de los Planes Parciales."
     ]
   ],
   "hidromorfologicas": [
@@ -39267,6 +39465,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-86",
       "Artículo 86. Gastos de urbanización"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-142",
+      "Artículo 142. Documentos de los Planes Parciales."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-184",
+      "Artículo 184. Gastos de urbanización."
     ]
   ],
   "hilados": [
@@ -40209,6 +40419,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-38",
       "Artículo 38. Procedimiento autorizatorio."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-51",
+      "Artículo 51. Centros sanitarios de atención primaria y "
     ]
   ],
   "higienizarse": [
@@ -41967,6 +42183,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-13",
       "Artículo 13. Acceso a otros estudios."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-121",
+      "Artículo 121. Infracciones leves."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-122",
+      "Artículo 122. Infracciones graves."
     ]
   ],
   "hiperbarica": [
@@ -42029,6 +42257,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title29",
       "art-29-30",
       "Artículo 29.4-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title10",
+      "art-91",
+      "Artículo 91. Concepto."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-123",
+      "Artículo 123. Infracciones muy graves."
     ]
   ],
   "hihi305": [
@@ -42381,6 +42621,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-27",
       "Artículo 27. Contenido de la Infraestructura Nacional d"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title3",
+      "art-40",
+      "Artículo 40. Elaboración, registro y difusión de la car"
     ]
   ],
   "hinchables": [
@@ -42665,6 +42911,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title10",
+      "art-91",
+      "Artículo 91. Concepto."
     ]
   ],
   "hidroponia": [
@@ -42761,6 +43013,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title29",
       "art-29-23",
       "Artículo 29.3-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "histidina": [
@@ -43107,6 +43365,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-1",
       "Artículo 1. Hibernación de la instalación."
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "hielos": [
@@ -43211,6 +43475,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-84",
       "Artículo 84. Deberes."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title6",
+      "art-54",
+      "Artículo 54. Deberes."
     ]
   ],
   "historiae": [
@@ -43541,6 +43811,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-8",
       "Artículo 8. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title2",
+      "art-9",
+      "Artículo 9. Propiedad de las piezas de caza."
     ]
   ],
   "hiera": [
@@ -43555,6 +43831,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-8",
       "Artículo 8. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title2",
+      "art-9",
+      "Artículo 9. Propiedad de las piezas de caza."
     ]
   ],
   "hipersexualizadas": [
@@ -43863,6 +44145,14 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-102",
       "Artículo 102. Medidas ambientales y de eficiencia en el"
+    ]
+  ],
+  "hidrodeslizantes": [
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-119",
+      "Artículo 119. Infracciones graves."
     ]
   ]
 };

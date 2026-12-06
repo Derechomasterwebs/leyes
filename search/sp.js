@@ -181,6 +181,12 @@ window.BOE_SEARCH_SHARDS["sp"] = {
       "title29",
       "art-29-23",
       "Artículo 29.3-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title5",
+      "art-95",
+      "Artículo 95. De la biomasa forestal."
     ]
   ],
   "spas": [

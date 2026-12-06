@@ -7393,6 +7393,72 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title5",
       "art-33",
       "Artículo 33. Beneficios fiscales aplicables a tasas por"
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title6",
+      "art-72",
+      "Artículo 72. Prohibiciones."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title10",
+      "art-91",
+      "Artículo 91. Concepto."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title10",
+      "art-92",
+      "Artículo 92. Acreditación de la identidad profesional."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title10",
+      "art-94",
+      "Artículo 94. Registro general de la actividad subacuáti"
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-121",
+      "Artículo 121. Infracciones leves."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-122",
+      "Artículo 122. Infracciones graves."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-123",
+      "Artículo 123. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-129",
+      "Artículo 129. Clases de sanciones."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-144",
+      "Artículo 144. Medidas cautelares."
     ]
   ],
   "bursatil": [
@@ -7775,6 +7841,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-15",
       "Artículo 15. Criterios de zonificación del riesgo de de"
+    ],
+    [
+      "BOE-A-2015-4747",
+      "title6",
+      "art-59",
+      "Artículo 59. Obligaciones de la Administración regional"
     ]
   ],
   "buscador": [
@@ -9451,6 +9523,138 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title5",
       "art-36",
       "Artículo 36. Aplicación de los recursos disponibles del"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-32",
+      "Artículo 32. Notificación y publicidad."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-33",
+      "Artículo 33. Vinculación al planeamiento municipal."
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title2",
+      "art-24",
+      "Artículo 24. Resolución y vigencia de la declaración."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title7",
+      "art-80",
+      "Artículo 80. Publicidad de las sanciones."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title7",
+      "art-244",
+      "Artículo 244. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title7",
+      "art-265",
+      "Artículo 265. Publicidad de las sanciones."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title3",
+      "art-10",
+      "Artículo 10. Identificación."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title3",
+      "art-14",
+      "Artículo 14. Procedimiento."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title4",
+      "art-36",
+      "Artículo 36. Procedimiento para aprobar los estatutos."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title4",
+      "art-37",
+      "Artículo 37. Modificación de los estatutos."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title4",
+      "art-38",
+      "Artículo 38. Adhesión de otros municipios."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title4",
+      "art-39",
+      "Artículo 39. Separación de municipios."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title4",
+      "art-40",
+      "Artículo 40. Disolución de la mancomunidad."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title4",
+      "art-47",
+      "Artículo 47. Forma de constitución."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title4",
+      "art-52",
+      "Artículo 52. Procedimiento de creación, modificación y "
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title6",
+      "art-102",
+      "Artículo 102. Procedimiento de elaboración de reglament"
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title6",
+      "art-103",
+      "Artículo 103. Entrada en vigor."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title6",
+      "art-119",
+      "Artículo 119. Derecho de información en relación con la"
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title8",
+      "art-161",
+      "Artículo 161. Organismos autónomos locales."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title11",
+      "art-193",
+      "Artículo 193. Oferta de ocupación pública."
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title3",
+      "art-40",
+      "Artículo 40. Carácter vinculante del Plan."
+    ],
+    [
+      "BOE-A-2018-16678",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios de la acción concertada."
     ]
   ],
   "busquedas": [
@@ -9889,6 +10093,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title29",
       "art-29-30",
       "Artículo 29.4-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title10",
+      "art-92",
+      "Artículo 92. Acreditación de la identidad profesional."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title10",
+      "art-94",
+      "Artículo 94. Registro general de la actividad subacuáti"
     ]
   ],
   "buscada": [
@@ -10517,6 +10733,24 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-11",
       "Artículo 11. Objetivos."
+    ],
+    [
+      "BOE-A-2017-10495",
+      "title2",
+      "art-28",
+      "Artículo 28. Responsabilidad social empresarial."
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title2",
+      "art-10",
+      "Artículo 10. Fomento de la formación y sensibilización "
     ]
   ],
   "buscaran": [
@@ -10627,6 +10861,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-5",
       "Artículo 5. Derechos."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-33",
+      "Artículo 33. Concurrencia de declaraciones demaniales."
     ]
   ],
   "burunduky": [
@@ -10937,6 +11177,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-97",
+      "Artículo 97. Derechos específicos con una medida de pro"
     ]
   ],
   "burgos": [
@@ -11173,6 +11419,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-3",
       "Artículo 3. Modalidades."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title7",
+      "art-77",
+      "Artículo 77. Modalidades."
     ]
   ],
   "buceador": [
@@ -11531,6 +11783,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-19",
+      "Artículo 19. Acontecimientos accesibles."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-58",
+      "Artículo 58. Museos."
     ]
   ],
   "burocraticos": [
@@ -11927,6 +12191,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-10",
       "Artículo 10. Efectividad y garantía de los derechos."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-20",
+      "Artículo 20. Líneas de intervención de la Estrategia Va"
     ]
   ],
   "bugarra": [
@@ -13107,6 +13377,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-4",
       "Artículo 4. Medidas generales de protección."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-123",
+      "Artículo 123. Infracciones muy graves."
     ]
   ],
   "butadieno": [
@@ -13395,6 +13671,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title6",
       "art-51",
       "Artículo 51. Medidas de protección para determinadas es"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-51",
+      "Artículo 51. Medidas de protección para determinadas es"
     ]
   ],
   "butlletin": [
@@ -13489,6 +13771,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-41",
       "Artículo 41. Concepto."
+    ],
+    [
+      "BOE-A-2026-992",
+      "title2",
+      "art-8",
+      "Artículo 8. Lugares y espacios públicos o de uso públic"
     ]
   ],
   "bufes": [
@@ -13517,6 +13805,14 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title6",
       "art-71",
       "Artículo 71. Actividades no permanentes de recorrido."
+    ]
+  ],
+  "burlas": [
+    [
+      "BOE-A-1992-14038",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ]
 };

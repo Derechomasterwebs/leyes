@@ -19227,6 +19227,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title5",
       "art-58",
       "Artículo 58. Incumplimiento de las obligaciones de prot"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title10",
+      "art-251",
+      "Artículo 251. Pago en metálico de los costes de la actu"
     ]
   ],
   "efectuadas": [
@@ -23535,6 +23541,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title11",
       "art-189",
       "Artículo 189. Permutas."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title7",
+      "art-139",
+      "Artículo 139. Permuta."
+    ],
+    [
+      "BOE-A-2007-13828",
+      "title2",
+      "art-21",
+      "Artículo 21. Instrucción."
     ]
   ],
   "eficazmente": [
@@ -25635,6 +25653,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-77-ter",
       "Artículo 77 ter. Autorizaciones de actividades en cueva"
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title12",
+      "art-100",
+      "Artículo 100. Presentación de solicitudes."
     ]
   ],
   "efectuarlas": [
@@ -26427,6 +26457,30 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title13",
       "art-68",
       "Artículo 68. Régimen de objetos de arte, antigüedades y"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title9",
+      "art-95",
+      "Artículo 95. Pérdida de la adscripción definitiva a un "
+    ],
+    [
+      "BOE-A-2023-353",
+      "title9",
+      "art-105",
+      "Artículo 105. La adscripción provisional."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title13",
+      "art-183",
+      "Artículo 183. Sanciones que pueden imponerse según el t"
+    ],
+    [
+      "BOE-A-1983-23788",
+      "title3",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "efluente": [
@@ -27255,6 +27309,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-64",
       "Artículo 64. Funciones de la Comisión de Coordinación y"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title11",
+      "art-275",
+      "Artículo 275. Actuaciones sin título habilitante o incu"
     ]
   ],
   "efimero": [

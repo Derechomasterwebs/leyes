@@ -594,5 +594,25 @@ window.BOE_SEARCH_SHARDS["oe"] = {
       "art-21",
       "Artículo 21. Inclusión de Variedades de conservación y "
     ]
+  ],
+  "oes": [
+    [
+      "BOE-A-2016-8275",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2016-8275",
+      "title3",
+      "art-20",
+      "Artículo 20. Planificación."
+    ],
+    [
+      "BOE-A-2016-8275",
+      "title3",
+      "art-21",
+      "Artículo 21. Creación de registros y sistemas de inform"
+    ]
   ]
 };

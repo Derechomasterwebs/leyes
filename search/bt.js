@@ -50,5 +50,13 @@ window.BOE_SEARCH_SHARDS["bt"] = {
       "articulo-tercero-modificacion-del-real-decreto-860-2010-de-2",
       "Artículo tercero. Modificación del Real Decreto 860/201"
     ]
+  ],
+  "btt": [
+    [
+      "BOE-A-2021-12058",
+      "title4",
+      "art-30",
+      "Artículo 30. Zonas de seguridad."
+    ]
   ]
 };

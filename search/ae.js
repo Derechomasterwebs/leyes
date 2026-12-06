@@ -14295,6 +14295,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title6",
       "art-11",
       "Artículo 11. Etiquetado."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title4",
+      "art-24",
+      "Artículo 24. Armamento."
     ]
   ],
   "aesf": [
@@ -14519,6 +14525,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-26",
       "Artículo 26. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title2",
+      "art-13",
+      "Artículo 13. Criterios generales de ordenación e integr"
     ]
   ],
   "aeroespacial": [

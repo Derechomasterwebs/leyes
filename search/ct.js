@@ -121,6 +121,24 @@ window.BOE_SEARCH_SHARDS["ct"] = {
       "title1",
       "art-4",
       "Artículo 4. Deducciones autonómicas."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-58",
+      "Artículo 58. Museos."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-59",
+      "Artículo 59. Bibliotecas."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-63",
+      "Artículo 63. Establecimientos comerciales de venta o su"
     ]
   ],
   "cts": [

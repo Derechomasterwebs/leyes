@@ -1041,6 +1041,12 @@ window.BOE_SEARCH_SHARDS["lg"] = {
       "title2",
       "art-35",
       "Artículo 35. Deporte, actividad física, ocio y tiempo l"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-20",
+      "Artículo 20. Líneas de intervención de la Estrategia Va"
     ]
   ],
   "lgtbifobica": [

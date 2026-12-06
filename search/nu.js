@@ -7195,6 +7195,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title11",
       "art-186",
       "Artículo 186. Mesas de negociación."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-100",
+      "Artículo 100. Clasificación de los centros educativos."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title15",
+      "art-195",
+      "Artículo 195. Mesas de negociación."
     ]
   ],
   "nulo": [
@@ -9877,6 +9889,30 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-8",
       "Artículo 8. Naturaleza de las normas."
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title3",
+      "art-32",
+      "Artículo 32. Prohibición de la venta en pirámide."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title7",
+      "art-82",
+      "Artículo 82. Prueba."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title7",
+      "art-78",
+      "Artículo 78. Sistemas de selección de personal funciona"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-182",
+      "Artículo 182. Convenios urbanísticos."
     ]
   ],
   "nulos": [
@@ -17383,6 +17419,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-27",
       "Artículo 27. Entradas."
+    ],
+    [
+      "BOE-A-2000-21563",
+      "title3",
+      "art-30",
+      "Artículo 30. Entradas."
     ]
   ],
   "numericas": [
@@ -18397,6 +18439,30 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title6",
+      "art-36",
+      "Artículo 36. Líneas fundamentales de la acción instituc"
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title9",
+      "art-49",
+      "Artículo 49. Promoción exterior."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title2",
+      "art-7",
+      "Artículo 7. Corresponsabilidad de las administraciones "
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
     ]
   ],
   "nucleares": [
@@ -19541,6 +19607,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-46",
       "Artículo 46. Formas de provisión de los puestos singula"
+    ],
+    [
+      "BOE-A-2007-8712",
+      "title4",
+      "art-27",
+      "Artículo 27. Funciones del cuerpo administrativo."
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "num": [
@@ -19915,6 +19993,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-127",
       "Artículo 127. Vigencia y extinción."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "nutren": [
@@ -19935,6 +20019,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-23",
       "Artículo 23. Fondo Ambiental de Política de Residuos y "
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title4",
+      "art-46",
+      "Artículo 46. La formación juvenil en el tiempo libre."
     ]
   ],
   "nubes": [
@@ -20447,6 +20537,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-9",
       "Artículo 9. Modificación de la Ley 1/1991, de 28 de ene"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title8",
+      "art-149",
+      "Artículo 149. Inspección del sistema educativo."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-60",
+      "Artículo 60. Sistema de seguimiento de las poblaciones "
     ]
   ],
   "nuda": [
@@ -21819,6 +21921,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-29",
       "Artículo 29. Objetivos de la ordenación comercial."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title3",
+      "art-23",
+      "Artículo 23. Pesca de cerco."
     ]
   ],
   "numericamente": [
@@ -22207,6 +22315,60 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title4",
+      "art-25",
+      "Artículo 25. Principios inspiradores y alcance."
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title6",
+      "art-36",
+      "Artículo 36. Líneas fundamentales de la acción instituc"
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title9",
+      "art-44",
+      "Artículo 44. Aportaciones en especie."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title9",
+      "art-89",
+      "Artículo 89. Actuaciones."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title2",
+      "art-7",
+      "Artículo 7. Actuaciones en el desarrollo de las polític"
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title2",
+      "art-22",
+      "Artículo 22. Atracción, retorno y retención del talento"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title2",
+      "art-7",
+      "Artículo 7. Corresponsabilidad de las administraciones "
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-20",
+      "Artículo 20. Líneas de intervención de la Estrategia Va"
     ]
   ],
   "nube": [
@@ -22795,6 +22957,42 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title9",
       "art-128",
       "Artículo 128. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-50",
+      "Artículo 50. Publicidad audiovisual."
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos del menor como usuario de los serv"
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title2",
+      "art-9",
+      "Artículo 9. Medidas para la reducción de la contaminaci"
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title2",
+      "art-13",
+      "Artículo 13. Implementación obligatoria de un sistema d"
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title5",
+      "art-23",
+      "Artículo 23. Infracciones."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-50",
+      "Artículo 50. Otras medidas de protección generales."
     ]
   ],
   "numera": [
@@ -23317,6 +23515,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificaciones de la Ley 8/2012, de 19 de j"
+    ],
+    [
+      "BOE-A-2022-21019",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 2/2011, de 31 de ene"
+    ],
+    [
+      "BOE-A-2022-21019",
+      "title5",
+      "art-30",
+      "Artículo 30. Modificación de la Ley 12/2018, de 26 de d"
     ]
   ],
   "numerarios": [
@@ -23751,6 +23961,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-111",
       "Artículo 111. Publicación y entrada en vigor."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title7",
+      "art-46",
+      "Artículo 46. Actas de inspección."
     ]
   ],
   "numerado": [
@@ -23909,6 +24125,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-88",
       "Artículo 88. Obligaciones."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title7",
+      "art-97",
+      "Artículo 97. Elevación del expediente."
     ]
   ],
   "numeraran": [
@@ -24075,6 +24297,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title2",
+      "art-22",
+      "Artículo 22. Atracción, retorno y retención del talento"
     ]
   ],
   "numeraciones": [
@@ -25277,6 +25505,14 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-12",
       "Artículo 12. Colaboración por razones interés general e"
+    ]
+  ],
+  "nutridos": [
+    [
+      "BOE-A-1992-14038",
+      "title4",
+      "art-36",
+      "Artículo 36."
     ]
   ]
 };

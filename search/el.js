@@ -6959,6 +6959,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-13",
       "Artículo 13. Modificación de la Ley 14/2003, de 8 de ab"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-195",
+      "Artículo 195. Actuaciones integradas."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-21",
+      "Artículo 21. La planificación y evaluación de la políti"
     ]
   ],
   "elaboracion": [
@@ -10671,6 +10683,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-4",
       "Artículo 4. La Presidencia."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title7",
+      "art-50",
+      "Artículo 50."
     ]
   ],
   "elaboraran": [
@@ -17221,6 +17239,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-24",
       "Artículo 24. Publicidad de los servicios deportivos."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones"
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title12",
+      "art-202",
+      "Artículo 202. Suficiencia financiera y autonomía."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title12",
+      "art-203",
+      "Artículo 203. Tutela financiera."
     ]
   ],
   "eliminar": [
@@ -27769,6 +27805,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-30",
       "Artículo 30. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title10",
+      "art-82",
+      "Artículo 82. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-13828",
+      "title2",
+      "art-27",
+      "Artículo 27. Subcontratación de las actividades subvenc"
     ]
   ],
   "elegiran": [
@@ -29965,6 +30013,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-23",
       "Artículo 23. Declaración de los espacios naturales prot"
+    ],
+    [
+      "BOE-A-2017-10495",
+      "title2",
+      "art-17",
+      "Artículo 17. Elaboración y aprobación."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-113",
+      "Artículo 113. Tipos de Planes."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-133",
+      "Artículo 133. Planes Especiales de ordenación y protecc"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title4",
+      "art-76",
+      "Artículo 76. Contenido de los planes."
     ]
   ],
   "electoral": [
@@ -34337,6 +34409,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-66",
       "Artículo 66. Elección de los miembros de los órganos de"
+    ],
+    [
+      "BOE-A-1991-7743",
+      "title7",
+      "art-47",
+      "Artículo 47."
     ]
   ],
   "elige": [
@@ -36769,6 +36847,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-39",
       "Artículo 39. Reconocimiento extrajudicial de créditos."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title13",
+      "art-186",
+      "Artículo 186. Medidas provisionales."
     ]
   ],
   "eluda": [
@@ -36991,6 +37075,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title11",
       "art-50",
       "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2017-10495",
+      "title3",
+      "art-53",
+      "Artículo 53. Creación, naturaleza y finalidades."
     ]
   ],
   "elabora": [
@@ -37389,6 +37479,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-31",
       "Artículo 31. Procedimiento de elaboración de las relaci"
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title6",
+      "art-72",
+      "Artículo 72. Presupuestos."
     ]
   ],
   "elevada": [
@@ -39061,6 +39157,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-14",
       "Artículo 14. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title4",
+      "art-34",
+      "Artículo 34. Composición de la comisión gestora."
+    ],
+    [
+      "BOE-A-1991-7743",
+      "title6",
+      "art-32",
+      "Artículo 32."
     ]
   ],
   "els": [
@@ -39281,6 +39389,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-23",
       "Artículo 23. Medidas para garantizar el ejercicio de lo"
+    ],
+    [
+      "BOE-A-2012-5539",
+      "title3",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2012-5539",
+      "title3",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "eligen": [
@@ -41347,6 +41467,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-4",
       "Artículo 4. Promoción y comercialización de la caza."
+    ],
+    [
+      "BOE-A-1991-7743",
+      "title3",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "elegible": [
@@ -43779,6 +43905,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-50",
       "Artículo 50. Modificación de la adscripción orgánica de"
+    ],
+    [
+      "BOE-A-2015-9208",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificación del texto refundido de la Ley"
     ]
   ],
   "elija": [
@@ -44737,6 +44869,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title9",
       "art-141",
       "Artículo 141. Servicios especiales."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title11",
+      "art-138",
+      "Artículo 138. Servicios especiales."
     ]
   ],
   "elaborarlo": [
@@ -45103,6 +45241,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-15",
       "Artículo 15. Deberes de los usuarios del transporte púb"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-6",
+      "Artículo 6. Objetivos y principios de la educación infa"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-36",
+      "Artículo 36. Enseñanzas artísticas."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-107",
+      "Artículo 107. Tipología de centros públicos."
     ]
   ],
   "electrica": [
@@ -48151,6 +48307,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title5",
+      "art-84",
+      "Artículo 84. Composición y funcionamiento."
     ]
   ],
   "elevados": [
@@ -49199,6 +49361,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios y criterios de actuación adminis"
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title2",
+      "art-12",
+      "Artículo 12. Medioambiente."
+    ],
+    [
+      "BOE-A-2015-4747",
+      "title7",
+      "art-61",
+      "Artículo 61. Funciones."
     ]
   ],
   "electas": [
@@ -49695,6 +49869,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-66-bis",
       "Artículo 66 bis. Elección de la presidencia de la entid"
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title6",
+      "art-74",
+      "Artículo 74. Retribuciones e indemnizaciones."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title12",
+      "art-205",
+      "Artículo 205. Fondos de colaboración económica con las "
     ]
   ],
   "eliminatorias": [
@@ -50011,6 +50197,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-158",
       "Artículo 158. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-89",
+      "Artículo 89. Régimen general de edificación y usos en s"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-116",
+      "Artículo 116. Determinaciones generales."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-131",
+      "Artículo 131. Planes de infraestructuras y servicios."
     ]
   ],
   "electrico": [
@@ -52039,6 +52243,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-5",
       "Artículo 5. Deberes de los poderes públicos."
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title2",
+      "art-10",
+      "Artículo 10. Cultivos abandonados."
     ]
   ],
   "elevaciones": [
@@ -52077,6 +52287,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title2",
+      "art-13",
+      "Artículo 13. Criterios generales de ordenación e integr"
     ]
   ],
   "eliminen": [
@@ -53271,6 +53487,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-20",
       "Artículo 20. Pérdida de la condición de miembro del Ple"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title7",
+      "art-103",
+      "Artículo 103. Estadística forestal gallega."
     ]
   ],
   "elusion": [
@@ -53923,6 +54145,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines, finalidades y principios de la ley."
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title2",
+      "art-13",
+      "Artículo 13. Criterios generales de ordenación e integr"
     ]
   ],
   "eliminarse": [
@@ -55253,6 +55481,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-11",
       "Artículo 11. Consejo Asesor de Medio Ambiente de Andalu"
+    ],
+    [
+      "BOE-A-1991-7743",
+      "title3",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "electrificado": [
@@ -56139,6 +56373,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-7",
       "Artículo 7. Monitor deportivo o monitora deportiva."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-36",
+      "Artículo 36. Enseñanzas artísticas."
     ]
   ],
   "electromecanicos": [
@@ -59645,6 +59885,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title8",
       "art-134",
       "Artículo 134. Grupos municipales."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title6",
+      "art-76",
+      "Artículo 76. Creación y composición."
     ]
   ],
   "elimina": [
@@ -60297,6 +60543,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-12",
       "Artículo 12. Exigencias básicas de seguridad de utiliza"
+    ],
+    [
+      "BOE-A-2017-10495",
+      "title3",
+      "art-36",
+      "Artículo 36. Finalidad."
     ]
   ],
   "eleva": [
@@ -60491,6 +60743,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-47",
       "Artículo 47. Justificación de la aplicación de las subv"
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title7",
+      "art-139",
+      "Artículo 139. Permuta."
     ]
   ],
   "elevador": [
@@ -60805,6 +61063,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-6-2",
       "Artículo 6 sexties. Deducción por gastos derivados de l"
+    ],
+    [
+      "BOE-A-2009-807",
+      "title12",
+      "art-101",
+      "Artículo 101. Tramitación prioritaria."
     ]
   ],
   "elasticidad": [
@@ -61177,6 +61441,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-149",
       "Artículo 149. Constitución e inscripción."
+    ],
+    [
+      "BOE-A-2000-21563",
+      "title5",
+      "art-42",
+      "Artículo 42. Infracciones graves."
     ]
   ],
   "electrovalvulas": [
@@ -61239,6 +61509,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title4",
+      "art-44",
+      "Artículo 44. Obligaciones de los explotadores autorizad"
     ]
   ],
   "elimino": [
@@ -61983,6 +62259,14 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-123",
       "Artículo 123. Sanciones."
+    ]
+  ],
+  "electrobiogenesis": [
+    [
+      "BOE-A-2018-8156",
+      "title2",
+      "art-13",
+      "Artículo 13. Implementación obligatoria de un sistema d"
     ]
   ]
 };

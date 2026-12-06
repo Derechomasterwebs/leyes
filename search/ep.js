@@ -355,6 +355,30 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title4",
       "art-61",
       "Artículo 61. Salud y servicios sociales."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-104",
+      "Artículo 104. Concepto y situaciones de riesgo."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title7",
+      "art-69",
+      "Artículo 69. Faltas graves."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-128",
+      "Artículo 128. Contenidos generales."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-65",
+      "Artículo 65. Restauración hidrológico-forestal."
     ]
   ],
   "epoca": [
@@ -789,6 +813,42 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title4",
       "art-69",
       "Artículo 69. Turismo."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-113",
+      "Artículo 113. Infracciones graves."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-125",
+      "Artículo 125. Infracciones graves."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-28",
+      "Artículo 28. Condiciones para el acceso y la utilizació"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title5",
+      "art-94",
+      "Artículo 94. Disposiciones comunes al régimen administr"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-35",
+      "Artículo 35. Utilización de perros."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-36",
+      "Artículo 36. Utilización de aves de cetrería y hurones."
     ]
   ],
   "epidemiologica": [
@@ -1421,6 +1481,24 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-14",
       "Artículo 14. Registro Supramunicipal de Identificación "
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title3",
+      "art-26",
+      "Artículo 26. Finalidades del sistema sanitario público "
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title6",
+      "art-80",
+      "Artículo 80. Fines de los servicios públicos asistencia"
+    ],
+    [
+      "BOE-A-2026-992",
+      "title3",
+      "art-19",
+      "Artículo 19. Condiciones higiénico-sanitarias de los pe"
     ]
   ],
   "epigrafes": [
@@ -3695,6 +3773,42 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-33",
       "Artículo 33. Régimen extraordinario y temporal de aparc"
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title5",
+      "art-40",
+      "Artículo 40. Provisión de puestos por causas estacional"
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title4",
+      "art-55",
+      "Artículo 55. Medidas reglamentarias."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-119",
+      "Artículo 119. Infracciones graves."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title1",
+      "art-8",
+      "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-35",
+      "Artículo 35. Utilización de perros."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-50",
+      "Artículo 50. Otras medidas de protección generales."
     ]
   ],
   "epidemiologicas": [
@@ -4095,6 +4209,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title6",
       "art-121",
       "Artículo 121. Diagnóstico."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-196",
+      "Artículo 196. Registro Unificado de Maltrato Infantil."
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title7",
+      "art-90",
+      "Artículo 90. Zonas básicas de salud."
     ]
   ],
   "epizootias": [
@@ -4481,6 +4607,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title14",
       "art-149",
       "Artículo 149. Enfermedades y epizootias."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-58",
+      "Artículo 58. Enfermedades y epizootias."
     ]
   ],
   "episiotomia": [
@@ -4655,6 +4787,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-104",
+      "Artículo 104. Concepto y situaciones de riesgo."
     ]
   ],
   "epidemiologia": [
@@ -4881,6 +5019,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title6",
       "art-115",
       "Artículo 115. Campañas de control y erradicación."
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title3",
+      "art-30",
+      "Artículo 30. Actuaciones de protección de la salud públ"
     ]
   ],
   "epresa": [
@@ -5317,6 +5461,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title14",
       "art-149",
       "Artículo 149. Enfermedades y epizootias."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-58",
+      "Artículo 58. Enfermedades y epizootias."
     ]
   ],
   "epizootico": [
@@ -5499,6 +5649,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-12",
       "Artículo 12. Conselleria competente en materia de prote"
+    ],
+    [
+      "BOE-A-2005-13022",
+      "title3",
+      "art-8",
+      "Artículo 8. Suspensión de los plazos máximos de respues"
     ]
   ],
   "epitome": [
@@ -6179,6 +6335,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2026-992",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de los perros de asistencia."
     ]
   ],
   "epsar": [
@@ -6323,6 +6485,14 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-31",
       "Artículo 31."
+    ]
+  ],
+  "episodico": [
+    [
+      "BOE-A-1991-10363",
+      "title4",
+      "art-33",
+      "Artículo 33."
     ]
   ]
 };

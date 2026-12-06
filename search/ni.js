@@ -4709,6 +4709,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-621-74",
       "Artículo 621-75. Incompatibilidad con el entorno digita"
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title7",
+      "art-137",
+      "Artículo 137. Enajenación de parcelas sobrantes."
     ]
   ],
   "niegue": [
@@ -7087,6 +7093,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title3",
       "art-16",
       "Artículo 16. Recursos de la Comunidad Autónoma."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title3",
+      "art-40",
+      "Artículo 40. Elaboración, registro y difusión de la car"
     ]
   ],
   "niquel": [
@@ -8533,6 +8545,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-63",
       "Artículo 63. Contratación."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title3",
+      "art-17",
+      "Artículo 17. Expedición y registro de diplomas."
     ]
   ],
   "nietos": [
@@ -10165,6 +10183,402 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title8",
       "art-188",
       "Artículo 188. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title7",
+      "articulos-55-infracciones-especificas-en-materia-de-activida",
+      "Artículos 55. Infracciones específicas en materia de ac"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title1",
+      "art-3",
+      "Artículo 3. Interés superior de la persona menor de eda"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores de la actuación adminis"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-18",
+      "Artículo 18. Derecho a la identidad, al nombre, a la na"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-19",
+      "Artículo 19. Derecho al honor, a la dignidad, a la inti"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-21",
+      "Artículo 21. Derecho a la libertad de expresión."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-22",
+      "Artículo 22. Derecho de asociación y de participación."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-23",
+      "Artículo 23. Derecho a ser oído y escuchado."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-26",
+      "Artículo 26. Derechos de relación y convivencia."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-30",
+      "Artículo 30. Autonomía del paciente menor de edad."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-32",
+      "Artículo 32. Atención en situaciones de riesgo para la "
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-33",
+      "Artículo 33. Derecho a decidir sobre la maternidad."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-35",
+      "Artículo 35. Derecho a la prevención y la protección co"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-36",
+      "Artículo 36. Derecho a la atención temprana."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-37",
+      "Artículo 37. Derecho a la educación."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-63",
+      "Artículo 63. Tratamiento de datos."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title3",
+      "art-85",
+      "Artículo 85. Políticas de prevención."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-92",
+      "Artículo 92. Concepto."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-93",
+      "Artículo 93. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-95",
+      "Artículo 95. Deber de comunicación y denuncia."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-97",
+      "Artículo 97. Derechos específicos con una medida de pro"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-98",
+      "Artículo 98. De las personas interesadas en procedimien"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-103",
+      "Artículo 103. Traslado del niño, niña o adolescente a o"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-104",
+      "Artículo 104. Concepto y situaciones de riesgo."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-106",
+      "Artículo 106. Situación de riesgo prenatal."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-107",
+      "Artículo 107. Actuaciones en situación de riesgo."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-108",
+      "Artículo 108. Valoración de la situación de riesgo."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-109",
+      "Artículo 109. Colaboración de los padres y madres o las"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-110",
+      "Artículo 110. Iniciación del procedimiento para la decl"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-112",
+      "Artículo 112. Comisión de declaración de riesgo."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-114",
+      "Artículo 114. Resolución del procedimiento."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-116",
+      "Artículo 116. Medidas de atención social y educativa an"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-118",
+      "Artículo 118. Cese de la declaración de la situación de"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-119",
+      "Artículo 119. Actuaciones de urgencia en situación de r"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-121",
+      "Artículo 121. Concepto y situaciones de desamparo."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-124",
+      "Artículo 124. Comprobaciones iniciales e investigación "
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-125",
+      "Artículo 125. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-126",
+      "Artículo 126. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-130",
+      "Artículo 130. Comisión de desamparo y tutela."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-131",
+      "Artículo 131. Resolución del procedimiento."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-133",
+      "Artículo 133. Auxilio judicial y policial."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-134",
+      "Artículo 134. Tutela del niño, niña o adolescente."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-135",
+      "Artículo 135. Tramitación urgente del procedimiento."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-136",
+      "Artículo 136. Revocación, oposición y cese del desampar"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-137",
+      "Artículo 137. Cese de la tutela."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-139",
+      "Artículo 139. Guarda voluntaria."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-140",
+      "Artículo 140. De la guarda de hecho."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-141",
+      "Artículo 141. De la guarda judicial."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-142",
+      "Artículo 142. De la guarda provisional."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-144",
+      "Artículo 144. Formas de ejercicio de la guarda."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-145",
+      "Artículo 145. Profesional de referencia."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-146",
+      "Artículo 146. Duración de las medidas y plazos de revis"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-147",
+      "Artículo 147. Causas de extinción de las medidas."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-148",
+      "Artículo 148. Plan individualizado de protección."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-149",
+      "Artículo 149. Programa de reintegración familiar."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-150",
+      "Artículo 150. Tipo de acogimiento."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-152",
+      "Artículo 152. Régimen general."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-153",
+      "Artículo 153. Delegación de la guarda para estancias, s"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-154",
+      "Artículo 154. Derechos de los niños, niñas y adolescent"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-155",
+      "Artículo 155. Acogimiento familiar."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-157",
+      "Artículo 157. Formalización del acogimiento familiar."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-158",
+      "Artículo 158. Documento anexo a la resolución de formal"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-159",
+      "Artículo 159. Derechos y deberes de las personas acoged"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-160",
+      "Artículo 160. Dinámica del acogimiento familiar."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-161",
+      "Artículo 161. Extinción del acogimiento familiar."
     ]
   ],
   "niegan": [
@@ -10619,6 +11033,36 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title4",
       "art-39",
       "Artículo 39."
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligación de implantación de estructuras v"
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title2",
+      "art-11",
+      "Artículo 11. Aplicación obligatoria del programa de act"
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title2",
+      "art-13",
+      "Artículo 13. Implementación obligatoria de un sistema d"
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title5",
+      "art-23",
+      "Artículo 23. Infracciones."
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title5",
+      "art-25",
+      "Artículo 25. Sanciones."
     ]
   ],
   "nieve": [
@@ -10801,6 +11245,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title6",
       "art-50",
       "Artículo 50. Otras medidas de protección."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-40",
+      "Artículo 40. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-50",
+      "Artículo 50. Otras medidas de protección generales."
     ]
   ],
   "nicotina": [
@@ -11073,6 +11529,24 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 1/2011, de 21 de ene"
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title4",
+      "art-22",
+      "Artículo 22. Prohibición de sustancias y de comportamie"
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title5",
+      "art-29",
+      "Artículo 29. Sustancias y comportamientos adictivos."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title7",
+      "art-53",
+      "Artículo 53. Infracciones con carácter general en mater"
     ]
   ],
   "nieguen": [
@@ -11353,6 +11827,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title7",
       "art-190",
       "Artículo 190. Ley del presupuesto."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title1",
+      "art-5",
+      "Artículo 5. Extracción ocasional."
     ]
   ],
   "nitrogeno": [
@@ -12159,6 +12639,30 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title7",
       "art-115",
       "Artículo 115. Objeto, finalidad y definiciones."
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibición de apilamiento temporal de esti"
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title2",
+      "art-13",
+      "Artículo 13. Implementación obligatoria de un sistema d"
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title2",
+      "art-14",
+      "Artículo 14. Prohibición del uso de fertilizantes de so"
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title5",
+      "art-23",
+      "Artículo 23. Infracciones."
     ]
   ],
   "niif": [
@@ -12379,6 +12883,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-3-2",
       "Artículo 3. Proyecto de la instalación de almacenamient"
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title2",
+      "art-14",
+      "Artículo 14. Prohibición del uso de fertilizantes de so"
     ]
   ],
   "nivel3": [
@@ -12477,6 +12987,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title6",
       "art-50",
       "Artículo 50. Otras medidas de protección."
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title2",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-50",
+      "Artículo 50. Otras medidas de protección generales."
     ]
   ],
   "nitrico": [
@@ -12777,6 +13299,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-10",
       "Artículo 10. Inversiones elegibles."
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title2",
+      "art-14",
+      "Artículo 14. Prohibición del uso de fertilizantes de so"
     ]
   ],
   "nitrogenado": [
@@ -13197,6 +13725,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-10-bis",
       "Artículo 10 bis. Reducciones en transmisiones inter viv"
+    ],
+    [
+      "BOE-A-2005-13022",
+      "title3",
+      "art-7",
+      "Artículo 7. Circunstancias justificativas de la incompa"
     ]
   ],
   "nitrogenada": [
@@ -13659,6 +14193,14 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title4",
       "art-97",
       "Artículo 97. Definición."
+    ]
+  ],
+  "niguna": [
+    [
+      "BOE-A-1992-14038",
+      "title7",
+      "art-54",
+      "Artículo 54."
     ]
   ]
 };

@@ -12519,6 +12519,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-37",
       "Artículo 37."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-102",
+      "Artículo 102. Condiciones particulares de los usos perm"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-13",
+      "Artículo 13. Estructura del Sistema Vasco de Juventud."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title4",
+      "art-40",
+      "Artículo 40. Consejo Gallego de Bienestar Social."
     ]
   ],
   "afinidad": [
@@ -15743,6 +15761,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-32",
       "Artículo 32. Expulsión."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title2",
+      "art-17",
+      "Artículo 17. Órganos urbanísticos municipales."
     ]
   ],
   "afiliado": [
@@ -16843,6 +16867,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-14",
       "Artículo 14. Supuestos excluidos de la evaluación ambie"
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title6",
+      "art-92",
+      "Artículo 92. Forma de expresión del voto."
     ]
   ],
   "afectarse": [
@@ -16995,6 +17025,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-18",
       "Artículo 18. Creación y ampliación de vías pecuarias."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title7",
+      "art-130",
+      "Artículo 130. Mutación demanial."
+    ],
+    [
+      "BOE-A-2015-9208",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificación del texto refundido de la Ley"
     ]
   ],
   "afiliados": [
@@ -17705,6 +17747,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-33",
       "Artículo 33. Del uso y aprovechamiento especial recreat"
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title3",
+      "art-25",
+      "Artículo 25. Pesca de coral."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-62",
+      "Artículo 62. Entidades colaboradoras."
     ]
   ],
   "afectarles": [
@@ -18739,6 +18793,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-11",
       "Artículo 11. Modificaciones de las actividades."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-220",
+      "Artículo 220. Retribución y otros derechos del urbaniza"
     ]
   ],
   "afectaran": [
@@ -19503,6 +19563,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-106",
       "Artículo 106."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-181",
+      "Artículo 181. Órganos de gestión urbanística."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title6",
+      "art-49",
+      "Artículo 49. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title4",
+      "art-74",
+      "Artículo 74. Planes de ordenación de los recursos fores"
     ]
   ],
   "afectiva": [
@@ -19727,6 +19805,30 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-31",
+      "Artículo 31. Obligaciones de las administraciones públi"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-40",
+      "Artículo 40. Obligaciones de las administraciones públi"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title3",
+      "art-88",
+      "Artículo 88. Políticas de prevención en materia de salu"
+    ],
+    [
+      "BOE-A-2005-13022",
+      "title3",
+      "art-7",
+      "Artículo 7. Circunstancias justificativas de la incompa"
     ]
   ],
   "afloren": [
@@ -19977,6 +20079,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-20",
       "Artículo 20. Las vías pecuarias y su integración en el "
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-106",
+      "Artículo 106. Conservación, mantenimiento y vigilancia "
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title7",
+      "art-130",
+      "Artículo 130. Mutación demanial."
+    ],
+    [
+      "BOE-A-2015-9208",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificación del texto refundido de la Ley"
     ]
   ],
   "afectarlo": [
@@ -21715,6 +21835,66 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-33",
       "Artículo 33. Régimen extraordinario y temporal de aparc"
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title1",
+      "art-9",
+      "Artículo 9. Funciones."
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title2",
+      "art-18",
+      "Artículo 18. Domingos y otros festivos de apertura come"
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title2",
+      "art-19",
+      "Artículo 19. Establecimientos con régimen especial de h"
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title2",
+      "art-21",
+      "Artículo 21. Zonas de gran afluencia turística."
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title2",
+      "art-22",
+      "Artículo 22. Circunstancias para la declaración de zona"
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title2",
+      "art-23",
+      "Artículo 23. Procedimiento de declaración de zona de gr"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-29",
+      "Artículo 29. Cabinas de higiene en espacios públicos."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-62",
+      "Artículo 62. Condiciones básicas de accesibilidad y no "
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title5",
+      "art-88",
+      "Artículo 88. Servicios del monte."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title13",
+      "art-128",
+      "Artículo 128. Infracciones en materia de montes."
     ]
   ],
   "afirmada": [
@@ -22699,6 +22879,30 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-25",
       "Artículo 25. Aprobación y contenido de las bases regula"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-15",
+      "Artículo 15. Evaluación y promoción en la educación sec"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title1",
+      "art-4",
+      "Artículo 4. Modalidades de atención a la infancia y la "
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-33",
+      "Artículo 33. Derecho a decidir sobre la maternidad."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-159",
+      "Artículo 159. Derechos y deberes de las personas acoged"
     ]
   ],
   "afirmativos": [
@@ -22785,6 +22989,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-12",
       "Artículo 12. Régimen interno."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title6",
+      "art-94",
+      "Artículo 94. Quórum de adopción de acuerdos."
     ]
   ],
   "aforo": [
@@ -23669,6 +23879,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title9",
       "art-107",
       "Artículo 107. Gradación de las sanciones."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-62",
+      "Artículo 62. Condiciones básicas de accesibilidad y no "
+    ],
+    [
+      "BOE-A-2000-21563",
+      "title1",
+      "art-5",
+      "Artículo 5. Condiciones técnicas de los establecimiento"
+    ],
+    [
+      "BOE-A-2000-21563",
+      "title2",
+      "art-10",
+      "Artículo 10. Contenido de la licencia de funcionamiento"
     ]
   ],
   "aficiones": [
@@ -24037,6 +24265,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-7",
       "Artículo 7. Clases."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title7",
+      "art-73",
+      "Artículo 73. Clases."
     ]
   ],
   "afiliarse": [
@@ -24159,6 +24393,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-148",
       "Artículo 148. Uniones, federaciones y confederaciones."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title6",
+      "art-47",
+      "Artículo 47. Derechos colectivos."
     ]
   ],
   "afrontarse": [
@@ -24203,6 +24443,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-38",
       "Artículo 38. Decretos ley."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title10",
+      "art-244",
+      "Artículo 244. Definición, objeto y función de los Progr"
     ]
   ],
   "aforos": [
@@ -25403,6 +25649,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-39",
       "Artículo 39. Documentación complementaria."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title3",
+      "art-19",
+      "Artículo 19. Registro de la población estacional."
     ]
   ],
   "afectaren": [
@@ -25701,6 +25953,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-90",
       "Artículo 90. De los Decretos del Presidente, Decretos y"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-62",
+      "Artículo 62. Supuestos especiales de cambio de activida"
     ]
   ],
   "afirmativas": [
@@ -25953,6 +26211,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-45",
       "Artículo 45. Infraestructuras comunes y redes de comuni"
+    ],
+    [
+      "BOE-A-2016-4956",
+      "title3",
+      "art-12",
+      "Artículo 12. Ingreso directo de la persona consumidora."
     ]
   ],
   "afiance": [
@@ -26573,6 +26837,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title9",
       "art-186",
       "Artículo 186. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title10",
+      "art-132",
+      "Artículo 132. Complementos personales transitorios."
     ]
   ],
   "afianzar": [
@@ -26841,6 +27111,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-27",
       "Artículo 27. Secciones: composición y funciones."
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title4",
+      "art-24",
+      "Artículo 24. Definición y alcance del servicio público "
     ]
   ],
   "afectivo": [
@@ -27341,6 +27617,54 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-21",
       "Artículo 21. Prestaciones económicas del sistema públic"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-14",
+      "Artículo 14. Objetivos y características de la educació"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title4",
+      "art-60",
+      "Artículo 60. Funciones del personal docente."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title3",
+      "art-12",
+      "Artículo 12. Definición."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-159",
+      "Artículo 159. Derechos y deberes de las personas acoged"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-160",
+      "Artículo 160. Dinámica del acogimiento familiar."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-168",
+      "Artículo 168. Los centros de acogida residencial."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title2",
+      "art-13",
+      "Artículo 13. Salud, prevención de drogodependencias, ju"
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title2",
+      "art-19",
+      "Artículo 19. Diversidad sexual y de género."
     ]
   ],
   "afectivas": [
@@ -27523,6 +27847,36 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-8",
       "Artículo 8. Deberes del personal de inspección de servi"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-6",
+      "Artículo 6. Objetivos y principios de la educación infa"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-12",
+      "Artículo 12. Objetivos y características de la educació"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title1",
+      "art-3",
+      "Artículo 3. Interés superior de la persona menor de eda"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-121",
+      "Artículo 121. Concepto y situaciones de desamparo."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-164",
+      "Artículo 164. Supuestos en que es procedente el acogimi"
     ]
   ],
   "afianzando": [
@@ -28899,6 +29253,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-51",
       "Artículo 51. Foros de participación."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-12",
+      "Artículo 12. Objetivos y características de la educació"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-149",
+      "Artículo 149. Programa de reintegración familiar."
     ]
   ],
   "afrontando": [
@@ -29867,6 +30233,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-14",
       "Artículo 14. Reserva de viviendas para personas con dis"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-37",
+      "Artículo 37. Derecho a la educación."
     ]
   ],
   "afeitado": [
@@ -30113,6 +30485,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios de actuación de los poderes públ"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-82",
+      "Artículo 82. Solar."
     ]
   ],
   "afec": [
@@ -30175,6 +30553,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones"
     ]
   ],
   "aflatoxinas": [

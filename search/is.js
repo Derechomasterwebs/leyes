@@ -4019,6 +4019,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title2",
+      "art-14",
+      "Artículo 14. Establecimiento de líneas de interés estra"
     ]
   ],
   "isletas": [
@@ -5281,6 +5287,14 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ]
+  ],
+  "isles": [
+    [
+      "BOE-A-2003-9336",
+      "title6",
+      "art-82",
+      "Artículo 82. Marco de relaciones."
     ]
   ]
 };

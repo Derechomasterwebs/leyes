@@ -795,6 +795,12 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title3",
       "art-3-30",
       "Artículo 3.7-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2022-21019",
+      "title3",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 16/2015, de 23 de a"
     ]
   ],
   "ovalos": [
@@ -1945,6 +1951,22 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title3",
       "art-20",
       "Artículo 20. Overbooking o sobreventa."
+    ]
+  ],
+  "ovadas": [
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-113",
+      "Artículo 113. Infracciones graves."
+    ]
+  ],
+  "ovmediorural": [
+    [
+      "BOE-A-2012-11414",
+      "title4",
+      "art-81",
+      "Artículo 81. Aprobación y efectos de los instrumentos d"
     ]
   ]
 };

@@ -523,6 +523,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title14",
       "art-142",
       "Artículo 142. Conservación y mejora del hábitat."
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title2",
+      "art-6",
+      "Artículo 6. Limitación de la actividad agrícola en terr"
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title3",
+      "art-16",
+      "Artículo 16. Prohibición de vertidos al Mar Menor proce"
     ]
   ],
   "rias": [
@@ -3529,6 +3541,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title9",
       "art-78",
       "Artículo 78. Naturaleza jurídica y finalidad del Fondo "
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title5",
+      "art-90",
+      "Artículo 90. Enajenaciones en los montes de gestión púb"
     ]
   ],
   "rinones": [
@@ -4873,6 +4891,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-15",
       "Artículo 15. Sistema de autoevaluación."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-29",
+      "Artículo 29. Reconocimiento de las competencias profesi"
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos básicos de los criterios de coord"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title14",
+      "art-187",
+      "Artículo 187. Perfiles lingüísticos y planes de normali"
     ]
   ],
   "ritmo": [
@@ -5271,6 +5307,30 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de la Ley 11/2006, de 11 de di"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-6",
+      "Artículo 6. Objetivos y principios de la educación infa"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title3",
+      "art-47",
+      "Artículo 47. Régimen económico de la delegación."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title4",
+      "art-51",
+      "Artículo 51. Derechos del alumnado."
+    ],
+    [
+      "BOE-A-2007-13828",
+      "title2",
+      "art-31",
+      "Artículo 31. Procedimiento de aprobación del gasto y pa"
     ]
   ],
   "rigen": [
@@ -7917,6 +7977,30 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-87",
       "Artículo 87. Ámbito de aplicación del régimen de habili"
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title6",
+      "art-96",
+      "Artículo 96. Régimen de funcionamiento de los demás órg"
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title6",
+      "art-120",
+      "Artículo 120. Asistencia a las sesiones."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title4",
+      "art-47",
+      "Artículo 47. Procesos de participación y consulta."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title3",
+      "art-33",
+      "Artículo 33. Fomento de previsiones de índole social en"
     ]
   ],
   "riego": [
@@ -11173,6 +11257,54 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-30",
       "Artículo 30. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title7",
+      "art-140",
+      "Artículo 140. Características de la educación inclusiva"
+    ],
+    [
+      "BOE-A-2017-10495",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title2",
+      "art-21",
+      "Artículo 21. Movilidad y turismo."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title2",
+      "art-27",
+      "Artículo 27. Movilidad juvenil."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-31",
+      "Artículo 31. Medidas para garantizar la difusión, el de"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-32",
+      "Artículo 32. Planes de accesibilidad de espacios natura"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-20",
+      "Artículo 20. Líneas de intervención de la Estrategia Va"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos."
     ]
   ],
   "riadas": [
@@ -11211,6 +11343,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-27",
+      "Artículo 27. Declaración de montes de utilidad pública."
     ]
   ],
   "rivales": [
@@ -11655,6 +11793,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title2",
+      "art-14",
+      "Artículo 14. Criterios generales para la ordenación pai"
     ]
   ],
   "rio": [
@@ -13543,6 +13687,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-142",
       "Artículo 142. Sistema comunitario de gestión y auditorí"
+    ],
+    [
+      "BOE-A-2016-8275",
+      "title2",
+      "art-5",
+      "Artículo 5. Objetivo central."
     ]
   ],
   "ritmos": [
@@ -13671,6 +13821,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-10",
       "Artículo 10. Planes municipales de movilidad."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-12",
+      "Artículo 12. Objetivos y características de la educació"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-25",
+      "Artículo 25. Flexibilización de la formación profesiona"
+    ],
+    [
+      "BOE-A-2017-10495",
+      "title4",
+      "art-57",
+      "Artículo 57. Personal inspector de la administración."
     ]
   ],
   "rindan": [
@@ -15667,6 +15835,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-33",
       "Artículo 33. Suelo rústico: definición."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-83",
+      "Artículo 83. Suelo no urbanizable."
     ]
   ],
   "rioseco": [
@@ -16795,6 +16969,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-9",
       "Artículo 9. Instituciones consultivas."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores generales de las políti"
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title2",
+      "art-9",
+      "Artículo 9. Economía."
+    ],
+    [
+      "BOE-A-1991-7743",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "riojanas": [
@@ -16833,6 +17025,120 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title7",
       "art-82",
       "Artículo 82. Cesión de bienes culturales de titularidad"
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores generales de las políti"
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos de todas las personas jóvenes."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title2",
+      "art-8",
+      "Artículo 8. Vivienda."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title2",
+      "art-9",
+      "Artículo 9. Economía."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title2",
+      "art-16",
+      "Artículo 16. Cooperación internacional."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title2",
+      "art-21",
+      "Artículo 21. Movilidad y turismo."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title2",
+      "art-22",
+      "Artículo 22. Atracción, retorno y retención del talento"
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title3",
+      "art-35",
+      "Artículo 35. Albergues juveniles."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title3",
+      "art-38",
+      "Artículo 38. La Red de Información Juvenil."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title3",
+      "art-40",
+      "Artículo 40. Carné Joven Europeo."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title3",
+      "art-43",
+      "Artículo 43. Incorporación."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title4",
+      "art-44",
+      "Artículo 44. Definición."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title5",
+      "art-50",
+      "Artículo 50. Promoción y medios de participación juveni"
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title5",
+      "art-58",
+      "Artículo 58. Fomento del voluntariado juvenil."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title6",
+      "art-60",
+      "Artículo 60. Entidades locales riojanas."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title6",
+      "art-61",
+      "Artículo 61. Dotación presupuestaria."
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title2",
+      "art-10",
+      "Artículo 10. Fomento de la formación y sensibilización "
+    ],
+    [
+      "BOE-A-2000-21563",
+      "title5",
+      "art-50",
+      "Artículo 50. Doble imposición de sanciones."
     ]
   ],
   "riojana": [
@@ -16871,6 +17177,72 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-64",
       "Artículo 64. Medidas de protección."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title2",
+      "art-5",
+      "Artículo 5. Fines de las políticas transversales."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title2",
+      "art-12",
+      "Artículo 12. Medioambiente."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title2",
+      "art-13",
+      "Artículo 13. Salud, prevención de drogodependencias, ju"
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title2",
+      "art-17",
+      "Artículo 17. Voluntariado."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title2",
+      "art-22",
+      "Artículo 22. Atracción, retorno y retención del talento"
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title3",
+      "art-42",
+      "Artículo 42. Tipos de actividades."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title4",
+      "art-46",
+      "Artículo 46. La formación juvenil en el tiempo libre."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title5",
+      "art-55",
+      "Artículo 55. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title5",
+      "art-56",
+      "Artículo 56. Naturaleza y finalidad."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title6",
+      "art-60",
+      "Artículo 60. Entidades locales riojanas."
+    ],
+    [
+      "BOE-A-2000-21563",
+      "title2",
+      "art-9",
+      "Artículo 9. Condicionamientos técnicos de la licencia."
     ]
   ],
   "riojano": [
@@ -16939,6 +17311,30 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title7",
       "art-82",
       "Artículo 82. Cesión de bienes culturales de titularidad"
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos de todas las personas jóvenes."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title2",
+      "art-8",
+      "Artículo 8. Vivienda."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title2",
+      "art-22",
+      "Artículo 22. Atracción, retorno y retención del talento"
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title5",
+      "art-54",
+      "Artículo 54. Fines y funciones."
     ]
   ],
   "rivadedeva": [
@@ -17677,6 +18073,14 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-31",
       "Artículo 31. El Arxiu Històric de la Comunitat Valencia"
+    ]
+  ],
+  "rivia": [
+    [
+      "BOE-A-2026-992",
+      "title3",
+      "art-17",
+      "Artículo 17. Reconocimiento de la condición de perro de"
     ]
   ]
 };

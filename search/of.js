@@ -4095,6 +4095,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title7",
       "art-73",
       "Artículo 73. Empresas turísticas de servicios complemen"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title9",
+      "art-118",
+      "Artículo 118. Movilidad entre administraciones públicas"
     ]
   ],
   "ofrecer": [
@@ -6827,6 +6833,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-94",
       "Artículo 94. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "oficiales": [
@@ -11259,6 +11271,54 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-59",
       "Artículo 59. Mediadores turísticos y centrales de reser"
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title4",
+      "art-62",
+      "Artículo 62. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title4",
+      "art-69",
+      "Artículo 69. Medidas cautelares"
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title8",
+      "art-174",
+      "Artículo 174. Requisitos para el ejercicio de actividad"
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title4",
+      "art-25",
+      "Artículo 25. Derechos."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title6",
+      "art-75",
+      "Artículo 75. Sistemas de acceso al empleo público de pe"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title9",
+      "art-105",
+      "Artículo 105. La adscripción provisional."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title3",
+      "art-31",
+      "Artículo 31. Fomento de la iniciativa social."
+    ],
+    [
+      "BOE-A-2005-13022",
+      "title3",
+      "art-5",
+      "Artículo 5. Sistema de garantías."
     ]
   ],
   "oficina": [
@@ -13137,6 +13197,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de consumidor y usuario."
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ofrecerse": [
@@ -14281,6 +14347,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-20",
       "Artículo 20. Obligaciones de los titulares de las activ"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title5",
+      "art-52",
+      "Artículo 52. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title6",
+      "art-74",
+      "Artículo 74. Acceso al empleo público en el sector públ"
+    ],
+    [
+      "BOE-A-2000-21563",
+      "title3",
+      "art-22",
+      "Artículo 22. Obligaciones de las empresas."
+    ],
+    [
+      "BOE-A-2000-21563",
+      "title3",
+      "art-24",
+      "Artículo 24. Derechos del público."
     ]
   ],
   "ofertada": [
@@ -14541,6 +14631,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-19",
       "Artículo 19. Actividad de las empresas exhibidoras."
+    ],
+    [
+      "BOE-A-2018-16678",
+      "title3",
+      "art-15",
+      "Artículo 15. Utilización de modelo de concesión de serv"
     ]
   ],
   "ofertar": [
@@ -15005,6 +15101,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title7",
       "art-114",
       "Artículo 114. Convocatorias de concurso."
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title4",
+      "art-62",
+      "Artículo 62. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-32",
+      "Artículo 32. Sistemas de identificación."
     ]
   ],
   "ofrecido": [
@@ -16077,6 +16185,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title8",
       "art-125",
       "Artículo 125. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-175",
+      "Artículo 175. Incumplimientos de deberes gravemente per"
     ]
   ],
   "ofrezca": [
@@ -20669,6 +20783,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title7",
       "art-85",
       "Artículo 85. Traslado por causa de violencia."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-23",
+      "Artículo 23. Red Vasca para la Emancipación Juvenil."
+    ],
+    [
+      "BOE-A-2001-7428",
+      "title8",
+      "art-23",
+      "Artículo 23. Ventanilla única."
     ]
   ],
   "ofreciera": [
@@ -20787,6 +20913,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title8",
       "art-94",
       "Artículo 94. Propuesta de resolución."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title3",
+      "art-19",
+      "Artículo 19. Registro de la población estacional."
     ]
   ],
   "ofrecidas": [
@@ -21599,6 +21731,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-48",
       "Artículo 48. Acceso al empleo público de las personas c"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-108",
+      "Artículo 108. Igualdad de oportunidades y equidad en la"
     ]
   ],
   "oficinales": [
@@ -22125,6 +22263,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-65",
       "Artículo 65. Definiciones."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title11",
+      "art-152",
+      "Artículo 152. Régimen jurídico de la excedencia forzosa"
+    ],
+    [
+      "BOE-A-2009-807",
+      "title1",
+      "art-6",
+      "Artículo 6. Derechos de las personas en relación con lo"
+    ],
+    [
+      "BOE-A-2005-13022",
+      "title3",
+      "art-6",
+      "Artículo 6. Pérdida de las garantías."
     ]
   ],
   "ofendida": [
@@ -22253,6 +22409,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title8",
       "art-298",
       "Artículo 298. Sanción de las infracciones disciplinaria"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-180",
+      "Artículo 180. Petición de excusas y reparación de los d"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title5",
+      "art-221",
+      "Artículo 221. Régimen disciplinario."
     ]
   ],
   "ofertaran": [
@@ -23553,6 +23721,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-46",
       "Artículo 46. Formas de provisión de los puestos singula"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title1",
+      "art-9",
+      "Artículo 9. Acceso y ejercicio de una profesión, oficio"
+    ],
+    [
+      "BOE-A-2017-10495",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones en materia de política industri"
+    ],
+    [
+      "BOE-A-2017-10495",
+      "title2",
+      "art-15",
+      "Artículo 15. Finalidades y objetivos."
     ]
   ],
   "ofimaticos": [
@@ -24337,6 +24523,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title30",
       "art-1539",
       "Artículo 1539."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-217",
+      "Artículo 217. Aprobación del Programa de Actuación y co"
     ]
   ],
   "ofreciendo": [
@@ -24705,6 +24897,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-15",
       "Artículo 15. Derechos de los usuarios de los servicios "
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title7",
+      "art-140",
+      "Artículo 140. Características de la educación inclusiva"
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title3",
+      "art-12",
+      "Artículo 12. Funciones de la consejería competente en m"
     ]
   ],
   "ofrecerla": [
@@ -24783,6 +24987,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-160",
       "Artículo 160. Principios de actuación."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title3",
+      "art-75",
+      "Artículo 75. Competencias de los ayuntamientos."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title3",
+      "art-40",
+      "Artículo 40. Carné Joven Europeo."
     ]
   ],
   "ofrecerseles": [
@@ -25077,6 +25293,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-26",
       "Artículo 26. Medidas de apoyo y fomento del asociacioni"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-27",
+      "Artículo 27. Derecho a un nivel básico de bienestar."
     ]
   ],
   "ofenda": [
@@ -25947,6 +26169,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-153",
       "Artículo 153. Tramitación de ofrecimientos de adopción "
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-189",
+      "Artículo 189. Adopción internacional."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-193",
+      "Artículo 193. El registro autonómico de adopciones."
     ]
   ],
   "ofrecerlos": [
@@ -26005,6 +26239,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-32",
       "Artículo 32. Funciones del Cuerpo Auxiliar."
+    ],
+    [
+      "BOE-A-2007-8712",
+      "title4",
+      "art-28",
+      "Artículo 28. Funciones del cuerpo auxiliar."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title4",
+      "art-45",
+      "Artículo 45. Objetivos y áreas de conocimiento."
     ]
   ],
   "ofico": [
@@ -26283,6 +26529,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-16",
       "Artículo 16. Cooperación con los medios de comunicación"
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title6",
+      "art-48",
+      "Artículo 48. Derechos individuales."
     ]
   ],
   "ofreciesen": [
@@ -26547,6 +26799,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-31",
       "Artículo 31. Grupos de clasificación profesional."
+    ],
+    [
+      "BOE-A-2007-8712",
+      "title4",
+      "art-27",
+      "Artículo 27. Funciones del cuerpo administrativo."
     ]
   ],
   "ofendan": [
@@ -26725,6 +26983,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-224",
       "Artículo 224. Sustitución Forzosa."
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title3",
+      "art-39",
+      "Artículo 39. Venta automática."
     ]
   ],
   "ofimatico": [
@@ -26999,6 +27263,14 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-167",
       "Artículo 167. Actuaciones posteriores a la ejecución de"
+    ]
+  ],
+  "ofertarle": [
+    [
+      "BOE-A-2005-13022",
+      "title3",
+      "art-5",
+      "Artículo 5. Sistema de garantías."
     ]
   ]
 };

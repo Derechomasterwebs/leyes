@@ -637,6 +637,12 @@ window.BOE_SEARCH_SHARDS["dn"] = {
       "title4",
       "art-28",
       "Artículo 28. Personal de la Generalitat."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title3",
+      "art-17",
+      "Artículo 17. Expedición y registro de diplomas."
     ]
   ],
   "dnsh": [

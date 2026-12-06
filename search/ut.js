@@ -5647,6 +5647,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-132",
       "Artículo 132. Normas especiales."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-186",
+      "Artículo 186. Cuantía y plazo de constitución."
     ]
   ],
   "utiles": [
@@ -8589,6 +8595,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title7",
       "art-77",
       "Artículo 77. Participación de las provincias, Comunidad"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-195",
+      "Artículo 195. Actuaciones integradas."
     ]
   ],
   "utilizan": [
@@ -15629,6 +15641,54 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title11",
       "art-188",
       "Artículo 188. Enajenación de bienes patrimoniales a tít"
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title7",
+      "art-136",
+      "Artículo 136. Enajenación o gravamen de bienes patrimon"
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title7",
+      "art-137",
+      "Artículo 137. Enajenación de parcelas sobrantes."
+    ],
+    [
+      "BOE-A-2015-4747",
+      "title2",
+      "art-11",
+      "Artículo 11. Fomento de accesibilidad."
+    ],
+    [
+      "BOE-A-2015-9208",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13828",
+      "title1",
+      "art-14",
+      "Artículo 14. Bases reguladoras de la concesión de las s"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title13",
+      "art-128",
+      "Artículo 128. Infracciones en materia de montes."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-33",
+      "Artículo 33. Armas y municiones."
     ]
   ],
   "utensilios": [
@@ -16015,6 +16075,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title9",
       "art-103",
       "Artículo 103. Infracciones graves."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title4",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "utilizo": [
@@ -16487,6 +16559,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-151",
       "Artículo 151. Infracciones leves."
+    ],
+    [
+      "BOE-A-2017-10495",
+      "title3",
+      "art-37",
+      "Artículo 37. Obligaciones de personas o entidades titul"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-34",
+      "Artículo 34. Infraestructuras."
     ]
   ],
   "utiliza": [
@@ -17645,6 +17729,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title4",
       "art-91",
       "Artículo 91. Cuentas de la Tesorería y otras normas de "
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title5",
+      "art-32",
+      "Artículo 32. Requisitos para el acceso."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-72",
+      "Artículo 72. Obligación de realizar ajustes razonables "
     ]
   ],
   "utilidades": [
@@ -17851,6 +17947,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title5",
       "art-144",
       "Artículo 144. Reparcelación en régimen de propiedad hor"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title4",
+      "art-77",
+      "Artículo 77. De la ordenación de los montes."
     ]
   ],
   "utilizable": [
@@ -18401,6 +18503,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1984-1668",
+      "title3",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "uti": [
@@ -18721,6 +18829,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-15",
       "Artículo 15. Equipamiento y distribución."
+    ],
+    [
+      "BOE-A-1984-656",
+      "title4",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "uterinos": [
@@ -18831,6 +18945,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title19",
       "art-187",
       "Artículo 187. Infracciones."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-55",
+      "Artículo 55. Conservación y mejora del hábitat cinegéti"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title11",
+      "art-85",
+      "Artículo 85. Infracciones leves."
     ]
   ],
   "utillajes": [
@@ -19323,6 +19449,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-12",
       "Artículo 12. Racionalización en la gestión del Registro"
+    ],
+    [
+      "BOE-A-2022-21019",
+      "title2",
+      "art-2",
+      "Artículo 2. Proyectos empresariales de interés autonómi"
     ]
   ],
   "uts": [

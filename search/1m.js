@@ -36,5 +36,13 @@ window.BOE_SEARCH_SHARDS["1m"] = {
       "art-2",
       "Artículo 2. Definiciones."
     ]
+  ],
+  "1m2": [
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-119",
+      "Artículo 119. Determinaciones en suelo urbanizable."
+    ]
   ]
 };

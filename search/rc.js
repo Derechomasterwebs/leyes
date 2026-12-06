@@ -667,6 +667,12 @@ window.BOE_SEARCH_SHARDS["rc"] = {
       "title3",
       "art-29",
       "Artículo 29. Medidas e instrumentos económicos."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-128",
+      "Artículo 128. Contenidos generales."
     ]
   ]
 };

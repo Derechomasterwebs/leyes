@@ -298,5 +298,13 @@ window.BOE_SEARCH_SHARDS["cg"] = {
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
+  ],
+  "cge": [
+    [
+      "BOE-A-2016-8275",
+      "title3",
+      "art-13",
+      "Artículo 13. Proyecto técnico."
+    ]
   ]
 };

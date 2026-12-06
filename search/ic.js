@@ -1971,6 +1971,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title2",
       "art-6",
       "Artículo 6. Calificación por edades."
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title7",
+      "art-39",
+      "Artículo 39. Registro general de empresas audiovisuales"
     ]
   ],
   "icar": [

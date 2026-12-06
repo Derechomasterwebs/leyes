@@ -1203,6 +1203,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title12",
       "art-113",
       "Artículo 113. Artes auxiliares de pesca."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title11",
+      "art-97",
+      "Artículo 97. Facultades y funciones de inspección."
     ]
   ],
   "fletes": [
@@ -1777,6 +1789,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title12",
       "art-119",
       "Artículo 119. Modalidades y técnicas de pesca."
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title3",
+      "art-17",
+      "Artículo 17. Vertidos de aguas pluviales."
     ]
   ],
   "flote": [
@@ -3067,6 +3085,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidades."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title7",
+      "art-140",
+      "Artículo 140. Características de la educación inclusiva"
     ]
   ],
   "flexibilidad": [
@@ -4751,6 +4775,42 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-46",
       "Artículo 46. Adecuación de las redes eléctricas."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-116",
+      "Artículo 116. Autonomía pedagógica."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-117",
+      "Artículo 117. Autonomía organizativa."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title7",
+      "art-146",
+      "Artículo 146. Sistema de formación permanente de las Il"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title5",
+      "art-209",
+      "Artículo 209. Marco de la ejecución."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-57",
+      "Artículo 57. Garantías de accesibilidad e igualdad de o"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "flora": [
@@ -5967,6 +6027,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title10",
       "art-47",
       "Artículo 47. Medidas provisionales."
+    ],
+    [
+      "BOE-A-1983-23788",
+      "title2",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "fluvial": [
@@ -6683,6 +6749,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-13",
       "Artículo 13. Modificaciones de la Ley 6/2006, de 12 de "
+    ],
+    [
+      "BOE-A-2014-7535",
+      "title2",
+      "art-7",
+      "Artículo 7. Masa homogénea de financiación en el año ba"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title5",
+      "art-88",
+      "Artículo 88. Servicios del monte."
     ]
   ],
   "flujo": [
@@ -8049,6 +8127,24 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-12",
       "Artículo 12. Programa de adaptación al cambio climático"
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title2",
+      "art-13",
+      "Artículo 13. Criterios generales de ordenación e integr"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-27",
+      "Artículo 27. Declaración de montes de utilidad pública."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-68-bis",
+      "Artículo 68 bis. Adecuación de las masas arboladas y de"
     ]
   ],
   "fletamento": [
@@ -8279,6 +8375,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title11",
       "art-512",
       "Artículo 512. Ámbito de aplicación y legitimación."
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos para ejercer la actividad."
     ]
   ],
   "fluidos": [
@@ -8713,6 +8815,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title11",
       "art-50",
       "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2017-10495",
+      "title4",
+      "art-60",
+      "Artículo 60. Medidas provisionales."
     ]
   ],
   "fletamiento": [
@@ -8831,6 +8939,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title13",
       "art-77",
       "Artículo 77. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title2",
+      "art-19",
+      "Artículo 19. Establecimientos con régimen especial de h"
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title4",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "fletadores": [
@@ -9655,6 +9775,24 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-10",
       "Artículo 10. Flexibilidad de horarios laborales en la A"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-25",
+      "Artículo 25. Flexibilización de la formación profesiona"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-125",
+      "Artículo 125. Excepcionalidad de la repetición de curso"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title5",
+      "art-49",
+      "Artículo 49. Planes de ordenación del empleo público."
     ]
   ],
   "flexibles": [
@@ -10023,6 +10161,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title9",
       "art-333",
       "Artículo 333. Actuaciones exentas."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-24",
+      "Artículo 24. Oferta de formación profesional."
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title4",
+      "art-25",
+      "Artículo 25. Derechos."
     ]
   ],
   "fluye": [
@@ -11793,6 +11943,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales, pedagógicos y organiz"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title7",
+      "art-135",
+      "Artículo 135. Principios del modelo lingüístico."
     ]
   ],
   "flamenco": [
@@ -12775,6 +12937,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title12",
       "art-114",
       "Artículo 114. Artes de pesca prohibidas."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-33",
+      "Artículo 33. Armas y municiones."
     ]
   ],
   "flag": [
@@ -14177,6 +14345,22 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-5",
       "Artículo 5. Protección de las actividades salineras, ag"
+    ]
+  ],
+  "flexibilizando": [
+    [
+      "BOE-A-2022-9385",
+      "title7",
+      "art-140",
+      "Artículo 140. Características de la educación inclusiva"
+    ]
+  ],
+  "fletadoras": [
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-102",
+      "Artículo 102. Responsabilidad."
     ]
   ]
 };

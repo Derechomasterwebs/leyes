@@ -7815,6 +7815,468 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title5",
       "art-112",
       "Artículo 112. Medidas de prevención y detección."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title1",
+      "art-4",
+      "Artículo 4. Personal de las administraciones foral y lo"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title2",
+      "art-8",
+      "Artículo 8. Órganos comunes."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title2",
+      "art-9",
+      "Artículo 9. El Gobierno Vasco."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title2",
+      "art-10",
+      "Artículo 10. La Comisión de Coordinación del Empleo Púb"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title2",
+      "art-11",
+      "Artículo 11. Composición de la Comisión de Coordinación"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title2",
+      "art-12",
+      "Artículo 12. Atribuciones de la Comisión de Coordinació"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title2",
+      "art-14",
+      "Artículo 14. Composición del Consejo Vasco del Empleo P"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title2",
+      "art-16",
+      "Artículo 16. Órganos del empleo público de la Administr"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title2",
+      "art-17",
+      "Artículo 17. El Gobierno Vasco."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title2",
+      "art-18",
+      "Artículo 18. El departamento competente en materia de e"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title2",
+      "art-20",
+      "Artículo 20. La Comisión Intersectorial del Empleo Públ"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title2",
+      "art-21",
+      "Artículo 21. El departamento competente en materia de h"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title2",
+      "art-22",
+      "Artículo 22. El Instituto Vasco de Administración Públi"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title2",
+      "art-23",
+      "Artículo 23. La Inspección General de Personal y Servic"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title4",
+      "art-31",
+      "Artículo 31. Dirección pública profesional."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title4",
+      "art-38",
+      "Artículo 38. Responsabilidad por la gestión: evaluación"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title4",
+      "art-39",
+      "Artículo 39. Régimen jurídico aplicable al personal dir"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title5",
+      "art-42",
+      "Artículo 42. Agrupación de puestos de trabajo. Áreas fu"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title5",
+      "art-45",
+      "Artículo 45. Las relaciones de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title5",
+      "art-52",
+      "Artículo 52. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title5",
+      "art-53",
+      "Artículo 53. Registro de personal y gestión integrada d"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title5",
+      "art-54",
+      "Artículo 54. La evaluación del desempeño."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title5",
+      "art-55",
+      "Artículo 55. Los análisis de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title5",
+      "art-56",
+      "Artículo 56. Grupos de clasificación."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title5",
+      "art-57",
+      "Artículo 57. Cuerpos de personal funcionario de la Admi"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title7",
+      "art-76",
+      "Artículo 76. Criterios generales de los sistemas de sel"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title7",
+      "art-80",
+      "Artículo 80. Instrumentos de selección."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title7",
+      "art-82",
+      "Artículo 82. Órganos permanentes de selección."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title7",
+      "art-83",
+      "Artículo 83. La formación en el empleo público vasco."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title7",
+      "art-84",
+      "Artículo 84. Funciones del Instituto Vasco de Administr"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title8",
+      "art-88",
+      "Artículo 88. Carrera profesional horizontal. Desarrollo"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title9",
+      "art-99",
+      "Artículo 99. Convocatoria unitaria de concursos."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title9",
+      "art-102",
+      "Artículo 102. Libre designación como sistema de provisi"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title9",
+      "art-118",
+      "Artículo 118. Movilidad entre administraciones públicas"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title10",
+      "art-121",
+      "Artículo 121. Retribuciones básicas."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title10",
+      "art-128",
+      "Artículo 128. Retribuciones del personal funcionario qu"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title11",
+      "art-138",
+      "Artículo 138. Servicios especiales."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title11",
+      "art-143",
+      "Artículo 143. Excedencia voluntaria por agrupación fami"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title12",
+      "art-166",
+      "Artículo 166. Principios generales que inspiran el códi"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title15",
+      "art-191",
+      "Artículo 191. Principios generales para la ordenación d"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title15",
+      "art-194",
+      "Artículo 194. Aprobación de acuerdos de condiciones de "
+    ],
+    [
+      "BOE-A-2023-353",
+      "title15",
+      "art-195",
+      "Artículo 195. Mesas de negociación."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title15",
+      "art-196",
+      "Artículo 196. Mesa marco de negociación de las administ"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title15",
+      "art-198",
+      "Artículo 198. Unidades electorales."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title15",
+      "art-199",
+      "Artículo 199. Solución extrajudicial de conflictos cole"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title1",
+      "art-6",
+      "Artículo 6. Derechos de todas las personas jóvenes."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title2",
+      "art-7",
+      "Artículo 7. Corresponsabilidad de las administraciones "
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title2",
+      "art-8",
+      "Artículo 8. Distribución de competencias."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title2",
+      "art-9",
+      "Artículo 9. Atribuciones de la Administración de la Com"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title2",
+      "art-10",
+      "Artículo 10. Atribuciones de las administraciones foral"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title2",
+      "art-11",
+      "Artículo 11. Atribuciones de la Administración local."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-13",
+      "Artículo 13. Estructura del Sistema Vasco de Juventud."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-19",
+      "Artículo 19. La Estrategia Vasca en materia de Juventud"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-20",
+      "Artículo 20. Líneas de intervención de la Estrategia Va"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-22",
+      "Artículo 22. Programación y evaluación anual en las adm"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-23",
+      "Artículo 23. Red Vasca para la Emancipación Juvenil."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-24",
+      "Artículo 24. Actividades de tiempo libre infantil y juv"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-27",
+      "Artículo 27. De los servicios de información y document"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-28",
+      "Artículo 28. De los albergues juveniles e instalaciones"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-29",
+      "Artículo 29. De las escuelas de formación de personas e"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-31",
+      "Artículo 31. Expedición de diplomas en materia de forma"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-32",
+      "Artículo 32. Sistemas de identificación."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title4",
+      "art-33",
+      "Artículo 33. Fomento de la participación."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title4",
+      "art-38",
+      "Artículo 38. Interlocución de la juventud con la Admini"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title4",
+      "art-42",
+      "Artículo 42. Cooperación para el desarrollo."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title5",
+      "art-48",
+      "Artículo 48. Órgano de Coordinación Interinstitucional "
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title5",
+      "art-49",
+      "Artículo 49. Comisión Interdepartamental de Juventud de"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title5",
+      "art-50",
+      "Artículo 50. Coordinación en materia de juventud dentro"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title6",
+      "art-52",
+      "Artículo 52. Potestad inspectora de las administracione"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title6",
+      "art-53",
+      "Artículo 53. De la alta inspección."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title6",
+      "art-57",
+      "Artículo 57. Infracciones leves."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title6",
+      "art-65",
+      "Artículo 65. Órganos competentes."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title6",
+      "art-66",
+      "Artículo 66. Procedimiento sancionador."
     ]
   ],
   "europe": [
@@ -7847,6 +8309,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title3",
       "art-29",
       "Artículo 29. Definiciones."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-61",
+      "Artículo 61. Fomento de lectura fácil y comprensible pa"
     ]
   ],
   "eus": [
@@ -7983,6 +8451,228 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title4",
       "art-89",
       "Artículo 89. Actuaciones de promoción del derecho a la "
+    ],
+    [
+      "BOE-A-2023-353",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios informadores."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title2",
+      "art-17",
+      "Artículo 17. El Gobierno Vasco."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title6",
+      "art-71",
+      "Artículo 71. Requisitos para el acceso al empleo públic"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title9",
+      "art-100",
+      "Artículo 100. Valoración de los concursos y reglas adic"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title14",
+      "art-187",
+      "Artículo 187. Perfiles lingüísticos y planes de normali"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title14",
+      "art-188",
+      "Artículo 188. El euskera en los procesos selectivos y d"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title14",
+      "art-189",
+      "Artículo 189. Funciones del Instituto Vasco de Administ"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title14",
+      "art-190",
+      "Artículo 190. La convalidación y otros sistemas de acre"
+    ],
+    [
+      "BOE-A-2012-5539",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2012-5539",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2012-5539",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2012-5539",
+      "title2",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2012-5539",
+      "title3",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2012-5539",
+      "title3",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2012-5539",
+      "title3",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2012-5539",
+      "title3",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-2012-5539",
+      "title3",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2012-5539",
+      "title3",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-2012-5539",
+      "title3",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-2012-5539",
+      "title3",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-2012-5539",
+      "title3",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-2012-5539",
+      "title3",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-2012-5539",
+      "title3",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-2012-5539",
+      "title3",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-2012-5539",
+      "title3",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-2012-5539",
+      "title3",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-2012-5539",
+      "title3",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-2012-5539",
+      "title3",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-2012-5539",
+      "title3",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-2012-5539",
+      "title3",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-2012-5539",
+      "title3",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-2012-5539",
+      "title3",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title2",
+      "art-7",
+      "Artículo 7. Corresponsabilidad de las administraciones "
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-17",
+      "Artículo 17. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-20",
+      "Artículo 20. Líneas de intervención de la Estrategia Va"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title4",
+      "art-37",
+      "Artículo 37. Uso de las tecnologías de la información y"
     ]
   ],
   "euskaltzaindia": [
@@ -8605,6 +9295,162 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ]
+  ],
+  "eutanasico": [
+    [
+      "BOE-A-1992-14038",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title6",
+      "art-42",
+      "Artículo 42."
+    ]
+  ],
+  "eudel": [
+    [
+      "BOE-A-2023-353",
+      "title2",
+      "art-11",
+      "Artículo 11. Composición de la Comisión de Coordinación"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title2",
+      "art-14",
+      "Artículo 14. Composición del Consejo Vasco del Empleo P"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title2",
+      "art-22",
+      "Artículo 22. El Instituto Vasco de Administración Públi"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title15",
+      "art-196",
+      "Artículo 196. Mesa marco de negociación de las administ"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title15",
+      "art-197",
+      "Artículo 197. Negociación colectiva por asociaciones mu"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title5",
+      "art-48",
+      "Artículo 48. Órgano de Coordinación Interinstitucional "
+    ]
+  ],
+  "euskaldunizacion": [
+    [
+      "BOE-A-2023-353",
+      "title2",
+      "art-15",
+      "Artículo 15. Atribuciones del Consejo Vasco del Empleo "
+    ],
+    [
+      "BOE-A-2023-353",
+      "title14",
+      "art-189",
+      "Artículo 189. Funciones del Instituto Vasco de Administ"
+    ],
+    [
+      "BOE-A-2012-5539",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-2012-5539",
+      "title3",
+      "art-20",
+      "Artículo 20."
+    ]
+  ],
+  "euskaldun": [
+    [
+      "BOE-A-2012-5539",
+      "title3",
+      "art-10",
+      "Artículo 10."
+    ]
+  ],
+  "euskadiko": [
+    [
+      "BOE-A-2022-8832",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title1",
+      "art-6",
+      "Artículo 6. Derechos de todas las personas jóvenes."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title2",
+      "art-7",
+      "Artículo 7. Corresponsabilidad de las administraciones "
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-19",
+      "Artículo 19. La Estrategia Vasca en materia de Juventud"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title4",
+      "art-33",
+      "Artículo 33. Fomento de la participación."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title4",
+      "art-38",
+      "Artículo 38. Interlocución de la juventud con la Admini"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title5",
+      "art-48",
+      "Artículo 48. Órgano de Coordinación Interinstitucional "
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title5",
+      "art-49",
+      "Artículo 49. Comisión Interdepartamental de Juventud de"
+    ]
+  ],
+  "eucalyptus": [
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-62",
+      "Artículo 62. Supuestos especiales de cambio de activida"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-67",
+      "Artículo 67. Condiciones que deben cumplir las repoblac"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title13",
+      "art-128",
+      "Artículo 128. Infracciones en materia de montes."
     ]
   ]
 };

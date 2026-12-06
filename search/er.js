@@ -3319,6 +3319,66 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-13",
       "Artículo 13. Requisitos para la delimitación de las áre"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-93",
+      "Artículo 93. Deberes de los propietarios de suelo no ur"
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligación de implantación de estructuras v"
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title2",
+      "art-5",
+      "Artículo 5. Laboreo del suelo y erosión."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title1",
+      "art-8",
+      "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-27",
+      "Artículo 27. Declaración de montes de utilidad pública."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-44",
+      "Artículo 44. Gestión de los montes privados."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-65",
+      "Artículo 65. Restauración hidrológico-forestal."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title5",
+      "art-95",
+      "Artículo 95. De la biomasa forestal."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title6",
+      "art-98",
+      "Artículo 98. Pistas forestales."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title13",
+      "art-132",
+      "Artículo 132. Criterios para la graduación de las sanci"
     ]
   ],
   "erradicar": [
@@ -3861,6 +3921,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title7",
       "art-114",
       "Artículo 114. Coordinación interadministrativa."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title2",
+      "art-18",
+      "Artículo 18. Agenda 2030 y los objetivos de desarrollo "
     ]
   ],
   "eran": [
@@ -4121,6 +4187,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-11",
       "Artículo 11. Recuperación de suelo urbanizable residenc"
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title7",
+      "articulos-55-infracciones-especificas-en-materia-de-activida",
+      "Artículos 55. Infracciones específicas en materia de ac"
     ]
   ],
   "erupciones": [
@@ -4413,6 +4485,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-329",
       "Artículo 329 (1)."
+    ],
+    [
+      "BOE-A-2011-975",
+      "title1",
+      "art-7",
+      "Artículo 7. Subvención de los medios de comunicación pr"
     ]
   ],
   "erroneas": [
@@ -5303,6 +5381,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title9",
       "art-123",
       "Artículo 123. Régimen de la Seguridad Social."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title7",
+      "articulos-55-infracciones-especificas-en-materia-de-activida",
+      "Artículos 55. Infracciones específicas en materia de ac"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title1",
+      "art-8",
+      "Artículo 8. Definiciones."
     ]
   ],
   "erasmus": [
@@ -5395,6 +5485,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-11",
       "Artículo 11. El Director."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-28",
+      "Artículo 28. Calidad de la formación profesional."
     ]
   ],
   "erroneo": [
@@ -5813,6 +5909,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title13",
       "art-133",
       "Artículo 133. Planes técnicos de pesca."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title6",
+      "art-43",
+      "Artículo 43. Planes cinegéticos de los cotos de caza."
     ]
   ],
   "erupcion": [
@@ -6135,6 +6237,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-3",
       "Artículo 3. Reconocimiento de efectos civiles."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-112",
+      "Artículo 112. Régimen de fuera de ordenación o de norma"
     ]
   ],
   "erizos": [
@@ -6443,6 +6551,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4747",
+      "title2",
+      "art-7",
+      "Artículo 7. El Plan de Vivienda de la Región de Murcia."
     ]
   ],
   "erosionabilidad": [
@@ -6621,6 +6735,42 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title10",
       "art-312",
       "Artículo 312. Formación específica en materia de infanc"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title1",
+      "art-5",
+      "Artículo 5. Otro personal con normativa específica."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title2",
+      "art-19",
+      "Artículo 19. Los departamentos del Gobierno Vasco."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title2",
+      "art-20",
+      "Artículo 20. La Comisión Intersectorial del Empleo Públ"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title2",
+      "art-23",
+      "Artículo 23. La Inspección General de Personal y Servic"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title6",
+      "art-72",
+      "Artículo 72. Acceso al empleo público de personas nacio"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title8",
+      "art-88",
+      "Artículo 88. Carrera profesional horizontal. Desarrollo"
     ]
   ],
   "eresma": [
@@ -7701,6 +7851,22 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-24",
       "Artículo 24. Protección de los menores."
+    ]
+  ],
+  "erguida": [
+    [
+      "BOE-A-1992-14038",
+      "title2",
+      "art-18",
+      "Artículo 18."
+    ]
+  ],
+  "eroticas": [
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-20",
+      "Artículo 20. Líneas de intervención de la Estrategia Va"
     ]
   ]
 };

@@ -5107,6 +5107,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title9",
+      "art-94",
+      "Artículo 94. La provisión de puestos de trabajo del per"
     ]
   ],
   "bolsa": [
@@ -5919,6 +5925,42 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-11",
       "Artículo 11. Medidas extraordinarias en materia de sele"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title5",
+      "art-86",
+      "Artículo 86. Personal funcionario interino."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title5",
+      "art-41",
+      "Artículo 41. Ocupación de puestos de trabajo con caráct"
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title7",
+      "art-80",
+      "Artículo 80. Nombramiento de instructor y secretario."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4747",
+      "title6",
+      "art-57",
+      "Artículo 57. Entidades financieras colaboradoras y Bols"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-187",
+      "Artículo 187. Modos de constitución de garantías."
     ]
   ],
   "bolsas": [
@@ -9495,6 +9537,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-38",
       "Artículo 38. Impulso a la gestión forestal sostenible y"
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title3",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title7",
+      "art-104",
+      "Artículo 104. Comercio responsable de productos foresta"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title8",
+      "art-69",
+      "Artículo 69. Control poblacional de especies cinegética"
     ]
   ],
   "botanica": [
@@ -10919,6 +10979,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-42",
       "Artículo 42. Consultas a las Administraciones públicas "
+    ],
+    [
+      "BOE-A-2017-10495",
+      "title2",
+      "art-21",
+      "Artículo 21. Finalidades y objetivos de los programas d"
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title6",
+      "art-69",
+      "Artículo 69. Estructura y organización."
     ]
   ],
   "bonificara": [
@@ -12341,6 +12413,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title7",
       "art-65",
       "Artículo 65."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores y líneas de actuación."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title11",
+      "art-120",
+      "Artículo 120. Medidas de fomento."
     ]
   ],
   "bomberos": [
@@ -14489,6 +14573,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "bombeos": [
@@ -16019,6 +16109,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title8",
       "art-55",
       "Artículo 55. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-112",
+      "Artículo 112. Infracciones leves."
     ]
   ],
   "boya": [
@@ -16199,6 +16295,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-137",
+      "Artículo 137. Planes Especiales de protección y gestión"
     ]
   ],
   "bonet": [
@@ -17843,6 +17945,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones legales y clasificación de lín"
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title2",
+      "art-13",
+      "Artículo 13. Criterios generales de ordenación e integr"
     ]
   ],
   "bordillo": [
@@ -18827,6 +18935,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-16",
       "Artículo 16. Requisitos y condiciones."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title7",
+      "articulos-55-infracciones-especificas-en-materia-de-activida",
+      "Artículos 55. Infracciones específicas en materia de ac"
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title2",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "borrado": [
@@ -19677,6 +19797,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-13",
       "Artículo 13. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-35",
+      "Artículo 35. Utilización de perros."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-38",
+      "Artículo 38. Normas para las modalidades de caza mayor."
     ]
   ],
   "bolera": [
@@ -20919,6 +21051,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-9",
       "Artículo 9. Características de las modalidades."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "borregos": [
@@ -21021,6 +21159,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-4",
       "Artículo 4. Exclusiones."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-62",
+      "Artículo 62. Supuestos especiales de cambio de activida"
     ]
   ],
   "bosch": [
@@ -21083,6 +21227,14 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-33",
       "Artículo 33. Beneficios fiscales aplicables a tasas por"
+    ]
+  ],
+  "borm": [
+    [
+      "BOE-A-2018-8156",
+      "title2",
+      "art-11",
+      "Artículo 11. Aplicación obligatoria del programa de act"
     ]
   ]
 };

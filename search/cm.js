@@ -376,5 +376,13 @@ window.BOE_SEARCH_SHARDS["cm"] = {
       "art-35",
       "Artículo 35. Supresión de la Comisión de Medio Ambiente"
     ]
+  ],
+  "cmd": [
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-107",
+      "Artículo 107. Tipología de centros públicos."
+    ]
   ]
 };

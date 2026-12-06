@@ -3195,6 +3195,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title8",
+      "art-83",
+      "Artículo 83. Condiciones y procedimientos de los establ"
     ]
   ],
   "militar": [
@@ -12841,6 +12847,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-33",
       "Artículo 33. Obligaciones del promotor. Fianzas y segur"
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title5",
+      "art-59",
+      "Artículo 59. Régimen de sanciones."
+    ],
+    [
+      "BOE-A-1991-7743",
+      "title7",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title11",
+      "art-269-2",
+      "Artículo 269 nonies. Registro."
     ]
   ],
   "mientras": [
@@ -15639,6 +15663,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-15",
       "Artículo 15. Criterios de zonificación del riesgo de de"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-20",
+      "Artículo 20. Líneas de intervención de la Estrategia Va"
     ]
   ],
   "migratoria": [
@@ -15881,6 +15911,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-15",
       "Artículo 15. Criterios de zonificación del riesgo de de"
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title3",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "migratorios": [
@@ -16129,6 +16165,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-7",
       "Artículo 7. Prioridades de la cooperación internacional"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-20",
+      "Artículo 20. Líneas de intervención de la Estrategia Va"
     ]
   ],
   "micromodulos": [
@@ -23131,6 +23173,246 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1997-12054",
+      "title1",
+      "art-3",
+      "Artículo 3. Sujetos responsables."
+    ],
+    [
+      "BOE-A-1997-12054",
+      "title2",
+      "art-5",
+      "Artículo 5. Actas de Inspección."
+    ],
+    [
+      "BOE-A-1997-12054",
+      "title3",
+      "art-14",
+      "Artículo 14. Sanciones."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias de los consejos insulares."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title2",
+      "art-11",
+      "Artículo 11. Funciones."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title2",
+      "art-12",
+      "Artículo 12. Registro Minero de las Illes Balears."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-14",
+      "Artículo 14. Órgano minero competente."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-15",
+      "Artículo 15. Solicitudes de derechos mineros."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-16",
+      "Artículo 16. Solicitudes de derechos mineros en zonas d"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-18",
+      "Artículo 18. Apertura de nuevas canteras y sus instalac"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-19",
+      "Artículo 19. Condiciones especiales de la solicitud de "
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-21",
+      "Artículo 21. Explotaciones de salinas."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-24",
+      "Artículo 24. Condiciones especiales de la solicitud de "
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-27",
+      "Artículo 27. Informe municipal preceptivo."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-28",
+      "Artículo 28. Información pública."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-29",
+      "Artículo 29. Compatibilidad con derechos mineros preexi"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-31",
+      "Artículo 31. Resolución."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-32",
+      "Artículo 32. Notificación y publicidad."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-33",
+      "Artículo 33. Vinculación al planeamiento municipal."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-34",
+      "Artículo 34. Contenido de los derechos mineros."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-37",
+      "Artículo 37. Prórroga de autorizaciones de las seccione"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-38",
+      "Artículo 38. Prórroga de concesiones de las secciones C"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-39",
+      "Artículo 39. Ampliaciones de autorizaciones de recursos"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-40",
+      "Artículo 40. Garantías financieras."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title4",
+      "art-44",
+      "Artículo 44. Obligaciones de los explotadores autorizad"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title4",
+      "art-46",
+      "Artículo 46. Obligación de restaurar."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title4",
+      "art-48",
+      "Artículo 48. Transmisión de los derechos mineros."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title4",
+      "art-49",
+      "Artículo 49. Transmisión de derechos mineros de la secc"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title4",
+      "art-50",
+      "Artículo 50. Transmisión de los derechos mineros por ac"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title5",
+      "art-51",
+      "Artículo 51. Coordinación administrativa."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title5",
+      "art-52",
+      "Artículo 52. Coordinación con el régimen de aplicación "
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title5",
+      "art-53",
+      "Artículo 53. Coordinación con el procedimiento de evalu"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title6",
+      "art-59",
+      "Artículo 59. Responsables de las infracciones."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title6",
+      "art-62",
+      "Artículo 62. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title6",
+      "art-66",
+      "Artículo 66. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title6",
+      "art-67",
+      "Artículo 67. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title6",
+      "art-73",
+      "Artículo 73. Suspensión temporal o caducidad."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-83",
+      "Artículo 83. Suelo no urbanizable."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-101",
+      "Artículo 101. Régimen transitorio de edificación y uso "
+    ],
+    [
+      "BOE-A-2022-21019",
+      "title2",
+      "art-2",
+      "Artículo 2. Proyectos empresariales de interés autonómi"
     ]
   ],
   "minerales": [
@@ -26019,6 +26301,222 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-1997-12054",
+      "title3",
+      "art-11",
+      "Artículo 11. Infracciones graves."
+    ],
+    [
+      "BOE-A-1997-12054",
+      "title3",
+      "art-16",
+      "Artículo 16. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias del Gobierno."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title2",
+      "art-7",
+      "Artículo 7. Consejería competente en materia de minas."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title2",
+      "art-11",
+      "Artículo 11. Funciones."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title2",
+      "art-12",
+      "Artículo 12. Registro Minero de las Illes Balears."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-13",
+      "Artículo 13. Derechos mineros."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-14",
+      "Artículo 14. Órgano minero competente."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-15",
+      "Artículo 15. Solicitudes de derechos mineros."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-16",
+      "Artículo 16. Solicitudes de derechos mineros en zonas d"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-17",
+      "Artículo 17. Condiciones especiales de la solicitud de "
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-19",
+      "Artículo 19. Condiciones especiales de la solicitud de "
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-23",
+      "Artículo 23. Condiciones especiales de la solicitud de "
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-27",
+      "Artículo 27. Informe municipal preceptivo."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-29",
+      "Artículo 29. Compatibilidad con derechos mineros preexi"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-32",
+      "Artículo 32. Notificación y publicidad."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-34",
+      "Artículo 34. Contenido de los derechos mineros."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-35",
+      "Artículo 35. Vigencia temporal de los derechos mineros."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-36",
+      "Artículo 36. Prórroga de derechos mineros."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-39",
+      "Artículo 39. Ampliaciones de autorizaciones de recursos"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-40",
+      "Artículo 40. Garantías financieras."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title4",
+      "art-43",
+      "Artículo 43. Contenido."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title4",
+      "art-46",
+      "Artículo 46. Obligación de restaurar."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title4",
+      "art-48",
+      "Artículo 48. Transmisión de los derechos mineros."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title4",
+      "art-49",
+      "Artículo 49. Transmisión de derechos mineros de la secc"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title4",
+      "art-50",
+      "Artículo 50. Transmisión de los derechos mineros por ac"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title5",
+      "art-51",
+      "Artículo 51. Coordinación administrativa."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title5",
+      "art-52",
+      "Artículo 52. Coordinación con el régimen de aplicación "
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title5",
+      "art-53",
+      "Artículo 53. Coordinación con el procedimiento de evalu"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title6",
+      "art-55",
+      "Artículo 55. Ejercicio de la potestad inspectora."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title6",
+      "art-66",
+      "Artículo 66. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title6",
+      "art-67",
+      "Artículo 67. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title6",
+      "art-73",
+      "Artículo 73. Suspensión temporal o caducidad."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-93",
+      "Artículo 93. Deberes de los propietarios de suelo no ur"
     ]
   ],
   "mixtos": [
@@ -26705,6 +27203,42 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title8",
+      "art-86",
+      "Artículo 86. Modalidades de carrera profesional del per"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-119",
+      "Artículo 119. Determinaciones en suelo urbanizable."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-124",
+      "Artículo 124. Determinaciones."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title11",
+      "art-122-bis",
+      "Artículo 122 bis. Objeto de las agrupaciones forestales"
     ]
   ],
   "mixta": [
@@ -28293,6 +28827,42 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-37",
       "Artículo 37. Regeneración urbana."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title6",
+      "art-76",
+      "Artículo 76. Creación y composición."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title6",
+      "art-87",
+      "Artículo 87. Propuestas."
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title2",
+      "art-7",
+      "Artículo 7. Comunicación previa."
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title2",
+      "art-14",
+      "Artículo 14. Establecimiento de líneas de interés estra"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-132",
+      "Artículo 132. Planes especiales de ordenación urbana."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-135",
+      "Artículo 135. Planes Especiales de ordenación de áreas "
     ]
   ],
   "minoraran": [
@@ -31585,6 +32155,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title1",
+      "art-5",
+      "Artículo 5. Extracción ocasional."
     ]
   ],
   "minusvalia": [
@@ -32355,6 +32949,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-36",
       "Artículo 36. Compatibilidad de distintos tipos o grupos"
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos del recién nacido."
     ]
   ],
   "minorias": [
@@ -32669,6 +33269,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-5",
       "Artículo 5. Programas formativos."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title4",
+      "art-52",
+      "Artículo 52. Deberes del alumnado."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title2",
+      "art-6",
+      "Artículo 6. Empleo, educación, formación y orientación "
+    ],
+    [
+      "BOE-A-2009-807",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos del sistema gallego de servicios "
     ]
   ],
   "microfilmes": [
@@ -32975,6 +33593,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title10",
       "art-50",
       "Artículo 50. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-20",
+      "Artículo 20. Modificaciones y ampliaciones de autorizac"
     ]
   ],
   "minoraciones": [
@@ -37047,6 +37683,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-55",
       "Artículo 55. Cuota a ingresar."
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title6",
+      "art-35",
+      "Artículo 35. Infracciones graves."
     ]
   ],
   "migracion": [
@@ -38143,6 +38785,42 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-82",
       "Artículo 82. Contabilidad y cuentas anuales."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title1",
+      "art-3",
+      "Artículo 3. Interés superior de la persona menor de eda"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-18",
+      "Artículo 18. Derecho a la identidad, al nombre, a la na"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-190",
+      "Artículo 190. Derecho a conocer los orígenes biológicos"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title5",
+      "art-219",
+      "Artículo 219. Derechos de las personas menores de edad "
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title2",
+      "art-13",
+      "Artículo 13. Formulación del derecho."
     ]
   ],
   "miras": [
@@ -39889,6 +40567,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-10",
       "Artículo 10. Competencias municipales."
+    ],
+    [
+      "BOE-A-1983-23788",
+      "title2",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "mitigar": [
@@ -41577,6 +42261,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-67",
       "Artículo 67. Uso de algoritmos y de inteligencia artifi"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title1",
+      "art-3",
+      "Artículo 3. Interés superior de la persona menor de eda"
+    ],
+    [
+      "BOE-A-2017-10495",
+      "title3",
+      "art-37",
+      "Artículo 37. Obligaciones de personas o entidades titul"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title7",
+      "art-104",
+      "Artículo 104. Comercio responsable de productos foresta"
     ]
   ],
   "microrredes": [
@@ -42373,6 +43075,120 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-12",
       "Artículo 12. Ámbito de aplicación de la evaluación ambi"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias del Gobierno."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title2",
+      "art-7",
+      "Artículo 7. Consejería competente en materia de minas."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title2",
+      "art-9",
+      "Artículo 9. Consejo de la Minería de las Illes Balears."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title2",
+      "art-10",
+      "Artículo 10. Composición."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title2",
+      "art-11",
+      "Artículo 11. Funciones."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-13",
+      "Artículo 13. Derechos mineros."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-15",
+      "Artículo 15. Solicitudes de derechos mineros."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-16",
+      "Artículo 16. Solicitudes de derechos mineros en zonas d"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-22",
+      "Artículo 22. Ocupación de terrenos para el aprovechamie"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-23",
+      "Artículo 23. Condiciones especiales de la solicitud de "
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-25",
+      "Artículo 25. Tramitación de los expedientes de ocupació"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-35",
+      "Artículo 35. Vigencia temporal de los derechos mineros."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title4",
+      "art-44",
+      "Artículo 44. Obligaciones de los explotadores autorizad"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title4",
+      "art-47",
+      "Artículo 47. Restauración o reutilización de canteras a"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title4",
+      "art-49",
+      "Artículo 49. Transmisión de derechos mineros de la secc"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title6",
+      "art-55",
+      "Artículo 55. Ejercicio de la potestad inspectora."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title6",
+      "art-58",
+      "Artículo 58. Consecuencias de la actividad de inspecció"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title6",
+      "art-62",
+      "Artículo 62. Medidas cautelares."
     ]
   ],
   "minoritarios": [
@@ -43077,6 +43893,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-30",
+      "Artículo 30. Espacios públicos naturales."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-32",
+      "Artículo 32. Planes de accesibilidad de espacios natura"
     ]
   ],
   "minorados": [
@@ -43309,6 +44137,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-45",
+      "Artículo 45. Taxis adaptados para personas con discapac"
     ]
   ],
   "minorarse": [
@@ -43515,6 +44349,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-138",
       "Artículo 138. Estándares en suelo urbano no consolidado"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title13",
+      "art-132",
+      "Artículo 132. Criterios para la graduación de las sanci"
     ]
   ],
   "mililitros": [
@@ -47143,6 +47983,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title10",
       "art-55",
       "Artículo 55. Gradación de las sanciones."
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title4",
+      "art-32",
+      "Artículo 32. Graduación de las sanciones."
     ]
   ],
   "minimizados": [
@@ -47249,6 +48095,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-30",
       "Artículo 30. Características y delimitación de los encl"
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title8",
+      "art-169",
+      "Artículo 169. Participación en el capital social de la "
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-220",
+      "Artículo 220. Retribución y otros derechos del urbaniza"
     ]
   ],
   "mida": [
@@ -47605,6 +48463,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-55",
       "Artículo 55. Conservación y mejora del hábitat cinegéti"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-55",
+      "Artículo 55. Conservación y mejora del hábitat cinegéti"
     ]
   ],
   "micro": [
@@ -47673,6 +48537,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-30",
       "Artículo 30. Modificación de la Ley 2/2012, de 4 de abr"
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "minoritarias": [
@@ -47783,6 +48653,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-104",
       "Artículo 104. Sujetos, objeto y ámbito."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-112",
+      "Artículo 112. Escolarización equilibrada del alumnado c"
     ]
   ],
   "minimizaran": [
@@ -48063,6 +48939,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-44",
       "Artículo 44. Preferencia de las energías renovables."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-102",
+      "Artículo 102. Condiciones particulares de los usos perm"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-103",
+      "Artículo 103. Condiciones comunes de los usos autorizab"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title6",
+      "art-98",
+      "Artículo 98. Pistas forestales."
+    ],
+    [
+      "BOE-A-2016-8275",
+      "title2",
+      "art-5",
+      "Artículo 5. Objetivo central."
     ]
   ],
   "mimeticas": [
@@ -48725,6 +49625,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-16",
       "Artículo 16. Acceso a la educación pública."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores generales de las políti"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-20",
+      "Artículo 20. Líneas de intervención de la Estrategia Va"
     ]
   ],
   "mitos": [
@@ -49257,6 +50169,270 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-52",
       "Artículo 52. Modificación de la Ley 10/2014, de 1 de oc"
+    ],
+    [
+      "BOE-A-1997-12054",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-1997-12054",
+      "title1",
+      "art-3",
+      "Artículo 3. Sujetos responsables."
+    ],
+    [
+      "BOE-A-1997-12054",
+      "title2",
+      "art-6",
+      "Artículo 6. Actas de Constancia de Hechos."
+    ],
+    [
+      "BOE-A-1997-12054",
+      "title2",
+      "art-7",
+      "Artículo 7. Actas de Infracción."
+    ],
+    [
+      "BOE-A-1997-12054",
+      "title3",
+      "art-10",
+      "Artículo 10. Infracciones leves."
+    ],
+    [
+      "BOE-A-1997-12054",
+      "title3",
+      "art-11",
+      "Artículo 11. Infracciones graves."
+    ],
+    [
+      "BOE-A-1997-12054",
+      "title3",
+      "art-12",
+      "Artículo 12. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1997-12054",
+      "title3",
+      "art-19",
+      "Artículo 19. Normas aplicables."
+    ],
+    [
+      "BOE-A-1997-12054",
+      "title3",
+      "art-20",
+      "Artículo 20. Atribución de competencias sancionadoras."
+    ],
+    [
+      "BOE-A-1997-12054",
+      "title3",
+      "art-21",
+      "Artículo 21. Principios de tramitación."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title1",
+      "art-5",
+      "Artículo 5. Extracción ocasional."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title2",
+      "art-7",
+      "Artículo 7. Consejería competente en materia de minas."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title2",
+      "art-9",
+      "Artículo 9. Consejo de la Minería de las Illes Balears."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title2",
+      "art-10",
+      "Artículo 10. Composición."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title2",
+      "art-11",
+      "Artículo 11. Funciones."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title2",
+      "art-12",
+      "Artículo 12. Registro Minero de las Illes Balears."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-13",
+      "Artículo 13. Derechos mineros."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-14",
+      "Artículo 14. Órgano minero competente."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-15",
+      "Artículo 15. Solicitudes de derechos mineros."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-20",
+      "Artículo 20. Modificaciones y ampliaciones de autorizac"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-24",
+      "Artículo 24. Condiciones especiales de la solicitud de "
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-33",
+      "Artículo 33. Vinculación al planeamiento municipal."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-35",
+      "Artículo 35. Vigencia temporal de los derechos mineros."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-36",
+      "Artículo 36. Prórroga de derechos mineros."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-37",
+      "Artículo 37. Prórroga de autorizaciones de las seccione"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-38",
+      "Artículo 38. Prórroga de concesiones de las secciones C"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-40",
+      "Artículo 40. Garantías financieras."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-42",
+      "Artículo 42. Devolución de las garantías."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title4",
+      "art-44",
+      "Artículo 44. Obligaciones de los explotadores autorizad"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title4",
+      "art-45",
+      "Artículo 45. Unidades de explotación."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title4",
+      "art-46",
+      "Artículo 46. Obligación de restaurar."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title4",
+      "art-47",
+      "Artículo 47. Restauración o reutilización de canteras a"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title4",
+      "art-48",
+      "Artículo 48. Transmisión de los derechos mineros."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title4",
+      "art-49",
+      "Artículo 49. Transmisión de derechos mineros de la secc"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title6",
+      "art-54",
+      "Artículo 54. Inspección minera."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title6",
+      "art-55",
+      "Artículo 55. Ejercicio de la potestad inspectora."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title6",
+      "art-56",
+      "Artículo 56. Facultades."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title6",
+      "art-58",
+      "Artículo 58. Consecuencias de la actividad de inspecció"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title6",
+      "art-64",
+      "Artículo 64. Concurrencia de sanciones."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title6",
+      "art-66",
+      "Artículo 66. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title6",
+      "art-67",
+      "Artículo 67. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title6",
+      "art-71",
+      "Artículo 71. Reparación de daños."
     ]
   ],
   "mino": [
@@ -50883,6 +52059,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-46",
       "Artículo 46. Declaración de impacto ambiental."
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title3",
+      "art-23",
+      "Artículo 23. Estudio de Integración Paisajística para a"
     ]
   ],
   "minuciosamente": [
@@ -51141,6 +52323,42 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-37",
       "Artículo 37. Zonas de especial protección para las aves"
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title5",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title6",
+      "art-43",
+      "Artículo 43. Planes cinegéticos de los cotos de caza."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-49",
+      "Artículo 49. Cupos de extracción."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-50",
+      "Artículo 50. Otras medidas de protección generales."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-59",
+      "Artículo 59. Censos, estadísticas y estudios."
     ]
   ],
   "minos": [
@@ -51973,6 +53191,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-10",
       "Artículo 10. Participación ciudadana y colaboración con"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-20",
+      "Artículo 20. Líneas de intervención de la Estrategia Va"
     ]
   ],
   "mintur": [
@@ -52117,6 +53341,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-24",
       "Artículo 24. De las colonias felinas."
+    ],
+    [
+      "BOE-A-2026-992",
+      "title3",
+      "art-17",
+      "Artículo 17. Reconocimiento de la condición de perro de"
     ]
   ],
   "mimos": [
@@ -53905,6 +55135,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-96",
       "Artículo 96. Carga de la prueba en casos de discriminac"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title13",
+      "art-132",
+      "Artículo 132. Criterios para la graduación de las sanci"
     ]
   ],
   "microplataforma": [
@@ -55923,6 +57159,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-25",
       "Artículo 25. Servicios de atención integral LGBTI."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-20",
+      "Artículo 20. Líneas de intervención de la Estrategia Va"
     ]
   ],
   "minuteras": [

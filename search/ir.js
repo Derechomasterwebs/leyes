@@ -3275,6 +3275,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-55",
       "Artículo 55. Ejercicio de la competencia."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title4",
+      "art-59",
+      "Artículo 59. Función docente."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title11",
+      "art-272",
+      "Artículo 272. La Administración ante las actuaciones il"
     ]
   ],
   "irretroactividad": [
@@ -3397,6 +3409,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title10",
       "art-132",
       "Artículo 132. Principios de irretroactividad y de propo"
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title7",
+      "art-77",
+      "Artículo 77. Principios inspiradores del procedimiento."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title13",
+      "art-174",
+      "Artículo 174. Principios del régimen disciplinario."
     ]
   ],
   "irregulares": [
@@ -3759,6 +3783,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-20",
       "Artículo 20. El sistema lógico e informático de procesa"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title2",
+      "art-23",
+      "Artículo 23. La Inspección General de Personal y Servic"
     ]
   ],
   "irregularidades": [
@@ -5705,6 +5735,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-27",
       "Artículo 27. Tipos de medidas cautelares."
+    ],
+    [
+      "BOE-A-2007-13828",
+      "title4",
+      "art-49",
+      "Artículo 49. Efectos de los informes de control financi"
     ]
   ],
   "irrevocable": [
@@ -6205,6 +6241,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-622-18",
       "Artículo 622-38. Prórroga de la legitimación."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title7",
+      "art-130",
+      "Artículo 130. Mutación demanial."
     ]
   ],
   "irse": [
@@ -7479,6 +7521,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title10",
       "art-55",
       "Artículo 55. Gradación de las sanciones."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title1",
+      "art-3",
+      "Artículo 3. Interés superior de la persona menor de eda"
     ]
   ],
   "irrogarian": [
@@ -7701,6 +7749,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-67",
       "Artículo 67. Sanciones."
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title6",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title13",
+      "art-132",
+      "Artículo 132. Criterios para la graduación de las sanci"
     ]
   ],
   "irrenunciables": [
@@ -8653,6 +8713,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title10",
       "art-52",
       "Artículo 52. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title2",
+      "art-12",
+      "Artículo 12. El consentimiento informado."
     ]
   ],
   "irrecuperable": [
@@ -10101,6 +10167,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-21",
       "Artículo 21. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2026-992",
+      "title4",
+      "art-26",
+      "Artículo 26. Clasificación de las infracciones."
     ]
   ],
   "iridotomia": [

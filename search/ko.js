@@ -78,5 +78,61 @@ window.BOE_SEARCH_SHARDS["ko"] = {
       "art-2",
       "Artículo 2. Definiciones."
     ]
+  ],
+  "kontseilua": [
+    [
+      "BOE-A-2023-353",
+      "title15",
+      "art-199",
+      "Artículo 199. Solución extrajudicial de conflictos cole"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title1",
+      "art-6",
+      "Artículo 6. Derechos de todas las personas jóvenes."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title2",
+      "art-7",
+      "Artículo 7. Corresponsabilidad de las administraciones "
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-19",
+      "Artículo 19. La Estrategia Vasca en materia de Juventud"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title4",
+      "art-33",
+      "Artículo 33. Fomento de la participación."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title4",
+      "art-38",
+      "Artículo 38. Interlocución de la juventud con la Admini"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title5",
+      "art-48",
+      "Artículo 48. Órgano de Coordinación Interinstitucional "
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title5",
+      "art-49",
+      "Artículo 49. Comisión Interdepartamental de Juventud de"
+    ]
   ]
 };

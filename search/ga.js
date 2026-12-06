@@ -6381,6 +6381,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por servicios prestados en materia de"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "garantizan": [
@@ -11727,6 +11733,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-53",
       "Artículo 53. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title6",
+      "art-82",
+      "Artículo 82. Orden del día."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-39",
+      "Artículo 39. Condiciones generales para el otorgamiento"
     ]
   ],
   "garantizando": [
@@ -21103,6 +21121,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title9",
+      "art-183",
+      "Artículo 183. Compañías suministradoras de servicios pú"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-117",
+      "Artículo 117. Determinaciones en suelo urbano."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-124",
+      "Artículo 124. Determinaciones."
     ]
   ],
   "ganaderia": [
@@ -22103,6 +22139,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-58",
       "Artículo 58. Definición y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title7",
+      "art-137",
+      "Artículo 137. Programas de acogida lingüística."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title3",
+      "art-75",
+      "Artículo 75. Competencias de los ayuntamientos."
     ]
   ],
   "gases": [
@@ -26499,6 +26547,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-58",
       "Artículo 58. Las agencias de viajes."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title3",
+      "art-81",
+      "Artículo 81. Colaboración con el Ministerio Fiscal."
+    ],
+    [
+      "BOE-A-2015-4747",
+      "title3",
+      "art-14",
+      "Artículo 14. Información para la venta en primera trans"
     ]
   ],
   "garantes": [
@@ -28229,6 +28289,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-10",
       "Artículo 10. Tipos de gravamen generales en operaciones"
+    ],
+    [
+      "BOE-A-2015-4747",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "galvanicos": [
@@ -30735,6 +30801,318 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-1983-23788",
+      "title2",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title1",
+      "art-2",
+      "Artículo 2. Sistema gallego de servicios sociales."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos del sistema gallego de servicios "
+    ],
+    [
+      "BOE-A-2009-807",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales de los servicios socia"
+    ],
+    [
+      "BOE-A-2009-807",
+      "title1",
+      "art-5",
+      "Artículo 5. Titulares del derecho de acceso a los servi"
+    ],
+    [
+      "BOE-A-2009-807",
+      "title1",
+      "art-6",
+      "Artículo 6. Derechos de las personas en relación con lo"
+    ],
+    [
+      "BOE-A-2009-807",
+      "title1",
+      "art-7",
+      "Artículo 7. Deberes de las personas con relación a los "
+    ],
+    [
+      "BOE-A-2009-807",
+      "title2",
+      "art-8",
+      "Artículo 8. Estructura básica de los servicios sociales"
+    ],
+    [
+      "BOE-A-2009-807",
+      "title2",
+      "art-9",
+      "Artículo 9. De los servicios sociales comunitarios."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title2",
+      "art-11",
+      "Artículo 11. Funciones de los servicios sociales comuni"
+    ],
+    [
+      "BOE-A-2009-807",
+      "title2",
+      "art-12",
+      "Artículo 12. De los servicios sociales comunitarios esp"
+    ],
+    [
+      "BOE-A-2009-807",
+      "title2",
+      "art-16",
+      "Artículo 16. Continuidad de los niveles de actuación so"
+    ],
+    [
+      "BOE-A-2009-807",
+      "title2",
+      "art-18",
+      "Artículo 18. Definición."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title2",
+      "art-20",
+      "Artículo 20. Servicios y actuaciones de naturaleza mate"
+    ],
+    [
+      "BOE-A-2009-807",
+      "title2",
+      "art-21",
+      "Artículo 21. Prestaciones económicas."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title2",
+      "art-24",
+      "Artículo 24. Profesional de referencia."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title2",
+      "art-27",
+      "Artículo 27. Formación permanente."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title4",
+      "art-40",
+      "Artículo 40. Consejo Gallego de Bienestar Social."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title4",
+      "art-43",
+      "Artículo 43. Participación ciudadana y de las personas "
+    ],
+    [
+      "BOE-A-2009-807",
+      "title5",
+      "art-44",
+      "Artículo 44. De las áreas sociales."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title5",
+      "art-46",
+      "Artículo 46. Finalidad y contenido básico del Plan estr"
+    ],
+    [
+      "BOE-A-2009-807",
+      "title6",
+      "art-49",
+      "Artículo 49. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title6",
+      "art-50",
+      "Artículo 50. Establecimiento de criterios de calidad de"
+    ],
+    [
+      "BOE-A-2009-807",
+      "title6",
+      "art-51",
+      "Artículo 51. Plan de calidad."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title7",
+      "art-52",
+      "Artículo 52. Fuentes de financiación."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title7",
+      "art-54",
+      "Artículo 54. Financiación por las entidades locales."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title7",
+      "art-56",
+      "Artículo 56. Aportaciones de las personas usuarias."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title8",
+      "art-60",
+      "Artículo 60. Competencias de los ayuntamientos."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title12",
+      "art-103",
+      "Artículo 103. Valoración."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title2",
+      "art-12",
+      "Artículo 12. Consejo Forestal de Galicia."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title4",
+      "art-72",
+      "Artículo 72. Plan forestal de Galicia."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title4",
+      "art-81",
+      "Artículo 81. Aprobación y efectos de los instrumentos d"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title4",
+      "art-83",
+      "Artículo 83. Incumplimiento del instrumento de ordenaci"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title8",
+      "art-106",
+      "Artículo 106. De la educación."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title8",
+      "art-108",
+      "Artículo 108. Programas de divulgación."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title11",
+      "art-123",
+      "Artículo 123. Contratos temporales de gestión pública."
+    ],
+    [
+      "BOE-A-2016-8275",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2016-8275",
+      "title1",
+      "art-4",
+      "Artículo 4. Evaluación."
+    ],
+    [
+      "BOE-A-2016-8275",
+      "title2",
+      "art-5",
+      "Artículo 5. Objetivo central."
+    ],
+    [
+      "BOE-A-2016-8275",
+      "title2",
+      "art-7",
+      "Artículo 7. Objetivos instrumentales."
+    ],
+    [
+      "BOE-A-2016-8275",
+      "title2",
+      "art-10",
+      "Artículo 10. Aprobación y vigencia."
+    ],
+    [
+      "BOE-A-2016-8275",
+      "title2",
+      "art-11",
+      "Artículo 11. Seguimiento."
+    ],
+    [
+      "BOE-A-2016-8275",
+      "title2",
+      "art-12",
+      "Artículo 12. Ejecución."
+    ],
+    [
+      "BOE-A-2016-8275",
+      "title3",
+      "art-13",
+      "Artículo 13. Proyecto técnico."
+    ],
+    [
+      "BOE-A-2016-8275",
+      "title3",
+      "art-14",
+      "Artículo 14. Estadística oficial."
+    ],
+    [
+      "BOE-A-2016-8275",
+      "title3",
+      "art-19",
+      "Artículo 19. Cooperación, colaboración y asistencia en "
+    ],
+    [
+      "BOE-A-2016-8275",
+      "title3",
+      "art-20",
+      "Artículo 20. Planificación."
+    ],
+    [
+      "BOE-A-2016-8275",
+      "title3",
+      "art-21",
+      "Artículo 21. Creación de registros y sistemas de inform"
+    ],
+    [
+      "BOE-A-2016-8275",
+      "title3",
+      "art-22",
+      "Artículo 22. Inventario de operaciones y actividades es"
+    ],
+    [
+      "BOE-A-2016-8275",
+      "title3",
+      "art-25",
+      "Artículo 25. Modificaciones."
     ]
   ],
   "gallega": [
@@ -30959,6 +31337,174 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-1983-23788",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title1",
+      "art-2",
+      "Artículo 2. Sistema gallego de servicios sociales."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos del sistema gallego de servicios "
+    ],
+    [
+      "BOE-A-2009-807",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales de los servicios socia"
+    ],
+    [
+      "BOE-A-2009-807",
+      "title2",
+      "art-17",
+      "Artículo 17. Tarjeta social gallega."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title3",
+      "art-34",
+      "Artículo 34. Creación y naturaleza."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title3",
+      "art-35",
+      "Artículo 35. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title3",
+      "art-36",
+      "Artículo 36. Funciones."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title3",
+      "art-37",
+      "Artículo 37. Recursos."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title3",
+      "art-38",
+      "Artículo 38. Régimen de personal."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title3",
+      "art-39",
+      "Artículo 39. Régimen financiero y presupuestario."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title4",
+      "art-40",
+      "Artículo 40. Consejo Gallego de Bienestar Social."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title5",
+      "art-45",
+      "Artículo 45. Plan estratégico de servicios sociales."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title8",
+      "art-65",
+      "Artículo 65. Comisión Interdepartamental de Servicios S"
+    ],
+    [
+      "BOE-A-2007-13828",
+      "title1",
+      "art-15",
+      "Artículo 15. Publicidad de las subvenciones concedidas."
+    ],
+    [
+      "BOE-A-2007-13828",
+      "title2",
+      "art-20",
+      "Artículo 20. Iniciación."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title2",
+      "art-12",
+      "Artículo 12. Consejo Forestal de Galicia."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-27",
+      "Artículo 27. Declaración de montes de utilidad pública."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-70",
+      "Artículo 70. Concentración parcelaria en terrenos fores"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title4",
+      "art-72",
+      "Artículo 72. Plan forestal de Galicia."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title5",
+      "art-95",
+      "Artículo 95. De la biomasa forestal."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title7",
+      "art-103",
+      "Artículo 103. Estadística forestal gallega."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title11",
+      "art-122-bis",
+      "Artículo 122 bis. Objeto de las agrupaciones forestales"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title11",
+      "art-122-quater",
+      "Artículo 122 quater. Del reconocimiento de las agrupaci"
+    ],
+    [
+      "BOE-A-2016-8275",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-8275",
+      "title2",
+      "art-5",
+      "Artículo 5. Objetivo central."
     ]
   ],
   "gallegos": [
@@ -30985,6 +31531,66 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales de los servicios socia"
+    ],
+    [
+      "BOE-A-2009-807",
+      "title1",
+      "art-5",
+      "Artículo 5. Titulares del derecho de acceso a los servi"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de la Ley."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title1",
+      "art-5",
+      "Artículo 5. Función social de los montes."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title2",
+      "art-12",
+      "Artículo 12. Consejo Forestal de Galicia."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title7",
+      "art-99",
+      "Artículo 99. La cadena monte-industria."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title7",
+      "art-102",
+      "Artículo 102. Registro de Empresas del Sector Forestal."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title11",
+      "art-119",
+      "Artículo 119. De las acciones de fomento forestal."
     ]
   ],
   "gallegas": [
@@ -31023,6 +31629,60 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales de los servicios socia"
+    ],
+    [
+      "BOE-A-2009-807",
+      "title1",
+      "art-5",
+      "Artículo 5. Titulares del derecho de acceso a los servi"
+    ],
+    [
+      "BOE-A-2009-807",
+      "title2",
+      "art-16",
+      "Artículo 16. Continuidad de los niveles de actuación so"
+    ],
+    [
+      "BOE-A-2009-807",
+      "title2",
+      "art-26",
+      "Artículo 26. Fomento de la formación e investigación."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title3",
+      "art-29",
+      "Artículo 29. Formas de prestación de los servicios soci"
+    ],
+    [
+      "BOE-A-2009-807",
+      "title4",
+      "art-40",
+      "Artículo 40. Consejo Gallego de Bienestar Social."
+    ],
+    [
+      "BOE-A-2007-13828",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title7",
+      "art-100",
+      "Artículo 100. Mesa de la Madera."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title8",
+      "art-109",
+      "Artículo 109. Investigación."
     ]
   ],
   "galleguidad": [
@@ -32517,6 +33177,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title11",
       "art-58",
       "Artículo 58. Tipos de gravamen aplicables a las operaci"
+    ],
+    [
+      "BOE-A-2015-4747",
+      "title4",
+      "art-41",
+      "Artículo 41. Arrendamiento."
     ]
   ],
   "gastronomia": [
@@ -36235,6 +36901,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-6",
       "Artículo 6. Red Nacional de la PAC."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title12",
+      "art-100",
+      "Artículo 100. Presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title4",
+      "art-81",
+      "Artículo 81. Aprobación y efectos de los instrumentos d"
     ]
   ],
   "gateway": [
@@ -36439,6 +37117,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-62",
       "Artículo 62. Tasas relativas al ejercicio de acciones c"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-38",
+      "Artículo 38. Normas para las modalidades de caza mayor."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title11",
+      "art-84",
+      "Artículo 84. Infracciones graves."
     ]
   ],
   "gamba": [
@@ -37743,6 +38433,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-24",
       "Artículo 24. De las colonias felinas."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title2",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "gala": [
@@ -38595,6 +39291,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title7",
+      "art-103",
+      "Artículo 103. Estadística forestal gallega."
     ]
   ],
   "galgas": [
@@ -39151,6 +39859,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-51",
       "Artículo 51. Medidas de protección para determinadas es"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-35",
+      "Artículo 35. Utilización de perros."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-51",
+      "Artículo 51. Medidas de protección para determinadas es"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-57",
+      "Artículo 57. Cerramientos."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-68",
+      "Artículo 68. Competiciones y exhibiciones."
     ]
   ],
   "gasteiz": [
@@ -39423,6 +40155,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21019",
+      "title3",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 16/2015, de 23 de a"
     ]
   ],
   "ganen": [
@@ -39593,6 +40331,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title12",
       "art-114",
       "Artículo 114. Artes de pesca prohibidas."
+    ],
+    [
+      "BOE-A-2022-21019",
+      "title3",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 16/2015, de 23 de a"
     ]
   ],
   "gallinero": [
@@ -39735,6 +40479,42 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title12",
       "art-114",
       "Artículo 114. Artes de pesca prohibidas."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title1",
+      "art-4",
+      "Artículo 4. Compatibilidad con otras actividades."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-35",
+      "Artículo 35. Utilización de perros."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-38",
+      "Artículo 38. Normas para las modalidades de caza mayor."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-40",
+      "Artículo 40. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-50",
+      "Artículo 50. Otras medidas de protección generales."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title11",
+      "art-84",
+      "Artículo 84. Infracciones graves."
     ]
   ],
   "gaj": [
@@ -40587,6 +41367,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-5",
       "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "garse": [
@@ -40831,6 +41617,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-51",
       "Artículo 51. Medidas de protección para determinadas es"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title2",
+      "art-9",
+      "Artículo 9. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-51",
+      "Artículo 51. Medidas de protección para determinadas es"
     ]
   ],
   "garra": [
@@ -40839,6 +41637,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-36",
       "Artículo 36. Empleo de aves de cetrería, hurones y otro"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-36",
+      "Artículo 36. Utilización de aves de cetrería y hurones."
     ]
   ],
   "garlitos": [
@@ -40863,6 +41667,64 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-68",
       "Artículo 68. Modificación de la Ley 6/1998, de 18 de ju"
+    ]
+  ],
+  "gazteriaren": [
+    [
+      "BOE-A-2022-8832",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title1",
+      "art-6",
+      "Artículo 6. Derechos de todas las personas jóvenes."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title2",
+      "art-7",
+      "Artículo 7. Corresponsabilidad de las administraciones "
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-19",
+      "Artículo 19. La Estrategia Vasca en materia de Juventud"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title4",
+      "art-33",
+      "Artículo 33. Fomento de la participación."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title4",
+      "art-38",
+      "Artículo 38. Interlocución de la juventud con la Admini"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title5",
+      "art-48",
+      "Artículo 48. Órgano de Coordinación Interinstitucional "
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title5",
+      "art-49",
+      "Artículo 49. Comisión Interdepartamental de Juventud de"
+    ]
+  ],
+  "gazte": [
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-32",
+      "Artículo 32. Sistemas de identificación."
     ]
   ]
 };

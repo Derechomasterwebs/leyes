@@ -61,6 +61,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-24",
       "Artículo 24. Los recursos turísticos."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-48",
+      "Artículo 48. Condiciones básicas de accesibilidad en bi"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-63",
+      "Artículo 63. Establecimientos comerciales de venta o su"
     ]
   ],
   "ferroviarias": [
@@ -6793,6 +6811,42 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-69",
       "Artículo 69. Prohibiciones."
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title2",
+      "art-18",
+      "Artículo 18. Domingos y otros festivos de apertura come"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-44",
+      "Artículo 44. Derecho al ocio y al deporte."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-48",
+      "Artículo 48. Servicios de comunicación audiovisual."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title6",
+      "art-53",
+      "Artículo 53. Prestación del servicio."
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos del menor como usuario de los serv"
+    ],
+    [
+      "BOE-A-2000-21563",
+      "title3",
+      "art-28",
+      "Artículo 28. Horario general de apertura y cierre de es"
     ]
   ],
   "fenomenos": [
@@ -7605,6 +7659,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-145",
       "Artículo 145. Fondo para la Transición Ecológica."
+    ],
+    [
+      "BOE-A-2015-4747",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios rectores de la política de vivie"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-65",
+      "Artículo 65. Restauración hidrológico-forestal."
     ]
   ],
   "fechadas": [
@@ -7699,6 +7765,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title8",
       "art-118",
       "Artículo 118. Potestad jurisdiccional deportiva en el á"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title5",
+      "art-88",
+      "Artículo 88. Servicios del monte."
     ]
   ],
   "federacion": [
@@ -13421,6 +13493,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-63",
+      "Artículo 63. Establecimientos comerciales de venta o su"
     ]
   ],
   "feria": [
@@ -15717,6 +15795,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-31",
       "Artículo 31. Medidas en materia de subvenciones y contr"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-35",
+      "Artículo 35. Derecho a la prevención y la protección co"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-20",
+      "Artículo 20. Líneas de intervención de la Estrategia Va"
     ]
   ],
   "fedatario": [
@@ -17023,6 +17113,30 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-68",
       "Artículo 68. Agricultura, ganadería, pesca y gestión fo"
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title2",
+      "art-5",
+      "Artículo 5. Laboreo del suelo y erosión."
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title2",
+      "art-6",
+      "Artículo 6. Limitación de la actividad agrícola en terr"
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title2",
+      "art-14",
+      "Artículo 14. Prohibición del uso de fertilizantes de so"
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title5",
+      "art-23",
+      "Artículo 23. Infracciones."
     ]
   ],
   "fermentada": [
@@ -17339,6 +17453,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title10",
       "art-50",
       "Artículo 50. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-53",
+      "Artículo 53. Establecimientos y espectáculos públicos."
     ]
   ],
   "feder": [
@@ -19445,6 +19565,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-83",
       "Artículo 83. Definiciones."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-62",
+      "Artículo 62. Entidades colaboradoras."
     ]
   ],
   "federada": [
@@ -19727,6 +19853,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title8",
       "art-139",
       "Artículo 139. Extinción de la responsabilidad."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title4",
+      "art-18",
+      "Artículo 18. Definición."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title2",
+      "art-15",
+      "Artículo 15. Deporte."
     ]
   ],
   "federados": [
@@ -20273,6 +20411,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-38",
       "Artículo 38. Impulso a la gestión forestal sostenible y"
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title2",
+      "art-15",
+      "Artículo 15. Deporte."
     ]
   ],
   "fehacientes": [
@@ -20793,6 +20937,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-34",
       "Artículo 34. Horario de los establecimientos."
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title2",
+      "art-18",
+      "Artículo 18. Domingos y otros festivos de apertura come"
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title4",
+      "art-62",
+      "Artículo 62. Infracciones graves."
     ]
   ],
   "ferreas": [
@@ -21029,6 +21185,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-143",
       "Artículo 143. Deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title4",
+      "art-22",
+      "Artículo 22. Cotos de caza."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title4",
+      "art-30",
+      "Artículo 30. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title8",
+      "art-69",
+      "Artículo 69. Control poblacional de especies cinegética"
     ]
   ],
   "ferrea": [
@@ -21425,6 +21599,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-51",
       "Artículo 51. Biorresiduos."
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibición de apilamiento temporal de esti"
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title5",
+      "art-23",
+      "Artículo 23. Infracciones."
     ]
   ],
   "fechado": [
@@ -24597,6 +24783,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-68",
       "Artículo 68. Agricultura, ganadería, pesca y gestión fo"
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibición de apilamiento temporal de esti"
     ]
   ],
   "ferreteria": [
@@ -24953,6 +25145,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-51",
       "Artículo 51."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title1",
+      "art-8",
+      "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-1984-1668",
+      "title2",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1984-1668",
+      "title3",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "fechara": [
@@ -25491,6 +25701,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-42",
       "Artículo 42. Criterios para el otorgamiento de recursos"
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title9",
+      "art-49",
+      "Artículo 49. Promoción exterior."
     ]
   ],
   "fechando": [
@@ -25831,6 +26047,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-24",
       "Artículo 24. Los recursos turísticos."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-17",
+      "Artículo 17. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title4",
+      "art-44",
+      "Artículo 44. Entidades juveniles."
     ]
   ],
   "festividad": [
@@ -26983,6 +27211,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-66",
       "Artículo 66. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title1",
+      "art-8",
+      "Artículo 8. Definiciones."
     ]
   ],
   "feve": [
@@ -27539,6 +27773,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2022-21019",
+      "title3",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 16/2015, de 23 de a"
     ]
   ],
   "federarse": [
@@ -27575,6 +27815,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-14",
       "Artículo 14. Requisitos sobre la paralización de la act"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-19",
+      "Artículo 19. Acontecimientos accesibles."
     ]
   ],
   "festejo": [
@@ -28275,6 +28521,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-37",
       "Artículo 37. La Comisión técnica de la renta social gar"
+    ],
+    [
+      "BOE-A-2017-10495",
+      "title2",
+      "art-13",
+      "Artículo 13. Consejo de la Industria de las Illes Balea"
     ]
   ],
   "feminizados": [
@@ -28743,6 +28995,22 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-10",
       "Artículo 10. Autenticación."
+    ]
+  ],
+  "federativamente": [
+    [
+      "BOE-A-2016-4956",
+      "title2",
+      "art-8",
+      "Artículo 8. Cuota."
+    ]
+  ],
+  "febriles": [
+    [
+      "BOE-A-2026-992",
+      "title2",
+      "art-12",
+      "Artículo 12. Limitaciones del derecho de acceso al ento"
     ]
   ]
 };

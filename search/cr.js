@@ -12637,6 +12637,36 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios de la acción voluntaria."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-17",
+      "Artículo 17. Objetivos y características del bachillera"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-21",
+      "Artículo 21. Finalidades del sistema integrado de forma"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-123",
+      "Artículo 123. Currículum educativo."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores generales de las políti"
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title2",
+      "art-11",
+      "Artículo 11. Consumo."
     ]
   ],
   "criticos": [
@@ -16511,6 +16541,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-24",
       "Artículo 24. Tráfico y exclusividad de tráfico."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2000-21563",
+      "title3",
+      "art-28",
+      "Artículo 28. Horario general de apertura y cierre de es"
     ]
   ],
   "crearse": [
@@ -19121,6 +19163,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-46",
       "Artículo 46. Formas de provisión de los puestos singula"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-134",
+      "Artículo 134. Tutela del niño, niña o adolescente."
     ]
   ],
   "creados": [
@@ -21315,6 +21363,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-71",
       "Artículo 71. Derecho a participar en la vida cultural."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title2",
+      "art-7",
+      "Artículo 7. Actuaciones en el desarrollo de las polític"
     ]
   ],
   "crueldad": [
@@ -21383,6 +21437,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title9",
       "art-42",
       "Artículo 42. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title3",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title6",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "creencias": [
@@ -22033,6 +22105,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-8",
       "Artículo 8. Derechos de los voluntarios."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title7",
+      "art-53",
+      "Artículo 53. Infracciones con carácter general en mater"
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores generales de las políti"
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title2",
+      "art-5",
+      "Artículo 5. Fines de las políticas transversales."
     ]
   ],
   "creatividad": [
@@ -22593,6 +22683,54 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-16",
       "Artículo 16. Fomento del emprendimiento en el ámbito de"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales, pedagógicos y organiz"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-12",
+      "Artículo 12. Objetivos y características de la educació"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-123",
+      "Artículo 123. Currículum educativo."
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title6",
+      "art-36",
+      "Artículo 36. Líneas fundamentales de la acción instituc"
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores generales de las políti"
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title3",
+      "art-30",
+      "Artículo 30. Conceptos generales."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title3",
+      "art-42",
+      "Artículo 42. Tipos de actividades."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "crimen": [
@@ -23859,6 +23997,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title9",
       "art-80",
       "Artículo 80. Dotación Presupuestaria del Fondo Estratég"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title5",
+      "art-51",
+      "Artículo 51. Plantillas presupuestarias."
     ]
   ],
   "criticas": [
@@ -24671,6 +24815,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-14",
       "Artículo 14. Supuestos excluidos de la evaluación ambie"
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title6",
+      "art-81",
+      "Artículo 81. Atención de las urgencias y emergencias sa"
     ]
   ],
   "criados": [
@@ -27581,6 +27731,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title10",
       "art-168",
       "Artículo 168. Principios de la potestad disciplinaria."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title4",
+      "art-22-bis",
+      "Artículo 22 bis. Escala facultativa técnica."
     ]
   ],
   "credenciales": [
@@ -27919,6 +28075,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-66-ter",
       "Artículo 66 ter. Sesión de constitución de la junta vec"
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title7",
+      "art-65",
+      "Artículo 65. Facultades de inspección y desarrollo de l"
+    ],
+    [
+      "BOE-A-1991-7743",
+      "title6",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "creaciones": [
@@ -28557,6 +28725,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-40",
       "Artículo 40. Obligaciones de los productores de residuo"
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title7",
+      "art-103",
+      "Artículo 103. Ejecución de la sanción."
     ]
   ],
   "creciente": [
@@ -28805,6 +28979,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-9",
       "Artículo 9. Concepto y tipos."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-125",
+      "Artículo 125. Excepcionalidad de la repetición de curso"
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores y líneas de actuación."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title5",
+      "art-202",
+      "Artículo 202. Disponibilidad de medios y recursos."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "cruzadas": [
@@ -29127,6 +29325,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-32",
       "Artículo 32. Deducciones autonómicas a aplicar sobre la"
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title6",
+      "art-36",
+      "Artículo 36. Líneas fundamentales de la acción instituc"
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title7",
+      "art-37",
+      "Artículo 37. Competencias."
     ]
   ],
   "critica": [
@@ -29771,6 +29981,42 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidad y objetivos."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-14",
+      "Artículo 14. Objetivos y características de la educació"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-122",
+      "Artículo 122. Aspectos que debe incluir el PEC."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-123",
+      "Artículo 123. Currículum educativo."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidades."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-135",
+      "Artículo 135. Tramitación urgente del procedimiento."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-20",
+      "Artículo 20. Líneas de intervención de la Estrategia Va"
     ]
   ],
   "crecidas": [
@@ -30489,6 +30735,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-20",
       "Artículo 20. Servicios del sistema público de servicios"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-121",
+      "Artículo 121. Concepto y situaciones de desamparo."
     ]
   ],
   "criaderos": [
@@ -31103,6 +31355,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title18",
       "art-184",
       "Artículo 184. Infracciones."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title11",
+      "art-83",
+      "Artículo 83. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title11",
+      "art-84",
+      "Artículo 84. Infracciones graves."
     ]
   ],
   "croacia": [
@@ -32545,6 +32809,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "creativo": [
@@ -32697,6 +32967,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-40",
       "Artículo 40. Empoderamiento de las personas consumidora"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-21",
+      "Artículo 21. Finalidades del sistema integrado de forma"
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title2",
+      "art-10",
+      "Artículo 10. Cultura."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-20",
+      "Artículo 20. Líneas de intervención de la Estrategia Va"
     ]
   ],
   "cruzamientos": [
@@ -33175,6 +33463,42 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-67",
       "Artículo 67. Cotos colaboradores."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-24",
+      "Artículo 24. Obligaciones de los padres y madres o las "
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-93",
+      "Artículo 93. Criterios de actuación."
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title5",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-35",
+      "Artículo 35. Utilización de perros."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-63",
+      "Artículo 63. Cotos colaboradores."
     ]
   ],
   "criminalizacion": [
@@ -33539,6 +33863,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-76",
       "Artículo 76. Definición de actuación arqueológica."
+    ],
+    [
+      "BOE-A-2016-8275",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cre": [
@@ -34513,6 +34843,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-6",
       "Artículo 6. Obligaciones de las personas responsables l"
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "criadoras": [
@@ -34739,6 +35075,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title13",
       "art-77",
       "Artículo 77. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title7",
+      "art-75",
+      "Artículo 75. Zonas de marisqueo, especies permitidas y "
+    ],
+    [
+      "BOE-A-2022-21019",
+      "title3",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 16/2015, de 23 de a"
     ]
   ],
   "cruciales": [
@@ -35119,6 +35473,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-21",
       "Artículo 21. Recogida de animales de compañía perdidos,"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-104",
+      "Artículo 104. Concepto y situaciones de riesgo."
     ]
   ],
   "cronograma": [
@@ -35569,6 +35929,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-21",
       "Artículo 21. Zonas de gran afluencia turística."
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title2",
+      "art-22",
+      "Artículo 22. Circunstancias para la declaración de zona"
     ]
   ],
   "creativos": [
@@ -35595,6 +35961,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-7",
       "Artículo 7. Misión del estudio."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos de todas las personas jóvenes."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title2",
+      "art-7",
+      "Artículo 7. Corresponsabilidad de las administraciones "
     ]
   ],
   "crien": [
@@ -36319,6 +36697,42 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title18",
       "art-184",
       "Artículo 184. Infracciones."
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title2",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title3",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title6",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-50",
+      "Artículo 50. Otras medidas de protección generales."
     ]
   ],
   "criadora": [
@@ -36553,6 +36967,36 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-5",
       "Artículo 5. Cláusula general antidiscriminatoria."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-171",
+      "Artículo 171. Derechos de los niños, niñas y adolescent"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title5",
+      "art-219",
+      "Artículo 219. Derechos de las personas menores de edad "
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title1",
+      "art-6",
+      "Artículo 6. Derechos de todas las personas jóvenes."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales de los servicios socia"
+    ],
+    [
+      "BOE-A-2009-807",
+      "title1",
+      "art-6",
+      "Artículo 6. Derechos de las personas en relación con lo"
     ]
   ],
   "criador": [
@@ -38653,6 +39097,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-5",
       "Artículo 5. Revocación y suspensión de los certificados"
+    ],
+    [
+      "BOE-A-2015-9208",
+      "title3",
+      "art-18",
+      "Artículo 18. Modificación de la Ley 26/2010."
     ]
   ],
   "cristo": [
@@ -39449,6 +39899,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-20",
       "Artículo 20. Criterios de selección."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title4",
+      "art-22-bis",
+      "Artículo 22 bis. Escala facultativa técnica."
     ]
   ],
   "criteria": [
@@ -39547,6 +40003,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-21019",
+      "title3",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 16/2015, de 23 de a"
     ]
   ],
   "crearen": [
@@ -39925,6 +40387,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title3",
+      "art-23",
+      "Artículo 23. Estudio de Integración Paisajística para a"
     ]
   ],
   "crataegus": [
@@ -40053,6 +40521,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-105",
       "Artículo 105. Concepto."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-135",
+      "Artículo 135. Tramitación urgente del procedimiento."
     ]
   ],
   "cristianofobia": [
@@ -40321,6 +40795,38 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-12",
       "Artículo 12. Municipios de preferente localización."
+    ]
+  ],
+  "crestas": [
+    [
+      "BOE-A-2025-14378",
+      "title2",
+      "art-13",
+      "Artículo 13. Criterios generales de ordenación e integr"
+    ]
+  ],
+  "crecientemente": [
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-20",
+      "Artículo 20. Líneas de intervención de la Estrategia Va"
+    ]
+  ],
+  "crecientes": [
+    [
+      "BOE-A-1984-1668",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ]
+  ],
+  "creciendo": [
+    [
+      "BOE-A-1984-1668",
+      "title2",
+      "art-6",
+      "Artículo 6."
     ]
   ]
 };

@@ -397,6 +397,18 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title8",
       "art-92-bis",
       "Artículo 92 bis. Obligaciones de las entidades colabora"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title11",
+      "art-269-quater",
+      "Artículo 269 quater. Habilitación como entidad colabora"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title11",
+      "art-269-2",
+      "Artículo 269 nonies. Registro."
     ]
   ],
   "iet": [
@@ -825,6 +837,12 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title3",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-107",
+      "Artículo 107. Tipología de centros públicos."
     ]
   ],
   "ie2020": [

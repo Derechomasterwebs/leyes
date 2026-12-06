@@ -7141,6 +7141,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title5",
       "art-104",
       "Artículo 104. Prevención y detección de enfermedades y "
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-20",
+      "Artículo 20. Líneas de intervención de la Estrategia Va"
     ]
   ],
   "ecosistemas": [
@@ -8225,6 +8231,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-7",
       "Artículo 7. Planificación estratégica."
+    ],
+    [
+      "BOE-A-1984-1668",
+      "title2",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "eco": [
@@ -8943,6 +8955,30 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title5",
       "art-38",
       "Artículo 38. Medidas de conservación en la red «Natura "
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title2",
+      "art-10",
+      "Artículo 10. Red balear de espacios marinos protegidos."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title1",
+      "art-8",
+      "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title4",
+      "art-74",
+      "Artículo 74. Planes de ordenación de los recursos fores"
     ]
   ],
   "ecologicos": [
@@ -12005,6 +12041,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-145",
       "Artículo 145. Fondo para la Transición Ecológica."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title1",
+      "art-8",
+      "Artículo 8. Definiciones."
     ]
   ],
   "ecoinnovacion": [
@@ -13237,6 +13279,36 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title6",
       "art-95",
       "Artículo 95. Objetivos."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas de conservación y gestión."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-51",
+      "Artículo 51. Centros sanitarios de atención primaria y "
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-23",
+      "Artículo 23. Red Vasca para la Emancipación Juvenil."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title6",
+      "art-98",
+      "Artículo 98. Pistas forestales."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title13",
+      "art-133",
+      "Artículo 133. Obligación de reparar."
     ]
   ],
   "ecr": [
@@ -16265,6 +16337,24 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title5",
       "art-140",
       "Artículo 140. Convenios."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title5",
+      "art-26",
+      "Artículo 26. Requisitos para la puesta en marcha y func"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-117",
+      "Artículo 117. Determinaciones en suelo urbano."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-124",
+      "Artículo 124. Determinaciones."
     ]
   ],
   "ecoarqueologicas": [
@@ -16847,6 +16937,14 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-37",
       "Artículo 37. Decretos legislativos."
+    ]
+  ],
+  "ecoetiquetas": [
+    [
+      "BOE-A-2013-12688",
+      "title5",
+      "art-57",
+      "Artículo 57. Objetivos."
     ]
   ]
 };

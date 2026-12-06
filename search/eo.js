@@ -445,6 +445,12 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title2",
       "art-3",
       "Artículo 3. Conformidad de las solicitudes de autorizac"
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title2",
+      "art-13",
+      "Artículo 13. Criterios generales de ordenación e integr"
     ]
   ],
   "eolicas": [
@@ -583,6 +589,12 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title1",
       "art-14",
       "Artículo 14. Entidad colaboradora."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-107",
+      "Artículo 107. Tipología de centros públicos."
     ]
   ],
   "eori": [
@@ -703,6 +715,12 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title4",
       "art-96",
       "Artículo 96. Contenido."
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title2",
+      "art-13",
+      "Artículo 13. Criterios generales de ordenación e integr"
     ]
   ],
   "eot": [

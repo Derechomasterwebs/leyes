@@ -2935,6 +2935,30 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
+    ],
+    [
+      "BOE-A-2007-8712",
+      "title2",
+      "art-7",
+      "Artículo 7. Cuerpos especiales."
+    ],
+    [
+      "BOE-A-2007-8712",
+      "title2",
+      "art-10",
+      "Artículo 10. Escalas del cuerpo ayudante facultativo."
+    ],
+    [
+      "BOE-A-2007-8712",
+      "title3",
+      "art-21",
+      "Artículo 21. Titulaciones de acceso a las escalas del c"
+    ],
+    [
+      "BOE-A-2007-8712",
+      "title4",
+      "art-33",
+      "Artículo 33. Funciones del cuerpo ayudante facultativo "
     ]
   ],
   "ayudar": [
@@ -3609,6 +3633,18 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title9",
       "art-77",
       "Artículo 77. Objeto del Fondo Estratégico Municipal de "
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title11",
+      "art-96",
+      "Artículo 96. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-31",
+      "Artículo 31. Medidas para garantizar la difusión, el de"
     ]
   ],
   "ayuntamiento": [
@@ -5385,6 +5421,30 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidades."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-60",
+      "Artículo 60. Información digital."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title7",
+      "art-84",
+      "Artículo 84. Funciones del Instituto Vasco de Administr"
+    ],
+    [
+      "BOE-A-2015-4747",
+      "title6",
+      "art-57",
+      "Artículo 57. Entidades financieras colaboradoras y Bols"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title1",
+      "art-12",
+      "Artículo 12. Coordinación administrativa y promoción de"
     ]
   ],
   "ayude": [
@@ -5543,6 +5603,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title4",
       "art-135",
       "Artículo 135. Actuaciones de promoción."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title14",
+      "art-187",
+      "Artículo 187. Perfiles lingüísticos y planes de normali"
     ]
   ],
   "ayudara": [
@@ -5601,6 +5667,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-37",
       "Artículo 37. Responsabilidad en la crianza y la formaci"
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title3",
+      "art-40",
+      "Artículo 40. Carné Joven Europeo."
     ]
   ],
   "ayudando": [
@@ -5669,6 +5741,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title4",
       "art-28",
       "Artículo 28. Obligaciones de las personas mediadoras."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title4",
+      "art-56",
+      "Artículo 56. Turismo marinero."
     ]
   ],
   "ayamonte": [
@@ -5893,6 +5971,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidad."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-24",
+      "Artículo 24. Obligaciones de los padres y madres o las "
     ]
   ],
   "ayud": [
@@ -5937,6 +6021,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-30",
       "Artículo 30. Modificación de la Ley 14/2010, de 16 de d"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-33",
+      "Artículo 33. Derecho a decidir sobre la maternidad."
     ]
   ]
 };

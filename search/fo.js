@@ -13809,6 +13809,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-25",
       "Artículo 25. Características del Registro de Bienes del"
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-113",
+      "Artículo 113. Infracciones graves."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-119",
+      "Artículo 119. Infracciones graves."
     ]
   ],
   "formulados": [
@@ -14543,6 +14555,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title8",
       "art-92",
       "Artículo 92. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title5",
+      "art-56",
+      "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title5",
+      "art-57",
+      "Artículo 57. Infracciones muy graves."
     ]
   ],
   "formativas": [
@@ -17869,6 +17893,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-50",
       "Artículo 50. Principios generales."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-127",
+      "Artículo 127. Dirección de los centros educativos públi"
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title2",
+      "art-11",
+      "Artículo 11. Derecho a la información asistencial."
     ]
   ],
   "fondo": [
@@ -27359,6 +27395,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title7",
       "art-119",
       "Artículo 119. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones y restricciones al comercio."
     ]
   ],
   "formados": [
@@ -27985,6 +28027,36 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-39",
       "Artículo 39. Concepto."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones"
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title3",
+      "art-16",
+      "Artículo 16. Ordenación territorial en ámbitos paisajís"
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title3",
+      "art-17",
+      "Artículo 17. Determinación de paisajes relevantes."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-37",
+      "Artículo 37. Accesibilidad en las edificaciones de nuev"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title4",
+      "art-45",
+      "Artículo 45. Grupos de jóvenes."
     ]
   ],
   "foro": [
@@ -46353,6 +46425,30 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-54",
       "Artículo 54. Comisiones del Pleno."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-129",
+      "Artículo 129. Formación para la función directiva."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title6",
+      "art-226",
+      "Artículo 226. Objeto, funciones y composición."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title3",
+      "art-18",
+      "Artículo 18. Composición."
     ]
   ],
   "formal": [
@@ -47887,6 +47983,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-47",
       "Artículo 47. Fases de la gestión económica y financiera"
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title1",
+      "art-8",
+      "Artículo 8. Composición."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-159",
+      "Artículo 159. Derechos y deberes de las personas acoged"
     ]
   ],
   "formularan": [
@@ -49013,6 +49121,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title8",
       "art-29",
       "Artículo 29. Presentación y tramitación de las quejas y"
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title7",
+      "art-70",
+      "Artículo 70. Faltas leves."
+    ],
+    [
+      "BOE-A-2015-9208",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title6",
+      "art-92",
+      "Artículo 92. Infracciones muy graves."
     ]
   ],
   "fomente": [
@@ -49345,6 +49471,30 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-2",
       "Artículo 2. Normas subsidiarias y complementarias de pl"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-21",
+      "Artículo 21. Finalidades del sistema integrado de forma"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-115",
+      "Artículo 115. Principios y características de la autono"
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title4",
+      "art-18",
+      "Artículo 18. Definición."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title2",
+      "art-6",
+      "Artículo 6. Empleo, educación, formación y orientación "
     ]
   ],
   "formalizados": [
@@ -50241,6 +50391,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-39",
       "Artículo 39. Reconocimiento extrajudicial de créditos."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title5",
+      "art-52",
+      "Artículo 52. Oferta de empleo público."
     ]
   ],
   "foral": [
@@ -53273,6 +53429,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-133",
       "Artículo 133. Fines de la contabilidad."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-102",
+      "Artículo 102. Condiciones particulares de los usos perm"
     ]
   ],
   "forense": [
@@ -53971,6 +54133,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-51",
       "Artículo 51. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title6",
+      "art-53",
+      "Artículo 53. Prestación del servicio."
     ]
   ],
   "foros": [
@@ -59277,6 +59445,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-7",
       "Artículo 7. Deducción autonómica en concepto de inversi"
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title10",
+      "art-188",
+      "Artículo 188. Normas generales."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title12",
+      "art-114",
+      "Artículo 114. Procedimientos de coordinación sociosanit"
     ]
   ],
   "formulasen": [
@@ -60097,6 +60277,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-50",
       "Artículo 50. Revisiones técnicas periódicas de activida"
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title7",
+      "art-46",
+      "Artículo 46. Actas de inspección."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title7",
+      "art-53",
+      "Artículo 53. Infracciones con carácter general en mater"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-65",
+      "Artículo 65. Auditorios, teatros, cines y salones de ac"
     ]
   ],
   "formularse": [
@@ -63247,6 +63445,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-100",
       "Artículo 100. Funciones de la Inspección de Archivos."
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title5",
+      "art-52",
+      "Artículo 52. Funciones de inspección."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title7",
+      "art-65",
+      "Artículo 65. Facultades de inspección y desarrollo de l"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title6",
+      "art-52",
+      "Artículo 52. Potestad inspectora de las administracione"
     ]
   ],
   "forzoso": [
@@ -67437,6 +67653,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-21",
       "Artículo 21. Reagrupación familiar."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title13",
+      "art-132",
+      "Artículo 132. Criterios para la graduación de las sanci"
     ]
   ],
   "forzosos": [
@@ -67769,6 +67991,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title7",
       "art-96-bis",
       "Artículo 96 bis. Medidas de movilidad interadministrati"
+    ],
+    [
+      "BOE-A-2015-4747",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios rectores de la política de vivie"
     ]
   ],
   "formalizando": [
@@ -68229,6 +68457,144 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-28",
       "Artículo 28. Condiciones de la edificación."
+    ],
+    [
+      "BOE-A-2014-7535",
+      "title2",
+      "art-7",
+      "Artículo 7. Masa homogénea de financiación en el año ba"
+    ],
+    [
+      "BOE-A-2014-7535",
+      "title2",
+      "art-9",
+      "Artículo 9. Fondo interinsular de financiación de servi"
+    ],
+    [
+      "BOE-A-2014-7535",
+      "title2",
+      "art-10",
+      "Artículo 10. Fondo de compensación interinsular."
+    ],
+    [
+      "BOE-A-2014-7535",
+      "title3",
+      "art-13",
+      "Artículo 13. Masa no homogénea de financiación en el añ"
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title1",
+      "art-8",
+      "Artículo 8. Composición."
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title2",
+      "art-12",
+      "Artículo 12. Concepto de gran establecimiento comercial"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title4",
+      "art-71",
+      "Artículo 71. Órganos de representación del personal doc"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title4",
+      "art-79",
+      "Artículo 79. Consejos escolares insulares."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title8",
+      "art-152",
+      "Artículo 152. Organización y funcionamiento de la Inspe"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title9",
+      "art-161",
+      "Artículo 161. Direcciones territoriales de Educación."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias de los consejos insulares."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title5",
+      "art-23",
+      "Artículo 23. Definición."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title6",
+      "art-33",
+      "Artículo 33. Otros servicios."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title3",
+      "art-74",
+      "Artículo 74. Consejo Insular de Formentera."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title2",
+      "art-6",
+      "Artículo 6. Consejos."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title2",
+      "art-7",
+      "Artículo 7. Composición y competencia."
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title7",
+      "art-89",
+      "Artículo 89. Estructura."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title3",
+      "art-15",
+      "Artículo 15. Composición."
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title2",
+      "art-14",
+      "Artículo 14. Establecimiento de líneas de interés estra"
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title2",
+      "art-16",
+      "Artículo 16. Obligaciones de servicio público."
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title2",
+      "art-19",
+      "Artículo 19. Principios."
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title4",
+      "art-27",
+      "Artículo 27. Obligaciones."
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title5",
+      "art-28",
+      "Artículo 28. Derechos de los residentes empadronados en"
     ]
   ],
   "fomentando": [
@@ -70469,6 +70835,36 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-95",
       "Artículo 95. Objetivos."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title2",
+      "art-5",
+      "Artículo 5. Fines de las políticas transversales."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title2",
+      "art-13",
+      "Artículo 13. Salud, prevención de drogodependencias, ju"
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title4",
+      "art-44",
+      "Artículo 44. Definición."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title4",
+      "art-45",
+      "Artículo 45. Objetivos y áreas de conocimiento."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title7",
+      "art-99",
+      "Artículo 99. La cadena monte-industria."
     ]
   ],
   "fortalezas": [
@@ -70875,6 +71271,30 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-43",
       "Artículo 43. Escuela Oficial de Tiempo Libre."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-26",
+      "Artículo 26. Instalaciones y equipamientos docentes."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title10",
+      "art-91",
+      "Artículo 91. Concepto."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title4",
+      "art-47",
+      "Artículo 47. Escuelas de formación, ocio y tiempo libre"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-31",
+      "Artículo 31. Expedición de diplomas en materia de forma"
     ]
   ],
   "fotogrametria": [
@@ -71595,6 +72015,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-111",
       "Artículo 111. La Red de Vigilancia y Control de la Cali"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title9",
+      "art-109",
+      "Artículo 109. Comisión de servicios forzosa."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-45",
+      "Artículo 45. De los montes denominados de varas, aberta"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title11",
+      "art-125",
+      "Artículo 125. Cuotas de reinversión en montes vecinales"
     ]
   ],
   "fotovoltaicas": [
@@ -71831,6 +72269,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-15575",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y régimen jurídico de vivienda de "
     ]
   ],
   "fotovoltaico": [
@@ -72541,6 +72985,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-7",
       "Artículo 7. Hoja de compromiso."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title4",
+      "art-48",
+      "Artículo 48. Transmisión de los derechos mineros."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-218",
+      "Artículo 218. Atribución de la condición de urbanizador"
     ]
   ],
   "forestalmente": [
@@ -72561,6 +73017,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-146",
       "Artículo 146. Naturaleza y hecho imponible."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title1",
+      "art-8",
+      "Artículo 8. Definiciones."
     ]
   ],
   "fortuito": [
@@ -72869,6 +73331,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-270",
       "Artículo 270. Situación legal de ruina."
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title2",
+      "art-12",
+      "Artículo 12. Modificación de las condiciones de prestac"
     ]
   ],
   "forjado": [
@@ -73333,6 +73801,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-50",
       "Artículo 50. Otras medidas de protección."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-50",
+      "Artículo 50. Otras medidas de protección generales."
     ]
   ],
   "foso": [
@@ -74407,6 +74881,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-39",
       "Artículo 39. Fomento de las energías renovables."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title5",
+      "art-95",
+      "Artículo 95. De la biomasa forestal."
     ]
   ],
   "formador": [
@@ -74775,6 +75255,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-106",
       "Artículo 106. Deber de formación."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito material de aplicación y exclusiones"
     ]
   ],
   "formadoras": [
@@ -75265,6 +75751,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title7",
       "art-61",
       "Artículo 61. Inicio del procedimiento de declaración de"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title10",
+      "art-116",
+      "Artículo 116. Actuaciones de la Administración forestal"
     ]
   ],
   "foco": [
@@ -75731,6 +76223,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-39",
       "Artículo 39. Participación comunitaria en salud."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title2",
+      "art-7",
+      "Artículo 7. Corresponsabilidad de las administraciones "
     ]
   ],
   "formarles": [
@@ -75955,6 +76453,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title7",
       "art-36",
       "Artículo 36. Medios de ejecución forzosa."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title7",
+      "art-50",
+      "Artículo 50. Diligencias de inspección."
     ]
   ],
   "foliado": [
@@ -76077,6 +76581,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-3",
       "Artículo 3. Conceptos y definiciones generales."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title7",
+      "art-97",
+      "Artículo 97. Elevación del expediente."
+    ],
+    [
+      "BOE-A-2000-21563",
+      "title3",
+      "art-22",
+      "Artículo 22. Obligaciones de las empresas."
     ]
   ],
   "foliados": [
@@ -76213,6 +76729,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-33",
       "Artículo 33. Promoción del derecho a la igualdad de tra"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
     ]
   ],
   "fotovoltaicos": [
@@ -76329,6 +76851,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-26",
       "Artículo 26. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2022-21019",
+      "title3",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 16/2015, de 23 de a"
     ]
   ],
   "focal": [
@@ -77001,6 +77529,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-4",
       "Artículo 4. Criterios específicos aplicables por microe"
+    ],
+    [
+      "BOE-A-2016-8275",
+      "title3",
+      "art-17",
+      "Artículo 17. Cesión de la información estadística."
     ]
   ],
   "formo": [
@@ -77449,6 +77983,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-35",
       "Artículo 35. Exenciones."
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title2",
+      "art-13",
+      "Artículo 13. Implementación obligatoria de un sistema d"
     ]
   ],
   "fonograficas": [
@@ -77941,6 +78481,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title8",
       "art-122",
       "Artículo 122. Libro de actas."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-15",
+      "Artículo 15. Solicitudes de derechos mineros."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title6",
+      "art-98",
+      "Artículo 98. Libro de actas."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title6",
+      "art-99",
+      "Artículo 99. Libro de decretos y resoluciones."
     ]
   ],
   "fondeara": [
@@ -78695,6 +79253,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-47",
       "Artículo 47. Criterios generales de intervención."
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title3",
+      "art-47",
+      "Artículo 47. Documentación."
     ]
   ],
   "fonas": [
@@ -79711,6 +80281,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-77",
       "Artículo 77. Requisitos."
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title5",
+      "art-22",
+      "Artículo 22. Función de control."
     ]
   ],
   "fosfato": [
@@ -79965,6 +80541,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-8",
       "Artículo 8. Solicitud del voto por correo en caso de en"
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title6",
+      "art-113",
+      "Artículo 113. Requerimiento de anulación."
     ]
   ],
   "forsosa": [
@@ -80545,6 +81127,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-29",
       "Artículo 29. Compensación de emisiones difusas."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title1",
+      "art-8",
+      "Artículo 8. Definiciones."
     ]
   ],
   "forppa": [
@@ -80657,6 +81245,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-30",
       "Artículo 30. Agrupación profesional funcionarial de la "
+    ],
+    [
+      "BOE-A-2007-8712",
+      "title4",
+      "art-29",
+      "Artículo 29. Funciones del cuerpo subalterno."
     ]
   ],
   "fotogeologicos": [
@@ -81823,6 +82417,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-23-bis",
       "Artículo 23 bis."
+    ],
+    [
+      "BOE-A-2015-9208",
+      "title3",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 6/1988."
     ]
   ],
   "fomentarla": [

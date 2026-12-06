@@ -13689,6 +13689,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-48",
       "Artículo 48. Infracciones."
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title5",
+      "art-57",
+      "Artículo 57. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title7",
+      "art-69",
+      "Artículo 69. Faltas graves."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title13",
+      "art-178",
+      "Artículo 178. Faltas muy graves."
     ]
   ],
   "normalidad": [
@@ -25033,6 +25051,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-12",
       "Artículo 12. Investigación."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-95",
+      "Artículo 95. Deber de comunicación y denuncia."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-103",
+      "Artículo 103. Traslado del niño, niña o adolescente a o"
+    ],
+    [
+      "BOE-A-1991-7743",
+      "title7",
+      "art-51",
+      "Artículo 51."
     ]
   ],
   "notaria": [
@@ -27417,6 +27453,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-23",
       "Artículo 23. Turnos de trabajo."
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "noventa": [
@@ -28831,6 +28873,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-23",
       "Artículo 23. Turnos de trabajo."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title6",
+      "art-53",
+      "Artículo 53. Prestación del servicio."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-34",
+      "Artículo 34. Dispositivos auxiliares."
     ]
   ],
   "noche": [
@@ -29241,6 +29295,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-23",
       "Artículo 23. Turnos de trabajo."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-28",
+      "Artículo 28. De los albergues juveniles e instalaciones"
     ]
   ],
   "normalmente": [
@@ -34811,6 +34871,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-69",
       "Artículo 69. Excepciones a fiscalización previa."
+    ],
+    [
+      "BOE-A-2007-13828",
+      "title2",
+      "art-19",
+      "Artículo 19. Procedimientos de concesión."
+    ],
+    [
+      "BOE-A-2007-13828",
+      "title2",
+      "art-26",
+      "Artículo 26. Concesión directa."
     ]
   ],
   "notificaciones": [
@@ -38295,6 +38367,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2012-5539",
+      "title3",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "normativos": [
@@ -40675,6 +40753,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-70",
       "Artículo 70. Documentos de titularidad pública."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-56",
+      "Artículo 56. Adquisición de terrenos por la administrac"
     ]
   ],
   "nombren": [
@@ -46037,6 +46121,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-561-11",
       "Artículo 561-11. Usufructo en situaciones de cotitulari"
+    ],
+    [
+      "BOE-A-2026-992",
+      "title3",
+      "art-20",
+      "Artículo 20. Suspensión de la condición de perro de asi"
     ]
   ],
   "nombraron": [
@@ -46335,6 +46425,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-151",
       "Artículo 151. Procedimiento de otorgamiento de las lice"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-164",
+      "Artículo 164. Tramitación de Planes Parciales y Especia"
     ]
   ],
   "notoriamente": [
@@ -46889,6 +46985,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-94",
       "Artículo 94."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title6",
+      "art-52",
+      "Artículo 52. Premios y distinciones."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title9",
+      "art-101",
+      "Artículo 101. Remoción del personal funcionario que hay"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title11",
+      "art-122-quater",
+      "Artículo 122 quater. Del reconocimiento de las agrupaci"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title11",
+      "art-125-ter",
+      "Artículo 125 ter. De la inscripción, modificación y baj"
     ]
   ],
   "notifican": [
@@ -47471,6 +47591,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-42",
       "Artículo 42. Cuota íntegra."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title6",
+      "art-93",
+      "Artículo 93. Clases de votaciones."
     ]
   ],
   "notificados": [
@@ -49133,6 +49259,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-129",
       "Artículo 129. Elementos de cuantificación de la tasa."
+    ],
+    [
+      "BOE-A-2016-8275",
+      "title3",
+      "art-18",
+      "Artículo 18. Colaboración externa."
     ]
   ],
   "noches": [
@@ -49183,6 +49315,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-50",
       "Artículo 50. Requisitos para la comercialización."
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title4",
+      "art-25",
+      "Artículo 25. Derechos."
     ]
   ],
   "notas": [
@@ -51201,6 +51339,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-1991-7743",
+      "title6",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1991-7743",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "nonies": [
@@ -51449,6 +51599,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Texto Refundido de las dis"
+    ],
+    [
+      "BOE-A-2015-4747",
+      "title6",
+      "art-59-2",
+      "Artículo 59 nonies. Competencia de los Servicios Social"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title11",
+      "art-269-2",
+      "Artículo 269 nonies. Registro."
     ]
   ],
   "novovicies": [
@@ -51811,6 +51973,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-17",
       "Artículo 17. Publicidad de las subvenciones concedidas."
+    ],
+    [
+      "BOE-A-2007-13828",
+      "title1",
+      "art-15",
+      "Artículo 15. Publicidad de las subvenciones concedidas."
     ]
   ],
   "notoria": [
@@ -52449,6 +52617,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title10",
       "art-137",
       "Artículo 137. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title7",
+      "art-238",
+      "Artículo 238. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title7",
+      "art-69",
+      "Artículo 69. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title13",
+      "art-178",
+      "Artículo 178. Faltas muy graves."
     ]
   ],
   "nombrarse": [
@@ -52685,6 +52871,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-21",
       "Artículo 21. Comisión de Valoraciones de Canarias."
+    ],
+    [
+      "BOE-A-2007-13828",
+      "title1",
+      "art-8",
+      "Artículo 8. Beneficiarios."
     ]
   ],
   "nombradas": [
@@ -54087,6 +54279,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-17",
       "Artículo 17. Informes finales de las intervenciones."
+    ],
+    [
+      "BOE-A-2026-13373",
+      "title1",
+      "art-3",
+      "Artículo 3. Infracciones administrativas."
     ]
   ],
   "nombro": [
@@ -55167,6 +55365,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-44",
       "Artículo 44. Empleados."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title6",
+      "art-46",
+      "Artículo 46. Régimen jurídico."
     ]
   ],
   "nombrando": [
@@ -55363,6 +55567,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-119",
       "Artículo 119. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title4",
+      "art-52",
+      "Artículo 52. Procedimiento de creación, modificación y "
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title2",
+      "art-12",
+      "Artículo 12. El consentimiento informado."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title11",
+      "art-94",
+      "Artículo 94. Infracciones graves."
     ]
   ],
   "normalizadoras": [
@@ -55377,6 +55599,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-13",
       "Artículo 13. Control de actuación."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title2",
+      "art-18",
+      "Artículo 18. Definición."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title2",
+      "art-20",
+      "Artículo 20. Servicios y actuaciones de naturaleza mate"
     ]
   ],
   "normalizarla": [
@@ -56575,6 +56809,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-70",
       "Artículo 70. Memoria democrática del colectivo trans."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title3",
+      "art-40",
+      "Artículo 40. Elaboración, registro y difusión de la car"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title3",
+      "art-41",
+      "Artículo 41. Registro Regional de Cartografía."
     ]
   ],
   "notificando": [
@@ -57275,6 +57521,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-11",
       "Artículo 11. Solicitud, procedimiento administrativo y "
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-144",
+      "Artículo 144. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-217",
+      "Artículo 217. Aprobación del Programa de Actuación y co"
     ]
   ],
   "nocivos": [
@@ -58527,6 +58785,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-16",
       "Artículo 16. Procedimiento de aprobación de los proyect"
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title7",
+      "art-58",
+      "Artículo 58. Reincidencia."
     ]
   ],
   "notificante": [
@@ -59825,6 +60089,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-58",
       "Artículo 58. Partenariado, patrocinio y mecenazgo en el"
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title7",
+      "art-98",
+      "Artículo 98. Reducción de plazos."
     ]
   ],
   "nobiliarios": [
@@ -60611,6 +60881,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-10",
       "Artículo 10. Prestación económica extraordinaria de com"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title5",
+      "art-53",
+      "Artículo 53. Registro de personal y gestión integrada d"
     ]
   ],
   "notifico": [
@@ -61493,6 +61769,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-65",
       "Artículo 65. Servicio de vigilancia ambiental."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-50",
+      "Artículo 50. Otras medidas de protección generales."
     ]
   ],
   "novedosos": [
@@ -62301,6 +62583,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-83",
       "Artículo 83. Atribuciones en la vigilancia, el control "
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title3",
+      "art-88",
+      "Artículo 88. Políticas de prevención en materia de salu"
+    ],
+    [
+      "BOE-A-2015-4747",
+      "title4",
+      "art-50",
+      "Artículo 50. Pérdida del derecho de uso."
+    ],
+    [
+      "BOE-A-2000-21563",
+      "title1",
+      "art-5",
+      "Artículo 5. Condiciones técnicas de los establecimiento"
     ]
   ],
   "novedad": [
@@ -62567,6 +62867,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-177",
       "Artículo 177. Colaboración con el ministerio fiscal."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title3",
+      "art-81",
+      "Artículo 81. Colaboración con el Ministerio Fiscal."
     ]
   ],
   "novedosas": [
@@ -62661,6 +62967,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-22",
       "Artículo 22. Destino de animales extraviados, abandonad"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-12",
+      "Artículo 12. Objetivos y características de la educació"
     ]
   ],
   "normalizar": [
@@ -62795,6 +63107,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos de las políticas de servicios soc"
+    ],
+    [
+      "BOE-A-2009-807",
+      "title2",
+      "art-15",
+      "Artículo 15. Funciones de los servicios sociales especi"
     ]
   ],
   "notificarselo": [
@@ -63515,6 +63833,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-34",
       "Artículo 34. Unidades estadísticas de las Consejerías."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title7",
+      "art-53",
+      "Artículo 53. Infracciones con carácter general en mater"
+    ],
+    [
+      "BOE-A-2012-5539",
+      "title3",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "nodo": [
@@ -63667,6 +63997,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-42",
       "Artículo 42. El Banco Nacional de Líneas Celulares."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title3",
+      "art-40",
+      "Artículo 40. Elaboración, registro y difusión de la car"
     ]
   ],
   "notificare": [
@@ -63779,6 +64115,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-23",
       "Artículo 23. Medidas para prevenir y para paliar la pob"
+    ],
+    [
+      "BOE-A-2015-4747",
+      "title6",
+      "art-59-quinquies",
+      "Artículo 59 quinquies. Medidas para evitar la pobreza e"
     ]
   ],
   "notificarselos": [
@@ -65081,6 +65423,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-3",
       "Artículo 3. Procedimiento en caso de divergencias."
+    ],
+    [
+      "BOE-A-2007-13828",
+      "title4",
+      "art-49",
+      "Artículo 49. Efectos de los informes de control financi"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-54",
+      "Artículo 54. Del procedimiento de deslinde de montes ve"
     ]
   ],
   "noveles": [
@@ -65553,6 +65907,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-decimosexto",
       "Artículo decimosexto."
+    ],
+    [
+      "BOE-A-1991-7743",
+      "title7",
+      "art-47",
+      "Artículo 47."
     ]
   ],
   "noveciento": [
@@ -65859,6 +66219,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title10",
       "art-134",
       "Artículo 134. Principio de responsabilidad y de non bis"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title13",
+      "art-174",
+      "Artículo 174. Principios del régimen disciplinario."
     ]
   ],
   "notificandolas": [
@@ -66851,6 +67217,28 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-16",
       "Artículo 16."
+    ]
+  ],
+  "nodales": [
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-116",
+      "Artículo 116. Determinaciones generales."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-131",
+      "Artículo 131. Planes de infraestructuras y servicios."
+    ]
+  ],
+  "nogales": [
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-62",
+      "Artículo 62. Supuestos especiales de cambio de activida"
     ]
   ]
 };

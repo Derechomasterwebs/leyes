@@ -511,6 +511,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-11",
       "Artículo 11. Defensa y asistencia letrada de autoridade"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title5",
+      "art-64",
+      "Artículo 64. Catálogos de paisaje."
+    ],
+    [
+      "BOE-A-2015-9208",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificación del texto refundido de la Ley"
     ]
   ],
   "totalidad": [
@@ -2971,6 +2983,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-9",
       "Artículo 9. De las sanciones y su graduación."
+    ],
+    [
+      "BOE-A-1997-12054",
+      "title3",
+      "art-17",
+      "Artículo 17. Graduación de las multas."
     ]
   ],
   "toxicas": [
@@ -3825,6 +3843,42 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title8",
       "art-24",
       "Artículo 24. Modificación de la Ley 6/1997, de 4 de jul"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-35",
+      "Artículo 35. Derecho a la prevención y la protección co"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-175",
+      "Artículo 175. Incumplimientos de deberes gravemente per"
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title6",
+      "art-54",
+      "Artículo 54. Deberes."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title7",
+      "art-68",
+      "Artículo 68. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title7",
+      "art-69",
+      "Artículo 69. Faltas graves."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-129",
+      "Artículo 129. Clases de sanciones."
     ]
   ],
   "totalmente": [
@@ -6303,6 +6357,36 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-27",
       "Artículo 27. Promoción de la cultura y el deporte."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title8",
+      "art-152",
+      "Artículo 152. Organización y funcionamiento de la Inspe"
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title5",
+      "art-58",
+      "Artículo 58. Fomento del voluntariado juvenil."
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title2",
+      "art-13",
+      "Artículo 13. Criterios generales de ordenación e integr"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-20",
+      "Artículo 20. Líneas de intervención de la Estrategia Va"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-23",
+      "Artículo 23. Red Vasca para la Emancipación Juvenil."
     ]
   ],
   "torax": [
@@ -8703,6 +8787,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-114",
       "Artículo 114. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title6",
+      "art-69",
+      "Artículo 69. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title2",
+      "art-12",
+      "Artículo 12. El consentimiento informado."
     ]
   ],
   "tomo": [
@@ -8927,6 +9023,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-9",
       "Artículo 9. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-15",
+      "Artículo 15. Solicitudes de derechos mineros."
+    ],
+    [
+      "BOE-A-2007-13828",
+      "title5",
+      "art-52",
+      "Artículo 52. Supuestos de exención de responsabilidad."
     ]
   ],
   "toxicomania": [
@@ -13709,6 +13817,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-18",
       "Artículo 18. Denuncia y personación ante los órganos ju"
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "totalitarismos": [
@@ -14471,6 +14585,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-24",
       "Artículo 24. Nomenclátor Geográfico Básico de España."
+    ],
+    [
+      "BOE-A-2012-5539",
+      "title3",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "tomarse": [
@@ -19211,6 +19331,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-53",
+      "Artículo 53. Del procedimiento de deslinde entre montes"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-54",
+      "Artículo 54. Del procedimiento de deslinde de montes ve"
     ]
   ],
   "toneladas": [
@@ -21817,6 +21949,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title7",
       "art-120",
       "Artículo 120. Base imponible."
+    ],
+    [
+      "BOE-A-2022-21019",
+      "title3",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 16/2015, de 23 de a"
     ]
   ],
   "toponimia": [
@@ -21909,6 +22047,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-17",
       "Artículo 17. Categorías de los bienes inmateriales."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title3",
+      "art-40",
+      "Artículo 40. Elaboración, registro y difusión de la car"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title3",
+      "art-41",
+      "Artículo 41. Registro Regional de Cartografía."
+    ],
+    [
+      "BOE-A-2015-9208",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificación del texto refundido de la Ley"
     ]
   ],
   "topografico": [
@@ -22079,6 +22235,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-63",
       "Artículo 63. Contenido del planeamiento de Conjuntos Hi"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-31",
+      "Artículo 31. Efectos jurídicos de la inclusión de los m"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-54",
+      "Artículo 54. Del procedimiento de deslinde de montes ve"
     ]
   ],
   "topograficas": [
@@ -22243,6 +22411,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-166",
       "Artículo 166. Límites a las potestades de modificación."
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title2",
+      "art-13",
+      "Artículo 13. Criterios generales de ordenación e integr"
     ]
   ],
   "torneo": [
@@ -23209,6 +23383,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-61",
       "Artículo 61."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-33",
+      "Artículo 33. Armas y municiones."
     ]
   ],
   "totalizacion": [
@@ -23803,6 +23983,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-24",
       "Artículo 24. Importe."
+    ],
+    [
+      "BOE-A-2015-4747",
+      "title6",
+      "art-59-sexies",
+      "Artículo 59 sexies. Umbral máximo de gastos destinados "
     ]
   ],
   "toxicidad": [
@@ -25203,6 +25389,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-30",
       "Artículo 30. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title5",
+      "art-22",
+      "Artículo 22. Función de control."
     ]
   ],
   "tolerancias": [
@@ -25349,6 +25541,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-39",
       "Artículo 39. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-36",
+      "Artículo 36. Condiciones básicas de accesibilidad en ed"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-41",
+      "Artículo 41. Ajustes razonables y tolerancias admisible"
     ]
   ],
   "totalizador": [
@@ -25697,6 +25901,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-29",
       "Artículo 29. Condiciones de posición e implantación."
+    ],
+    [
+      "BOE-A-2015-9208",
+      "title3",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 6/1988."
     ]
   ],
   "tocante": [
@@ -25857,6 +26067,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-67",
       "Artículo 67. Centros de información turística."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title3",
+      "art-41",
+      "Artículo 41. Registro Regional de Cartografía."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-137",
+      "Artículo 137. Planes Especiales de protección y gestión"
     ]
   ],
   "topograficamente": [
@@ -26041,6 +26263,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-58",
       "Artículo 58. Partenariado, patrocinio y mecenazgo en el"
+    ],
+    [
+      "BOE-A-2000-21563",
+      "title5",
+      "art-43",
+      "Artículo 43. Infracciones muy graves."
     ]
   ],
   "torre": [
@@ -26241,6 +26469,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por servicios prestados en materia de"
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "tomarlos": [
@@ -27129,6 +27363,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title9",
       "art-105",
       "Artículo 105. Responsables."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title7",
+      "art-66",
+      "Artículo 66. Extensión de la responsabilidad."
+    ],
+    [
+      "BOE-A-2000-21563",
+      "title5",
+      "art-40",
+      "Artículo 40. Responsables."
     ]
   ],
   "tomate": [
@@ -28099,6 +28345,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-66",
       "Artículo 66. Actividades taurinas."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2000-21563",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
     ]
   ],
   "totalizadas": [
@@ -31077,6 +31341,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-193",
       "Artículo 193. Características del aprovechamiento y det"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-81",
+      "Artículo 81. Categorías del suelo urbano."
     ]
   ],
   "torrasa": [
@@ -31373,6 +31643,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-9",
       "Artículo 9. Características de las modalidades."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "toreo": [
@@ -31909,6 +32185,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title7",
       "art-176",
       "Artículo 176. Situación de riesgo."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-106",
+      "Artículo 106. Situación de riesgo prenatal."
     ]
   ],
   "tomelloso": [
@@ -32729,6 +33011,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-32",
       "Artículo 32. Infracciones."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "toracicos": [
@@ -32777,12 +33065,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-50",
       "Artículo 50. Otras medidas de protección."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-50",
+      "Artículo 50. Otras medidas de protección generales."
     ]
   ],
   "tortolas": [
     [
       "BOE-A-2026-18282",
       "title6",
+      "art-51",
+      "Artículo 51. Medidas de protección para determinadas es"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
       "art-51",
       "Artículo 51. Medidas de protección para determinadas es"
     ]
@@ -32847,6 +33147,22 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title10",
       "art-135",
       "Artículo 135. Responsabilidad disciplinaria."
+    ]
+  ],
+  "toberas": [
+    [
+      "BOE-A-2014-11171",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones"
+    ]
+  ],
+  "torcaz": [
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-39",
+      "Artículo 39. Normas para las modalidades de caza menor."
     ]
   ]
 };

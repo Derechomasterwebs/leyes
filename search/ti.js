@@ -12615,6 +12615,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-11",
       "Artículo 11. Defensa y asistencia letrada de autoridade"
+    ],
+    [
+      "BOE-A-1997-12054",
+      "title3",
+      "art-11",
+      "Artículo 11. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title6",
+      "art-66",
+      "Artículo 66. Infracciones leves."
     ]
   ],
   "tiempos": [
@@ -14185,6 +14197,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title10",
       "art-49",
       "Artículo 49. Infracciones y régimen de responsabilidad."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title6",
+      "art-57",
+      "Artículo 57. Infracciones leves."
     ]
   ],
   "titulados": [
@@ -15371,6 +15389,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-35",
       "Artículo 35. Régimen de recursos."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title1",
+      "art-8",
+      "Artículo 8. Definiciones."
     ]
   ],
   "tipificacion": [
@@ -16467,6 +16491,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title10",
       "art-131",
       "Artículo 131. Principios de legalidad y de tipicidad."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title7",
+      "art-77",
+      "Artículo 77. Principios inspiradores del procedimiento."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title13",
+      "art-174",
+      "Artículo 174. Principios del régimen disciplinario."
     ]
   ],
   "tipificar": [
@@ -16631,6 +16667,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-96",
       "Artículo 96. Objeto del régimen sancionador."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title6",
+      "art-57",
+      "Artículo 57. Actas de inspección."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title7",
+      "art-64",
+      "Artículo 64. Graduación de las sanciones."
     ]
   ],
   "tir": [
@@ -17615,6 +17663,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-3",
       "Artículo 3. Conceptos y definiciones."
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title2",
+      "art-11",
+      "Artículo 11. Concepto de establecimiento comercial."
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title2",
+      "art-19",
+      "Artículo 19. Establecimientos con régimen especial de h"
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title5",
+      "art-23",
+      "Artículo 23. Definición."
     ]
   ],
   "tiendan": [
@@ -18037,6 +18103,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-37",
       "Artículo 37. Establecimiento de paradas."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title10",
+      "art-168",
+      "Artículo 168. Financiación para lograr la equidad y la "
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title2",
+      "art-5",
+      "Artículo 5. Laboreo del suelo y erosión."
+    ],
+    [
+      "BOE-A-2001-7428",
+      "title3",
+      "art-10",
+      "Artículo 10. Funciones."
     ]
   ],
   "ticu": [
@@ -20699,6 +20783,30 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-14",
       "Artículo 14. Programa de concienciación social y capaci"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores de la actuación adminis"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-60",
+      "Artículo 60. Información digital."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title7",
+      "art-231",
+      "Artículo 231. El personal de inspección."
+    ],
+    [
+      "BOE-A-2017-10495",
+      "title2",
+      "art-20",
+      "Artículo 20. Finalidades y objetivos de los programas d"
     ]
   ],
   "tipifique": [
@@ -23071,6 +23179,36 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-40",
       "Artículo 40. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title1",
+      "art-4",
+      "Artículo 4. Compatibilidad con otras actividades."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-39",
+      "Artículo 39. Normas para las modalidades de caza menor."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-40",
+      "Artículo 40. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title11",
+      "art-84",
+      "Artículo 84. Infracciones graves."
     ]
   ],
   "timbres": [
@@ -24953,6 +25091,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-21",
       "Artículo 21. Comisión de Valoraciones de Canarias."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-23",
+      "Artículo 23. Condiciones especiales de la solicitud de "
     ]
   ],
   "tintas": [
@@ -25957,6 +26101,30 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title11",
       "art-397",
       "Artículo 397. De las circunstancias agravantes, atenuan"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-15",
+      "Artículo 15. Solicitudes de derechos mineros."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title7",
+      "art-62",
+      "Artículo 62. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title7",
+      "art-70",
+      "Artículo 70. Sanciones."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title6",
+      "art-58",
+      "Artículo 58. Infracciones graves."
     ]
   ],
   "ticket": [
@@ -26287,6 +26455,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-30",
       "Artículo 30. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title3",
+      "art-44",
+      "Artículo 44. Venta ambulante o no sedentaria. Concepto."
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title3",
+      "art-45",
+      "Artículo 45. Modalidades de venta ambulante."
     ]
   ],
   "tipologicas": [
@@ -26397,6 +26577,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-28",
       "Artículo 28. Condiciones de la edificación."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title10",
+      "art-243",
+      "Artículo 243. Contenido del pliego de condiciones."
     ]
   ],
   "tipifican": [
@@ -27205,6 +27391,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title8",
       "art-82",
       "Artículo 82. El personal de la inspección."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title4",
+      "art-76",
+      "Artículo 76. Contenido de los planes."
     ]
   ],
   "tireostatico": [
@@ -27543,6 +27735,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-123",
       "Artículo 123."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title11",
+      "art-285",
+      "Artículo 285. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title11",
+      "art-286",
+      "Artículo 286. Sanciones."
     ]
   ],
   "tinglados": [
@@ -27905,6 +28109,36 @@ window.BOE_SEARCH_SHARDS["ti"] = {
     [
       "BOE-A-2026-18282",
       "title4",
+      "art-40",
+      "Artículo 40. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title3",
+      "art-24",
+      "Artículo 24. Pesca con artes menores."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-34",
+      "Artículo 34. Dispositivos auxiliares."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-39",
+      "Artículo 39. Normas para las modalidades de caza menor."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
       "art-40",
       "Artículo 40. Medidas de seguridad."
     ]
@@ -28453,6 +28687,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title10",
       "art-171",
       "Artículo 171. Faltas graves."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title1",
+      "art-5",
+      "Artículo 5. Extracción ocasional."
+    ],
+    [
+      "BOE-A-2001-7428",
+      "title6",
+      "art-18",
+      "Artículo 18. Responsabilidad disciplinaria."
     ]
   ],
   "tipograficamente": [
@@ -28805,6 +29051,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-77",
       "Artículo 77. Zonas turísticas saturadas o de reconversi"
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title5",
+      "art-57",
+      "Artículo 57. Objetivos."
     ]
   ],
   "tiva": [
@@ -28951,6 +29203,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2022-21019",
+      "title3",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 16/2015, de 23 de a"
     ]
   ],
   "tiraje": [
@@ -29107,6 +29365,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title8",
       "art-124",
       "Artículo 124. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title7",
+      "art-67",
+      "Artículo 67. Infracciones leves."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title11",
+      "art-93",
+      "Artículo 93. Infracciones leves."
     ]
   ],
   "tiflotecnico": [
@@ -29659,6 +29929,54 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title9",
       "art-127",
       "Artículo 127. Infracciones leves."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title7",
+      "art-52",
+      "Artículo 52. Infracciones en materia administrativa y s"
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title7",
+      "art-59",
+      "Artículo 59. Prescripción de las infracciones."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title7",
+      "art-236",
+      "Artículo 236. Infracciones administrativas y sujetos re"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title7",
+      "art-238",
+      "Artículo 238. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title7",
+      "art-241",
+      "Artículo 241. Prescripción de las infracciones."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title7",
+      "art-87",
+      "Artículo 87. Propuesta y resolución."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title7",
+      "art-101",
+      "Artículo 101. Contenido de la resolución."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title10",
+      "art-77",
+      "Artículo 77. Sujetos responsables y concurrencia con ot"
     ]
   ],
   "tirfaa": [
@@ -30289,6 +30607,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-22",
       "Artículo 22. Protocolo de atención educativa a la ident"
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title4",
+      "art-36",
+      "Artículo 36."
     ]
   ]
 };

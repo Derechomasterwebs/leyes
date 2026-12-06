@@ -181,6 +181,12 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title5",
       "art-62",
       "Artículo 62. Disponibilidad de existencias."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "status": [

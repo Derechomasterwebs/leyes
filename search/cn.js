@@ -3206,5 +3206,13 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "art-47",
       "Artículo 47. Supresión voluntaria de municipios."
     ]
+  ],
+  "cnidarios": [
+    [
+      "BOE-A-2013-12688",
+      "title7",
+      "art-75",
+      "Artículo 75. Zonas de marisqueo, especies permitidas y "
+    ]
   ]
 };

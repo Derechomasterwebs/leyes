@@ -8803,6 +8803,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-44",
       "Artículo 44. Modificación de las instalaciones."
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title2",
+      "art-18",
+      "Artículo 18. Domingos y otros festivos de apertura come"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-180",
+      "Artículo 180. Petición de excusas y reparación de los d"
     ]
   ],
   "quality": [
@@ -9047,6 +9059,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title11",
       "art-50",
       "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2005-13022",
+      "title2",
+      "art-2",
+      "Artículo 2. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2005-13022",
+      "title3",
+      "art-8",
+      "Artículo 8. Suspensión de los plazos máximos de respues"
+    ],
+    [
+      "BOE-A-2005-13022",
+      "title4",
+      "art-10",
+      "Artículo 10. Información sobre listas de espera."
     ]
   ],
   "quinientos": [
@@ -18249,6 +18279,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title9",
       "art-347",
       "Artículo 347. Eficacia temporal de las licencias."
+    ],
+    [
+      "BOE-A-2026-992",
+      "title3",
+      "art-20",
+      "Artículo 20. Suspensión de la condición de perro de asi"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title13",
+      "art-129",
+      "Artículo 129. Calificación de las infracciones."
     ]
   ],
   "quedado": [
@@ -22929,6 +22971,36 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-88",
       "Artículo 88. Comisión de servicios de atribución tempor"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title4",
+      "art-49",
+      "Artículo 49. Transmisión de derechos mineros de la secc"
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title3",
+      "art-48",
+      "Artículo 48. Autorizaciones."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title7",
+      "art-46",
+      "Artículo 46. Actas de inspección."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title7",
+      "art-74",
+      "Artículo 74. Licencias."
+    ],
+    [
+      "BOE-A-1984-1668",
+      "title3",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "quisiera": [
@@ -24185,6 +24257,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones"
     ]
   ],
   "quebrantarse": [
@@ -24615,6 +24693,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-53",
       "Artículo 53. Atribuciones del Pleno."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title6",
+      "art-94",
+      "Artículo 94. Quórum de adopción de acuerdos."
     ]
   ],
   "quimica": [
@@ -27249,6 +27333,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-66",
       "Artículo 66. Sanciones."
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title5",
+      "art-59",
+      "Artículo 59. Régimen de sanciones."
     ]
   ],
   "quincena": [
@@ -27987,6 +28077,42 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones en cuanto a los animales de c"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-50",
+      "Artículo 50. Publicidad audiovisual."
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title2",
+      "art-12",
+      "Artículo 12. El consentimiento informado."
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos del menor como usuario de los serv"
+    ],
+    [
+      "BOE-A-2005-13022",
+      "title2",
+      "art-2",
+      "Artículo 2. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2005-13022",
+      "title3",
+      "art-4",
+      "Artículo 4. Plazos máximos de respuesta."
+    ],
+    [
+      "BOE-A-2005-13022",
+      "title4",
+      "art-11",
+      "Artículo 11. Registro de pacientes en lista de espera d"
     ]
   ],
   "queriendo": [
@@ -28837,6 +28963,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-10",
       "Artículo 10. Prohibiciones y límites al derecho de acce"
+    ],
+    [
+      "BOE-A-2026-992",
+      "title2",
+      "art-12",
+      "Artículo 12. Limitaciones del derecho de acceso al ento"
     ]
   ],
   "qualifications": [
@@ -29259,6 +29391,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-25",
       "Artículo 25. Alquiler solidario."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-121",
+      "Artículo 121. Concepto y situaciones de desamparo."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-139",
+      "Artículo 139. Guarda voluntaria."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title6",
+      "art-72",
+      "Artículo 72. Prohibiciones."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title5",
+      "art-57",
+      "Artículo 57. Definición."
     ]
   ],
   "quemador": [
@@ -29629,6 +29785,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-15",
       "Artículo 15. Autorización condicionada."
+    ],
+    [
+      "BOE-A-2022-21019",
+      "title5",
+      "art-29",
+      "Artículo 29. Modificación de la Ley 2/2008, de 16 de ju"
     ]
   ],
   "quemar": [
@@ -30667,6 +30829,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-59",
       "Artículo 59. Sanciones."
+    ],
+    [
+      "BOE-A-2016-8275",
+      "title2",
+      "art-6",
+      "Artículo 6. Objetivos informativos."
     ]
   ],
   "quedasen": [
@@ -30971,6 +31139,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-46",
       "Artículo 46."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-65",
+      "Artículo 65. Registro de capturas."
     ]
   ],
   "qua": [
@@ -31255,6 +31429,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title8",
       "art-33",
       "Artículo 33. Zona de protección."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title1",
+      "art-8",
+      "Artículo 8. Definiciones."
     ]
   ],
   "quehaceres": [
@@ -31597,6 +31777,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2017-10495",
+      "title3",
+      "art-36",
+      "Artículo 36. Finalidad."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title2",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "quitarle": [
@@ -31799,6 +31991,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title5",
+      "art-86",
+      "Artículo 86. Pastoreo."
     ]
   ],
   "quitanieves": [
@@ -32055,6 +32253,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-48",
       "Artículo 48. Protección del régimen jurídico del suelo."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title5",
+      "art-92",
+      "Artículo 92. De los aprovechamientos madereros sujetos "
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title5",
+      "art-92-bis",
+      "Artículo 92 bis. Aprovechamientos madereros sujetos a d"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title13",
+      "art-132",
+      "Artículo 132. Criterios para la graduación de las sanci"
     ]
   ],
   "quemas": [
@@ -33217,6 +33433,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-50",
       "Artículo 50. Otras medidas de protección."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-50",
+      "Artículo 50. Otras medidas de protección generales."
     ]
   ],
   "quilometros": [
@@ -33233,6 +33455,22 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-49",
       "Artículo 49. Acciones de impulso a la calidad del secto"
+    ]
+  ],
+  "quedarselo": [
+    [
+      "BOE-A-1992-14038",
+      "title4",
+      "art-35",
+      "Artículo 35."
+    ]
+  ],
+  "quemadas": [
+    [
+      "BOE-A-2012-11414",
+      "title5",
+      "art-86",
+      "Artículo 86. Pastoreo."
     ]
   ]
 };

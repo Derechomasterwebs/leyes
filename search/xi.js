@@ -2105,6 +2105,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Texto Refundido de las dis"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title1",
+      "art-7",
+      "Artículo 7. Ámbito de aplicación específico."
     ]
   ],
   "xiphias": [

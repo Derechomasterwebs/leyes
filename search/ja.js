@@ -1241,6 +1241,24 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title8",
       "art-77",
       "Artículo 77. Transporte y comercialización de piezas de"
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title2",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title9",
+      "art-76",
+      "Artículo 76. Transporte y suelta de piezas de caza viva"
     ]
   ],
   "jardin": [
@@ -1857,6 +1875,24 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title3",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-103",
+      "Artículo 103. Condiciones comunes de los usos autorizab"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-184",
+      "Artículo 184. Gastos de urbanización."
+    ],
+    [
+      "BOE-A-2015-9208",
+      "title3",
+      "art-20",
+      "Artículo 20. Modificación de la Ley 20/2009."
     ]
   ],
   "jaen": [
@@ -2295,6 +2331,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title1",
       "art-11",
       "Artículo 11. Nueva regulación de la tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "jable": [
@@ -2343,6 +2385,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title1",
       "art-4",
       "Artículo 4. Medidas y accesorios de la bandera de Españ"
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "jaula": [
@@ -2711,6 +2759,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title26",
       "art-26-2",
       "Artículo 26.1-2 Exenciones."
+    ],
+    [
+      "BOE-A-2022-21019",
+      "title3",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 16/2015, de 23 de a"
     ]
   ],
   "jarras": [
@@ -2913,6 +2967,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title6",
       "art-50",
       "Artículo 50. Otras medidas de protección."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-50",
+      "Artículo 50. Otras medidas de protección generales."
     ]
   ],
   "jamas": [

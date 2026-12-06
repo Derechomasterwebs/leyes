@@ -155,6 +155,18 @@ window.BOE_SEARCH_SHARDS["ou"] = {
       "title5",
       "art-82",
       "Artículo 82. Venta de excedentes de producción o de tem"
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title3",
+      "art-38",
+      "Artículo 38. Venta de excedentes de producción o de tem"
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title4",
+      "art-62",
+      "Artículo 62. Infracciones graves."
     ]
   ],
   "outlets": [
@@ -163,6 +175,14 @@ window.BOE_SEARCH_SHARDS["ou"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de venta ambulante o no sedentaria"
+    ]
+  ],
+  "oulet": [
+    [
+      "BOE-A-2014-11805",
+      "title3",
+      "art-38",
+      "Artículo 38. Venta de excedentes de producción o de tem"
     ]
   ]
 };

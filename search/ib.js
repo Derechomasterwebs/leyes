@@ -1097,6 +1097,114 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title4",
       "art-28",
       "Artículo 28. Condiciones de la edificación."
+    ],
+    [
+      "BOE-A-2014-7535",
+      "title2",
+      "art-7",
+      "Artículo 7. Masa homogénea de financiación en el año ba"
+    ],
+    [
+      "BOE-A-2014-7535",
+      "title2",
+      "art-9",
+      "Artículo 9. Fondo interinsular de financiación de servi"
+    ],
+    [
+      "BOE-A-2014-7535",
+      "title2",
+      "art-10",
+      "Artículo 10. Fondo de compensación interinsular."
+    ],
+    [
+      "BOE-A-2014-7535",
+      "title3",
+      "art-13",
+      "Artículo 13. Masa no homogénea de financiación en el añ"
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title1",
+      "art-8",
+      "Artículo 8. Composición."
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title2",
+      "art-12",
+      "Artículo 12. Concepto de gran establecimiento comercial"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title4",
+      "art-71",
+      "Artículo 71. Órganos de representación del personal doc"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title4",
+      "art-79",
+      "Artículo 79. Consejos escolares insulares."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title8",
+      "art-152",
+      "Artículo 152. Organización y funcionamiento de la Inspe"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title9",
+      "art-161",
+      "Artículo 161. Direcciones territoriales de Educación."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias de los consejos insulares."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title5",
+      "art-23",
+      "Artículo 23. Definición."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title2",
+      "art-6",
+      "Artículo 6. Consejos."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title2",
+      "art-7",
+      "Artículo 7. Composición y competencia."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title3",
+      "art-15",
+      "Artículo 15. Composición."
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title2",
+      "art-14",
+      "Artículo 14. Establecimiento de líneas de interés estra"
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title2",
+      "art-19",
+      "Artículo 19. Principios."
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title5",
+      "art-28",
+      "Artículo 28. Derechos de los residentes empadronados en"
     ]
   ],
   "ibc": [
@@ -2497,6 +2605,20 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title3",
       "art-27",
       "Artículo 27. Sistemas de responsabilidad ampliada del p"
+    ],
+    [
+      "BOE-A-2014-7535",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "ibjove": [
+    [
+      "BOE-A-2023-2979",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias de los consejos insulares."
     ]
   ]
 };

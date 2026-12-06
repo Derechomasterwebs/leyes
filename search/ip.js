@@ -1053,6 +1053,18 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title9",
       "art-137",
       "Artículo 137. Sanciones por infracciones de las persona"
+    ],
+    [
+      "BOE-A-2015-4747",
+      "title4",
+      "art-41",
+      "Artículo 41. Arrendamiento."
+    ],
+    [
+      "BOE-A-2015-4747",
+      "title6",
+      "art-59-quater",
+      "Artículo 59 quáter. Medidas para evitar los desahucios "
     ]
   ],
   "ipeem": [

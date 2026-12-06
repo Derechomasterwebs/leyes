@@ -607,6 +607,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-5",
       "Artículo 5. Clasificación de actividades."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title11",
+      "art-192",
+      "Artículo 192. Creación de escalas, subescalas y clases "
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-115",
+      "Artículo 115. Infracciones leves."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-118",
+      "Artículo 118. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-126",
+      "Artículo 126. Finalidad."
     ]
   ],
   "clasificacion": [
@@ -2719,6 +2743,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-13",
       "Artículo 13. Requisitos para la delimitación de las áre"
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title11",
+      "art-191",
+      "Artículo 191. Escalas, subescalas y clases de personal "
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-124",
+      "Artículo 124. Infracciones leves."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title5",
+      "art-52",
+      "Artículo 52. Oferta de empleo público."
     ]
   ],
   "clausulas": [
@@ -3749,6 +3791,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-81",
       "Artículo 81. Zonas costeras."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "clase": [
@@ -17049,6 +17097,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title8",
       "art-173",
       "Artículo 173. Incompatibilidades y causas de abstención"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-62",
+      "Artículo 62. Entidades colaboradoras."
     ]
   ],
   "climatica": [
@@ -17759,6 +17813,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-17",
       "Artículo 17. Trámites, documentación y plazos de la eva"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales, pedagógicos y organiz"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-123",
+      "Artículo 123. Currículum educativo."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-20",
+      "Artículo 20. Líneas de intervención de la Estrategia Va"
     ]
   ],
   "claramente": [
@@ -19095,6 +19167,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-58",
       "Artículo 58. Revisiones de las actividades itinerantes."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title3",
+      "art-42",
+      "Artículo 42. Tipos de actividades."
+    ],
+    [
+      "BOE-A-2015-9208",
+      "title3",
+      "art-18",
+      "Artículo 18. Modificación de la Ley 26/2010."
     ]
   ],
   "clave": [
@@ -21281,6 +21365,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-12",
       "Artículo 12. Racionalización en la gestión del Registro"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-140",
+      "Artículo 140. Documentos del Plan General."
+    ],
+    [
+      "BOE-A-2016-8275",
+      "title2",
+      "art-8",
+      "Artículo 8. Objetivos de calidad."
     ]
   ],
   "clemencia": [
@@ -23565,6 +23661,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title10",
       "art-169",
       "Artículo 169. Agrupaciones para el sostenimiento en com"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title5",
+      "art-43",
+      "Artículo 43. Clases de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title5",
+      "art-62",
+      "Artículo 62. Personal laboral."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-79",
+      "Artículo 79. Clases de suelo."
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title2",
+      "art-13",
+      "Artículo 13. Criterios generales de ordenación e integr"
     ]
   ],
   "claros": [
@@ -24209,6 +24329,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-26",
       "Artículo 26. Adopción de medidas cautelares."
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title3",
+      "art-48",
+      "Artículo 48. Autorizaciones."
+    ],
+    [
+      "BOE-A-2003-9260",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "claro": [
@@ -31389,6 +31521,66 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-57",
       "Artículo 57. La organización y el funcionamiento de los"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-116",
+      "Artículo 116. Autonomía pedagógica."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-118",
+      "Artículo 118. Autonomía de gestión."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-121",
+      "Artículo 121. Elaboración, aprobación y difusión del PE"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-126",
+      "Artículo 126. Órganos de gobierno unipersonales y coleg"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-128",
+      "Artículo 128. Proyecto de dirección."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-131",
+      "Artículo 131. Selección de las direcciones."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-132",
+      "Artículo 132. Evaluación de la función directiva."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-134",
+      "Artículo 134. Claustro del profesorado."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos para la constitución de una esc"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-29",
+      "Artículo 29. De las escuelas de formación de personas e"
     ]
   ],
   "clasico": [
@@ -31795,6 +31987,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-13",
       "Artículo 13. Clases de personal."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title5",
+      "art-83",
+      "Artículo 83. Ordenación de la función pública docente."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title11",
+      "art-189",
+      "Artículo 189. Personal al servicio de las entidades loc"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title4",
+      "art-16",
+      "Artículo 16. Clasificación de los terrenos a efectos ci"
     ]
   ],
   "clasifiquen": [
@@ -32255,6 +32465,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-131",
       "Artículo 131. Zona de protección."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title5",
+      "art-51",
+      "Artículo 51. Plantillas presupuestarias."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-80",
+      "Artículo 80. Suelo urbano."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-83",
+      "Artículo 83. Suelo no urbanizable."
     ]
   ],
   "climaticos": [
@@ -33509,6 +33737,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-19",
       "Artículo 19. Energía."
+    ],
+    [
+      "BOE-A-2017-10495",
+      "title2",
+      "art-7",
+      "Artículo 7. Definiciones."
     ]
   ],
   "clasica": [
@@ -33811,6 +34045,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-120",
       "Artículo 120. Procedimiento de adopción de medidas caut"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos."
     ]
   ],
   "clerigos": [
@@ -33903,6 +34143,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-68",
       "Artículo 68. Modificación de la Ley 6/1998, de 18 de ju"
+    ],
+    [
+      "BOE-A-2026-992",
+      "title2",
+      "art-11",
+      "Artículo 11. Derecho de acceso a lugares y espacios pri"
     ]
   ],
   "clasificando": [
@@ -34237,6 +34483,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-76",
       "Artículo 76. Responsabilidad administrativa."
+    ],
+    [
+      "BOE-A-1997-12054",
+      "title3",
+      "art-12",
+      "Artículo 12. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title10",
+      "art-82",
+      "Artículo 82. Infracciones muy graves."
     ]
   ],
   "clausurar": [
@@ -34571,6 +34829,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-16",
       "Artículo 16. Información contenida en el Mapa Agronómic"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-117",
+      "Artículo 117. Determinaciones en suelo urbano."
     ]
   ],
   "climatizado": [
@@ -34637,6 +34901,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-21",
       "Artículo 21. Plan Regional de Ordenación de la Acuicult"
+    ],
+    [
+      "BOE-A-2001-7428",
+      "title6",
+      "art-18",
+      "Artículo 18. Responsabilidad disciplinaria."
     ]
   ],
   "climas": [
@@ -35499,6 +35769,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title10",
       "art-21",
       "Artículo 21. Condiciones para la recuperación y conserv"
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "cliuc": [
@@ -35715,6 +35991,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title8",
       "art-88",
       "Artículo 88."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title5",
+      "art-88",
+      "Artículo 88. Servicios del monte."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title13",
+      "art-128",
+      "Artículo 128. Infracciones en materia de montes."
     ]
   ],
   "clc": [
@@ -36173,6 +36461,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title11",
       "art-94",
       "Artículo 94. Clasificación de las masas de agua por su "
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title2",
+      "art-6",
+      "Artículo 6. Especies cinegéticas."
     ]
   ],
   "cl2008m": [
@@ -36403,6 +36697,34 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-125",
       "Artículo 125. Objeto."
+    ]
+  ],
+  "clusters": [
+    [
+      "BOE-A-2017-10495",
+      "title2",
+      "art-16",
+      "Artículo 16. Contenido del Plan Director de Industria d"
+    ],
+    [
+      "BOE-A-2017-10495",
+      "title2",
+      "art-20",
+      "Artículo 20. Finalidades y objetivos de los programas d"
+    ],
+    [
+      "BOE-A-2017-10495",
+      "title2",
+      "art-22",
+      "Artículo 22. Finalidades y objetivos de los programas d"
+    ]
+  ],
+  "clareo": [
+    [
+      "BOE-A-2012-11414",
+      "title1",
+      "art-8",
+      "Artículo 8. Definiciones."
     ]
   ]
 };

@@ -2767,6 +2767,24 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title4",
       "art-27",
       "Artículo 27. Derecho de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title3",
+      "art-34",
+      "Artículo 34. Efectos de la declaración."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-233",
+      "Artículo 233. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-56",
+      "Artículo 56. Adquisición de terrenos por la administrac"
     ]
   ],
   "onzas": [
@@ -3491,6 +3509,18 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title5",
       "art-91",
       "Artículo 91. Gestión de las plazas dadas de baja defini"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title13",
+      "art-128",
+      "Artículo 128. Infracciones en materia de montes."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title13",
+      "art-132",
+      "Artículo 132. Criterios para la graduación de las sanci"
     ]
   ],
   "onomastica": [
@@ -3603,6 +3633,18 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title6",
       "art-69",
       "Artículo 69. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title7",
+      "art-69",
+      "Artículo 69. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title7",
+      "art-251",
+      "Artículo 251. Medidas provisionales."
     ]
   ],
   "onda": [
@@ -4043,6 +4085,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title4",
       "art-34",
       "Artículo 34. Creación y mantenimiento del empleo."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-23",
+      "Artículo 23. Red Vasca para la Emancipación Juvenil."
     ]
   ],
   "ondas": [
@@ -4489,6 +4537,24 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title3",
+      "art-19",
+      "Artículo 19. Régimen jurídico de los servicios de comun"
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title3",
+      "art-20",
+      "Artículo 20. Las licencias audiovisuales."
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title4",
+      "art-24",
+      "Artículo 24. Definición y alcance del servicio público "
     ]
   ],
   "ondeara": [

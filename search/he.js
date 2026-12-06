@@ -3921,6 +3921,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-7",
       "Artículo 7. Condiciones de seguridad."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-113",
+      "Artículo 113. Infracciones graves."
     ]
   ],
   "herramientas": [
@@ -7485,6 +7491,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-27",
       "Artículo 27. Políticas de fomento de la igualdad y no d"
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title2",
+      "art-6",
+      "Artículo 6. Empleo, educación, formación y orientación "
     ]
   ],
   "hechas": [
@@ -9253,6 +9265,42 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-12",
       "Artículo 12. Racionalización en la gestión del Registro"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title2",
+      "art-12",
+      "Artículo 12. Registro Minero de las Illes Balears."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title4",
+      "art-66",
+      "Artículo 66. La junta de delegados del centro."
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title7",
+      "art-41",
+      "Artículo 41. Illes Balears Film Commission."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title5",
+      "art-55",
+      "Artículo 55. Los análisis de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "herencia": [
@@ -11615,6 +11663,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2026-992",
+      "title3",
+      "art-19",
+      "Artículo 19. Condiciones higiénico-sanitarias de los pe"
     ]
   ],
   "hemofilia": [
@@ -12005,6 +12059,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title7",
       "art-188",
       "Artículo 188. Indicadores de desamparo."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-104",
+      "Artículo 104. Concepto y situaciones de riesgo."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-121",
+      "Artículo 121. Concepto y situaciones de desamparo."
     ]
   ],
   "heligoland": [
@@ -13443,6 +13509,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title8",
       "art-110",
       "Artículo 110. Reparación del daño e indemnización."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-19",
+      "Artículo 19. Montes denominados de varas, abertales, de"
     ]
   ],
   "hereditaria": [
@@ -15093,6 +15165,30 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-154",
       "Artículo 154. Declaración de idoneidad."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-65",
+      "Artículo 65. Deberes relativos al ámbito familiar."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-93",
+      "Artículo 93. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-144",
+      "Artículo 144. Formas de ejercicio de la guarda."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-152",
+      "Artículo 152. Régimen general."
     ]
   ],
   "heterogenea": [
@@ -16687,6 +16783,30 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title19",
       "art-189",
       "Artículo 189. Decomisos y rescate de medios de captura "
+    ],
+    [
+      "BOE-A-2026-992",
+      "title2",
+      "art-12",
+      "Artículo 12. Limitaciones del derecho de acceso al ento"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title5",
+      "art-88",
+      "Artículo 88. Servicios del monte."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-35",
+      "Artículo 35. Utilización de perros."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-50",
+      "Artículo 50. Otras medidas de protección generales."
     ]
   ],
   "heladas": [
@@ -17527,6 +17647,24 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title3",
+      "art-19",
+      "Artículo 19. Régimen jurídico de los servicios de comun"
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title3",
+      "art-20",
+      "Artículo 20. Las licencias audiovisuales."
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title4",
+      "art-24",
+      "Artículo 24. Definición y alcance del servicio público "
     ]
   ],
   "hermeticos": [
@@ -17855,6 +17993,30 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-40",
       "Artículo 40. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title2",
+      "art-9",
+      "Artículo 9. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-35",
+      "Artículo 35. Utilización de perros."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-40",
+      "Artículo 40. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title11",
+      "art-85",
+      "Artículo 85. Infracciones leves."
     ]
   ],
   "herido": [
@@ -17935,6 +18097,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-35",
       "Artículo 35. Empleo de perros durante la práctica cineg"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-35",
+      "Artículo 35. Utilización de perros."
     ]
   ],
   "helio": [
@@ -18387,6 +18555,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones y siglas."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title1",
+      "art-8",
+      "Artículo 8. Definiciones."
     ]
   ],
   "heterogeneo": [
@@ -18703,6 +18877,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-73",
       "Artículo 73. Créditos ampliables."
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title6",
+      "art-79",
+      "Artículo 79. Coordinación de otros dispositivos asisten"
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title6",
+      "art-81",
+      "Artículo 81. Atención de las urgencias y emergencias sa"
     ]
   ],
   "helsinki": [
@@ -19485,6 +19671,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-16",
       "Artículo 16. Información contenida en el Mapa Agronómic"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de monte o terreno forestal."
     ]
   ],
   "henificado": [
@@ -19843,6 +20035,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title7",
       "art-188",
       "Artículo 188. Indicadores de desamparo."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-104",
+      "Artículo 104. Concepto y situaciones de riesgo."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-121",
+      "Artículo 121. Concepto y situaciones de desamparo."
     ]
   ],
   "heterogeneas": [
@@ -20007,6 +20211,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title7",
       "art-38",
       "Artículo 38. Impulso a la interoperabilidad."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title10",
+      "art-245",
+      "Artículo 245. Contenido de los Programas de Actuación E"
     ]
   ],
   "heterosexual": [

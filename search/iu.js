@@ -19,6 +19,12 @@ window.BOE_SEARCH_SHARDS["iu"] = {
       "title2",
       "art-5",
       "Artículo 5. Autoridad pública."
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title6",
+      "art-31",
+      "Artículo 31. Órganos de inspección."
     ]
   ],
   "iupac": [
@@ -69,6 +75,30 @@ window.BOE_SEARCH_SHARDS["iu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "iupi": [
+    [
+      "BOE-A-2014-7535",
+      "title2",
+      "art-9",
+      "Artículo 9. Fondo interinsular de financiación de servi"
+    ]
+  ],
+  "iupk": [
+    [
+      "BOE-A-2014-7535",
+      "title2",
+      "art-9",
+      "Artículo 9. Fondo interinsular de financiación de servi"
+    ]
+  ],
+  "iupij": [
+    [
+      "BOE-A-2014-7535",
+      "title2",
+      "art-9",
+      "Artículo 9. Fondo interinsular de financiación de servi"
     ]
   ]
 };

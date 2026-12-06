@@ -5675,6 +5675,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-75",
       "Artículo 75. Incentivos fiscales durante los procesos d"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title7",
+      "art-141",
+      "Artículo 141. Atención educativa inclusiva."
     ]
   ],
   "beneficioso": [
@@ -5845,6 +5851,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines, finalidades y principios de la ley."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-93",
+      "Artículo 93. Criterios de actuación."
     ]
   ],
   "bellas": [
@@ -6417,6 +6429,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-3",
       "Artículo 3. Personas y entidades beneficiarias del mece"
+    ],
+    [
+      "BOE-A-2007-8712",
+      "title3",
+      "art-19",
+      "Artículo 19. Titulaciones de acceso a las escalas del c"
+    ],
+    [
+      "BOE-A-2007-8712",
+      "title3",
+      "art-20",
+      "Artículo 20. Titulaciones de acceso a las escalas del c"
     ]
   ],
   "beneficas": [
@@ -6821,6 +6845,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-17",
       "Artículo 17. Prestación compensatoria por usos y aprove"
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title5",
+      "art-61",
+      "Artículo 61. Prohibiciones."
     ]
   ],
   "benefico": [
@@ -7099,6 +7129,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-35",
       "Artículo 35. Competencias del Gobierno de las Illes Bal"
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-145",
+      "Artículo 145. Destino de los productos y bienes decomis"
     ]
   ],
   "becas": [
@@ -8849,6 +8885,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title7",
       "art-123",
       "Artículo 123. Sanciones."
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title9",
+      "art-47",
+      "Artículo 47. Otros incentivos."
     ]
   ],
   "bebidas": [
@@ -12323,6 +12365,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title6",
       "art-51",
       "Artículo 51. Medidas de protección para determinadas es"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-51",
+      "Artículo 51. Medidas de protección para determinadas es"
     ]
   ],
   "beneficiar": [
@@ -12709,6 +12757,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-30",
       "Artículo 30. Incremento o redistribución del crédito de"
+    ],
+    [
+      "BOE-A-2015-4747",
+      "title6",
+      "art-59-quater",
+      "Artículo 59 quáter. Medidas para evitar los desahucios "
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title3",
+      "art-31",
+      "Artículo 31. Definición."
     ]
   ],
   "benefician": [
@@ -13365,6 +13425,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-184",
+      "Artículo 184. Gastos de urbanización."
     ]
   ],
   "beneficiadas": [
@@ -15165,6 +15231,24 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-37",
       "Artículo 37. Principios de proporcionalidad y efectivid"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-93",
+      "Artículo 93. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title1",
+      "art-8",
+      "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2000-21563",
+      "title5",
+      "art-45",
+      "Artículo 45. Sanciones."
     ]
   ],
   "beneficiosas": [
@@ -15389,6 +15473,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-17",
       "Artículo 17. Valor de la oferta, la promoción y la publ"
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title2",
+      "art-8",
+      "Artículo 8. Vivienda."
+    ],
+    [
+      "BOE-A-1998-205",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "belleza": [
@@ -15571,6 +15667,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-15",
       "Artículo 15. Monumentos naturales."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-137",
+      "Artículo 137. Planes Especiales de protección y gestión"
     ]
   ],
   "becario": [
@@ -16225,6 +16327,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title6",
       "art-74",
       "Artículo 74. Compra y contratación pública verde."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones"
     ]
   ],
   "beneficiase": [
@@ -17153,6 +17261,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title7",
       "art-109",
       "Artículo 109. Infracciones graves."
+    ],
+    [
+      "BOE-A-2000-21563",
+      "title5",
+      "art-42",
+      "Artículo 42. Infracciones graves."
     ]
   ],
   "benissanet": [
@@ -17265,6 +17379,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
     [
       "BOE-A-2026-18282",
       "title6",
+      "art-51",
+      "Artículo 51. Medidas de protección para determinadas es"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
       "art-51",
       "Artículo 51. Medidas de protección para determinadas es"
     ]
@@ -17551,6 +17671,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title11",
       "art-52",
       "Artículo 52. Tipo de gravamen cero."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "beps": [
@@ -17703,6 +17829,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-28",
       "Artículo 28. Lugar de Memoria Histórica y Democrática d"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title4",
+      "art-42",
+      "Artículo 42. Cooperación para el desarrollo."
     ]
   ],
   "bethencourt": [
@@ -18417,6 +18549,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-48",
       "Artículo 48. Atención a la salud en el sistema sanitari"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-106",
+      "Artículo 106. Situación de riesgo prenatal."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-121",
+      "Artículo 121. Concepto y situaciones de desamparo."
     ]
   ],
   "benzoico": [
@@ -18473,6 +18617,14 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-5",
       "Artículo 5. Denominaciones."
+    ]
+  ],
+  "berdindu": [
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-20",
+      "Artículo 20. Líneas de intervención de la Estrategia Va"
     ]
   ]
 };

@@ -1023,6 +1023,30 @@ window.BOE_SEARCH_SHARDS["we"] = {
       "title1",
       "art-7",
       "Artículo 7. Obligaciones de las administraciones públic"
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title4",
+      "art-21",
+      "Artículo 21. Requisitos necesarios para el inicio y el "
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title5",
+      "art-28",
+      "Artículo 28. Censo de la red de instalaciones infantile"
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title2",
+      "art-14",
+      "Artículo 14. Tecnologías de la información y la comunic"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-21",
+      "Artículo 21. Condiciones de accesibilidad en la comunic"
     ]
   ],
   "western": [

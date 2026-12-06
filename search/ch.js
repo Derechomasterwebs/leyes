@@ -753,6 +753,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title11",
       "art-50",
       "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title2",
+      "art-21",
+      "Artículo 21. Prestaciones económicas."
     ]
   ],
   "chipre": [
@@ -841,6 +847,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title11",
       "art-99",
       "Artículo 99. Aguas de pesca privada."
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title2",
+      "art-9",
+      "Artículo 9. Medidas para la reducción de la contaminaci"
     ]
   ],
   "champinon": [
@@ -1045,6 +1057,24 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-67",
+      "Artículo 67. Condiciones que deben cumplir las repoblac"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title7",
+      "art-99",
+      "Artículo 99. La cadena monte-industria."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title7",
+      "art-102",
+      "Artículo 102. Registro de Empresas del Sector Forestal."
     ]
   ],
   "chocolaterias": [
@@ -3339,6 +3369,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title4",
       "art-40",
       "Artículo 40. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-40",
+      "Artículo 40. Medidas de seguridad."
     ]
   ],
   "charters": [
@@ -4305,6 +4341,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title6",
       "art-50",
       "Artículo 50. Otras medidas de protección."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-50",
+      "Artículo 50. Otras medidas de protección generales."
     ]
   ],
   "chelva": [
@@ -4335,6 +4377,20 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title7",
       "art-82",
       "Artículo 82. Comisión de servicios ordinaria voluntaria"
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title11",
+      "art-196",
+      "Artículo 196. Provisión de puestos de trabajo por el si"
+    ]
+  ],
+  "chaqueta": [
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-40",
+      "Artículo 40. Medidas de seguridad."
     ]
   ]
 };

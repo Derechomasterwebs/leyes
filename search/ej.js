@@ -9395,6 +9395,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-111",
       "Artículo 111. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title7",
+      "art-65",
+      "Artículo 65. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title7",
+      "art-246",
+      "Artículo 246. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title6",
+      "art-64",
+      "Artículo 64. Régimen de prescripciones."
     ]
   ],
   "ejercitar": [
@@ -13703,6 +13721,48 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-6",
       "Artículo 6. Procedimiento urbanístico extraordinario pa"
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title7",
+      "art-104",
+      "Artículo 104. Ejecutividad de las sanciones"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title3",
+      "art-22",
+      "Artículo 22. Ejecutividad y efectos."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title4",
+      "art-50",
+      "Artículo 50. Ejecutividad y efectos."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title5",
+      "art-61",
+      "Artículo 61. Ejecutividad y efectos."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-158",
+      "Artículo 158. Modalidades de resolución."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-175",
+      "Artículo 175. Obligatoriedad y ejecutividad del planeam"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title13",
+      "art-144",
+      "Artículo 144. Ejecutividad de las resoluciones."
     ]
   ],
   "ejes": [
@@ -14305,6 +14365,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-58",
       "Artículo 58. Revisiones de las actividades itinerantes."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title4",
+      "art-35",
+      "Artículo 35. Educación en la participación."
     ]
   ],
   "eje": [
@@ -14949,6 +15015,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-130",
       "Artículo 130. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales, pedagógicos y organiz"
     ]
   ],
   "ejecutiva": [
@@ -18509,6 +18581,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-55",
       "Artículo 55."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-68-bis",
+      "Artículo 68 bis. Adecuación de las masas arboladas y de"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title13",
+      "art-136",
+      "Artículo 136. Decomisos."
     ]
   ],
   "ejercido": [
@@ -24267,6 +24351,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-46",
       "Artículo 46. Formas de provisión de los puestos singula"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title4",
+      "art-50",
+      "Artículo 50. Garantía del ejercicio de los derechos y d"
     ]
   ],
   "ejercerla": [
@@ -24533,6 +24623,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-6",
       "Artículo 6. Suplencia y sustitución."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-121",
+      "Artículo 121. Concepto y situaciones de desamparo."
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title2",
+      "art-7",
+      "Artículo 7. Comunicación previa."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-118",
+      "Artículo 118. Infracciones leves."
     ]
   ],
   "ejecutarse": [
@@ -28111,6 +28219,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-59",
       "Artículo 59. Inspectores de la seguridad ferroviaria."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title10",
+      "art-133",
+      "Artículo 133. Deducción de retribuciones."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title11",
+      "art-138",
+      "Artículo 138. Servicios especiales."
+    ],
+    [
+      "BOE-A-2026-992",
+      "title3",
+      "art-18",
+      "Artículo 18. Identificación de los perros de asistencia"
     ]
   ],
   "ejemplo": [
@@ -30791,6 +30917,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-50",
       "Artículo 50. Competencias de la provincia."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones"
     ]
   ],
   "ejercerse": [
@@ -35501,6 +35633,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title9",
       "art-110",
       "Artículo 110. Procedimiento de clausura de actividades."
+    ],
+    [
+      "BOE-A-2016-8275",
+      "title3",
+      "art-16",
+      "Artículo 16. Datos de origen administrativo."
     ]
   ],
   "ejecutando": [
@@ -35713,6 +35851,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-37",
       "Artículo 37. De las funciones de policía."
+    ],
+    [
+      "BOE-A-2018-16678",
+      "title3",
+      "art-20",
+      "Artículo 20. Condiciones especiales de ejecución."
     ]
   ],
   "ejecutase": [
@@ -36853,6 +36997,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-137",
       "Artículo 137. Incoación del expediente."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title10",
+      "art-249",
+      "Artículo 249. Proyecto de reparcelación edificatoria."
     ]
   ],
   "ejecute": [
@@ -40269,6 +40419,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-109",
       "Artículo 109. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2026-992",
+      "title3",
+      "art-18",
+      "Artículo 18. Identificación de los perros de asistencia"
     ]
   ],
   "ejercerlo": [
@@ -40451,6 +40607,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title9",
       "art-112",
       "Artículo 112. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title7",
+      "art-252",
+      "Artículo 252. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title7",
+      "art-75",
+      "Artículo 75. Zonas de marisqueo, especies permitidas y "
     ]
   ],
   "ejecutables": [
@@ -41151,6 +41319,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-9",
       "Artículo 9. Conservación y defensa de las vías pecuaria"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title12",
+      "art-162",
+      "Artículo 162. Derechos individuales ejercidos colectiva"
     ]
   ],
   "ejemplaridad": [
@@ -41345,6 +41519,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-38",
       "Artículo 38. Otras sanciones."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title7",
+      "art-98",
+      "Artículo 98. Reducción de plazos."
     ]
   ],
   "ejercientes": [
@@ -44321,6 +44501,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-107",
       "Artículo 107. Embargo de derechos de cobro."
+    ],
+    [
+      "BOE-A-1984-656",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "ejerciera": [
@@ -45081,6 +45267,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-23",
       "Artículo 23. Obligaciones de los espectadores, de los a"
+    ],
+    [
+      "BOE-A-2000-21563",
+      "title3",
+      "art-23",
+      "Artículo 23. Artistas."
+    ],
+    [
+      "BOE-A-2000-21563",
+      "title3",
+      "art-25",
+      "Artículo 25. Obligaciones del público."
     ]
   ],
   "ejecutorio": [
@@ -45265,6 +45463,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-68",
       "Artículo 68. Inventario Etnológico de Navarra."
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title3",
+      "art-17",
+      "Artículo 17. Determinación de paisajes relevantes."
     ]
   ],
   "ejercerian": [
@@ -45425,6 +45635,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-44",
       "Artículo 44. Regla de mantenimiento de la adquisición."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-21",
+      "Artículo 21. Finalidades del sistema integrado de forma"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-19",
+      "Artículo 19. Derecho al honor, a la dignidad, a la inti"
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title7",
+      "art-146",
+      "Artículo 146. Defensa de los bienes."
     ]
   ],
   "ejecutor": [
@@ -45535,6 +45763,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-52",
       "Artículo 52. Vía de apremio."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title13",
+      "art-140",
+      "Artículo 140. Sujetos responsables."
     ]
   ],
   "ejecutores": [
@@ -45627,6 +45861,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-16",
+      "Artículo 16. Profesionales de las políticas de juventud"
     ]
   ],
   "ejerciere": [
@@ -48519,6 +48759,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title3",
+      "art-84",
+      "Artículo 84. Criterios para la planificación."
     ]
   ],
   "ejercitan": [
@@ -48713,6 +48959,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-19",
       "Artículo 19. Tipos aplicables en la modalidad de transm"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-57",
+      "Artículo 57. Adquisición de terrenos por las comunidade"
     ]
   ],
   "ejecutivamente": [
@@ -48741,6 +48993,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title9",
       "art-42",
       "Artículo 42. Disposiciones comunes a los impuestos crea"
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title4",
+      "art-45",
+      "Artículo 45. Objetivos y áreas de conocimiento."
     ]
   ],
   "ejemplarmente": [

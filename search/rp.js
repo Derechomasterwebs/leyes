@@ -1665,6 +1665,12 @@ window.BOE_SEARCH_SHARDS["rp"] = {
       "title7",
       "art-31",
       "Artículo 31. Ordenación de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title5",
+      "art-90",
+      "Artículo 90. Comisiones para el personal docente con fu"
     ]
   ],
   "rpl": [

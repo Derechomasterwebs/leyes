@@ -2267,6 +2267,54 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title11",
       "art-50",
       "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title3",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title3",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title2",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title3",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title7",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-2026-992",
+      "title1",
+      "art-5",
+      "Artículo 5. Atribución de competencias."
+    ],
+    [
+      "BOE-A-2026-992",
+      "title2",
+      "art-8",
+      "Artículo 8. Lugares y espacios públicos o de uso públic"
     ]
   ],
   "zoologia": [
@@ -3113,6 +3161,66 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title4",
       "art-30",
       "Artículo 30. Contenido."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title4",
+      "art-52",
+      "Artículo 52. Contenido y documentación."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-116",
+      "Artículo 116. Determinaciones generales."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-117",
+      "Artículo 117. Determinaciones en suelo urbano."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-124",
+      "Artículo 124. Determinaciones."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-142",
+      "Artículo 142. Documentos de los Planes Parciales."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-152",
+      "Artículo 152. Avances de planeamiento."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-173",
+      "Artículo 173. Modificación de los planes."
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title2",
+      "art-13",
+      "Artículo 13. Criterios generales de ordenación e integr"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title4",
+      "art-76",
+      "Artículo 76. Contenido de los planes."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title6",
+      "art-45",
+      "Artículo 45. Estrategia de la Caza de Castilla y León."
     ]
   ],
   "zonificaran": [
@@ -3411,6 +3519,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title4",
       "art-22",
       "Artículo 22. Medidas para las personas mayores."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title6",
+      "art-69",
+      "Artículo 69. Condiciones de ejercicio."
     ]
   ],
   "zoonosis": [
@@ -4119,6 +4233,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title15",
       "art-167",
       "Artículo 167. Condiciones de funcionamiento de las expl"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title9",
+      "art-72",
+      "Artículo 72. Granjas cinegéticas."
     ]
   ],
   "zootecnicos": [
@@ -5045,6 +5165,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title3",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "zoosanitario": [
@@ -5403,6 +5529,18 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title13",
       "art-68",
       "Artículo 68. Régimen de objetos de arte, antigüedades y"
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title3",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-2026-992",
+      "title1",
+      "art-6",
+      "Artículo 6. Entidades de adiestramiento."
     ]
   ],
   "zoo": [
@@ -5429,6 +5567,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title5",
       "art-15",
       "Artículo 15. Modificación de la Ley 7/1995, de 6 de abr"
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title3",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "zoogeneticos": [
@@ -6009,6 +6153,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title5",
       "art-32",
       "Artículo 32. Infracciones."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title2",
+      "art-7",
+      "Artículo 7. Especies cinegéticas de atención preferente"
     ]
   ],
   "zone": [
@@ -6043,6 +6193,18 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title8",
       "art-35",
       "Artículo 35. Prohibiciones en cuanto a determinadas act"
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title3",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title6",
+      "art-49",
+      "Artículo 49."
     ]
   ],
   "zonificaciones": [
@@ -6129,6 +6291,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title4",
       "art-29",
       "Artículo 29. Registro."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title3",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "zooterapia": [
@@ -6151,6 +6319,18 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title6",
       "art-50",
       "Artículo 50. Otras medidas de protección."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-39",
+      "Artículo 39. Normas para las modalidades de caza menor."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-50",
+      "Artículo 50. Otras medidas de protección generales."
     ]
   ]
 };

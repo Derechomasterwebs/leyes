@@ -2333,6 +2333,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-33",
       "Artículo 33. Beneficios fiscales aplicables a tasas por"
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title4",
+      "art-29",
+      "Artículo 29. Acreditación de la capacitación profesiona"
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-144",
+      "Artículo 144. Medidas cautelares."
     ]
   ],
   "nacional": [
@@ -6859,6 +6871,48 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-15",
       "Artículo 15. Adscripción a las cámaras."
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos para ejercer la actividad."
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title2",
+      "art-13",
+      "Artículo 13. Causas de imposibilidad legal."
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title2",
+      "art-16",
+      "Artículo 16. Obligaciones de servicio público."
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title4",
+      "art-25",
+      "Artículo 25. Derechos."
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title4",
+      "art-27",
+      "Artículo 27. Obligaciones."
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title6",
+      "art-32",
+      "Artículo 32. Ejercicio de la función inspectora."
     ]
   ],
   "navales": [
@@ -8473,6 +8527,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-84",
       "Artículo 84. Modificación de la Ley 13/1986, de 14 de a"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title5",
+      "art-84",
+      "Artículo 84. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-1983-23788",
+      "title2",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "naviero": [
@@ -8895,6 +8961,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title10",
       "art-239",
       "Artículo 239. Responsables."
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "nacionalidad": [
@@ -10467,6 +10539,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title11",
       "art-60",
       "Artículo 60. Tipo de gravamen aplicable a las entregas,"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title3",
+      "art-41",
+      "Artículo 41. Registro Regional de Cartografía."
     ]
   ],
   "naval": [
@@ -11533,6 +11611,36 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title8",
       "art-224",
       "Artículo 224. Comunicación."
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title2",
+      "art-10",
+      "Artículo 10. Registro Balear de Navieros."
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title2",
+      "art-21",
+      "Artículo 21. Adjudicación y naturaleza."
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title3",
+      "art-24",
+      "Artículo 24. Normas de esta ley aplicables a este tipo "
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title6",
+      "art-30",
+      "Artículo 30. Documentos de control."
     ]
   ],
   "nacida": [
@@ -11739,6 +11847,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-48",
       "Artículo 48. Atención a la salud en el sistema sanitari"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title7",
+      "art-238",
+      "Artículo 238. Infracciones graves."
     ]
   ],
   "naufragados": [
@@ -12529,6 +12643,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title6",
       "art-43",
       "Artículo 43. El portal turístico de la Comunitat Valenc"
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos para ejercer la actividad."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title3",
+      "art-23",
+      "Artículo 23. Pesca de cerco."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-113",
+      "Artículo 113. Infracciones graves."
     ]
   ],
   "navegabilidad": [
@@ -15977,6 +16109,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title13",
       "art-82",
       "Artículo 82. Régimen de deducciones y compensaciones."
+    ],
+    [
+      "BOE-A-2016-4956",
+      "title2",
+      "art-6",
+      "Artículo 6. Sustituto del contribuyente."
     ]
   ],
   "navidad": [
@@ -16045,6 +16183,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-18",
       "Artículo 18. Calendario de domingos y otros días festiv"
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title2",
+      "art-18",
+      "Artículo 18. Domingos y otros festivos de apertura come"
     ]
   ],
   "natividad": [
@@ -16277,6 +16421,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-15",
       "Artículo 15. Derecho a la identidad y al nombre."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-18",
+      "Artículo 18. Derecho a la identidad, al nombre, a la na"
     ]
   ],
   "nacido": [
@@ -22539,6 +22689,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title8",
       "art-134",
       "Artículo 134. Grupos municipales."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-43",
+      "Artículo 43. Derecho de acceso a la cultura."
     ]
   ],
   "nace": [
@@ -24295,6 +24451,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Asimilación del concebido no nacido al hijo"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-31",
+      "Artículo 31. Obligaciones de las administraciones públi"
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos del recién nacido."
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title2",
+      "art-9",
+      "Artículo 9. Derechos comunes de las madres y los padres"
     ]
   ],
   "nacionalizado": [
@@ -24613,6 +24787,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-15",
       "Artículo 15. Criterios de zonificación del riesgo de de"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-18",
+      "Artículo 18. Derecho a la identidad, al nombre, a la na"
     ]
   ],
   "naturalmente": [
@@ -24919,6 +25099,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-47",
       "Artículo 47. Modificación de la Ley 39/1988, de 28 de d"
+    ],
+    [
+      "BOE-A-1984-656",
+      "title4",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "nada": [
@@ -25703,6 +25889,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-37",
+      "Artículo 37. Derecho a la educación."
     ]
   ],
   "naceran": [
@@ -26131,6 +26323,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-66",
       "Artículo 66. Infracciones."
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title6",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "navegantes": [
@@ -26435,6 +26633,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-12",
       "Artículo 12. Prohibiciones."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title6",
+      "art-72",
+      "Artículo 72. Prohibiciones."
     ]
   ],
   "naran": [
@@ -27395,6 +27599,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-77",
       "Artículo 77. Prohibiciones en relación con las especies"
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title2",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "naturalizadas": [
@@ -27583,6 +27793,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-41",
       "Artículo 41. Parques naturales."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-32",
+      "Artículo 32. Planes de accesibilidad de espacios natura"
     ]
   ],
   "naturalistica": [
@@ -28033,6 +28249,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-18",
+      "Artículo 18. Derecho a la identidad, al nombre, a la na"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title3",
+      "art-88",
+      "Artículo 88. Políticas de prevención en materia de salu"
     ]
   ],
   "naufragada": [

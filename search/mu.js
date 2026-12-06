@@ -421,6 +421,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title11",
       "art-54",
       "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title4",
+      "art-53",
+      "Artículo 53. Lugares de desembarco y descarga."
     ]
   ],
   "municipal": [
@@ -9333,6 +9339,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title2",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas de conservación y gestión."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-58",
+      "Artículo 58. Enfermedades y epizootias."
     ]
   ],
   "muladares": [
@@ -9757,6 +9793,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title12",
       "art-116",
       "Artículo 116. Cebos y señuelos prohibidos."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title6",
+      "art-92",
+      "Artículo 92. Infracciones muy graves."
     ]
   ],
   "muestreo": [
@@ -11111,6 +11153,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-108",
       "Artículo 108. Reducción por pronto pago."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title7",
+      "art-94",
+      "Artículo 94. Traslado de actuaciones practicadas en per"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title11",
+      "art-291",
+      "Artículo 291. Reconocimiento de responsabilidad y/o pag"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-35",
+      "Artículo 35. Memorias de accesibilidad para la implanta"
     ]
   ],
   "multidisciplinar": [
@@ -11803,6 +11863,54 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-11",
       "Artículo 11. Modificaciones de las actividades."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title1",
+      "art-3",
+      "Artículo 3. Interés superior de la persona menor de eda"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-93",
+      "Artículo 93. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-125",
+      "Artículo 125. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title5",
+      "art-214",
+      "Artículo 214. Medidas no privativas de libertad."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title5",
+      "art-221",
+      "Artículo 221. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title6",
+      "art-224",
+      "Artículo 224. Objeto, funciones y composición."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title6",
+      "art-225",
+      "Artículo 225. Objeto, funciones y composición."
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title2",
+      "art-17",
+      "Artículo 17. Derechos específicos de los enfermos menta"
     ]
   ],
   "multilingues": [
@@ -12179,6 +12287,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-100",
       "Artículo 100. Implantación y renovación del plan de cir"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-27",
+      "Artículo 27. Declaración de montes de utilidad pública."
     ]
   ],
   "multidisciplinares": [
@@ -13985,6 +14099,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title9",
       "art-103",
       "Artículo 103. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-6",
+      "Artículo 6. Objetivos y principios de la educación infa"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-16",
+      "Artículo 16. Información y comunicación accesibles."
     ]
   ],
   "mutuo": [
@@ -23681,6 +23807,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-43",
       "Artículo 43."
+    ],
+    [
+      "BOE-A-2015-9208",
+      "title3",
+      "art-22",
+      "Artículo 22. Modificación del texto refundido de la Ley"
     ]
   ],
   "multilaterales": [
@@ -26165,6 +26297,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Deber general de promoción de la simplifica"
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas de conservación y gestión."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title15",
+      "art-191",
+      "Artículo 191. Principios generales para la ordenación d"
     ]
   ],
   "mutua": [
@@ -28899,6 +29043,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-35",
       "Artículo 35. Pluralismo en el mercado de comunicación a"
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title3",
+      "art-20",
+      "Artículo 20. Las licencias audiovisuales."
     ]
   ],
   "multiplicador": [
@@ -29405,6 +29555,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-52",
       "Artículo 52. Cuota íntegra corregida."
+    ],
+    [
+      "BOE-A-2024-15575",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y régimen jurídico de vivienda de "
     ]
   ],
   "mutual": [
@@ -31279,6 +31435,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-15",
       "Artículo 15. Criterios de zonificación del riesgo de de"
+    ],
+    [
+      "BOE-A-2016-4956",
+      "title2",
+      "art-9",
+      "Artículo 9. Bonificaciones."
     ]
   ],
   "multiplo": [
@@ -31667,6 +31829,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-92",
       "Artículo 92. Documentación, informatización y divulgaci"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "murales": [
@@ -33245,6 +33413,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-14",
       "Artículo 14. Protección contra la explotación sexual, l"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-35",
+      "Artículo 35. Derecho a la prevención y la protección co"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-20",
+      "Artículo 20. Líneas de intervención de la Estrategia Va"
     ]
   ],
   "mutualismo": [
@@ -33871,6 +34051,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-8",
       "Artículo 8. Régimen de compatibilidades."
+    ],
+    [
+      "BOE-A-1998-205",
+      "title3",
+      "art-16",
+      "Artículo 16. Funciones."
     ]
   ],
   "multisectoriales": [
@@ -36951,6 +37137,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-51",
       "Artículo 51. Derechos de los titulares de bienes mueble"
+    ],
+    [
+      "BOE-A-2017-10495",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "mutualista": [
@@ -38145,6 +38337,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title9",
       "art-42",
       "Artículo 42. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title7",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "muface": [
@@ -39169,6 +39373,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title20",
       "art-20-4",
       "Artículo 20.1-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title10",
+      "art-128",
+      "Artículo 128. Retribuciones del personal funcionario qu"
     ]
   ],
   "mueran": [
@@ -43227,6 +43437,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-63",
       "Artículo 63. Descubrimiento de bienes arqueológicos."
+    ],
+    [
+      "BOE-A-2007-8712",
+      "title4",
+      "art-32",
+      "Artículo 32. Funciones del cuerpo facultativo técnico y"
     ]
   ],
   "museisticos": [
@@ -43661,6 +43877,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores del Decreto-ley."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-138",
+      "Artículo 138. Planes Especiales de complejos e instalac"
     ]
   ],
   "multidimensional": [
@@ -45301,6 +45523,42 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title19",
       "art-189",
       "Artículo 189. Decomisos y rescate de medios de captura "
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-145",
+      "Artículo 145. Destino de los productos y bienes decomis"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title2",
+      "art-9",
+      "Artículo 9. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title9",
+      "art-72",
+      "Artículo 72. Granjas cinegéticas."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title9",
+      "art-75",
+      "Artículo 75. Transporte y comercialización de piezas de"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title11",
+      "art-84",
+      "Artículo 84. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title11",
+      "art-88",
+      "Artículo 88. Decomisos."
     ]
   ],
   "multidivisa": [
@@ -46761,6 +47019,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-16",
       "Artículo 16. Acceso a la educación pública."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos del sistema gallego de servicios "
     ]
   ],
   "multisectorial": [
@@ -47409,6 +47673,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-33",
       "Artículo 33. Armas y municiones."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-33",
+      "Artículo 33. Armas y municiones."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title11",
+      "art-84",
+      "Artículo 84. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title11",
+      "art-88",
+      "Artículo 88. Decomisos."
     ]
   ],
   "mutacion": [
@@ -47639,6 +47921,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title11",
       "art-182",
       "Artículo 182. Cesión de bienes a otras administraciones"
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title7",
+      "art-130",
+      "Artículo 130. Mutación demanial."
+    ],
+    [
+      "BOE-A-2015-9208",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificación del texto refundido de la Ley"
     ]
   ],
   "mutilado": [
@@ -47859,6 +48153,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title18",
       "art-184",
       "Artículo 184. Infracciones."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-33",
+      "Artículo 33. Armas y municiones."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-55",
+      "Artículo 55. Conservación y mejora del hábitat cinegéti"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title11",
+      "art-85",
+      "Artículo 85. Infracciones leves."
     ]
   ],
   "multipunto": [
@@ -48299,6 +48611,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title10",
       "art-90",
       "Artículo 90. Investigación y desarrollo en servicios so"
+    ],
+    [
+      "BOE-A-2026-13373",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "multipantalla": [
@@ -48809,6 +49127,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-26",
       "Artículo 26. De la formación de las personas mediadoras"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-123",
+      "Artículo 123. Currículum educativo."
     ]
   ],
   "mucosas": [
@@ -49081,6 +49405,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-195",
       "Artículo 195. Concepto y características."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title3",
+      "art-26",
+      "Artículo 26. Contenido y documentación."
     ]
   ],
   "murieron": [
@@ -49205,6 +49535,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-8",
       "Artículo 8. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title2",
+      "art-9",
+      "Artículo 9. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title11",
+      "art-85",
+      "Artículo 85. Infracciones leves."
     ]
   ],
   "muda": [
@@ -49219,6 +49561,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title3",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "mutilarlas": [
@@ -49251,6 +49599,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-66",
       "Artículo 66. Infracciones."
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title2",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "mutaciones": [
@@ -49319,6 +49673,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-64",
       "Artículo 64. Ejercicio económico."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title7",
+      "art-130",
+      "Artículo 130. Mutación demanial."
+    ],
+    [
+      "BOE-A-2015-9208",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificación del texto refundido de la Ley"
     ]
   ],
   "musicas": [
@@ -49851,6 +50217,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title8",
+      "art-160",
+      "Artículo 160. Evaluación de los centros educativos."
     ]
   ],
   "multiprofesional": [
@@ -50395,6 +50767,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-62",
       "Artículo 62. Unidades básicas."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title2",
+      "art-9",
+      "Artículo 9. Consejo de Infancia y Familia de las Illes "
     ]
   ],
   "musico": [
@@ -50517,6 +50895,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-12",
       "Artículo 12. Elementos de urbanización."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-28",
+      "Artículo 28. Condiciones para el acceso y la utilizació"
     ]
   ],
   "musulmanes": [
@@ -50763,6 +51147,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-38",
       "Artículo 38. Sistema multicanal de interacción y atenci"
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title3",
+      "art-38",
+      "Artículo 38. La Red de Información Juvenil."
     ]
   ],
   "museografica": [
@@ -50969,6 +51359,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-38",
       "Artículo 38. Impulso a la gestión forestal sostenible y"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title11",
+      "art-122-bis",
+      "Artículo 122 bis. Objeto de las agrupaciones forestales"
     ]
   ],
   "multirriesgo": [
@@ -51495,6 +51891,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title12",
+      "art-101",
+      "Artículo 101. Tramitación prioritaria."
     ]
   ],
   "muschata": [
@@ -51643,6 +52045,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-26",
       "Articulo 26. Actividades declaradas de interés general."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos."
     ]
   ],
   "multiuso": [
@@ -51857,6 +52265,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-40",
       "Artículo 40. Proyectos de urbanismo comercial."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de la Ley."
     ]
   ],
   "multilingue": [
@@ -52111,6 +52525,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title5",
+      "art-92-bis",
+      "Artículo 92 bis. Aprovechamientos madereros sujetos a d"
     ]
   ],
   "muras": [
@@ -52333,6 +52753,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-110",
       "Artículo 110. Modificación de la tasa por los permisos "
+    ],
+    [
+      "BOE-A-2022-21019",
+      "title3",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 16/2015, de 23 de a"
     ]
   ],
   "municipos": [
@@ -52593,6 +53019,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-33",
+      "Artículo 33. Armas y municiones."
+    ]
+  ],
+  "mutiladas": [
+    [
+      "BOE-A-1991-10363",
+      "title3",
+      "art-18",
+      "Artículo 18."
+    ]
+  ],
+  "multisensorial": [
+    [
+      "BOE-A-2025-14378",
+      "title2",
+      "art-13",
+      "Artículo 13. Criterios generales de ordenación e integr"
+    ]
+  ],
+  "murciana": [
+    [
+      "BOE-A-1984-656",
+      "title2",
+      "art-9",
+      "Artículo 9."
     ]
   ]
 };

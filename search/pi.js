@@ -1755,6 +1755,54 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title9",
       "art-115",
       "Artículo 115. Prueba."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title7",
+      "art-72",
+      "Artículo 72. Prueba."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title7",
+      "art-254",
+      "Artículo 254. Prueba."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-33",
+      "Artículo 33. Concurrencia de declaraciones demaniales."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title2",
+      "art-8",
+      "Artículo 8. Piezas de caza."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title2",
+      "art-9",
+      "Artículo 9. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-40",
+      "Artículo 40. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-61",
+      "Artículo 61. Anillamiento de especies cinegéticas."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title11",
+      "art-85",
+      "Artículo 85. Infracciones leves."
     ]
   ],
   "piensos": [
@@ -3429,6 +3477,36 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-82-bis",
       "Artículo 82 bis. Nombramiento provisional por mejora de"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title11",
+      "art-138",
+      "Artículo 138. Servicios especiales."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title11",
+      "art-269-2",
+      "Artículo 269 nonies. Registro."
+    ],
+    [
+      "BOE-A-2026-992",
+      "title2",
+      "art-16",
+      "Artículo 16. Normas aplicables a los perros de asistenc"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title1",
+      "art-8",
+      "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title4",
+      "art-26",
+      "Artículo 26. Ampliación, reducción, extinción y cambio "
     ]
   ],
   "pierdan": [
@@ -3767,6 +3845,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-55",
       "Artículo 55. Concepto."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title11",
+      "art-85",
+      "Artículo 85. Infracciones leves."
     ]
   ],
   "piden": [
@@ -4083,6 +4167,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title10",
       "art-50",
       "Artículo 50. Infracciones leves."
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title3",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "pisos": [
@@ -4415,6 +4505,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-30",
       "Artículo 30. Apoyo y protección en situación de especia"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-170",
+      "Artículo 170. Clasificación y tipo de centros de acogid"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title10",
+      "art-249",
+      "Artículo 249. Proyecto de reparcelación edificatoria."
     ]
   ],
   "pignoraticios": [
@@ -5285,6 +5387,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-5",
       "Artículo 5. Régimen excepcional de declaración responsa"
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title6",
+      "art-76",
+      "Artículo 76. Creación y composición."
     ]
   ],
   "pignoracion": [
@@ -5551,6 +5659,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title11",
       "art-50",
       "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-20",
+      "Artículo 20. Líneas de intervención de la Estrategia Va"
     ]
   ],
   "pinacotecas": [
@@ -6739,6 +6853,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones"
     ]
   ],
   "pinos": [
@@ -7393,6 +7513,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-13",
       "Artículo 13. Caducidad del título habilitante."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title6",
+      "art-91",
+      "Artículo 91. Debate y votaciones plenarios."
     ]
   ],
   "pidieren": [
@@ -8011,6 +8137,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-60",
       "Artículo 60. Usos, actividades y construcciones ordinar"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title6",
+      "art-98",
+      "Artículo 98. Pistas forestales."
     ]
   ],
   "piedra": [
@@ -8847,6 +8979,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-992",
+      "title2",
+      "art-12",
+      "Artículo 12. Limitaciones del derecho de acceso al ento"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-30",
+      "Artículo 30. Espacios públicos naturales."
     ]
   ],
   "pivat": [
@@ -11001,6 +11151,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-183",
       "Artículo 183. Fomento de la movilidad no motorizada."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-68",
+      "Artículo 68. Distancias de las repoblaciones."
     ]
   ],
   "pilas": [
@@ -11743,6 +11899,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-33",
       "Artículo 33. Obligaciones de las personas titulares."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-37",
+      "Artículo 37. Derecho a la educación."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title5",
+      "art-214",
+      "Artículo 214. Medidas no privativas de libertad."
     ]
   ],
   "pide": [
@@ -12753,6 +12921,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-57",
       "Artículo 57. Adjudicación y gestión del patrimonio públ"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-67",
+      "Artículo 67. Condiciones que deben cumplir las repoblac"
     ]
   ],
   "pii": [
@@ -13091,6 +13265,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-60",
       "Artículo 60. Concepto y clasificación de las actividade"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title1",
+      "art-8",
+      "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title6",
+      "art-98",
+      "Artículo 98. Pistas forestales."
     ]
   ],
   "pipa": [
@@ -13247,6 +13433,30 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-9",
       "Artículo 9. Deber de información a las personas consumi"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-16",
+      "Artículo 16. Información y comunicación accesibles."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-31",
+      "Artículo 31. Medidas para garantizar la difusión, el de"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-58",
+      "Artículo 58. Museos."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-59",
+      "Artículo 59. Bibliotecas."
     ]
   ],
   "pictograma": [
@@ -13445,6 +13655,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-5",
       "Artículo 5. Desplazamientos a pie y en bicicleta."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title8",
+      "art-108",
+      "Artículo 108. Programas de divulgación."
     ]
   ],
   "pirotecnia": [
@@ -14067,6 +14283,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title5",
+      "art-88",
+      "Artículo 88. Servicios del monte."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title6",
+      "art-98",
+      "Artículo 98. Pistas forestales."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title13",
+      "art-128",
+      "Artículo 128. Infracciones en materia de montes."
     ]
   ],
   "pignorado": [
@@ -14709,6 +14943,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title11",
+      "art-122-quater",
+      "Artículo 122 quater. Del reconocimiento de las agrupaci"
     ]
   ],
   "pintoresca": [
@@ -14723,6 +14963,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-79",
       "Artículo 79."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-137",
+      "Artículo 137. Planes Especiales de protección y gestión"
     ]
   ],
   "pintoresco": [
@@ -17463,6 +17709,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "piezometricos": [
@@ -17813,6 +18065,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-9",
       "Artículo 9. Derecho de acceso en los medios de transpor"
+    ],
+    [
+      "BOE-A-2026-992",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio del derecho de acceso en los tran"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-67",
+      "Artículo 67. Condiciones que deben cumplir las repoblac"
     ]
   ],
   "piezometrica": [
@@ -19011,6 +19275,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-14",
       "Artículo 14. Reintegro de las prestaciones."
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title3",
+      "art-44",
+      "Artículo 44. Venta ambulante o no sedentaria. Concepto."
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title4",
+      "art-25",
+      "Artículo 25. Derechos."
     ]
   ],
   "piadosas": [
@@ -20109,6 +20385,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-104",
       "Artículo 104. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title3",
+      "art-32",
+      "Artículo 32. Prohibición de la venta en pirámide."
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title4",
+      "art-62",
+      "Artículo 62. Infracciones graves."
     ]
   ],
   "picos": [
@@ -20271,6 +20559,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-54",
       "Artículo 54. Venta piramidal."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "pisar": [
@@ -21485,6 +21779,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-4",
       "Artículo 4. Prohibiciones específicas."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "pintar": [
@@ -21645,6 +21945,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-67",
+      "Artículo 67. Condiciones que deben cumplir las repoblac"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title11",
+      "art-122-quater",
+      "Artículo 122 quater. Del reconocimiento de las agrupaci"
     ]
   ],
   "pilates": [
@@ -21831,6 +22143,38 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-34",
       "Artículo 34. Supresión del ingreso por anticipado en el"
+    ]
+  ],
+  "pitch": [
+    [
+      "BOE-A-2016-4956",
+      "title2",
+      "art-8",
+      "Artículo 8. Cuota."
+    ]
+  ],
+  "picea": [
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-67",
+      "Artículo 67. Condiciones que deben cumplir las repoblac"
+    ]
+  ],
+  "pinaster": [
+    [
+      "BOE-A-2012-11414",
+      "title11",
+      "art-122-quater",
+      "Artículo 122 quater. Del reconocimiento de las agrupaci"
+    ]
+  ],
+  "pirineo": [
+    [
+      "BOE-A-1984-1668",
+      "title5",
+      "art-19-bis",
+      "Artículo 19 bis."
     ]
   ]
 };

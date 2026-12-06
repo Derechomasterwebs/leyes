@@ -2929,6 +2929,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-1991-7743",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "gozar": [
@@ -4517,6 +4523,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title8",
       "art-99",
       "Artículo 99. Servicios especiales."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title9",
+      "art-108",
+      "Artículo 108. Comisión de servicios en programas de coo"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title11",
+      "art-138",
+      "Artículo 138. Servicios especiales."
     ]
   ],
   "goce": [
@@ -5347,6 +5365,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title10",
       "art-361",
       "Artículo 361. Plazos para su ejercicio."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "gozara": [
@@ -7717,6 +7741,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-2",
       "Artículo 2. Abogacía General de la Generalitat."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title11",
+      "art-137",
+      "Artículo 137. Servicio activo."
     ]
   ],
   "gocen": [
@@ -12089,6 +12119,24 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-35",
       "Artículo 35. Exenciones."
+    ],
+    [
+      "BOE-A-2016-4956",
+      "title2",
+      "art-7",
+      "Artículo 7. Base imponible."
+    ],
+    [
+      "BOE-A-2016-4956",
+      "title2",
+      "art-8",
+      "Artículo 8. Cuota."
+    ],
+    [
+      "BOE-A-2016-4956",
+      "title3",
+      "art-12",
+      "Artículo 12. Ingreso directo de la persona consumidora."
     ]
   ],
   "gonzalo": [
@@ -12785,6 +12833,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-13",
       "Artículo 13. Comisión mixta."
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title9",
+      "art-47",
+      "Artículo 47. Otros incentivos."
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title9",
+      "art-49",
+      "Artículo 49. Promoción exterior."
     ]
   ],
   "gobernada": [

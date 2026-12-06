@@ -121,6 +121,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-70",
       "Artículo 70. Financiación de los servicios sociales com"
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores generales de las políti"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-20",
+      "Artículo 20. Líneas de intervención de la Estrategia Va"
     ]
   ],
   "doce": [
@@ -6191,6 +6203,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidad y objetivos."
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title2",
+      "art-13",
+      "Artículo 13. Criterios generales de ordenación e integr"
     ]
   ],
   "documentos": [
@@ -14677,6 +14695,54 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-17",
       "Artículo 17. Descripción del sistema."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-26",
+      "Artículo 26. Instalaciones y equipamientos docentes."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title4",
+      "art-62",
+      "Artículo 62. Personal de administración y servicios de "
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-112",
+      "Artículo 112. Escolarización equilibrada del alumnado c"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title9",
+      "art-161",
+      "Artículo 161. Direcciones territoriales de Educación."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-37",
+      "Artículo 37. Derecho a la educación."
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title4",
+      "art-18",
+      "Artículo 18. Preferencia en la tramitación."
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title5",
+      "art-21",
+      "Artículo 21. Órganos competentes."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title4",
+      "art-21",
+      "Artículo 21. Fondo de gestión."
     ]
   ],
   "dotaran": [
@@ -15201,6 +15267,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-183",
       "Artículo 183. Fomento de la movilidad no motorizada."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title7",
+      "art-142",
+      "Artículo 142. Recursos para la educación inclusiva."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title12",
+      "art-205",
+      "Artículo 205. Fondos de colaboración económica con las "
+    ],
+    [
+      "BOE-A-2023-353",
+      "title9",
+      "art-106",
+      "Artículo 106. Comisión de servicios."
     ]
   ],
   "doctorado": [
@@ -23163,6 +23247,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-46",
       "Artículo 46. Competencias, autorización y requisitos."
+    ],
+    [
+      "BOE-A-2007-13828",
+      "title2",
+      "art-28",
+      "Artículo 28. Justificación de las subvenciones."
     ]
   ],
   "domingos": [
@@ -23519,6 +23609,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-104",
       "Artículo 104. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title2",
+      "art-18",
+      "Artículo 18. Domingos y otros festivos de apertura come"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-48",
+      "Artículo 48. Servicios de comunicación audiovisual."
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos del menor como usuario de los serv"
     ]
   ],
   "domingo": [
@@ -23731,6 +23839,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title2",
+      "art-18",
+      "Artículo 18. Domingos y otros festivos de apertura come"
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title4",
+      "art-62",
+      "Artículo 62. Infracciones graves."
     ]
   ],
   "domiciliario": [
@@ -25885,6 +26005,48 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-50",
       "Artículo 50. Requisitos para la comercialización."
+    ],
+    [
+      "BOE-A-1997-12054",
+      "title2",
+      "art-8",
+      "Artículo 8. Presunción de certeza."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title6",
+      "art-57",
+      "Artículo 57. Actas de inspección."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title2",
+      "art-4",
+      "Artículo 4. Denominación y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title5",
+      "art-30",
+      "Artículo 30. Distribución de competencias."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title3",
+      "art-29",
+      "Artículo 29. Personal laboral."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title5",
+      "art-51",
+      "Artículo 51. Plantillas presupuestarias."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-20",
+      "Artículo 20. Líneas de intervención de la Estrategia Va"
     ]
   ],
   "dota": [
@@ -26313,6 +26475,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-50",
       "Artículo 50. Modificaciones de la Ley 6/1997, de 8 de j"
+    ],
+    [
+      "BOE-A-2014-7535",
+      "title2",
+      "art-9",
+      "Artículo 9. Fondo interinsular de financiación de servi"
+    ],
+    [
+      "BOE-A-2014-7535",
+      "title2",
+      "art-10",
+      "Artículo 10. Fondo de compensación interinsular."
     ]
   ],
   "dotada": [
@@ -27053,6 +27227,42 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-6",
       "Artículo 6. Creación y adscripción."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title5",
+      "art-53",
+      "Artículo 53. Naturaleza, finalidad y régimen jurídico."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title11",
+      "art-137",
+      "Artículo 137. Servicio activo."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title11",
+      "art-152",
+      "Artículo 152. Régimen jurídico de la excedencia forzosa"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title11",
+      "art-158",
+      "Artículo 158. Reingreso al servicio activo proveniente "
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-89",
+      "Artículo 89. Régimen general de edificación y usos en s"
+    ],
+    [
+      "BOE-A-2009-807",
+      "title3",
+      "art-34",
+      "Artículo 34. Creación y naturaleza."
     ]
   ],
   "dolor": [
@@ -29829,6 +30039,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-10",
       "Artículo 10. Obligación de inscripción, organización y "
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title7",
+      "art-39",
+      "Artículo 39. Registro general de empresas audiovisuales"
     ]
   ],
   "dotarse": [
@@ -30383,6 +30599,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-15",
       "Artículo 15. La relación de la Administración de la Gen"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-117",
+      "Artículo 117. Autonomía organizativa."
+    ],
+    [
+      "BOE-A-2018-16678",
+      "title2",
+      "art-4",
+      "Artículo 4. Planificación y objeto de la acción concert"
+    ],
+    [
+      "BOE-A-2001-7428",
+      "title3",
+      "art-10",
+      "Artículo 10. Funciones."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title4",
+      "art-77",
+      "Artículo 77. De la ordenación de los montes."
     ]
   ],
   "documentar": [
@@ -31135,6 +31375,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title9",
       "art-75",
       "Artículo 75. Actas de inspección."
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title4",
+      "art-58",
+      "Artículo 58. Contenido de las actas de inspección."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title2",
+      "art-16",
+      "Artículo 16. Continuidad de los niveles de actuación so"
     ]
   ],
   "domiciliado": [
@@ -32351,6 +32603,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-74-ter",
       "Artículo 74 ter. Condiciones de prestación del servicio"
+    ],
+    [
+      "BOE-A-2001-7428",
+      "title2",
+      "art-6",
+      "Artículo 6. Creación."
     ]
   ],
   "dolencia": [
@@ -32841,6 +33099,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-23",
       "Artículo 23. Prestaciones tecnológicas."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-112",
+      "Artículo 112. Escolarización equilibrada del alumnado c"
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos de la madre."
+    ],
+    [
+      "BOE-A-2018-16678",
+      "title3",
+      "art-16",
+      "Artículo 16. Criterios de adjudicación vinculados a la "
     ]
   ],
   "domiciliada": [
@@ -34237,6 +34513,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-146",
       "Artículo 146. Defensa de las infraestructuras ferroviar"
+    ],
+    [
+      "BOE-A-2017-10495",
+      "title4",
+      "art-59",
+      "Artículo 59. Actas de inspección."
+    ],
+    [
+      "BOE-A-2007-13828",
+      "title4",
+      "art-48",
+      "Artículo 48. Documentación de las actuaciones de contro"
     ]
   ],
   "doloso": [
@@ -35219,6 +35507,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-103",
       "Artículo 103. Declaración de puesta en riego."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de monte o terreno forestal."
     ]
   ],
   "documentados": [
@@ -36471,6 +36765,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-66",
       "Artículo 66. Requisitos formales de la documentación."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title6",
+      "art-57",
+      "Artículo 57. Actas de inspección."
     ]
   ],
   "dotar": [
@@ -38601,6 +38901,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-21",
       "Artículo 21. Condiciones del personal de las entidades "
+    ],
+    [
+      "BOE-A-1991-7743",
+      "title7",
+      "art-51",
+      "Artículo 51."
     ]
   ],
   "dolosa": [
@@ -39125,6 +39431,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title11",
       "art-403",
       "Artículo 403. Infracciones amparadas en actos administr"
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title7",
+      "art-69",
+      "Artículo 69. Faltas graves."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title7",
+      "art-70",
+      "Artículo 70. Faltas leves."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title11",
+      "art-269-undecies",
+      "Artículo 269 undecies. Infracciones y sanciones de las "
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title6",
+      "art-58",
+      "Artículo 58. Infracciones graves."
     ]
   ],
   "dotandola": [
@@ -42729,6 +43059,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-20",
       "Artículo 20. Servicios del sistema público de servicios"
+    ],
+    [
+      "BOE-A-2016-4956",
+      "title2",
+      "art-8",
+      "Artículo 8. Cuota."
     ]
   ],
   "domicilios": [
@@ -43439,6 +43775,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-20",
       "Artículo 20. Obligaciones de los titulares de las activ"
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title7",
+      "art-42",
+      "Artículo 42. Facultades del personal inspector."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "doctrinal": [
@@ -43521,6 +43869,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-13",
       "Artículo 13. Clasificación y sus efectos."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-82",
+      "Artículo 82. Solar."
     ]
   ],
   "dotado": [
@@ -45973,6 +46327,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-100",
       "Artículo 100. Clasificación de las obras."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de monte o terreno forestal."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title5",
+      "art-93",
+      "Artículo 93. Aprovechamientos en masas consolidadas de "
     ]
   ],
   "doctorados": [
@@ -46539,6 +46905,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title11",
       "art-74",
       "Artículo 74. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title5",
+      "art-32",
+      "Artículo 32. Requisitos para el acceso."
     ]
   ],
   "domesticos": [
@@ -49259,6 +49631,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-27",
       "Artículo 27. Registros de empresas, actividades y estab"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito competencial."
     ]
   ],
   "documentes": [
@@ -49965,6 +50343,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-52",
       "Artículo 52. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-108",
+      "Artículo 108. Valoración de la situación de riesgo."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-126",
+      "Artículo 126. Instrucción del procedimiento."
     ]
   ],
   "domina": [
@@ -51479,6 +51869,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-65",
+      "Artículo 65. Deberes relativos al ámbito familiar."
     ]
   ],
   "donantes": [
@@ -53241,6 +53637,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-20",
       "Articulo 20. Reservas de edificabilidad de uso residenc"
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title2",
+      "art-8",
+      "Artículo 8. Vivienda."
+    ],
+    [
+      "BOE-A-2020-2509",
+      "title2",
+      "art-11",
+      "Artículo 11. Medidas para incrementar el parque de aloj"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-20",
+      "Artículo 20. Líneas de intervención de la Estrategia Va"
     ]
   ],
   "doctoradas": [
@@ -53389,6 +53803,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-5",
       "Artículo 5. Dotación del Fondo."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-35",
+      "Artículo 35. Proyectos de ordenación y planes de mejora"
     ]
   ],
   "dotacional": [
@@ -53793,6 +54213,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-10",
       "Artículo 10. Requisitos de los proyectos residenciales "
+    ],
+    [
+      "BOE-A-2015-4747",
+      "title4",
+      "art-36",
+      "Artículo 36. Promoción pública de suelo."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-228",
+      "Artículo 228. Bienes integrantes."
     ]
   ],
   "dorado": [
@@ -54357,6 +54789,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-5-10",
       "Artículo 5.2-3 Devengo y exigibilidad."
+    ],
+    [
+      "BOE-A-2014-7535",
+      "title1",
+      "art-4",
+      "Artículo 4. Normas sobre los pagos."
     ]
   ],
   "dotandolas": [
@@ -57409,6 +57847,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-14",
       "Artículo 14. Tipo de proyectos."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-57",
+      "Artículo 57. Garantías de accesibilidad e igualdad de o"
     ]
   ],
   "dormitorios": [
@@ -57447,6 +57891,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-30-bis",
       "Artículo 30 bis. Sorteo para las reservas generales."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title10",
+      "art-81",
+      "Artículo 81. Infracciones graves."
     ]
   ],
   "donada": [
@@ -57585,6 +58035,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title4",
+      "art-40",
+      "Artículo 40. Consejo Gallego de Bienestar Social."
     ]
   ],
   "dotarlas": [
@@ -58109,6 +58565,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-55",
       "Artículo 55. Seguridad."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title5",
+      "art-64",
+      "Artículo 64. Delegación del ejercicio de la competencia"
     ]
   ],
   "dorada": [
@@ -59201,6 +59663,42 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title3",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title4",
+      "art-37",
+      "Artículo 37."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title5",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title6",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title7",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "donar": [
@@ -59263,6 +59761,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-9",
       "Artículo 9. Secciones museísticas de la Memoria Democrá"
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title5",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "donador": [
@@ -59981,6 +60485,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-60",
       "Artículo 60."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "dociles": [
@@ -60783,6 +61293,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-24",
       "Artículo 24. Placa."
+    ],
+    [
+      "BOE-A-1991-7743",
+      "title2",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "domici": [

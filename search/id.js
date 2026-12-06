@@ -14257,6 +14257,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title8",
       "art-91",
       "Artículo 91. Incoación del procedimiento."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title7",
+      "art-42",
+      "Artículo 42. Facultades del personal inspector."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title11",
+      "art-269-2",
+      "Artículo 269 nonies. Registro."
     ]
   ],
   "ideas": [
@@ -14661,6 +14673,42 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title10",
       "art-137",
       "Artículo 137. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2011-975",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-49",
+      "Artículo 49. Publicidad."
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title3",
+      "art-19",
+      "Artículo 19. Régimen jurídico de los servicios de comun"
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores generales de las políti"
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title2",
+      "art-6",
+      "Artículo 6. Empleo, educación, formación y orientación "
+    ],
+    [
+      "BOE-A-2023-353",
+      "title13",
+      "art-178",
+      "Artículo 178. Faltas muy graves."
     ]
   ],
   "identificarse": [
@@ -18119,6 +18167,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-38",
       "Artículo 38. Otras sanciones."
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title9",
+      "art-47",
+      "Artículo 47. Otros incentivos."
     ]
   ],
   "identificativa": [
@@ -18745,6 +18799,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-10",
       "Artículo 10. Efectos de la inscripción."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-159",
+      "Artículo 159. Derechos y deberes de las personas acoged"
     ]
   ],
   "idoneo": [
@@ -19527,6 +19587,36 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-129",
       "Artículo 129. Obligaciones."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-93",
+      "Artículo 93. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title5",
+      "art-202",
+      "Artículo 202. Disponibilidad de medios y recursos."
+    ],
+    [
+      "BOE-A-2017-10495",
+      "title2",
+      "art-22",
+      "Artículo 22. Finalidades y objetivos de los programas d"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-217",
+      "Artículo 217. Aprobación del Programa de Actuación y co"
+    ],
+    [
+      "BOE-A-2009-807",
+      "title2",
+      "art-11",
+      "Artículo 11. Funciones de los servicios sociales comuni"
     ]
   ],
   "ideologicas": [
@@ -20991,6 +21081,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-21",
       "Artículo 21. Prestaciones técnicas."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title4",
+      "art-21",
+      "Artículo 21. Requisitos necesarios para el inicio y el "
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-162",
+      "Artículo 162. Guarda familiar con fines de adopción."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-164",
+      "Artículo 164. Supuestos en que es procedente el acogimi"
     ]
   ],
   "identifique": [
@@ -23605,6 +23713,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-25",
       "Artículo 25. Universidad."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-122",
+      "Artículo 122. Aspectos que debe incluir el PEC."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores y líneas de actuación."
     ]
   ],
   "identificadores": [
@@ -24009,6 +24129,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-14",
       "Artículo 14. Registro Supramunicipal de Identificación "
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title6",
+      "art-32",
+      "Artículo 32. Ejercicio de la función inspectora."
     ]
   ],
   "identificador": [
@@ -25051,6 +25177,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-42",
       "Artículo 42. Categorías."
+    ],
+    [
+      "BOE-A-2003-9260",
+      "title1",
+      "art-7",
+      "Artículo 7. Limitaciones y garantía en período electora"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title1",
+      "art-8",
+      "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title9",
+      "art-113",
+      "Artículo 113. Entes proveedores de material forestal de"
     ]
   ],
   "ida": [
@@ -27057,6 +27201,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2014-7535",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title3",
+      "art-10",
+      "Artículo 10. Identificación."
     ]
   ],
   "identificandose": [
@@ -27155,6 +27311,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-12",
       "Artículo 12. Código común de conducta."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title5",
+      "art-86",
+      "Artículo 86. Pastoreo."
     ]
   ],
   "idiomaticos": [
@@ -27717,6 +27879,36 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-161",
+      "Artículo 161. Extinción del acogimiento familiar."
+    ],
+    [
+      "BOE-A-2017-10495",
+      "title2",
+      "art-22",
+      "Artículo 22. Finalidades y objetivos de los programas d"
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title2",
+      "art-5",
+      "Artículo 5. Derechos básicos."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title10",
+      "art-87",
+      "Artículo 87. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title2",
+      "art-6",
+      "Artículo 6. Limitación de la actividad agrícola en terr"
     ]
   ],
   "ideales": [
@@ -28171,6 +28363,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones básicas."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title8",
+      "art-90",
+      "Artículo 90. Régimen jurídico del reconocimiento de gra"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-15",
+      "Artículo 15. El Catálogo de Servicios del Sistema Vasco"
     ]
   ],
   "identification": [
@@ -28399,6 +28603,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-25",
       "Artículo 25. Características del Registro de Bienes del"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-6",
+      "Artículo 6. Objetivos y principios de la educación infa"
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title6",
+      "art-69",
+      "Artículo 69. Condiciones de ejercicio."
+    ],
+    [
+      "BOE-A-2015-9208",
+      "title3",
+      "art-18",
+      "Artículo 18. Modificación de la Ley 26/2010."
     ]
   ],
   "idi": [
@@ -28445,6 +28667,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-35",
       "Artículo 35. Las enseñanzas de idiomas."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-170",
+      "Artículo 170. Clasificación y tipo de centros de acogid"
     ]
   ],
   "ideologica": [
@@ -28531,6 +28759,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-18",
       "Artículo 18. Servicios de atención primaria."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title5",
+      "art-219",
+      "Artículo 219. Derechos de las personas menores de edad "
     ]
   ],
   "ideologia": [
@@ -28869,6 +29103,66 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-7",
       "Artículo 7. Derechos de las personas destinatarias de l"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores de la actuación adminis"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title1",
+      "art-10",
+      "Artículo 10. Interpretación de las normas relativas a l"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-16",
+      "Artículo 16. Derecho a la no discriminación."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-20",
+      "Artículo 20. Derecho a la libertad de pensamiento, de c"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-29",
+      "Artículo 29. Derecho a la promoción de la salud."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-171",
+      "Artículo 171. Derechos de los niños, niñas y adolescent"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title5",
+      "art-219",
+      "Artículo 219. Derechos de las personas menores de edad "
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores generales de las políti"
+    ],
+    [
+      "BOE-A-2009-807",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales de los servicios socia"
+    ],
+    [
+      "BOE-A-2009-807",
+      "title1",
+      "art-6",
+      "Artículo 6. Derechos de las personas en relación con lo"
     ]
   ],
   "identificarlas": [
@@ -29073,6 +29367,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-23",
       "Artículo 23. Regulación relativa a los productos de un "
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title7",
+      "art-132",
+      "Artículo 132. Inventario."
     ]
   ],
   "ideacion": [
@@ -29311,6 +29611,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title9",
       "art-44",
       "Artículo 44. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-100",
+      "Artículo 100. Clasificación de los centros educativos."
     ]
   ],
   "idem": [
@@ -29337,6 +29643,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title10",
       "art-134",
       "Artículo 134. Principio de responsabilidad y de non bis"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title13",
+      "art-174",
+      "Artículo 174. Principios del régimen disciplinario."
     ]
   ],
   "ido": [
@@ -29439,6 +29751,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-39",
       "Artículo 39. Información."
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title2",
+      "art-5",
+      "Artículo 5. Pluralismo en la comunicación audiovisual."
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title4",
+      "art-25",
+      "Artículo 25. Principios inspiradores y alcance."
     ]
   ],
   "ideologicos": [
@@ -29453,6 +29777,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-5",
       "Artículo 5. Declaración de ilegalidad e ilegitimidad de"
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores generales de las políti"
     ]
   ],
   "ideduero": [
@@ -29617,6 +29947,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title4",
+      "art-34",
+      "Artículo 34. Fomento del asociacionismo juvenil."
     ]
   ],
   "idiosincrasia": [
@@ -29717,6 +30053,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-29",
       "Artículo 29. Infraestructura de Datos Espaciales de Esp"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title3",
+      "art-40",
+      "Artículo 40. Elaboración, registro y difusión de la car"
     ]
   ],
   "idtb": [
@@ -29907,6 +30249,14 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-98",
       "Artículo 98. Deber de protección y conservación."
+    ]
+  ],
+  "identificarles": [
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-47",
+      "Artículo 47. Medios de comunicación."
     ]
   ]
 };

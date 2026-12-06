@@ -27343,6 +27343,42 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-10-bis",
       "Artículo 10 bis. Reducciones en transmisiones inter viv"
+    ],
+    [
+      "BOE-A-2026-992",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-992",
+      "title1",
+      "art-5",
+      "Artículo 5. Atribución de competencias."
+    ],
+    [
+      "BOE-A-2026-992",
+      "title2",
+      "art-16",
+      "Artículo 16. Normas aplicables a los perros de asistenc"
+    ],
+    [
+      "BOE-A-2026-992",
+      "title3",
+      "art-21",
+      "Artículo 21. Pérdida de la condición de perro de asiste"
+    ],
+    [
+      "BOE-A-2026-992",
+      "title3",
+      "art-23",
+      "Artículo 23. Reconocimiento de la condición de perro de"
+    ],
+    [
+      "BOE-A-2026-992",
+      "title4",
+      "art-26",
+      "Artículo 26. Clasificación de las infracciones."
     ]
   ],
   "justifique": [
@@ -29839,6 +29875,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title8",
       "art-92-sexies",
       "Artículo 92 sexies. Suspensión y pérdida de la habilita"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-173",
+      "Artículo 173. Modificación de los planes."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title11",
+      "art-269-septies",
+      "Artículo 269 septies. Obligaciones de las entidades col"
+    ],
+    [
+      "BOE-A-2009-807",
+      "title3",
+      "art-31",
+      "Artículo 31. Fomento de la iniciativa social."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-39",
+      "Artículo 39. Condiciones generales para el otorgamiento"
     ]
   ],
   "justificado": [
@@ -31349,6 +31409,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-286",
       "Artículo 286. Reparcelación económica."
+    ],
+    [
+      "BOE-A-2007-13828",
+      "title5",
+      "art-54",
+      "Artículo 54. Infracciones leves."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-36",
+      "Artículo 36. Comisión de Montes de Dominio Público Cata"
+    ],
+    [
+      "BOE-A-2005-13022",
+      "title3",
+      "art-7",
+      "Artículo 7. Circunstancias justificativas de la incompa"
     ]
   ],
   "juntas": [
@@ -33847,6 +33925,84 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-74",
       "Artículo 74. Notificación de la resolución."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title3",
+      "art-72",
+      "Artículo 72. Potestades en aplicación de las medidas ju"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-132",
+      "Artículo 132. Notificación y comunicación de la resoluc"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-141",
+      "Artículo 141. De la guarda judicial."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-153",
+      "Artículo 153. Delegación de la guarda para estancias, s"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-155",
+      "Artículo 155. Acogimiento familiar."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-163",
+      "Artículo 163. Propuesta previa de adopción."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-187",
+      "Artículo 187. Criterios de aplicación."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title5",
+      "art-207",
+      "Artículo 207. Mediación, conciliación y reparación extr"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title5",
+      "art-211",
+      "Artículo 211. Programa de ejecución de la medida."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title5",
+      "art-213",
+      "Artículo 213. Modificación de medidas."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title5",
+      "art-216",
+      "Artículo 216. De los centros de internamiento para el c"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title5",
+      "art-219",
+      "Artículo 219. Derechos de las personas menores de edad "
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title5",
+      "art-221",
+      "Artículo 221. Régimen disciplinario."
     ]
   ],
   "justa": [
@@ -34979,6 +35135,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-86",
       "Artículo 86. Educación para el cambio climático."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title6",
+      "art-51",
+      "Artículo 51. Retribuciones."
     ]
   ],
   "justificando": [
@@ -35869,6 +36031,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title9",
       "art-332",
       "Artículo 332. Actuaciones sujetas a comunicación previa"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-95",
+      "Artículo 95. Régimen de edificación y usos en suelo no "
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-116",
+      "Artículo 116. Determinaciones generales."
     ]
   ],
   "justificados": [
@@ -37331,6 +37505,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-11",
       "Artículo 11. Defensa y asistencia letrada de autoridade"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-97",
+      "Artículo 97. Derechos específicos con una medida de pro"
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title4",
+      "art-30",
+      "Artículo 30. Entidades representativas del sector pesqu"
     ]
   ],
   "jueces": [
@@ -42455,6 +42641,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-56",
       "Artículo 56. Adquisición de la condición de personal fu"
+    ],
+    [
+      "BOE-A-1983-23788",
+      "title2",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-1983-23788",
+      "title3",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "juventud": [
@@ -43665,6 +43863,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-4",
       "Artículo 4. Asistencia jurídica externa."
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title2",
+      "art-21",
+      "Artículo 21. Designación."
+    ],
+    [
+      "BOE-A-1991-7743",
+      "title3",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "jurisdiccionalmente": [
@@ -44509,6 +44719,42 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-44",
       "Artículo 44."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-222",
+      "Artículo 222. Características del sistema de expropiaci"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-226",
+      "Artículo 226. Procedimiento de ocupación."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title10",
+      "art-239",
+      "Artículo 239. Características de la expropiación forzos"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-68-bis",
+      "Artículo 68 bis. Adecuación de las masas arboladas y de"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title11",
+      "art-125",
+      "Artículo 125. Cuotas de reinversión en montes vecinales"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title13",
+      "art-128",
+      "Artículo 128. Infracciones en materia de montes."
     ]
   ],
   "judicialmente": [
@@ -46199,6 +46445,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-95",
       "Artículo 95. Vehículos de las administraciones públicas"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-40",
+      "Artículo 40. Garantías financieras."
     ]
   ],
   "justificandose": [
@@ -46835,6 +47087,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-83-bis",
       "Artículo 83 bis. Autorización excepcional para servicio"
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title5",
+      "art-32",
+      "Artículo 32. Requisitos para el acceso."
     ]
   ],
   "justificante": [
@@ -47745,6 +48003,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-99",
       "Artículo 99. Objeto del contrato."
+    ],
+    [
+      "BOE-A-2016-8275",
+      "title3",
+      "art-25",
+      "Artículo 25. Modificaciones."
     ]
   ],
   "justificara": [
@@ -49347,6 +49611,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-33",
       "Artículo 33. Obligaciones del promotor. Fianzas y segur"
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title5",
+      "art-62",
+      "Artículo 62. Dirección y control del ente delegante."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-117",
+      "Artículo 117. Determinaciones en suelo urbano."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-124",
+      "Artículo 124. Determinaciones."
     ]
   ],
   "jurado": [
@@ -50021,6 +50303,54 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title8",
       "art-68",
       "Artículo 68."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title1",
+      "art-7",
+      "Artículo 7. Fomento de la iniciativa social."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-222",
+      "Artículo 222. Características del sistema de expropiaci"
+    ],
+    [
+      "BOE-A-2022-21019",
+      "title4",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 2/2005, de 24 de ju"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-53",
+      "Artículo 53. Del procedimiento de deslinde entre montes"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-54",
+      "Artículo 54. Del procedimiento de deslinde de montes ve"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-55",
+      "Artículo 55. Del amojonamiento de montes vecinales en m"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-57",
+      "Artículo 57. Adquisición de terrenos por las comunidade"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-70",
+      "Artículo 70. Concentración parcelaria en terrenos fores"
     ]
   ],
   "justifica": [
@@ -50875,6 +51205,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-104",
       "Artículo 104. Habilitación para la adaptación normativa"
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title7",
+      "art-75",
+      "Artículo 75. Reconocimiento voluntario de la responsabi"
+    ],
+    [
+      "BOE-A-2015-9208",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title1",
+      "art-8",
+      "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-39",
+      "Artículo 39. Condiciones generales para el otorgamiento"
     ]
   ],
   "justificaciones": [
@@ -51765,6 +52119,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-88",
       "Artículo 88. Comisión de servicios de atribución tempor"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-30",
+      "Artículo 30. Trámite de audiencia."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title7",
+      "art-73",
+      "Artículo 73. Propuesta de resolución y trámite de audie"
     ]
   ],
   "justificase": [
@@ -51809,6 +52175,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-59",
       "Artículo 59. Modificación de los instrumentos de planea"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title13",
+      "art-141",
+      "Artículo 141. Medidas preventivas."
     ]
   ],
   "justificadores": [
@@ -52979,6 +53351,192 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-56",
       "Artículo 56."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito material de aplicación y exclusiones"
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias del Gobierno de las Illes Bale"
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias de los consejos insulares."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias de los ayuntamientos."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title4",
+      "art-21",
+      "Artículo 21. Requisitos necesarios para el inicio y el "
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title5",
+      "art-23",
+      "Artículo 23. Definición."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title5",
+      "art-25",
+      "Artículo 25. Personas usuarias."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title5",
+      "art-27",
+      "Artículo 27. Red de Instalaciones infantiles y juvenile"
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title5",
+      "art-28",
+      "Artículo 28. Censo de la red de instalaciones infantile"
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title5",
+      "art-29",
+      "Artículo 29. Sustancias y comportamientos adictivos."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title6",
+      "art-34",
+      "Artículo 34. Entidades de iniciativa social en el ámbit"
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title7",
+      "art-53",
+      "Artículo 53. Infracciones con carácter general en mater"
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title7",
+      "art-57",
+      "Artículo 57. Infracciones específicas en materia de ins"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-22",
+      "Artículo 22. Derecho de asociación y de participación."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores generales de las políti"
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title2",
+      "art-8",
+      "Artículo 8. Vivienda."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title2",
+      "art-10",
+      "Artículo 10. Cultura."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title2",
+      "art-16",
+      "Artículo 16. Cooperación internacional."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title3",
+      "art-30",
+      "Artículo 30. Conceptos generales."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title3",
+      "art-33",
+      "Artículo 33. Oficinas locales de juventud."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title3",
+      "art-34",
+      "Artículo 34. Centros juveniles."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title3",
+      "art-35",
+      "Artículo 35. Albergues juveniles."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title3",
+      "art-41",
+      "Artículo 41. Definición."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title3",
+      "art-42",
+      "Artículo 42. Tipos de actividades."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title3",
+      "art-43",
+      "Artículo 43. Incorporación."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title5",
+      "art-50",
+      "Artículo 50. Promoción y medios de participación juveni"
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title5",
+      "art-52",
+      "Artículo 52. Registro de Asociaciones Juveniles y Entid"
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title5",
+      "art-54",
+      "Artículo 54. Fines y funciones."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title5",
+      "art-56",
+      "Artículo 56. Naturaleza y finalidad."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title7",
+      "art-65",
+      "Artículo 65. Facultades de inspección y desarrollo de l"
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title7",
+      "art-67",
+      "Artículo 67. Infracciones leves."
     ]
   ],
   "juridic": [
@@ -53163,6 +53721,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title11",
       "art-383",
       "Artículo 383. Alteración de usos."
+    ],
+    [
+      "BOE-A-2018-16678",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos exigibles a las entidades gestor"
+    ],
+    [
+      "BOE-A-2018-16678",
+      "title2",
+      "art-7",
+      "Artículo 7. Duración, renovación, modificación y extinc"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title11",
+      "art-159",
+      "Artículo 159. Situaciones administrativas del personal "
+    ],
+    [
+      "BOE-A-2009-807",
+      "title9",
+      "art-75",
+      "Artículo 75. Desarrollo de la función inspectora."
     ]
   ],
   "juezas": [
@@ -55357,6 +55939,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title8",
       "art-47",
       "Artículo 47."
+    ],
+    [
+      "BOE-A-2026-992",
+      "title2",
+      "art-16",
+      "Artículo 16. Normas aplicables a los perros de asistenc"
     ]
   ],
   "jurista": [
@@ -55523,6 +56111,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-29",
       "Artículo 29. Juramento o promesa y toma de posesión."
+    ],
+    [
+      "BOE-A-1983-23788",
+      "title2",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "jurar": [
@@ -55849,6 +56443,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-86",
       "Artículo 86. Posesión de objetos arqueológicos."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-93",
+      "Artículo 93. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-152",
+      "Artículo 152. Régimen general."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-171",
+      "Artículo 171. Derechos de los niños, niñas y adolescent"
     ]
   ],
   "juzgar": [
@@ -56049,6 +56661,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title10",
+      "art-124",
+      "Artículo 124. Indemnizaciones por razón de servicio."
     ]
   ],
   "jurisprudencial": [
@@ -56569,6 +57187,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-65",
       "Artículo 65. Adquisición inicial por nuevo ingreso."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title5",
+      "art-25",
+      "Artículo 25. Personas usuarias."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-121",
+      "Artículo 121. Concepto y situaciones de desamparo."
     ]
   ],
   "juzguen": [
@@ -56943,6 +57573,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-11",
       "Artículo 11. Publicidad."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title6",
+      "art-70",
+      "Artículo 70. Tramitación de los instrumentos."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-160",
+      "Artículo 160. Tramitación del Plan General Municipal de"
     ]
   ],
   "jurados": [
@@ -57347,6 +57989,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-12",
       "Artículo 12. El patrimonio etnológico."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-57",
+      "Artículo 57. Adquisición de terrenos por las comunidade"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title11",
+      "art-125",
+      "Artículo 125. Cuotas de reinversión en montes vecinales"
     ]
   ],
   "juan": [
@@ -57633,6 +58287,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-8",
       "Artículo 8. La consellera o conseller competente en mat"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title2",
+      "art-18",
+      "Artículo 18. El departamento competente en materia de e"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title2",
+      "art-19",
+      "Artículo 19. Los departamentos del Gobierno Vasco."
     ]
   ],
   "juzgada": [
@@ -58201,6 +58867,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title8",
       "art-91",
       "Artículo 91. Incoación del procedimiento."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title5",
+      "art-94",
+      "Artículo 94. Disposiciones comunes al régimen administr"
     ]
   ],
   "justipreciados": [
@@ -58555,6 +59227,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-67",
       "Artículo 67. Derecho al juego."
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title2",
+      "art-11",
+      "Artículo 11. Concepto de establecimiento comercial."
     ]
   ],
   "justos": [
@@ -59115,6 +59793,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-521-7",
       "Artículo 521-7. Posesión de buena y mala fe."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title6",
+      "art-114",
+      "Artículo 114. Impugnación de actos y de acuerdos locale"
     ]
   ],
   "justificaren": [
@@ -59675,6 +60359,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-9",
       "Artículo 9. No obligatoriedad de presentación de docume"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title10",
+      "art-80",
+      "Artículo 80. Agentes de vigilancia e inspección."
     ]
   ],
   "junco": [
@@ -59691,6 +60381,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-426",
       "Artículo 426."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title10",
+      "art-245",
+      "Artículo 245. Contenido de los Programas de Actuación E"
     ]
   ],
   "judicializacion": [
@@ -61029,6 +61725,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-51",
       "Artículo 51. Procedimiento de certificación de aeropuer"
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-104",
+      "Artículo 104. Vinculación con el orden jurisdiccional p"
     ]
   ],
   "juzgaran": [
@@ -61493,6 +62195,14 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ]
+  ],
+  "junteros": [
+    [
+      "BOE-A-2023-353",
+      "title11",
+      "art-138",
+      "Artículo 138. Servicios especiales."
     ]
   ]
 };

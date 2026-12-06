@@ -6943,6 +6943,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-48",
       "Artículo 48. Efectos de la autorización."
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title6",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-102",
+      "Artículo 102. Responsabilidad."
     ]
   ],
   "dato": [
@@ -11255,6 +11267,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-80",
       "Artículo 80. La Presidencia."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title4",
+      "art-81",
+      "Artículo 81. Aprobación y efectos de los instrumentos d"
     ]
   ],
   "dada": [
@@ -12549,6 +12567,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-23",
       "Artículo 23. Los departamentos."
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title2",
+      "art-11",
+      "Artículo 11. Derecho a la información asistencial."
     ]
   ],
   "danoso": [
@@ -13435,6 +13459,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Texto Refundido de las dis"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-36",
+      "Artículo 36. Enseñanzas artísticas."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-38",
+      "Artículo 38. Características y objetivos de las enseñan"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-107",
+      "Artículo 107. Tipología de centros públicos."
     ]
   ],
   "darsele": [
@@ -13705,6 +13747,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-2",
       "Artículo 2. Abogacía General de la Generalitat."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores generales de las políti"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-49",
+      "Artículo 49. Procedimiento."
     ]
   ],
   "dandosele": [
@@ -15033,6 +15087,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-140",
       "Artículo 140. Pasos a nivel."
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title2",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title9",
+      "art-49",
+      "Artículo 49. Promoción exterior."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "dacion": [
@@ -15419,6 +15491,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-89",
       "Artículo 89. Pagos con bienes culturales."
+    ],
+    [
+      "BOE-A-2015-4747",
+      "title6",
+      "art-59-quater",
+      "Artículo 59 quáter. Medidas para evitar los desahucios "
+    ],
+    [
+      "BOE-A-1998-205",
+      "title2",
+      "art-10",
+      "Artículo 10. Estatutos."
     ]
   ],
   "danosa": [
@@ -15555,6 +15639,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-49",
       "Artículo 49. Medidas de carácter provisional y medidas "
+    ],
+    [
+      "BOE-A-2015-4747",
+      "title4",
+      "art-50",
+      "Artículo 50. Pérdida del derecho de uso."
     ]
   ],
   "dane": [
@@ -16087,6 +16177,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-15",
       "Artículo 15. Deberes de los usuarios del transporte púb"
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-60-bis",
+      "Artículo 60 bis."
     ]
   ],
   "danando": [
@@ -17307,6 +17409,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-92",
       "Artículo 92. Procedimiento de licencia ambiental."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title13",
+      "art-142",
+      "Artículo 142. Vinculación con el orden jurisdiccional p"
     ]
   ],
   "danen": [
@@ -17643,6 +17751,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-90",
       "Artículo 90. Obligación de reponer el medio ambiente af"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title1",
+      "art-8",
+      "Artículo 8. Definiciones."
     ]
   ],
   "damasquinados": [
@@ -18035,6 +18149,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-14",
       "Artículo 14. Supuestos excluidos de la evaluación ambie"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title11",
+      "art-277",
+      "Artículo 277. Restablecimiento de la legalidad en otros"
     ]
   ],
   "data": [
@@ -18621,6 +18741,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-25",
       "Artículo 25. Alojamiento provisional."
+    ],
+    [
+      "BOE-A-2015-4747",
+      "title4",
+      "art-40",
+      "Artículo 40. Criterios de adjudicación."
     ]
   ],
   "dactilologico": [
@@ -18923,6 +19049,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-6",
       "Artículo 6. Formas de violencia LGBTI-fóbica."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title6",
+      "art-90",
+      "Artículo 90. Infracciones leves."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title6",
+      "art-91",
+      "Artículo 91. Infracciones graves."
     ]
   ],
   "damnificado": [
@@ -18959,6 +19097,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-24",
       "Artículo 24. Criterios de valoración."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title6",
+      "art-45",
+      "Artículo 45. Estrategia de la Caza de Castilla y León."
     ]
   ],
   "danosos": [
@@ -20225,6 +20369,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-49",
       "Artículo 49."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title7",
+      "art-238",
+      "Artículo 238. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-20",
+      "Artículo 20. Líneas de intervención de la Estrategia Va"
     ]
   ],
   "dasometricas": [
@@ -20351,6 +20507,14 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ]
+  ],
+  "dalco": [
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-72",
+      "Artículo 72. Obligación de realizar ajustes razonables "
     ]
   ]
 };

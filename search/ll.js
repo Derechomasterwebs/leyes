@@ -8003,6 +8003,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-23",
       "Artículo 23. Auditoría ciudadana."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-171",
+      "Artículo 171. Derechos de los niños, niñas y adolescent"
     ]
   ],
   "llevando": [
@@ -8797,6 +8803,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-122",
       "Artículo 122. Modalidades de gestión."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title3",
+      "art-38",
+      "Artículo 38. La Red de Información Juvenil."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-53",
+      "Artículo 53. Medidas socioeducativas para garantizar la"
     ]
   ],
   "llevan": [
@@ -10499,6 +10517,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-11",
       "Artículo 11. Medidas extraordinarias en materia de sele"
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title5",
+      "art-41",
+      "Artículo 41. Ocupación de puestos de trabajo con caráct"
     ]
   ],
   "llegue": [
@@ -13747,6 +13771,30 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title6",
       "art-64",
       "Artículo 64. Documentación de la cual debe disponerse o"
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title5",
+      "art-63",
+      "Artículo 63. Régimen de la encomienda de gestión."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title7",
+      "art-141",
+      "Artículo 141. Cesiones gratuitas."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-24",
+      "Artículo 24. Actividades de tiempo libre infantil y juv"
+    ],
+    [
+      "BOE-A-2016-8275",
+      "title2",
+      "art-12",
+      "Artículo 12. Ejecución."
     ]
   ],
   "llegasen": [
@@ -16903,6 +16951,30 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-21",
       "Artículo 21. Medidas para la juventud."
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title3",
+      "art-31",
+      "Artículo 31. Artículos promocionados."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-185",
+      "Artículo 185. Transición a la vida adulta y a la autono"
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title6",
+      "art-55",
+      "Artículo 55. Concepto y características."
     ]
   ],
   "llegaren": [
@@ -17267,6 +17339,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-31",
       "Artículo 31. Prohibición de derribo y expedientes de ru"
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title12",
+      "art-205",
+      "Artículo 205. Fondos de colaboración económica con las "
+    ],
+    [
+      "BOE-A-2023-353",
+      "title13",
+      "art-186",
+      "Artículo 186. Medidas provisionales."
     ]
   ],
   "llengua": [
@@ -17547,6 +17631,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-14",
       "Artículo 14. Modificación de la Ley 13/2007, de 17 de m"
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title2",
+      "art-7",
+      "Artículo 7. Comunicación previa."
     ]
   ],
   "llamada": [
@@ -19389,6 +19479,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones de la Agencia Tributaria."
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title6",
+      "art-49",
+      "Artículo 49."
     ]
   ],
   "llamados": [
@@ -19985,6 +20081,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-103",
       "Artículo 103. Régimen jurídico de los títulos de la Deu"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-17",
+      "Artículo 17. Clasificación de los montes privados."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-50",
+      "Artículo 50. Otras medidas de protección generales."
     ]
   ],
   "llamando": [
@@ -20795,6 +20903,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title6",
       "art-93",
       "Artículo 93. Definiciones."
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title3",
+      "art-32",
+      "Artículo 32. Prohibición de la venta en pirámide."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title13",
+      "art-182",
+      "Artículo 182. Tipos de sanciones."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title13",
+      "art-183",
+      "Artículo 183. Sanciones que pueden imponerse según el t"
     ]
   ],
   "llamaran": [
@@ -21233,6 +21359,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title8",
       "art-88",
       "Artículo 88. Control de las revisiones periódicas."
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title4",
+      "art-58",
+      "Artículo 58. Contenido de las actas de inspección."
     ]
   ],
   "llevare": [
@@ -21653,6 +21785,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-123",
       "Artículo 123. Infracciones."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title9",
+      "art-66",
+      "Artículo 66. Entidades prestadoras, centros y programas"
     ]
   ],
   "llenado": [
@@ -22213,6 +22351,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-87",
       "Artículo 87. Supuestos previos."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones"
     ]
   ],
   "llull": [
@@ -22241,6 +22385,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title6",
       "art-82",
       "Artículo 82. Adecuación al ordenamiento comunitario de "
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title7",
+      "art-40",
+      "Artículo 40. Filmoteca de las Illes Balears."
     ]
   ],
   "llame": [
@@ -22717,6 +22867,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title11",
       "art-400",
       "Artículo 400. Reducción de la sanción."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-56",
+      "Artículo 56. Adquisición de terrenos por la administrac"
     ]
   ],
   "llano": [
@@ -23301,6 +23457,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-42",
       "Artículo 42. Categorías."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-36",
+      "Artículo 36. Utilización de aves de cetrería y hurones."
     ]
   ],
   "llevo": [
@@ -24043,6 +24205,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones a efectos de esta ley."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-93",
+      "Artículo 93. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "llubi": [
@@ -24619,6 +24793,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-30",
+      "Artículo 30. Finalidades y ámbitos de la educación de p"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title2",
+      "art-7",
+      "Artículo 7. Corresponsabilidad de las administraciones "
     ]
   ],
   "lleida": [
@@ -25321,6 +25507,48 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-39",
       "Artículo 39. Contenido de la memoria del plan general."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title1",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title1",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title2",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title2",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-128",
+      "Artículo 128. Contenidos generales."
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title2",
+      "art-15",
+      "Artículo 15. Recogida de agua de los invernaderos."
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title5",
+      "art-23",
+      "Artículo 23. Infracciones."
     ]
   ],
   "llevandolas": [

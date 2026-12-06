@@ -325,6 +325,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2022-21019",
+      "title3",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 16/2015, de 23 de a"
     ]
   ],
   "frecuencias": [
@@ -2989,6 +2995,36 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-13",
       "Artículo 13. Medidas relativas al disfrute de vacacione"
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title3",
+      "art-13",
+      "Artículo 13. Creación de un nuevo municipio."
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title2",
+      "art-17",
+      "Artículo 17. Derechos específicos de los enfermos menta"
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title2",
+      "art-6",
+      "Artículo 6. Limitación de la actividad agrícola en terr"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title4",
+      "art-30",
+      "Artículo 30. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-39",
+      "Artículo 39. Normas para las modalidades de caza menor."
     ]
   ],
   "fresco": [
@@ -3203,6 +3239,54 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-2",
       "Artículo 2. Prohibición de tala."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de monte o terreno forestal."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-67",
+      "Artículo 67. Condiciones que deben cumplir las repoblac"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title5",
+      "art-93",
+      "Artículo 93. Aprovechamientos en masas consolidadas de "
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title11",
+      "art-122-bis",
+      "Artículo 122 bis. Objeto de las agrupaciones forestales"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title11",
+      "art-123",
+      "Artículo 123. Contratos temporales de gestión pública."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title12",
+      "art-126",
+      "Artículo 126. Sistema registral forestal de Galicia."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title13",
+      "art-128",
+      "Artículo 128. Infracciones en materia de montes."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title13",
+      "art-141",
+      "Artículo 141. Medidas preventivas."
     ]
   ],
   "fraccion": [
@@ -4413,6 +4497,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-102-bis",
       "Artículo 102 bis. Compromiso de consumo de productos de"
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title4",
+      "art-53",
+      "Artículo 53. Lugares de desembarco y descarga."
     ]
   ],
   "frontera": [
@@ -7313,6 +7409,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-79",
       "Artículo 79. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title11",
+      "art-144",
+      "Artículo 144. Excedencia voluntaria por cuidado de fami"
     ]
   ],
   "fraccionaria": [
@@ -8009,6 +8111,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-30",
       "Artículo 30. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title5",
+      "art-56",
+      "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-13828",
+      "title5",
+      "art-58",
+      "Artículo 58. Graduación de las sanciones."
     ]
   ],
   "francas": [
@@ -9019,6 +9133,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-25",
       "Artículo 25. Formación y recursos de la inspección."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-48",
+      "Artículo 48. Servicios de comunicación audiovisual."
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos del menor como usuario de los serv"
     ]
   ],
   "frecuencia": [
@@ -10187,6 +10313,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-18",
       "Artículo 18. Estructura de los archivos públicos."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title2",
+      "art-23",
+      "Artículo 23. La Inspección General de Personal y Servic"
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title4",
+      "art-19",
+      "Artículo 19. Medidas especiales de información y agilid"
     ]
   ],
   "fraccionadas": [
@@ -10623,6 +10761,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-29",
       "Artículo 29. Aplazamiento o fraccionamiento."
+    ],
+    [
+      "BOE-A-2007-13828",
+      "title2",
+      "art-27",
+      "Artículo 27. Subcontratación de las actividades subvenc"
     ]
   ],
   "frecuentes": [
@@ -10943,6 +11087,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-135",
       "Artículo 135. Actuaciones de promoción."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title2",
+      "art-13",
+      "Artículo 13. Salud, prevención de drogodependencias, ju"
     ]
   ],
   "francesa": [
@@ -14063,6 +14213,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-50",
       "Artículo 50. Principios generales."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-36",
+      "Artículo 36. Derecho a la atención temprana."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-222",
+      "Artículo 222. Características del sistema de expropiaci"
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title3",
+      "art-23",
+      "Artículo 23. Estudio de Integración Paisajística para a"
+    ],
+    [
+      "BOE-A-2009-807",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales de los servicios socia"
     ]
   ],
   "frutas": [
@@ -15619,6 +15793,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-33",
       "Artículo 33. Los productos turísticos y marcas turístic"
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title2",
+      "art-14",
+      "Artículo 14. Criterios generales para la ordenación pai"
     ]
   ],
   "fronteras": [
@@ -17247,6 +17427,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-59",
       "Artículo 59. Catálogo de Especies Amenazadas de Extrema"
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title2",
+      "art-22",
+      "Artículo 22. Circunstancias para la declaración de zona"
     ]
   ],
   "fraudulenta": [
@@ -17801,6 +17987,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-38",
       "Artículo 38. Otras sanciones."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title5",
+      "art-57",
+      "Artículo 57. Definición."
+    ],
+    [
+      "BOE-A-2015-4747",
+      "title3",
+      "art-16-bis",
+      "Artículo 16 bis. Cesión fraudulenta."
+    ],
+    [
+      "BOE-A-2015-4747",
+      "title4",
+      "art-50",
+      "Artículo 50. Pérdida del derecho de uso."
+    ],
+    [
+      "BOE-A-2026-992",
+      "title4",
+      "art-26",
+      "Artículo 26. Clasificación de las infracciones."
     ]
   ],
   "fraccionados": [
@@ -18801,6 +19011,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-22-bis",
       "Artículo 22 bis. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2007-13828",
+      "title3",
+      "art-39",
+      "Artículo 39. Retención de pagos."
     ]
   ],
   "fraccionado": [
@@ -19439,6 +19655,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-128",
       "Artículo 128. Pagos fraccionados por anticipado."
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title2",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "franjas": [
@@ -19945,6 +20167,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-49",
       "Artículo 49. Condiciones generales de prestación del se"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-48",
+      "Artículo 48. Servicios de comunicación audiovisual."
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos del menor como usuario de los serv"
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title5",
+      "art-28",
+      "Artículo 28. Derechos de los residentes empadronados en"
     ]
   ],
   "frustrar": [
@@ -20025,6 +20265,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-87",
       "Artículo 87. Defensa de sus derechos."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title7",
+      "art-40",
+      "Artículo 40. El personal inspector."
     ]
   ],
   "fraccionamiento": [
@@ -21447,6 +21693,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-18",
       "Artículo 18. Tipo de gravamen reducido aplicable a las "
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-107",
+      "Artículo 107. Régimen de parcelación en suelo no urbani"
     ]
   ],
   "fraudulento": [
@@ -21623,6 +21875,48 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title9",
       "art-175",
       "Artículo 175. Tipificación y sanción de infracción grav"
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-119",
+      "Artículo 119. Infracciones graves."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-123",
+      "Artículo 123. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2026-992",
+      "title3",
+      "art-23",
+      "Artículo 23. Reconocimiento de la condición de perro de"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title6",
+      "art-87",
+      "Artículo 87. Tipos de infracciones."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title6",
+      "art-95",
+      "Artículo 95. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-20",
+      "Artículo 20. Líneas de intervención de la Estrategia Va"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title6",
+      "art-57",
+      "Artículo 57. Infracciones leves."
     ]
   ],
   "fracaso": [
@@ -21733,6 +22027,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-22",
       "Artículo 22. Destino de animales extraviados, abandonad"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title3",
+      "art-87",
+      "Artículo 87. Políticas de prevención y equidad en mater"
     ]
   ],
   "framework": [
@@ -22233,6 +22533,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-126",
       "Artículo 126. Objeto y finalidad social."
+    ],
+    [
+      "BOE-A-2017-10495",
+      "title3",
+      "art-53",
+      "Artículo 53. Creación, naturaleza y finalidades."
     ]
   ],
   "frenado": [
@@ -23343,6 +23649,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-5",
       "Artículo 5. Actividades del tercer sector social."
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-62",
+      "Artículo 62. Supuestos especiales de cambio de activida"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
     ]
   ],
   "fracturacion": [
@@ -24965,6 +25289,48 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-14",
       "Artículo 14. Reservas naturales."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title3",
+      "art-46",
+      "Artículo 46. Contenido."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title3",
+      "art-47",
+      "Artículo 47. Documentación."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title5",
+      "art-64",
+      "Artículo 64. Catálogos de paisaje."
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title3",
+      "art-15",
+      "Artículo 15. Unidades de paisaje."
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title3",
+      "art-17",
+      "Artículo 17. Determinación de paisajes relevantes."
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title3",
+      "art-23",
+      "Artículo 23. Estudio de Integración Paisajística para a"
     ]
   ],
   "franquicias": [
@@ -25705,6 +26071,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-27",
       "Artículo 27. De los usos comunes compatibles."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title5",
+      "art-202",
+      "Artículo 202. Disponibilidad de medios y recursos."
     ]
   ],
   "fraccionandose": [
@@ -26155,6 +26527,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-28",
       "Artículo 28. Organización de eventos, actos públicos y "
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title5",
+      "art-60",
+      "Artículo 60. Normalización y principios generales de la"
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title5",
+      "art-64",
+      "Artículo 64. Promoción de los productos pesqueros."
     ]
   ],
   "franquista": [
@@ -26779,6 +27163,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-50",
       "Artículo 50. Otras medidas de protección."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-55",
+      "Artículo 55. Conservación y mejora del hábitat cinegéti"
     ]
   ],
   "friccion": [
@@ -27111,6 +27507,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-28",
       "Artículo 28. Lugar de Memoria Histórica y Democrática d"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-24",
+      "Artículo 24. Espacios públicos urbanizados."
     ]
   ],
   "freatica": [

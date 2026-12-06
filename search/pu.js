@@ -21227,6 +21227,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title13",
       "art-94",
       "Artículo 94. Deducciones."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-54",
+      "Artículo 54. Protección de la pureza genética."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title9",
+      "art-72",
+      "Artículo 72. Granjas cinegéticas."
     ]
   ],
   "puro": [
@@ -22179,6 +22191,42 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-15",
       "Artículo 15. Derechos de los usuarios de los servicios "
+    ],
+    [
+      "BOE-A-2011-975",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2011-975",
+      "title1",
+      "art-6",
+      "Artículo 6. Contratación."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title7",
+      "art-238",
+      "Artículo 238. Infracciones graves."
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title2",
+      "art-13",
+      "Artículo 13. El derecho a crear canales de comunicación"
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title11",
+      "art-277",
+      "Artículo 277. Restablecimiento de la legalidad en otros"
     ]
   ],
   "publicara": [
@@ -29009,6 +29057,48 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-16",
       "Artículo 16. Control de la actividad publicitaria."
+    ],
+    [
+      "BOE-A-2011-975",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-51",
+      "Artículo 51. Publicidad en la que participan la infanci"
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title2",
+      "art-13",
+      "Artículo 13. El derecho a crear canales de comunicación"
+    ],
+    [
+      "BOE-A-2003-9260",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2003-9260",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-9260",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2003-9260",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios de contratación."
     ]
   ],
   "pura": [
@@ -31471,6 +31561,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title8",
       "art-99",
       "Artículo 99. Faltas leves."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-173",
+      "Artículo 173. Incumplimiento de los deberes de conviven"
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title7",
+      "art-70",
+      "Artículo 70. Faltas leves."
+    ],
+    [
+      "BOE-A-2016-8275",
+      "title2",
+      "art-8",
+      "Artículo 8. Objetivos de calidad."
     ]
   ],
   "publicandose": [
@@ -35393,6 +35501,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-19",
       "Artículo 19. Obligaciones."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-20",
+      "Artículo 20. Líneas de intervención de la Estrategia Va"
     ]
   ],
   "pueblo": [
@@ -36411,6 +36525,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-57",
       "Artículo 57. Gestión de la demanda."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-33",
+      "Artículo 33. Armas y municiones."
     ]
   ],
   "pubica": [
@@ -39281,6 +39407,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-156",
       "Artículo 156. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title7",
+      "art-69",
+      "Artículo 69. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title7",
+      "art-251",
+      "Artículo 251. Medidas provisionales."
     ]
   ],
   "publicandolos": [
@@ -39573,6 +39711,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-83",
       "Artículo 83. Infraestructuras logísticas."
+    ],
+    [
+      "BOE-A-1983-23788",
+      "title4",
+      "art-43",
+      "Artículo 43."
     ]
   ],
   "puentes": [
@@ -40873,6 +41017,42 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-40",
       "Artículo 40."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title7",
+      "art-57",
+      "Artículo 57. Infracciones específicas en materia de ins"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-51",
+      "Artículo 51. Publicidad en la que participan la infanci"
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title2",
+      "art-13",
+      "Artículo 13. El derecho a crear canales de comunicación"
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho a emitir mensajes publicitarios y "
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title4",
+      "art-37",
+      "Artículo 37."
+    ],
+    [
+      "BOE-A-2003-9260",
+      "title1",
+      "art-7",
+      "Artículo 7. Limitaciones y garantía en período electora"
     ]
   ],
   "publicitario": [
@@ -41397,6 +41577,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-26",
       "Artículo 26. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2011-975",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title2",
+      "art-13",
+      "Artículo 13. El derecho a crear canales de comunicación"
     ]
   ],
   "puros": [
@@ -42411,6 +42603,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-151",
       "Artículo 151. Infracciones leves."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-62",
+      "Artículo 62. Condiciones básicas de accesibilidad y no "
     ]
   ],
   "puntuales": [
@@ -43169,6 +43373,54 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title9",
       "art-121",
       "Artículo 121. Estructura de las retribuciones."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title3",
+      "art-10",
+      "Artículo 10. Funciones de coordinación."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title2",
+      "art-12",
+      "Artículo 12. Atribuciones de la Comisión de Coordinació"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title9",
+      "art-113",
+      "Artículo 113. Redistribución de efectivos."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title6",
+      "art-70",
+      "Artículo 70. Tramitación de los instrumentos."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-160",
+      "Artículo 160. Tramitación del Plan General Municipal de"
+    ],
+    [
+      "BOE-A-2015-9208",
+      "title3",
+      "art-22",
+      "Artículo 22. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title4",
+      "art-72",
+      "Artículo 72. Plan forestal de Galicia."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title4",
+      "art-82",
+      "Artículo 82. Modificación y revisión de los instrumento"
     ]
   ],
   "punible": [
@@ -44145,6 +44397,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-144",
       "Artículo 144. Elaboración y aprobación."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title7",
+      "art-77",
+      "Artículo 77. Criterios de selección del personal funcio"
+    ],
+    [
+      "BOE-A-1983-23788",
+      "title2",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-2016-8275",
+      "title3",
+      "art-24",
+      "Artículo 24. Altas."
     ]
   ],
   "pudiere": [
@@ -45493,6 +45763,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-17",
       "Artículo 17. Zonas inundables y áreas de prevención de "
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title7",
+      "art-80",
+      "Artículo 80. Publicidad de las sanciones."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-47",
+      "Artículo 47. Medios de comunicación."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title3",
+      "art-10",
+      "Artículo 10. Identificación."
     ]
   ],
   "pudo": [
@@ -45991,6 +46279,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-94",
       "Artículo 94. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title7",
+      "art-46",
+      "Artículo 46. Actas de inspección."
     ]
   ],
   "puerta": [
@@ -46651,6 +46945,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-9",
       "Artículo 9. Preparador físico o preparadora física."
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos de la madre."
     ]
   ],
   "puntales": [
@@ -47467,6 +47767,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-21",
       "Artículo 21. Trámites y documentación de la evaluación "
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title5",
+      "art-95",
+      "Artículo 95. De la biomasa forestal."
     ]
   ],
   "publiciten": [
@@ -48499,6 +48805,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-84",
       "Artículo 84. Funciones de la Tesorería."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title4",
+      "art-52",
+      "Artículo 52. Deberes del alumnado."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias de los consejos insulares."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "puntuaciones": [
@@ -49847,6 +50171,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-281",
       "Artículo 281."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "puno": [
@@ -50127,6 +50457,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-6",
       "Artículo 6. Condiciones generales referentes al persona"
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title2",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "publi": [
@@ -52167,6 +52503,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-33",
       "Artículo 33. Armas y municiones."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-33",
+      "Artículo 33. Armas y municiones."
     ]
   ],
   "puya": [
@@ -52367,6 +52709,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-33",
       "Artículo 33. Armas y municiones."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-33",
+      "Artículo 33. Armas y municiones."
     ]
   ],
   "punzones": [
@@ -52411,6 +52759,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title18",
       "art-186",
       "Artículo 186. Decomisos y rescate de medios de captura "
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title11",
+      "art-88",
+      "Artículo 88. Decomisos."
     ]
   ],
   "purgado": [
@@ -52505,6 +52859,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-11",
       "Artículo 11. Descripción de insignias."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones"
     ]
   ],
   "pulverizadoras": [
@@ -52971,6 +53331,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title13",
       "art-133",
       "Artículo 133. Planes técnicos de pesca."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title6",
+      "art-43",
+      "Artículo 43. Planes cinegéticos de los cotos de caza."
     ]
   ],
   "pub": [
@@ -53025,6 +53397,14 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-43",
       "Artículo 43. Concepto."
+    ]
+  ],
+  "putt": [
+    [
+      "BOE-A-2016-4956",
+      "title2",
+      "art-8",
+      "Artículo 8. Cuota."
     ]
   ]
 };

@@ -3333,6 +3333,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-37",
       "Artículo 37. Apoyo a la cadena de valor agroalimentaria"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title1",
+      "art-5",
+      "Artículo 5. Finalidades de la actividad administrativa "
+    ],
+    [
+      "BOE-A-2025-717",
+      "title4",
+      "art-81",
+      "Artículo 81. Contenido y objetivos específicos."
     ]
   ],
   "optimizacion": [
@@ -11831,6 +11843,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-73",
       "Artículo 73. Condiciones generales de prestación del se"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-119",
+      "Artículo 119. Determinaciones en suelo urbanizable."
     ]
   ],
   "operadores": [
@@ -18361,6 +18379,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-61",
       "Artículo 61. Condiciones que se han de cumplir para la "
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-31",
+      "Artículo 31. Resolución."
     ]
   ],
   "optara": [
@@ -22049,6 +22073,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-13",
       "Artículo 13. Tipo de gravamen reducido aplicable a la t"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title4",
+      "art-47",
+      "Artículo 47. Restauración o reutilización de canteras a"
     ]
   ],
   "opte": [
@@ -31139,6 +31169,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-7",
       "Artículo 7. Criterios generales de actuación."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-136",
+      "Artículo 136. Planes Especiales de adecuación urbanísti"
     ]
   ],
   "optarse": [
@@ -31821,6 +31857,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title7",
+      "art-91",
+      "Artículo 91. Centros de salud."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-155-bis",
+      "Artículo 155 bis. Régimen de los informes sectoriales."
     ]
   ],
   "operarse": [
@@ -32307,6 +32355,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-58",
       "Artículo 58. Los consejos de servicios sociales municip"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-116",
+      "Artículo 116. Determinaciones generales."
     ]
   ],
   "oponer": [
@@ -32645,6 +32699,36 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-75",
       "Artículo 75. Ordenación territorial de los recursos tur"
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title7",
+      "art-78",
+      "Artículo 78. Procedimiento simplificado."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-152",
+      "Artículo 152. Régimen general."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-111",
+      "Artículo 111. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-187",
+      "Artículo 187. Modos de constitución de garantías."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title2",
+      "art-16",
+      "Artículo 16. Continuidad de los niveles de actuación so"
     ]
   ],
   "oportunamente": [
@@ -33403,6 +33487,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-58",
       "Artículo 58. Elaboración de los programas de actuación,"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-33",
+      "Artículo 33. Vinculación al planeamiento municipal."
+    ],
+    [
+      "BOE-A-1991-7743",
+      "title3",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "optase": [
@@ -35065,6 +35161,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-40",
       "Art. 40."
+    ],
+    [
+      "BOE-A-1991-7743",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1983-23788",
+      "title4",
+      "art-40",
+      "Artículo 40."
     ]
   ],
   "oponga": [
@@ -36095,6 +36203,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-38",
       "Artículo 38. Constitución y funcionamiento de la asambl"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas contra la discriminación."
     ]
   ],
   "opusiere": [
@@ -38359,6 +38473,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-10",
       "Artículo 10. El Consejo Asesor de Archivos."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title4",
+      "art-40",
+      "Artículo 40. Consejo Gallego de Bienestar Social."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title3",
+      "art-13",
+      "Artículo 13. Licencia de caza."
     ]
   ],
   "optimicen": [
@@ -39711,6 +39837,36 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidades."
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title3",
+      "art-26",
+      "Artículo 26. Finalidades del sistema sanitario público "
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title6",
+      "art-66",
+      "Artículo 66. Objetivos fundamentales."
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title6",
+      "art-67",
+      "Artículo 67. Gestión de los servicios."
+    ],
+    [
+      "BOE-A-2018-16678",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios de la acción concertada."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title3",
+      "art-36",
+      "Artículo 36. Funciones."
     ]
   ],
   "oponible": [
@@ -40587,6 +40743,60 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-47",
       "Artículo 47. Criterios generales de intervención."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-12",
+      "Artículo 12. Objetivos y características de la educació"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title5",
+      "art-95",
+      "Artículo 95. Premios."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-101",
+      "Artículo 101. Recursos y apoyo a los centros educativos"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-115",
+      "Artículo 115. Principios y características de la autono"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-117",
+      "Artículo 117. Autonomía organizativa."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title7",
+      "art-140",
+      "Artículo 140. Características de la educación inclusiva"
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title4",
+      "art-56",
+      "Artículo 56. Turismo marinero."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title3",
+      "art-36",
+      "Artículo 36. Funciones."
     ]
   ],
   "opusieron": [
@@ -42281,6 +42491,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title29",
       "art-29-23",
       "Artículo 29.3-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos de todas las personas jóvenes."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-142",
+      "Artículo 142. Documentos de los Planes Parciales."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title1",
+      "art-6",
+      "Artículo 6. Derechos de todas las personas jóvenes."
     ]
   ],
   "opcionales": [
@@ -43079,6 +43307,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title9",
       "art-348",
       "Artículo 348. Transmisión de licencias."
+    ],
+    [
+      "BOE-A-2022-21019",
+      "title9",
+      "art-44",
+      "Artículo 44. Modificación de la Ley 5/2001, de 10 de ma"
     ]
   ],
   "operantes": [
@@ -44961,6 +45195,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-11",
       "Artículo 11. Estándares aplicables."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-22",
+      "Artículo 22. Requisitos de accesibilidad y usabilidad d"
     ]
   ],
   "oponentes": [
@@ -45637,6 +45877,14 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "optimizarlas": [
+    [
+      "BOE-A-2022-9385",
+      "title9",
+      "art-162",
+      "Artículo 162. Funciones de las direcciones territoriale"
     ]
   ]
 };

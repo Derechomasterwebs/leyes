@@ -499,6 +499,42 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-150",
       "Artículo 150. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title9",
+      "art-162",
+      "Artículo 162. Funciones de las direcciones territoriale"
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title6",
+      "art-36",
+      "Artículo 36. Líneas fundamentales de la acción instituc"
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title3",
+      "art-19",
+      "Artículo 19. El Catálogo de Paisaje."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-33",
+      "Artículo 33. Planes de accesibilidad de parajes y espac"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-60",
+      "Artículo 60. Otros servicios de difusión y exposición d"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title4",
+      "art-30",
+      "Artículo 30. Zonas de seguridad."
     ]
   ],
   "rural": [
@@ -2063,6 +2099,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-59",
       "Artículo 59. Derechos y obligaciones de los usuarios."
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title9",
+      "art-49",
+      "Artículo 49. Promoción exterior."
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title2",
+      "art-12",
+      "Artículo 12. Modificación de las condiciones de prestac"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ruct": [
@@ -2595,6 +2649,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title8",
       "art-118",
       "Artículo 118. Preguntas."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title6",
+      "art-82",
+      "Artículo 82. Orden del día."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title6",
+      "art-95",
+      "Artículo 95. Ruegos y preguntas."
     ]
   ],
   "rubrica": [
@@ -5639,6 +5705,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-40",
       "Artículo 40."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title11",
+      "art-271",
+      "Artículo 271. Declaración de ruina."
     ]
   ],
   "ruptura": [
@@ -7645,6 +7717,36 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-4",
       "Artículo 4. Determinaciones básicas."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title6",
+      "art-34",
+      "Artículo 34. Entidades de iniciativa social en el ámbit"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-137",
+      "Artículo 137. Planes Especiales de protección y gestión"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de monte o terreno forestal."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-66",
+      "Artículo 66. Informes sobre los instrumentos de ordenac"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title8",
+      "art-69",
+      "Artículo 69. Control poblacional de especies cinegética"
     ]
   ],
   "ruedas": [
@@ -8445,6 +8547,36 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-143",
       "Artículo 143. Deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-28",
+      "Artículo 28. Condiciones para el acceso y la utilizació"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-58",
+      "Artículo 58. Museos."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-62",
+      "Artículo 62. Condiciones básicas de accesibilidad y no "
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-63",
+      "Artículo 63. Establecimientos comerciales de venta o su"
     ]
   ],
   "rubi": [
@@ -10143,6 +10275,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-107",
+      "Artículo 107. Régimen de parcelación en suelo no urbani"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title11",
+      "art-122-bis",
+      "Artículo 122 bis. Objeto de las agrupaciones forestales"
     ]
   ],
   "ruinas": [
@@ -10965,6 +11109,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title9",
       "art-108",
       "Artículo 108. Circunstancias agravantes, atenuantes y m"
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title6",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-2022-21019",
+      "title3",
+      "art-11",
+      "Artículo 11. Modificación del Decreto 19/1997, de 4 de "
+    ],
+    [
+      "BOE-A-2000-21563",
+      "title5",
+      "art-41",
+      "Artículo 41. Infracciones leves."
     ]
   ],
   "rumania": [
@@ -11397,6 +11559,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title7",
       "art-169",
       "Artículo 169. Ruina legal."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title11",
+      "art-271",
+      "Artículo 271. Declaración de ruina."
     ]
   ],
   "rubricados": [
@@ -11933,6 +12101,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-283",
       "Artículo 283. Cuota tributaria de la tasa por inspecció"
+    ],
+    [
+      "BOE-A-2022-21019",
+      "title3",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 16/2015, de 23 de a"
     ]
   ],
   "ruleta": [
@@ -12703,6 +12877,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title3",
+      "art-25",
+      "Artículo 25. Pesca de coral."
     ]
   ],
   "rubite": [

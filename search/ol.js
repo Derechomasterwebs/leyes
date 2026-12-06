@@ -1533,6 +1533,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title6",
       "art-71",
       "Artículo 71. Actividades no permanentes de recorrido."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "olvido": [
@@ -1981,6 +1987,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title2",
       "art-10",
       "Artículo 10. El patrimonio hidráulico y el agua."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title11",
+      "art-122-bis",
+      "Artículo 122 bis. Objeto de las agrupaciones forestales"
     ]
   ],
   "olivenza": [

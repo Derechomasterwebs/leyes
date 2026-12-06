@@ -4905,6 +4905,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title4",
       "art-46",
       "Artículo 46. Hospederías."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title5",
+      "art-92-bis",
+      "Artículo 92 bis. Aprovechamientos madereros sujetos a d"
     ]
   ],
   "ignorancia": [
@@ -5257,6 +5263,24 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-5",
       "Artículo 5. Actividades del tercer sector social."
+    ],
+    [
+      "BOE-A-2011-975",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title4",
+      "art-51",
+      "Artículo 51. Derechos del alumnado."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-20",
+      "Artículo 20. Líneas de intervención de la Estrategia Va"
     ]
   ],
   "igc": [
@@ -5869,6 +5893,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-423-15",
       "Artículo 423-15. Cumplimiento de la condición."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-68-bis",
+      "Artículo 68 bis. Adecuación de las masas arboladas y de"
     ]
   ],
   "ignore": [
@@ -6057,6 +6087,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-16",
       "Artículo 16. Requisitos para la constitución."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title4",
+      "art-23",
+      "Artículo 23. Requisitos para la constitución."
     ]
   ],
   "ignorarse": [
@@ -6255,6 +6291,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title4",
       "art-24",
       "Artículo 24. Disposiciones generales de contratación."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title3",
+      "art-33",
+      "Artículo 33. Fomento de previsiones de índole social en"
     ]
   ],
   "igd": [
@@ -7647,6 +7689,30 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2016-8275",
+      "title2",
+      "art-12",
+      "Artículo 12. Ejecución."
+    ],
+    [
+      "BOE-A-2016-8275",
+      "title3",
+      "art-13",
+      "Artículo 13. Proyecto técnico."
+    ],
+    [
+      "BOE-A-2016-8275",
+      "title3",
+      "art-14",
+      "Artículo 14. Estadística oficial."
+    ],
+    [
+      "BOE-A-2016-8275",
+      "title3",
+      "art-19",
+      "Artículo 19. Cooperación, colaboración y asistencia en "
     ]
   ],
   "igrt": [

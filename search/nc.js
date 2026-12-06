@@ -527,6 +527,12 @@ window.BOE_SEARCH_SHARDS["nc"] = {
       "title5",
       "art-19",
       "Artículo 19. Evaluación por parte de la Agència Valenci"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title5",
+      "art-84",
+      "Artículo 84. Composición y funcionamiento."
     ]
   ],
   "nca": [

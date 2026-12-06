@@ -4031,6 +4031,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-41",
       "Artículo 41. Las unidades de trabajo social."
+    ],
+    [
+      "BOE-A-2016-8275",
+      "title2",
+      "art-5",
+      "Artículo 5. Objetivo central."
     ]
   ],
   "ajena": [
@@ -16123,6 +16129,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title9",
       "art-77",
       "Artículo 77. Infracciones."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-17",
+      "Artículo 17. Objetivos y características del bachillera"
     ]
   ],
   "ajustarla": [
@@ -16593,6 +16605,28 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-18",
       "Artículo 18. Personal laboral temporal."
+    ]
+  ],
+  "ajustamiento": [
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-127",
+      "Artículo 127. Dirección de los centros educativos públi"
+    ]
+  ],
+  "ajustandola": [
+    [
+      "BOE-A-2022-8832",
+      "title2",
+      "art-10",
+      "Artículo 10. Atribuciones de las administraciones foral"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title2",
+      "art-11",
+      "Artículo 11. Atribuciones de la Administración local."
     ]
   ]
 };

@@ -4417,6 +4417,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-68",
       "Artículo 68. Competencias."
+    ],
+    [
+      "BOE-A-1984-656",
+      "title2",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "avalada": [
@@ -5645,6 +5651,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-91",
       "Artículo 91. Objeto y requisitos de las garantías."
+    ],
+    [
+      "BOE-A-2015-4747",
+      "title8",
+      "art-66",
+      "Artículo 66. Infracciones graves."
     ]
   ],
   "avanzadas": [
@@ -6061,6 +6073,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-20",
       "Artículo 20. Acceso a los servicios de justicia próxima"
+    ],
+    [
+      "BOE-A-2017-10495",
+      "title2",
+      "art-20",
+      "Artículo 20. Finalidades y objetivos de los programas d"
     ]
   ],
   "avalista": [
@@ -8029,6 +8047,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-58",
       "Artículo 58. Revisiones de las actividades itinerantes."
+    ],
+    [
+      "BOE-A-2005-13022",
+      "title3",
+      "art-8",
+      "Artículo 8. Suspensión de los plazos máximos de respues"
     ]
   ],
   "aviones": [
@@ -10589,6 +10613,30 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-26",
+      "Artículo 26. Instalaciones y equipamientos docentes."
+    ],
+    [
+      "BOE-A-2017-10495",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones en materia de política industri"
+    ],
+    [
+      "BOE-A-2017-10495",
+      "title2",
+      "art-15",
+      "Artículo 15. Finalidades y objetivos."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title7",
+      "art-84",
+      "Artículo 84. Funciones del Instituto Vasco de Administr"
     ]
   ],
   "averiguacion": [
@@ -13155,6 +13203,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-12",
       "Artículo 12. Procedimiento de identificación."
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title2",
+      "art-24",
+      "Artículo 24. Deberes."
+    ],
+    [
+      "BOE-A-2026-992",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de los perros de asistencia."
     ]
   ],
   "avenencia": [
@@ -15139,6 +15199,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-91",
       "Artículo 91. Infracciones leves."
+    ],
+    [
+      "BOE-A-2012-5539",
+      "title3",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-70",
+      "Artículo 70. Accesibilidad en los edificios y servicios"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title10",
+      "art-116",
+      "Artículo 116. Actuaciones de la Administración forestal"
     ]
   ],
   "avisado": [
@@ -15201,6 +15279,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title7",
       "art-36",
       "Artículo 36. Medios de ejecución forzosa."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title4",
+      "art-30",
+      "Artículo 30."
     ]
   ],
   "averia": [
@@ -16123,6 +16207,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-70",
       "Artículo 70. Adaptación en materia de turismo."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-20",
+      "Artículo 20. Líneas de intervención de la Estrategia Va"
     ]
   ],
   "avisados": [
@@ -18813,6 +18903,30 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-91",
       "Artículo 91. Objeto y requisitos de las garantías."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title11",
+      "art-125",
+      "Artículo 125. Cuotas de reinversión en montes vecinales"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title13",
+      "art-128",
+      "Artículo 128. Infracciones en materia de montes."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title9",
+      "art-73",
+      "Artículo 73. Caza intensiva."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title9",
+      "art-75",
+      "Artículo 75. Transporte y comercialización de piezas de"
     ]
   ],
   "avd": [
@@ -18873,6 +18987,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-36",
       "Artículo 36. Empleo de aves de cetrería, hurones y otro"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-36",
+      "Artículo 36. Utilización de aves de cetrería y hurones."
     ]
   ],
   "avena": [
@@ -19169,6 +19289,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-31",
       "Artículo 31. Transporte."
+    ],
+    [
+      "BOE-A-2016-8275",
+      "title2",
+      "art-8",
+      "Artículo 8. Objetivos de calidad."
     ]
   ],
   "aventura": [
@@ -19379,6 +19505,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "articulo-cuarto-instrumentos-de-gestion-de-la-deuda-externa",
       "Artículo cuarto. Instrumentos de gestión de la deuda ex"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title7",
+      "art-141",
+      "Artículo 141. Atención educativa inclusiva."
     ]
   ],
   "avisador": [
@@ -20091,6 +20223,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-2",
       "Artículo 2. El derecho a disfrutar de una vivienda aseq"
+    ],
+    [
+      "BOE-A-2007-13828",
+      "title1",
+      "art-14",
+      "Artículo 14. Bases reguladoras de la concesión de las s"
     ]
   ],
   "avocara": [
@@ -20339,6 +20477,14 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-55",
       "Artículo 55. Asistencia integral a las personas afectad"
+    ]
+  ],
+  "avanzadamente": [
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-40",
+      "Artículo 40. Garantías financieras."
     ]
   ]
 };

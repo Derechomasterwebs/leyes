@@ -3687,6 +3687,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title6",
       "art-254",
       "Artículo 254. Contenido y efectos de la resolución que "
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title11",
+      "art-258",
+      "Artículo 258. Garantías de conservación y terminación d"
     ]
   ],
   "ultimada": [
@@ -6245,6 +6251,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title10",
       "art-17",
       "Artículo 17. Modificación de la Ley 20/1991, de 7 de ju"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title11",
+      "art-258",
+      "Artículo 258. Garantías de conservación y terminación d"
     ]
   ],
   "ultraperifericas": [
@@ -6471,6 +6483,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title6",
       "art-116",
       "Artículo 116."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title10",
+      "art-237",
+      "Artículo 237. Procedimiento para la declaración de incu"
     ]
   ],
   "ultrarrapido": [

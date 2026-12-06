@@ -535,6 +535,66 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-55",
       "Artículo 55. Homogeneización de los procedimientos sele"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-189",
+      "Artículo 189. Adopción internacional."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title3",
+      "art-9",
+      "Artículo 9. Concepto."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title3",
+      "art-10",
+      "Artículo 10. Funciones de coordinación."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title3",
+      "art-16",
+      "Artículo 16. Funciones."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title4",
+      "art-27",
+      "Artículo 27. Medios técnicos."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title5",
+      "art-28",
+      "Artículo 28. Función formativa."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title6",
+      "art-51",
+      "Artículo 51. Retribuciones."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title9",
+      "art-118",
+      "Artículo 118. Movilidad entre administraciones públicas"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title3",
+      "art-26",
+      "Artículo 26. Contenido y documentación."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title4",
+      "art-51",
+      "Artículo 51. Fines y objetivos."
     ]
   ],
   "horizonte": [
@@ -1595,6 +1655,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-64",
       "Artículo 64. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias del Gobierno de las Illes Bale"
     ]
   ],
   "homologacion": [
@@ -4097,6 +4163,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-45",
       "Artículo 45. Funciones de los servicios de farmacia hos"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-112",
+      "Artículo 112. Comisión de declaración de riesgo."
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos de la madre."
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title6",
+      "art-78",
+      "Artículo 78. Atención especializada."
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title7",
+      "art-87",
+      "Artículo 87. Naturaleza del área de salud."
     ]
   ],
   "hora": [
@@ -7339,6 +7429,36 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-23",
       "Artículo 23. Cuerpos, escalas y especialidades funciona"
+    ],
+    [
+      "BOE-A-2007-8712",
+      "title2",
+      "art-3",
+      "Artículo 3. Cuerpos, escalas y especialidades funcionar"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title5",
+      "art-53",
+      "Artículo 53. Registro de personal y gestión integrada d"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title5",
+      "art-57",
+      "Artículo 57. Cuerpos de personal funcionario de la Admi"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-228-bis",
+      "Artículo 228 bis. Implementación de uso residencial en "
+    ],
+    [
+      "BOE-A-2005-13022",
+      "title3",
+      "art-4",
+      "Artículo 4. Plazos máximos de respuesta."
     ]
   ],
   "homogeneidad": [
@@ -8903,6 +9023,42 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title9",
       "art-118",
       "Artículo 118. Licencias."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title2",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title2",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title3",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title3",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "homologado": [
@@ -16675,6 +16831,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title11",
       "art-50",
       "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-31",
+      "Artículo 31. Obligaciones de las administraciones públi"
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title2",
+      "art-17",
+      "Artículo 17. Derechos específicos de los enfermos menta"
     ]
   ],
   "hospitalizados": [
@@ -16941,6 +17109,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title9",
       "art-119",
       "Artículo 119. Reducción de jornada."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-30",
+      "Artículo 30. Autonomía del paciente menor de edad."
     ]
   ],
   "hospitalaria": [
@@ -18621,6 +18795,90 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-16",
       "Artículo 16. Funciones de los servicios comunitarios es"
+    ],
+    [
+      "BOE-A-2014-7535",
+      "title1",
+      "art-2",
+      "Artículo 2. Elementos generales del sistema."
+    ],
+    [
+      "BOE-A-2014-7535",
+      "title1",
+      "art-5",
+      "Artículo 5. Masa de financiación en el año base y garan"
+    ],
+    [
+      "BOE-A-2014-7535",
+      "title2",
+      "art-7",
+      "Artículo 7. Masa homogénea de financiación en el año ba"
+    ],
+    [
+      "BOE-A-2014-7535",
+      "title2",
+      "art-8",
+      "Artículo 8. Necesidades homogéneas de financiación en e"
+    ],
+    [
+      "BOE-A-2014-7535",
+      "title2",
+      "art-12",
+      "Artículo 12. Fondo de convergencia."
+    ],
+    [
+      "BOE-A-2014-7535",
+      "title3",
+      "art-13",
+      "Artículo 13. Masa no homogénea de financiación en el añ"
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title4",
+      "art-27",
+      "Artículo 27. Medios técnicos."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title5",
+      "art-64",
+      "Artículo 64. Catálogos de paisaje."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-117",
+      "Artículo 117. Determinaciones en suelo urbano."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-119",
+      "Artículo 119. Determinaciones en suelo urbanizable."
+    ],
+    [
+      "BOE-A-1983-23788",
+      "title3",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title2",
+      "art-13",
+      "Artículo 13. Funciones de los servicios sociales comuni"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title4",
+      "art-74",
+      "Artículo 74. Planes de ordenación de los recursos fores"
+    ],
+    [
+      "BOE-A-1984-1668",
+      "title2",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "homogenea": [
@@ -19759,6 +20017,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-10",
       "Artículo 10. Comisión Interdepartamental de Turismo."
+    ],
+    [
+      "BOE-A-2015-4747",
+      "title7",
+      "art-61",
+      "Artículo 61. Funciones."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title10",
+      "art-245",
+      "Artículo 245. Contenido de los Programas de Actuación E"
     ]
   ],
   "hoteles": [
@@ -20157,6 +20427,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-74-ter",
       "Artículo 74 ter. Condiciones de prestación del servicio"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-116",
+      "Artículo 116. Determinaciones generales."
     ]
   ],
   "hostales": [
@@ -20959,6 +21235,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-73",
       "Artículo 73. Formación e innovación en turismo."
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "homofobia": [
@@ -21647,6 +21929,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-28",
       "Artículo 28. Acceso a las tecnologías de la información"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-170",
+      "Artículo 170. Clasificación y tipo de centros de acogid"
+    ],
+    [
+      "BOE-A-2015-4747",
+      "title6",
+      "art-59-quater",
+      "Artículo 59 quáter. Medidas para evitar los desahucios "
+    ],
+    [
+      "BOE-A-2026-992",
+      "title2",
+      "art-8",
+      "Artículo 8. Lugares y espacios públicos o de uso públic"
     ]
   ],
   "honorabilidad": [
@@ -23271,6 +23571,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title8",
       "art-92",
       "Artículo 92. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-31",
+      "Artículo 31. Obligaciones de las administraciones públi"
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title3",
+      "art-31",
+      "Artículo 31. Actuaciones de asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title6",
+      "art-80",
+      "Artículo 80. Fines de los servicios públicos asistencia"
     ]
   ],
   "honorables": [
@@ -27159,6 +27477,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-111",
       "Artículo 111. Concurso."
+    ],
+    [
+      "BOE-A-2026-992",
+      "title1",
+      "art-6",
+      "Artículo 6. Entidades de adiestramiento."
+    ],
+    [
+      "BOE-A-2026-992",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho de acceso al entorno de las person"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title4",
+      "art-30",
+      "Artículo 30. Zonas de seguridad."
     ]
   ],
   "homologada": [
@@ -27425,6 +27761,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title14",
       "art-14-33",
       "Artículo 14.5-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title7",
+      "art-144",
+      "Artículo 144. Formación permanente del profesorado."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title5",
+      "art-29",
+      "Artículo 29. Formación externa."
     ]
   ],
   "hotelera": [
@@ -27487,6 +27835,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-65",
       "Artículo 65. Viviendas de uso turístico."
+    ],
+    [
+      "BOE-A-2016-4956",
+      "title2",
+      "art-8",
+      "Artículo 8. Cuota."
+    ],
+    [
+      "BOE-A-2015-4747",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "horticolas": [
@@ -27681,6 +28041,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-5",
       "Artículo 5. Medidas obligatorias."
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title2",
+      "art-5",
+      "Artículo 5. Laboreo del suelo y erosión."
     ]
   ],
   "homenaje": [
@@ -27937,6 +28303,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-81",
       "Artículo 81. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-89",
+      "Artículo 89. Régimen general de edificación y usos en s"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-99",
+      "Artículo 99. Régimen de edificación en suelo urbanizabl"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-100",
+      "Artículo 100. Régimen transitorio de edificación y uso "
     ]
   ],
   "hologramas": [
@@ -30191,6 +30575,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-32",
       "Artículo 32. Forma de las decisiones."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title6",
+      "art-69",
+      "Artículo 69. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title6",
+      "art-52",
+      "Artículo 52. Premios y distinciones."
+    ],
+    [
+      "BOE-A-1983-23788",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1983-23788",
+      "title3",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "horarias": [
@@ -30853,6 +31261,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-49",
       "Artículo 49. Condiciones generales de prestación del se"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-25",
+      "Artículo 25. Flexibilización de la formación profesiona"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-48",
+      "Artículo 48. Servicios de comunicación audiovisual."
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos del menor como usuario de los serv"
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title5",
+      "art-28",
+      "Artículo 28. Derechos de los residentes empadronados en"
     ]
   ],
   "honorifica": [
@@ -31627,6 +32059,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-148",
       "Artículo 148. Incentivos para medidas horizontales de a"
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title2",
+      "art-11",
+      "Artículo 11. Gestión de la Red balear de espacios marin"
     ]
   ],
   "honorario": [
@@ -34339,6 +34777,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-141",
       "Artículo 141. El personal."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title11",
+      "art-194",
+      "Artículo 194. Competencias de la Escuela Balear de Admi"
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title5",
+      "art-28",
+      "Artículo 28. Función formativa."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title7",
+      "art-82",
+      "Artículo 82. Órganos permanentes de selección."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title7",
+      "art-84",
+      "Artículo 84. Funciones del Instituto Vasco de Administr"
     ]
   ],
   "homologarse": [
@@ -34885,6 +35347,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title11",
       "art-54",
       "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones"
+    ],
+    [
+      "BOE-A-2022-21019",
+      "title3",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 16/2015, de 23 de a"
     ]
   ],
   "homopolar": [
@@ -35753,6 +36227,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title6",
+      "art-92",
+      "Artículo 92. Infracciones muy graves."
     ]
   ],
   "hostiles": [
@@ -36547,6 +37027,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-88",
       "Artículo 88. Disposición general."
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title2",
+      "art-19",
+      "Artículo 19. Establecimientos con régimen especial de h"
+    ],
+    [
+      "BOE-A-2016-4956",
+      "title2",
+      "art-8",
+      "Artículo 8. Cuota."
+    ],
+    [
+      "BOE-A-2026-992",
+      "title2",
+      "art-8",
+      "Artículo 8. Lugares y espacios públicos o de uso públic"
     ]
   ],
   "homogeneizados": [
@@ -36907,6 +37405,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-29",
       "Artículo 29. Régimen de las actuaciones en suelo no urb"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title4",
+      "art-52",
+      "Artículo 52. Contenido y documentación."
     ]
   ],
   "homogeneizaciones": [
@@ -37099,6 +37603,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-38",
       "Artículo 38. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title7",
+      "art-68",
+      "Artículo 68. Faltas muy graves."
     ]
   ],
   "hormona": [
@@ -37555,6 +38065,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title1",
+      "art-8",
+      "Artículo 8. Definiciones."
     ]
   ],
   "homologandolo": [
@@ -37925,6 +38441,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title11",
       "art-52",
       "Artículo 52. Tipo de gravamen cero."
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title2",
+      "art-19",
+      "Artículo 19. Derechos de los usuarios de los servicios "
     ]
   ],
   "homeopatico": [
@@ -38085,6 +38607,36 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-102-bis",
       "Artículo 102 bis. Compromiso de consumo de productos de"
+    ],
+    [
+      "BOE-A-2016-4956",
+      "title2",
+      "art-8",
+      "Artículo 8. Cuota."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-116",
+      "Artículo 116. Determinaciones generales."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-117",
+      "Artículo 117. Determinaciones en suelo urbano."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-124",
+      "Artículo 124. Determinaciones."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-132",
+      "Artículo 132. Planes especiales de ordenación urbana."
     ]
   ],
   "hormigonado": [
@@ -38677,6 +39229,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-546-7",
       "Artículo 546-7. Distancias de piscinas, excavaciones y "
+    ],
+    [
+      "BOE-A-2016-4956",
+      "title2",
+      "art-8",
+      "Artículo 8. Cuota."
     ]
   ],
   "honoraria": [
@@ -39183,6 +39741,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios rectores."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores generales de las políti"
     ]
   ],
   "homosexuales": [
@@ -39323,6 +39887,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-48",
       "Artículo 48. Atención a la salud en el sistema sanitari"
+    ],
+    [
+      "BOE-A-2026-992",
+      "title3",
+      "art-19",
+      "Artículo 19. Condiciones higiénico-sanitarias de los pe"
     ]
   ],
   "honorificamente": [
@@ -39505,6 +40075,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-39",
       "Artículo 39. Clasificación y categorías."
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title4",
+      "art-25",
+      "Artículo 25. Derechos."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-132",
+      "Artículo 132. Planes especiales de ordenación urbana."
     ]
   ],
   "horticultor": [
@@ -39831,6 +40413,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-119",
       "Artículo 119. Modificación de la tasa por el servicio d"
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-102",
+      "Artículo 102. Responsabilidad."
     ]
   ],
   "homofobicos": [
@@ -39939,6 +40527,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-157",
       "Artículo 157. Actuaciones en casos de violencia ejercid"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-19",
+      "Artículo 19. Derecho al honor, a la dignidad, a la inti"
     ]
   ],
   "hospitalizadas": [
@@ -40021,6 +40615,22 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-33",
       "Artículo 33. Los productos turísticos y marcas turístic"
+    ]
+  ],
+  "homogenizacion": [
+    [
+      "BOE-A-2013-11502",
+      "title8",
+      "art-42",
+      "Artículo 42. Reducción de cargas administrativas."
+    ]
+  ],
+  "holgadamente": [
+    [
+      "BOE-A-1992-14038",
+      "title2",
+      "art-21",
+      "Artículo 21."
     ]
   ]
 };

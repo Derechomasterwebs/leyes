@@ -6555,6 +6555,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-33",
       "Artículo 33. Reactivación y diversificación de la activ"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-35",
+      "Artículo 35. Enseñanzas de idiomas."
     ]
   ],
   "tutorizado": [
@@ -7171,6 +7177,42 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title4",
+      "art-60",
+      "Artículo 60. Funciones del personal docente."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title5",
+      "art-85",
+      "Artículo 85. Ingreso en la función pública docente."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-118",
+      "Artículo 118. Autonomía de gestión."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-122",
+      "Artículo 122. Aspectos que debe incluir el PEC."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-134",
+      "Artículo 134. Claustro del profesorado."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title7",
+      "art-76",
+      "Artículo 76. Criterios generales de los sistemas de sel"
     ]
   ],
   "tutora": [
@@ -7659,6 +7701,36 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-111",
       "Artículo 111. Guarda voluntaria."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-94",
+      "Artículo 94. Clases de medidas de protección."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-135",
+      "Artículo 135. Tramitación urgente del procedimiento."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-140",
+      "Artículo 140. De la guarda de hecho."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-142",
+      "Artículo 142. De la guarda provisional."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-171",
+      "Artículo 171. Derechos de los niños, niñas y adolescent"
     ]
   ],
   "tutor": [
@@ -16259,6 +16331,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-27",
       "Artículo 27. Licencia de caza."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title7",
+      "art-73",
+      "Artículo 73. Procedimiento."
     ]
   ],
   "tudela": [
@@ -20149,6 +20227,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-36",
       "Artículo 36. Prestaciones profesionales."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-134",
+      "Artículo 134. Tutela del niño, niña o adolescente."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-140",
+      "Artículo 140. De la guarda de hecho."
     ]
   ],
   "tuteladas": [
@@ -20439,6 +20529,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-52",
       "Artículo 52. Naturaleza."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title5",
+      "art-86",
+      "Artículo 86. Personal funcionario interino."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-102",
+      "Artículo 102. Personas menores de edad extranjeras no a"
+    ],
+    [
+      "BOE-A-2026-992",
+      "title2",
+      "art-8",
+      "Artículo 8. Lugares y espacios públicos o de uso públic"
     ]
   ],
   "tutelando": [
@@ -22091,6 +22199,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación del título IX del texto refund"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title4",
+      "art-54",
+      "Artículo 54. Formación y apoyo a las familias."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title4",
+      "art-55",
+      "Artículo 55. Derechos de las familias."
     ]
   ],
   "turbinado": [
@@ -22407,6 +22527,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title6",
       "art-95",
       "Artículo 95. Vehículos de las administraciones públicas"
+    ],
+    [
+      "BOE-A-2026-992",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio del derecho de acceso en los tran"
     ]
   ],
   "turba": [
@@ -22805,6 +22931,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-156",
       "Artículo 156. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-1983-23788",
+      "title2",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "tutelante": [
@@ -23919,6 +24051,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-23",
       "Artículo 23. Acciones de formación, participación y div"
+    ],
+    [
+      "BOE-A-2007-8712",
+      "title4",
+      "art-33",
+      "Artículo 33. Funciones del cuerpo ayudante facultativo "
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-102",
+      "Artículo 102. Responsabilidad."
     ]
   ],
   "turbinacion": [
@@ -25109,6 +25253,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-67",
       "Artículo 67. Señalización turística."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title4",
+      "art-56",
+      "Artículo 56. Turismo marinero."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-64",
+      "Artículo 64. Promoción de la accesibilidad en estableci"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title4",
+      "art-30",
+      "Artículo 30. Zonas de seguridad."
     ]
   ],
   "tundido": [
@@ -26109,6 +26271,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-55",
       "Artículo 55. Coordinación, colaboración y cooperación e"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title3",
+      "art-81",
+      "Artículo 81. Colaboración con el Ministerio Fiscal."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-192",
+      "Artículo 192. El registro autonómico de medidas de prot"
     ]
   ],
   "tubulares": [
@@ -26205,6 +26379,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title10",
       "art-142",
       "Artículo 142. El director o directora."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title7",
+      "art-143",
+      "Artículo 143. Formación inicial del profesorado."
     ]
   ],
   "tutorizados": [
@@ -26683,6 +26863,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos de bienestar animal de las explo"
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "tumores": [
@@ -26761,6 +26947,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-4",
       "Artículo 4. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title7",
+      "art-75",
+      "Artículo 75. Zonas de marisqueo, especies permitidas y "
     ]
   ],
   "tubuladura": [

@@ -24,5 +24,13 @@ window.BOE_SEARCH_SHARDS["25"] = {
       "art-21-7",
       "Artículo 21. Productos inflamables."
     ]
+  ],
+  "25m2": [
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-138",
+      "Artículo 138. Planes Especiales de complejos e instalac"
+    ]
   ]
 };

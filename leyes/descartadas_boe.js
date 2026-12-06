@@ -3255,5 +3255,17 @@ window.BOE_DESCARTADAS = {
   "BOE-A-2019-6699": {
     "fechaAct": "20260717T113545Z",
     "motivo": "sin fecha informada"
+  },
+  "BOE-A-2019-1543": {
+    "fechaAct": "20260717T104833Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2018-3363": {
+    "fechaAct": "20260717T091925Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-1991-3218": {
+    "fechaAct": "20260709T094608Z",
+    "motivo": "sin fecha informada"
   }
 };

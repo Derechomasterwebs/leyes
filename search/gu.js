@@ -4441,6 +4441,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-26",
       "Artículo 26. Colaboración de la Generalitat."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title6",
+      "art-70",
+      "Artículo 70. Asistencia a las sesiones e incumplimiento"
+    ],
+    [
+      "BOE-A-2026-13373",
+      "title1",
+      "art-4",
+      "Artículo 4. Sanciones administrativas."
     ]
   ],
   "guardadoras": [
@@ -4899,6 +4911,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title9",
       "art-129",
       "Artículo 129. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-98",
+      "Artículo 98. De las personas interesadas en procedimien"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-162",
+      "Artículo 162. Guarda familiar con fines de adopción."
     ]
   ],
   "guardadores": [
@@ -5309,6 +5333,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title10",
       "art-49",
       "Artículo 49. Infracciones y régimen de responsabilidad."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-140",
+      "Artículo 140. De la guarda de hecho."
     ]
   ],
   "guardador": [
@@ -6089,6 +6119,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-8",
       "Artículo 8. Deberes del personal de inspección de servi"
+    ],
+    [
+      "BOE-A-1991-7743",
+      "title6",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "guardar": [
@@ -11393,6 +11429,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-9",
       "Art. 9."
+    ],
+    [
+      "BOE-A-1983-23788",
+      "title2",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "guarderia": [
@@ -11629,6 +11671,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-24",
       "Artículo 24. Capacidad económica."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title5",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "gubernamental": [
@@ -13699,6 +13747,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title10",
       "art-132",
       "Artículo 132. Principios de irretroactividad y de propo"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-102",
+      "Artículo 102. Condiciones particulares de los usos perm"
     ]
   ],
   "guiara": [
@@ -13791,6 +13845,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-26",
       "Artículo 26. Fuentes de energía."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
     ]
   ],
   "guiada": [
@@ -14143,6 +14203,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-992",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de los perros de asistencia."
     ]
   ],
   "guardas": [
@@ -14481,6 +14553,30 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-48",
       "Artículo 48. Competencias de la Administración pública "
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title3",
+      "art-81",
+      "Artículo 81. Colaboración con el Ministerio Fiscal."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-192",
+      "Artículo 192. El registro autonómico de medidas de prot"
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title11",
+      "art-96",
+      "Artículo 96. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title11",
+      "art-98",
+      "Artículo 98. Guardas de pesca marítima."
     ]
   ],
   "guinovart": [
@@ -14667,6 +14763,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-6-bis",
       "Artículo 6 bis. Deducción por gastos relativos a los de"
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title2",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title4",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "guarismos": [
@@ -14883,6 +14997,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-4",
       "Artículo 4. Deducciones autonómicas."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-102",
+      "Artículo 102. Personas menores de edad extranjeras no a"
     ]
   ],
   "guadiana": [
@@ -15783,6 +15903,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-38",
       "Artículo 38. Decretos ley."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-171",
+      "Artículo 171. Derechos de los niños, niñas y adolescent"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title9",
+      "art-113",
+      "Artículo 113. Redistribución de efectivos."
     ]
   ],
   "guiarse": [
@@ -15843,6 +15975,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-9260",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios de contratación."
     ]
   ],
   "guardandose": [
@@ -17229,6 +17367,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-59",
       "Artículo 59. Mediadores turísticos y centrales de reser"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-16",
+      "Artículo 16. Información y comunicación accesibles."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-58",
+      "Artículo 58. Museos."
     ]
   ],
   "guardada": [
@@ -17929,6 +18079,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-3",
       "Artículo 3. Medidas socioeconómicas y condiciones de es"
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title9",
+      "art-88",
+      "Artículo 88. Objetivos."
     ]
   ],
   "guadalix": [
@@ -18155,6 +18311,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-5",
       "Artículo 5. Los instrumentos de la cooperación internac"
+    ],
+    [
+      "BOE-A-2005-13022",
+      "title3",
+      "art-8",
+      "Artículo 8. Suspensión de los plazos máximos de respues"
     ]
   ],
   "guaguas": [
@@ -18209,6 +18371,20 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-36",
       "Artículo 36. Empleo de aves de cetrería, hurones y otro"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-36",
+      "Artículo 36. Utilización de aves de cetrería y hurones."
+    ]
+  ],
+  "guiarla": [
+    [
+      "BOE-A-2026-992",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de los perros de asistencia."
     ]
   ]
 };

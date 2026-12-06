@@ -7879,6 +7879,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-80",
       "Artículo 80. Huella hídrica. Registro de Huella Hídrica"
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title5",
+      "art-27",
+      "Artículo 27. Red de Instalaciones infantiles y juvenile"
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title2",
+      "art-15",
+      "Artículo 15. Derecho al patrocinio."
     ]
   ],
   "localizara": [
@@ -8299,6 +8311,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-52",
       "Artículo 52. Tecnologías de la información y la comunic"
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "logico": [
@@ -8459,6 +8477,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-4",
       "Artículo 4. Fines."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-6",
+      "Artículo 6. Objetivos y principios de la educación infa"
     ]
   ],
   "logicamente": [
@@ -9569,6 +9593,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-38",
       "Artículo 38. Finalización del procedimiento."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-124",
+      "Artículo 124. Evaluación de los aprendizajes."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title15",
+      "art-199",
+      "Artículo 199. Solución extrajudicial de conflictos cole"
     ]
   ],
   "lograrlos": [
@@ -9631,6 +9667,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-123-ter",
       "Artículo 123 ter. Supervisión continua."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-114",
+      "Artículo 114. Autonomía de los centros educativos públi"
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title2",
+      "art-13",
+      "Artículo 13. Plan director de la Red de espacios marino"
     ]
   ],
   "logro": [
@@ -11011,6 +11059,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-71",
       "Artículo 71. Criterios generales."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-124",
+      "Artículo 124. Determinaciones."
     ]
   ],
   "lonjas": [
@@ -11307,6 +11361,36 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-11",
       "Artículo 11. Funciones."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title3",
+      "art-29",
+      "Artículo 29. Competencias."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title9",
+      "art-90",
+      "Artículo 90. Colaboración del sector."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title11",
+      "art-97",
+      "Artículo 97. Facultades y funciones de inspección."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-102",
+      "Artículo 102. Responsabilidad."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-125",
+      "Artículo 125. Infracciones graves."
     ]
   ],
   "localizados": [
@@ -12669,6 +12753,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-65",
       "Artículo 65. Medidas para la mejora de la eficiencia en"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title7",
+      "art-136",
+      "Artículo 136. Proyecto lingüístico de centro."
     ]
   ],
   "loterias": [
@@ -14605,6 +14695,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-120",
+      "Artículo 120. Proyecto educativo del centro."
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title9",
+      "art-48",
+      "Artículo 48. Estimulo de la formación y la investigació"
     ]
   ],
   "longitudinal": [
@@ -15083,6 +15185,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-975",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2018-16678",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios de la acción concertada."
+    ],
+    [
+      "BOE-A-2026-992",
+      "title4",
+      "art-26",
+      "Artículo 26. Clasificación de las infracciones."
     ]
   ],
   "locomocion": [
@@ -15519,6 +15639,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-135",
       "Artículo 135. Bienes inmuebles."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title7",
+      "art-75",
+      "Artículo 75. Prescripción de las faltas."
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title2",
+      "art-5",
+      "Artículo 5. Laboreo del suelo y erosión."
     ]
   ],
   "longitud": [
@@ -16781,6 +16913,30 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title7",
       "art-66",
       "Artículo 66. Declaración de suelo degradado."
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title2",
+      "art-22",
+      "Artículo 22. Circunstancias para la declaración de zona"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-78",
+      "Artículo 78. Participación de la comunidad en las plusv"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-87",
+      "Artículo 87. Deberes de los propietarios de suelo urban"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-98",
+      "Artículo 98. Deberes vinculados a la transformación urb"
     ]
   ],
   "losas": [
@@ -16813,6 +16969,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-133",
       "Artículo 133. Límite de edificación."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones"
     ]
   ],
   "locomotora": [
@@ -17233,6 +17395,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-56",
       "Artículo 56. Uso de los lodos en el sector agrario."
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibición de apilamiento temporal de esti"
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title3",
+      "art-16",
+      "Artículo 16. Prohibición de vertidos al Mar Menor proce"
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title5",
+      "art-23",
+      "Artículo 23. Infracciones."
     ]
   ],
   "logran": [
@@ -18003,6 +18183,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-254",
       "Artículo 254. Contenido y efectos de la resolución que "
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-86",
+      "Artículo 86. Deberes de los propietarios de suelo urban"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-124",
+      "Artículo 124. Determinaciones."
     ]
   ],
   "logo": [
@@ -18421,6 +18613,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Declaración de interés general."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title7",
+      "art-91",
+      "Artículo 91. Actuaciones iniciales."
     ]
   ],
   "lonja": [
@@ -18645,6 +18843,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-178",
       "Artículo 178. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-130",
+      "Artículo 130. Criterios de graduación."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-145",
+      "Artículo 145. Destino de los productos y bienes decomis"
     ]
   ],
   "logrono": [
@@ -19123,6 +19339,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
     [
       "BOE-A-2026-18282",
       "title6",
+      "art-53",
+      "Artículo 53. Repoblaciones cinegéticas."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
       "art-53",
       "Artículo 53. Repoblaciones cinegéticas."
     ]
@@ -19845,6 +20067,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title7",
       "art-17",
       "Artículo 17. Disposiciones comunes."
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title2",
+      "art-13",
+      "Artículo 13. El derecho a crear canales de comunicación"
     ]
   ],
   "lobos": [
@@ -20291,6 +20519,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-36",
+      "Artículo 36. Derecho a la atención temprana."
     ]
   ],
   "lorenzo": [
@@ -20403,6 +20637,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-62",
       "Artículo 62."
+    ],
+    [
+      "BOE-A-1984-1668",
+      "title7",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "localizaron": [
@@ -21287,6 +21527,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-10",
       "Artículo 10. Proyectos de construcción e implantación."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title8",
+      "art-157",
+      "Artículo 157. Modalidades de la evaluación."
     ]
   ],
   "lopdgdd": [
@@ -21775,6 +22021,14 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-13",
       "Artículo 13. Códigos específicos de conducta."
+    ]
+  ],
+  "localizandolas": [
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-124",
+      "Artículo 124. Determinaciones."
     ]
   ]
 };

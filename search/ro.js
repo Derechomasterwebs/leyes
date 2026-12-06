@@ -783,6 +783,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-96",
       "Artículo 96. Actuaciones de promoción del derecho a las"
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title2",
+      "art-11",
+      "Artículo 11. Consumo."
     ]
   ],
   "rojo": [
@@ -1295,6 +1301,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-3-8",
       "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title3",
+      "art-25",
+      "Artículo 25. Pesca de coral."
     ]
   ],
   "rotacion": [
@@ -1843,6 +1855,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-94",
       "Artículo 94. Principios de la circularidad."
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title2",
+      "art-5",
+      "Artículo 5. Laboreo del suelo y erosión."
     ]
   ],
   "roles": [
@@ -2097,6 +2115,54 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-14",
+      "Artículo 14. Objetivos y características de la educació"
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores generales de las políti"
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title2",
+      "art-20",
+      "Artículo 20. Igualdad de mujeres y hombres."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title2",
+      "art-7",
+      "Artículo 7. Corresponsabilidad de las administraciones "
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-18",
+      "Artículo 18. De la repercusión de las normas y planes s"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-20",
+      "Artículo 20. Líneas de intervención de la Estrategia Va"
     ]
   ],
   "rodeado": [
@@ -2415,6 +2481,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-61",
       "Artículo 61. Espacios libres y equipamientos de sistema"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-112",
+      "Artículo 112. Comisión de declaración de riesgo."
     ]
   ],
   "robos": [
@@ -3059,6 +3131,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-58",
       "Artículo 58. Tasa por expedición de certificados y carn"
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title10",
+      "art-92",
+      "Artículo 92. Acreditación de la identidad profesional."
     ]
   ],
   "rodio": [
@@ -4169,6 +4247,30 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-30",
       "Artículo 30. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos para la constitución de una esc"
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title5",
+      "art-23",
+      "Artículo 23. Definición."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title7",
+      "art-57",
+      "Artículo 57. Infracciones específicas en materia de ins"
+    ],
+    [
+      "BOE-A-2012-5539",
+      "title3",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "roca": [
@@ -4635,6 +4737,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title9",
       "art-104",
       "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones"
     ]
   ],
   "rodaje": [
@@ -4811,6 +4919,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title7",
+      "art-39",
+      "Artículo 39. Registro general de empresas audiovisuales"
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title9",
+      "art-44",
+      "Artículo 44. Aportaciones en especie."
     ]
   ],
   "rogado": [
@@ -4979,6 +5099,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-21",
       "Artículo 21. Receptores NAVTEX y de llamada a grupos (L"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title6",
+      "art-97",
+      "Artículo 97. De la incidencia de la normativa urbanísti"
     ]
   ],
   "rodillas": [
@@ -5063,6 +5189,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-57",
+      "Artículo 57. Garantías de accesibilidad e igualdad de o"
     ]
   ],
   "royalties": [
@@ -6655,6 +6787,24 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-33",
       "Artículo 33. Beneficios fiscales aplicables a tasas por"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-80",
+      "Artículo 80. Suelo urbano."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-142",
+      "Artículo 142. Documentos de los Planes Parciales."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title6",
+      "art-98",
+      "Artículo 98. Pistas forestales."
     ]
   ],
   "rotulo": [
@@ -6939,6 +7089,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-23",
       "Artículo 23. Salas X."
+    ],
+    [
+      "BOE-A-2017-10495",
+      "title3",
+      "art-33",
+      "Artículo 33. Ámbito y contenido."
     ]
   ],
   "rotaciones": [
@@ -7195,6 +7351,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-3",
       "Artículo 3. Revisión periódica."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title4",
+      "art-24",
+      "Artículo 24. Armamento."
     ]
   ],
   "rodea": [
@@ -7549,6 +7711,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-35",
       "Artículo 35. Prohibiciones."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-27",
+      "Artículo 27. Declaración de montes de utilidad pública."
     ]
   ],
   "roj": [
@@ -8095,6 +8269,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-8",
       "Artículo 8. Instalación y ampliación de la superficie d"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-130",
+      "Artículo 130. Plan Especial de protección de vías de co"
     ]
   ],
   "rodantes": [
@@ -8283,6 +8463,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-20",
+      "Artículo 20. Líneas de intervención de la Estrategia Va"
     ]
   ],
   "rombica": [
@@ -9237,6 +9423,24 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title10",
       "art-50",
       "Artículo 50. Infracciones leves."
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title6",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title11",
+      "art-276",
+      "Artículo 276. Restablecimiento de la legalidad en edifi"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title11",
+      "art-299",
+      "Artículo 299. Funciones de los servicios de inspección."
     ]
   ],
   "romfea": [
@@ -9815,6 +10019,30 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-544",
       "Artículo 544. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title7",
+      "art-39",
+      "Artículo 39. Registro general de empresas audiovisuales"
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title7",
+      "art-41",
+      "Artículo 41. Illes Balears Film Commission."
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title8",
+      "art-42",
+      "Artículo 42. Reducción de cargas administrativas."
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title9",
+      "art-49",
+      "Artículo 49. Promoción exterior."
     ]
   ],
   "roce": [
@@ -9915,6 +10143,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title11",
       "art-385",
       "Artículo 385. Atentados a bienes histórico-culturales"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-20",
+      "Artículo 20. Líneas de intervención de la Estrategia Va"
     ]
   ],
   "rocodromos": [
@@ -10647,6 +10881,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-25",
       "Artículo 25. Programación del programa de concertación "
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title4",
+      "art-52",
+      "Artículo 52. Contenido y documentación."
     ]
   ],
   "rosas": [
@@ -10845,6 +11085,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-9",
       "Artículo 9. Proceso productivo."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title1",
+      "art-8",
+      "Artículo 8. Definiciones."
     ]
   ],
   "rodeados": [
@@ -11531,6 +11777,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title8",
       "art-230",
       "Artículo 230. Monte o terreno forestal."
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title2",
+      "art-13",
+      "Artículo 13. Criterios generales de ordenación e integr"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de monte o terreno forestal."
     ]
   ],
   "romanones": [
@@ -11795,6 +12053,38 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-10",
       "Artículo 10. El patrimonio hidráulico y el agua."
+    ]
+  ],
+  "rodeandolos": [
+    [
+      "BOE-A-2013-12688",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ]
+  ],
+  "rodeo": [
+    [
+      "BOE-A-2013-12688",
+      "title3",
+      "art-20",
+      "Artículo 20. Modalidades de actividad pesquera profesio"
+    ]
+  ],
+  "romance": [
+    [
+      "BOE-A-2012-5539",
+      "title3",
+      "art-10",
+      "Artículo 10."
+    ]
+  ],
+  "romani": [
+    [
+      "BOE-A-2022-8832",
+      "title2",
+      "art-7",
+      "Artículo 7. Corresponsabilidad de las administraciones "
     ]
   ]
 };

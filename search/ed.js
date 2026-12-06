@@ -2549,6 +2549,42 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-21",
       "Artículo 21. Trámites y documentación de la evaluación "
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title4",
+      "art-36",
+      "Artículo 36. Procedimiento para aprobar los estatutos."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title7",
+      "art-91",
+      "Artículo 91. Actuaciones iniciales."
+    ],
+    [
+      "BOE-A-2015-9208",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-54",
+      "Artículo 54. Del procedimiento de deslinde de montes ve"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title4",
+      "art-23",
+      "Artículo 23. Requisitos para la constitución."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-38",
+      "Artículo 38. Normas para las modalidades de caza mayor."
     ]
   ],
   "edicto": [
@@ -2839,6 +2875,30 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title7",
       "art-110",
       "Artículo 110. Padrón."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title4",
+      "art-36",
+      "Artículo 36. Procedimiento para aprobar los estatutos."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title4",
+      "art-37",
+      "Artículo 37. Modificación de los estatutos."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title4",
+      "art-39",
+      "Artículo 39. Separación de municipios."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title4",
+      "art-47",
+      "Artículo 47. Forma de constitución."
     ]
   ],
   "editar": [
@@ -9109,6 +9169,78 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-21",
       "Artículo 21. Medidas para la juventud."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title7",
+      "articulos-55-infracciones-especificas-en-materia-de-activida",
+      "Artículos 55. Infracciones específicas en materia de ac"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-40",
+      "Artículo 40. Obligaciones de las administraciones públi"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-48",
+      "Artículo 48. Servicios de comunicación audiovisual."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title6",
+      "art-56",
+      "Artículo 56. Causas."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title6",
+      "art-57",
+      "Artículo 57. Por razón de edad."
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos del menor como usuario de los serv"
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title2",
+      "art-6",
+      "Artículo 6. Empleo, educación, formación y orientación "
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title4",
+      "art-48",
+      "Artículo 48. Modalidades formativas y titulaciones de l"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-60",
+      "Artículo 60. Cambios de actividad forestal a agrícola."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title8",
+      "art-106",
+      "Artículo 106. De la educación."
+    ],
+    [
+      "BOE-A-2000-21563",
+      "title1",
+      "art-3",
+      "Artículo 3. Calificación de los espectáculos."
+    ],
+    [
+      "BOE-A-2000-21563",
+      "title3",
+      "art-29",
+      "Artículo 29. Publicidad."
     ]
   ],
   "edificio": [
@@ -10283,6 +10415,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-201",
+      "Artículo 201. Proyecto de reparcelación."
     ]
   ],
   "edificar": [
@@ -11077,6 +11215,48 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-31",
       "Artículo 31. Determinaciones de la ordenación de los en"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-85",
+      "Artículo 85. Derechos de los propietarios de suelo urba"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-87",
+      "Artículo 87. Deberes de los propietarios de suelo urban"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-98",
+      "Artículo 98. Deberes vinculados a la transformación urb"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-191",
+      "Artículo 191. Cesión de viales."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title10",
+      "art-237",
+      "Artículo 237. Procedimiento para la declaración de incu"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title10",
+      "art-242",
+      "Artículo 242. Concepto de sustitución forzosa."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title10",
+      "art-244",
+      "Artículo 244. Definición, objeto y función de los Progr"
     ]
   ],
   "edificaciones": [
@@ -12437,6 +12617,72 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title11",
       "art-188",
       "Artículo 188. Enajenación de bienes patrimoniales a tít"
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title7",
+      "art-136",
+      "Artículo 136. Enajenación o gravamen de bienes patrimon"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title1",
+      "art-8",
+      "Artículo 8. Las competencias urbanísticas de la Adminis"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-117",
+      "Artículo 117. Determinaciones en suelo urbano."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-124",
+      "Artículo 124. Determinaciones."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-139",
+      "Artículo 139. Estudios de Detalle."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-142",
+      "Artículo 142. Documentos de los Planes Parciales."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-184",
+      "Artículo 184. Gastos de urbanización."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-213",
+      "Artículo 213. Peculiaridades del proyecto de reparcelac"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title10",
+      "art-245",
+      "Artículo 245. Contenido de los Programas de Actuación E"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title10",
+      "art-250",
+      "Artículo 250. Retribución del urbanizador mediante cesi"
+    ],
+    [
+      "BOE-A-2015-9208",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificación del texto refundido de la Ley"
     ]
   ],
   "editores": [
@@ -13185,6 +13431,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title22",
       "art-22-31",
       "Artículo 22.4-6 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title2",
+      "art-13",
+      "Artículo 13. El derecho a crear canales de comunicación"
     ]
   ],
   "editor": [
@@ -14765,6 +15023,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-82",
       "Artículo 82. Patrimonio Audiovisual de Navarra."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title5",
+      "art-88",
+      "Artículo 88. Servicios del monte."
     ]
   ],
   "edictal": [
@@ -16807,6 +17071,24 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-78",
       "Artículo 78. Reconversión y cambio de uso a residencial"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-117",
+      "Artículo 117. Determinaciones en suelo urbano."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-201",
+      "Artículo 201. Proyecto de reparcelación."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title11",
+      "art-263",
+      "Artículo 263. Licencia urbanística y licencia básica."
     ]
   ],
   "editando": [
@@ -17189,6 +17471,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-2",
       "Artículo 2. Normas subsidiarias y complementarias de pl"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-62",
+      "Artículo 62. Condiciones básicas de accesibilidad y no "
     ]
   ],
   "edificatorio": [
@@ -17335,6 +17623,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-25",
       "Artículo 25. Acceso a la vivienda."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-88",
+      "Artículo 88. Deberes de los propietarios de suelo urban"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title11",
+      "art-279",
+      "Artículo 279. Legalización de actuaciones con disconfor"
     ]
   ],
   "editado": [
@@ -17679,6 +17979,30 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-41",
       "Artículo 41. Las unidades de trabajo social."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title5",
+      "art-25",
+      "Artículo 25. Personas usuarias."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-181",
+      "Artículo 181. Aplicación de la medida."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title5",
+      "art-214",
+      "Artículo 214. Medidas no privativas de libertad."
+    ],
+    [
+      "BOE-A-2026-992",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "educadores": [
@@ -17831,6 +18155,30 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "art-157",
       "Artículo 157. Actuaciones en casos de violencia ejercid"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title4",
+      "art-61",
+      "Artículo 61. Otros profesionales educativos."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title2",
+      "art-10",
+      "Artículo 10. Atribuciones de las administraciones foral"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title6",
+      "art-58",
+      "Artículo 58. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title6",
+      "art-59",
+      "Artículo 59. Infracciones muy graves."
     ]
   ],
   "ede": [
@@ -18285,6 +18633,84 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-7",
       "Artículo 7. Incentivos y medidas de seguridad sanitaria"
+    ],
+    [
+      "BOE-A-2020-2509",
+      "title2",
+      "art-15",
+      "Artículo 15. Medida para facilitar la ejecución de actu"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-220",
+      "Artículo 220. Retribución y otros derechos del urbaniza"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title10",
+      "art-243",
+      "Artículo 243. Contenido del pliego de condiciones."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title10",
+      "art-244",
+      "Artículo 244. Definición, objeto y función de los Progr"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title10",
+      "art-245",
+      "Artículo 245. Contenido de los Programas de Actuación E"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title10",
+      "art-246",
+      "Artículo 246. Procedimiento para la aprobación y adjudi"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title10",
+      "art-247",
+      "Artículo 247. Relaciones entre el edificador y las pers"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title10",
+      "art-248",
+      "Artículo 248. Facultades del edificador."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title10",
+      "art-249",
+      "Artículo 249. Proyecto de reparcelación edificatoria."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title10",
+      "art-250",
+      "Artículo 250. Retribución del urbanizador mediante cesi"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title10",
+      "art-251",
+      "Artículo 251. Pago en metálico de los costes de la actu"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title10",
+      "art-252",
+      "Artículo 252. Retasación de costes de Programas de Actu"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title10",
+      "art-253",
+      "Artículo 253. Culminación del proceso de ejecución de l"
     ]
   ],
   "editen": [
@@ -18651,6 +19077,36 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title7",
       "art-139",
       "Artículo 139. Edificación de parcelas y solares."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-89",
+      "Artículo 89. Régimen general de edificación y usos en s"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-90",
+      "Artículo 90. Régimen especial de edificación y usos en "
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-91",
+      "Artículo 91. Régimen especial de edificación y usos en "
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-99",
+      "Artículo 99. Régimen de edificación en suelo urbanizabl"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-190",
+      "Artículo 190. Edificación directa."
     ]
   ],
   "edificarlos": [
@@ -18671,6 +19127,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-29",
       "Artículo 29. Concepto de solar."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-86",
+      "Artículo 86. Deberes de los propietarios de suelo urban"
     ]
   ],
   "edificare": [
@@ -18885,6 +19347,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-78",
       "Artículo 78. Reconversión y cambio de uso a residencial"
+    ],
+    [
+      "BOE-A-2015-4747",
+      "title4",
+      "art-25",
+      "Artículo 25. Régimen legal de protección de viviendas p"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title11",
+      "art-125",
+      "Artículo 125. Cuotas de reinversión en montes vecinales"
     ]
   ],
   "edifica": [
@@ -19213,6 +19687,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title10",
+      "art-251",
+      "Artículo 251. Pago en metálico de los costes de la actu"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title11",
+      "art-279",
+      "Artículo 279. Legalización de actuaciones con disconfor"
     ]
   ],
   "edifico": [
@@ -19409,6 +19895,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title8",
       "art-41",
       "Artículo 41. Animales de producción y otros animales en"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-37",
+      "Artículo 37. Derecho a la educación."
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "edu": [
@@ -19695,6 +20193,24 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-34",
       "Artículo 34. Autorización de actividades relacionadas c"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-106",
+      "Artículo 106. Indivisibilidad de las parcelas."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-124",
+      "Artículo 124. Determinaciones."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title10",
+      "art-243",
+      "Artículo 243. Contenido del pliego de condiciones."
     ]
   ],
   "edafologia": [
@@ -20171,6 +20687,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-235-34",
       "Artículo 235-34. La medida de acogimiento preadoptivo."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-160",
+      "Artículo 160. Dinámica del acogimiento familiar."
     ]
   ],
   "edificando": [
@@ -20477,6 +20999,66 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-131",
       "Artículo 131. Valoración de la aptitud para el acogimie"
+    ],
+    [
+      "BOE-A-2026-992",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-992",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho de acceso al entorno de las person"
+    ],
+    [
+      "BOE-A-2026-992",
+      "title2",
+      "art-14",
+      "Artículo 14. Obligaciones de las personas usuarias, pro"
+    ],
+    [
+      "BOE-A-2026-992",
+      "title3",
+      "art-18",
+      "Artículo 18. Identificación de los perros de asistencia"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title2",
+      "art-10",
+      "Artículo 10. Atribuciones de las administraciones foral"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-26",
+      "Artículo 26. Reconocimiento oficial de servicios y equi"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-29",
+      "Artículo 29. De las escuelas de formación de personas e"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title6",
+      "art-57",
+      "Artículo 57. Infracciones leves."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title6",
+      "art-58",
+      "Artículo 58. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title6",
+      "art-59",
+      "Artículo 59. Infracciones muy graves."
     ]
   ],
   "edic": [
@@ -20501,6 +21083,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-5",
       "Artículo 5. Valores, principios y dimensiones de la acc"
+    ],
+    [
+      "BOE-A-2026-992",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "edi": [
@@ -20731,6 +21319,42 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-41",
       "Artículo 41. Las unidades de trabajo social."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title3",
+      "art-42",
+      "Artículo 42. Colaboración con los ayuntamientos."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-157",
+      "Artículo 157. Formalización del acogimiento familiar."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-181",
+      "Artículo 181. Aplicación de la medida."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title5",
+      "art-214",
+      "Artículo 214. Medidas no privativas de libertad."
+    ],
+    [
+      "BOE-A-2026-992",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-992",
+      "title4",
+      "art-26",
+      "Artículo 26. Clasificación de las infracciones."
     ]
   ],
   "edulcorado": [
@@ -20775,6 +21399,78 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title7",
       "art-167",
       "Artículo 167. Deber de uso, conservación y rehabilitaci"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title10",
+      "art-242",
+      "Artículo 242. Concepto de sustitución forzosa."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title10",
+      "art-243",
+      "Artículo 243. Contenido del pliego de condiciones."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title10",
+      "art-244",
+      "Artículo 244. Definición, objeto y función de los Progr"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title10",
+      "art-245",
+      "Artículo 245. Contenido de los Programas de Actuación E"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title10",
+      "art-246",
+      "Artículo 246. Procedimiento para la aprobación y adjudi"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title10",
+      "art-247",
+      "Artículo 247. Relaciones entre el edificador y las pers"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title10",
+      "art-248",
+      "Artículo 248. Facultades del edificador."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title10",
+      "art-249",
+      "Artículo 249. Proyecto de reparcelación edificatoria."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title10",
+      "art-250",
+      "Artículo 250. Retribución del urbanizador mediante cesi"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title10",
+      "art-251",
+      "Artículo 251. Pago en metálico de los costes de la actu"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title10",
+      "art-253",
+      "Artículo 253. Culminación del proceso de ejecución de l"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title10",
+      "art-254",
+      "Artículo 254. Responsabilidad del edificador e incumpli"
     ]
   ],
   "edafologicos": [
@@ -20867,6 +21563,24 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-7",
       "Artículo 7. Incentivos y medidas de seguridad sanitaria"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-102",
+      "Artículo 102. Condiciones particulares de los usos perm"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-135",
+      "Artículo 135. Planes Especiales de ordenación de áreas "
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-136",
+      "Artículo 136. Planes Especiales de adecuación urbanísti"
     ]
   ],
   "educarla": [
@@ -20899,6 +21613,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-37",
       "Artículo 37. Prestaciones económicas."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-159",
+      "Artículo 159. Derechos y deberes de las personas acoged"
     ]
   ],
   "educados": [
@@ -21005,6 +21725,22 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title8",
       "art-69",
       "Artículo 69. Obligaciones de suministro de información "
+    ]
+  ],
+  "edificarlas": [
+    [
+      "BOE-A-2015-4790",
+      "title10",
+      "art-235",
+      "Artículo 235. Obligaciones relativas a la edificación, "
+    ]
+  ],
+  "edificarla": [
+    [
+      "BOE-A-2015-4790",
+      "title10",
+      "art-241",
+      "Artículo 241. Obligaciones del adquirente."
     ]
   ]
 };

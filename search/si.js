@@ -5219,6 +5219,36 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-66",
       "Artículo 66. Declaración de suelo degradado."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-32",
+      "Artículo 32. Notificación y publicidad."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title4",
+      "art-50",
+      "Artículo 50. Transmisión de los derechos mineros por ac"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-60-bis",
+      "Artículo 60 bis."
+    ],
+    [
+      "BOE-A-2000-21563",
+      "title3",
+      "art-20",
+      "Artículo 20. Derecho de admisión."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title4",
+      "art-19",
+      "Artículo 19. Junta Consultiva."
     ]
   ],
   "situadas": [
@@ -11691,6 +11721,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-261",
       "Artículo 261. Presupuestos de la edificación."
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title3",
+      "art-29",
+      "Artículo 29. Requisitos generales de las ventas promoci"
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title4",
+      "art-62",
+      "Artículo 62. Infracciones graves."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title4",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-113",
+      "Artículo 113. Infracciones graves."
     ]
   ],
   "sindical": [
@@ -16761,6 +16815,42 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-13",
       "Artículo 13. Requisitos para la delimitación de las áre"
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title1",
+      "art-2",
+      "Artículo 2. Actividad comercial."
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividad comercial al por menor y al por m"
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title2",
+      "art-14",
+      "Artículo 14. Procedimiento de autorización autonómica d"
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title3",
+      "art-48",
+      "Artículo 48. Autorizaciones."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-28",
+      "Artículo 28. Condiciones para el acceso y la utilizació"
+    ],
+    [
+      "BOE-A-1984-1668",
+      "title3",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "significar": [
@@ -17335,6 +17425,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-73",
       "Artículo 73. Agricultura, ganadería, pesca y acuicultur"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title13",
+      "art-179",
+      "Artículo 179. Faltas graves."
     ]
   ],
   "signos": [
@@ -20285,6 +20381,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-46",
+      "Artículo 46. Tarjeta de estacionamiento y plazas reserv"
     ]
   ],
   "sitio": [
@@ -22319,6 +22421,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title6",
+      "art-223",
+      "Artículo 223. La Sindicatura de Greuges."
+    ],
+    [
+      "BOE-A-1998-205",
+      "title2",
+      "art-10",
+      "Artículo 10. Estatutos."
     ]
   ],
   "silvestre": [
@@ -23083,6 +23197,72 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title3",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title3",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title3",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title4",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title6",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title7",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title2",
+      "art-6",
+      "Artículo 6. Especies cinegéticas."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-52",
+      "Artículo 52. Autorizaciones excepcionales."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-57",
+      "Artículo 57. Cerramientos."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-58",
+      "Artículo 58. Enfermedades y epizootias."
     ]
   ],
   "silvestres": [
@@ -29289,6 +29469,36 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-56",
       "Artículo 56. Estructura del Consejo de Servicios Social"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-139",
+      "Artículo 139. Guarda voluntaria."
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-47",
+      "Artículo 47. Potestad de deslinde."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title13",
+      "art-132",
+      "Artículo 132. Criterios para la graduación de las sanci"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title4",
+      "art-26",
+      "Artículo 26. Ampliación, reducción, extinción y cambio "
     ]
   ],
   "sincronicas": [
@@ -31571,6 +31781,36 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-94",
       "Artículo 94. Principios de la circularidad."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title7",
+      "art-140",
+      "Artículo 140. Características de la educación inclusiva"
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title2",
+      "art-10",
+      "Artículo 10. Red balear de espacios marinos protegidos."
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title2",
+      "art-10",
+      "Artículo 10. Fomento de la formación y sensibilización "
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title3",
+      "art-23",
+      "Artículo 23. Estudio de Integración Paisajística para a"
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title3",
+      "art-25",
+      "Artículo 25. Análisis de impacto paisajístico de activi"
     ]
   ],
   "simultaneidad": [
@@ -35121,6 +35361,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-52",
       "Artículo 52. Derecho de sindicación."
+    ],
+    [
+      "BOE-A-1998-205",
+      "title2",
+      "art-12",
+      "Artículo 12. Derechos y deberes."
     ]
   ],
   "sigilo": [
@@ -35789,6 +36035,42 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title8",
       "art-83",
       "Artículo 83. Ámbito."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title7",
+      "art-65",
+      "Artículo 65. Facultades de inspección y desarrollo de l"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title11",
+      "art-269-septies",
+      "Artículo 269 septies. Obligaciones de las entidades col"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title6",
+      "art-52",
+      "Artículo 52. Potestad inspectora de las administracione"
+    ],
+    [
+      "BOE-A-2009-807",
+      "title1",
+      "art-6",
+      "Artículo 6. Derechos de las personas en relación con lo"
+    ],
+    [
+      "BOE-A-2009-807",
+      "title9",
+      "art-72",
+      "Artículo 72. Personal inspector."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title10",
+      "art-81",
+      "Artículo 81. Infracciones graves."
     ]
   ],
   "simultanearse": [
@@ -36663,6 +36945,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-19",
       "Artículo 19. Autorización o declaración responsable par"
+    ],
+    [
+      "BOE-A-1983-23788",
+      "title4",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "siniestros": [
@@ -38925,6 +39213,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-23-bis",
       "Artículo 23 bis."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-20",
+      "Artículo 20. Líneas de intervención de la Estrategia Va"
     ]
   ],
   "significativas": [
@@ -41511,6 +41805,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de organización."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title1",
+      "art-4",
+      "Artículo 4. Representación objetiva de los intereses lo"
+    ],
+    [
+      "BOE-A-1998-205",
+      "title2",
+      "art-4",
+      "Artículo 4. Fines."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title1",
+      "art-8",
+      "Artículo 8. Definiciones."
     ]
   ],
   "simplicidad": [
@@ -41705,6 +42023,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidades."
+    ],
+    [
+      "BOE-A-2016-4956",
+      "title3",
+      "art-12",
+      "Artículo 12. Ingreso directo de la persona consumidora."
     ]
   ],
   "siendole": [
@@ -44401,6 +44725,42 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-75",
       "Artículo 75. Ordenación territorial de los recursos tur"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-93",
+      "Artículo 93. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos básicos de los criterios de coord"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title5",
+      "art-55",
+      "Artículo 55. Los análisis de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title10",
+      "art-122",
+      "Artículo 122. Retribuciones complementarias."
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title3",
+      "art-17",
+      "Artículo 17. Determinación de paisajes relevantes."
     ]
   ],
   "situa": [
@@ -45455,6 +45815,78 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-29",
       "Artículo 29. Condiciones de posición e implantación."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title5",
+      "art-23",
+      "Artículo 23. Definición."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title3",
+      "art-74",
+      "Artículo 74. Consejo Insular de Formentera."
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-127",
+      "Artículo 127. Objeto de los Planes Especiales."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-130",
+      "Artículo 130. Plan Especial de protección de vías de co"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-135",
+      "Artículo 135. Planes Especiales de ordenación de áreas "
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-137",
+      "Artículo 137. Planes Especiales de protección y gestión"
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title2",
+      "art-13",
+      "Artículo 13. Criterios generales de ordenación e integr"
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title3",
+      "art-19",
+      "Artículo 19. El Catálogo de Paisaje."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title3",
+      "art-31",
+      "Artículo 31. Fomento de la iniciativa social."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title2",
+      "art-7",
+      "Artículo 7. Especies cinegéticas de atención preferente"
     ]
   ],
   "sirva": [
@@ -48619,6 +49051,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-50",
       "Art. 50."
+    ],
+    [
+      "BOE-A-1983-23788",
+      "title5",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "signatario": [
@@ -49349,6 +49787,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-7",
       "Artículo 7. Reserva de denominación y símbolo distintiv"
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title2",
+      "art-15",
+      "Artículo 15. Derecho al patrocinio."
+    ],
+    [
+      "BOE-A-1991-7743",
+      "title6",
+      "art-37",
+      "Artículo 37."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title1",
+      "art-13",
+      "Artículo 13. Símbolos de accesibilidad."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-46",
+      "Artículo 46. Tarjeta de estacionamiento y plazas reserv"
     ]
   ],
   "simple": [
@@ -51063,6 +51525,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-117",
       "Artículo 117. Definición."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title3",
+      "art-25",
+      "Artículo 25. Pesca de coral."
     ]
   ],
   "simbolico": [
@@ -51351,6 +51819,108 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-51",
       "Artículo 51. Biorresiduos."
+    ],
+    [
+      "BOE-A-2015-9208",
+      "title3",
+      "art-20",
+      "Artículo 20. Modificación de la Ley 20/2009."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title1",
+      "art-8",
+      "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-35",
+      "Artículo 35. Proyectos de ordenación y planes de mejora"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-67",
+      "Artículo 67. Condiciones que deben cumplir las repoblac"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title4",
+      "art-76",
+      "Artículo 76. Contenido de los planes."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title4",
+      "art-77",
+      "Artículo 77. De la ordenación de los montes."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title4",
+      "art-79",
+      "Artículo 79. De los instrumentos de ordenación o gestió"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title5",
+      "art-88",
+      "Artículo 88. Servicios del monte."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title5",
+      "art-94",
+      "Artículo 94. Disposiciones comunes al régimen administr"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title5",
+      "art-95",
+      "Artículo 95. De la biomasa forestal."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title10",
+      "art-116",
+      "Artículo 116. Actuaciones de la Administración forestal"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title10",
+      "art-117",
+      "Artículo 117. Obligaciones de los titulares de montes y"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title11",
+      "art-122-sexies",
+      "Artículo 122 sexies. Gestión de las parcelas incluidas "
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title11",
+      "art-125-ter",
+      "Artículo 125 ter. De la inscripción, modificación y baj"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title12",
+      "art-126",
+      "Artículo 126. Sistema registral forestal de Galicia."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title13",
+      "art-128",
+      "Artículo 128. Infracciones en materia de montes."
     ]
   ],
   "sindic": [
@@ -51871,6 +52441,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title9",
       "art-141",
       "Artículo 141. Servicios especiales."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title6",
+      "art-223",
+      "Artículo 223. La Sindicatura de Greuges."
     ]
   ],
   "sindicatura": [
@@ -52515,6 +53091,42 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-14",
+      "Artículo 14. Medidas para facilitar el ejercicio de los"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-97",
+      "Artículo 97. Derechos específicos con una medida de pro"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title5",
+      "art-210",
+      "Artículo 210. Expediente personal."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title6",
+      "art-223",
+      "Artículo 223. La Sindicatura de Greuges."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title6",
+      "art-227",
+      "Artículo 227. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title4",
+      "art-29",
+      "Artículo 29. Medidas de estabilidad presupuestaria del "
     ]
   ],
   "sindicos": [
@@ -53119,6 +53731,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-12",
       "Artículo 12. Ámbito de aplicación de la evaluación ambi"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title4",
+      "art-79",
+      "Artículo 79. De los instrumentos de ordenación o gestió"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title7",
+      "art-99",
+      "Artículo 99. La cadena monte-industria."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title9",
+      "art-112",
+      "Artículo 112. Del material forestal de reproducción."
     ]
   ],
   "siquiera": [
@@ -54011,6 +54641,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-30",
       "Artículo 30."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title10",
+      "art-248",
+      "Artículo 248. Facultades del edificador."
+    ],
+    [
+      "BOE-A-2007-13828",
+      "title2",
+      "art-28",
+      "Artículo 28. Justificación de las subvenciones."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title4",
+      "art-76-bis",
+      "Artículo 76 bis. Planes de ordenación de recursos fores"
     ]
   ],
   "significativos": [
@@ -61837,6 +62485,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-21-bis",
       "Artículo 21 bis. Particularidades relativas a la vigenc"
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title7",
+      "art-101",
+      "Artículo 101. Contenido de la resolución."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title9",
+      "art-101",
+      "Artículo 101. Remoción del personal funcionario que hay"
     ]
   ],
   "siga": [
@@ -63191,6 +63851,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-32",
       "Artículo 32. Registros de actividades de las Illes Bale"
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title8",
+      "art-42",
+      "Artículo 42. Reducción de cargas administrativas."
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title3",
+      "art-23",
+      "Artículo 23. Régimen del transporte marítimo de pasajer"
     ]
   ],
   "signifiquen": [
@@ -63301,6 +63973,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title9",
       "art-104",
       "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2000-21563",
+      "title3",
+      "art-26",
+      "Artículo 26. Menores."
     ]
   ],
   "sistemicos": [
@@ -63477,6 +64155,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores y líneas de actuación."
     ]
   ],
   "sistematizada": [
@@ -64349,6 +65033,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title13",
       "art-79",
       "Artículo 79. Servicios accesorios incluidos en el régim"
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title2",
+      "art-5",
+      "Artículo 5. Laboreo del suelo y erosión."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de monte o terreno forestal."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title1",
+      "art-8",
+      "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-67",
+      "Artículo 67. Condiciones que deben cumplir las repoblac"
     ]
   ],
   "sillas": [
@@ -64501,6 +65209,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-143",
       "Artículo 143. Deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-28",
+      "Artículo 28. Condiciones para el acceso y la utilizació"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-58",
+      "Artículo 58. Museos."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-63",
+      "Artículo 63. Establecimientos comerciales de venta o su"
     ]
   ],
   "silla": [
@@ -64701,6 +65433,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-57",
       "Artículo 57. Vehículos y características."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-62",
+      "Artículo 62. Condiciones básicas de accesibilidad y no "
     ]
   ],
   "sintetizar": [
@@ -65251,6 +65995,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-37-bis",
       "Artículo 37 bis. Modernización e innovación en la higie"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-27",
+      "Artículo 27. Declaración de montes de utilidad pública."
     ]
   ],
   "simbologia": [
@@ -65355,6 +66105,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-9",
       "Artículo 9. Conservación y defensa de las vías pecuaria"
+    ],
+    [
+      "BOE-A-2003-9260",
+      "title1",
+      "art-7",
+      "Artículo 7. Limitaciones y garantía en período electora"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title1",
+      "art-13",
+      "Artículo 13. Símbolos de accesibilidad."
     ]
   ],
   "signo": [
@@ -66729,6 +67491,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-14",
       "Artículo 14. Centros universitarios en el extranjero."
+    ],
+    [
+      "BOE-A-2012-5539",
+      "title3",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "sirvieren": [
@@ -67107,6 +67875,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-82-bis",
       "Artículo 82 bis. Nombramiento provisional por mejora de"
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title5",
+      "art-37",
+      "Artículo 37. Concurso de méritos."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title5",
+      "art-38",
+      "Artículo 38. Concurso específico."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title5",
+      "art-50",
+      "Artículo 50. Readscripciones de dotaciones de puestos d"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title9",
+      "art-113",
+      "Artículo 113. Redistribución de efectivos."
     ]
   ],
   "singularizada": [
@@ -67307,6 +68099,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-21",
       "Artículo 21. Prestaciones técnicas."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-120",
+      "Artículo 120. Determinaciones para los sistemas general"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-52",
+      "Artículo 52. Autorizaciones excepcionales."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title8",
+      "art-69",
+      "Artículo 69. Control poblacional de especies cinegética"
     ]
   ],
   "sistematicamente": [
@@ -68031,6 +68841,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-16",
       "Artículo 16. Procedimiento de aprobación de los proyect"
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-107",
+      "Artículo 107. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-118",
+      "Artículo 118. Determinaciones en suelo no urbanizable."
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title2",
+      "art-13",
+      "Artículo 13. Criterios generales de ordenación e integr"
     ]
   ],
   "simplificada": [
@@ -69353,6 +70181,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección General del Instituto Geográfico"
+    ],
+    [
+      "BOE-A-2015-4747",
+      "title2",
+      "art-8",
+      "Artículo 8. Calidad de las viviendas."
     ]
   ],
   "sismologicas": [
@@ -70553,6 +71387,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-99",
       "Artículo 99. Obligaciones."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title10",
+      "art-117",
+      "Artículo 117. Obligaciones de los titulares de montes y"
     ]
   ],
   "sistemica": [
@@ -71373,6 +72213,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-58",
       "Artículo 58. Planes de inspección."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title7",
+      "art-146",
+      "Artículo 146. Sistema de formación permanente de las Il"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-169",
+      "Artículo 169. Normativa interna de los centros de acogi"
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "simplificara": [
@@ -71393,6 +72251,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-37",
       "Artículo 37. Apoyo a la cadena de valor agroalimentaria"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title5",
+      "art-94",
+      "Artículo 94. Disposiciones comunes al régimen administr"
     ]
   ],
   "sirviente": [
@@ -71951,6 +72815,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title9",
       "art-124",
       "Artículo 124."
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title6",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-67",
+      "Artículo 67. Condiciones que deben cumplir las repoblac"
     ]
   ],
   "sitges": [
@@ -72551,6 +73427,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-103",
       "Artículo 103. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title10",
+      "art-121",
+      "Artículo 121. Retribuciones básicas."
     ]
   ],
   "siguio": [
@@ -72887,6 +73769,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title8",
       "art-109",
       "Artículo 109. Órganos competentes y procedimiento."
+    ],
+    [
+      "BOE-A-2016-8275",
+      "title3",
+      "art-14",
+      "Artículo 14. Estadística oficial."
     ]
   ],
   "siguiere": [
@@ -73717,6 +74605,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-21",
       "Artículo 21. Protección del medio ambiente."
+    ],
+    [
+      "BOE-A-2016-8275",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-8275",
+      "title3",
+      "art-13",
+      "Artículo 13. Proyecto técnico."
     ]
   ],
   "sips": [
@@ -73823,6 +74723,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4747",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios rectores de la política de vivie"
     ]
   ],
   "siele": [
@@ -74221,6 +75127,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title1",
+      "art-8",
+      "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-44",
+      "Artículo 44. Gestión de los montes privados."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title8",
+      "art-109",
+      "Artículo 109. Investigación."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title11",
+      "art-122",
+      "Artículo 122. Agrupaciones forestales de gestión conjun"
     ]
   ],
   "significara": [
@@ -75555,6 +76485,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-83",
       "Artículo 83. Definiciones."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title9",
+      "art-100",
+      "Artículo 100. Valoración de los concursos y reglas adic"
     ]
   ],
   "simuladores": [
@@ -75859,6 +76795,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-27",
       "Artículo 27. Registro de órganos de participación."
+    ],
+    [
+      "BOE-A-2016-8275",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "sistematicas": [
@@ -77325,6 +78267,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-40",
       "Artículo 40. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title3",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title6",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "siguieran": [
@@ -77769,6 +78723,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-1991-7743",
+      "title6",
+      "art-37",
+      "Artículo 37."
     ]
   ],
   "sicc": [
@@ -77995,6 +78955,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-6-bis",
       "Artículo 6 bis. Uso de los sistemas de identificación a"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title1",
+      "art-13",
+      "Artículo 13. Símbolos de accesibilidad."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-46",
+      "Artículo 46. Tarjeta de estacionamiento y plazas reserv"
     ]
   ],
   "singapur": [
@@ -78193,6 +79165,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title9",
       "art-42",
       "Artículo 42. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "sic": [
@@ -79353,6 +80331,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-43",
       "Artículo 43. Régimen del Cuerpo único de Notarios."
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title7",
+      "art-38",
+      "Artículo 38. Registro de prestadores de servicios de co"
     ]
   ],
   "sidra": [
@@ -79935,6 +80919,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title8",
       "art-282",
       "Artículo 282. Registros de cooperativas, empresas e ind"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-67",
+      "Artículo 67. Condiciones que deben cumplir las repoblac"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title7",
+      "art-99",
+      "Artículo 99. La cadena monte-industria."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title7",
+      "art-102",
+      "Artículo 102. Registro de Empresas del Sector Forestal."
     ]
   ],
   "silicatos": [
@@ -80521,6 +81523,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-20",
       "Artículo 20. Criaderos y establecimientos de venta."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title10",
+      "art-117",
+      "Artículo 117. Obligaciones de los titulares de montes y"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title13",
+      "art-128",
+      "Artículo 128. Infracciones en materia de montes."
     ]
   ],
   "siripq": [
@@ -80819,6 +81833,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-4",
       "Artículo 4. Principios del Sistema."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-20",
+      "Artículo 20. Líneas de intervención de la Estrategia Va"
     ]
   ],
   "site": [
@@ -81271,6 +82291,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-57",
       "Artículo 57."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-18",
+      "Artículo 18. Medidas para garantizar la comunicación en"
     ]
   ],
   "sismorresistentes": [
@@ -82189,6 +83215,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-43",
       "Artículo 43. Suspensión provisional."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title6",
+      "art-91",
+      "Artículo 91. Infracciones graves."
     ]
   ],
   "sintetizara": [
@@ -82607,6 +83639,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-21",
       "Artículo 21. Acceso a la cultura y a los equipamientos "
+    ],
+    [
+      "BOE-A-2015-9208",
+      "title3",
+      "art-22",
+      "Artículo 22. Modificación del texto refundido de la Ley"
     ]
   ],
   "silvicultores": [
@@ -82639,6 +83677,42 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos y fines."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de la Ley."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title8",
+      "art-107",
+      "Artículo 107. Formación."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title11",
+      "art-121",
+      "Artículo 121. De las prioridades en las medidas de fome"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title11",
+      "art-125-bis",
+      "Artículo 125 bis. Del Registro."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title11",
+      "art-125-ter",
+      "Artículo 125 ter. De la inscripción, modificación y baj"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title12",
+      "art-126",
+      "Artículo 126. Sistema registral forestal de Galicia."
     ]
   ],
   "sistematizadas": [
@@ -82827,6 +83901,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-53",
       "Artículo 53. Adjudicación de puestos de trabajo en los "
+    ],
+    [
+      "BOE-A-2023-353",
+      "title5",
+      "art-44",
+      "Artículo 44. Reserva de funciones públicas. Excepciones"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title5",
+      "art-46",
+      "Artículo 46. Contenido de las relaciones de puestos de "
     ]
   ],
   "simbolicas": [
@@ -83177,6 +84263,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title14",
       "art-149",
       "Artículo 149. Enfermedades y epizootias."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-58",
+      "Artículo 58. Enfermedades y epizootias."
     ]
   ],
   "sintomatico": [
@@ -83289,6 +84381,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-81",
       "Artículo 81. Zonas costeras."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title5",
+      "art-66",
+      "Artículo 66. Fines y objetivos."
     ]
   ],
   "sirviendoles": [
@@ -83711,6 +84809,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-25",
       "Artículo 25. Supuestos excluidos de evaluación ambienta"
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "simule": [
@@ -84313,6 +85417,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-55",
       "Artículo 55. Coordinación, colaboración y cooperación e"
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title9",
+      "art-48",
+      "Artículo 48. Estimulo de la formación y la investigació"
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title2",
+      "art-13",
+      "Artículo 13. Criterios generales de ordenación e integr"
     ]
   ],
   "sinac": [
@@ -84995,6 +86111,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title4",
+      "art-79",
+      "Artículo 79. De los instrumentos de ordenación o gestió"
     ]
   ],
   "sinergista": [
@@ -85237,6 +86359,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-23",
       "Artículo 23. Registro del planeamiento de Canarias."
+    ],
+    [
+      "BOE-A-2016-8275",
+      "title3",
+      "art-13",
+      "Artículo 13. Proyecto técnico."
     ]
   ],
   "simetrica": [
@@ -85917,6 +87045,110 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ]
+  ],
+  "sificiente": [
+    [
+      "BOE-A-1992-14038",
+      "title2",
+      "art-23",
+      "Artículo 23."
+    ]
+  ],
+  "siguente": [
+    [
+      "BOE-A-1991-7743",
+      "title7",
+      "art-52",
+      "Artículo 52."
+    ]
+  ],
+  "significaran": [
+    [
+      "BOE-A-2015-4790",
+      "title6",
+      "art-70",
+      "Artículo 70. Tramitación de los instrumentos."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-160",
+      "Artículo 160. Tramitación del Plan General Municipal de"
+    ]
+  ],
+  "siluetas": [
+    [
+      "BOE-A-2025-14378",
+      "title2",
+      "art-13",
+      "Artículo 13. Criterios generales de ordenación e integr"
+    ]
+  ],
+  "signoguias": [
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-58",
+      "Artículo 58. Museos."
+    ]
+  ],
+  "sistematizando": [
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-23",
+      "Artículo 23. Red Vasca para la Emancipación Juvenil."
+    ]
+  ],
+  "silvicultor": [
+    [
+      "BOE-A-2012-11414",
+      "title1",
+      "art-8",
+      "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title11",
+      "art-125-bis",
+      "Artículo 125 bis. Del Registro."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title11",
+      "art-125-ter",
+      "Artículo 125 ter. De la inscripción, modificación y baj"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title12",
+      "art-126",
+      "Artículo 126. Sistema registral forestal de Galicia."
+    ]
+  ],
+  "silvicultora": [
+    [
+      "BOE-A-2012-11414",
+      "title1",
+      "art-8",
+      "Artículo 8. Definiciones."
+    ]
+  ],
+  "silvicultoras": [
+    [
+      "BOE-A-2012-11414",
+      "title11",
+      "art-125-ter",
+      "Artículo 125 ter. De la inscripción, modificación y baj"
+    ]
+  ],
+  "silvopastoril": [
+    [
+      "BOE-A-2012-11414",
+      "title13",
+      "art-128",
+      "Artículo 128. Infracciones en materia de montes."
     ]
   ]
 };

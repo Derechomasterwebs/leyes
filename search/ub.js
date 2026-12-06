@@ -4095,6 +4095,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-26",
       "Articulo 26. Actividades declaradas de interés general."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title4",
+      "art-45",
+      "Artículo 45. Unidades de explotación."
     ]
   ],
   "ubicaciones": [
@@ -4493,6 +4499,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title7",
       "art-79",
       "Artículo 79. Declaración responsable y clases de autori"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title5",
+      "art-92",
+      "Artículo 92. De los aprovechamientos madereros sujetos "
     ]
   ],
   "ubiquen": [
@@ -6027,6 +6039,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title6",
       "art-67",
       "Artículo 67. Solicitud de autorización de la actividad "
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title4",
+      "art-46",
+      "Artículo 46. Obligación de restaurar."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title4",
+      "art-49",
+      "Artículo 49. Transmisión de derechos mineros de la secc"
     ]
   ],
   "ubicada": [
@@ -7161,6 +7185,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title8",
+      "art-82",
+      "Artículo 82. Establecimientos de acuicultura."
     ]
   ],
   "ubicado": [
@@ -8233,6 +8263,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title4",
       "art-29",
       "Artículo 29. Condiciones de posición e implantación."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-103",
+      "Artículo 103. Condiciones comunes de los usos autorizab"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title9",
+      "art-112",
+      "Artículo 112. Del material forestal de reproducción."
     ]
   ],
   "ubicar": [
@@ -8535,6 +8577,36 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-6",
       "Artículo 6. Procedimiento urbanístico extraordinario pa"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-22",
+      "Artículo 22. Ocupación de terrenos para el aprovechamie"
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title2",
+      "art-16",
+      "Artículo 16. Centros comerciales urbanos."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-170",
+      "Artículo 170. Clasificación y tipo de centros de acogid"
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title7",
+      "art-91",
+      "Artículo 91. Centros de salud."
+    ],
+    [
+      "BOE-A-2026-992",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio del derecho de acceso en los tran"
     ]
   ],
   "ubicara": [
@@ -8699,6 +8771,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-71",
       "Artículo 71. Adecuación del viario para su uso por el t"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-102",
+      "Artículo 102. Condiciones particulares de los usos perm"
     ]
   ],
   "ubicuidad": [

@@ -118,5 +118,13 @@ window.BOE_SEARCH_SHARDS["ts"] = {
       "art-29-12",
       "Artículo 29.1-12 Cuota íntegra por otros conceptos."
     ]
+  ],
+  "tsuga": [
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-67",
+      "Artículo 67. Condiciones que deben cumplir las repoblac"
+    ]
   ]
 };

@@ -5881,6 +5881,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-4956",
+      "title2",
+      "art-8",
+      "Artículo 8. Cuota."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title15",
+      "art-192",
+      "Artículo 192. Principios orientadores de la actividad n"
     ]
   ],
   "equidad": [
@@ -8595,6 +8607,30 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-21",
       "Artículo 21. Condiciones del personal de las entidades "
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title2",
+      "art-17",
+      "Artículo 17. Derechos específicos de los enfermos menta"
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title2",
+      "art-7",
+      "Artículo 7. Actuaciones en el desarrollo de las polític"
+    ],
+    [
+      "BOE-A-2012-5539",
+      "title3",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-2012-5539",
+      "title3",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "equivalentes": [
@@ -9847,6 +9883,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-3",
       "Artículo 3. Conformidad de las solicitudes de autorizac"
+    ],
+    [
+      "BOE-A-2015-4747",
+      "title4",
+      "art-22",
+      "Artículo 22. Definiciones."
     ]
   ],
   "equipajes": [
@@ -10563,6 +10605,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-142",
       "Artículo 142. Derechos de los usuarios."
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "equipamiento": [
@@ -12055,6 +12103,30 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2017-10495",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones en materia de política industri"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades de la actividad administrativa "
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title3",
+      "art-25",
+      "Artículo 25. Definición y funciones."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title2",
+      "art-9",
+      "Artículo 9. Atribuciones de la Administración de la Com"
     ]
   ],
   "equilibrio": [
@@ -13049,6 +13121,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-80",
       "Artículo 80. Reducciones de la base imponible en adquis"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title11",
+      "art-149",
+      "Artículo 149. Expectativa de destino."
     ]
   ],
   "equipararan": [
@@ -13537,6 +13615,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-285",
       "Artículo 285. Costes por suplidos."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title10",
+      "art-126",
+      "Artículo 126. Retribuciones del personal que desempeñe "
     ]
   ],
   "equitativo": [
@@ -14277,6 +14361,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos de las políticas de servicios soc"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-77",
+      "Artículo 77. Reparto equitativo de beneficios y cargas."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-20",
+      "Artículo 20. Líneas de intervención de la Estrategia Va"
     ]
   ],
   "equiparada": [
@@ -14345,6 +14447,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-2-bis",
       "Artículo 2 bis. Deducción por familia monoparental."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-65",
+      "Artículo 65. Auditorios, teatros, cines y salones de ac"
     ]
   ],
   "equipararse": [
@@ -14649,6 +14757,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title11",
       "art-59",
       "Artículo 59. Tipos de gravamen aplicables a las entrega"
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "equivalent": [
@@ -15477,6 +15591,42 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-55",
       "Artículo 55. Homogeneización de los procedimientos sele"
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title11",
+      "art-195",
+      "Artículo 195. Equivalencias con la función pública auto"
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title4",
+      "art-22",
+      "Artículo 22. Jefatura del cuerpo de policía local."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title5",
+      "art-28",
+      "Artículo 28. Función formativa."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title5",
+      "art-34",
+      "Artículo 34. Sistemas de selección."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title2",
+      "art-9",
+      "Artículo 9. El Gobierno Vasco."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title9",
+      "art-118",
+      "Artículo 118. Movilidad entre administraciones públicas"
     ]
   ],
   "equiparable": [
@@ -15857,6 +16007,36 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title8",
       "art-28",
       "Artículo 28. Modificación de la Ley 2/1987, de 30 de ma"
+    ],
+    [
+      "BOE-A-2016-4956",
+      "title2",
+      "art-8",
+      "Artículo 8. Cuota."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales de los servicios socia"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-44",
+      "Artículo 44. Gestión de los montes privados."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title11",
+      "art-122-sexies",
+      "Artículo 122 sexies. Gestión de las parcelas incluidas "
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title11",
+      "art-124",
+      "Artículo 124. Fondo de mejoras."
     ]
   ],
   "equiparado": [
@@ -16761,6 +16941,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title12",
+      "art-206",
+      "Artículo 206. Financiación de infraestructuras y servic"
     ]
   ],
   "equitativos": [
@@ -19663,6 +19849,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-96",
       "Artículo 96. Contenido."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-112",
+      "Artículo 112. Escolarización equilibrada del alumnado c"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-171",
+      "Artículo 171. Derechos de los niños, niñas y adolescent"
     ]
   ],
   "equivalen": [
@@ -20231,6 +20429,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-33",
       "Artículo 33. Armas y municiones."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-33",
+      "Artículo 33. Armas y municiones."
     ]
   ],
   "equiparse": [
@@ -20789,6 +20993,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-3-30",
       "Artículo 3.7-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "equidistribucion": [
@@ -21193,6 +21403,48 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title7",
       "art-308",
       "Artículo 308. Adjudicación de las actuaciones sobre el "
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-87",
+      "Artículo 87. Deberes de los propietarios de suelo urban"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-89",
+      "Artículo 89. Régimen general de edificación y usos en s"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-98",
+      "Artículo 98. Deberes vinculados a la transformación urb"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-117",
+      "Artículo 117. Determinaciones en suelo urbano."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-119",
+      "Artículo 119. Determinaciones en suelo urbanizable."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-196",
+      "Artículo 196. Unidades de actuación."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-201",
+      "Artículo 201. Proyecto de reparcelación."
     ]
   ],
   "equitativamente": [
@@ -21435,6 +21687,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-29",
       "Artículo 29. Deberes de las personas propietarias de su"
+    ],
+    [
+      "BOE-A-1998-205",
+      "title3",
+      "art-16",
+      "Artículo 16. Funciones."
     ]
   ],
   "equitacion": [
@@ -21575,6 +21833,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-25",
       "Artículo 25. Prelación de las ayudas."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "equipa": [
@@ -21661,6 +21925,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-77",
       "Artículo 77. Zonas turísticas saturadas o de reconversi"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-48",
+      "Artículo 48. Condiciones básicas de accesibilidad en bi"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title4",
+      "art-80",
+      "Artículo 80. Definición y fines."
     ]
   ],
   "equinos": [
@@ -22325,6 +22601,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-7",
       "Artículo 7. Clases."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title7",
+      "art-75",
+      "Artículo 75. Zonas de marisqueo, especies permitidas y "
     ]
   ],
   "equipe": [

@@ -11221,6 +11221,42 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-65",
       "Artículo 65. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title7",
+      "art-53",
+      "Artículo 53. Infracciones con carácter general en mater"
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title7",
+      "articulos-55-infracciones-especificas-en-materia-de-activida",
+      "Artículos 55. Infracciones específicas en materia de ac"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-35",
+      "Artículo 35. Derecho a la prevención y la protección co"
+    ],
+    [
+      "BOE-A-2017-10495",
+      "title4",
+      "art-69",
+      "Artículo 69. Responsabilidad."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title11",
+      "art-269-undecies",
+      "Artículo 269 undecies. Infracciones y sanciones de las "
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title6",
+      "art-59",
+      "Artículo 59. Infracciones muy graves."
     ]
   ],
   "negarse": [
@@ -14139,6 +14175,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-102",
       "Artículo 102. Autorización del Estado."
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title4",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title5",
+      "art-41",
+      "Artículo 41. Ocupación de puestos de trabajo con caráct"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title2",
+      "art-9",
+      "Artículo 9. Propiedad de las piezas de caza."
     ]
   ],
   "negociados": [
@@ -15685,6 +15739,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-10",
       "Artículo 10. Carácter presencial."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title15",
+      "art-192",
+      "Artículo 192. Principios orientadores de la actividad n"
     ]
   ],
   "negociadoras": [
@@ -18711,6 +18771,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title8",
       "art-107",
       "Artículo 107. Excedencia voluntaria por motivos de salu"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title3",
+      "art-75",
+      "Artículo 75. Competencias de los ayuntamientos."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-95",
+      "Artículo 95. Deber de comunicación y denuncia."
     ]
   ],
   "negociar": [
@@ -23363,6 +23435,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-291",
       "Artículo 291. Celebración y perfeccionamiento de los co"
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title10",
+      "art-188",
+      "Artículo 188. Normas generales."
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title2",
+      "art-21",
+      "Artículo 21. Adjudicación y naturaleza."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title5",
+      "art-90",
+      "Artículo 90. Enajenaciones en los montes de gestión púb"
     ]
   ],
   "negociaran": [
@@ -23497,6 +23587,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title11",
       "art-186",
       "Artículo 186. Mesas de negociación."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title4",
+      "art-59",
+      "Artículo 59. Función docente."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title15",
+      "art-191",
+      "Artículo 191. Principios generales para la ordenación d"
     ]
   ],
   "negociador": [
@@ -23963,6 +24065,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-30",
       "Artículo 30. Dotación de servicios."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-23",
+      "Artículo 23. Condiciones especiales de la solicitud de "
+    ],
+    [
+      "BOE-A-1991-7743",
+      "title6",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title3",
+      "art-14",
+      "Artículo 14. Examen del cazador."
     ]
   ],
   "negociadores": [
@@ -24323,6 +24443,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title19",
       "art-189",
       "Artículo 189. Decomisos y rescate de medios de captura "
+    ],
+    [
+      "BOE-A-2005-13022",
+      "title3",
+      "art-6",
+      "Artículo 6. Pérdida de las garantías."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title11",
+      "art-88",
+      "Artículo 88. Decomisos."
     ]
   ],
   "necesitados": [
@@ -24535,6 +24667,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-30",
       "Artículo 30. Concepto."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title5",
+      "art-47",
+      "Artículo 47. Instrumentos complementarios de ordenación"
     ]
   ],
   "negociara": [
@@ -24853,6 +24991,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-7",
       "Artículo 7. Neutralidad e imparcialidad de las personas"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-93",
+      "Artículo 93. Criterios de actuación."
     ]
   ],
   "negocian": [
@@ -25481,6 +25625,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title11",
       "art-50",
       "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2015-4747",
+      "title6",
+      "art-59",
+      "Artículo 59. Obligaciones de la Administración regional"
     ]
   ],
   "neta": [
@@ -29397,6 +29547,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-47",
       "Artículo 47. Adjudicación."
+    ],
+    [
+      "BOE-A-2015-4747",
+      "title4",
+      "art-40",
+      "Artículo 40. Criterios de adjudicación."
     ]
   ],
   "negase": [
@@ -29579,6 +29735,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title10",
       "art-100",
       "Artículo 100. Ejercicio de la actividad inspectora."
+    ],
+    [
+      "BOE-A-1983-23788",
+      "title5",
+      "art-47",
+      "Artículo 47."
     ]
   ],
   "negada": [
@@ -29787,6 +29949,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title14",
       "art-14-2",
       "Artículo 14.1-2 Exenciones."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-21",
+      "Artículo 21. Finalidades del sistema integrado de forma"
     ]
   ],
   "negativas": [
@@ -30901,6 +31069,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title10",
       "art-55",
       "Artículo 55. De los honorarios."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title10",
+      "art-249",
+      "Artículo 249. Proyecto de reparcelación edificatoria."
     ]
   ],
   "negocial": [
@@ -30951,6 +31125,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title11",
       "art-147",
       "Artículo 147. Negociación colectiva."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title15",
+      "art-191",
+      "Artículo 191. Principios generales para la ordenación d"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title15",
+      "art-197",
+      "Artículo 197. Negociación colectiva por asociaciones mu"
     ]
   ],
   "necesitan": [
@@ -31559,6 +31745,42 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-43",
       "Artículo 43. Declaración responsable de inicio y ejerci"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-27",
+      "Artículo 27. Derecho a un nivel básico de bienestar."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-148",
+      "Artículo 148. Plan individualizado de protección."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-170",
+      "Artículo 170. Clasificación y tipo de centros de acogid"
+    ],
+    [
+      "BOE-A-2015-4747",
+      "title6",
+      "art-59-quater",
+      "Artículo 59 quáter. Medidas para evitar los desahucios "
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-20",
+      "Artículo 20. Líneas de intervención de la Estrategia Va"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title5",
+      "art-84",
+      "Artículo 84. De los productos y servicios del monte."
     ]
   ],
   "negar": [
@@ -31915,6 +32137,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title9",
       "art-104",
       "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-13828",
+      "title5",
+      "art-54",
+      "Artículo 54. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-13828",
+      "title5",
+      "art-58",
+      "Artículo 58. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2000-21563",
+      "title5",
+      "art-42",
+      "Artículo 42. Infracciones graves."
     ]
   ],
   "negociable": [
@@ -32195,6 +32435,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title9",
       "art-150",
       "Artículo 150. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title6",
+      "art-51",
+      "Artículo 51. Retribuciones."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title7",
+      "art-79",
+      "Artículo 79. Bases de la convocatoria."
     ]
   ],
   "neutralizacion": [
@@ -32941,6 +33193,36 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-43",
       "Artículo 43. Declaración responsable de inicio y ejerci"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-114",
+      "Artículo 114. Autonomía de los centros educativos públi"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-63",
+      "Artículo 63. Tratamiento de datos."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title5",
+      "art-222",
+      "Artículo 222. Actuaciones posteriores a la ejecución de"
+    ],
+    [
+      "BOE-A-2017-10495",
+      "title2",
+      "art-15",
+      "Artículo 15. Finalidades y objetivos."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title6",
+      "art-99",
+      "Artículo 99. Deber de colaboración."
     ]
   ],
   "negros": [
@@ -33717,6 +33999,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-70",
       "Artículo 70. Medidas planificadas y recursos para la ig"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title7",
+      "art-77",
+      "Artículo 77. Criterios de selección del personal funcio"
     ]
   ],
   "neutro": [
@@ -34111,6 +34399,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos de la madre."
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos del recién nacido."
     ]
   ],
   "neurodegenerativos": [
@@ -35567,6 +35867,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-43",
       "Artículo 43. Declaración responsable de inicio y ejerci"
+    ],
+    [
+      "BOE-A-2007-13828",
+      "title5",
+      "art-64",
+      "Artículo 64. Competencia para la imposición de sancione"
     ]
   ],
   "necesitare": [
@@ -37685,6 +37991,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2009-807",
+      "title12",
+      "art-101",
+      "Artículo 101. Tramitación prioritaria."
     ]
   ],
   "necrologicas": [
@@ -38387,6 +38699,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-80",
       "Artículo 80. Uso de modos sostenibles y combustibles al"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title5",
+      "art-95",
+      "Artículo 95. De la biomasa forestal."
     ]
   ],
   "negociales": [
@@ -38745,6 +39063,14 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-24",
       "Artículo 24. Adaptación de las instalaciones a la econo"
+    ]
+  ],
+  "negociarlo": [
+    [
+      "BOE-A-2023-353",
+      "title5",
+      "art-55",
+      "Artículo 55. Los análisis de puestos de trabajo."
     ]
   ]
 };

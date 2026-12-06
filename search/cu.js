@@ -10079,6 +10079,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title5",
+      "art-52",
+      "Artículo 52. Funciones de inspección."
     ]
   ],
   "cuenten": [
@@ -20801,6 +20807,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-71",
       "Artículo 71. Compromiso firme de aportación."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-40",
+      "Artículo 40. Cumplimiento de normativa técnica de edifi"
+    ],
+    [
+      "BOE-A-2007-13828",
+      "title3",
+      "art-35",
+      "Artículo 35. Prescripción."
     ]
   ],
   "cuadro": [
@@ -25041,6 +25059,60 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-108",
       "Artículo 108. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title7",
+      "art-64",
+      "Artículo 64. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2017-10495",
+      "title4",
+      "art-68",
+      "Artículo 68. Sanciones."
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title6",
+      "art-39",
+      "Artículo 39. Sanciones."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title13",
+      "art-174",
+      "Artículo 174. Principios del régimen disciplinario."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title11",
+      "art-288",
+      "Artículo 288. Concurrencia de circunstancias modificati"
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title4",
+      "art-32",
+      "Artículo 32. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2026-992",
+      "title4",
+      "art-27",
+      "Artículo 27. Sanciones y graduación."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title10",
+      "art-84",
+      "Artículo 84. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title13",
+      "art-132",
+      "Artículo 132. Criterios para la graduación de las sanci"
     ]
   ],
   "cuantitativa": [
@@ -25931,6 +26003,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title2",
+      "art-22",
+      "Artículo 22. Circunstancias para la declaración de zona"
     ]
   ],
   "cualitativa": [
@@ -29059,6 +29137,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title8",
       "art-97",
       "Artículo 97. Planificación de las actividades formativa"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title5",
+      "art-64",
+      "Artículo 64. Catálogos de paisaje."
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title3",
+      "art-17",
+      "Artículo 17. Determinación de paisajes relevantes."
     ]
   ],
   "cubierto": [
@@ -31003,6 +31099,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-277",
       "Artículo 277. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title5",
+      "art-62",
+      "Artículo 62. Concepto de transformación."
     ]
   ],
   "cumplan": [
@@ -36731,6 +36839,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-106",
       "Artículo 106. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title11",
+      "art-289",
+      "Artículo 289. Circunstancias agravantes y atenuantes."
+    ],
+    [
+      "BOE-A-2007-13828",
+      "title1",
+      "art-10",
+      "Artículo 10. Requisitos para obtener la condición de be"
     ]
   ],
   "cuarta": [
@@ -44747,6 +44867,90 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-22",
       "Artículo 22. Movilidad temporal del personal estatutari"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-10",
+      "Artículo 10. Objetivos y principios de la educación bás"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-14",
+      "Artículo 14. Objetivos y características de la educació"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-15",
+      "Artículo 15. Evaluación y promoción en la educación sec"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-17",
+      "Artículo 17. Objetivos y características del bachillera"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-30",
+      "Artículo 30. Finalidades y ámbitos de la educación de p"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title4",
+      "art-55",
+      "Artículo 55. Derechos de las familias."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title4",
+      "art-60",
+      "Artículo 60. Funciones del personal docente."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title4",
+      "art-75",
+      "Artículo 75. Mesa de los Docentes."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-116",
+      "Artículo 116. Autonomía pedagógica."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-124",
+      "Artículo 124. Evaluación de los aprendizajes."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title7",
+      "art-137",
+      "Artículo 137. Programas de acogida lingüística."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title7",
+      "art-147",
+      "Artículo 147. Reconocimiento de la educación no formal."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title7",
+      "art-148",
+      "Artículo 148. Aprendizaje-servicio."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-40",
+      "Artículo 40. Obligaciones de las administraciones públi"
     ]
   ],
   "curse": [
@@ -45469,6 +45673,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-55",
       "Artículo 55. Requisitos de las personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title4",
+      "art-67",
+      "Artículo 67. Asociaciones de alumnos."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-54",
+      "Artículo 54. Medidas y garantías adicionales en el ámbi"
     ]
   ],
   "cuentan": [
@@ -46335,6 +46551,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-43",
       "Artículo 43. Concepto."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-30",
+      "Artículo 30. Espacios públicos naturales."
     ]
   ],
   "cursadas": [
@@ -46973,6 +47195,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-18",
       "Artículo 18. La Secretaría General."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-18",
+      "Artículo 18. Evaluación del bachillerato."
     ]
   ],
   "cursados": [
@@ -48135,6 +48363,60 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-16",
       "Artículo 16. Acceso a la educación pública."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-5",
+      "Artículo 5. Estructura de la educación infantil."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-36",
+      "Artículo 36. Enseñanzas artísticas."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-101",
+      "Artículo 101. Recursos y apoyo a los centros educativos"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-112",
+      "Artículo 112. Escolarización equilibrada del alumnado c"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-121",
+      "Artículo 121. Elaboración, aprobación y difusión del PE"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title7",
+      "art-148",
+      "Artículo 148. Aprendizaje-servicio."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title8",
+      "art-160",
+      "Artículo 160. Evaluación de los centros educativos."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title7",
+      "art-80",
+      "Artículo 80. Instrumentos de selección."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title14",
+      "art-189",
+      "Artículo 189. Funciones del Instituto Vasco de Administ"
     ]
   ],
   "cultural": [
@@ -49801,6 +50083,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title8",
       "art-25",
       "Artículo 25. Coeficiente reductor aplicable al personal"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title6",
+      "art-74",
+      "Artículo 74. Acceso al empleo público en el sector públ"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title6",
+      "art-75",
+      "Artículo 75. Sistemas de acceso al empleo público de pe"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title7",
+      "art-79",
+      "Artículo 79. Bases de la convocatoria."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title2",
+      "art-9",
+      "Artículo 9. Propiedad de las piezas de caza."
     ]
   ],
   "cursar": [
@@ -51143,6 +51449,36 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-47",
       "Artículo 47. Adjudicación."
+    ],
+    [
+      "BOE-A-2015-4747",
+      "title4",
+      "art-40",
+      "Artículo 40. Criterios de adjudicación."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title3",
+      "art-12",
+      "Artículo 12. Concepto y requisitos."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title6",
+      "art-43",
+      "Artículo 43. Planes cinegéticos de los cotos de caza."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title6",
+      "art-44",
+      "Artículo 44. Planes cinegéticos de las reservas regiona"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-49",
+      "Artículo 49. Cupos de extracción."
     ]
   ],
   "culminara": [
@@ -51615,6 +51951,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-35",
       "Artículo 35. Extinción de la renta social."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-9",
+      "Artículo 9. Estructura de la educación básica."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title4",
+      "art-50",
+      "Artículo 50. Garantía del ejercicio de los derechos y d"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-40",
+      "Artículo 40. Obligaciones de las administraciones públi"
     ]
   ],
   "cumplimentaran": [
@@ -54529,6 +54883,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-61",
       "Artículo 61. Procedimiento."
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title6",
+      "art-30",
+      "Artículo 30. Documentos de control."
+    ],
+    [
+      "BOE-A-2007-13828",
+      "title1",
+      "art-14",
+      "Artículo 14. Bases reguladoras de la concesión de las s"
     ]
   ],
   "cuantificables": [
@@ -54759,6 +55125,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-38",
       "Artículo 38. Cartas de servicio."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title5",
+      "art-65",
+      "Artículo 65. Estrategias de Paisaje."
     ]
   ],
   "curriculo": [
@@ -56185,6 +56557,36 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-40",
       "Artículo 40."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title4",
+      "art-47",
+      "Artículo 47. Restauración o reutilización de canteras a"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title7",
+      "art-140",
+      "Artículo 140. Características de la educación inclusiva"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-40",
+      "Artículo 40. Cumplimiento de normativa técnica de edifi"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title6",
+      "art-92",
+      "Artículo 92. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title6",
+      "art-94",
+      "Artículo 94. Criterios de graduación de las sanciones."
     ]
   ],
   "cumpliran": [
@@ -61809,6 +62211,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-60",
       "Artículo 60. Fijación del importe."
+    ],
+    [
+      "BOE-A-2017-10495",
+      "title3",
+      "art-42",
+      "Artículo 42. Proyectistas y persona encargada de la dir"
+    ],
+    [
+      "BOE-A-2026-992",
+      "title2",
+      "art-15",
+      "Artículo 15. Responsabilidad de las personas usuarias."
     ]
   ],
   "cualificados": [
@@ -64155,6 +64569,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-82",
       "Artículo 82. Miembros."
+    ],
+    [
+      "BOE-A-1991-7743",
+      "title2",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-106",
+      "Artículo 106. Indivisibilidad de las parcelas."
     ]
   ],
   "culpa": [
@@ -70549,6 +70975,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos para ejercer la actividad."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title5",
+      "art-67",
+      "Artículo 67. Contenido y documentación."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-183",
+      "Artículo 183. Proyectos de urbanización."
     ]
   ],
   "cuantitativos": [
@@ -72409,6 +72853,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-104",
       "Artículo 104. Tipos de sanciones."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title6",
+      "art-69",
+      "Artículo 69. Sanciones."
     ]
   ],
   "cubiertos": [
@@ -74533,6 +74983,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-13",
       "Artículo 13. Certificación de la Junta Electoral de la "
+    ],
+    [
+      "BOE-A-1991-7743",
+      "title3",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "cualitativos": [
@@ -78509,6 +78965,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-56",
       "Artículo 56. Financiación de los servicios sociales de "
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias de los consejos insulares."
     ]
   ],
   "cumplimentarse": [
@@ -79553,6 +80015,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-16",
       "Artículo 16. Requisitos para la constitución."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title4",
+      "art-40",
+      "Artículo 40. Fusión y disolución de cofradías de pescad"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title4",
+      "art-23",
+      "Artículo 23. Requisitos para la constitución."
     ]
   ],
   "curador": [
@@ -80861,6 +81335,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title9",
       "art-131",
       "Artículo 131. Daños o perjuicios a la Administración."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title6",
+      "art-51",
+      "Artículo 51. Retribuciones."
     ]
   ],
   "cubran": [
@@ -81909,6 +82389,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-1-21",
       "Artículo 1.4-2 Gestión tributaria."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title5",
+      "art-49",
+      "Artículo 49. Planes de ordenación del empleo público."
     ]
   ],
   "cumplimento": [
@@ -82529,6 +83015,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-2",
       "Artículo 2. Abogacía General de la Generalitat."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title2",
+      "art-23",
+      "Artículo 23. La Inspección General de Personal y Servic"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title6",
+      "art-53",
+      "Artículo 53. De la alta inspección."
     ]
   ],
   "cumplirlos": [
@@ -82651,6 +83149,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title15",
       "art-234",
       "Artículo 234. Modificación de la Ley 16/2015 en relació"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title4",
+      "art-50",
+      "Artículo 50. Garantía del ejercicio de los derechos y d"
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title10",
+      "art-187",
+      "Artículo 187. Contratos locales y normativa reguladora."
     ]
   ],
   "cumplida": [
@@ -85625,6 +86135,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-38",
       "Artículo 38. Fondo de contingencia."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title5",
+      "art-52",
+      "Artículo 52. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title6",
+      "art-75",
+      "Artículo 75. Sistemas de acceso al empleo público de pe"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title7",
+      "art-78",
+      "Artículo 78. Sistemas de selección de personal funciona"
     ]
   ],
   "cumpliria": [
@@ -85953,6 +86481,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-3",
       "Artículo 3. Desarrollo sostenible."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title7",
+      "art-80",
+      "Artículo 80. Instrumentos de selección."
     ]
   ],
   "cuidara": [
@@ -87455,6 +87989,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-42",
       "Artículo 42. Concertación con entidades de la administr"
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title4",
+      "art-21",
+      "Artículo 21. Requisitos necesarios para el inicio y el "
     ]
   ],
   "cuidar": [
@@ -88201,6 +88741,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-6",
       "Artículo 6. Competencias del consejero o de la consejer"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-139",
+      "Artículo 139. Guarda voluntaria."
+    ],
+    [
+      "BOE-A-2026-992",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-68",
+      "Artículo 68. Accesibilidad de los servicios de atención"
     ]
   ],
   "cumpliera": [
@@ -88833,6 +89391,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-88",
       "Artículo 88. Disposición general."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title11",
+      "art-275",
+      "Artículo 275. Actuaciones sin título habilitante o incu"
     ]
   ],
   "cuantificandolos": [
@@ -90245,6 +90809,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-22",
       "Artículo 22. Establecimientos acuícolas."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title11",
+      "art-285",
+      "Artículo 285. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title11",
+      "art-286",
+      "Artículo 286. Sanciones."
     ]
   ],
   "culposa": [
@@ -91195,6 +91783,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-33",
       "Artículo 33. Características y delimitación de los sect"
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title8",
+      "art-81",
+      "Artículo 81. Atribuciones."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title8",
+      "art-87",
+      "Artículo 87. Control de las especies cultivadas."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-130",
+      "Artículo 130. Criterios de graduación."
     ]
   ],
   "cuarter": [
@@ -92673,6 +93279,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-13",
       "Artículo 13. Solicitud de dictamen."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-38",
+      "Artículo 38. Características y objetivos de las enseñan"
     ]
   ],
   "cumplian": [
@@ -93825,6 +94437,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title18",
       "art-184",
       "Artículo 184. Infracciones."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-51",
+      "Artículo 51. Centros sanitarios de atención primaria y "
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-35",
+      "Artículo 35. Utilización de perros."
     ]
   ],
   "culto": [
@@ -94385,6 +95009,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-19",
       "Artículo 19. Obligaciones."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-50",
+      "Artículo 50. Publicidad audiovisual."
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos del menor como usuario de los serv"
+    ],
+    [
+      "BOE-A-2026-992",
+      "title2",
+      "art-8",
+      "Artículo 8. Lugares y espacios públicos o de uso públic"
     ]
   ],
   "cumplidamente": [
@@ -94917,6 +95559,120 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-21",
       "Artículo 21. Actuaciones en materia de identidad de gén"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-11",
+      "Artículo 11. Estructura de la educación primaria."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-12",
+      "Artículo 12. Objetivos y características de la educació"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-14",
+      "Artículo 14. Objetivos y características de la educació"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-17",
+      "Artículo 17. Objetivos y características del bachillera"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-18",
+      "Artículo 18. Evaluación del bachillerato."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-25",
+      "Artículo 25. Flexibilización de la formación profesiona"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-26",
+      "Artículo 26. Instalaciones y equipamientos docentes."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-36",
+      "Artículo 36. Enseñanzas artísticas."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-37",
+      "Artículo 37. Enseñanzas deportivas."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title3",
+      "art-40",
+      "Artículo 40. Objetivos y características de la colabora"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-101",
+      "Artículo 101. Recursos y apoyo a los centros educativos"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-116",
+      "Artículo 116. Autonomía pedagógica."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-123",
+      "Artículo 123. Currículum educativo."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-124",
+      "Artículo 124. Evaluación de los aprendizajes."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-134",
+      "Artículo 134. Claustro del profesorado."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title7",
+      "art-135",
+      "Artículo 135. Principios del modelo lingüístico."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title7",
+      "art-147",
+      "Artículo 147. Reconocimiento de la educación no formal."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title8",
+      "art-150",
+      "Artículo 150. Funciones de la Inspección Educativa."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-52",
+      "Artículo 52. Derecho a la educación y garantías para la"
     ]
   ],
   "cubriran": [
@@ -95441,6 +96197,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-55",
       "Artículo 55. Duración, cese y vacantes."
+    ],
+    [
+      "BOE-A-2018-16678",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios de la acción concertada."
     ]
   ],
   "cubre": [
@@ -95917,6 +96679,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-88-ter",
       "Artículo 88 ter. Causas de finalización de la comisión "
+    ],
+    [
+      "BOE-A-2014-7535",
+      "title1",
+      "art-5",
+      "Artículo 5. Masa de financiación en el año base y garan"
     ]
   ],
   "custodiaran": [
@@ -96509,6 +97277,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones a efectos de esta ley."
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title3",
+      "art-31",
+      "Artículo 31. Actuaciones de asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title7",
+      "art-90",
+      "Artículo 90. Zonas básicas de salud."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title2",
+      "art-13",
+      "Artículo 13. Salud, prevención de drogodependencias, ju"
     ]
   ],
   "cultiven": [
@@ -96735,6 +97521,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-48",
       "Artículo 48. Planes técnicos de caza de las reservas re"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title6",
+      "art-44",
+      "Artículo 44. Planes cinegéticos de las reservas regiona"
     ]
   ],
   "culminen": [
@@ -97021,6 +97813,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title8",
       "art-73",
       "Artículo 73. Caza comercial y caza intensiva de especie"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title6",
+      "art-44",
+      "Artículo 44. Planes cinegéticos de las reservas regiona"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title9",
+      "art-73",
+      "Artículo 73. Caza intensiva."
     ]
   ],
   "cuenca": [
@@ -98657,6 +99461,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-11",
       "Artículo 11. Métodos de ensayo."
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title2",
+      "art-5",
+      "Artículo 5. Laboreo del suelo y erosión."
     ]
   ],
   "culturas": [
@@ -98911,6 +99721,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-16",
       "Artículo 16. Espacios interculturales."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-123",
+      "Artículo 123. Currículum educativo."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title7",
+      "art-140",
+      "Artículo 140. Características de la educación inclusiva"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title2",
+      "art-7",
+      "Artículo 7. Corresponsabilidad de las administraciones "
     ]
   ],
   "cuidando": [
@@ -100033,6 +100867,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-28",
       "Artículo 28. Condiciones de la edificación."
+    ],
+    [
+      "BOE-A-2016-4956",
+      "title2",
+      "art-7",
+      "Artículo 7. Base imponible."
+    ],
+    [
+      "BOE-A-2016-4956",
+      "title2",
+      "art-8",
+      "Artículo 8. Cuota."
     ]
   ],
   "cubico": [
@@ -100353,6 +101199,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-4-15",
       "Artículo 4.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-40",
+      "Artículo 40. Garantías financieras."
+    ],
+    [
+      "BOE-A-2016-4956",
+      "title2",
+      "art-8",
+      "Artículo 8. Cuota."
     ]
   ],
   "cup": [
@@ -101035,6 +101893,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-19",
       "Artículo 19. Requisitos de los centros de cría y de los"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-51",
+      "Artículo 51. Centros sanitarios de atención primaria y "
     ]
   ],
   "cumplio": [
@@ -101337,6 +102201,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title1",
+      "art-8",
+      "Artículo 8. Definiciones."
     ]
   ],
   "cubas": [
@@ -101593,6 +102463,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-21",
       "Artículo 21. Comisión de Valoraciones de Canarias."
+    ],
+    [
+      "BOE-A-2014-7535",
+      "title2",
+      "art-7",
+      "Artículo 7. Masa homogénea de financiación en el año ba"
     ]
   ],
   "cuatrienal": [
@@ -101985,6 +102861,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-26",
       "Artículo 26. La cartera básica de servicios sociales."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title3",
+      "art-42",
+      "Artículo 42. Plan Cartográfico Regional y Programas de "
+    ],
+    [
+      "BOE-A-2025-717",
+      "title4",
+      "art-79",
+      "Artículo 79. Ámbitos de actuación."
     ]
   ],
   "cuadriciclos": [
@@ -102493,6 +103381,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-299",
       "Artículo 299. Declaración y autoliquidación."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-116",
+      "Artículo 116. Determinaciones generales."
     ]
   ],
   "custodie": [
@@ -102947,6 +103841,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-12",
       "Artículo 12. Lista adicional de personas aprobadas en l"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title11",
+      "art-271",
+      "Artículo 271. Declaración de ruina."
     ]
   ],
   "cuantificarlos": [
@@ -103327,6 +104227,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title29",
       "art-29-12",
       "Artículo 29.1-12 Cuota íntegra por otros conceptos."
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title2",
+      "art-9",
+      "Artículo 9. Derechos comunes de las madres y los padres"
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title6",
+      "art-81",
+      "Artículo 81. Atención de las urgencias y emergencias sa"
+    ],
+    [
+      "BOE-A-2026-992",
+      "title2",
+      "art-12",
+      "Artículo 12. Limitaciones del derecho de acceso al ento"
     ]
   ],
   "cuanticas": [
@@ -103875,6 +104793,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-19",
       "Artículo 19. Requisitos de los centros de cría y de los"
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title6",
+      "art-76",
+      "Artículo 76. Atención sanitaria."
     ]
   ],
   "cuali": [
@@ -104959,6 +105883,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-147",
       "Artículo 147. Promoción de técnicas y tecnologías para "
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title6",
+      "art-69",
+      "Artículo 69. Sanciones."
     ]
   ],
   "cualitativamente": [
@@ -105033,6 +105963,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-10",
       "Artículo 10. La conselleria competente en materia de co"
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title2",
+      "art-22",
+      "Artículo 22. Circunstancias para la declaración de zona"
     ]
   ],
   "cultivado": [
@@ -105707,6 +106643,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-29",
       "Artículo 29. Funciones de los cuerpos del subgrupo A2."
+    ],
+    [
+      "BOE-A-2016-8275",
+      "title3",
+      "art-23",
+      "Artículo 23. Contenido."
     ]
   ],
   "cunicultura": [
@@ -106207,6 +107149,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-9",
       "Artículo 9. El órgano directivo del Sistema archivístic"
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title7",
+      "art-40",
+      "Artículo 40. Filmoteca de las Illes Balears."
     ]
   ],
   "cursarla": [
@@ -106803,6 +107751,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-78",
       "Artículo 78. Criterios de organización pedagógica en la"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-6",
+      "Artículo 6. Objetivos y principios de la educación infa"
     ]
   ],
   "cursan": [
@@ -106955,6 +107909,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-28",
       "Artículo 28. Universidades e investigación."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-13",
+      "Artículo 13. Estructura de la educación secundaria obli"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-16",
+      "Artículo 16. Estructura del bachillerato."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-35",
+      "Artículo 35. Enseñanzas de idiomas."
     ]
   ],
   "cursa": [
@@ -107041,6 +108013,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-52",
       "Artículo 52. Ejercicio del derecho de retracto."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-11",
+      "Artículo 11. Estructura de la educación primaria."
     ]
   ],
   "cumulativamente": [
@@ -108397,6 +109375,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-10",
       "Artículo 10. Prestación económica extraordinaria de com"
+    ],
+    [
+      "BOE-A-2009-807",
+      "title2",
+      "art-26",
+      "Artículo 26. Fomento de la formación e investigación."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-38",
+      "Artículo 38. Normas para las modalidades de caza mayor."
     ]
   ],
   "cundo": [
@@ -109253,6 +110243,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-11",
       "Artículo 11. Procedimiento para posibilitar la gratuida"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-66",
+      "Artículo 66. Seguimiento de la ejecución del plan cineg"
     ]
   ],
   "cumpliesen": [
@@ -109321,6 +110317,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-66",
       "Artículo 66. Resultados de la actividad arqueológica y "
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-45",
+      "Artículo 45. De los montes denominados de varas, aberta"
     ]
   ],
   "cuchara": [
@@ -109457,6 +110459,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2014-7535",
+      "title2",
+      "art-7",
+      "Artículo 7. Masa homogénea de financiación en el año ba"
     ]
   ],
   "cuadriculas": [
@@ -109669,6 +110677,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-55",
       "Artículo 55. Cuestionamiento de la competencia de organ"
+    ],
+    [
+      "BOE-A-2011-975",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
     ]
   ],
   "cumplimentandose": [
@@ -111733,6 +112747,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title2",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "cura": [
@@ -111803,6 +112823,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-42",
       "Artículo 42. Límites máximos de residuos."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title6",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "curativo": [
@@ -111931,6 +112957,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title9",
       "art-42",
       "Artículo 42. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title2",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "cuidarlas": [
@@ -112347,6 +113379,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-37",
       "Artículo 37. Régimen de gestión urbanística del suelo y"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title1",
+      "art-8",
+      "Artículo 8. Colaboración institucional y responsabilida"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title3",
+      "art-27",
+      "Artículo 27. Desarrollo."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title10",
+      "art-253",
+      "Artículo 253. Culminación del proceso de ejecución de l"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "cuadruplicado": [
@@ -112561,6 +113617,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-4",
       "Artículo 4. Envío de la documentación electoral."
+    ],
+    [
+      "BOE-A-2018-16678",
+      "title3",
+      "art-16",
+      "Artículo 16. Criterios de adjudicación vinculados a la "
+    ],
+    [
+      "BOE-A-2018-16678",
+      "title3",
+      "art-18",
+      "Artículo 18. Contratos reservados a entidades del terce"
     ]
   ],
   "cuneta": [
@@ -112919,6 +113987,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-7",
       "Artículo 7. Condiciones de seguridad."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "curio": [
@@ -112957,6 +114031,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2026-992",
+      "title2",
+      "art-12",
+      "Artículo 12. Limitaciones del derecho de acceso al ento"
     ]
   ],
   "cubrirlas": [
@@ -113001,6 +114081,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title9",
       "art-121",
       "Artículo 121. Acceso al Cuerpo de Inspectores de Educac"
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title5",
+      "art-41",
+      "Artículo 41. Ocupación de puestos de trabajo con caráct"
     ]
   ],
   "culebro": [
@@ -113081,6 +114167,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-118",
       "Artículo 118. Repercusión."
+    ],
+    [
+      "BOE-A-2014-7535",
+      "title2",
+      "art-7",
+      "Artículo 7. Masa homogénea de financiación en el año ba"
+    ],
+    [
+      "BOE-A-2014-7535",
+      "title2",
+      "art-8",
+      "Artículo 8. Necesidades homogéneas de financiación en e"
     ]
   ],
   "cuna": [
@@ -113635,6 +114733,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-426-33",
       "Artículo 426-33. Detracción de la cuarta trebeliánica o"
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title2",
+      "art-12",
+      "Artículo 12. El consentimiento informado."
     ]
   ],
   "cuadradosy": [
@@ -113687,6 +114791,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-42",
       "Artículo 42. Distancias y emplazamientos."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "cuida": [
@@ -113821,6 +114931,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-32",
       "Artículo 32. Obligación de restaurar los enclaves de re"
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-116",
+      "Artículo 116. Infracciones graves."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-117",
+      "Artículo 117. Infracciones muy graves."
     ]
   ],
   "cultivan": [
@@ -113853,6 +114975,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-7",
       "Artículo 7. El agricultor o agricultora profesional."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "custodiandolos": [
@@ -114053,6 +115181,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-77",
       "Artículo 77. El concurso abierto y permanente de mérito"
+    ],
+    [
+      "BOE-A-2007-13828",
+      "title4",
+      "art-49",
+      "Artículo 49. Efectos de los informes de control financi"
     ]
   ],
   "cuero": [
@@ -114127,6 +115261,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title11",
       "art-54",
       "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
+    ],
+    [
+      "BOE-A-2022-21019",
+      "title3",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 16/2015, de 23 de a"
     ]
   ],
   "cubrirlo": [
@@ -115093,6 +116233,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por servicios prestados en materia de"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones"
     ]
   ],
   "curricaneros": [
@@ -115603,6 +116749,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-110",
       "Artículo 110. Principios generales."
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title7",
+      "art-91",
+      "Artículo 91. Centros de salud."
     ]
   ],
   "culmine": [
@@ -115775,6 +116927,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-53",
       "Artículo 53. Competencias para el ejercicio de la potes"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title5",
+      "art-222",
+      "Artículo 222. Actuaciones posteriores a la ejecución de"
     ]
   ],
   "cuidada": [
@@ -116273,6 +117431,54 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-87",
       "Artículo 87. Capacitación profesional."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-20",
+      "Artículo 20. Objeto y ámbito de la formación profesiona"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-22",
+      "Artículo 22. Formación profesional inicial."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-35",
+      "Artículo 35. Enseñanzas de idiomas."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-37",
+      "Artículo 37. Enseñanzas deportivas."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-122",
+      "Artículo 122. Aspectos que debe incluir el PEC."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-123",
+      "Artículo 123. Currículum educativo."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title7",
+      "art-140",
+      "Artículo 140. Características de la educación inclusiva"
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias del Gobierno de las Illes Bale"
     ]
   ],
   "culminado": [
@@ -116859,6 +118065,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-46",
       "Artículo 46. Funcionamiento del Pleno del Consejo Gener"
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title6",
+      "art-84",
+      "Artículo 84. Quórum de asistencia."
     ]
   ],
   "cuidarlo": [
@@ -117183,6 +118395,14 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-127",
       "Artículo 127. Plan del Patrimonio Cultural de Cantabria"
+    ]
+  ],
+  "cuspides": [
+    [
+      "BOE-A-2025-14378",
+      "title2",
+      "art-13",
+      "Artículo 13. Criterios generales de ordenación e integr"
     ]
   ]
 };

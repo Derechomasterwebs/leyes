@@ -1735,6 +1735,30 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title4",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-117",
+      "Artículo 117. Determinaciones en suelo urbano."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-128",
+      "Artículo 128. Contenidos generales."
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title2",
+      "art-9",
+      "Artículo 9. Medidas para la reducción de la contaminaci"
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title3",
+      "art-17",
+      "Artículo 17. Vertidos de aguas pluviales."
     ]
   ],
   "dragados": [
@@ -1881,6 +1905,18 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title4",
       "art-84",
       "Artículo 84. Actuaciones de trasvase de arena y de cons"
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title2",
+      "art-8",
+      "Artículo 8. Reservas marinas."
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title2",
+      "art-13",
+      "Artículo 13. Criterios generales de ordenación e integr"
     ]
   ],
   "dramaticas": [
@@ -2203,6 +2239,18 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Texto Refundido de las dis"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-36",
+      "Artículo 36. Enseñanzas artísticas."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-38",
+      "Artículo 38. Características y objetivos de las enseñan"
     ]
   ],
   "drenajes": [
@@ -2807,6 +2855,36 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title4",
       "art-18",
       "Artículo 18. Acceso a la sanidad pública."
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title2",
+      "art-17",
+      "Artículo 17. Derechos específicos de los enfermos menta"
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title3",
+      "art-31",
+      "Artículo 31. Actuaciones de asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title2",
+      "art-13",
+      "Artículo 13. Salud, prevención de drogodependencias, ju"
+    ],
+    [
+      "BOE-A-2022-21019",
+      "title8",
+      "art-39",
+      "Artículo 39. Modificación de la Ley 1/1999, de 29 de ma"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-20",
+      "Artículo 20. Líneas de intervención de la Estrategia Va"
     ]
   ],
   "drogodependientes": [
@@ -2953,6 +3031,18 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title9",
       "art-109",
       "Artículo 109. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title5",
+      "art-199",
+      "Artículo 199. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title5",
+      "art-200",
+      "Artículo 200. Colaboración en la ejecución."
     ]
   ],
   "droga": [
@@ -3325,6 +3415,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title2",
       "art-24",
       "Artículo 24. Protección de los menores."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-59",
+      "Artículo 59. Prevención de las consecuencias asociadas "
     ]
   ],
   "drogadiccion": [
@@ -3629,6 +3725,14 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title5",
       "art-91",
       "Artículo 91. Gestión de las plazas dadas de baja defini"
+    ]
+  ],
+  "drenes": [
+    [
+      "BOE-A-2018-8156",
+      "title2",
+      "art-9",
+      "Artículo 9. Medidas para la reducción de la contaminaci"
     ]
   ]
 };

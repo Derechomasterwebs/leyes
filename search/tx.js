@@ -14,5 +14,13 @@ window.BOE_SEARCH_SHARDS["tx"] = {
       "art-6",
       "Artículo 6. Asignaturas que constituyen el currículo."
     ]
+  ],
+  "txartela": [
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-32",
+      "Artículo 32. Sistemas de identificación."
+    ]
   ]
 };

@@ -3273,6 +3273,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title6",
       "art-100",
       "Artículo 100. Implantación y renovación del plan de cir"
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title2",
+      "art-14",
+      "Artículo 14. Criterios generales para la ordenación pai"
     ]
   ],
   "kilotoneladas": [
@@ -3629,6 +3635,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title13",
       "art-13-7",
       "Artículo 13.1-7 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title2",
+      "art-13",
+      "Artículo 13. Criterios generales de ordenación e integr"
     ]
   ],
   "kilometrica": [

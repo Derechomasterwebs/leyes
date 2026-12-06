@@ -799,6 +799,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-145",
       "Artículo 145. Descalificación."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title4",
+      "art-36",
+      "Artículo 36. Procedimiento para aprobar los estatutos."
     ]
   ],
   "evaluacion": [
@@ -7865,6 +7871,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-8",
       "Artículo 8. Deberes del personal de inspección de servi"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-10",
+      "Artículo 10. Objetivos y principios de la educación bás"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-36",
+      "Artículo 36. Derecho a la atención temprana."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-121",
+      "Artículo 121. Concepto y situaciones de desamparo."
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title5",
+      "art-25",
+      "Artículo 25. Sanciones."
     ]
   ],
   "evaluara": [
@@ -11523,6 +11553,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title8",
       "art-68",
       "Artículo 68."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title5",
+      "art-88",
+      "Artículo 88. Servicios del monte."
     ]
   ],
   "evaluado": [
@@ -13625,6 +13661,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title2",
+      "art-25",
+      "Artículo 25. Estabilidad laboral y calidad del empleo d"
     ]
   ],
   "evidencia": [
@@ -15213,6 +15255,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-20-bis",
       "Artículo 20 bis. Particularidades de la evaluación ambi"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title4",
+      "art-38",
+      "Artículo 38. Responsabilidad por la gestión: evaluación"
     ]
   ],
   "evaluaciones": [
@@ -16927,6 +16975,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-47",
+      "Artículo 47. Medios de comunicación."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-97",
+      "Artículo 97. Derechos específicos con una medida de pro"
     ]
   ],
   "evaluada": [
@@ -17439,6 +17499,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-19",
       "Artículo 19. Clases de usos."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-132",
+      "Artículo 132. Evaluación de la función directiva."
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title3",
+      "art-32",
+      "Artículo 32. Actuaciones de formación."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title11",
+      "art-152",
+      "Artículo 152. Régimen jurídico de la excedencia forzosa"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title11",
+      "art-123",
+      "Artículo 123. Contratos temporales de gestión pública."
     ]
   ],
   "evita": [
@@ -17629,6 +17713,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-10",
       "Artículo 10. Prohibiciones y límites al derecho de acce"
+    ],
+    [
+      "BOE-A-2026-992",
+      "title2",
+      "art-12",
+      "Artículo 12. Limitaciones del derecho de acceso al ento"
     ]
   ],
   "evaluen": [
@@ -18197,6 +18287,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2015-9208",
+      "title3",
+      "art-18",
+      "Artículo 18. Modificación de la Ley 26/2010."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title4",
+      "art-72",
+      "Artículo 72. Plan forestal de Galicia."
     ]
   ],
   "evacuar": [
@@ -18757,6 +18859,36 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-7",
       "Artículo 7. Consulta preceptiva al órgano ambiental de "
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title7",
+      "art-91",
+      "Artículo 91. Actuaciones iniciales."
+    ],
+    [
+      "BOE-A-2015-4747",
+      "title7",
+      "art-61",
+      "Artículo 61. Funciones."
+    ],
+    [
+      "BOE-A-1998-205",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title3",
+      "art-17",
+      "Artículo 17. Vertidos de aguas pluviales."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title5",
+      "art-92",
+      "Artículo 92. De los aprovechamientos madereros sujetos "
     ]
   ],
   "evaluadas": [
@@ -19221,6 +19353,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-6",
       "Artículo 6. Provisión y formación del personal de la In"
+    ],
+    [
+      "BOE-A-2007-13828",
+      "title2",
+      "art-21",
+      "Artículo 21. Instrucción."
     ]
   ],
   "evaluables": [
@@ -19523,6 +19661,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-23",
       "Artículo 23. Contenido del Plan nacional del asociacion"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title5",
+      "art-89",
+      "Artículo 89. Comisiones para la dotación de plazas con "
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-122",
+      "Artículo 122. Aspectos que debe incluir el PEC."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title10",
+      "art-119",
+      "Artículo 119. Principios y requisitos generales del sis"
     ]
   ],
   "evacuados": [
@@ -23071,6 +23227,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-42",
       "Artículo 42. Notificación de situaciones de desprotecci"
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title4",
+      "art-25",
+      "Artículo 25. Derechos."
     ]
   ],
   "evaluarle": [
@@ -23847,6 +24009,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title8",
       "art-92",
       "Artículo 92. Competencia para evaluar."
+    ],
+    [
+      "BOE-A-2007-13828",
+      "title2",
+      "art-21",
+      "Artículo 21. Instrucción."
+    ],
+    [
+      "BOE-A-2007-13828",
+      "title2",
+      "art-22",
+      "Artículo 22. Procedimiento abreviado."
     ]
   ],
   "evitable": [
@@ -24763,6 +24937,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-8",
       "Artículo 8. Fines y funciones."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title6",
+      "art-56",
+      "Artículo 56. Facultades."
     ]
   ],
   "evolucionar": [
@@ -24849,6 +25029,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-11",
       "Artículo 11. Indicadores y estándares de sostenibilidad"
+    ],
+    [
+      "BOE-A-2014-7535",
+      "title4",
+      "art-15",
+      "Artículo 15. Financiación adicional por asunción de nue"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-104",
+      "Artículo 104. Concepto y situaciones de riesgo."
     ]
   ],
   "evidencien": [
@@ -25643,6 +25835,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title8",
       "art-76",
       "Artículo 76. Ejecución forzosa."
+    ],
+    [
+      "BOE-A-2017-10495",
+      "title4",
+      "art-61",
+      "Artículo 61. Medidas correctoras."
+    ],
+    [
+      "BOE-A-2000-21563",
+      "title1",
+      "art-5",
+      "Artículo 5. Condiciones técnicas de los establecimiento"
     ]
   ],
   "evacuen": [
@@ -26047,6 +26251,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title8",
       "art-92",
       "Artículo 92. Competencia para evaluar."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-132",
+      "Artículo 132. Evaluación de la función directiva."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title8",
+      "art-156",
+      "Artículo 156. Ámbitos de la evaluación."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title8",
+      "art-160",
+      "Artículo 160. Evaluación de los centros educativos."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title6",
+      "art-54",
+      "Artículo 54. Actividad inspectora ordinaria."
     ]
   ],
   "evaluadores": [
@@ -26463,6 +26691,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title12",
       "art-187",
       "Artículo 187. Programación y difusión."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title8",
+      "art-150",
+      "Artículo 150. Funciones de la Inspección Educativa."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title8",
+      "art-160",
+      "Artículo 160. Evaluación de los centros educativos."
     ]
   ],
   "evaluarlos": [
@@ -26507,6 +26747,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-561-7",
       "Artículo 561-7. Inventario, caución, determinación de l"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-134",
+      "Artículo 134. Claustro del profesorado."
     ]
   ],
   "evacuarlo": [
@@ -27043,6 +27289,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-17",
       "Artículo 17. Tramitación y aprobación del Plan valencia"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-23",
+      "Artículo 23. Red Vasca para la Emancipación Juvenil."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title7",
+      "art-104",
+      "Artículo 104. Comercio responsable de productos foresta"
     ]
   ],
   "evacue": [
@@ -27141,6 +27399,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-43",
       "Art. 43."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title11",
+      "art-269",
+      "Artículo 269. Actos promovidos por Administraciones púb"
     ]
   ],
   "evitados": [
@@ -27723,6 +27987,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-25",
       "Artículo 25. Aprobación y contenido de las bases regula"
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title6",
+      "art-68",
+      "Artículo 68. Relaciones con la Administración de la com"
     ]
   ],
   "evocaciones": [
@@ -28525,6 +28795,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-21",
       "Artículo 21. Usos autorizables."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title3",
+      "art-34",
+      "Artículo 34. Efectos de la declaración."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title6",
+      "art-70",
+      "Artículo 70. Tramitación de los instrumentos."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-160",
+      "Artículo 160. Tramitación del Plan General Municipal de"
     ]
   ],
   "evaluativa": [
@@ -29115,6 +29403,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title10",
       "art-138",
       "Artículo 138. Faltas graves."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title13",
+      "art-179",
+      "Artículo 179. Faltas graves."
     ]
   ],
   "evalua": [
@@ -29381,6 +29675,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-17",
       "Artículo 17. Trámites, documentación y plazos de la eva"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title4",
+      "art-72",
+      "Artículo 72. Plan forestal de Galicia."
     ]
   ],
   "evisceracion": [
@@ -29831,6 +30131,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-48",
       "Artículo 48. Recursos humanos."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title8",
+      "art-90",
+      "Artículo 90. Régimen jurídico del reconocimiento de gra"
     ]
   ],
   "evidenciales": [
@@ -30051,6 +30357,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-117",
       "Artículo 117. Garantía de derechos."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-23",
+      "Artículo 23. Derecho a ser oído y escuchado."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title5",
+      "art-208",
+      "Artículo 208. Finalidad de las medidas."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title12",
+      "art-108",
+      "Artículo 108. Causas de revisión del grado de dependenc"
     ]
   ],
   "evolucionen": [
@@ -30101,6 +30425,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-117",
       "Artículo 117. Garantía de financiación de los servicios"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title5",
+      "art-66",
+      "Artículo 66. Fines y objetivos."
     ]
   ],
   "evaluarlo": [
@@ -30159,6 +30489,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-2",
       "Artículo 2. Seguro privado."
+    ],
+    [
+      "BOE-A-1991-7743",
+      "title3",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "evaluarlas": [
@@ -30303,6 +30639,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-98",
       "Artículo 98. Actuaciones preventivas de la Generalitat "
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title3",
+      "art-88",
+      "Artículo 88. Políticas de prevención en materia de salu"
     ]
   ],
   "evitandose": [
@@ -30675,6 +31017,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-25",
       "Artículo 25. Garantía del derecho a la educación y a la"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-43",
+      "Artículo 43. Derecho de acceso a la cultura."
     ]
   ],
   "evacua": [
@@ -31061,6 +31409,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-45",
       "Artículo 45. Armamento."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title4",
+      "art-24",
+      "Artículo 24. Armamento."
     ]
   ],
   "evocando": [
@@ -31131,6 +31485,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-20",
       "Artículo 20. Requisitos de los establecimientos para el"
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title1",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "evolucione": [

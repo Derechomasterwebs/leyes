@@ -5587,6 +5587,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-2017-10495",
+      "title4",
+      "art-65",
+      "Artículo 65. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title1",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title6",
+      "art-87",
+      "Artículo 87. Tipos de infracciones."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title11",
+      "art-94",
+      "Artículo 94. Infracciones graves."
     ]
   ],
   "ocasion": [
@@ -9991,6 +10015,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-34",
       "Artículo 34. Creación y mantenimiento del empleo."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title5",
+      "art-205",
+      "Artículo 205. Principios generales."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-53",
+      "Artículo 53. Medidas socioeducativas para garantizar la"
     ]
   ],
   "ocupaciones": [
@@ -12169,6 +12205,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 9/2001, de 17 de jul"
+    ],
+    [
+      "BOE-A-2015-4747",
+      "title6",
+      "art-59-octies",
+      "Artículo 59 octies. Objetivos de la dirección general c"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title11",
+      "art-269-octies",
+      "Artículo 269 octies. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title3",
+      "art-33-octies",
+      "Artículo 33 octies. Acuerdos marco para la gestión de s"
     ]
   ],
   "ocupados": [
@@ -14599,6 +14653,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-51",
       "Artículo 51. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title6",
+      "art-76",
+      "Artículo 76. Creación y composición."
     ]
   ],
   "ocupe": [
@@ -15989,6 +16049,36 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title13",
       "art-109",
       "Artículo 109. Ámbito de aplicación del régimen especial"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title6",
+      "art-66",
+      "Artículo 66. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title3",
+      "art-44",
+      "Artículo 44. Venta ambulante o no sedentaria. Concepto."
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title3",
+      "art-45",
+      "Artículo 45. Modalidades de venta ambulante."
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title3",
+      "art-49",
+      "Artículo 49. Duración."
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ochenta": [
@@ -17481,6 +17571,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-34",
       "Artículo 34. Órdenes de funciones de los puestos de tra"
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title6",
+      "art-48",
+      "Artículo 48. Derechos individuales."
     ]
   ],
   "ocurra": [
@@ -20521,6 +20617,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-107",
       "Artículo 107. Baja obligatoria por causas económicas, t"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title9",
+      "art-113",
+      "Artículo 113. Redistribución de efectivos."
     ]
   ],
   "ocasionar": [
@@ -22475,6 +22577,42 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-14",
       "Artículo 14. Personal de la Agencia Tributaria."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title4",
+      "art-58",
+      "Artículo 58. Personal docente."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title7",
+      "art-143",
+      "Artículo 143. Aprovechamiento de los bienes de uso y se"
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title11",
+      "art-189",
+      "Artículo 189. Personal al servicio de las entidades loc"
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title5",
+      "art-41",
+      "Artículo 41. Ocupación de puestos de trabajo con caráct"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title10",
+      "art-122",
+      "Artículo 122. Retribuciones complementarias."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title5",
+      "art-84",
+      "Artículo 84. Composición y funcionamiento."
     ]
   ],
   "ocupando": [
@@ -23089,6 +23227,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-39",
       "Artículo 39. Régimen de personal."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title5",
+      "art-50",
+      "Artículo 50. Readscripciones de dotaciones de puestos d"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title8",
+      "art-91",
+      "Artículo 91. La promoción interna del personal funciona"
     ]
   ],
   "oculten": [
@@ -25497,6 +25647,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-52",
       "Artículo 52. Actividades y servicios turísticos."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-28",
+      "Artículo 28. Personas menores de edad con diversidad fu"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-53",
+      "Artículo 53. Medidas socioeducativas para garantizar la"
     ]
   ],
   "occitano": [
@@ -25921,6 +26083,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-82-bis",
       "Artículo 82 bis. Nombramiento provisional por mejora de"
+    ],
+    [
+      "BOE-A-2015-4747",
+      "title3",
+      "art-20-bis",
+      "Artículo 20 bis. Empresas de servicios."
     ]
   ],
   "ocde": [
@@ -30305,6 +30473,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title9",
       "art-129",
       "Artículo 129. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-13828",
+      "title3",
+      "art-33",
+      "Artículo 33. Causas de reintegro."
+    ],
+    [
+      "BOE-A-2007-13828",
+      "title5",
+      "art-55",
+      "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-13828",
+      "title5",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
     ]
   ],
   "ocultado": [
@@ -31097,6 +31283,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-82",
       "Artículo 82. Contabilidad y cuentas anuales."
+    ],
+    [
+      "BOE-A-1997-12054",
+      "title3",
+      "art-11",
+      "Artículo 11. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-10495",
+      "title3",
+      "art-43",
+      "Artículo 43. Empresas de servicios habilitadas."
     ]
   ],
   "ocean": [
@@ -31299,6 +31497,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-152",
       "Artículo 152. Obligaciones y garantías financieras."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title6",
+      "art-98",
+      "Artículo 98. Pistas forestales."
     ]
   ],
   "ocupaba": [
@@ -31475,6 +31679,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-81",
       "Artículo 81. Efectos de la adjudicación mediante los si"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title6",
+      "art-67",
+      "Artículo 67. Jubilación del personal funcionario de las"
     ]
   ],
   "ocurrido": [
@@ -32017,6 +32227,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title9",
       "art-165",
       "Artículo 165. Tipificación y sanción de infracciones gr"
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title7",
+      "art-54",
+      "Artículo 54."
     ]
   ],
   "octanaje": [
@@ -32495,6 +32711,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-30",
       "Artículo 30. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title4",
+      "art-28",
+      "Artículo 28. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title6",
+      "art-58",
+      "Artículo 58. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title10",
+      "art-82",
+      "Artículo 82. Infracciones muy graves."
     ]
   ],
   "ocasionara": [
@@ -33745,6 +33979,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-13",
       "Artículo 13. Modificación de la Ley 14/2003, de 8 de ab"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-50",
+      "Artículo 50. Otras medidas de protección generales."
     ]
   ],
   "oceanografica": [
@@ -34211,6 +34451,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-7",
       "Artículo 7. Ámbitos de la LGBTI-fobia."
+    ],
+    [
+      "BOE-A-2016-4956",
+      "title3",
+      "art-12",
+      "Artículo 12. Ingreso directo de la persona consumidora."
     ]
   ],
   "ocana": [
@@ -34485,6 +34731,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-2",
       "Artículo 2. Sede."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title8",
+      "art-82",
+      "Artículo 82. Establecimientos de acuicultura."
     ]
   ],
   "ocupo": [
@@ -34871,6 +35123,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-11",
       "Artículo 11. Deberes de las entidades."
+    ],
+    [
+      "BOE-A-2026-992",
+      "title2",
+      "art-16",
+      "Artículo 16. Normas aplicables a los perros de asistenc"
     ]
   ],
   "occidente": [
@@ -35095,6 +35353,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-87",
       "Artículo 87. Comisión de servicios forzosa."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title5",
+      "art-41",
+      "Artículo 41. Ocupación de puestos de trabajo con caráct"
     ]
   ],
   "ocuparla": [
@@ -35575,6 +35839,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-15",
       "Artículo 15. Tratamiento de la información que pueda co"
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title3",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title6",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "ocupase": [
@@ -36331,6 +36607,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-60",
       "Artículo 60. Modalidad de control financiero."
+    ],
+    [
+      "BOE-A-2007-13828",
+      "title4",
+      "art-47",
+      "Artículo 47. Del procedimiento de control financiero."
     ]
   ],
   "ochentavo": [
@@ -36473,6 +36755,14 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-50",
       "Artículo 50. Garantías."
+    ]
+  ],
+  "ocace": [
+    [
+      "BOE-A-2025-717",
+      "title1",
+      "art-9",
+      "Artículo 9. Medidas de control administrativo previo."
     ]
   ]
 };

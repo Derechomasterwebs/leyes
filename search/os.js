@@ -4425,6 +4425,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title6",
       "art-74",
       "Artículo 74. Caracteres esenciales."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-44",
+      "Artículo 44. Gestión de los montes privados."
     ]
   ],
   "ostentada": [
@@ -6375,6 +6381,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-7",
       "Artículo 7. Representación y defensa en juicio."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title2",
+      "art-10",
+      "Artículo 10. Distribución de competencias."
     ]
   ],
   "ostentando": [
@@ -6995,6 +7007,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-25",
       "Artículo 25. Los delegados territoriales del Gobierno."
+    ],
+    [
+      "BOE-A-1991-7743",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2015-4747",
+      "title7",
+      "art-60",
+      "Artículo 60. Constitución y carácter."
     ]
   ],
   "ostentaria": [
@@ -7439,6 +7463,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-44",
       "Artículo 44. Intervención."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title4",
+      "art-38",
+      "Artículo 38. Responsabilidad por la gestión: evaluación"
     ]
   ],
   "ostensiblemente": [
@@ -9225,6 +9255,48 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title5",
       "art-115",
       "Artículo 115. Atención terapéutico-educativa."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title2",
+      "art-19",
+      "Artículo 19. Los departamentos del Gobierno Vasco."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title2",
+      "art-20",
+      "Artículo 20. La Comisión Intersectorial del Empleo Públ"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title2",
+      "art-23",
+      "Artículo 23. La Inspección General de Personal y Servic"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title4",
+      "art-39",
+      "Artículo 39. Régimen jurídico aplicable al personal dir"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title6",
+      "art-72",
+      "Artículo 72. Acceso al empleo público de personas nacio"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title8",
+      "art-88",
+      "Artículo 88. Carrera profesional horizontal. Desarrollo"
     ]
   ],
   "osteomielitis": [

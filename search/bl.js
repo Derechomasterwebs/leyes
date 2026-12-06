@@ -2495,6 +2495,18 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title4",
       "art-58",
       "Artículo 58. Las agencias de viajes."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones"
+    ],
+    [
+      "BOE-A-2016-4956",
+      "title2",
+      "art-8",
+      "Artículo 8. Cuota."
     ]
   ],
   "bloqueada": [
@@ -2817,6 +2829,18 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title4",
       "art-40",
       "Artículo 40. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title4",
+      "art-24",
+      "Artículo 24. Armamento."
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title2",
+      "art-10",
+      "Artículo 10. Cultivos abandonados."
     ]
   ],
   "bloqueo": [
@@ -3497,6 +3521,18 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title3",
       "art-139",
       "Artículo 139. Reglamento de circulación."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-50",
+      "Artículo 50. Publicidad audiovisual."
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos del menor como usuario de los serv"
     ]
   ],
   "bloque": [
@@ -4815,6 +4851,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title4",
       "art-38",
       "Artículo 38. Normas para las modalidades de caza mayor."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-33",
+      "Artículo 33. Armas y municiones."
     ]
   ],
   "blandas": [
@@ -4841,6 +4883,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title3",
+      "art-42",
+      "Artículo 42. Tipos de actividades."
     ]
   ],
   "blancos": [
@@ -4901,6 +4949,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
     [
       "BOE-A-2026-18282",
       "title4",
+      "art-34",
+      "Artículo 34. Dispositivos auxiliares."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
       "art-34",
       "Artículo 34. Dispositivos auxiliares."
     ]

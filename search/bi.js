@@ -8659,6 +8659,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-151",
       "Artículo 151. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title4",
+      "art-25",
+      "Artículo 25. Derechos."
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title4",
+      "art-27",
+      "Artículo 27. Obligaciones."
+    ],
+    [
+      "BOE-A-2026-992",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio del derecho de acceso en los tran"
     ]
   ],
   "billetes": [
@@ -10091,6 +10109,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title9",
       "art-77",
       "Artículo 77. Evaluación y seguimiento."
+    ],
+    [
+      "BOE-A-2014-7535",
+      "title2",
+      "art-11",
+      "Artículo 11. Reglas de actualización del sistema."
+    ],
+    [
+      "BOE-A-2014-7535",
+      "title2",
+      "art-12",
+      "Artículo 12. Fondo de convergencia."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title5",
+      "art-37",
+      "Artículo 37. Concurso de méritos."
     ]
   ],
   "biblioteca": [
@@ -13783,6 +13819,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-83",
       "Artículo 83. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title3",
+      "art-10",
+      "Artículo 10. Funciones de coordinación."
     ]
   ],
   "bibliograficos": [
@@ -14049,6 +14091,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-27",
       "Artículo 27. Promoción de la cultura y el deporte."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-59",
+      "Artículo 59. Bibliotecas."
     ]
   ],
   "biometricos": [
@@ -14975,6 +15023,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-24",
       "Artículo 24. Protección de los menores."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-53",
+      "Artículo 53. Establecimientos y espectáculos públicos."
+    ],
+    [
+      "BOE-A-2000-21563",
+      "title3",
+      "art-26",
+      "Artículo 26. Menores."
     ]
   ],
   "bisuteria": [
@@ -15111,6 +15171,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-68-ter",
       "Artículo 68 ter. Régimen excepcional aplicable a las nu"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title11",
+      "art-263",
+      "Artículo 263. Licencia urbanística y licencia básica."
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title2",
+      "art-14",
+      "Artículo 14. Criterios generales para la ordenación pai"
     ]
   ],
   "biomedicina": [
@@ -16985,6 +17057,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-81",
       "Artículo 81. Patrimonio Bibliográfico."
+    ],
+    [
+      "BOE-A-2007-8712",
+      "title4",
+      "art-32",
+      "Artículo 32. Funciones del cuerpo facultativo técnico y"
     ]
   ],
   "bibliotecarios": [
@@ -18651,6 +18729,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones"
     ]
   ],
   "biocombustible": [
@@ -20983,6 +21067,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title8",
       "art-33",
       "Artículo 33. Zona de protección."
+    ],
+    [
+      "BOE-A-2012-5539",
+      "title3",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2012-5539",
+      "title3",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2012-5539",
+      "title3",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "bilingues": [
@@ -21419,6 +21521,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-6",
       "Artículo 6. Calidad, elaboración y accesibilidad de la "
+    ],
+    [
+      "BOE-A-2009-807",
+      "title2",
+      "art-19",
+      "Artículo 19. Intervenciones o servicios de carácter téc"
     ]
   ],
   "biopsicosociales": [
@@ -24095,6 +24203,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-106",
       "Artículo 106. Definición."
+    ],
+    [
+      "BOE-A-2007-8712",
+      "title4",
+      "art-32",
+      "Artículo 32. Funciones del cuerpo facultativo técnico y"
     ]
   ],
   "bibliometria": [
@@ -24913,6 +25027,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-22",
       "Artículo 22. Zonificación de los espacios naturales pro"
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "bioticas": [
@@ -24957,6 +25077,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-65",
+      "Artículo 65. Restauración hidrológico-forestal."
     ]
   ],
   "biogeneticas": [
@@ -25451,6 +25577,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-60",
       "Artículo 60. Promoción de la movilidad sostenible."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-116",
+      "Artículo 116. Determinaciones generales."
     ]
   ],
   "biosimilar": [
@@ -26205,6 +26337,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-29",
       "Art. 29. Personal de las bibliotecas del Sistema de Lec"
+    ],
+    [
+      "BOE-A-2007-8712",
+      "title3",
+      "art-20",
+      "Artículo 20. Titulaciones de acceso a las escalas del c"
     ]
   ],
   "binomial": [
@@ -26651,6 +26789,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "birf": [
@@ -28283,6 +28427,14 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title12",
       "art-114",
       "Artículo 114. Artes de pesca prohibidas."
+    ]
+  ],
+  "bilinguismo": [
+    [
+      "BOE-A-2012-5539",
+      "title3",
+      "art-15",
+      "Artículo 15."
     ]
   ]
 };

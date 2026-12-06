@@ -24507,6 +24507,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-12",
       "Artículo 12. Requisito previo a la presentación de proy"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-86",
+      "Artículo 86. Deberes de los propietarios de suelo urban"
     ]
   ],
   "circunscrita": [
@@ -25611,6 +25617,36 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-83",
       "Artículo 83. Secretario."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title7",
+      "art-44",
+      "Artículo 44. Obligaciones de la ciudadanía en las actua"
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title7",
+      "art-45",
+      "Artículo 45. Citaciones."
+    ],
+    [
+      "BOE-A-1991-7743",
+      "title3",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-1991-7743",
+      "title6",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-2007-13828",
+      "title4",
+      "art-46",
+      "Artículo 46. Del personal controlador."
     ]
   ],
   "ciencia": [
@@ -29053,6 +29089,42 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-45",
       "Artículo 45. Difusión de la cultura cinematográfica en "
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title3",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title6",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title9",
+      "art-47",
+      "Artículo 47. Otros incentivos."
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title9",
+      "art-49",
+      "Artículo 49. Promoción exterior."
+    ],
+    [
+      "BOE-A-2026-992",
+      "title2",
+      "art-8",
+      "Artículo 8. Lugares y espacios públicos o de uso públic"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-16",
+      "Artículo 16. Información y comunicación accesibles."
     ]
   ],
   "cigarritos": [
@@ -30085,6 +30157,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-53",
       "Artículo 53. Concepto y división comarcal."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title2",
+      "art-7",
+      "Artículo 7. Composición y competencia."
     ]
   ],
   "circunscripcion": [
@@ -31133,6 +31211,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-51",
       "Artículo 51. Los canales de participación."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title7",
+      "art-148",
+      "Artículo 148. Aprendizaje-servicio."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-67",
+      "Artículo 67. Deberes relativos al ámbito social."
     ]
   ],
   "civica": [
@@ -31405,6 +31495,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title9",
       "art-127",
       "Artículo 127. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-9260",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción y objetivos."
     ]
   ],
   "cinegeticos": [
@@ -32127,6 +32223,186 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-22",
       "Artículo 22. Zonificación de los espacios naturales pro"
+    ],
+    [
+      "BOE-A-2014-7535",
+      "title2",
+      "art-7",
+      "Artículo 7. Masa homogénea de financiación en el año ba"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-93",
+      "Artículo 93. Deberes de los propietarios de suelo no ur"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title5",
+      "art-84",
+      "Artículo 84. De los productos y servicios del monte."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title5",
+      "art-87",
+      "Artículo 87. Aprovechamientos cinegéticos."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos y deberes."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title2",
+      "art-10",
+      "Artículo 10. Piezas de caza en cautividad."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title2",
+      "art-11",
+      "Artículo 11. Daños producidos por las piezas de caza."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title4",
+      "art-16",
+      "Artículo 16. Clasificación de los terrenos a efectos ci"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title4",
+      "art-21",
+      "Artículo 21. Fondo de gestión."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title4",
+      "art-23",
+      "Artículo 23. Requisitos para la constitución."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title4",
+      "art-29",
+      "Artículo 29. Terrenos no cinegéticos."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title4",
+      "art-30",
+      "Artículo 30. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title4",
+      "art-31",
+      "Artículo 31. Vedados."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-38",
+      "Artículo 38. Normas para las modalidades de caza mayor."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title6",
+      "art-41",
+      "Artículo 41. Planificación cinegética."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title6",
+      "art-42",
+      "Artículo 42. Instrumentos de planificación cinegética."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title6",
+      "art-43",
+      "Artículo 43. Planes cinegéticos de los cotos de caza."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title6",
+      "art-44",
+      "Artículo 44. Planes cinegéticos de las reservas regiona"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title6",
+      "art-45",
+      "Artículo 45. Estrategia de la Caza de Castilla y León."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title6",
+      "art-46",
+      "Artículo 46. Planes territoriales de recursos cinegétic"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-48",
+      "Artículo 48. Limitación de los periodos hábiles de caza"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-49",
+      "Artículo 49. Cupos de extracción."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-50",
+      "Artículo 50. Otras medidas de protección generales."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-56",
+      "Artículo 56. Zonas de reserva."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-57",
+      "Artículo 57. Cerramientos."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-58",
+      "Artículo 58. Enfermedades y epizootias."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-59",
+      "Artículo 59. Censos, estadísticas y estudios."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-60",
+      "Artículo 60. Sistema de seguimiento de las poblaciones "
     ]
   ],
   "cinematografica": [
@@ -32723,6 +32999,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-52",
       "Artículo 52. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title7",
+      "art-40",
+      "Artículo 40. Filmoteca de las Illes Balears."
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title9",
+      "art-46",
+      "Artículo 46. Financiación cinematográfica y audiovisual"
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title9",
+      "art-49",
+      "Artículo 49. Promoción exterior."
     ]
   ],
   "circo": [
@@ -33179,6 +33473,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-87",
       "Artículo 87. Configuración y facultades del personal in"
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title7",
+      "art-91",
+      "Artículo 91. Actuaciones iniciales."
     ]
   ],
   "circular": [
@@ -34335,6 +34635,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-15",
       "Artículo 15. Atención sanitaria a las personas trans."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title2",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "circulares": [
@@ -39019,6 +39325,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-58",
       "Artículo 58. Las agencias de viajes."
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title3",
+      "art-38",
+      "Artículo 38. Venta de excedentes de producción o de tem"
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-125",
+      "Artículo 125. Infracciones graves."
     ]
   ],
   "cigarrillos": [
@@ -39543,6 +39861,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 1/2011, de 21 de ene"
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title2",
+      "art-15",
+      "Artículo 15. Derecho al patrocinio."
     ]
   ],
   "cientificos": [
@@ -42251,6 +42575,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-14",
       "Artículo 14. Información sobre los medios de producción"
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title4",
+      "art-35",
+      "Artículo 35. Estatutos de las mancomunidades."
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title6",
+      "art-69-bis",
+      "Artículo 69 bis. Disposiciones específicas relativas al"
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title2",
+      "art-13",
+      "Artículo 13. El derecho a crear canales de comunicación"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title5",
+      "art-86",
+      "Artículo 86. Pastoreo."
     ]
   ],
   "circos": [
@@ -42313,6 +42661,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title8",
       "art-35",
       "Artículo 35. Prohibiciones en cuanto a determinadas act"
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "ciclomotores": [
@@ -44005,6 +44359,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title29",
       "art-29-23",
       "Artículo 29.3-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-48",
+      "Artículo 48. Condiciones básicas de accesibilidad en bi"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-65",
+      "Artículo 65. Auditorios, teatros, cines y salones de ac"
     ]
   ],
   "cif": [
@@ -45741,6 +46107,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title11",
       "art-81",
       "Artículo 81. Responsabilidad."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-22",
+      "Artículo 22. Derecho de asociación y de participación."
     ]
   ],
   "cia": [
@@ -46107,6 +46479,36 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-7",
       "Artículo 7. Protección del cielo nocturno y de la calid"
+    ],
+    [
+      "BOE-A-1997-12054",
+      "title1",
+      "art-2",
+      "Artículo 2. Industrias extractivas."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-16",
+      "Artículo 16. Solicitudes de derechos mineros en zonas d"
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title2",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "cifrada": [
@@ -47163,6 +47565,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-30",
       "Artículo 30. Dotación de los fondos."
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title7",
+      "art-39",
+      "Artículo 39. Registro general de empresas audiovisuales"
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title9",
+      "art-49",
+      "Artículo 49. Promoción exterior."
+    ],
+    [
+      "BOE-A-2012-5539",
+      "title3",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "circunscriban": [
@@ -47243,6 +47663,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-26",
       "Artículo 26. Zonas Básicas de Servicios Sociales."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title5",
+      "art-44",
+      "Artículo 44. Reserva de funciones públicas. Excepciones"
     ]
   ],
   "ciclista": [
@@ -48681,6 +49107,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-162",
       "Artículo 162. Normas generales para establecer nuevas l"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-63",
+      "Artículo 63. Establecimientos comerciales de venta o su"
     ]
   ],
   "circenses": [
@@ -48963,6 +49395,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-31",
       "Artículo 31. Requisitos para poderse beneficiar de los "
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title9",
+      "art-49",
+      "Artículo 49. Promoción exterior."
     ]
   ],
   "cisternas": [
@@ -49691,6 +50129,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-119",
       "Artículo 119. Infracciones graves."
+    ],
+    [
+      "BOE-A-2016-4956",
+      "title2",
+      "art-2",
+      "Artículo 2. Hecho imponible."
     ]
   ],
   "cisterna": [
@@ -50991,6 +51435,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title9",
       "art-111",
       "Artículo 111. Las medidas cautelares."
+    ],
+    [
+      "BOE-A-1991-7743",
+      "title3",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "cite": [
@@ -51607,6 +52057,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-174",
       "Artículo 174. Itinerario y requisitos."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title4",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "cimentaciones": [
@@ -52249,6 +52705,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-75",
       "Artículo 75. Registro de Funcionarios Habilitados de la"
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title2",
+      "art-14",
+      "Artículo 14. Tecnologías de la información y la comunic"
     ]
   ],
   "circulada": [
@@ -52825,6 +53287,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-119",
       "Artículo 119. Consejo de Colaboración Insular."
+    ],
+    [
+      "BOE-A-1998-205",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "circulados": [
@@ -53385,6 +53853,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-62",
       "Artículo 62. Desmontado y desplazamiento de estructuras"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales, pedagógicos y organiz"
     ]
   ],
   "cin": [
@@ -53857,6 +54331,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-37",
       "Artículo 37. Medidas de protección contra el ciberacoso"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-66",
+      "Artículo 66. Deberes relativos al ámbito escolar."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title2",
+      "art-7",
+      "Artículo 7. Corresponsabilidad de las administraciones "
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-20",
+      "Artículo 20. Líneas de intervención de la Estrategia Va"
     ]
   ],
   "cinta": [
@@ -54271,6 +54763,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-55",
       "Art. 55."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title4",
+      "art-72",
+      "Artículo 72. Mesa de la Enseñanza Privada Concertada."
+    ],
+    [
+      "BOE-A-1983-23788",
+      "title5",
+      "art-55",
+      "Artículo 55."
     ]
   ],
   "cierres": [
@@ -54633,6 +55137,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-43",
       "Artículo 43."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title5",
+      "art-86",
+      "Artículo 86. Pastoreo."
     ]
   ],
   "ciemat": [
@@ -55125,6 +55641,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-17",
       "Artículo 17. Requisitos generales de los núcleos zoológ"
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title7",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "ciberbullying": [
@@ -55471,6 +55993,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title11",
       "art-59",
       "Artículo 59. Tipos de gravamen aplicables a las entrega"
+    ],
+    [
+      "BOE-A-2011-975",
+      "title1",
+      "art-8",
+      "Artículo 8. Accesibilidad, igualdad de oportunidades y "
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-19",
+      "Artículo 19. Acontecimientos accesibles."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-58",
+      "Artículo 58. Museos."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-63",
+      "Artículo 63. Establecimientos comerciales de venta o su"
     ]
   ],
   "cibelina": [
@@ -56783,6 +57329,222 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-4",
       "Artículo 4. Clasificación."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title5",
+      "art-85",
+      "Artículo 85. Pastos, caza, setas, frutos, plantas aromá"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos y deberes."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title1",
+      "art-4",
+      "Artículo 4. Compatibilidad con otras actividades."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title2",
+      "art-7",
+      "Artículo 7. Especies cinegéticas de atención preferente"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title2",
+      "art-9",
+      "Artículo 9. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title3",
+      "art-12",
+      "Artículo 12. Concepto y requisitos."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title4",
+      "art-17",
+      "Artículo 17. Reservas regionales de caza."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title4",
+      "art-19",
+      "Artículo 19. Junta Consultiva."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title4",
+      "art-22",
+      "Artículo 22. Cotos de caza."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title4",
+      "art-23",
+      "Artículo 23. Requisitos para la constitución."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title4",
+      "art-24",
+      "Artículo 24. Procedimiento de constitución."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title4",
+      "art-25",
+      "Artículo 25. Efectos del acotamiento."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title4",
+      "art-26",
+      "Artículo 26. Ampliación, reducción, extinción y cambio "
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title4",
+      "art-28",
+      "Artículo 28. Registro de Cotos de Caza de Castilla y Le"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title4",
+      "art-30",
+      "Artículo 30. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-37",
+      "Artículo 37. Modalidades de caza."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-38",
+      "Artículo 38. Normas para las modalidades de caza mayor."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-39",
+      "Artículo 39. Normas para las modalidades de caza menor."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-40",
+      "Artículo 40. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title6",
+      "art-41",
+      "Artículo 41. Planificación cinegética."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title6",
+      "art-43",
+      "Artículo 43. Planes cinegéticos de los cotos de caza."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title6",
+      "art-44",
+      "Artículo 44. Planes cinegéticos de las reservas regiona"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-50",
+      "Artículo 50. Otras medidas de protección generales."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-53",
+      "Artículo 53. Repoblaciones cinegéticas."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-54",
+      "Artículo 54. Protección de la pureza genética."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-55",
+      "Artículo 55. Conservación y mejora del hábitat cinegéti"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-56",
+      "Artículo 56. Zonas de reserva."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-57",
+      "Artículo 57. Cerramientos."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-65",
+      "Artículo 65. Registro de capturas."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-66",
+      "Artículo 66. Seguimiento de la ejecución del plan cineg"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title8",
+      "art-69",
+      "Artículo 69. Control poblacional de especies cinegética"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title9",
+      "art-73",
+      "Artículo 73. Caza intensiva."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title9",
+      "art-76",
+      "Artículo 76. Transporte y suelta de piezas de caza viva"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title11",
+      "art-84",
+      "Artículo 84. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title11",
+      "art-93",
+      "Artículo 93. Percepción y destino."
     ]
   ],
   "citandoles": [
@@ -57119,6 +57881,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-44",
       "Artículo 44. Obras cinematográficas y audiovisuales de "
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title9",
+      "art-43",
+      "Artículo 43. Incentivos para el desarrollo de la activi"
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title9",
+      "art-44",
+      "Artículo 44. Aportaciones en especie."
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title9",
+      "art-47",
+      "Artículo 47. Otros incentivos."
     ]
   ],
   "circunscritos": [
@@ -57219,6 +57999,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-77",
       "Artículo 77. Normas comunes al balance, la cuenta de pé"
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "circunferencia": [
@@ -59557,6 +60343,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-21",
       "Artículo 21. Actividades relacionadas con el destino o "
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "ciclismo": [
@@ -60101,6 +60893,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-8",
       "Artículo 8. Partes de la carretera: explanación, calzad"
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title7",
+      "art-73",
+      "Artículo 73. Propuesta de resolución y trámite de audie"
     ]
   ],
   "cito": [
@@ -60683,6 +61481,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-283",
       "Artículo 283. Cuota tributaria de la tasa por inspecció"
+    ],
+    [
+      "BOE-A-2022-21019",
+      "title3",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 16/2015, de 23 de a"
     ]
   ],
   "cinca": [
@@ -62821,6 +63625,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios de la acción voluntaria."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title3",
+      "art-90",
+      "Artículo 90. Políticas de prevención en materia de rela"
     ]
   ],
   "ciberamenaza": [
@@ -63359,6 +64169,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Normas subsidiarias y complementarias de pl"
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title2",
+      "art-14",
+      "Artículo 14. Establecimiento de líneas de interés estra"
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title2",
+      "art-16",
+      "Artículo 16. Obligaciones de servicio público."
     ]
   ],
   "ciempozuelos": [
@@ -64287,6 +65109,22 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-29",
       "Artículo 29. Transporte a la demanda."
+    ]
+  ],
+  "cifp": [
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-107",
+      "Artículo 107. Tipología de centros públicos."
+    ]
+  ],
+  "citarlo": [
+    [
+      "BOE-A-2013-9129",
+      "title7",
+      "art-86",
+      "Artículo 86. Iniciación."
     ]
   ]
 };

@@ -13537,6 +13537,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-36",
       "Artículo 36. La participación ciudadana en el sistema e"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title3",
+      "art-89",
+      "Artículo 89. Políticas de prevención en materia de form"
     ]
   ],
   "salvaguardar": [
@@ -20377,6 +20383,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-47",
       "Artículo 47. Movimiento de ganado indocumentado."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title4",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title4",
+      "art-31",
+      "Artículo 31."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title4",
+      "art-34",
+      "Artículo 34."
     ]
   ],
   "sacrificio": [
@@ -21787,6 +21817,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-109",
       "Artículo 109. Prevención y detección de la obesidad."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones"
     ]
   ],
   "sala": [
@@ -24609,6 +24645,54 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title9",
       "art-42",
       "Artículo 42. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title3",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title3",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title4",
+      "art-37",
+      "Artículo 37."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title5",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title6",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title7",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "sanitaria": [
@@ -30095,6 +30179,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-78",
       "Art. 78."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title10",
+      "art-249",
+      "Artículo 249. Proyecto de reparcelación edificatoria."
     ]
   ],
   "salario": [
@@ -31533,6 +31623,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title11",
       "art-393",
       "Artículo 393. Concurrencia de hechos infractores."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title5",
+      "art-221",
+      "Artículo 221. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title6",
+      "art-44",
+      "Artículo 44."
     ]
   ],
   "satisfaga": [
@@ -36923,6 +37025,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-124",
       "Artículo 124. Procedimiento de adjudicación."
+    ],
+    [
+      "BOE-A-2014-7535",
+      "title3",
+      "art-13",
+      "Artículo 13. Masa no homogénea de financiación en el añ"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-184",
+      "Artículo 184. Gastos de urbanización."
     ]
   ],
   "sancionarse": [
@@ -37411,6 +37525,36 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title9",
       "art-96",
       "Artículo 96. Delitos e infracciones administrativas."
+    ],
+    [
+      "BOE-A-1997-12054",
+      "title3",
+      "art-22",
+      "Artículo 22. Concurrencia de sanciones."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-40",
+      "Artículo 40. Garantías financieras."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title6",
+      "art-64",
+      "Artículo 64. Concurrencia de sanciones."
+    ],
+    [
+      "BOE-A-2026-13373",
+      "title1",
+      "art-5",
+      "Artículo 5. Prioridad del proceso penal."
+    ],
+    [
+      "BOE-A-2000-21563",
+      "title5",
+      "art-50",
+      "Artículo 50. Doble imposición de sanciones."
     ]
   ],
   "satisfactoria": [
@@ -37929,6 +38073,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-62",
       "Artículo 62. Recuperación voluntaria."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-34",
+      "Artículo 34. Dispositivos auxiliares."
     ]
   ],
   "sancionaran": [
@@ -41289,6 +41439,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-116",
       "Artículo 116."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title10",
+      "art-171",
+      "Artículo 171. Condiciones para la concertación."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-48",
+      "Artículo 48. Inicio del procedimiento."
     ]
   ],
   "satisfactorio": [
@@ -41849,6 +42011,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-127",
       "Artículo 127. Documentación."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones"
     ]
   ],
   "salvaguardando": [
@@ -42145,6 +42313,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-150",
       "Artículo 150. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-46",
+      "Artículo 46. Derecho a la información."
     ]
   ],
   "satisfacerla": [
@@ -44529,6 +44703,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-131",
       "Artículo 131. Declaraciones de actividades y de bienes."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title6",
+      "art-71",
+      "Artículo 71. Requisitos para el acceso al empleo públic"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de monte o terreno forestal."
     ]
   ],
   "satisfacerlas": [
@@ -45037,6 +45223,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-57",
       "Artículo 57. Obligaciones de las personas beneficiarias"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title4",
+      "art-47",
+      "Artículo 47. Restauración o reutilización de canteras a"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-101",
+      "Artículo 101. Régimen transitorio de edificación y uso "
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-103",
+      "Artículo 103. Condiciones comunes de los usos autorizab"
     ]
   ],
   "satisface": [
@@ -47283,6 +47487,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-14",
       "Artículo 14. Protección del derecho a la salud física, "
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title6",
+      "art-79",
+      "Artículo 79. Coordinación de otros dispositivos asisten"
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title6",
+      "art-81",
+      "Artículo 81. Atención de las urgencias y emergencias sa"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title2",
+      "art-9",
+      "Artículo 9. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-35",
+      "Artículo 35. Utilización de perros."
     ]
   ],
   "sanatorios": [
@@ -48329,6 +48557,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-67",
       "Artículo 67. Cuotas fijas aplicables a las máquinas."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-65",
+      "Artículo 65. Auditorios, teatros, cines y salones de ac"
+    ],
+    [
+      "BOE-A-2000-21563",
+      "title3",
+      "art-26",
+      "Artículo 26. Menores."
     ]
   ],
   "sabia": [
@@ -49651,6 +49891,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-81",
       "Artículo 81. Remuneración de los peritos en el procedim"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title10",
+      "art-124",
+      "Artículo 124. Indemnizaciones por razón de servicio."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-220",
+      "Artículo 220. Retribución y otros derechos del urbaniza"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title11",
+      "art-275",
+      "Artículo 275. Actuaciones sin título habilitante o incu"
     ]
   ],
   "sano": [
@@ -49719,6 +49977,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-28",
       "Artículo 28. Garantía del derecho al medio ambiente sal"
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title3",
+      "art-36",
+      "Artículo 36. Actuaciones en materia de salud ambiental."
     ]
   ],
   "santa": [
@@ -52471,6 +52735,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-82",
       "Artículo 82. Vacaciones."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-48",
+      "Artículo 48. Servicios de comunicación audiovisual."
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos del menor como usuario de los serv"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title12",
+      "art-164",
+      "Artículo 164. Vacaciones."
     ]
   ],
   "sancione": [
@@ -55431,6 +55713,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-91",
       "Artículo 91. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-13828",
+      "title5",
+      "art-50",
+      "Artículo 50. Concepto de infracción."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title13",
+      "art-127",
+      "Artículo 127. Concepto."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title13",
+      "art-128",
+      "Artículo 128. Infracciones en materia de montes."
     ]
   ],
   "salvado": [
@@ -55721,6 +56021,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-106",
       "Artículo 106. Responsabilidad por daños y perjuicios."
+    ],
+    [
+      "BOE-A-2007-13828",
+      "title5",
+      "art-52",
+      "Artículo 52. Supuestos de exención de responsabilidad."
     ]
   ],
   "saneen": [
@@ -56705,6 +57011,60 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-19",
       "Artículo 19. Acceso a los servicios sociales públicos."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title4",
+      "art-50",
+      "Artículo 50. Garantía del ejercicio de los derechos y d"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title4",
+      "art-51",
+      "Artículo 51. Derechos del alumnado."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-45",
+      "Artículo 45. Derecho a disfrutar de un medio ambiente a"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-58",
+      "Artículo 58. Derecho a la alimentación saludable."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos de todas las personas jóvenes."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title2",
+      "art-13",
+      "Artículo 13. Salud, prevención de drogodependencias, ju"
+    ],
+    [
+      "BOE-A-2026-992",
+      "title3",
+      "art-19",
+      "Artículo 19. Condiciones higiénico-sanitarias de los pe"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title1",
+      "art-6",
+      "Artículo 6. Derechos de todas las personas jóvenes."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-20",
+      "Artículo 20. Líneas de intervención de la Estrategia Va"
     ]
   ],
   "satelite": [
@@ -57259,6 +57619,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-73",
       "Artículo 73. Condiciones generales de prestación del se"
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-113",
+      "Artículo 113. Infracciones graves."
     ]
   ],
   "saludables": [
@@ -57885,6 +58251,42 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-18",
       "Artículo 18. Acceso a la sanidad pública."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-12",
+      "Artículo 12. Objetivos y características de la educació"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-14",
+      "Artículo 14. Objetivos y características de la educació"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-123",
+      "Artículo 123. Currículum educativo."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title4",
+      "art-18",
+      "Artículo 18. Definición."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title2",
+      "art-7",
+      "Artículo 7. Corresponsabilidad de las administraciones "
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-20",
+      "Artículo 20. Líneas de intervención de la Estrategia Va"
     ]
   ],
   "sancionen": [
@@ -58031,6 +58433,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-89",
       "Artículo 89. Concurrencia de sanciones."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title13",
+      "art-132",
+      "Artículo 132. Criterios para la graduación de las sanci"
     ]
   ],
   "sad": [
@@ -58367,6 +58775,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-60",
       "Artículo 60. Recursos hídricos."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "salinas": [
@@ -58489,6 +58903,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title2",
+      "art-10",
+      "Artículo 10. Composición."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-21",
+      "Artículo 21. Explotaciones de salinas."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "saturacion": [
@@ -58787,6 +59225,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title1",
+      "art-8",
+      "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title6",
+      "art-97",
+      "Artículo 97. De la incidencia de la normativa urbanísti"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title6",
+      "art-98",
+      "Artículo 98. Pistas forestales."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title13",
+      "art-128",
+      "Artículo 128. Infracciones en materia de montes."
     ]
   ],
   "santander": [
@@ -60057,6 +60519,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title9",
       "art-133",
       "Artículo 133. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title7",
+      "art-245",
+      "Artículo 245. Gradación de las sanciones."
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title5",
+      "art-34",
+      "Artículo 34. Sanciones."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title11",
+      "art-97",
+      "Artículo 97. Facultades y funciones de inspección."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title8",
+      "art-89",
+      "Artículo 89. Grado de desarrollo profesional. Concepto."
     ]
   ],
   "sabe": [
@@ -60277,6 +60763,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title10",
       "art-55",
       "Artículo 55. De los honorarios."
+    ],
+    [
+      "BOE-A-2016-8275",
+      "title2",
+      "art-5",
+      "Artículo 5. Objetivo central."
     ]
   ],
   "satisficiera": [
@@ -60483,6 +60975,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-51",
       "Artículo 51. Medidas de protección para determinadas es"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-51",
+      "Artículo 51. Medidas de protección para determinadas es"
     ]
   ],
   "sales": [
@@ -60659,6 +61157,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-50",
+      "Artículo 50. Otras medidas de protección generales."
     ]
   ],
   "salvaguardas": [
@@ -61395,6 +61899,54 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-107",
       "Artículo 107. Cuantía de las sanciones pecuniarias."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-131",
+      "Artículo 131. Sanciones en materia de cooperación con l"
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-132",
+      "Artículo 132. Sanciones en materia de pesca profesional"
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-133",
+      "Artículo 133. Sanciones en materia de acuicultura."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-134",
+      "Artículo 134. Sanciones en materia de pesca recreativa."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-135",
+      "Artículo 135. Sanciones en materia de actividades subac"
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-136",
+      "Artículo 136. Sanciones en materia de ordenación del se"
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-137",
+      "Artículo 137. Sanciones en materia de conservación de r"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title6",
+      "art-94",
+      "Artículo 94. Criterios de graduación de las sanciones."
     ]
   ],
   "sanos": [
@@ -61643,6 +62195,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-19",
       "Artículo 19. Requisitos de los centros de cría y de los"
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title4",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "sanas": [
@@ -61883,6 +62441,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-44",
       "Artículo 44. Aprobación y homologación de aparatos, ele"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-20",
+      "Artículo 20. Líneas de intervención de la Estrategia Va"
     ]
   ],
   "salvando": [
@@ -62621,6 +63191,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-8275",
+      "title2",
+      "art-9",
+      "Artículo 9. Contenido."
     ]
   ],
   "salvadas": [
@@ -64363,6 +64939,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-70",
       "Artículo 70."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title10",
+      "art-240",
+      "Artículo 240. Venta forzosa."
     ]
   ],
   "sabadell": [
@@ -64703,6 +65285,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-13",
       "Artículo 13. Modificación de la Ley 14/2003, de 8 de ab"
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title2",
+      "art-14",
+      "Artículo 14. Criterios generales para la ordenación pai"
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title3",
+      "art-19",
+      "Artículo 19. El Catálogo de Paisaje."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title5",
+      "art-92-bis",
+      "Artículo 92 bis. Aprovechamientos madereros sujetos a d"
     ]
   ],
   "salamanca": [
@@ -65895,6 +66495,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-6",
       "Artículo 6. Acreditación de la aportación de las comuni"
+    ],
+    [
+      "BOE-A-2009-807",
+      "title12",
+      "art-98",
+      "Artículo 98. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title12",
+      "art-101",
+      "Artículo 101. Tramitación prioritaria."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title12",
+      "art-112",
+      "Artículo 112. Reclamación administrativa previa."
     ]
   ],
   "sant": [
@@ -66005,6 +66623,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-59",
       "Artículo 59. Declaración de utilidad pública del derrib"
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title2",
+      "art-14",
+      "Artículo 14. Establecimiento de líneas de interés estra"
     ]
   ],
   "sahagun": [
@@ -67391,6 +68015,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-51",
       "Artículo 51. Medidas de protección para determinadas es"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-51",
+      "Artículo 51. Medidas de protección para determinadas es"
     ]
   ],
   "salarlo": [
@@ -67833,6 +68463,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-18",
       "Artículo 18. Calendario de domingos y otros días festiv"
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos del menor como usuario de los serv"
     ]
   ],
   "sangonera": [
@@ -68151,6 +68787,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-3",
       "Artículo 3. Normas de protección del ámbito terrestre d"
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "salmueras": [
@@ -68573,6 +69215,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-99",
       "Artículo 99. Faltas leves."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title7",
+      "art-70",
+      "Artículo 70. Faltas leves."
     ]
   ],
   "saqueo": [
@@ -69059,6 +69707,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-24",
       "Artículo 24. Competencias."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title5",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "sacrifico": [
@@ -69475,6 +70129,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-151",
       "Artículo 151. Infracciones leves."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title2",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "salon": [
@@ -69633,6 +70293,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title36",
       "art-35-12",
       "Artículo 35.1-6 [sic] Cuota íntegra."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title6",
+      "art-92",
+      "Artículo 92. Forma de expresión del voto."
     ]
   ],
   "sazonadores": [
@@ -69757,6 +70423,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-79",
       "Artículo 79. Modificación de la Ley 27/1992, de 24 de n"
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title2",
+      "art-14",
+      "Artículo 14. Establecimiento de líneas de interés estra"
     ]
   ],
   "sanlucar": [
@@ -69907,6 +70579,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-89",
       "Artículo 89. Códigos deontológicos."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title1",
+      "art-13",
+      "Artículo 13. Símbolos de accesibilidad."
     ]
   ],
   "saliendo": [
@@ -69971,6 +70649,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-36",
       "Artículo 36. Empleo de aves de cetrería, hurones y otro"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-36",
+      "Artículo 36. Utilización de aves de cetrería y hurones."
     ]
   ],
   "salvaguar": [
@@ -70443,6 +71127,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-99",
       "Artículo 99. Faltas leves."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title6",
+      "art-54",
+      "Artículo 54. Deberes."
     ]
   ],
   "sanchez": [
@@ -71481,6 +72171,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-8",
       "Artículo 8. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title2",
+      "art-9",
+      "Artículo 9. Propiedad de las piezas de caza."
     ]
   ],
   "salirse": [
@@ -72419,6 +73115,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-14",
       "Artículo 14. La Junta Asesora del parque."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones"
     ]
   ],
   "salinero": [
@@ -72509,6 +73211,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-63",
       "Artículo 63."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title10",
+      "art-83",
+      "Artículo 83. Sanciones."
     ]
   ],
   "satisfacerles": [
@@ -72927,6 +73635,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-100",
       "Artículo 100. Implantación y renovación del plan de cir"
+    ]
+  ],
+  "sancionarlos": [
+    [
+      "BOE-A-2007-1893",
+      "title6",
+      "art-70",
+      "Artículo 70. Asistencia a las sesiones e incumplimiento"
+    ]
+  ],
+  "safaris": [
+    [
+      "BOE-A-1991-10363",
+      "title3",
+      "art-26",
+      "Artículo 26."
+    ]
+  ],
+  "sapidus": [
+    [
+      "BOE-A-2013-12688",
+      "title7",
+      "art-75",
+      "Artículo 75. Zonas de marisqueo, especies permitidas y "
     ]
   ]
 };

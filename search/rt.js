@@ -387,6 +387,12 @@ window.BOE_SEARCH_SHARDS["rt"] = {
       "title1",
       "art-11",
       "Artículo 11. Gestión directa por el Estado."
+    ],
+    [
+      "BOE-A-2012-5539",
+      "title3",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "rtc": [

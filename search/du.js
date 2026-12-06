@@ -1601,6 +1601,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-82",
       "Artículo 82. Promoción de derechos en el ámbito laboral"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-24",
+      "Artículo 24. Oferta de formación profesional."
+    ],
+    [
+      "BOE-A-2017-10495",
+      "title2",
+      "art-22",
+      "Artículo 22. Finalidades y objetivos de los programas d"
     ]
   ],
   "duelo": [
@@ -3277,6 +3289,30 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-39",
       "Artículo 39. Reconocimiento extrajudicial de créditos."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-36",
+      "Artículo 36. Derecho a la atención temprana."
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title6",
+      "art-44",
+      "Artículo 44."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title8",
+      "art-60",
+      "Artículo 60. Competencias de los ayuntamientos."
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title5",
+      "art-25",
+      "Artículo 25. Sanciones."
     ]
   ],
   "duplicidades": [
@@ -3789,6 +3825,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-7",
       "Artículo 7. Consulta preceptiva al órgano ambiental de "
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores generales de las políti"
+    ],
+    [
+      "BOE-A-2009-807",
+      "title9",
+      "art-68",
+      "Artículo 68. Régimen de la autorización, declaración re"
+    ],
+    [
+      "BOE-A-2007-13828",
+      "title4",
+      "art-43",
+      "Artículo 43. Compatibilidad entre controles realizados "
     ]
   ],
   "duplo": [
@@ -4061,6 +4115,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title9",
       "art-112",
       "Artículo 112. Sanciones pecuniarias."
+    ],
+    [
+      "BOE-A-1997-12054",
+      "title3",
+      "art-17",
+      "Artículo 17. Graduación de las multas."
     ]
   ],
   "dudas": [
@@ -7649,6 +7709,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title9",
       "art-96",
       "Artículo 96. Delitos e infracciones administrativas."
+    ],
+    [
+      "BOE-A-2000-21563",
+      "title5",
+      "art-49",
+      "Artículo 49. Delitos y faltas."
     ]
   ],
   "dueno": [
@@ -10023,6 +10089,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-33",
       "Artículo 33. Horario de los espectáculos y actividades."
+    ],
+    [
+      "BOE-A-2000-21563",
+      "title3",
+      "art-27",
+      "Artículo 27. Horario."
     ]
   ],
   "duodecima": [
@@ -10753,6 +10825,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-9",
       "Art. 9. Funciones."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title3",
+      "art-25",
+      "Artículo 25. Pesca de coral."
     ]
   ],
   "duplicada": [
@@ -11595,6 +11673,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title13",
       "art-77",
       "Artículo 77. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones"
     ]
   ],
   "duchas": [
@@ -11771,6 +11855,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title7",
       "art-119",
       "Artículo 119. Infracciones graves."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-28",
+      "Artículo 28. Condiciones para el acceso y la utilizació"
     ]
   ],
   "duenos": [
@@ -12283,6 +12373,36 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Texto Refundido de las dis"
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title2",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title6",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title5",
+      "art-92-bis",
+      "Artículo 92 bis. Aprovechamientos madereros sujetos a d"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-38",
+      "Artículo 38. Normas para las modalidades de caza mayor."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title11",
+      "art-88",
+      "Artículo 88. Decomisos."
     ]
   ],
   "duplicaran": [
@@ -12807,6 +12927,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-4-2",
       "Artículo 4 sexties. Deducción autonómica para compensar"
+    ],
+    [
+      "BOE-A-2016-4956",
+      "title3",
+      "art-11",
+      "Artículo 11. Liquidación e ingresos."
+    ],
+    [
+      "BOE-A-2016-4956",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones formales."
     ]
   ],
   "durar": [
@@ -13839,6 +13971,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-21",
       "Artículo 21. Categorías de tramos de playa."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-16",
+      "Artículo 16. Solicitudes de derechos mineros en zonas d"
     ]
   ],
   "duplique": [
@@ -14761,6 +14899,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-30",
       "Artículo 30. Comisión de Cuidados."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title1",
+      "art-8",
+      "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title7",
+      "art-104",
+      "Artículo 104. Comercio responsable de productos foresta"
     ]
   ],
   "dudan": [
@@ -14909,6 +15059,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title6",
       "art-102",
       "Artículo 102. Medidas ambientales y de eficiencia en el"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-28",
+      "Artículo 28. Condiciones para el acceso y la utilizació"
     ]
   ],
   "dudara": [
@@ -15141,6 +15297,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-2016-8275",
+      "title2",
+      "art-7",
+      "Artículo 7. Objetivos instrumentales."
     ]
   ],
   "duraste": [
@@ -15449,6 +15611,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-27",
+      "Artículo 27. Declaración de montes de utilidad pública."
     ]
   ],
   "dup": [

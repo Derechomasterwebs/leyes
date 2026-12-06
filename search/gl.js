@@ -373,6 +373,18 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title4",
       "art-133",
       "Artículo 133. Planes de acción."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-6",
+      "Artículo 6. Objetivos y principios de la educación infa"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title10",
+      "art-122",
+      "Artículo 122. Retribuciones complementarias."
     ]
   ],
   "globales": [
@@ -2377,6 +2389,24 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title5",
       "art-64",
       "Artículo 64. Profesional de referencia."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales de los servicios socia"
+    ],
+    [
+      "BOE-A-2009-807",
+      "title1",
+      "art-6",
+      "Artículo 6. Derechos de las personas en relación con lo"
+    ],
+    [
+      "BOE-A-2009-807",
+      "title2",
+      "art-16",
+      "Artículo 16. Continuidad de los niveles de actuación so"
     ]
   ],
   "glp": [
@@ -2883,6 +2913,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title9",
       "art-332",
       "Artículo 332. Actuaciones sujetas a comunicación previa"
+    ],
+    [
+      "BOE-A-2017-10495",
+      "title3",
+      "art-51",
+      "Artículo 51. Deber de colaboración de las empresas dist"
     ]
   ],
   "globos": [

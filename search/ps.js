@@ -817,6 +817,36 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title10",
       "art-137",
       "Artículo 137. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-35",
+      "Artículo 35. Derecho a la prevención y la protección co"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-175",
+      "Artículo 175. Incumplimientos de deberes gravemente per"
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title7",
+      "art-68",
+      "Artículo 68. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title7",
+      "art-69",
+      "Artículo 69. Faltas graves."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-129",
+      "Artículo 129. Clases de sanciones."
     ]
   ],
   "psicologicos": [
@@ -1161,6 +1191,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-108",
+      "Artículo 108. Valoración de la situación de riesgo."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-126",
+      "Artículo 126. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios informadores."
     ]
   ],
   "psicologica": [
@@ -1955,6 +2003,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-38",
       "Artículo 38. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-34",
+      "Artículo 34. Derecho a la integridad física y psicológi"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title3",
+      "art-91",
+      "Artículo 91. Asistencia a niños, niñas y adolescentes."
     ]
   ],
   "psiquiatricos": [
@@ -3961,6 +4021,36 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title10",
       "art-137",
       "Artículo 137. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-116",
+      "Artículo 116. Medidas de atención social y educativa an"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-121",
+      "Artículo 121. Concepto y situaciones de desamparo."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-168",
+      "Artículo 168. Los centros de acogida residencial."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title7",
+      "art-68",
+      "Artículo 68. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2026-13373",
+      "title1",
+      "art-3",
+      "Artículo 3. Infracciones administrativas."
     ]
   ],
   "psiquico": [
@@ -4383,6 +4473,60 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-17",
       "Artículo 17. Habilitación y rehabilitación."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title7",
+      "art-53",
+      "Artículo 53. Infracciones con carácter general en mater"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-35",
+      "Artículo 35. Derecho a la prevención y la protección co"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-48",
+      "Artículo 48. Servicios de comunicación audiovisual."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-104",
+      "Artículo 104. Concepto y situaciones de riesgo."
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos del menor como usuario de los serv"
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title7",
+      "art-68",
+      "Artículo 68. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title7",
+      "art-69",
+      "Artículo 69. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title6",
+      "art-58",
+      "Artículo 58. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title6",
+      "art-59",
+      "Artículo 59. Infracciones muy graves."
     ]
   ],
   "psiquicamente": [
@@ -4777,6 +4921,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-63",
       "Artículo 63. Medidas de apoyo y protección a los profes"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-154",
+      "Artículo 154. Derechos de los niños, niñas y adolescent"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-185",
+      "Artículo 185. Transición a la vida adulta y a la autono"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title5",
+      "art-202",
+      "Artículo 202. Disponibilidad de medios y recursos."
     ]
   ],
   "psiquicas": [
@@ -5193,6 +5355,36 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-50",
       "Artículo 50. Requisitos de acceso a la función pública."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-15",
+      "Artículo 15. Derecho a la integración."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-29",
+      "Artículo 29. Derecho a la promoción de la salud."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-164",
+      "Artículo 164. Supuestos en que es procedente el acogimi"
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title4",
+      "art-24",
+      "Artículo 24. Armamento."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title6",
+      "art-59",
+      "Artículo 59. Por insuficiencia de las aptitudes psicofí"
     ]
   ],
   "psiquicos": [
@@ -5585,6 +5777,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title9",
       "art-129",
       "Artículo 129. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-35",
+      "Artículo 35. Derecho a la prevención y la protección co"
     ]
   ],
   "psicotecnicas": [
@@ -5689,6 +5887,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-5",
       "Artículo 5. La Dirección."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title7",
+      "art-80",
+      "Artículo 80. Instrumentos de selección."
     ]
   ],
   "ps40": [
@@ -5867,6 +6071,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-21",
       "Artículo 21. Actuaciones en materia de identidad de gén"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-14",
+      "Artículo 14. Objetivos y características de la educació"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title4",
+      "art-60",
+      "Artículo 60. Funciones del personal docente."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title4",
+      "art-61",
+      "Artículo 61. Otros profesionales educativos."
     ]
   ],
   "psicofisica": [
@@ -6481,6 +6703,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title8",
       "art-97",
       "Artículo 97. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title6",
+      "art-55",
+      "Artículo 55. Concepto y características."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title6",
+      "art-59",
+      "Artículo 59. Por insuficiencia de las aptitudes psicofí"
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title7",
+      "art-68",
+      "Artículo 68. Faltas muy graves."
     ]
   ],
   "psicofisicas": [
@@ -7625,6 +7865,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-21",
       "Artículo 21. De las limitaciones de la venta y del cons"
+    ],
+    [
+      "BOE-A-2014-7535",
+      "title2",
+      "art-7",
+      "Artículo 7. Masa homogénea de financiación en el año ba"
     ]
   ],
   "psicosocial": [
@@ -8041,6 +8287,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de actuación."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-116",
+      "Artículo 116. Medidas de atención social y educativa an"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-170",
+      "Artículo 170. Clasificación y tipo de centros de acogid"
     ]
   ],
   "psicofisico": [
@@ -8181,6 +8439,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-64",
       "Artículo 64. Infracciones graves."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title5",
+      "art-32",
+      "Artículo 32. Requisitos para el acceso."
     ]
   ],
   "psicoactivas": [
@@ -8887,6 +9151,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-91",
       "Artículo 91. Funciones del profesorado."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title4",
+      "art-60",
+      "Artículo 60. Funciones del personal docente."
     ]
   ],
   "psicologia": [
@@ -9255,6 +9525,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-64",
       "Artículo 64. Equipo de profesionales de la zona básica "
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-36",
+      "Artículo 36. Derecho a la atención temprana."
     ]
   ],
   "psicofarmacos": [
@@ -9483,6 +9759,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-115",
       "Artículo 115. Atención terapéutico-educativa."
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title2",
+      "art-17",
+      "Artículo 17. Derechos específicos de los enfermos menta"
     ]
   ],
   "psiquiatria": [
@@ -9575,6 +9857,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-62",
       "Artículo 62. Atención sanitaria a las personas trans."
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title2",
+      "art-17",
+      "Artículo 17. Derechos específicos de los enfermos menta"
     ]
   ],
   "psicopedagogico": [
@@ -9697,6 +9985,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-21",
       "Artículo 21. De las limitaciones de la venta y del cons"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-164",
+      "Artículo 164. Supuestos en que es procedente el acogimi"
     ]
   ],
   "psics": [
@@ -10001,6 +10295,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-43",
       "Artículo 43. Condiciones y requisitos."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title9",
+      "art-115",
+      "Artículo 115. Movilidad por razón de violencia terroris"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title11",
+      "art-146",
+      "Artículo 146. Excedencia voluntaria por motivos de viol"
     ]
   ],
   "psicologo": [
@@ -10135,6 +10441,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-4-septies",
       "Artículo 4 septies. Implementación de profesionales de "
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title4",
+      "art-24",
+      "Artículo 24. Armamento."
     ]
   ],
   "psicometricas": [
@@ -10263,6 +10575,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-49",
       "Artículo 49. No escolarización, absentismo y abandono e"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title7",
+      "art-143",
+      "Artículo 143. Formación inicial del profesorado."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title3",
+      "art-78",
+      "Artículo 78. Colaboración interadministrativa."
     ]
   ],
   "psico": [
@@ -10301,6 +10625,30 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-23",
       "Artículo 23. El deporte y la actividad física."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-33",
+      "Artículo 33. Derecho a decidir sobre la maternidad."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-189",
+      "Artículo 189. Adopción internacional."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title5",
+      "art-199",
+      "Artículo 199. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title2",
+      "art-17",
+      "Artículo 17. Derechos específicos de los enfermos menta"
     ]
   ],
   "psicotecnico": [
@@ -10327,6 +10675,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-45",
       "Artículo 45. Armamento."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title4",
+      "art-24",
+      "Artículo 24. Armamento."
     ]
   ],
   "psicometrico": [
@@ -10391,6 +10745,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-73",
       "Artículo 73."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title5",
+      "art-38",
+      "Artículo 38. Concurso específico."
     ]
   ],
   "psap": [
@@ -10421,6 +10781,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-35",
       "Artículo 35. Evaluación de las actitudes y valores del "
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title4",
+      "art-24",
+      "Artículo 24. Armamento."
     ]
   ],
   "psicoactivos": [
@@ -10595,6 +10961,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title7",
       "art-209",
       "Artículo 209. Derechos de las personas menores de edad "
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-154",
+      "Artículo 154. Derechos de los niños, niñas y adolescent"
     ]
   ],
   "psyche": [
@@ -10661,6 +11033,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-104",
       "Artículo 104. Medidas de atención social y educativa an"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-116",
+      "Artículo 116. Medidas de atención social y educativa an"
     ]
   ],
   "pseudonimizacion": [
@@ -10799,6 +11177,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-65",
       "Artículo 65. Sistema de provisión."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title5",
+      "art-42",
+      "Artículo 42. Régimen aplicable."
     ]
   ],
   "psicofamiliar": [
@@ -10829,6 +11213,22 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-21",
       "Artículo 21. Actuaciones en materia de identidad de gén"
+    ]
+  ],
+  "psicomedicas": [
+    [
+      "BOE-A-2013-9129",
+      "title5",
+      "art-45",
+      "Artículo 45. Reingreso en el servicio activo."
+    ]
+  ],
+  "pseudosuga": [
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-67",
+      "Artículo 67. Condiciones que deben cumplir las repoblac"
     ]
   ]
 };

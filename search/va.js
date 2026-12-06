@@ -12221,6 +12221,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-13",
       "Artículo 13. Requisitos para la delimitación de las áre"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-93",
+      "Artículo 93. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title7",
+      "art-105",
+      "Artículo 105. Certificación forestal."
     ]
   ],
   "vayan": [
@@ -14381,6 +14393,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-24",
       "Artículo 24. Tramitación de los expedientes de modifica"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-156",
+      "Artículo 156. Formato de la documentación de los instru"
     ]
   ],
   "valorada": [
@@ -15001,6 +15019,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-88",
       "Artículo 88. Personas beneficiarias y requisitos."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-121",
+      "Artículo 121. Concepto y situaciones de desamparo."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title8",
+      "art-169",
+      "Artículo 169. Participación en el capital social de la "
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title5",
+      "art-29",
+      "Artículo 29. Formación externa."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title12",
+      "art-108",
+      "Artículo 108. Causas de revisión del grado de dependenc"
     ]
   ],
   "validaciones": [
@@ -15425,6 +15467,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-158",
       "Artículo 158. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title11",
+      "art-277",
+      "Artículo 277. Restablecimiento de la legalidad en otros"
+    ],
+    [
+      "BOE-A-2015-9208",
+      "title3",
+      "art-22",
+      "Artículo 22. Modificación del texto refundido de la Ley"
     ]
   ],
   "valores": [
@@ -19879,6 +19933,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-87",
       "Artículo 87. Comisión de servicios forzosa."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales de los servicios socia"
+    ],
+    [
+      "BOE-A-2009-807",
+      "title2",
+      "art-18",
+      "Artículo 18. Definición."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title12",
+      "art-108",
+      "Artículo 108. Causas de revisión del grado de dependenc"
     ]
   ],
   "variables": [
@@ -24275,6 +24347,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-156",
       "Artículo 156. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title11",
+      "art-144",
+      "Artículo 144. Excedencia voluntaria por cuidado de fami"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title5",
+      "art-84",
+      "Artículo 84. Composición y funcionamiento."
     ]
   ],
   "valoraciones": [
@@ -26891,6 +26975,54 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-19",
       "Artículo 19. Particularidades de la evaluación ambienta"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-15",
+      "Artículo 15. Solicitudes de derechos mineros."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title4",
+      "art-62",
+      "Artículo 62. Personal de administración y servicios de "
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title1",
+      "art-3",
+      "Artículo 3. Interés superior de la persona menor de eda"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-99",
+      "Artículo 99. Derechos y garantías de las personas inter"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-118",
+      "Artículo 118. Cese de la declaración de la situación de"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-149",
+      "Artículo 149. Programa de reintegración familiar."
+    ],
+    [
+      "BOE-A-2026-992",
+      "title3",
+      "art-21",
+      "Artículo 21. Pérdida de la condición de perro de asiste"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-73",
+      "Artículo 73. Procedimiento."
     ]
   ],
   "valorando": [
@@ -28623,6 +28755,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-111",
       "Artículo 111. Concurso."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title6",
+      "art-71",
+      "Artículo 71. Requisitos para el acceso al empleo públic"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title9",
+      "art-201",
+      "Artículo 201. Proyecto de reparcelación."
     ]
   ],
   "vasco": [
@@ -29839,6 +29983,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-113",
       "Artículo 113. Actas de la actuación inspectora."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title7",
+      "art-54",
+      "Artículo 54. Infracciones específicas en materia de for"
     ]
   ],
   "valorado": [
@@ -30549,6 +30699,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-104",
       "Artículo 104. Tipos de sanciones."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title5",
+      "art-97",
+      "Artículo 97. Medidas de apoyo y protección de la funció"
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title7",
+      "art-132",
+      "Artículo 132. Inventario."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title10",
+      "art-122",
+      "Artículo 122. Retribuciones complementarias."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title12",
+      "art-108",
+      "Artículo 108. Causas de revisión del grado de dependenc"
     ]
   ],
   "valoren": [
@@ -30827,6 +31001,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-5-ter",
       "Artículo 5 ter. Deducción autonómica por donaciones, ce"
+    ],
+    [
+      "BOE-A-2018-16678",
+      "title3",
+      "art-16",
+      "Artículo 16. Criterios de adjudicación vinculados a la "
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title11",
+      "art-279",
+      "Artículo 279. Legalización de actuaciones con disconfor"
     ]
   ],
   "variar": [
@@ -31561,6 +31747,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-150",
       "Artículo 150. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-118",
+      "Artículo 118. Cese de la declaración de la situación de"
     ]
   ],
   "valorativas": [
@@ -31919,6 +32111,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title8",
       "art-98",
       "Artículo 98. Faltas graves."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title13",
+      "art-179",
+      "Artículo 179. Faltas graves."
     ]
   ],
   "valer": [
@@ -33069,6 +33267,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title10",
       "art-363",
       "Artículo 363. Presupuesto, procedimiento y eficacia."
+    ],
+    [
+      "BOE-A-2018-16678",
+      "title2",
+      "art-7",
+      "Artículo 7. Duración, renovación, modificación y extinc"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title6",
+      "art-43",
+      "Artículo 43. Planes cinegéticos de los cotos de caza."
     ]
   ],
   "validas": [
@@ -34501,6 +34711,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title5",
+      "art-31",
+      "Artículo 31. Sistemas de acceso."
     ]
   ],
   "variaran": [
@@ -35255,6 +35471,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-114",
       "Artículo 114. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title5",
+      "art-47",
+      "Artículo 47. Instrumentos complementarios de ordenación"
     ]
   ],
   "valorados": [
@@ -36133,6 +36355,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-80",
       "Artículo 80. Concepto y composición."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-101",
+      "Artículo 101. Recursos y apoyo a los centros educativos"
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title5",
+      "art-29",
+      "Artículo 29. Formación externa."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title6",
+      "art-52",
+      "Artículo 52. Premios y distinciones."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title4",
+      "art-35",
+      "Artículo 35. Monografías de puestos directivos."
     ]
   ],
   "valorizacion": [
@@ -40473,6 +40719,72 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-38",
       "Artículo 38. Impulso a la gestión forestal sostenible y"
+    ],
+    [
+      "BOE-A-1998-205",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1998-205",
+      "title2",
+      "art-8",
+      "Artículo 8. Fusión, absorción, segregación y disolución"
+    ],
+    [
+      "BOE-A-1998-205",
+      "title2",
+      "art-11",
+      "Artículo 11. Deber de comunicación."
+    ],
+    [
+      "BOE-A-1998-205",
+      "title3",
+      "art-14",
+      "Artículo 14. Constitución."
+    ],
+    [
+      "BOE-A-1998-205",
+      "title3",
+      "art-15",
+      "Artículo 15. Fines."
+    ],
+    [
+      "BOE-A-1998-205",
+      "title3",
+      "art-16",
+      "Artículo 16. Funciones."
+    ],
+    [
+      "BOE-A-1998-205",
+      "title3",
+      "art-18",
+      "Artículo 18. De las relaciones entre los Consejos Valen"
+    ],
+    [
+      "BOE-A-1998-205",
+      "title4",
+      "art-20",
+      "Artículo 20. Recursos."
+    ],
+    [
+      "BOE-A-1998-205",
+      "title5",
+      "art-23",
+      "Artículo 23. Registro."
+    ],
+    [
+      "BOE-A-1998-205",
+      "title5",
+      "art-24",
+      "Artículo 24. Inscripciones."
+    ],
+    [
+      "BOE-A-1998-205",
+      "title5",
+      "art-25",
+      "Artículo 25. Denegación de la inscripción."
     ]
   ],
   "valencianidad": [
@@ -41185,6 +41497,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-41",
       "Artículo 41. Innovación y tecnología."
+    ],
+    [
+      "BOE-A-1998-205",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "valencianes": [
@@ -41595,6 +41913,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-53",
       "Artículo 53. Misión de la enfermería."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-27",
+      "Artículo 27. Informe municipal preceptivo."
     ]
   ],
   "vaque": [
@@ -42085,6 +42409,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-10",
       "Artículo 10. La Comissió Intersectorial de l’Ocupació P"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title2",
+      "art-20",
+      "Artículo 20. La Comisión Intersectorial del Empleo Públ"
     ]
   ],
   "valora": [
@@ -42327,6 +42657,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-22",
       "Artículo 22. Particularidades en la tramitación del órg"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-93",
+      "Artículo 93. Criterios de actuación."
     ]
   ],
   "vacacional": [
@@ -42823,6 +43159,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-17",
       "Artículo 17. Zonas inundables y áreas de prevención de "
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title11",
+      "art-123",
+      "Artículo 123. Contratos temporales de gestión pública."
     ]
   ],
   "variabilidad": [
@@ -43751,6 +44093,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-2",
       "Artículo 2. Naturaleza y composición."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title13",
+      "art-133",
+      "Artículo 133. Obligación de reparar."
     ]
   ],
   "vacios": [
@@ -44451,6 +44799,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title9",
       "art-99",
       "Artículo 99. Modificación del índice de protección."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title5",
+      "art-213",
+      "Artículo 213. Modificación de medidas."
     ]
   ],
   "variedades": [
@@ -46327,6 +46681,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-60",
       "Artículo 60. Concepto y clasificación de las actividade"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title7",
+      "art-140",
+      "Artículo 140. Características de la educación inclusiva"
     ]
   ],
   "valiosos": [
@@ -49985,6 +50345,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-19",
       "Artículo 19. Requisitos de los centros de cría y de los"
+    ],
+    [
+      "BOE-A-2026-992",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "variados": [
@@ -50577,6 +50943,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-25",
       "Artículo 25. Horario general de las actividades permane"
+    ],
+    [
+      "BOE-A-2023-1606",
+      "title2",
+      "art-8",
+      "Artículo 8. Vivienda."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-20",
+      "Artículo 20. Líneas de intervención de la Estrategia Va"
     ]
   ],
   "vales": [
@@ -50699,6 +51077,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title29",
       "art-29-30",
       "Artículo 29.4-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title3",
+      "art-34",
+      "Artículo 34. Ventas con obsequio."
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title4",
+      "art-25",
+      "Artículo 25. Derechos."
     ]
   ],
   "vacunacion": [
@@ -51103,6 +51493,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title9",
       "art-46",
       "Artículo 46. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title3",
+      "art-88",
+      "Artículo 88. Políticas de prevención en materia de salu"
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title2",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title2",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title7",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "varsovia": [
@@ -52231,6 +52645,228 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title12",
       "art-335",
       "Artículo 335. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios informadores."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title1",
+      "art-4",
+      "Artículo 4. Personal de las administraciones foral y lo"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title1",
+      "art-6",
+      "Artículo 6. Normativa aplicable al personal laboral."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title1",
+      "art-7",
+      "Artículo 7. Ámbito de aplicación específico."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title2",
+      "art-8",
+      "Artículo 8. Órganos comunes."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title2",
+      "art-9",
+      "Artículo 9. El Gobierno Vasco."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title2",
+      "art-10",
+      "Artículo 10. La Comisión de Coordinación del Empleo Púb"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title2",
+      "art-13",
+      "Artículo 13. El Consejo Vasco del Empleo Público."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title2",
+      "art-15",
+      "Artículo 15. Atribuciones del Consejo Vasco del Empleo "
+    ],
+    [
+      "BOE-A-2023-353",
+      "title2",
+      "art-22",
+      "Artículo 22. El Instituto Vasco de Administración Públi"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title3",
+      "art-26",
+      "Artículo 26. Clases de personal empleado público."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title3",
+      "art-27",
+      "Artículo 27. Personal funcionario de carrera."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title3",
+      "art-28",
+      "Artículo 28. Personal funcionario interino."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title3",
+      "art-29",
+      "Artículo 29. Personal laboral."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title3",
+      "art-30",
+      "Artículo 30. Personal eventual."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title4",
+      "art-33",
+      "Artículo 33. Funciones de los puestos de trabajo de nat"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title4",
+      "art-34",
+      "Artículo 34. Requisitos de los puestos de trabajo de na"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title4",
+      "art-35",
+      "Artículo 35. Monografías de puestos directivos."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title4",
+      "art-38",
+      "Artículo 38. Responsabilidad por la gestión: evaluación"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title4",
+      "art-39",
+      "Artículo 39. Régimen jurídico aplicable al personal dir"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title5",
+      "art-40",
+      "Artículo 40. El puesto de trabajo."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title5",
+      "art-41",
+      "Artículo 41. Asignación provisional de funciones."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title5",
+      "art-42",
+      "Artículo 42. Agrupación de puestos de trabajo. Áreas fu"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title5",
+      "art-44",
+      "Artículo 44. Reserva de funciones públicas. Excepciones"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title5",
+      "art-45",
+      "Artículo 45. Las relaciones de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title5",
+      "art-47",
+      "Artículo 47. Instrumentos complementarios de ordenación"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title5",
+      "art-49",
+      "Artículo 49. Planes de ordenación del empleo público."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title5",
+      "art-51",
+      "Artículo 51. Plantillas presupuestarias."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title5",
+      "art-52",
+      "Artículo 52. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title5",
+      "art-53",
+      "Artículo 53. Registro de personal y gestión integrada d"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title5",
+      "art-54",
+      "Artículo 54. La evaluación del desempeño."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title5",
+      "art-55",
+      "Artículo 55. Los análisis de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title5",
+      "art-58",
+      "Artículo 58. Escalas y subescalas."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title5",
+      "art-59",
+      "Artículo 59. Opciones."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title6",
+      "art-63",
+      "Artículo 63. Adquisición de la condición de personal fu"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title6",
+      "art-67",
+      "Artículo 67. Jubilación del personal funcionario de las"
     ]
   ],
   "vall": [
@@ -52501,6 +53137,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-130",
       "Artículo 130. Cuota tributaria primaria."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title4",
+      "art-52",
+      "Artículo 52. Contenido y documentación."
     ]
   ],
   "validen": [
@@ -53005,6 +53647,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-97",
       "Artículo 97. Integración de la circularidad en el aloja"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title8",
+      "art-90",
+      "Artículo 90. Régimen jurídico del reconocimiento de gra"
     ]
   ],
   "varilla": [
@@ -53155,6 +53803,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title18",
       "art-184",
       "Artículo 184. Infracciones."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-55",
+      "Artículo 55. Conservación y mejora del hábitat cinegéti"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title11",
+      "art-85",
+      "Artículo 85. Infracciones leves."
     ]
   ],
   "vandalismo": [
@@ -54667,6 +55327,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-283",
       "Artículo 283. Cuota tributaria de la tasa por inspecció"
+    ],
+    [
+      "BOE-A-2022-21019",
+      "title3",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 16/2015, de 23 de a"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title5",
+      "art-86",
+      "Artículo 86. Pastoreo."
     ]
   ],
   "valorizara": [
@@ -55145,6 +55817,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-65",
       "Artículo 65. Sanciones."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title8",
+      "art-89",
+      "Artículo 89. Grado de desarrollo profesional. Concepto."
     ]
   ],
   "validara": [
@@ -55409,6 +56087,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title9",
       "art-44",
       "Artículo 44. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title2",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title2",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "vaga": [
@@ -55773,6 +56463,72 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title10",
       "art-311",
       "Artículo 311. Especialización profesional a través de l"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title2",
+      "art-11",
+      "Artículo 11. Composición de la Comisión de Coordinación"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title2",
+      "art-14",
+      "Artículo 14. Composición del Consejo Vasco del Empleo P"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title2",
+      "art-22",
+      "Artículo 22. El Instituto Vasco de Administración Públi"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title15",
+      "art-196",
+      "Artículo 196. Mesa marco de negociación de las administ"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title15",
+      "art-197",
+      "Artículo 197. Negociación colectiva por asociaciones mu"
+    ],
+    [
+      "BOE-A-2012-5539",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2012-5539",
+      "title3",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-2012-5539",
+      "title3",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-18",
+      "Artículo 18. De la repercusión de las normas y planes s"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-19",
+      "Artículo 19. La Estrategia Vasca en materia de Juventud"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title5",
+      "art-48",
+      "Artículo 48. Órgano de Coordinación Interinstitucional "
     ]
   ],
   "valija": [
@@ -55953,6 +56709,174 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-138",
       "Artículo 138. Delegado o delegada de protección."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title4",
+      "art-36",
+      "Artículo 36. Instrumentos de ordenación de puestos de t"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title5",
+      "art-52",
+      "Artículo 52. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title5",
+      "art-53",
+      "Artículo 53. Registro de personal y gestión integrada d"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title6",
+      "art-74",
+      "Artículo 74. Acceso al empleo público en el sector públ"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title8",
+      "art-88",
+      "Artículo 88. Carrera profesional horizontal. Desarrollo"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title9",
+      "art-94",
+      "Artículo 94. La provisión de puestos de trabajo del per"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title9",
+      "art-105",
+      "Artículo 105. La adscripción provisional."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title9",
+      "art-118",
+      "Artículo 118. Movilidad entre administraciones públicas"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title10",
+      "art-122",
+      "Artículo 122. Retribuciones complementarias."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title11",
+      "art-138",
+      "Artículo 138. Servicios especiales."
+    ],
+    [
+      "BOE-A-2012-5539",
+      "title3",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title1",
+      "art-6",
+      "Artículo 6. Derechos de todas las personas jóvenes."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title2",
+      "art-7",
+      "Artículo 7. Corresponsabilidad de las administraciones "
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title2",
+      "art-9",
+      "Artículo 9. Atribuciones de la Administración de la Com"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title2",
+      "art-10",
+      "Artículo 10. Atribuciones de las administraciones foral"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-13",
+      "Artículo 13. Estructura del Sistema Vasco de Juventud."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-19",
+      "Artículo 19. La Estrategia Vasca en materia de Juventud"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-20",
+      "Artículo 20. Líneas de intervención de la Estrategia Va"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-21",
+      "Artículo 21. La planificación y evaluación de la políti"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-23",
+      "Artículo 23. Red Vasca para la Emancipación Juvenil."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title4",
+      "art-42",
+      "Artículo 42. Cooperación para el desarrollo."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title4",
+      "art-46",
+      "Artículo 46. Formas de participación juvenil."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title5",
+      "art-48",
+      "Artículo 48. Órgano de Coordinación Interinstitucional "
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title6",
+      "art-52",
+      "Artículo 52. Potestad inspectora de las administracione"
     ]
   ],
   "varela": [
@@ -56183,6 +57107,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-37",
       "Artículo 37. De las funciones de policía."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title11",
+      "art-276",
+      "Artículo 276. Restablecimiento de la legalidad en edifi"
     ]
   ],
   "valiosa": [
@@ -56457,6 +57387,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-35",
       "Artículo 35. Estándares urbanísticos."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title5",
+      "art-84",
+      "Artículo 84. Composición y funcionamiento."
     ]
   ],
   "vacas": [
@@ -57715,6 +58651,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-18",
       "Artículo 18. Condiciones sanitarias de los perros de as"
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title4",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-2026-992",
+      "title3",
+      "art-19",
+      "Artículo 19. Condiciones higiénico-sanitarias de los pe"
     ]
   ],
   "vacunadas": [
@@ -57843,6 +58791,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title9",
       "art-113",
       "Artículo 113. Alegaciones."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title7",
+      "art-71",
+      "Artículo 71. Alegaciones."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title5",
+      "art-217",
+      "Artículo 217. Organización interna."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title7",
+      "art-253",
+      "Artículo 253. Alegaciones."
     ]
   ],
   "vajilla": [
@@ -58133,6 +59099,42 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-33",
       "Artículo 33. Competencias de los municipios."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title4",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title4",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title4",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title4",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title5",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title6",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "vaciando": [
@@ -58421,6 +59423,48 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-73",
       "Artículo 73."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-17",
+      "Artículo 17. Clasificación de los montes privados."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-19",
+      "Artículo 19. Montes denominados de varas, abertales, de"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-45",
+      "Artículo 45. De los montes denominados de varas, aberta"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title4",
+      "art-77",
+      "Artículo 77. De la ordenación de los montes."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title11",
+      "art-121",
+      "Artículo 121. De las prioridades en las medidas de fome"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title11",
+      "art-123",
+      "Artículo 123. Contratos temporales de gestión pública."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title12",
+      "art-126",
+      "Artículo 126. Sistema registral forestal de Galicia."
     ]
   ],
   "vaqueros": [
@@ -60009,6 +61053,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-6",
       "Artículo 6. Clases de carreteras."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title4",
+      "art-30",
+      "Artículo 30. Zonas de seguridad."
     ]
   ],
   "varal": [
@@ -60061,6 +61111,34 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-119",
       "Artículo 119. Infracciones graves."
+    ]
+  ],
+  "valorarla": [
+    [
+      "BOE-A-2022-9385",
+      "title8",
+      "art-155",
+      "Artículo 155. Finalidades de la evaluación."
+    ]
+  ],
+  "vagabundo": [
+    [
+      "BOE-A-1992-14038",
+      "title4",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title4",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title4",
+      "art-35",
+      "Artículo 35."
     ]
   ]
 };

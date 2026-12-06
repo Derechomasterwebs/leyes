@@ -4835,6 +4835,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-36",
       "Artículo 36. Normas en materia de publicidad."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-119",
+      "Artículo 119. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title4",
+      "art-52",
+      "Artículo 52. Contenido y documentación."
     ]
   ],
   "bancarios": [
@@ -7875,6 +7887,30 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-119",
       "Artículo 119. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title2",
+      "art-12",
+      "Artículo 12. Concepto de gran establecimiento comercial"
+    ],
+    [
+      "BOE-A-2026-992",
+      "title2",
+      "art-8",
+      "Artículo 8. Lugares y espacios públicos o de uso públic"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-27",
+      "Artículo 27. Configuración de playas urbanas accesibles"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-28",
+      "Artículo 28. Condiciones para el acceso y la utilizació"
     ]
   ],
   "balizadas": [
@@ -7937,6 +7973,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-221",
       "Artículo 221. Cruce de vías pecuarias con redes de comu"
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-112",
+      "Artículo 112. Infracciones leves."
     ]
   ],
   "bandera": [
@@ -20853,6 +20895,36 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-152",
       "Artículo 152. Obligaciones y garantías financieras."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title7",
+      "art-78",
+      "Artículo 78. Sistemas de selección de personal funciona"
+    ],
+    [
+      "BOE-A-1998-205",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title7",
+      "art-56",
+      "Artículo 56. Aportaciones de las personas usuarias."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title12",
+      "art-103",
+      "Artículo 103. Valoración."
+    ],
+    [
+      "BOE-A-2001-7428",
+      "title8",
+      "art-27",
+      "Artículo 27. Prohibición de recomendaciones sobre honor"
     ]
   ],
   "bay": [
@@ -22229,6 +22301,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2016-4956",
+      "title2",
+      "art-8",
+      "Artículo 8. Cuota."
+    ],
+    [
+      "BOE-A-2026-992",
+      "title2",
+      "art-12",
+      "Artículo 12. Limitaciones del derecho de acceso al ento"
+    ],
+    [
+      "BOE-A-2000-21563",
+      "title3",
+      "art-26",
+      "Artículo 26. Menores."
     ]
   ],
   "bancaria": [
@@ -24077,6 +24167,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-41",
       "Artículo 41. Información de los bienes, productos y ser"
+    ],
+    [
+      "BOE-A-2000-21563",
+      "title3",
+      "art-26",
+      "Artículo 26. Menores."
     ]
   ],
   "barcelona": [
@@ -25485,6 +25581,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-33",
       "Artículo 33. Beneficios fiscales aplicables a tasas por"
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title7",
+      "art-78",
+      "Artículo 78. Marisqueo desde embarcación."
     ]
   ],
   "basa": [
@@ -26363,6 +26465,30 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title9",
       "art-77",
       "Artículo 77. Objeto del Fondo Estratégico Municipal de "
+    ],
+    [
+      "BOE-A-2017-10495",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title3",
+      "art-38",
+      "Artículo 38. Contenido necesario."
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title6",
+      "art-73",
+      "Artículo 73. Gestión económica."
+    ],
+    [
+      "BOE-A-2015-4747",
+      "title6",
+      "art-59-bis",
+      "Artículo 59 bis. Medidas contra el sobreendeudamiento r"
     ]
   ],
   "bastaran": [
@@ -30401,6 +30527,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-53",
       "Artículo 53. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2018-16678",
+      "title3",
+      "art-18",
+      "Artículo 18. Contratos reservados a entidades del terce"
     ]
   ],
   "bastantes": [
@@ -31583,6 +31715,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title8",
       "art-320",
       "Artículo 320. Ocupación: requisitos en caso de urgencia"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-116",
+      "Artículo 116. Medidas de atención social y educativa an"
     ]
   ],
   "basen": [
@@ -31945,6 +32083,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-39",
       "Artículo 39. Priorización de las energías renovables."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-58",
+      "Artículo 58. Derecho a la alimentación saludable."
     ]
   ],
   "bandas": [
@@ -35455,6 +35599,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Texto Refundido de las dis"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-18",
+      "Artículo 18. Evaluación del bachillerato."
+    ],
+    [
+      "BOE-A-2007-8712",
+      "title3",
+      "art-16",
+      "Artículo 16. Titulaciones de acceso al cuerpo administr"
     ]
   ],
   "bachillerato": [
@@ -37737,6 +37893,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-40",
       "Artículo 40. Las unidades territoriales."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title4",
+      "art-57",
+      "Artículo 57. Entes autónomos locales, distritos y deleg"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title8",
+      "art-132",
+      "Artículo 132. Planes especiales de ordenación urbana."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-20",
+      "Artículo 20. Líneas de intervención de la Estrategia Va"
     ]
   ],
   "barrio": [
@@ -37889,6 +38063,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-65",
       "Artículo 65. Actividades no permanentes organizadas o p"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-164",
+      "Artículo 164. Supuestos en que es procedente el acogimi"
     ]
   ],
   "balear": [
@@ -38359,6 +38539,258 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-16",
       "Artículo 16. Formación del personal."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-13",
+      "Artículo 13. Derechos mineros."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title2",
+      "art-28",
+      "Artículo 28. Calidad de la formación profesional."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title9",
+      "art-162",
+      "Artículo 162. Funciones de las direcciones territoriale"
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias del Gobierno de las Illes Bale"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title1",
+      "art-6",
+      "Artículo 6. Personas menores de edad extranjeras."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-14",
+      "Artículo 14. Medidas para facilitar el ejercicio de los"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-97",
+      "Artículo 97. Derechos específicos con una medida de pro"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title6",
+      "art-227",
+      "Artículo 227. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title11",
+      "art-194",
+      "Artículo 194. Competencias de la Escuela Balear de Admi"
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title11",
+      "art-195",
+      "Artículo 195. Equivalencias con la función pública auto"
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title11",
+      "art-197",
+      "Artículo 197. Participación en el Consejo Balear de la "
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title12",
+      "art-206",
+      "Artículo 206. Financiación de infraestructuras y servic"
+    ],
+    [
+      "BOE-A-2017-10495",
+      "title2",
+      "art-11",
+      "Artículo 11. Consejería competente en materia de indust"
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios informadores."
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title6",
+      "art-66",
+      "Artículo 66. Objetivos fundamentales."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title3",
+      "art-16",
+      "Artículo 16. Funciones."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title3",
+      "art-18",
+      "Artículo 18. Composición."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title4",
+      "art-22",
+      "Artículo 22. Jefatura del cuerpo de policía local."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title5",
+      "art-28",
+      "Artículo 28. Función formativa."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title5",
+      "art-29",
+      "Artículo 29. Formación externa."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title5",
+      "art-34",
+      "Artículo 34. Sistemas de selección."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title5",
+      "art-34-ter",
+      "Artículo 34 ter. Abandono del periodo de prácticas en e"
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title5",
+      "art-41",
+      "Artículo 41. Ocupación de puestos de trabajo con caráct"
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title7",
+      "art-73",
+      "Artículo 73. Competencia sancionadora."
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title7",
+      "art-40",
+      "Artículo 40. Filmoteca de las Illes Balears."
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title9",
+      "art-43",
+      "Artículo 43. Incentivos para el desarrollo de la activi"
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title9",
+      "art-46",
+      "Artículo 46. Financiación cinematográfica y audiovisual"
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title9",
+      "art-49",
+      "Artículo 49. Promoción exterior."
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title2",
+      "art-10",
+      "Artículo 10. Registro Balear de Navieros."
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title2",
+      "art-15",
+      "Artículo 15. Obligaciones específicas."
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title2",
+      "art-21",
+      "Artículo 21. Adjudicación y naturaleza."
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title3",
+      "art-24",
+      "Artículo 24. Normas de esta ley aplicables a este tipo "
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title6",
+      "art-30",
+      "Artículo 30. Documentos de control."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title2",
+      "art-10",
+      "Artículo 10. Red balear de espacios marinos protegidos."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title2",
+      "art-11",
+      "Artículo 11. Gestión de la Red balear de espacios marin"
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title2",
+      "art-13",
+      "Artículo 13. Plan director de la Red de espacios marino"
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title2",
+      "art-17",
+      "Artículo 17. Especies marinas protegidas."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title4",
+      "art-37",
+      "Artículo 37. La comisión gestora."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title4",
+      "art-41",
+      "Artículo 41. Federación de cofradías de pescadores de l"
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title5",
+      "art-57",
+      "Artículo 57. Objetivos."
     ]
   ],
   "bandos": [
@@ -38487,6 +38919,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-33",
       "Artículo 33. Funciones."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title6",
+      "art-104",
+      "Artículo 104. Bandos."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title9",
+      "art-178",
+      "Artículo 178. Modalidades de intervención."
+    ],
+    [
+      "BOE-A-2015-9208",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificación del texto refundido de la Ley"
     ]
   ],
   "bastar": [
@@ -38963,6 +39413,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title29",
       "art-29-23",
       "Artículo 29.3-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-24",
+      "Artículo 24. Condiciones especiales de la solicitud de "
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title4",
+      "art-52",
+      "Artículo 52. Contenido y documentación."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-62",
+      "Artículo 62. Condiciones básicas de accesibilidad y no "
     ]
   ],
   "basicamente": [
@@ -39405,6 +39873,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-24",
       "Artículo 24. Protección de los menores."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-53",
+      "Artículo 53. Establecimientos y espectáculos públicos."
+    ],
+    [
+      "BOE-A-2000-21563",
+      "title3",
+      "art-26",
+      "Artículo 26. Menores."
     ]
   ],
   "bajos": [
@@ -39835,6 +40315,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-75",
       "Artículo 75. Modificación de la Ley 27/1992, de 24 de n"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-67",
+      "Artículo 67. Condiciones que deben cumplir las repoblac"
     ]
   ],
   "bacteriologicos": [
@@ -39953,6 +40439,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por servicios prestados en materia de"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones"
     ]
   ],
   "balcones": [
@@ -40125,6 +40617,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-24",
       "Artículo 24. Los recursos turísticos."
+    ],
+    [
+      "BOE-A-2026-992",
+      "title2",
+      "art-8",
+      "Artículo 8. Lugares y espacios públicos o de uso públic"
     ]
   ],
   "barracas": [
@@ -40225,6 +40723,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-62",
       "Artículo 62. Tasas relativas al ejercicio de acciones c"
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title2",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "bastando": [
@@ -40581,6 +41085,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-5",
       "Artículo 5. Reglas especiales de compatibilidad urbanís"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title5",
+      "art-92-bis",
+      "Artículo 92 bis. Aprovechamientos madereros sujetos a d"
     ]
   ],
   "baterias": [
@@ -41835,6 +42345,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title10",
       "art-50",
       "Artículo 50. Infracciones leves."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-44",
+      "Artículo 44. Gestión de los montes privados."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-68",
+      "Artículo 68. Distancias de las repoblaciones."
     ]
   ],
   "basilea": [
@@ -41967,6 +42489,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-50",
       "Artículo 50. Otras medidas de protección."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-39",
+      "Artículo 39. Normas para las modalidades de caza menor."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-55",
+      "Artículo 55. Conservación y mejora del hábitat cinegéti"
     ]
   ],
   "barata": [
@@ -42517,6 +43051,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-51",
+      "Artículo 51. Centros sanitarios de atención primaria y "
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligación de implantación de estructuras v"
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title5",
+      "art-23",
+      "Artículo 23. Infracciones."
     ]
   ],
   "basar": [
@@ -42639,6 +43191,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-6",
       "Artículo 6. Modalidades de la cooperación internacional"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios informadores."
     ]
   ],
   "bar": [
@@ -43031,6 +43589,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-54",
       "Artículo 54. Clasificación."
+    ],
+    [
+      "BOE-A-2016-4956",
+      "title2",
+      "art-8",
+      "Artículo 8. Cuota."
     ]
   ],
   "ballenera": [
@@ -43519,6 +44083,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-58-septies",
       "Artículo 58 septies. Condicionantes del ejercicio de la"
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title2",
+      "art-19",
+      "Artículo 19. Principios."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-144",
+      "Artículo 144. Medidas cautelares."
     ]
   ],
   "baremada": [
@@ -43861,6 +44443,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-91",
       "Artículo 91. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "bajamar": [
@@ -45217,6 +45805,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-22",
       "Artículo 22. Escudo y bandera."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-27",
+      "Artículo 27. Configuración de playas urbanas accesibles"
     ]
   ],
   "balancin": [
@@ -48851,6 +49445,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-13",
       "Artículo 13. Puntos de cruce y entradas y salidas de ve"
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title4",
+      "art-24",
+      "Artículo 24. Armamento."
     ]
   ],
   "balancearse": [
@@ -49471,6 +50071,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-112",
+      "Artículo 112. Infracciones leves."
     ]
   ],
   "balizaje": [
@@ -50977,6 +51583,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-40",
       "Artículo 40. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-40",
+      "Artículo 40. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title11",
+      "art-84",
+      "Artículo 84. Infracciones graves."
     ]
   ],
   "batidores": [
@@ -50989,6 +51607,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
     [
       "BOE-A-2026-18282",
       "title4",
+      "art-40",
+      "Artículo 40. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
       "art-40",
       "Artículo 40. Medidas de seguridad."
     ]
@@ -51005,6 +51629,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title8",
       "art-293",
       "Artículo 293. Derechos y deberes de las personas menore"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-171",
+      "Artículo 171. Derechos de los niños, niñas y adolescent"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title5",
+      "art-219",
+      "Artículo 219. Derechos de las personas menores de edad "
     ]
   ],
   "bajocubierta": [
@@ -51093,6 +51729,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-40",
       "Artículo 40. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-40",
+      "Artículo 40. Medidas de seguridad."
     ]
   ],
   "bai": [
@@ -51139,6 +51781,14 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-119",
       "Artículo 119. Infracciones graves."
+    ]
+  ],
+  "bajen": [
+    [
+      "BOE-A-2009-807",
+      "title4",
+      "art-41",
+      "Artículo 41. Comité de Ética de los Servicios Sociales "
     ]
   ]
 };

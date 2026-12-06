@@ -27,6 +27,30 @@ window.BOE_SEARCH_SHARDS["pg"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
+    ],
+    [
+      "BOE-A-2016-8275",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2016-8275",
+      "title1",
+      "art-3",
+      "Artículo 3. Periodo de aplicación."
+    ],
+    [
+      "BOE-A-2016-8275",
+      "title1",
+      "art-4",
+      "Artículo 4. Evaluación."
+    ],
+    [
+      "BOE-A-2016-8275",
+      "title2",
+      "art-6",
+      "Artículo 6. Objetivos informativos."
     ]
   ],
   "pgn": [

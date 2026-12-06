@@ -2579,6 +2579,54 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title4",
       "art-32",
       "Artículo 32. Clasificación de los puestos de trabajo de"
+    ],
+    [
+      "BOE-A-2017-10495",
+      "title2",
+      "art-13",
+      "Artículo 13. Consejo de la Industria de las Illes Balea"
+    ],
+    [
+      "BOE-A-2017-10495",
+      "title3",
+      "art-54",
+      "Artículo 54. Adscripción, composición y funcionamiento "
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title6",
+      "art-48",
+      "Artículo 48. Derechos individuales."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title7",
+      "art-76",
+      "Artículo 76. Criterios generales de los sistemas de sel"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title10",
+      "art-122",
+      "Artículo 122. Retribuciones complementarias."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title12",
+      "art-161",
+      "Artículo 161. Derechos individuales del personal emplea"
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title5",
+      "art-48",
+      "Artículo 48. Órgano de Coordinación Interinstitucional "
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title5",
+      "art-49",
+      "Artículo 49. Comisión Interdepartamental de Juventud de"
     ]
   ],
   "jerarquicamente": [
@@ -3469,6 +3517,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title2",
       "art-7",
       "Artículo 7. Alteración de las competencias."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title4",
+      "art-20",
+      "Artículo 20. Estructura de los cuerpos de policía local"
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title7",
+      "art-66",
+      "Artículo 66. Extensión de la responsabilidad."
     ]
   ],
   "jerarquico": [
@@ -6591,6 +6651,36 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title7",
       "art-109",
       "Artículo 109. Los servicios de la inspección de turismo"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title8",
+      "art-152",
+      "Artículo 152. Organización y funcionamiento de la Inspe"
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title6",
+      "art-54",
+      "Artículo 54. Deberes."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title7",
+      "art-69",
+      "Artículo 69. Faltas graves."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title10",
+      "art-122",
+      "Artículo 122. Retribuciones complementarias."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title12",
+      "art-167",
+      "Artículo 167. Responsabilidad del personal empleado púb"
     ]
   ],
   "jefa": [
@@ -6749,6 +6839,36 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-42",
       "Artículo 42. Jefatura del cuerpo de Policía Local."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title2",
+      "art-6",
+      "Artículo 6. Ámbito territorial de actuación."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title3",
+      "art-15",
+      "Artículo 15. Composición."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title4",
+      "art-20",
+      "Artículo 20. Estructura de los cuerpos de policía local"
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title4",
+      "art-22",
+      "Artículo 22. Jefatura del cuerpo de policía local."
+    ],
+    [
+      "BOE-A-2009-807",
+      "title11",
+      "art-97",
+      "Artículo 97. Del procedimiento sancionador."
     ]
   ],
   "jergas": [
@@ -6825,6 +6945,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-29",
       "Artículo 29. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title2",
+      "art-4",
+      "Artículo 4. Denominación y naturaleza jurídica."
     ]
   ],
   "jeep": [
@@ -7423,6 +7549,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-22",
       "Artículo 22. Movilidad temporal del personal estatutari"
+    ],
+    [
+      "BOE-A-2009-807",
+      "title12",
+      "art-104",
+      "Artículo 104. Equipos técnicos de valoración."
     ]
   ],
   "jerez": [
@@ -7721,6 +7853,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title5",
       "art-59",
       "Artículo 59. Sustitución de los recursos administrativo"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title13",
+      "art-180",
+      "Artículo 180. Faltas leves."
     ]
   ],
   "jeringuillas": [
@@ -7863,6 +8001,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-6",
       "Artículo 6. Secretaría General de la Presidencia del Go"
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title3",
+      "art-18",
+      "Artículo 18. Composición."
     ]
   ],
   "jerarquizacion": [

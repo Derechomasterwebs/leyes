@@ -3489,6 +3489,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-58",
       "Artículo 58. Infraestructuras de los archivos que integ"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title5",
+      "art-42",
+      "Artículo 42. Agrupación de puestos de trabajo. Áreas fu"
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title2",
+      "art-9",
+      "Artículo 9. Medidas para la reducción de la contaminaci"
+    ],
+    [
+      "BOE-A-1984-1668",
+      "title2",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1984-1668",
+      "title3",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "agente": [
@@ -6377,6 +6401,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-128",
       "Artículo 128. Sanciones por infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title7",
+      "art-64",
+      "Artículo 64. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title6",
+      "art-39",
+      "Artículo 39. Sanciones."
     ]
   ],
   "agencias": [
@@ -8243,6 +8279,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-37",
       "Artículo 37. Apoyo a la cadena de valor agroalimentaria"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title3",
+      "art-59",
+      "Artículo 59. Cambio de uso forestal."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title6",
+      "art-98",
+      "Artículo 98. Pistas forestales."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title13",
+      "art-128",
+      "Artículo 128. Infracciones en materia de montes."
     ]
   ],
   "agricolas": [
@@ -9573,6 +9627,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title10",
       "art-169",
       "Artículo 169. Agrupaciones para el sostenimiento en com"
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title1",
+      "art-4",
+      "Artículo 4. Representación objetiva de los intereses lo"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title6",
+      "art-43",
+      "Artículo 43. Planes cinegéticos de los cotos de caza."
     ]
   ],
   "agroalimentaria": [
@@ -10699,6 +10765,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-37",
       "Artículo 37. Apoyo a la cadena de valor agroalimentaria"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de monte o terreno forestal."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title5",
+      "art-92-bis",
+      "Artículo 92 bis. Aprovechamientos madereros sujetos a d"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title8",
+      "art-69",
+      "Artículo 69. Control poblacional de especies cinegética"
     ]
   ],
   "agregados": [
@@ -11343,6 +11427,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-8",
       "Artículo 8. Portal autonómico de información e interope"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title5",
+      "art-53",
+      "Artículo 53. Registro de personal y gestión integrada d"
     ]
   ],
   "agroalimentario": [
@@ -15909,6 +15999,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-87",
       "Artículo 87."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title5",
+      "art-84",
+      "Artículo 84. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title4",
+      "art-20",
+      "Artículo 20. Asociaciones de propietarios."
     ]
   ],
   "agilidad": [
@@ -16607,6 +16709,36 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-44",
       "Artículo 44. Principios informadores."
+    ],
+    [
+      "BOE-A-2013-9129",
+      "title7",
+      "art-77",
+      "Artículo 77. Principios inspiradores del procedimiento."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title6",
+      "art-70",
+      "Artículo 70. Principios rectores que informan el acceso"
+    ],
+    [
+      "BOE-A-2009-807",
+      "title12",
+      "art-114",
+      "Artículo 114. Procedimientos de coordinación sociosanit"
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title4",
+      "art-18",
+      "Artículo 18. Preferencia en la tramitación."
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title4",
+      "art-19",
+      "Artículo 19. Medidas especiales de información y agilid"
     ]
   ],
   "agrupen": [
@@ -17637,6 +17769,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-68",
       "Art. 68."
+    ],
+    [
+      "BOE-A-1998-205",
+      "title4",
+      "art-20",
+      "Artículo 20. Recursos."
+    ],
+    [
+      "BOE-A-2001-7428",
+      "title4",
+      "art-12",
+      "Artículo 12. Recursos."
     ]
   ],
   "agrupaciones": [
@@ -18859,6 +19003,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-10",
       "Artículo 10. Recursos."
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title6",
+      "art-35",
+      "Artículo 35. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-16678",
+      "title2",
+      "art-10",
+      "Artículo 10. Evaluación y seguimiento de los servicios "
+    ],
+    [
+      "BOE-A-1983-23788",
+      "title5",
+      "art-57",
+      "Artículo 57."
     ]
   ],
   "agrupacion": [
@@ -21145,6 +21307,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-68",
       "Artículo 68. Suspensión o extinción de la renta."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title12",
+      "art-144",
+      "Artículo 144. Medidas cautelares."
     ]
   ],
   "agrupadas": [
@@ -21819,6 +21987,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title10",
       "art-161",
       "Artículo 161. Procedimiento de creación."
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title4",
+      "art-74",
+      "Artículo 74. Mesa de Diálogo Permanente con las Familia"
+    ],
+    [
+      "BOE-A-2015-4747",
+      "title4",
+      "art-29",
+      "Artículo 29. Promoción de las viviendas protegidas."
+    ],
+    [
+      "BOE-A-2015-9208",
+      "title3",
+      "art-18",
+      "Artículo 18. Modificación de la Ley 26/2010."
     ]
   ],
   "agregada": [
@@ -23609,6 +23795,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title10",
       "art-47",
       "Artículo 47. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-104",
+      "Artículo 104. Concepto y situaciones de riesgo."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-135",
+      "Artículo 135. Tramitación urgente del procedimiento."
     ]
   ],
   "agrupados": [
@@ -24735,6 +24933,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-6",
       "Artículo 6. Coordinación y cooperación interadministrat"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title8",
+      "art-160",
+      "Artículo 160. Evaluación de los centros educativos."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title7",
+      "art-77",
+      "Artículo 77. Criterios de selección del personal funcio"
     ]
   ],
   "agregadas": [
@@ -25243,6 +25453,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2017-10495",
+      "title2",
+      "art-29",
+      "Artículo 29. Medidas para la ejecución de los programas"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title2",
+      "art-23",
+      "Artículo 23. La Inspección General de Personal y Servic"
+    ],
+    [
+      "BOE-A-2009-807",
+      "title12",
+      "art-104",
+      "Artículo 104. Equipos técnicos de valoración."
     ]
   ],
   "agrupa": [
@@ -25431,6 +25665,36 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-23",
       "Artículo 23. Cuerpos, escalas y especialidades funciona"
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title11",
+      "art-191",
+      "Artículo 191. Escalas, subescalas y clases de personal "
+    ],
+    [
+      "BOE-A-2007-8712",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-8712",
+      "title2",
+      "art-3",
+      "Artículo 3. Cuerpos, escalas y especialidades funcionar"
+    ],
+    [
+      "BOE-A-2023-353",
+      "title5",
+      "art-56",
+      "Artículo 56. Grupos de clasificación."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title5",
+      "art-57",
+      "Artículo 57. Cuerpos de personal funcionario de la Admi"
     ]
   ],
   "agenda": [
@@ -27447,6 +27711,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-19",
       "Artículo 19. Medidas de fomento."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-102",
+      "Artículo 102. Condiciones particulares de los usos perm"
+    ],
+    [
+      "BOE-A-2025-14378",
+      "title2",
+      "art-13",
+      "Artículo 13. Criterios generales de ordenación e integr"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title5",
+      "art-92-bis",
+      "Artículo 92 bis. Aprovechamientos madereros sujetos a d"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title12",
+      "art-126",
+      "Artículo 126. Sistema registral forestal de Galicia."
     ]
   ],
   "agraria": [
@@ -28539,6 +28827,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title5",
+      "art-86",
+      "Artículo 86. Pastoreo."
     ]
   ],
   "agrupan": [
@@ -28865,6 +29159,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-22",
       "Artículo 22. Grupos de clasificación."
+    ],
+    [
+      "BOE-A-2007-8712",
+      "title2",
+      "art-4",
+      "Artículo 4. Clasificación y agrupación de los cuerpos."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title5",
+      "art-42",
+      "Artículo 42. Agrupación de puestos de trabajo. Áreas fu"
+    ],
+    [
+      "BOE-A-2025-717",
+      "title4",
+      "art-77",
+      "Artículo 77. Publicidad de los planes."
     ]
   ],
   "agricultores": [
@@ -30489,6 +30801,48 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-41",
       "Artículo 41. Atención a las víctimas y formación de los"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-35",
+      "Artículo 35. Derecho a la prevención y la protección co"
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title4",
+      "art-175",
+      "Artículo 175. Incumplimientos de deberes gravemente per"
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title3",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title6",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-1992-14038",
+      "title7",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-2026-13373",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2026-13373",
+      "title1",
+      "art-3",
+      "Artículo 3. Infracciones administrativas."
     ]
   ],
   "agotaren": [
@@ -30835,6 +31189,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-16",
       "Artículo 16. Causas de cese del personal funcionario in"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title10",
+      "art-238",
+      "Artículo 238. Efectos y contenido de la declaración del"
     ]
   ],
   "agresion": [
@@ -31353,6 +31713,42 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title10",
       "art-137",
       "Artículo 137. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title1",
+      "art-9",
+      "Artículo 9. Acceso y ejercicio de una profesión, oficio"
+    ],
+    [
+      "BOE-A-1991-10363",
+      "title6",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-2026-13373",
+      "title1",
+      "art-3",
+      "Artículo 3. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2026-13373",
+      "title1",
+      "art-6",
+      "Artículo 6. Procedimiento sancionador. Medidas provisio"
+    ],
+    [
+      "BOE-A-2026-992",
+      "title3",
+      "art-21",
+      "Artículo 21. Pérdida de la condición de perro de asiste"
+    ],
+    [
+      "BOE-A-2009-807",
+      "title11",
+      "art-95",
+      "Artículo 95. Infracciones muy graves."
     ]
   ],
   "agrupado": [
@@ -31693,6 +32089,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-22",
       "Artículo 22. Movilidad temporal del personal estatutari"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title11",
+      "art-271",
+      "Artículo 271. Declaración de ruina."
     ]
   ],
   "agregarla": [
@@ -32191,6 +32593,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-74",
       "Artículo 74. Caracteres esenciales."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title4",
+      "art-56",
+      "Artículo 56. Áreas metropolitanas."
+    ],
+    [
+      "BOE-A-2000-21563",
+      "title3",
+      "art-31",
+      "Artículo 31. Venta de entradas."
     ]
   ],
   "agregar": [
@@ -32513,6 +32927,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-106",
       "Artículo 106. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title11",
+      "art-289",
+      "Artículo 289. Circunstancias agravantes y atenuantes."
+    ],
+    [
+      "BOE-A-2007-13828",
+      "title5",
+      "art-58",
+      "Artículo 58. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-1984-1668",
+      "title7",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "agilizar": [
@@ -33181,6 +33613,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-82",
       "Artículo 82. Funciones."
+    ],
+    [
+      "BOE-A-2013-11502",
+      "title8",
+      "art-42",
+      "Artículo 42. Reducción de cargas administrativas."
+    ],
+    [
+      "BOE-A-2013-12688",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title5",
+      "art-92",
+      "Artículo 92. De los aprovechamientos madereros sujetos "
     ]
   ],
   "agregaciones": [
@@ -33785,6 +34235,48 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title7",
+      "art-82",
+      "Artículo 82. Órganos permanentes de selección."
+    ],
+    [
+      "BOE-A-2023-353",
+      "title9",
+      "art-106",
+      "Artículo 106. Comisión de servicios."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title5",
+      "art-48",
+      "Artículo 48. Órgano de Coordinación Interinstitucional "
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title5",
+      "art-49",
+      "Artículo 49. Comisión Interdepartamental de Juventud de"
+    ],
+    [
+      "BOE-A-2009-807",
+      "title1",
+      "art-6",
+      "Artículo 6. Derechos de las personas en relación con lo"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title8",
+      "art-110",
+      "Artículo 110. Transferencia de la información, material"
+    ],
+    [
+      "BOE-A-2016-8275",
+      "title3",
+      "art-16",
+      "Artículo 16. Datos de origen administrativo."
     ]
   ],
   "agotamiento": [
@@ -36077,6 +36569,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-5",
       "Artículo 5. Régimen jurídico de la Agencia Tributaria."
+    ],
+    [
+      "BOE-A-2014-11805",
+      "title3",
+      "art-33",
+      "Artículo 33. Ventas en promoción o en oferta."
+    ],
+    [
+      "BOE-A-2003-9336",
+      "title6",
+      "art-70",
+      "Artículo 70. Régimen jurídico y de recursos."
     ]
   ],
   "agruparan": [
@@ -36413,6 +36917,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-143",
       "Artículo 143. Contenido mínimo de las disposiciones dis"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-112",
+      "Artículo 112. Régimen de fuera de ordenación o de norma"
     ]
   ],
   "agravado": [
@@ -37153,6 +37663,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-7",
       "Artículo 7. El agricultor o agricultora profesional."
+    ],
+    [
+      "BOE-A-2022-8832",
+      "title3",
+      "art-20",
+      "Artículo 20. Líneas de intervención de la Estrategia Va"
     ]
   ],
   "agricultor": [
@@ -38123,6 +38639,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-35",
       "Artículo 35. Promoción del turismo sostenible."
+    ],
+    [
+      "BOE-A-2016-4956",
+      "title2",
+      "art-8",
+      "Artículo 8. Cuota."
     ]
   ],
   "agrupada": [
@@ -38377,6 +38899,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-27",
       "Artículo 27. Promoción de la cultura y el deporte."
+    ],
+    [
+      "BOE-A-2018-8156",
+      "title2",
+      "art-13",
+      "Artículo 13. Implementación obligatoria de un sistema d"
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title6",
+      "art-43",
+      "Artículo 43. Planes cinegéticos de los cotos de caza."
     ]
   ],
   "agraviada": [
@@ -39733,6 +40267,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-60",
       "Artículo 60. La autonomía de los centros sostenidos con"
+    ],
+    [
+      "BOE-A-2022-9385",
+      "title6",
+      "art-116",
+      "Artículo 116. Autonomía pedagógica."
     ]
   ],
   "agilice": [
@@ -40447,6 +40987,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-35",
       "Artículo 35. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title7",
+      "art-99",
+      "Artículo 99. La cadena monte-industria."
     ]
   ],
   "agrifish": [
@@ -40925,6 +41471,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-77",
       "Artículo 77. Biodiversidad y sector forestal."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title1",
+      "art-8",
+      "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title5",
+      "art-86",
+      "Artículo 86. Pastoreo."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title11",
+      "art-122-quater",
+      "Artículo 122 quater. Del reconocimiento de las agrupaci"
     ]
   ],
   "agendas": [
@@ -41669,6 +42233,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title9",
       "art-108",
       "Artículo 108. Circunstancias agravantes, atenuantes y m"
+    ],
+    [
+      "BOE-A-2023-2979",
+      "title7",
+      "art-64",
+      "Artículo 64. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2010-19486",
+      "title6",
+      "art-39",
+      "Artículo 39. Sanciones."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title11",
+      "art-288",
+      "Artículo 288. Concurrencia de circunstancias modificati"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title11",
+      "art-289",
+      "Artículo 289. Circunstancias agravantes y atenuantes."
     ]
   ],
   "agonistas": [
@@ -42223,6 +42811,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-44",
       "Artículo 44. Clasificación y categorías."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-50",
+      "Artículo 50. Otras medidas de protección generales."
     ]
   ],
   "agotando": [
@@ -42489,6 +43083,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-277",
       "Artículo 277. Indivisibilidad de fincas, unidades, parc"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title7",
+      "art-106",
+      "Artículo 106. Indivisibilidad de las parcelas."
     ]
   ],
   "agroindustriales": [
@@ -42797,6 +43397,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title9",
       "art-108",
       "Artículo 108. Circunstancias agravantes, atenuantes y m"
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title11",
+      "art-289",
+      "Artículo 289. Circunstancias agravantes y atenuantes."
     ]
   ],
   "aguilas": [
@@ -43321,6 +43927,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-72",
       "Artículo 72. Canon por utilización de las instalaciones"
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones"
     ]
   ],
   "agrupandolas": [
@@ -44031,6 +44643,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-19",
       "Artículo 19. Derecho a la atención integral."
+    ],
+    [
+      "BOE-A-2026-13373",
+      "title1",
+      "art-7",
+      "Artículo 7. Competencia para la instrucción del procedi"
     ]
   ],
   "aguacero": [
@@ -44215,6 +44833,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-5",
       "Artículo 5. Ámbito territorial de los colegios."
+    ],
+    [
+      "BOE-A-2007-1893",
+      "title3",
+      "art-14",
+      "Artículo 14. Procedimiento."
     ]
   ],
   "aga226": [
@@ -45001,6 +45625,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-23",
       "Artículo 23. Garantía de especialización profesional a "
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title3",
+      "art-91",
+      "Artículo 91. Asistencia a niños, niñas y adolescentes."
     ]
   ],
   "agroclimaticas": [
@@ -45113,6 +45743,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-20",
       "Artículo 20. Financiación."
+    ],
+    [
+      "BOE-A-2025-717",
+      "title3",
+      "art-65",
+      "Artículo 65. Auditorios, teatros, cines y salones de ac"
+    ],
+    [
+      "BOE-A-2000-21563",
+      "title3",
+      "art-20",
+      "Artículo 20. Derecho de admisión."
     ]
   ],
   "agrios": [
@@ -45873,6 +46515,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2014-11171",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones"
+    ],
+    [
+      "BOE-A-2022-21019",
+      "title3",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 16/2015, de 23 de a"
     ]
   ],
   "aguardara": [
@@ -46483,6 +47137,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-11",
       "Artículo 11. Líneas de fondeo."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-35",
+      "Artículo 35. Utilización de perros."
     ]
   ],
   "aguardo": [
@@ -46497,6 +47157,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-31",
       "Artículo 31. Horario de caza."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-50",
+      "Artículo 50. Otras medidas de protección generales."
     ]
   ],
   "agilmente": [
@@ -47673,6 +48339,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-50",
       "Artículo 50. Otras medidas de protección."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-34",
+      "Artículo 34. Dispositivos auxiliares."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-35",
+      "Artículo 35. Utilización de perros."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title7",
+      "art-50",
+      "Artículo 50. Otras medidas de protección generales."
     ]
   ],
   "agonia": [
@@ -47853,6 +48537,52 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-102-bis",
       "Artículo 102 bis. Compromiso de consumo de productos de"
+    ]
+  ],
+  "aglomerantes": [
+    [
+      "BOE-A-2014-11171",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones"
+    ]
+  ],
+  "agruparlas": [
+    [
+      "BOE-A-2014-11171",
+      "title3",
+      "art-15",
+      "Artículo 15. Solicitudes de derechos mineros."
+    ]
+  ],
+  "agilizaran": [
+    [
+      "BOE-A-2013-11502",
+      "title7",
+      "art-41",
+      "Artículo 41. Illes Balears Film Commission."
+    ]
+  ],
+  "agredidas": [
+    [
+      "BOE-A-2026-13373",
+      "title1",
+      "art-4",
+      "Artículo 4. Sanciones administrativas."
+    ]
+  ],
+  "agrosilvopastoriles": [
+    [
+      "BOE-A-2012-11414",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de la Ley."
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title4",
+      "art-76",
+      "Artículo 76. Contenido de los planes."
     ]
   ]
 };

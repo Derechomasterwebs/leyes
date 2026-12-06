@@ -709,6 +709,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-25",
       "Artículo 25. Horario general de las actividades permane"
+    ],
+    [
+      "BOE-A-2000-21563",
+      "title1",
+      "art-5",
+      "Artículo 5. Condiciones técnicas de los establecimiento"
     ]
   ],
   "ilicitas": [
@@ -1167,6 +1173,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title7",
       "art-114-bis",
       "Artículo 114 bis. Colaboración interadministrativa en l"
+    ],
+    [
+      "BOE-A-2015-4747",
+      "title4",
+      "art-50",
+      "Artículo 50. Pérdida del derecho de uso."
+    ],
+    [
+      "BOE-A-2000-21563",
+      "title5",
+      "art-43",
+      "Artículo 43. Infracciones muy graves."
     ]
   ],
   "ilegal": [
@@ -4699,6 +4717,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-41",
       "Artículo 41. Decomisos."
+    ],
+    [
+      "BOE-A-2015-4790",
+      "title11",
+      "art-276",
+      "Artículo 276. Restablecimiento de la legalidad en edifi"
+    ],
+    [
+      "BOE-A-2012-11414",
+      "title13",
+      "art-136",
+      "Artículo 136. Decomisos."
     ]
   ],
   "ilicitos": [
@@ -5265,6 +5295,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title7",
       "art-79",
       "Artículo 79. Circunstancias de graduación."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title11",
+      "art-92",
+      "Artículo 92. Graduación de las sanciones."
     ]
   ],
   "ilustrisima": [
@@ -7453,6 +7489,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-41",
       "Artículo 41. Información de los bienes, productos y ser"
+    ],
+    [
+      "BOE-A-2007-13828",
+      "title1",
+      "art-10",
+      "Artículo 10. Requisitos para obtener la condición de be"
     ]
   ],
   "ilegitimos": [
@@ -8467,6 +8509,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title8",
       "art-188",
       "Artículo 188. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-5578",
+      "title2",
+      "art-19",
+      "Artículo 19. Derecho al honor, a la dignidad, a la inti"
     ]
   ],
   "ilmo": [
@@ -8839,6 +8887,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-123",
       "Artículo 123. Finalidad."
+    ],
+    [
+      "BOE-A-2021-12058",
+      "title5",
+      "art-34",
+      "Artículo 34. Dispositivos auxiliares."
     ]
   ],
   "ilevadas": [
