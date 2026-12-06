@@ -55,6 +55,24 @@ window.BOE_SEARCH_SHARDS["eg"] = {
       "title5",
       "art-38",
       "Artículo 38. Planes de estudios."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title4",
+      "art-66",
+      "Artículo 66. Objetivos y fines."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title4",
+      "art-71",
+      "Artículo 71. Comisión del Sistema Público Universitario"
+    ],
+    [
+      "BOE-A-2003-8336",
+      "title4",
+      "art-24",
+      "Artículo 24. Competencias."
     ]
   ],
   "egbcj": [
@@ -109,6 +127,12 @@ window.BOE_SEARCH_SHARDS["eg"] = {
       "title3",
       "art-20",
       "Artículo 20. Líneas de intervención de la Estrategia Va"
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title4",
+      "art-66",
+      "Artículo 66. Objetivos y fines."
     ]
   ],
   "eguia": [

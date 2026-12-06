@@ -181,6 +181,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title7",
       "art-131",
       "Artículo 131. Infracciones leves."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Decreto Legislativo 1/2004"
     ]
   ],
   "dara": [
@@ -7069,6 +7075,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title2",
+      "art-9",
+      "Artículo 9. Principio de equivalencia y determinación d"
+    ],
+    [
+      "BOE-A-2023-9958",
+      "title1",
+      "art-4",
+      "Artículo 4. Clases y cuantía de las ayudas, medidas y r"
+    ],
+    [
+      "BOE-A-2023-9958",
+      "title3",
+      "art-8",
+      "Artículo 8. Cuantía de las ayudas y peritación de los d"
     ]
   ],
   "dato": [
@@ -11399,6 +11423,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2026-1258",
+      "title2",
+      "art-24",
+      "Artículo 24. Tramitación del Programa de Participación "
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-1",
+      "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
+    ],
+    [
+      "BOE-A-2019-750",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley Foral 10/2010, de 10"
     ]
   ],
   "dada": [
@@ -12723,6 +12765,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title7",
+      "art-118",
+      "Artículo 118. Acceso a la información."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title7",
+      "art-93",
+      "Artículo 93. Derechos, deberes y prohibiciones de las p"
     ]
   ],
   "danoso": [
@@ -13639,6 +13693,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación parcial del Texto Refundido de"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title9",
+      "art-117",
+      "Artículo 117. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title1",
+      "art-7",
+      "Artículo 7. Negocios jurídicos excluidos."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Decreto Legislativo 1/2004"
     ]
   ],
   "darsele": [
@@ -13671,6 +13743,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title8",
       "art-94",
       "Artículo 94. Propuesta de resolución."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-19",
+      "Artículo 19. Condiciones especiales de compatibilidad."
     ]
   ],
   "daria": [
@@ -13745,6 +13823,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title8",
       "art-115",
       "Artículo 115. Instrucción del procedimiento de creación"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-57",
+      "Artículo 57. Admisibilidad de variantes."
     ]
   ],
   "dandoles": [
@@ -15297,6 +15381,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-93",
+      "Artículo 93. Efectos de la inclusión en el Listado de e"
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos."
     ]
   ],
   "dacion": [
@@ -15713,6 +15815,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title11",
       "art-86",
       "Artículo 86. Dación en pago."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title6",
+      "art-81",
+      "Artículo 81. Segundas y sucesivas transmisiones forzosa"
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-6",
+      "Artículo 6. Tipos de gravamen en la modalidad de Transm"
+    ],
+    [
+      "BOE-A-2019-750",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley Foral 10/2010, de 10"
     ]
   ],
   "danosa": [
@@ -16019,6 +16139,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title7",
       "art-67",
       "Artículo 67. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title12",
+      "art-178",
+      "Artículo 178. Medidas cautelares."
     ]
   ],
   "danar": [
@@ -16429,6 +16555,36 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-62",
       "Artículo 62."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-89",
+      "Artículo 89. Régimen de protección general. Prohibicion"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-110",
+      "Artículo 110. Liberación de especies no autóctonas."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-7",
+      "Artículo 7. Régimen general de protección."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-33",
+      "Artículo 33. Sostenibilidad de los recursos."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title5",
+      "art-77",
+      "Artículo 77. Graves."
     ]
   ],
   "danando": [
@@ -17353,6 +17509,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-24",
       "Artículo 24. Régimen de funcionamiento de la Junta gene"
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title5",
+      "art-85",
+      "Artículo 85. Retirada de armas o medios y ocupación de "
     ]
   ],
   "dandole": [
@@ -17673,6 +17835,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-35",
       "Artículo 35. Solicitudes imprecisas."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title2",
+      "art-25",
+      "Artículo 25. Procedimiento de cambio de denominación o "
     ]
   ],
   "danen": [
@@ -17783,6 +17951,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-15",
       "Artículo 15. Modificación de la Ley 7/1995, de 6 de abr"
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-52",
+      "Artículo 52. Medios auxiliares de caza."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title5",
+      "art-75",
+      "Artículo 75. Muy graves."
     ]
   ],
   "danada": [
@@ -17863,6 +18043,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-9",
       "Artículo 9. Derecho de realojamiento de titulares de vi"
+    ],
+    [
+      "BOE-A-1999-17140",
+      "title5",
+      "art-51",
+      "Artículo 51. Obligación de restauración."
+    ],
+    [
+      "BOE-A-2023-9958",
+      "title3",
+      "art-10",
+      "Artículo 10. Alojamiento provisional."
     ]
   ],
   "danado": [
@@ -18045,6 +18237,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-16",
       "Artículo 16. Deducciones y bonificaciones en la cuota í"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-78",
+      "Artículo 78. Restauración de zonas forestales incendiad"
     ]
   ],
   "damasquinados": [
@@ -18497,6 +18695,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title11",
       "art-277",
       "Artículo 277. Restablecimiento de la legalidad en otros"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-78",
+      "Artículo 78. Restauración de zonas forestales incendiad"
     ]
   ],
   "data": [
@@ -19899,6 +20103,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-15",
       "Artículo 15. Servicios periféricos del Instituto Social"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-85",
+      "Artículo 85. Cuota tributaria."
     ]
   ],
   "dactilares": [
@@ -20565,6 +20775,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-156",
       "Artículo 156. Formas de ejercicio."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title6",
+      "art-61",
+      "Artículo 61. Selección de adjudicatarios de vivienda pr"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title6",
+      "art-81",
+      "Artículo 81. Segundas y sucesivas transmisiones forzosa"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title9",
+      "art-115",
+      "Artículo 115. Clasificación de las infracciones en mate"
     ]
   ],
   "danaus": [

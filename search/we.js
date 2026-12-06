@@ -1065,6 +1065,18 @@ window.BOE_SEARCH_SHARDS["we"] = {
       "title2",
       "art-7",
       "Artículo 7. Mapas de localización de restos."
+    ],
+    [
+      "BOE-A-2026-1258",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-11",
+      "Artículo 11. Mapa de fosas."
     ]
   ],
   "western": [

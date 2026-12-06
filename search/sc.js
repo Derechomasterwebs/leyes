@@ -873,6 +873,12 @@ window.BOE_SEARCH_SHARDS["sc"] = {
       "title1",
       "art-9",
       "Artículo 9. Régimen presupuestario, económico-financier"
+    ],
+    [
+      "BOE-A-2020-5648",
+      "title3",
+      "art-10",
+      "Artículo 10. Donaciones para contribuir a la financiaci"
     ]
   ]
 };

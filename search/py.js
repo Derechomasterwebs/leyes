@@ -685,6 +685,12 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title4",
       "art-15",
       "Artículo 15. Jóvenes emprendedores."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Decreto Legislativo 1/2004"
     ]
   ],
   "pymes": [
@@ -1311,6 +1317,60 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title3",
       "art-11",
       "Artículo 11. Funciones de Financiación, Aseguramiento y"
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title2",
+      "art-21",
+      "Artículo 21. Transferencia e intercambio del conocimien"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title3",
+      "art-9",
+      "Artículo 9. Contratación del sector público."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-59",
+      "Artículo 59. Promoción de la actividad económica e impu"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-170-bis",
+      "Artículo 170 bis. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title2",
+      "art-6-bis",
+      "Artículo 6 bis. Contenido del Plan sectorial eólico de "
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-88",
+      "Artículo 88. Portal de Contratación de Navarra."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-119",
+      "Artículo 119. Junta de Contratación Pública."
+    ],
+    [
+      "BOE-A-2025-1392",
+      "title3",
+      "art-16",
+      "Artículo 16. Comunidades de energías renovables."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Decreto Legislativo 1/2004"
     ]
   ],
   "pygmaeus": [

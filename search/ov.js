@@ -801,6 +801,24 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title3",
       "art-10",
       "Artículo 10. Modificación de la Ley 16/2015, de 23 de a"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-69",
+      "Artículo 69. Apoyo a los sectores agrícola, ganadero, p"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-85",
+      "Artículo 85. Cuota tributaria."
     ]
   ],
   "ovalos": [
@@ -1115,6 +1133,24 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title3",
       "art-44",
       "Artículo 44. Cátedra Interdisciplinar de la Diversidad "
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title3",
+      "art-22",
+      "Artículo 22. Observatorio y Consejo Social para el Reto"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-40",
+      "Artículo 40. Atención a las personas mayores y al envej"
+    ],
+    [
+      "BOE-A-2003-7404",
+      "title5",
+      "art-35",
+      "Artículo 35. Consejo Asesor de Bienestar Social del Pri"
     ]
   ],
   "overa": [

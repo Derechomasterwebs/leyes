@@ -527,6 +527,12 @@ window.BOE_SEARCH_SHARDS["fc"] = {
       "title2",
       "art-1-2",
       "Artículo 1. Vehículos subvencionables."
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-1",
+      "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
     ]
   ],
   "fchv": [
@@ -541,6 +547,12 @@ window.BOE_SEARCH_SHARDS["fc"] = {
       "title2",
       "art-1-2",
       "Artículo 1. Vehículos subvencionables."
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-1",
+      "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
     ]
   ],
   "fcc": [

@@ -691,6 +691,12 @@ window.BOE_SEARCH_SHARDS["uc"] = {
       "title3",
       "art-40",
       "Artículo 40. Modificaciones del Decreto-ley 4/2022, de "
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title4",
+      "art-34",
+      "Artículo 34. Resolución de la autorización administrati"
     ]
   ],
   "ucranianas": [

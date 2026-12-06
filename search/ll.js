@@ -8045,6 +8045,78 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-8",
       "Artículo 8. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-2026-1258",
+      "title2",
+      "art-20",
+      "Artículo 20. Seguimiento y evaluación de las políticas "
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title4",
+      "art-28",
+      "Artículo 28. Condiciones para la venta de productos u o"
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title3",
+      "art-40",
+      "Artículo 40. Servicio de atención de llamadas de emerge"
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title3",
+      "art-41",
+      "Artículo 41. Centro de gestión de emergencias."
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title3",
+      "art-41-bis",
+      "Artículo 41 bis. Funciones del Centro de Gestión de Eme"
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title3",
+      "art-41-ter",
+      "Artículo 41 ter. Recogida y tratamiento de datos en el "
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title4",
+      "art-56",
+      "Artículo 56. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title5",
+      "art-60",
+      "Artículo 60. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-15545",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2007-15545",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad del servicio."
+    ],
+    [
+      "BOE-A-2007-15545",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones del servicio."
+    ],
+    [
+      "BOE-A-2007-15545",
+      "title1",
+      "art-4",
+      "Artículo 4. Características de la prestación del servic"
     ]
   ],
   "llevando": [
@@ -8869,6 +8941,30 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-11",
       "Artículo 11. Efectos del proceso de reestructuración pa"
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title5",
+      "art-93",
+      "Artículo 93. Seguimiento y evaluación del estado de sal"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores de la política de vivie"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title7",
+      "art-89",
+      "Artículo 89. Principios para la gestión del parque públ"
+    ],
+    [
+      "BOE-A-2025-1392",
+      "title5",
+      "art-44",
+      "Artículo 44. Declaración de utilidad pública de los pro"
     ]
   ],
   "llevan": [
@@ -10595,6 +10691,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title9",
       "art-115",
       "Artículo 115. Selección de personal funcionario interin"
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title5",
+      "art-99",
+      "Artículo 99. Prescripción."
     ]
   ],
   "llegue": [
@@ -13903,6 +14005,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-9",
       "Artículo 9. Los departamentos de la Administración de l"
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title4",
+      "art-87",
+      "Artículo 87. Régimen jurídico de la transferencia de co"
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title4",
+      "art-95",
+      "Artículo 95. Régimen jurídico de la encomienda de gesti"
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title8",
+      "art-187",
+      "Artículo 187. Cesiones gratuitas."
     ]
   ],
   "llegasen": [
@@ -15289,6 +15409,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-57",
       "Artículo 57. Incompatibilidades, incapacidades y prohib"
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title4",
+      "art-49",
+      "Artículo 49. Participación local en instalaciones de ge"
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title8",
+      "art-189",
+      "Artículo 189. Permutas."
     ]
   ],
   "llegado": [
@@ -16247,6 +16385,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-22",
       "Artículo 22. Trámites especiales para la concesión de l"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-17",
+      "Artículo 17. Solvencia técnica o profesional."
     ]
   ],
   "lleguen": [
@@ -17089,6 +17233,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-134",
       "Artículo 134."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-42",
+      "Artículo 42. De los espacios protegidos Red Natura 2000"
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title2",
+      "art-31",
+      "Artículo 31. Derecho a la información y participación."
     ]
   ],
   "llegaren": [
@@ -17121,6 +17277,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-181",
       "Artículo 181."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-166",
+      "Artículo 166. Contratación conjunta de proyecto y obra."
     ]
   ],
   "llegara": [
@@ -17483,6 +17645,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title11",
       "art-160",
       "Artículo 160. Suspensión de funciones."
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title6",
+      "art-106",
+      "Artículo 106. Ejecución de avales."
     ]
   ],
   "llengua": [
@@ -17787,6 +17955,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-18",
       "Artículo 18. Elaboración, implantación, modificación y "
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title9",
+      "art-54-bis",
+      "Artículo 54 bis. Fomento de la actividad comercial en l"
     ]
   ],
   "llamada": [
@@ -18587,6 +18761,60 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-101",
       "Artículo 101. Prescripción."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title4",
+      "art-28",
+      "Artículo 28. Condiciones para la venta de productos u o"
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title4",
+      "art-29",
+      "Artículo 29. Prohibición de la venta en cadena o en pir"
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title5",
+      "art-99",
+      "Artículo 99. Prescripción."
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title5",
+      "art-59",
+      "Artículo 59. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title5",
+      "art-60",
+      "Artículo 60. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-15545",
+      "title1",
+      "art-12",
+      "Artículo 12. Acuerdos de colaboración."
+    ],
+    [
+      "BOE-A-2007-15545",
+      "title4",
+      "art-34",
+      "Artículo 34. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-15545",
+      "title4",
+      "art-38",
+      "Artículo 38. Responsabilidad de las infracciones."
     ]
   ],
   "llamamientos": [
@@ -19689,6 +19917,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-26",
       "Artículo 26. Aprobación y comunicación de las bases de "
+    ],
+    [
+      "BOE-A-2026-1258",
+      "title2",
+      "art-20",
+      "Artículo 20. Seguimiento y evaluación de las políticas "
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "llamados": [
@@ -20303,6 +20543,36 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-101",
       "Artículo 101. Prescripción."
+    ],
+    [
+      "BOE-A-2026-1258",
+      "title2",
+      "art-21",
+      "Artículo 21. Disposiciones comunes sobre los procesos d"
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title5",
+      "art-99",
+      "Artículo 99. Prescripción."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-55",
+      "Artículo 55. Limitaciones y prohibiciones en beneficio "
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title5",
+      "art-78",
+      "Artículo 78. Muy graves."
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title1",
+      "art-3",
+      "Artículo 3. Acción pública en materia de protección civ"
     ]
   ],
   "llamando": [
@@ -21611,6 +21881,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-90",
       "Artículo 90. Caducidad."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title4",
+      "art-37",
+      "Artículo 37. Comisión técnica de memoria democrática."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title4",
+      "art-41",
+      "Artículo 41. Colaboración con las comunidades autónomas"
     ]
   ],
   "llevare": [
@@ -22061,6 +22343,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title10",
       "art-67",
       "Artículo 67. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title3",
+      "art-74",
+      "Artículo 74. Pagos a justificar."
     ]
   ],
   "llenado": [
@@ -23149,6 +23437,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-109",
       "Artículo 109."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title8",
+      "art-174",
+      "Artículo 174. Adquisición de bienes."
     ]
   ],
   "llano": [
@@ -24287,6 +24581,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title10",
       "art-167",
       "Artículo 167. Tramitación anticipada."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title6",
+      "art-45",
+      "Artículo 45. Concurrencia de utilidades o interés públi"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-115",
+      "Artículo 115. Fijación de precios en el caso de modific"
     ]
   ],
   "llegan": [
@@ -24799,6 +25105,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title4",
+      "art-20",
+      "Artículo 20. Impactos principales del cambio climático."
     ]
   ],
   "llego": [
@@ -25873,6 +26185,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title8",
       "art-47",
       "Artículo 47. Prohibiciones."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title2",
+      "art-7",
+      "Artículo 7. Libertad de ejercicio y títulos habilitante"
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-55",
+      "Artículo 55. Limitaciones y prohibiciones en beneficio "
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title5",
+      "art-78",
+      "Artículo 78. Muy graves."
     ]
   ],
   "llevandolas": [

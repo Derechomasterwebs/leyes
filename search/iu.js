@@ -100,5 +100,13 @@ window.BOE_SEARCH_SHARDS["iu"] = {
       "art-9",
       "Artículo 9. Fondo interinsular de financiación de servi"
     ]
+  ],
+  "iuf": [
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-77",
+      "Artículo 77. Medidas de seguridad y defensa de los mont"
+    ]
   ]
 };

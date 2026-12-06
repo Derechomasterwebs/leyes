@@ -7797,6 +7797,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-141",
       "Artículo 141. Modificación de la Ley 26/2009 para la su"
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-1",
+      "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
     ]
   ],
   "busquen": [
@@ -7865,6 +7871,24 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-32",
       "Artículo 32. Recomendaciones."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-51",
+      "Artículo 51. Promoción del deporte."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-106",
+      "Artículo 106. Condiciones especiales de ejecución del c"
+    ],
+    [
+      "BOE-A-2025-1392",
+      "title3",
+      "art-25",
+      "Artículo 25. Derecho de superficie."
     ]
   ],
   "buscador": [
@@ -8095,6 +8119,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title11",
       "art-54",
       "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "bultos": [
@@ -9709,6 +9739,30 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-31",
       "Artículo 31. La gestión económica."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-78",
+      "Artículo 78. Restauración de zonas forestales incendiad"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-87",
+      "Artículo 87. Procedimiento."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title2",
+      "art-8",
+      "Artículo 8. El Instituto Balear de la Energía."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title7",
+      "art-94",
+      "Artículo 94. Sanciones."
     ]
   ],
   "busquedas": [
@@ -10327,6 +10381,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-13",
       "Artículo 13. Técnicas terapéuticas en el preembrión."
+    ],
+    [
+      "BOE-A-2020-5648",
+      "title2",
+      "art-8",
+      "Artículo 8. Medidas para impulsar la búsqueda de famili"
     ]
   ],
   "bucodental": [
@@ -10895,6 +10955,24 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-8",
       "Artículo 8. Objetivos específicos de los Planes de Gest"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-69",
+      "Artículo 69. Apoyo a los sectores agrícola, ganadero, p"
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title5",
+      "art-99",
+      "Artículo 99. Planes anuales para la prevención, vigilan"
+    ],
+    [
+      "BOE-A-2003-8336",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones."
     ]
   ],
   "buscaran": [
@@ -11865,6 +11943,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-95",
       "Artículo 95. Patrimonio Arqueológico Sumergido."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title7",
+      "art-72",
+      "Artículo 72. Hecho imponible."
     ]
   ],
   "bucle": [
@@ -11977,6 +12061,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title8",
       "art-147",
       "Artículo 147."
+    ],
+    [
+      "BOE-A-2026-1258",
+      "title2",
+      "art-12",
+      "Artículo 12. Concepto."
     ]
   ],
   "burocraticas": [
@@ -12009,6 +12099,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores de la ley."
+    ],
+    [
+      "BOE-A-2026-1258",
+      "title2",
+      "art-15",
+      "Artículo 15. Iniciativa ciudadana para proponer polític"
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title9",
+      "art-54-bis",
+      "Artículo 54 bis. Fomento de la actividad comercial en l"
     ]
   ],
   "bujias": [
@@ -12197,6 +12299,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-19",
       "Artículo 19. Fomento del sector audiovisual."
+    ],
+    [
+      "BOE-A-2023-9958",
+      "title4",
+      "art-29",
+      "Artículo 29. Actuaciones en memoria y dignidad de las v"
+    ],
+    [
+      "BOE-A-2019-466",
+      "title2",
+      "art-9",
+      "Artículo 9. Acciones y medidas para la reparación y el "
     ]
   ],
   "buzon": [
@@ -13407,6 +13521,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-22",
       "Artículo 22. Promoción."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title4",
+      "art-28",
+      "Artículo 28. Condiciones para la venta de productos u o"
     ]
   ],
   "bubalus": [
@@ -13625,6 +13745,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title6",
+      "art-108",
+      "Artículo 108. Unidad mínima de cultivo y forestal."
     ]
   ],
   "burgo": [
@@ -13857,6 +13983,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title7",
       "art-51",
       "Artículo 51. Medidas de protección para determinadas es"
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-55",
+      "Artículo 55. Limitaciones y prohibiciones en beneficio "
     ]
   ],
   "butlletin": [
@@ -14039,6 +14171,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title5",
       "art-49",
       "Artículo 49."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title5",
+      "art-76",
+      "Artículo 76. Leves."
     ]
   ]
 };

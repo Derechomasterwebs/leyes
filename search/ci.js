@@ -4811,6 +4811,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-26",
       "Artículo 26. Efectos de la valoración contable diferent"
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-6",
+      "Artículo 6. Tipos de gravamen en la modalidad de Transm"
     ]
   ],
   "ciudadano": [
@@ -22985,6 +22991,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-21",
       "Artículo 21. Reserva de viviendas de futura construcció"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title4",
+      "art-40",
+      "Artículo 40. Devengo."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title9",
+      "art-113",
+      "Artículo 113. Clasificación de las infracciones en mate"
     ]
   ],
   "citara": [
@@ -24555,6 +24579,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-34",
       "Artículo 34. Eficacia en la Comunidad Autónoma de La Ri"
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title2",
+      "art-18",
+      "Artículo 18. Venta en subasta pública."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-59",
+      "Artículo 59. Refugios de pesca."
     ]
   ],
   "circunscrita": [
@@ -24689,6 +24725,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-70",
       "Artículo 70. Títulos."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title3",
+      "art-68",
+      "Artículo 68. Potestades de la comarca."
     ]
   ],
   "ciclica": [
@@ -29215,6 +29257,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title10",
+      "art-133",
+      "Artículo 133. Beneficios fiscales."
     ]
   ],
   "cigarritos": [
@@ -29421,6 +29469,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 1/2011, de 21 de ene"
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title2",
+      "art-4",
+      "Artículo 4. Conceptos y definiciones de labores del tab"
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title2",
+      "art-6",
+      "Artículo 6. Exenciones."
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title6",
+      "art-12",
+      "Artículo 12. Tipos de gravamen."
     ]
   ],
   "cigarros": [
@@ -29699,6 +29765,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 1/2011, de 21 de ene"
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title2",
+      "art-4",
+      "Artículo 4. Conceptos y definiciones de labores del tab"
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title2",
+      "art-6",
+      "Artículo 6. Exenciones."
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title5",
+      "art-11",
+      "Artículo 11. Determinación de la base imponible."
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title6",
+      "art-12",
+      "Artículo 12. Tipos de gravamen."
     ]
   ],
   "circunscripciones": [
@@ -30361,6 +30451,36 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-10",
       "Artículo 10. Juntas Electorales."
+    ],
+    [
+      "BOE-A-1987-9475",
+      "title6",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1987-9475",
+      "title6",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1987-9475",
+      "title6",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-1987-9475",
+      "title7",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-1987-9475",
+      "title7",
+      "art-49",
+      "Artículo 49."
     ]
   ],
   "circunscripcion": [
@@ -31433,6 +31553,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-24",
       "Artículo 24. Protección de la persona denunciante."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title3",
+      "art-34",
+      "Artículo 34. Derechos del estudiantado."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title6",
+      "art-40",
+      "Artículo 40. Alcance y régimen jurídico de la actividad"
     ]
   ],
   "civica": [
@@ -31711,6 +31843,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Descripción y objetivos."
+    ],
+    [
+      "BOE-A-2007-20348",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto y finalidad."
     ]
   ],
   "cinegeticos": [
@@ -36043,6 +36181,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-80",
       "Artículo 80. Plazos de prescripción."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-174",
+      "Artículo 174. Responsabilidad por vicios."
     ]
   ],
   "citacion": [
@@ -37085,6 +37229,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-14",
       "Artículo 14. Tipo de gravamen en la modalidad de transm"
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-6",
+      "Artículo 6. Tipos de gravamen en la modalidad de Transm"
     ]
   ],
   "citan": [
@@ -39649,6 +39799,42 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title12",
       "art-125",
       "Artículo 125. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-52",
+      "Artículo 52. Líneas de actuación."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-40",
+      "Artículo 40. Atención a las personas mayores y al envej"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-49",
+      "Artículo 49. Promoción de la cultura."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-66",
+      "Artículo 66. Dinamización de los sistemas agroecológico"
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title3",
+      "art-23",
+      "Artículo 23. Venta de excedentes."
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title7",
+      "art-36",
+      "Artículo 36. Medidas específicas de mitigación por área"
     ]
   ],
   "cigarrillos": [
@@ -40179,6 +40365,42 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-15",
       "Artículo 15. Derecho al patrocinio."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title7",
+      "art-65",
+      "Artículo 65. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title2",
+      "art-4",
+      "Artículo 4. Conceptos y definiciones de labores del tab"
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title2",
+      "art-6",
+      "Artículo 6. Exenciones."
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title4",
+      "art-9",
+      "Artículo 9. Sujetos pasivos y responsables del impuesto"
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title6",
+      "art-12",
+      "Artículo 12. Tipos de gravamen."
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title10",
+      "art-19",
+      "Artículo 19. Infracciones y sanciones."
     ]
   ],
   "cientificos": [
@@ -42953,6 +43175,42 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores de la ley."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title7",
+      "art-123",
+      "Artículo 123. Parques agrarios."
+    ],
+    [
+      "BOE-A-2018-5393",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title3",
+      "art-68",
+      "Artículo 68. Fases del procedimiento de la gestión de l"
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title2",
+      "art-11",
+      "Artículo 11. Creación de nuevos municipios."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title2",
+      "art-15",
+      "Artículo 15. Procedimiento de alteración de términos mu"
+    ],
+    [
+      "BOE-A-2014-7534",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios básicos."
     ]
   ],
   "circos": [
@@ -43021,6 +43279,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-11",
+      "Artículo 11. Tenencia y cría en cautividad de fauna sil"
     ]
   ],
   "ciclomotores": [
@@ -43749,6 +44013,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-64",
       "Artículo 64. Deducciones por inversiones en instalacion"
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title5",
+      "art-63",
+      "Artículo 63. Alquiler, adquisición y otras formas de te"
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-1",
+      "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
     ]
   ],
   "cinegeticas": [
@@ -45081,6 +45357,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-9",
       "Artículo 9. Autorizaciones municipales."
+    ],
+    [
+      "BOE-A-2020-5648",
+      "title3",
+      "art-10",
+      "Artículo 10. Donaciones para contribuir a la financiaci"
+    ],
+    [
+      "BOE-A-2019-750",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley Foral 10/2010, de 10"
     ]
   ],
   "cios": [
@@ -45307,6 +45595,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios informadores del sistema univers"
+    ],
+    [
+      "BOE-A-2007-20348",
+      "title1",
+      "art-12",
+      "Artículo 12. El Consejo de participación."
+    ],
+    [
+      "BOE-A-2019-3309",
+      "title2",
+      "art-8",
+      "Artículo 8. Sistema de bonificación."
     ]
   ],
   "circuito": [
@@ -46005,6 +46311,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-30",
       "Artículo 30. Contenido del Plan."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title8",
+      "art-140",
+      "Artículo 140. Actuaciones de información y promoción."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title8",
+      "art-143",
+      "Artículo 143. La venta de proximidad."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 3/2002, de 20 de may"
     ]
   ],
   "circunstanciada": [
@@ -46289,6 +46619,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-9",
       "Artículo 9. Obligaciones específicas de información de "
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title8",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-2018-5393",
+      "title2",
+      "art-32",
+      "Artículo 32. Transparencia en la información de relevan"
     ]
   ],
   "cincos": [
@@ -46995,6 +47337,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-169",
+      "Artículo 169. Cuota tributaria."
     ]
   ],
   "cifrada": [
@@ -47141,6 +47489,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title9",
       "art-114",
       "Artículo 114. Estructura de los puestos de trabajo."
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title2",
+      "art-35",
+      "Artículo 35. Definición."
     ]
   ],
   "circulo": [
@@ -49665,6 +50019,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title5",
+      "art-67",
+      "Artículo 67. Vehículos de combustión interna."
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title8",
+      "art-16",
+      "Artículo 16. Irregularidades en la circulación en régim"
     ]
   ],
   "circenses": [
@@ -51477,6 +51843,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-130",
       "Artículo 130. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title8",
+      "art-15",
+      "Artículo 15. Circulación de las labores del tabaco."
     ]
   ],
   "cigarrillo": [
@@ -51509,6 +51881,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-127",
       "Artículo 127. Porcentajes de pérdidas admisibles."
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title2",
+      "art-4",
+      "Artículo 4. Conceptos y definiciones de labores del tab"
     ]
   ],
   "circunscribiera": [
@@ -52053,6 +52431,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-147",
       "Artículo 147. Discrepancias."
+    ],
+    [
+      "BOE-A-2018-5393",
+      "title2",
+      "art-27",
+      "Artículo 27. Transparencia en la contratación pública."
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title2",
+      "art-26",
+      "Artículo 26. Resolución, plazo para resolver, notificac"
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title8",
+      "art-134",
+      "Artículo 134. Reparos."
     ]
   ],
   "cite": [
@@ -52175,6 +52571,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-8",
       "Artículo 8. Deberes de las personas usuarias de los ser"
+    ],
+    [
+      "BOE-A-2018-5393",
+      "title1",
+      "art-21",
+      "Artículo 21. Condiciones para la reutilización."
     ]
   ],
   "cinendose": [
@@ -52335,6 +52737,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title9",
       "art-110",
       "Artículo 110. Procedimiento de clausura de actividades."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-60",
+      "Artículo 60. Prescripciones técnicas."
     ]
   ],
   "citando": [
@@ -53329,6 +53737,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-14",
       "Artículo 14. Tecnologías de la información y la comunic"
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title2",
+      "art-12",
+      "Artículo 12. Modalidades de impartición de las enseñanz"
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title4",
+      "art-76",
+      "Artículo 76. Modelo de ciberseguridad de las universida"
     ]
   ],
   "circulada": [
@@ -53801,6 +54221,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-46",
       "Artículo 46."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-55",
+      "Artículo 55. Limitaciones y prohibiciones en beneficio "
     ]
   ],
   "circunscriba": [
@@ -53923,6 +54349,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-9",
       "Artículo 9. Ámbito material y personal de aplicación de"
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title5",
+      "art-33",
+      "Artículo 33. Reconocimiento e inscripción."
     ]
   ],
   "circulados": [
@@ -54119,6 +54551,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-70",
+      "Artículo 70. Apoyo a las producciones locales y el cons"
     ]
   ],
   "citi": [
@@ -54495,6 +54933,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-28",
       "Artículo 28. Derechos relacionados con el acceso a la a"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-43",
+      "Artículo 43. Alteración de la delimitación de un espaci"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-44",
+      "Artículo 44. Pérdida de la categoría de espacio natural"
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title5",
+      "art-26",
+      "Artículo 26. Consejo Andaluz del Clima."
     ]
   ],
   "cin": [
@@ -55429,6 +55885,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-9",
       "Artículo 9. Determinación de las zonas de gran afluenci"
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title5",
+      "art-38",
+      "Artículo 38. Determinación de los municipios turísticos"
     ]
   ],
   "cierres": [
@@ -58407,6 +58869,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title4",
+      "art-26",
+      "Artículo 26. Zonas rurales periurbanas."
+    ],
+    [
+      "BOE-A-1999-17140",
+      "title1",
+      "art-3",
+      "Artículo 3. Zona de Influencia Forestal."
     ]
   ],
   "cinematograficos": [
@@ -59165,6 +59639,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-16",
       "Artículo 16. Ahorro energético y fomento de materiales "
+    ],
+    [
+      "BOE-A-2026-423",
+      "title3",
+      "art-32",
+      "Artículo 32. Energía y sostenibilidad ambiental y conec"
     ]
   ],
   "citarle": [
@@ -59385,6 +59865,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-160",
       "Artículo 160. El contrato de agente urbanizador."
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title2",
+      "art-45",
+      "Artículo 45. Créditos presupuestarios."
     ]
   ],
   "circunstancialmente": [
@@ -61739,6 +62225,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-73",
       "Artículo 73. Propuesta de resolución y trámite de audie"
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title4",
+      "art-54",
+      "Artículo 54. Parámetros urbanísticos."
     ]
   ],
   "cito": [
@@ -62487,6 +62979,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-3-45",
       "Artículo 3.10-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "ciruelas": [
@@ -63287,6 +63785,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title6",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "circense": [
@@ -63833,6 +64337,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-15",
       "Artículo 15. Limitaciones y restricciones en el acceso "
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title5",
+      "art-38",
+      "Artículo 38. Determinación de los municipios turísticos"
     ]
   ],
   "cicera": [
@@ -63909,6 +64419,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title8",
       "art-221",
       "Artículo 221. Reglas para determinar la cuantía de las "
+    ],
+    [
+      "BOE-A-2019-466",
+      "title1",
+      "art-3",
+      "Artículo 3. Día de recuerdo y homenaje a la democracia."
     ]
   ],
   "cifica": [
@@ -64455,6 +64971,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-13",
       "Artículo 13. Medidas relativas al disfrute de vacacione"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title1",
+      "art-8",
+      "Artículo 8. Encargos a entes instrumentales."
     ]
   ],
   "cinematografo": [
@@ -64471,6 +64993,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de semillas, plantas de vivero y v"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "citaam": [
@@ -66583,6 +67111,54 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-58",
       "Artículo 58. Derechos de los propietarios en suelo urba"
+    ]
+  ],
+  "cisexual": [
+    [
+      "BOE-A-2018-1549",
+      "title5",
+      "art-62",
+      "Artículo 62. Infracciones muy graves."
+    ]
+  ],
+  "ciudania": [
+    [
+      "BOE-A-2024-11191",
+      "title7",
+      "art-81",
+      "Artículo 81. Investigación, experimentación e innovació"
+    ]
+  ],
+  "cigarrera": [
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ]
+  ],
+  "cimbarra": [
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ]
+  ],
+  "circundan": [
+    [
+      "BOE-A-2026-423",
+      "title4",
+      "art-39",
+      "Artículo 39. Medidas para la eliminación de la infraviv"
+    ]
+  ],
+  "cino": [
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-1",
+      "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
     ]
   ]
 };

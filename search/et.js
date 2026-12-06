@@ -5787,6 +5787,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-6",
       "Artículo 6. Función de prevención."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title3",
+      "art-36",
+      "Artículo 36. Deberes del estudiantado."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-12",
+      "Artículo 12. Exhumaciones."
     ]
   ],
   "etnologico": [
@@ -6293,6 +6305,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title7",
       "art-64",
       "Artículo 64. Adecuación del planeamiento."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title5",
+      "art-99",
+      "Artículo 99. Agrocultura en explotaciones agrarias pref"
     ]
   ],
   "eticos": [
@@ -9271,6 +9295,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios de actuación."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-38",
+      "Artículo 38. Atención a la infancia y a las familias."
+    ],
+    [
+      "BOE-A-2019-858",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de víctimas canarias."
     ]
   ],
   "etilico": [
@@ -9809,6 +9845,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidades de la actividad en materia de o"
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title4",
+      "art-72",
+      "Artículo 72. Servicios ambientales de los montes."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-21",
+      "Artículo 21. Rutas de memoria democrática de Aragón."
     ]
   ],
   "etias": [
@@ -11161,6 +11209,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-9",
       "Artículo 9. Derechos relacionados con la confidencialid"
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "etnicidad": [
@@ -11393,6 +11453,24 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2014-8608",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas contra la transfobia."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2003-7404",
+      "title5",
+      "art-35",
+      "Artículo 35. Consejo Asesor de Bienestar Social del Pri"
     ]
   ],
   "etanol": [
@@ -11965,6 +12043,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title2",
+      "art-9",
+      "Artículo 9. Acciones y medidas para la reparación y el "
     ]
   ],
   "etnicos": [
@@ -12827,6 +12911,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-62",
+      "Artículo 62. Bienestar animal."
     ]
   ],
   "etologia": [
@@ -13555,6 +13645,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title5",
       "art-33",
       "Artículo 33. Objetivos de ordenación."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos generales."
     ]
   ],
   "etbe": [
@@ -13725,6 +13821,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title9",
       "art-207",
       "Artículo 207. Modificación del Decreto Ley 1/2009 (Orde"
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title5",
+      "art-38",
+      "Artículo 38. Determinación de los municipios turísticos"
     ]
   ],
   "eti": [
@@ -14057,6 +14159,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-3",
       "Artículo 3. Definición de museo y de colección museográ"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title5",
+      "art-94",
+      "Artículo 94. Concepto."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title10",
+      "art-133",
+      "Artículo 133. Beneficios fiscales."
     ]
   ],
   "etaria": [

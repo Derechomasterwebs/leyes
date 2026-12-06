@@ -185,6 +185,12 @@ window.BOE_SEARCH_SHARDS["ka"] = {
       "title4",
       "art-92",
       "Artículo 92. Inventario Arqueológico Regional."
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ]
 };

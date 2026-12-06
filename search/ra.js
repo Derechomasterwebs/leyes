@@ -511,6 +511,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-21",
       "Artículo 21. Control del número de espectadores y decla"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title10",
+      "art-165",
+      "Artículo 165. Zonas catastróficas."
     ]
   ],
   "razon": [
@@ -6719,6 +6725,66 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title10",
       "art-66",
       "Artículo 66. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-59",
+      "Artículo 59. Líneas de actuación."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-65",
+      "Artículo 65. Razas ganaderas autóctonas."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-85",
+      "Artículo 85. Silvipasticultura."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title8",
+      "art-125",
+      "Artículo 125. Objetivos."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-69",
+      "Artículo 69. Apoyo a los sectores agrícola, ganadero, p"
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de actuación."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-7",
+      "Artículo 7. Régimen general de protección."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-25",
+      "Artículo 25. Catálogo Andaluz de Especies Amenazadas."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-26",
+      "Artículo 26. Categorías de especies amenazadas."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title4",
+      "art-65",
+      "Artículo 65. Uso silvopastoral."
     ]
   ],
   "raza": [
@@ -11537,6 +11603,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-46",
       "Artículo 46. Extinción."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title9",
+      "art-116",
+      "Artículo 116. Requisitos generales."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title6",
+      "art-40",
+      "Artículo 40. Alcance y régimen jurídico de la actividad"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-108",
+      "Artículo 108. Cesión del contrato a terceros."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title3",
+      "art-160",
+      "Artículo 160. Causas de resolución de los contratos adm"
     ]
   ],
   "razonable": [
@@ -12585,6 +12675,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-114",
       "Artículo 114. Convocatorias de concurso."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title12",
+      "art-178",
+      "Artículo 178. Medidas cautelares."
     ]
   ],
   "razonado": [
@@ -13277,6 +13373,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-31",
       "Artículo 31. Deducciones generales."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-121",
+      "Artículo 121. Tribunal Administrativo de Contratos Públ"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title3",
+      "art-138",
+      "Artículo 138. Expediente de contratación de tramitación"
     ]
   ],
   "racionalizacion": [
@@ -15935,6 +16043,54 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-5",
       "Artículo 5. Contenido del Patrimonio Documental."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title4",
+      "art-49",
+      "Artículo 49. Participación local en instalaciones de ge"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-42",
+      "Artículo 42. Apoyo a la dependencia y la discapacidad."
+    ],
+    [
+      "BOE-A-2019-858",
+      "title4",
+      "art-16",
+      "Artículo 16. Centro Virtual Documental de la Memoria Hi"
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title7",
+      "art-41",
+      "Artículo 41. Régimen jurídico del Sistema Andaluz de Em"
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title7",
+      "art-42",
+      "Artículo 42. Modalidad de reducción de emisiones del Si"
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title7",
+      "art-43",
+      "Artículo 43. Modalidad de seguimiento y notificación de"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title5",
+      "art-44",
+      "Artículo 44. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title9",
+      "art-214",
+      "Artículo 214. Concierto."
     ]
   ],
   "ratificados": [
@@ -19135,6 +19291,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-29",
       "Artículo 29. Fincas de reemplazo."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-171",
+      "Artículo 171. Fijación de precios en el caso de modific"
     ]
   ],
   "ratificar": [
@@ -19707,6 +19869,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-77",
       "Artículo 77. Inspección sanitaria."
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title2",
+      "art-12",
+      "Artículo 12. Planes territoriales de protección civil m"
     ]
   ],
   "rastrojeras": [
@@ -23263,6 +23431,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-25",
       "Artículo 25. Obligaciones del público."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-39",
+      "Artículo 39. Medidas en el ámbito del deporte."
     ]
   ],
   "racional": [
@@ -24545,6 +24719,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-15",
       "Artículo 15. La junta de titulares."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title7",
+      "art-127",
+      "Artículo 127. Convocatoria."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title7",
+      "art-128",
+      "Artículo 128. Orden del día."
     ]
   ],
   "ratifican": [
@@ -25751,6 +25937,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title10",
+      "art-57",
+      "Artículo 57. Facultades de los inspectores."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-169",
+      "Artículo 169. Ejecución de las obras y responsabilidad "
     ]
   ],
   "ratificase": [
@@ -26833,6 +27031,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title10",
       "art-126",
       "Artículo 126. Colaboración en materia de educación y sa"
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title4",
+      "art-26",
+      "Artículo 26. Emisiones difusas."
+    ],
+    [
+      "BOE-A-2025-2145",
+      "title2",
+      "art-97",
+      "Artículo 97. Modificación de la Ley 2/2015, de 29 de ab"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title5",
+      "art-52",
+      "Artículo 52. Requisitos para la inscripción en el Regis"
     ]
   ],
   "razonadamente": [
@@ -28187,6 +28403,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-25",
       "Artículo 25. Derecho a la escolarización inmediata en c"
+    ],
+    [
+      "BOE-A-2025-2145",
+      "title2",
+      "art-40",
+      "Artículo 40. Reducción de ratios en el segundo ciclo de"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title4",
+      "art-40",
+      "Artículo 40. Obras de redistribución y mejora en edific"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-16",
+      "Artículo 16. Solvencia económica y financiera."
     ]
   ],
   "ratios": [
@@ -28549,6 +28783,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-31",
       "Artículo 31. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-42",
+      "Artículo 42. Apoyo a la dependencia y la discapacidad."
+    ],
+    [
+      "BOE-A-2025-2145",
+      "title2",
+      "art-40",
+      "Artículo 40. Reducción de ratios en el segundo ciclo de"
+    ],
+    [
+      "BOE-A-2025-2145",
+      "title2",
+      "art-41",
+      "Artículo 41. Reducción de ratios por agrupamientos de a"
     ]
   ],
   "rangos": [
@@ -29501,6 +29753,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-108",
+      "Artículo 108. Cesión del contrato a terceros."
     ]
   ],
   "racionalizar": [
@@ -29905,6 +30163,36 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-16",
       "Artículo 16. Ahorro energético y fomento de materiales "
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title2",
+      "art-9",
+      "Artículo 9. La gestión energética en el sector público."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title2",
+      "art-8",
+      "Artículo 8. Informe de impacto demográfico."
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title2",
+      "art-27",
+      "Artículo 27. Principios de funcionamiento de la gestión"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title3",
+      "art-32",
+      "Artículo 32. Energía y sostenibilidad ambiental y conec"
+    ],
+    [
+      "BOE-A-2025-1392",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
     ]
   ],
   "ramos": [
@@ -31285,6 +31573,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-23",
       "Artículo 23. Estudio de Integración Paisajística para a"
+    ],
+    [
+      "BOE-A-2019-750",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley Foral 10/2010, de 10"
     ]
   ],
   "razonamiento": [
@@ -31419,6 +31713,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-71",
       "Artículo 71. Bienes y medios culturales."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "ratifique": [
@@ -35383,6 +35683,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-35",
       "Artículo 35. Concesiones zonales. Concesiones y servici"
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title8",
+      "art-139",
+      "Artículo 139. Objetivos."
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title8",
+      "art-145",
+      "Artículo 145. Formas de ejercicio."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias en materia de vivienda."
     ]
   ],
   "radica": [
@@ -36469,6 +36787,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-5",
       "Artículo 5. Deducciones en la cuota íntegra autonómica "
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title6",
+      "art-45",
+      "Artículo 45. Concurrencia de utilidades o interés públi"
     ]
   ],
   "radicara": [
@@ -39063,6 +39387,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-66",
       "Artículo 66. Sistema Integral de Alerta en Salud Públic"
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title2",
+      "art-30-bis",
+      "Artículo 30 bis. Derecho a la protección en caso de cat"
     ]
   ],
   "racionalmente": [
@@ -39539,6 +39869,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidades de la actividad en materia de o"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-31",
+      "Artículo 31. Principios de la producción agraria."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title8",
+      "art-189",
+      "Artículo 189. Permutas."
     ]
   ],
   "ratificando": [
@@ -40005,6 +40347,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-8",
       "Artículo 8. Deberes específicos."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title5",
+      "art-44",
+      "Artículo 44. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del Texto Refundido de las Dis"
     ]
   ],
   "ratificarla": [
@@ -40099,6 +40453,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-1",
       "Artículo 1. Denominación y objetivo."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-52",
+      "Artículo 52. Líneas de actuación."
     ]
   ],
   "ramon": [
@@ -41051,6 +41411,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-45",
       "Artículo 45. Fines de las personas prestadoras del serv"
+    ],
+    [
+      "BOE-A-2007-20348",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "radiactivos": [
@@ -43651,6 +44017,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title5",
+      "art-44",
+      "Artículo 44. Cuota tributaria."
     ]
   ],
   "rastreo": [
@@ -44949,6 +45321,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-14",
       "Artículo 14. Derechos relacionados con grupos especiale"
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-1",
+      "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
     ]
   ],
   "radioactivas": [
@@ -45861,6 +46239,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title7",
+      "art-87",
+      "Artículo 87. Parque público de vivienda de Andalucía."
     ]
   ],
   "radioavisos": [
@@ -50489,6 +50873,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-80",
       "Artículo 80. Instrumentos de selección."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-8608",
+      "title4",
+      "art-15",
+      "Artículo 15. Actuaciones respecto a la identidad de gén"
     ]
   ],
   "ratificandola": [
@@ -51537,6 +51933,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title5",
+      "art-44",
+      "Artículo 44. Cuota tributaria."
     ]
   ],
   "rastreos": [
@@ -51783,6 +52185,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-13",
       "Artículo 13. Exigencias básicas de salubridad (HS) «Hig"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title4",
+      "art-34",
+      "Artículo 34. Objeto y finalidad de la rehabilitación."
     ]
   ],
   "rapidos": [
@@ -52237,6 +52645,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-24",
       "Artículo 24. Normas en materia de conservación y reprod"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-23",
+      "Artículo 23. Reserva natural."
     ]
   ],
   "rareza": [
@@ -52395,6 +52809,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-23",
+      "Artículo 23. Reserva natural."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-25",
+      "Artículo 25. Monumento natural."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-90",
+      "Artículo 90. Listado de especies silvestres en régimen "
     ]
   ],
   "radicase": [
@@ -53041,6 +53473,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-9",
       "Artículo 9. Medidas para la reducción de la contaminaci"
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-18",
+      "Artículo 18. Protección de los hábitats y otros element"
     ]
   ],
   "radicular": [
@@ -54351,6 +54789,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-47-bis",
       "Artículo 47 bis. Definición y requisitos generales de l"
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Decreto Legislativo 1/2004"
     ]
   ],
   "rancio": [
@@ -54439,6 +54883,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-19",
       "Artículo 19. Condiciones higiénico-sanitarias de los pe"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-79",
+      "Artículo 79. Cuota tributaria."
     ]
   ],
   "radiooperador": [
@@ -55711,6 +56161,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-140",
       "Artículo 140."
+    ],
+    [
+      "BOE-A-2018-5393",
+      "title2",
+      "art-29",
+      "Artículo 29. Transparencia en las cuentas bancarias."
     ]
   ],
   "ramillas": [
@@ -56835,6 +57291,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-283",
       "Artículo 283. Cuota tributaria de la tasa por inspecció"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-85",
+      "Artículo 85. Cuota tributaria."
     ]
   ],
   "rasve": [
@@ -58933,6 +59395,22 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "ratosa": [
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ]
+  ],
+  "ratite": [
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-85",
+      "Artículo 85. Cuota tributaria."
     ]
   ]
 };

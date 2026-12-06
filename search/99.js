@@ -24,5 +24,13 @@ window.BOE_SEARCH_SHARDS["99"] = {
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
+  ],
+  "99o": [
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-4",
+      "Artículo 4. Beneficios fiscales en la modalidad de Dona"
+    ]
   ]
 };

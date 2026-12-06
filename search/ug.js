@@ -213,6 +213,30 @@ window.BOE_SEARCH_SHARDS["ug"] = {
       "title5",
       "art-109",
       "Artículo 109. Régimen de las adjudicaciones."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-51",
+      "Artículo 51. Libro de producción y gestión del estiérco"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title7",
+      "art-60",
+      "Artículo 60. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-85",
+      "Artículo 85. Cuota tributaria."
     ]
   ],
   "ugms": [

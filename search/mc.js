@@ -89,6 +89,18 @@ window.BOE_SEARCH_SHARDS["mc"] = {
       "title14",
       "art-14-33",
       "Artículo 14.5-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title2",
+      "art-13",
+      "Artículo 13. Competencia lingüística."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title2",
+      "art-15",
+      "Artículo 15. Títulos universitarios propios."
     ]
   ]
 };

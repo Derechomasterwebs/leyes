@@ -2965,6 +2965,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-27",
       "Artículo 27. Contenido de la inscripción."
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title7",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-2003-8336",
+      "title7",
+      "art-51",
+      "Artículo 51. Ejercicio de funciones de la inspección en"
     ]
   ],
   "gozar": [
@@ -3753,6 +3765,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-8",
       "Artículo 8. Efectos de la inscripción."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y efectividad de los derechos."
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-1",
+      "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
     ]
   ],
   "gobiernos": [
@@ -5545,6 +5569,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title6",
+      "art-56",
+      "Artículo 56. Sujetos destinatarios de las viviendas pro"
     ]
   ],
   "gozara": [
@@ -7951,6 +7987,42 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-2",
       "Artículo 2. Estatuto jurídico."
+    ],
+    [
+      "BOE-A-1987-9475",
+      "title7",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title1",
+      "art-2",
+      "Artículo 2. Sector público autonómico."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title1",
+      "art-2",
+      "Artículo 2. Entidades locales riojanas."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title3",
+      "art-68",
+      "Artículo 68. Potestades de la comarca."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title3",
+      "art-28",
+      "Artículo 28. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title3",
+      "art-38",
+      "Artículo 38. Régimen económico, financiero y presupuest"
     ]
   ],
   "gocen": [
@@ -10797,6 +10869,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-5",
       "Artículo 5. Instalaciones existentes."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "gozase": [
@@ -11509,6 +11587,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-6",
       "Artículo 6. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title3",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title9",
+      "art-41",
+      "Artículo 41."
     ]
   ],
   "gobernadores": [
@@ -12009,6 +12099,42 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-32",
       "Artículo 32. Elementos contrarios a la Memoria Históric"
+    ],
+    [
+      "BOE-A-2019-466",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title2",
+      "art-6",
+      "Artículo 6. Consideración de víctimas."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-23",
+      "Artículo 23. Identificación, interpretación, señalizaci"
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-31",
+      "Artículo 31. Elementos contrarios a la memoria democrát"
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-33",
+      "Artículo 33. Incumplimiento de la obligación de elimina"
     ]
   ],
   "gomero": [
@@ -12283,6 +12409,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-40",
+      "Artículo 40. Otros residuos no peligrosos generados en "
     ]
   ],
   "golpearse": [
@@ -12389,6 +12521,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-12",
       "Artículo 12. Ingreso directo de la persona consumidora."
+    ],
+    [
+      "BOE-A-2001-15386",
+      "title1",
+      "art-2",
+      "Artículo 2. Suspensión de los instrumentos de ordenació"
     ]
   ],
   "gonzalo": [
@@ -13351,6 +13489,22 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title10",
       "art-95",
       "Artículo 95. Responsabilidad."
+    ]
+  ],
+  "gosque": [
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ]
+  ],
+  "gordo": [
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ]
 };

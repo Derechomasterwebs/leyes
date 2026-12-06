@@ -23651,6 +23651,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-20",
       "Artículo 20. Tasa sobre juegos de suerte, envite o azar"
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-10",
+      "Artículo 10. Tipos tributarios, cuotas fijas, devengo, "
     ]
   ],
   "jugadores": [
@@ -24133,6 +24139,48 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-13",
       "Artículo 13. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title2",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title4",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-10",
+      "Artículo 10. Tipos tributarios, cuotas fijas, devengo, "
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del Texto Refundido de las Dis"
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 12/1984, de 27 de di"
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificación del Reglamento de Juego del Bi"
     ]
   ],
   "jugada": [
@@ -24153,6 +24201,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-68",
       "Artículo 68. Modificación de la Ley 6/1998, de 18 de ju"
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title5",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "jugadas": [
@@ -29971,6 +30025,42 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-63",
       "Artículo 63. Determinaciones generales."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-11",
+      "Artículo 11. Ayudas."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-24",
+      "Artículo 24. Parque."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-26",
+      "Artículo 26. Humedal protegido."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-70",
+      "Artículo 70. Usos y actividades autorizables."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title4",
+      "art-122",
+      "Artículo 122. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title8",
+      "art-151-bis",
+      "Artículo 151 bis. Ámbito de aplicación, finalidad y pri"
     ]
   ],
   "justificado": [
@@ -35261,6 +35351,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-46",
       "Artículo 46. Retribuciones."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title8",
+      "art-143",
+      "Artículo 143. La venta de proximidad."
     ]
   ],
   "justificando": [
@@ -37679,6 +37781,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-29",
       "Artículo 29. Fincas de reemplazo."
+    ],
+    [
+      "BOE-A-2003-7404",
+      "title10",
+      "art-69",
+      "Artículo 69. Bases jurídicas para el tratamiento de dat"
     ]
   ],
   "jueces": [
@@ -46727,6 +46835,42 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-17",
       "Artículo 17. Efectos y ejecutividad."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title6",
+      "art-68",
+      "Artículo 68. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title6",
+      "art-73",
+      "Artículo 73. Vehículos de las administraciones públicas"
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title3",
+      "art-73",
+      "Artículo 73. Anticipos de caja fija."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title2",
+      "art-18",
+      "Artículo 18. Programas de reorganización del territorio"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-80",
+      "Artículo 80. Procedimiento simplificado."
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-13-bis",
+      "Artículo 13 Bis. Deducción por aportaciones a proyectos"
     ]
   ],
   "justificandose": [
@@ -46995,6 +47139,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-14",
       "Artículo 14. Creación de Cuerpos de Policía Local."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-41",
+      "Artículo 41. El diseño de lotes."
     ]
   ],
   "jurada": [
@@ -47405,6 +47555,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-29",
       "Artículo 29. Acceso al Cuerpo."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-16",
+      "Artículo 16. Solvencia económica y financiera."
     ]
   ],
   "justificante": [
@@ -50019,6 +50175,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-163",
       "Artículo 163. El agente urbanizador de titularidad pú­b"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-45",
+      "Artículo 45. Producción."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title2",
+      "art-15",
+      "Artículo 15. Desafectación de montes demaniales."
+    ],
+    [
+      "BOE-A-1999-23524",
+      "title2",
+      "art-7",
+      "Artículo 7. Inclusiones en el Área de Influencia Socioe"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-74",
+      "Artículo 74. Procedimiento negociado."
     ]
   ],
   "jurado": [
@@ -50753,6 +50933,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-170",
       "Artículo 170. Indemnización por ocupación temporal."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title4",
+      "art-65",
+      "Artículo 65. Vigilancia."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-79",
+      "Artículo 79. Concurso de proyectos."
     ]
   ],
   "justifica": [
@@ -52607,6 +52799,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title13",
       "art-141",
       "Artículo 141. Medidas preventivas."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-51",
+      "Artículo 51. Definición y ámbito."
     ]
   ],
   "justificadores": [
@@ -55005,6 +55203,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-54",
       "Artículo 54. Transporte marítimo y puertos."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios de la contratación pública."
     ]
   ],
   "juicios": [
@@ -56401,6 +56605,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-142",
       "Artículo 142."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title3",
+      "art-52",
+      "Artículo 52. Profesorado emérito."
     ]
   ],
   "jurista": [
@@ -57691,6 +57901,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title3",
+      "art-12",
+      "Artículo 12. Principios financieros, presupuestarios y "
     ]
   ],
   "juzguen": [
@@ -58101,6 +58317,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-34",
       "Artículo 34."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-126",
+      "Artículo 126. Tramitación de la reclamación."
     ]
   ],
   "jurados": [
@@ -58529,6 +58751,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-39",
       "Artículo 39. Igualdad en la cultura."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title4",
+      "art-65",
+      "Artículo 65. Vigilancia."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title2",
+      "art-9",
+      "Artículo 9. Acciones y medidas para la reparación y el "
     ]
   ],
   "juan": [
@@ -59431,6 +59665,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-94",
       "Artículo 94. Disposiciones comunes al régimen administr"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-44",
+      "Artículo 44. Pérdida de la categoría de espacio natural"
     ]
   ],
   "justipreciados": [
@@ -59797,6 +60037,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-8",
       "Artículo 8. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "justos": [
@@ -59865,6 +60111,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title8",
+      "art-146",
+      "Artículo 146. Fines de la venta directa."
     ]
   ],
   "justificarlos": [
@@ -60375,6 +60633,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-114",
       "Artículo 114. Impugnación de actos y de acuerdos locale"
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title7",
+      "art-160",
+      "Artículo 160. Impugnación de actos con extralimitación "
     ]
   ],
   "justificaren": [
@@ -61225,6 +61489,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-20",
       "Artículo 20. Tasa sobre juegos de suerte, envite o azar"
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title6",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title6",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "judo": [
@@ -62583,6 +62859,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-127",
       "Artículo 127. Auto de apertura del juicio oral."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-31",
+      "Artículo 31. Elementos contrarios a la memoria democrát"
     ]
   ],
   "juncales": [

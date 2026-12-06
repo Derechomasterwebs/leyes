@@ -787,6 +787,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title7",
       "art-44",
       "Artículo 44. Potestad reglamentaria."
+    ],
+    [
+      "BOE-A-2018-5393",
+      "title4",
+      "art-51",
+      "Artículo 51. Competencia sancionadora."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title5",
+      "art-41",
+      "Artículo 41. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-211",
+      "Artículo 211. Mantenimiento de su equilibrio económico."
     ]
   ],
   "vulnerar": [
@@ -1377,6 +1395,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title7",
       "art-44",
       "Artículo 44. Potestad reglamentaria."
+    ],
+    [
+      "BOE-A-1984-11906",
+      "title4",
+      "art-34",
+      "Art. 34."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-48",
+      "Artículo 48. Consultas preliminares del mercado."
     ]
   ],
   "vulnerado": [
@@ -5057,6 +5087,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title7",
       "art-50",
       "Artículo 50. Otras medidas de protección generales."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title19",
+      "art-262",
+      "Artículo 262. Hecho imponible."
     ]
   ],
   "vuelo": [
@@ -6099,6 +6135,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-56",
       "Artículo 56. Impugnación de disposiciones y actos."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-98",
+      "Artículo 98. Ofertas anormalmente bajas."
     ]
   ],
   "vuelta": [
@@ -6773,6 +6815,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title13",
       "art-133",
       "Artículo 133. Obligación de reparar."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-53",
+      "Artículo 53. Fomento del retorno y atención a los emigr"
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Decreto Legislativo 1/2004"
     ]
   ],
   "vulnerabilidad": [
@@ -7933,6 +7987,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title10",
       "art-343",
       "Artículo 343."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title7",
+      "art-160",
+      "Artículo 160. Impugnación de actos con extralimitación "
     ]
   ],
   "vulcanologica": [
@@ -8315,6 +8375,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title7",
       "art-68",
       "Artículo 68. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title7",
+      "art-110",
+      "Artículo 110. Principios contables públicos."
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title5",
+      "art-60",
+      "Artículo 60. Infracciones leves."
     ]
   ],
   "vuelvan": [
@@ -8545,6 +8617,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title7",
       "art-51",
       "Artículo 51. Medidas de protección para determinadas es"
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title8",
+      "art-14",
+      "Artículo 14. Fabricación y transformación de labores de"
     ]
   ],
   "vuelen": [
@@ -9275,6 +9353,42 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-39",
       "Artículo 39. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-91",
+      "Artículo 91. Catálogo gallego de especies amenazadas."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-95",
+      "Artículo 95. Efectos de la inclusión en el Catálogo gal"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title4",
+      "art-122",
+      "Artículo 122. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-26",
+      "Artículo 26. Categorías de especies amenazadas."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-27",
+      "Artículo 27. Planes."
+    ],
+    [
+      "BOE-A-2025-1392",
+      "title3",
+      "art-27",
+      "Artículo 27. Consumidores vulnerables."
     ]
   ],
   "vui": [
@@ -9413,6 +9527,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title6",
       "art-128",
       "Artículo 128. Estrategia integral contra la violencia h"
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title11",
+      "art-132",
+      "Artículo 132. Acta de inspección."
     ]
   ],
   "vulnerabilidades": [
@@ -9715,6 +9835,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title3",
+      "art-11",
+      "Artículo 11. Marco estratégico de adaptación."
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title7",
+      "art-36",
+      "Artículo 36. Medidas específicas de mitigación por área"
     ]
   ],
   "vuelven": [
@@ -10579,6 +10711,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de semillas, plantas de vivero y v"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "vulnerare": [

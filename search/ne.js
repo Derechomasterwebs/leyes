@@ -11269,6 +11269,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title8",
       "art-105",
       "Artículo 105. Infracciones graves."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title5",
+      "art-44",
+      "Artículo 44. Medidas para la eliminación de la sobreocu"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title9",
+      "art-113",
+      "Artículo 113. Clasificación de las infracciones en mate"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title9",
+      "art-115",
+      "Artículo 115. Clasificación de las infracciones en mate"
     ]
   ],
   "negarse": [
@@ -12613,6 +12631,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title19",
+      "art-264",
+      "Artículo 264. Cuota tributaria."
     ]
   ],
   "negociaciones": [
@@ -14217,6 +14241,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-27",
       "Artículo 27. Documentación."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-51",
+      "Artículo 51. Propiedad de las piezas de caza."
     ]
   ],
   "negociados": [
@@ -15781,6 +15811,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-29",
       "Artículo 29. Derechos y deberes en el ejercicio de la p"
+    ],
+    [
+      "BOE-A-2017-9489",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias y facultades."
     ]
   ],
   "negociadoras": [
@@ -16119,6 +16155,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-45",
       "Artículo 45. Igualdad laboral en el sector privado."
+    ],
+    [
+      "BOE-A-2017-9489",
+      "title1",
+      "art-4",
+      "Artículo 4. Contenido de la participación institucional"
     ]
   ],
   "negociacion": [
@@ -23519,6 +23561,66 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-19",
       "Artículo 19. Información institucional, organizativa y "
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title3",
+      "art-9",
+      "Artículo 9. Contratación del sector público."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title9",
+      "art-230",
+      "Artículo 230. Normas generales."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-43",
+      "Artículo 43. Precio y financiación de los contratos."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-71",
+      "Artículo 71. Tipos de procedimientos de adjudicación."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-74",
+      "Artículo 74. Procedimiento negociado."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-75",
+      "Artículo 75. Procedimiento negociado sin convocatoria d"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-79",
+      "Artículo 79. Concurso de proyectos."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-86",
+      "Artículo 86. Puja electrónica."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-116",
+      "Artículo 116. Causas de invalidez de los contratos Públ"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title3",
+      "art-138",
+      "Artículo 138. Expediente de contratación de tramitación"
     ]
   ],
   "negociaran": [
@@ -24203,6 +24305,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-80",
       "Artículo 80. Intervenciones en entornos de bienes de in"
+    ],
+    [
+      "BOE-A-1987-9475",
+      "title6",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title5",
+      "art-61",
+      "Artículo 61. Movilidad sostenible en los centros de tra"
     ]
   ],
   "negociadores": [
@@ -24363,6 +24477,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-100",
       "Artículo 100. Régimen de transmisión de la Deuda."
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title5",
+      "art-98",
+      "Artículo 98. Régimen jurídico de los valores representa"
     ]
   ],
   "negara": [
@@ -24599,6 +24719,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title10",
       "art-68",
       "Artículo 68. Sanciones."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title4",
+      "art-119",
+      "Artículo 119. Actuación inspectora del personal dependi"
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-51",
+      "Artículo 51. Propiedad de las piezas de caza."
     ]
   ],
   "necesitados": [
@@ -24915,6 +25047,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-77",
+      "Artículo 77. Procedimiento de asociación para la innova"
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificación del texto refundido de la Ley "
     ]
   ],
   "negligentes": [
@@ -29721,6 +29865,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-49",
       "Artículo 49."
+    ],
+    [
+      "BOE-A-1999-23524",
+      "title1",
+      "art-1",
+      "Artículo 1. Propósito y principios inspiradores."
+    ],
+    [
+      "BOE-A-2019-750",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley Foral 10/2010, de 10"
     ]
   ],
   "negase": [
@@ -31985,6 +32141,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-28",
       "Artículo 28. Tipología de respuestas ante los diferente"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title2",
+      "art-19",
+      "Artículo 19. Planes municipales de vivienda y suelo."
     ]
   ],
   "negar": [
@@ -32401,6 +32563,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-50",
       "Artículo 50. Infracciones."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y efectividad de los derechos."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title2",
+      "art-6",
+      "Artículo 6. El derecho a la igualdad de trato y no disc"
+    ],
+    [
+      "BOE-A-2014-7534",
+      "title3",
+      "art-34",
+      "Artículo 34. Materialización del acceso a la informació"
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title5",
+      "art-59",
+      "Artículo 59. Infracciones graves."
     ]
   ],
   "negociable": [
@@ -32511,6 +32697,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-100",
       "Artículo 100. Régimen de transmisión de la Deuda."
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title5",
+      "art-98",
+      "Artículo 98. Régimen jurídico de los valores representa"
     ]
   ],
   "negociadas": [
@@ -33643,6 +33835,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title2",
+      "art-25",
+      "Artículo 25. Subsanación."
     ]
   ],
   "negros": [
@@ -33773,6 +33971,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-68",
       "Artículo 68. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title5",
+      "art-62",
+      "Artículo 62. Infracciones muy graves."
     ]
   ],
   "negociando": [
@@ -33867,6 +34071,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-8-2",
       "Artículo 8. Nombramiento, sustitución y suplencia."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-31",
+      "Artículo 31. Elementos contrarios a la memoria democrát"
     ]
   ],
   "negado": [
@@ -34297,6 +34507,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-39",
       "Artículo 39. Cooperación internacional al desarrollo."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-40",
+      "Artículo 40. Cooperación internacional al desarrollo."
     ]
   ],
   "negociada": [
@@ -34571,6 +34787,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-72",
       "Artículo 72. Ordenación del territorio y urbanismo."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-30",
+      "Artículo 30. Medidas de información y formación del per"
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title7",
+      "art-34",
+      "Artículo 34. Objetivos para la transición hacia un nuev"
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title7",
+      "art-39",
+      "Artículo 39. Sumideros de carbono en espacios naturales"
     ]
   ],
   "nervio": [
@@ -34665,6 +34899,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-43",
       "Artículo 43. Derecho al consentimiento informado."
+    ],
+    [
+      "BOE-A-2003-8336",
+      "title7",
+      "art-54",
+      "Artículo 54. Informes y actas de inspección."
     ]
   ],
   "neutros": [
@@ -34817,6 +35057,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "neonatal": [
@@ -35627,6 +35873,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title8",
       "art-119",
       "Artículo 119. Pérdidas de los establecimientos permanen"
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title5",
+      "art-24",
+      "Artículo 24. Fomento de la investigación, el desarrollo"
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title2",
+      "art-6",
+      "Artículo 6. El Plan sectorial eólico de Galicia."
     ]
   ],
   "necesitase": [
@@ -35889,6 +36147,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title9",
       "art-44",
       "Artículo 44. Elaboración de la disposición normativa."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-22",
+      "Artículo 22. Infraestructuras y barreras a la circulaci"
     ]
   ],
   "negandoles": [
@@ -35947,6 +36211,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-74",
+      "Artículo 74. Procedimiento negociado."
     ]
   ],
   "negligencias": [
@@ -36285,6 +36555,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios."
+    ],
+    [
+      "BOE-A-2018-5393",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
     ]
   ],
   "necesitado": [
@@ -36717,6 +36993,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-22",
       "Artículo 22. Modificación de la tasa de gestión final d"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-40",
+      "Artículo 40. Otros residuos no peligrosos generados en "
     ]
   ],
   "network": [
@@ -37829,6 +38111,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-3",
       "Artículo 3. Aprobación de los presupuestos de las entid"
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-55",
+      "Artículo 55. Limitaciones y prohibiciones en beneficio "
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title5",
+      "art-78",
+      "Artículo 78. Muy graves."
     ]
   ],
   "neumatico": [
@@ -39105,6 +39405,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title1",
+      "art-3",
+      "Artículo 3. Acción pública en materia de protección civ"
     ]
   ],
   "neutronica": [
@@ -39743,6 +40049,14 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-9",
       "Artículo 9. Determinación de las zonas de gran afluenci"
+    ]
+  ],
+  "neps": [
+    [
+      "BOE-A-2022-758",
+      "title7",
+      "art-65",
+      "Artículo 65. Cuota tributaria."
     ]
   ]
 };

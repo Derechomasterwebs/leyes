@@ -690,5 +690,13 @@ window.BOE_SEARCH_SHARDS["rc"] = {
       "art-60",
       "Artículo 60. El Sistema de Información de Archivos de l"
     ]
+  ],
+  "rcl": [
+    [
+      "BOE-A-2018-6001",
+      "title3",
+      "art-152",
+      "Artículo 152. Pago del precio de los contratos."
+    ]
   ]
 };

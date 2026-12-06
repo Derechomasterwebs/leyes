@@ -415,6 +415,18 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title3",
       "art-8",
       "Artículo 8. Reducciones de carácter objetivo."
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title5",
+      "art-86",
+      "Artículo 86. Medios de cobro y pago."
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-1",
+      "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
     ]
   ],
   "cheques": [
@@ -783,6 +795,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title8",
       "art-241",
       "Artículo 241. Funciones de Tesorería."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title3",
+      "art-25",
+      "Artículo 25. Ventas de mercancías y prestación de servi"
     ]
   ],
   "chipre": [
@@ -2049,6 +2067,24 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title4",
       "art-43",
       "Artículo 43. Objetivos."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title2",
+      "art-20",
+      "Artículo 20. Planes supramunicipales de vivienda y suel"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title4",
+      "art-39",
+      "Artículo 39. Medidas para la eliminación de la infraviv"
     ]
   ],
   "chabolas": [
@@ -2707,6 +2743,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title2",
       "art-22",
       "Artículo 22. Radiobalizas de localización de siniestros"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-169",
+      "Artículo 169. Cuota tributaria."
     ]
   ],
   "chcantabrico": [
@@ -3627,6 +3669,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title3",
       "art-8",
       "Artículo 8. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title5",
+      "art-37",
+      "Artículo 37. Exclusiones del horario comercial general."
     ]
   ],
   "chabola": [
@@ -4341,6 +4389,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title3",
       "art-76",
       "Artículo 76. Prevención de la ablación o la mutilación "
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "charter": [
@@ -4431,6 +4485,18 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title7",
       "art-50",
       "Artículo 50. Otras medidas de protección generales."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-55",
+      "Artículo 55. Limitaciones y prohibiciones en beneficio "
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title5",
+      "art-77",
+      "Artículo 77. Graves."
     ]
   ],
   "chelva": [
@@ -4521,6 +4587,64 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title5",
       "art-164",
       "Artículo 164. Sistemas generales."
+    ]
+  ],
+  "chinche": [
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ]
+  ],
+  "charroao": [
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ]
+  ],
+  "charlas": [
+    [
+      "BOE-A-2023-9958",
+      "title3",
+      "art-20-ter",
+      "Artículo 20 ter. Programas educativos."
+    ],
+    [
+      "BOE-A-2023-9958",
+      "title4",
+      "art-29",
+      "Artículo 29. Actuaciones en memoria y dignidad de las v"
+    ]
+  ],
+  "chabolistas": [
+    [
+      "BOE-A-2026-423",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores de la política de vivie"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title2",
+      "art-19",
+      "Artículo 19. Planes municipales de vivienda y suelo."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title4",
+      "art-39",
+      "Artículo 39. Medidas para la eliminación de la infraviv"
+    ]
+  ],
+  "charangas": [
+    [
+      "BOE-A-2018-6001",
+      "title1",
+      "art-7",
+      "Artículo 7. Negocios jurídicos excluidos."
     ]
   ]
 };

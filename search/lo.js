@@ -1581,6 +1581,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-66",
       "Artículo 66. Creación de la categoría estatutaria de in"
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title4",
+      "art-35",
+      "Artículo 35. Plazos para el pago a los proveedores."
     ]
   ],
   "lograr": [
@@ -2851,6 +2863,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-83",
       "Artículo 83. Infraestructuras logísticas."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title2",
+      "art-16",
+      "Artículo 16. Venta de productos y prestación de servici"
     ]
   ],
   "localizada": [
@@ -3111,6 +3129,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title10",
       "art-61",
       "Artículo 61. Retribuciones complementarias."
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-1",
+      "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
     ]
   ],
   "localizacion": [
@@ -7927,6 +7951,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-65",
       "Artículo 65. Deducción por inversiones en películas cin"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title8",
+      "art-150",
+      "Artículo 150. Identificación."
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title4",
+      "art-21",
+      "Artículo 21. Del Registro de la huella hídrica de produ"
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title7",
+      "art-52",
+      "Artículo 52. Del Registro de la huella de carbono de pr"
     ]
   ],
   "localizara": [
@@ -11087,6 +11129,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-21",
       "Artículo 21. Medidas."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-79",
+      "Artículo 79. Reservas de la biosfera en Galicia."
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title2",
+      "art-16",
+      "Artículo 16. Contenido de los planes."
+    ],
+    [
+      "BOE-A-2007-15545",
+      "title1",
+      "art-8",
+      "Artículo 8. Prestaciones propias y complementarias del "
     ]
   ],
   "localizarse": [
@@ -11179,6 +11239,30 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title8",
       "art-236",
       "Artículo 236. Contenido de los Planes Especiales de Reg"
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title2",
+      "art-6-bis",
+      "Artículo 6 bis. Contenido del Plan sectorial eólico de "
+    ],
+    [
+      "BOE-A-2026-423",
+      "title3",
+      "art-32",
+      "Artículo 32. Energía y sostenibilidad ambiental y conec"
+    ],
+    [
+      "BOE-A-2007-15545",
+      "title1",
+      "art-8",
+      "Artículo 8. Prestaciones propias y complementarias del "
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-11",
+      "Artículo 11. Mapa de fosas."
     ]
   ],
   "lonjas": [
@@ -11523,6 +11607,36 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-108",
       "Artículo 108. Los bienes inmuebles del patrimonio etnol"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-66",
+      "Artículo 66. Medidas para hacer efectivo el carácter es"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-85",
+      "Artículo 85. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title8",
+      "art-170",
+      "Artículo 170. Bienes de dominio público."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Decreto Legislativo 1/2004"
     ]
   ],
   "localizados": [
@@ -11927,6 +12041,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-123",
       "Artículo 123. Justiprecio y pago en especie, órgano com"
+    ],
+    [
+      "BOE-A-2020-5648",
+      "title2",
+      "art-8",
+      "Artículo 8. Medidas para impulsar la búsqueda de famili"
+    ],
+    [
+      "BOE-A-1999-17140",
+      "title1",
+      "art-2",
+      "Artículo 2. Incendios forestales."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title4",
+      "art-41",
+      "Artículo 41. Colaboración con las comunidades autónomas"
     ]
   ],
   "localizadas": [
@@ -13421,6 +13553,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title7",
       "art-79",
       "Artículo 79. Retenciones e ingresos a cuenta."
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "logopedas": [
@@ -14709,6 +14847,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-8",
       "Artículo 8. Localización, exhumación e identificación d"
+    ],
+    [
+      "BOE-A-2019-858",
+      "title2",
+      "art-4",
+      "Artículo 4. Mapa de fosas de la Comunidad Autónoma de C"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title2",
+      "art-25",
+      "Artículo 25. Asignación de iniciativas residenciales a "
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-11",
+      "Artículo 11. Mapa de fosas."
     ]
   ],
   "lograre": [
@@ -14977,6 +15133,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title7",
       "art-88",
       "Artículo 88. Solución extrajudicial de conflictos de ca"
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title5",
+      "art-103",
+      "Artículo 103. Coordinación del ejercicio de las compete"
     ]
   ],
   "longitudinal": [
@@ -15515,6 +15677,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-20",
       "Artículo 20. Funciones del personal directivo público p"
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title5",
+      "art-28",
+      "Artículo 28. Funciones de las comunidades castellanas y"
     ]
   ],
   "locomocion": [
@@ -15709,6 +15877,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title5",
+      "art-77",
+      "Artículo 77. Graves."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title5",
+      "art-78",
+      "Artículo 78. Muy graves."
     ]
   ],
   "localizado": [
@@ -17755,6 +17935,30 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-23",
       "Artículo 23. Infracciones."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-54",
+      "Artículo 54. Abonos y mantenimiento de la fertilidad de"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-55",
+      "Artículo 55. Aplicación de lodos de depuración en los s"
+    ],
+    [
+      "BOE-A-1999-23524",
+      "title4",
+      "art-25",
+      "Artículo 25. Recursos edáficos y geológicos."
+    ],
+    [
+      "BOE-A-1999-23524",
+      "title6",
+      "art-42",
+      "Artículo 42. Infracciones administrativas respecto de l"
     ]
   ],
   "logran": [
@@ -17933,6 +18137,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-14",
       "Artículo 14. Denuncia y personación ante los órganos ju"
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-11",
+      "Artículo 11. Mapa de fosas."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-17",
+      "Artículo 17. Protocolo de puesta en conocimiento por in"
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-18",
+      "Artículo 18. Disposición de acciones procesales."
     ]
   ],
   "lo3": [
@@ -18017,6 +18239,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-11",
       "Artículo 11. Tipos de intervención."
+    ],
+    [
+      "BOE-A-2018-5393",
+      "title2",
+      "art-24",
+      "Artículo 24. Normas generales."
+    ],
+    [
+      "BOE-A-2018-5393",
+      "title3",
+      "art-36",
+      "Artículo 36. Integración de la transparencia en la gest"
+    ],
+    [
+      "BOE-A-2014-7534",
+      "title4",
+      "art-36",
+      "Artículo 36. Conservación de la información."
     ]
   ],
   "lon": [
@@ -18579,6 +18819,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-145",
       "Artículo 145. Reparcelación."
+    ],
+    [
+      "BOE-A-1999-17140",
+      "title4",
+      "art-39",
+      "Artículo 39. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2014-7534",
+      "title3",
+      "art-31",
+      "Artículo 31. Deber de auxilio y colaboración."
     ]
   ],
   "logo": [
@@ -19251,6 +19503,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title12",
       "art-145",
       "Artículo 145. Destino de los productos y bienes decomis"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-85",
+      "Artículo 85. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Decreto Legislativo 1/2004"
     ]
   ],
   "logrono": [
@@ -19439,6 +19703,30 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-4",
       "Artículo 4. Planificación y ordenación."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title2",
+      "art-35",
+      "Artículo 35. Especialidades competenciales de ciertos m"
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title2",
+      "art-50",
+      "Artículo 50. Régimen especial del municipio de Logroño."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title3",
+      "art-75",
+      "Artículo 75. Creación por Ley."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title4",
+      "art-86",
+      "Artículo 86. Entidades locales beneficiarias e iniciaci"
     ]
   ],
   "longitudes": [
@@ -19639,6 +19927,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 1/2011, de 21 de ene"
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-35",
+      "Artículo 35. Régimen general."
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title6",
+      "art-12",
+      "Artículo 12. Tipos de gravamen."
     ]
   ],
   "localmente": [
@@ -19785,6 +20085,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title8",
       "art-47",
       "Artículo 47. Prohibiciones."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-8",
+      "Artículo 8. Medios prohibidos."
     ]
   ],
   "locomotores": [
@@ -19977,6 +20283,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title7",
       "art-89",
       "Artículo 89. Concepto de término municipal."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-77",
+      "Artículo 77. Medidas de seguridad y defensa de los mont"
     ]
   ],
   "locucion": [
@@ -20709,6 +21021,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-75",
       "Artículo 75. Objeto y determinaciones."
+    ],
+    [
+      "BOE-A-2019-858",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de víctimas canarias."
     ]
   ],
   "localizase": [
@@ -20875,6 +21193,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores de la ley."
+    ],
+    [
+      "BOE-A-2026-1258",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "lobon": [
@@ -21129,6 +21453,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-13",
       "Artículo 13. Análisis de riesgos."
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "localizaron": [
@@ -22551,6 +22881,14 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-31",
       "Artículo 31. Contenido."
+    ]
+  ],
+  "locativos": [
+    [
+      "BOE-A-2026-423",
+      "title8",
+      "art-102",
+      "Artículo 102. Criterios generales de planificación."
     ]
   ]
 };

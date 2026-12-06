@@ -10117,6 +10117,36 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-42",
       "Artículo 42. Igualdad en el empleo."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title6",
+      "art-78",
+      "Artículo 78. Formación y ocupación."
+    ],
+    [
+      "BOE-A-2011-7887",
+      "title3",
+      "art-33",
+      "Artículo 33. Integración del principio de igualdad en l"
+    ],
+    [
+      "BOE-A-2011-7887",
+      "title3",
+      "art-34",
+      "Artículo 34. Acciones positivas en el marco de la forma"
+    ],
+    [
+      "BOE-A-2011-7887",
+      "title3",
+      "art-35",
+      "Artículo 35. Conciliación de la vida laboral y familiar"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-42",
+      "Artículo 42. Apoyo a la dependencia y la discapacidad."
     ]
   ],
   "ocupaciones": [
@@ -14809,6 +14839,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title11",
       "art-151",
       "Artículo 151. Excedencia por cuidado de familiares."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title2",
+      "art-8",
+      "Artículo 8. El Instituto Balear de la Energía."
+    ],
+    [
+      "BOE-A-2011-7887",
+      "title2",
+      "art-11",
+      "Artículo 11. Colaboración entre los poderes públicos."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title7",
+      "art-122",
+      "Artículo 122. Creación y composición."
     ]
   ],
   "ocupe": [
@@ -16253,6 +16301,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-8",
       "Artículo 8. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title2",
+      "art-15",
+      "Artículo 15. Venta de mercancías y prestación de servic"
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title5",
+      "art-36",
+      "Artículo 36. Horario general."
     ]
   ],
   "ochenta": [
@@ -17793,6 +17853,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-5393",
+      "title2",
+      "art-25",
+      "Artículo 25. Transparencia organizativa e institucional"
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "ocurra": [
@@ -22913,6 +22991,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-61",
       "Artículo 61."
+    ],
+    [
+      "BOE-A-2020-5648",
+      "title1",
+      "art-6",
+      "Artículo 6. Aplazamiento de pago de deudas de canon del"
     ]
   ],
   "ocupando": [
@@ -23569,6 +23653,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-37",
       "Artículo 37."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title5",
+      "art-79",
+      "Artículo 79. Leves."
     ]
   ],
   "oculten": [
@@ -23685,6 +23775,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-99",
       "Artículo 99. Obligaciones."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Decreto Legislativo 1/2004"
     ]
   ],
   "ocultarlos": [
@@ -25995,6 +26091,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-27",
       "Artículo 27. Contenido mínimo de la Cartera de Servicio"
+    ],
+    [
+      "BOE-A-2005-15160",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos y deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2005-15160",
+      "title3",
+      "art-21",
+      "Artículo 21. Programación, Planes y Observatorio de las"
+    ],
+    [
+      "BOE-A-2025-2145",
+      "title2",
+      "art-97",
+      "Artículo 97. Modificación de la Ley 2/2015, de 29 de ab"
     ]
   ],
   "occitano": [
@@ -26431,6 +26545,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-42",
       "Artículo 42. Competencias y funciones del Instituto de "
+    ],
+    [
+      "BOE-A-2023-9958",
+      "title3",
+      "art-11",
+      "Artículo 11. Cambio de vivienda."
+    ],
+    [
+      "BOE-A-2025-1392",
+      "title3",
+      "art-19",
+      "Artículo 19. Requisitos."
     ]
   ],
   "ocde": [
@@ -27113,6 +27239,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "ocultas": [
@@ -27363,6 +27495,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-138",
       "Artículo 138. Objeto."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-172",
+      "Artículo 172. Recepción de las obras."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-174",
+      "Artículo 174. Responsabilidad por vicios."
+    ],
+    [
+      "BOE-A-2019-750",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley Foral 10/2010, de 10"
     ]
   ],
   "ocasionalmente": [
@@ -28499,6 +28649,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-57",
       "Artículo 57. Infracciones de otras personas y entidades"
+    ],
+    [
+      "BOE-A-2018-5393",
+      "title4",
+      "art-44",
+      "Artículo 44. Infracciones de carácter disciplinario."
+    ],
+    [
+      "BOE-A-2018-5393",
+      "title4",
+      "art-45",
+      "Artículo 45. Infracciones de otras entidades."
+    ],
+    [
+      "BOE-A-2018-5393",
+      "title4",
+      "art-46",
+      "Artículo 46. Infracciones de los sujetos con obligación"
     ]
   ],
   "ocasionan": [
@@ -29101,6 +29269,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-114",
       "Artículo 114. Definición y alcance de salvaguardia."
+    ],
+    [
+      "BOE-A-2014-8608",
+      "title2",
+      "art-10",
+      "Artículo 10. Asistencia sanitaria a través del Servicio"
     ]
   ],
   "ocuparen": [
@@ -30271,6 +30445,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-32",
       "Artículo 32. Registro Autonómico de Datos sobre Emergen"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-13",
+      "Artículo 13. Control de las plagas ocasionadas por la f"
+    ],
+    [
+      "BOE-A-2020-5648",
+      "title3",
+      "art-10",
+      "Artículo 10. Donaciones para contribuir a la financiaci"
     ]
   ],
   "ocasionada": [
@@ -30813,6 +30999,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-65",
       "Artículo 65. Concreción y graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-13",
+      "Artículo 13. Control de las plagas ocasionadas por la f"
+    ],
+    [
+      "BOE-A-2020-4556",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title4",
+      "art-28",
+      "Artículo 28. Avales."
     ]
   ],
   "ocultando": [
@@ -31001,6 +31211,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-62",
       "Artículo 62. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title2",
+      "art-37",
+      "Artículo 37. Obligación de reintegro."
     ]
   ],
   "ocultado": [
@@ -31153,6 +31369,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-52",
       "Artículo 52. Del procedimiento de control financiero de"
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title8",
+      "art-125",
+      "Artículo 125. Control de subvenciones y ayudas."
     ]
   ],
   "ocurrira": [
@@ -31817,6 +32039,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-55",
       "Artículo 55. Actividades, instalaciones y construccione"
+    ],
+    [
+      "BOE-A-2019-858",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2019-858",
+      "title4",
+      "art-18",
+      "Artículo 18. Lugares y monumentos para el conocimiento "
+    ],
+    [
+      "BOE-A-2019-466",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "ocean": [
@@ -32797,6 +33037,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title2",
+      "art-5",
+      "Artículo 5. Supuestos de no sujeción."
+    ],
+    [
+      "BOE-A-2023-9958",
+      "title3",
+      "art-17",
+      "Artículo 17. Asistencia sanitaria y psicológica."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-23",
+      "Artículo 23. Identificación, interpretación, señalizaci"
     ]
   ],
   "octanaje": [
@@ -33299,6 +33557,42 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title8",
       "art-93",
       "Artículo 93. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title12",
+      "art-192",
+      "Artículo 192. Infracciones por obstrucción a la inspecc"
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y efectividad de los derechos."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title2",
+      "art-6",
+      "Artículo 6. El derecho a la igualdad de trato y no disc"
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title5",
+      "art-62",
+      "Artículo 62. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-23524",
+      "title6",
+      "art-46",
+      "Artículo 46. Circunstancias agravantes."
+    ],
+    [
+      "BOE-A-2003-7404",
+      "title9",
+      "art-57",
+      "Artículo 57. Infracciones muy graves."
     ]
   ],
   "ocasionara": [
@@ -33667,6 +33961,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-283",
       "Artículo 283. Cuota tributaria de la tasa por inspecció"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-85",
+      "Artículo 85. Cuota tributaria."
     ]
   ],
   "ochoa": [
@@ -34927,6 +35227,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-20",
       "Artículo 20. Responsabilidad medioambiental."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-51",
+      "Artículo 51. Funciones de la Mesa de Contratación."
     ]
   ],
   "ocupandose": [
@@ -35575,6 +35881,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-6",
       "Artículo 6. Censo de víctimas."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title2",
+      "art-7",
+      "Artículo 7. Censo de memoria democrática de Aragón."
     ]
   ],
   "octogesima": [

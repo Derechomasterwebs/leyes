@@ -1929,6 +1929,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title3",
       "art-22",
       "Artículo 22. Supuestos de no sujeción."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-37",
+      "Artículo 37. El aprovechamiento circular de recursos y "
     ]
   ],
   "jaen": [
@@ -2117,6 +2123,24 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title2",
       "art-22",
       "Artículo 22. Autorización de los costes de personal de "
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "jardinerias": [
@@ -2813,6 +2837,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title3",
       "art-10",
       "Artículo 10. Modificación de la Ley 16/2015, de 23 de a"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-85",
+      "Artículo 85. Cuota tributaria."
     ]
   ],
   "jarras": [
@@ -3447,6 +3477,14 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ]
+  ],
+  "janeiro": [
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-13",
+      "Artículo 13. Proyectos científicos."
     ]
   ]
 };

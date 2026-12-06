@@ -5693,6 +5693,24 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-21",
       "Artículo 21. Cotos regionales."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title3",
+      "art-57",
+      "Artículo 57. Fomento de las mancomunidades."
+    ],
+    [
+      "BOE-A-2003-7404",
+      "title1",
+      "art-4",
+      "Artículo 4. Titulares del derecho."
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-8",
+      "Artículo 8. Bonificaciones en la cuota."
     ]
   ],
   "beneficioso": [
@@ -6881,6 +6899,24 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-42",
       "Artículo 42. Compatibilidad con actividades privadas."
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title3",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title3",
+      "art-25",
+      "Artículo 25. Establecimiento y regulación."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title3",
+      "art-36",
+      "Artículo 36. Memoria económico-financiera."
     ]
   ],
   "benefico": [
@@ -7177,6 +7213,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title6",
       "art-129",
       "Artículo 129. Destino y disposición de los bienes integ"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title2",
+      "art-15",
+      "Artículo 15. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title2",
+      "art-24",
+      "Artículo 24. Memoria económico-financiera."
     ]
   ],
   "becas": [
@@ -8975,6 +9023,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-10",
       "Artículo 10. Unidades de I+D+i empresarial."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title4",
+      "art-54",
+      "Artículo 54. Parámetros urbanísticos."
     ]
   ],
   "bebidas": [
@@ -10107,6 +10161,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-1-13",
       "Artículo 1.3-4 Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title8",
+      "art-125",
+      "Artículo 125. Objetivos."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title8",
+      "art-126",
+      "Artículo 126. Participación del sector productivo en la"
     ]
   ],
   "beneficiarse": [
@@ -11647,6 +11713,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title8",
       "art-165",
       "Artículo 165. Decomiso de las ganancias provenientes de"
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title4",
+      "art-9",
+      "Artículo 9. Sujetos pasivos y responsables del impuesto"
     ]
   ],
   "beneficencia": [
@@ -11745,6 +11817,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title6",
       "art-41",
       "Artículo 41."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title12",
+      "art-178",
+      "Artículo 178. Medidas cautelares."
     ]
   ],
   "bebida": [
@@ -12331,6 +12409,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title9",
       "art-107",
       "Artículo 107. Modificación del Decreto ley 10/2024, de "
+    ],
+    [
+      "BOE-A-2007-20348",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "beneficia": [
@@ -13223,6 +13307,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-135",
       "Artículo 135. Objeto y normas aplicables."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title7",
+      "art-95",
+      "Artículo 95. Efectos del reconocimiento voluntario de r"
     ]
   ],
   "beber": [
@@ -13587,6 +13677,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title6",
       "art-119",
       "Artículo 119. Supuestos expropiatorios por razón de urb"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title7",
+      "art-123",
+      "Artículo 123. Parques agrarios."
     ]
   ],
   "beneficiadas": [
@@ -13775,6 +13871,24 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title6",
       "art-112",
       "Artículo 112. Proyecto de distribución de cargas de urb"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-55",
+      "Artículo 55. Acceso y permanencia en la vivienda."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title2",
+      "art-13",
+      "Artículo 13. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title5",
+      "art-43",
+      "Artículo 43. Sujetos pasivos."
     ]
   ],
   "benefactores": [
@@ -13959,6 +14073,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title7",
       "art-101",
       "Artículo 101. Régimen jurídico del patrimonio."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title16",
+      "art-251-bis",
+      "Artículo 251 bis. Beneficios fiscales."
     ]
   ],
   "beca": [
@@ -14771,6 +14891,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-5",
       "Artículo 5. Deducciones en la cuota íntegra autonómica "
+    ],
+    [
+      "BOE-A-2022-758",
+      "title9",
+      "art-124",
+      "Artículo 124. Beneficios fiscales."
     ]
   ],
   "becarios": [
@@ -15147,6 +15273,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-68",
       "Artículo 68. Tipo de gravamen aplicable a rifas, tómbol"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title10",
+      "art-133",
+      "Artículo 133. Beneficios fiscales."
     ]
   ],
   "belicismo": [
@@ -15495,6 +15627,24 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title6",
       "art-51",
       "Artículo 51. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title12",
+      "art-195",
+      "Artículo 195. Criterios de graduación y régimen de sanc"
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title5",
+      "art-66",
+      "Artículo 66. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title5",
+      "art-48",
+      "Artículo 48. Sanciones."
     ]
   ],
   "beneficiosas": [
@@ -15737,6 +15887,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-59",
       "Artículo 59. Prestaciones y servicios sanitarios financ"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-93",
+      "Artículo 93. Efectos de la inclusión en el Listado de e"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-99",
+      "Artículo 99. Excepciones a las prohibiciones."
     ]
   ],
   "belleza": [
@@ -15925,6 +16087,42 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title8",
       "art-137",
       "Artículo 137. Planes Especiales de protección y gestión"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-24",
+      "Artículo 24. Parque."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-25",
+      "Artículo 25. Monumento natural."
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title4",
+      "art-72",
+      "Artículo 72. Servicios ambientales de los montes."
     ]
   ],
   "becario": [
@@ -16109,6 +16307,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-32",
       "Artículo 32. Deducciones autonómicas a aplicar sobre la"
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-1",
+      "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
     ]
   ],
   "bellezas": [
@@ -16223,6 +16427,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-27",
       "Artículo 27. Modificación del Documento de Regulación A"
+    ],
+    [
+      "BOE-A-2019-466",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "beneficiandose": [
@@ -16261,6 +16471,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-17",
       "Artículo 17. Conservación de otras medidas."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-55",
+      "Artículo 55. Acceso y permanencia en la vivienda."
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title2",
+      "art-37",
+      "Artículo 37. Obligación de reintegro."
     ]
   ],
   "betillas": [
@@ -16591,6 +16813,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones"
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-7",
+      "Artículo 7. Tipos de gravamen en la modalidad de Actos "
     ]
   ],
   "beneficiase": [
@@ -17651,6 +17879,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title8",
       "art-47",
       "Artículo 47. Prohibiciones."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-55",
+      "Artículo 55. Limitaciones y prohibiciones en beneficio "
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title5",
+      "art-76",
+      "Artículo 76. Leves."
     ]
   ],
   "beneficiarlos": [
@@ -17941,6 +18181,24 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-29",
+      "Artículo 29. Atención sanitaria a personas intersexuale"
+    ],
+    [
+      "BOE-A-2019-466",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-27",
+      "Artículo 27. Registro de entidades de memoria democráti"
     ]
   ],
   "beps": [
@@ -18907,6 +19165,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title7",
       "art-36",
       "Artículo 36. Apoyo económico por otras administraciones"
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title3",
+      "art-57",
+      "Artículo 57. Fomento de las mancomunidades."
     ]
   ],
   "beneficiocoste": [
@@ -19085,6 +19349,38 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-59",
       "Artículo 59. Competencia y procedimiento."
+    ]
+  ],
+  "berrocales": [
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-67",
+      "Artículo 67. Concepto de terreno forestal."
+    ]
+  ],
+  "bebetecas": [
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-58",
+      "Artículo 58. Conciliación y corresponsabilidad en los c"
+    ]
+  ],
+  "bermeja": [
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ]
+  ],
+  "becado": [
+    [
+      "BOE-A-2013-1927",
+      "title2",
+      "art-10",
+      "Artículo 10. Ayudas o becas dirigidas a titulados."
     ]
   ]
 };

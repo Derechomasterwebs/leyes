@@ -13727,6 +13727,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-19",
       "Artículo 19. Anejos."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title3",
+      "art-23",
+      "Artículo 23. Venta de excedentes."
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title2",
+      "art-10",
+      "Artículo 10. Naturaleza."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-49",
+      "Artículo 49. Acceso a la información de la licitación."
     ]
   ],
   "ofertadas": [
@@ -14563,6 +14581,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title10",
+      "art-122",
+      "Artículo 122. Contenido del convenio de adscripción."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-34",
+      "Artículo 34. Servicios sanitarios."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title7",
+      "art-92",
+      "Artículo 92. Fórmulas de acceso al parque público de vi"
     ]
   ],
   "ofertada": [
@@ -14841,6 +14877,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-36",
       "Artículo 36. Información relativa al Sistema Sanitario."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-210",
+      "Artículo 210. Prestaciones económicas."
     ]
   ],
   "ofertar": [
@@ -15347,6 +15389,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-39",
       "Artículo 39. Igualdad en la cultura."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title2",
+      "art-9",
+      "Artículo 9. Formación docente."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-93",
+      "Artículo 93. Efectos de la inclusión en el Listado de e"
     ]
   ],
   "ofrecido": [
@@ -18097,6 +18151,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-9",
       "Artículo 9. Deberes de las personas voluntarias."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title2",
+      "art-15",
+      "Artículo 15. Venta de mercancías y prestación de servic"
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-6",
+      "Artículo 6. Tipos de gravamen en la modalidad de Transm"
     ]
   ],
   "ofrecen": [
@@ -19115,6 +19181,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-11",
       "Artículo 11. Seguridad y confidencialidad."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-72",
+      "Artículo 72. Clarificación de la propiedad, acceso y mo"
     ]
   ],
   "ofrecera": [
@@ -20481,6 +20553,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-57",
       "Artículo 57. Requisitos de las personas físicas y juríd"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-43",
+      "Artículo 43. Precio y financiación de los contratos."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title3",
+      "art-136",
+      "Artículo 136. Propuestas de adjudicación."
+    ],
+    [
+      "BOE-A-2025-1392",
+      "title5",
+      "art-46",
+      "Artículo 46. Registro de entidades productoras de energ"
     ]
   ],
   "ofreceran": [
@@ -21065,6 +21155,36 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-34",
       "Artículo 34. Solicitud de información pública."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title8",
+      "art-127",
+      "Artículo 127. Identificación de los productos agrarios "
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title3",
+      "art-17",
+      "Artículo 17. Integración en el sistema educativo de los"
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title3",
+      "art-19",
+      "Artículo 19. Inserción laboral."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-163",
+      "Artículo 163. Contenido de los proyectos de obras."
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title2",
+      "art-30-bis",
+      "Artículo 30 bis. Derecho a la protección en caso de cat"
     ]
   ],
   "ofreciera": [
@@ -21103,6 +21223,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-9",
       "Artículo 9. De las sanciones y su graduación."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title3",
+      "art-147",
+      "Artículo 147. Cumplimiento de los plazos."
     ]
   ],
   "ofrecerle": [
@@ -22067,6 +22193,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-17",
       "Artículo 17. Carácter vinculante de la publicidad."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-79",
+      "Artículo 79. Infraestructuras básicas."
     ]
   ],
   "oficinales": [
@@ -22447,6 +22579,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title11",
       "art-52",
       "Artículo 52. Tipo de gravamen cero."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Decreto Legislativo 1/2004"
     ]
   ],
   "oferte": [
@@ -22975,6 +23113,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-31",
       "Artículo 31. Convocatorias de pruebas selectivas."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title10",
+      "art-242",
+      "Artículo 242. Selección."
     ]
   ],
   "ofendido": [
@@ -23309,6 +23453,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title7",
       "art-53",
       "Artículo 53. Infracciones."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title5",
+      "art-62",
+      "Artículo 62. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title5",
+      "art-46",
+      "Artículo 46. Infracciones."
     ]
   ],
   "ofertarse": [
@@ -24135,6 +24291,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-7",
       "Artículo 7. Adscripción de personal de apoyo."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title9",
+      "art-54-bis",
+      "Artículo 54 bis. Fomento de la actividad comercial en l"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-44",
+      "Artículo 44. Contenido mínimo del contrato."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificación del texto refundido de la Ley "
     ]
   ],
   "ofimaticos": [
@@ -25323,6 +25503,42 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-21",
       "Artículo 21. Comunicación inclusiva y no sexista."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title4",
+      "art-75",
+      "Artículo 75. Observatorio de Datos de las Universidades"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title7",
+      "art-122",
+      "Artículo 122. Bancos de tierras."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-34",
+      "Artículo 34. Servicios sanitarios."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-37",
+      "Artículo 37. Promoción de la salud y de los hábitos sal"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-69",
+      "Artículo 69. Apoyo a los sectores agrícola, ganadero, p"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title7",
+      "art-94",
+      "Artículo 94. Desahucio administrativo de las viviendas "
     ]
   ],
   "ofrecerla": [
@@ -25413,6 +25629,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-40",
       "Artículo 40. Carné Joven Europeo."
+    ],
+    [
+      "BOE-A-2011-7887",
+      "title3",
+      "art-31",
+      "Artículo 31. Políticas activas de empleo para la iguald"
     ]
   ],
   "ofrecerseles": [
@@ -25919,6 +26141,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-61",
       "Artículo 61. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-41",
+      "Artículo 41. Medidas de fomento en los medios de comuni"
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title5",
+      "art-62",
+      "Artículo 62. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-7887",
+      "title4",
+      "art-36",
+      "Artículo 36. Compromiso con el trabajo digno e igualita"
     ]
   ],
   "off": [
@@ -27729,6 +27975,22 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-47",
       "Artículo 47. Negativa a recibir una técnica o procedimi"
+    ]
+  ],
+  "ofertandola": [
+    [
+      "BOE-A-2025-1392",
+      "title5",
+      "art-38",
+      "Artículo 38. Carácter prioritario."
+    ]
+  ],
+  "oftalmologicos": [
+    [
+      "BOE-A-2019-3309",
+      "title2",
+      "art-10",
+      "Artículo 10. Medidas sociales y sanitarias."
     ]
   ]
 };

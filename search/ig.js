@@ -3981,6 +3981,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-30",
       "Artículo 30. Régimen urbanístico."
+    ],
+    [
+      "BOE-A-2014-7534",
+      "title1",
+      "art-5",
+      "Artículo 5. Otros sujetos obligados."
     ]
   ],
   "iguale": [
@@ -4369,6 +4375,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-7887",
+      "title4",
+      "art-36",
+      "Artículo 36. Compromiso con el trabajo digno e igualita"
     ]
   ],
   "iglesia": [
@@ -4941,6 +4953,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-5",
       "Artículo 5. Colaboración con la Iglesia católica y otra"
+    ],
+    [
+      "BOE-A-2003-8336",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones."
     ]
   ],
   "ignorancia": [
@@ -5353,6 +5371,42 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title4",
       "art-40",
       "Artículo 40. Medios de comunicación social."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title3",
+      "art-27",
+      "Artículo 27. Igualdad de género."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-23",
+      "Artículo 23. Personas migrantes y refugiadas."
+    ],
+    [
+      "BOE-A-2014-8608",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas contra la transfobia."
+    ],
+    [
+      "BOE-A-2011-7887",
+      "title2",
+      "art-5",
+      "Artículo 5. Lenguaje no sexista e imagen de mujeres y h"
+    ],
+    [
+      "BOE-A-2011-7887",
+      "title2",
+      "art-25",
+      "Artículo 25. El principio de igualdad entre mujeres y h"
+    ],
+    [
+      "BOE-A-2011-7887",
+      "title2",
+      "art-28",
+      "Artículo 28. El principio de igualdad entre mujeres y h"
     ]
   ],
   "igc": [
@@ -5629,6 +5683,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-7",
+      "Artículo 7. Tipos de gravamen en la modalidad de Actos "
     ]
   ],
   "ignorados": [
@@ -6283,6 +6343,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title10",
       "art-143",
       "Artículo 143. Movilidad por razones de violencia de gén"
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title8",
+      "art-51",
+      "Artículo 51. Consejo Local de Comercio."
     ]
   ],
   "igualen": [
@@ -6537,6 +6603,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title4",
       "art-32",
       "Artículo 32. Educación infantil, obligatoria y postobli"
+    ],
+    [
+      "BOE-A-2011-7887",
+      "title4",
+      "art-40",
+      "Artículo 40. Marca asturiana de excelencia en igualdad."
     ]
   ],
   "igps": [
@@ -7059,6 +7131,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title26",
       "art-1113",
       "Artículo 1113."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-28",
+      "Artículo 28. Ámbito educativo."
     ]
   ],
   "igf": [
@@ -7283,6 +7361,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title4",
       "art-58",
       "Artículo 58. Publicación de los actos administrativos."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "igualados": [
@@ -7907,6 +7991,14 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title7",
       "art-80",
       "Artículo 80. Plazos de prescripción."
+    ]
+  ],
+  "igfs": [
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-73",
+      "Artículo 73. Instrumentos de gestión forestal sostenibl"
     ]
   ]
 };

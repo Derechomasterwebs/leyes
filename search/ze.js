@@ -123,6 +123,12 @@ window.BOE_SEARCH_SHARDS["ze"] = {
       "title11",
       "art-205",
       "Artículo 205. Modificación de la Ley 12/1985 (Espacios "
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-84",
+      "Artículo 84. Evaluación de los planes, programas y proy"
     ]
   ],
   "zec": [

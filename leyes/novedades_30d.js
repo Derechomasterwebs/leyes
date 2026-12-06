@@ -1,9 +1,9 @@
 // Notificaciones de cambios normativos (últimos 30 días y vacatio legis próxima).
 window.BOE_NOVEDADES_30D = {
-  "generado": "2026-12-06T06:03:04.436145+00:00",
+  "generado": "2026-12-06T06:32:44.349159+00:00",
   "desde": "2026-11-06",
   "hasta": "2026-12-06",
-  "total": 106,
+  "total": 107,
   "items": [
     {
       "idBoe": "BOE-A-2026-23176",
@@ -448,6 +448,18 @@ window.BOE_NOVEDADES_30D = {
       "modificados": 0,
       "cambios": [],
       "indiceScript": "leyes/BOE-A-2010-8618/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2010-1708",
+      "titulo": "Ley 8/2009, de 22 de diciembre, por la que se regula el aprovechamiento eólico en Galicia y se crean el canon eólico y el Fondo de Compensación Ambiental.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2027-01-01",
+      "totalArticulos": 51,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2010-1708/indice.js"
     },
     {
       "idBoe": "BOE-A-2009-8961",

@@ -353,6 +353,12 @@ window.BOE_SEARCH_SHARDS["pn"] = {
       "title6",
       "art-31",
       "Artículo 31. Requisitos de titulación del personal de l"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title15",
+      "art-245",
+      "Artículo 245. Cuota tributaria."
     ]
   ],
   "pncofic": [
@@ -423,6 +429,14 @@ window.BOE_SEARCH_SHARDS["pn"] = {
       "title29",
       "art-29-23",
       "Artículo 29.3-5 Cuota íntegra."
+    ]
+  ],
+  "pnir": [
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-113",
+      "Artículo 113. Cuota tributaria."
     ]
   ]
 };

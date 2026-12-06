@@ -433,6 +433,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title14",
       "art-109",
       "Artículo 109. Infracciones graves."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title11",
+      "art-138",
+      "Artículo 138. Sanciones administrativas."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title2",
+      "art-9",
+      "Artículo 9. Principio de equivalencia y determinación d"
+    ],
+    [
+      "BOE-A-2003-8336",
+      "title7",
+      "art-58",
+      "Artículo 58. Sanciones."
     ]
   ],
   "iran": [
@@ -3523,6 +3541,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title12",
       "art-166",
       "Artículo 166. Principios de la potestad disciplinaria."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title5",
+      "art-71",
+      "Artículo 71. Procedimiento sancionador."
     ]
   ],
   "irregulares": [
@@ -5951,6 +5975,30 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-18",
       "Artículo 18. Modificación parcial de la Ley 6/2001, de "
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title12",
+      "art-178",
+      "Artículo 178. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title7",
+      "art-89",
+      "Artículo 89. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title3",
+      "art-7",
+      "Artículo 7. Devengo."
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title8",
+      "art-16",
+      "Artículo 16. Irregularidades en la circulación en régim"
     ]
   ],
   "irrevocable": [
@@ -6487,6 +6535,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-35-bis",
       "Artículo 35 bis. Segunda actividad por razón de edad."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-1",
+      "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
     ]
   ],
   "irse": [
@@ -6531,6 +6591,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "art-136",
       "Artículo 136. Elementos de cuantificación de la tasa."
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title1",
+      "art-7",
+      "Artículo 7. Unidad de convivencia."
     ]
   ],
   "irrigacion": [
@@ -6829,6 +6895,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-56",
       "Artículo 56. Transporte sanitario."
+    ],
+    [
+      "BOE-A-1999-23524",
+      "title6",
+      "art-40",
+      "Artículo 40. Medidas provisionales y cautelares."
     ]
   ],
   "irrelevante": [
@@ -7023,6 +7095,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title8",
       "art-94",
       "Artículo 94. Prescripción de las infracciones."
+    ],
+    [
+      "BOE-A-2026-1258",
+      "title2",
+      "art-14",
+      "Artículo 14. Procesos de deliberación participativa."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title18",
+      "art-257",
+      "Artículo 257. Hecho imponible."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-46",
+      "Artículo 46. Fijación de plazos de la licitación."
     ]
   ],
   "irroguen": [
@@ -7127,6 +7217,30 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "art-171",
       "Artículo 171. Régimen jurídico del importe de los perju"
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title10",
+      "art-161",
+      "Artículo 161. Régimen jurídico del importe de los perju"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title3",
+      "art-161",
+      "Artículo 161. Efectos de la resolución del contrato."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-203",
+      "Artículo 203. Efectos de la resolución."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-217",
+      "Artículo 217. Efectos de la resolución."
     ]
   ],
   "irregularmente": [
@@ -7321,6 +7435,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title8",
       "art-234",
       "Artículo 234. Efectos de la declaración de área de regu"
+    ],
+    [
+      "BOE-A-2019-466",
+      "title2",
+      "art-6",
+      "Artículo 6. Consideración de víctimas."
     ]
   ],
   "irrecurribles": [
@@ -7403,6 +7523,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-59",
       "Artículo 59. Responsabilidad."
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title6",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-214",
+      "Artículo 214. Incumplimiento del concesionario."
     ]
   ],
   "irrespetuosas": [
@@ -7893,6 +8025,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-24",
       "Artículo 24. Intervenciones de emergencia."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-113",
+      "Artículo 113. Hábitats en peligro de desaparición."
     ]
   ],
   "irrogarian": [
@@ -8145,6 +8283,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title10",
       "art-75",
       "Artículo 75. Criterios de graduación."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title4",
+      "art-125",
+      "Artículo 125. Criterios para la graduación de las sanci"
+    ],
+    [
+      "BOE-A-1999-23524",
+      "title6",
+      "art-46",
+      "Artículo 46. Circunstancias agravantes."
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title5",
+      "art-62",
+      "Artículo 62. Circunstancias agravantes."
     ]
   ],
   "irrenunciables": [
@@ -8559,6 +8715,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "art-171",
       "Artículo 171. Régimen jurídico del importe de los perju"
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title10",
+      "art-161",
+      "Artículo 161. Régimen jurídico del importe de los perju"
     ]
   ],
   "irresponsables": [
@@ -8973,6 +9135,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-47",
       "Artículo 47. Declaraciones de actividades y de bienes p"
+    ],
+    [
+      "BOE-A-2019-3309",
+      "title3",
+      "art-16",
+      "Artículo 16. Documentación general a aportar según la s"
     ]
   ],
   "irrogase": [
@@ -9803,6 +9971,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-72",
       "Artículo 72. Entrada y permanencia de personas menores "
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-28",
+      "Artículo 28. Ámbito educativo."
     ]
   ],
   "irrevocablemente": [
@@ -10323,6 +10497,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de semillas, plantas de vivero y v"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "irta": [

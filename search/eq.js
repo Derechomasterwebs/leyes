@@ -5917,6 +5917,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title7",
       "art-140",
       "Artículo 140. Competencia y procedimiento de otorgamien"
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-4",
+      "Artículo 4. Beneficios fiscales en la modalidad de Dona"
     ]
   ],
   "equidad": [
@@ -7185,6 +7191,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-86",
       "Artículo 86."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title7",
+      "art-135",
+      "Artículo 135. Forma de expresión del voto."
     ]
   ],
   "eqar": [
@@ -7217,6 +7229,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-14",
       "Artículo 14. Acreditación institucional de centros de u"
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title9",
+      "art-116",
+      "Artículo 116. Requisitos generales."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title11",
+      "art-128",
+      "Artículo 128. Evaluación de la calidad."
     ]
   ],
   "equilibrada": [
@@ -8667,6 +8691,36 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-3",
       "Artículo 3. Conceptos generales."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title3",
+      "art-48",
+      "Artículo 48. Profesorado permanente laboral."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-66",
+      "Artículo 66. Medidas para hacer efectivo el carácter es"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-69",
+      "Artículo 69. Apoyo a los sectores agrícola, ganadero, p"
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-3",
+      "Artículo 3. Beneficios fiscales en la modalidad de Suce"
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-4",
+      "Artículo 4. Beneficios fiscales en la modalidad de Dona"
     ]
   ],
   "equivalentes": [
@@ -12283,6 +12337,30 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-15",
       "Artículo 15. Limitaciones y restricciones en el acceso "
+    ],
+    [
+      "BOE-A-2014-8608",
+      "title5",
+      "art-19",
+      "Artículo 19. Menores de edad."
+    ],
+    [
+      "BOE-A-2011-7887",
+      "title4",
+      "art-44",
+      "Artículo 44. Compromiso con la corresponsabilidad y la "
+    ],
+    [
+      "BOE-A-2005-15160",
+      "title4",
+      "art-23",
+      "Artículo 23. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title6",
+      "art-55",
+      "Artículo 55. Objeto y destino de las viviendas protegid"
     ]
   ],
   "equilibrio": [
@@ -13313,6 +13391,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-59",
       "Artículo 59."
+    ],
+    [
+      "BOE-A-2019-3309",
+      "title3",
+      "art-29",
+      "Artículo 29. Facultades de comprobación."
     ]
   ],
   "equipararan": [
@@ -14601,6 +14685,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios y actuaciones."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-33",
+      "Artículo 33. Garantía de acceso al Sistema Público de S"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-64",
+      "Artículo 64. Criterios de adjudicación."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-66",
+      "Artículo 66. Requerimientos de carácter social, medioam"
     ]
   ],
   "equiparada": [
@@ -14693,6 +14795,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title11",
       "art-151",
       "Artículo 151. Excedencia por cuidado de familiares."
+    ],
+    [
+      "BOE-A-2019-3309",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos de familia monoparental y de fami"
     ]
   ],
   "equipararse": [
@@ -14785,6 +14893,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-38",
       "Artículo 38. Concepto."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title4",
+      "art-34",
+      "Artículo 34. Objeto y finalidad de la rehabilitación."
     ]
   ],
   "equipado": [
@@ -15015,6 +15129,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-85",
+      "Artículo 85. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Decreto Legislativo 1/2004"
     ]
   ],
   "equivalent": [
@@ -15879,6 +16005,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title9",
       "art-118",
       "Artículo 118. Movilidad entre administraciones públicas"
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title3",
+      "art-39",
+      "Artículo 39. Gestión de plantillas."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title10",
+      "art-241",
+      "Artículo 241. Movilidad funcional."
     ]
   ],
   "equiparable": [
@@ -16301,6 +16445,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title8",
       "art-103",
       "Artículo 103. Clasificación del personal laboral."
+    ],
+    [
+      "BOE-A-2019-3309",
+      "title3",
+      "art-16",
+      "Artículo 16. Documentación general a aportar según la s"
     ]
   ],
   "equiparado": [
@@ -17515,6 +17665,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title4",
+      "art-125",
+      "Artículo 125. Criterios para la graduación de las sanci"
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-8",
+      "Artículo 8. Bonificaciones en la cuota."
     ]
   ],
   "equiparados": [
@@ -18617,6 +18779,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title10",
       "art-66",
       "Artículo 66. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title2",
+      "art-6",
+      "Artículo 6. Exenciones."
     ]
   ],
   "equipan": [
@@ -19483,6 +19651,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-86",
       "Artículo 86. Educación para el cambio climático."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-33",
+      "Artículo 33. Garantía de acceso al Sistema Público de S"
     ]
   ],
   "equivaldria": [
@@ -19737,6 +19911,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-3-bis",
       "Artículo 3 bis. Tratamiento fiscal de las uniones estab"
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-3",
+      "Artículo 3. Beneficios fiscales en la modalidad de Suce"
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-4",
+      "Artículo 4. Beneficios fiscales en la modalidad de Dona"
     ]
   ],
   "equino": [
@@ -20059,6 +20245,36 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-28",
       "Artículo 28. Escenarios presupuestarios plurianuales y "
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-88",
+      "Artículo 88. Garantía de conservación de las especies."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-110",
+      "Artículo 110. Liberación de especies no autóctonas."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title5",
+      "art-93",
+      "Artículo 93. Seguimiento y evaluación del estado de sal"
+    ],
+    [
+      "BOE-A-1999-23524",
+      "title4",
+      "art-31",
+      "Artículo 31. Objetivos y contenidos."
+    ],
+    [
+      "BOE-A-1999-23524",
+      "title6",
+      "art-46",
+      "Artículo 46. Circunstancias agravantes."
     ]
   ],
   "equivalga": [
@@ -21407,6 +21623,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title5",
+      "art-100",
+      "Artículo 100. Actividades complementarias relacionadas "
+    ],
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-85",
+      "Artículo 85. Cuota tributaria."
     ]
   ],
   "equidistribucion": [
@@ -23153,6 +23381,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-84",
       "Artículo 84."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos."
     ]
   ],
   "equipamien": [

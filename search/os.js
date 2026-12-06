@@ -4473,6 +4473,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title7",
       "art-29",
       "Artículo 29. Sistemas de selección."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title1",
+      "art-6",
+      "Artículo 6. Prerrogativas y potestades de las universid"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-124",
+      "Artículo 124. Régimen de la reclamación especial en mat"
     ]
   ],
   "ostentada": [
@@ -4631,6 +4643,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-24",
       "Artículo 24. Publicidad de los servicios deportivos."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title3",
+      "art-61",
+      "Artículo 61. Presidencia."
     ]
   ],
   "ostenta": [
@@ -7781,6 +7799,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-25",
       "Artículo 25. Derechos y deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-128",
+      "Artículo 128. Aclaraciones sobre los Acuerdos del Tribu"
     ]
   ],
   "ostentarse": [
@@ -8303,6 +8327,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-79",
       "Artículo 79. Diferencias entre caudal consumido y el ve"
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title3",
+      "art-22",
+      "Artículo 22. Venta de saldos."
     ]
   ],
   "oscile": [
@@ -8467,6 +8497,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-124",
       "Artículo 124. Competencias."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-97",
+      "Artículo 97. Apertura y valoración de las ofertas."
     ]
   ],
   "osuna": [
@@ -8533,6 +8569,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-13",
       "Artículo 13. Traslado de los restos y pruebas genéticas"
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-16",
+      "Artículo 16. Depósito de ADN y pruebas de identificació"
     ]
   ],
   "oscuras": [
@@ -9495,6 +9537,14 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title5",
       "art-55",
       "Artículo 55."
+    ]
+  ],
+  "oscuridades": [
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-51",
+      "Artículo 51. Funciones de la Mesa de Contratación."
     ]
   ]
 };

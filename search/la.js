@@ -9813,6 +9813,36 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-4",
       "Artículo 4. Horario general."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title5",
+      "art-36",
+      "Artículo 36. Horario general."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title5",
+      "art-37",
+      "Artículo 37. Exclusiones del horario comercial general."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-79",
+      "Artículo 79. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-85",
+      "Artículo 85. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Decreto Legislativo 1/2004"
     ]
   ],
   "laborable": [
@@ -11927,6 +11957,30 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-113",
       "Artículo 113. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-18",
+      "Artículo 18. Protección de los hábitats y otros element"
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-57",
+      "Artículo 57. Cursos y masas de agua continental."
     ]
   ],
   "laboratorio": [
@@ -14153,6 +14207,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-42",
       "Artículo 42. Competencias y funciones del Instituto de "
+    ],
+    [
+      "BOE-A-2026-423",
+      "title5",
+      "art-46",
+      "Artículo 46. Sistema Andaluz de Información y Asesorami"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title5",
+      "art-47",
+      "Artículo 47. Unidad Municipal de Asesoramiento en Mater"
     ]
   ],
   "laterales": [
@@ -14401,6 +14467,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-13",
       "Artículo 13. Vehículos."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-84",
+      "Artículo 84. Los gestores, la recogida, el tratamiento,"
     ]
   ],
   "laicos": [
@@ -14543,6 +14615,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios inspiradores."
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title3",
+      "art-19",
+      "Artículo 19. Inserción laboral."
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title4",
+      "art-24",
+      "Artículo 24. Tratados y acuerdos internacionales."
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title5",
+      "art-27",
+      "Artículo 27. Comunidades castellanas y leonesas en el e"
     ]
   ],
   "lamina": [
@@ -16123,6 +16213,30 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-73",
       "Artículo 73."
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title2",
+      "art-41",
+      "Artículo 41. Personas en situación de urgencia o emerge"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title5",
+      "art-47",
+      "Artículo 47. Unidad Municipal de Asesoramiento en Mater"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title6",
+      "art-81",
+      "Artículo 81. Segundas y sucesivas transmisiones forzosa"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title7",
+      "art-95",
+      "Artículo 95. Procedimiento de desahucio administrativo "
     ]
   ],
   "largas": [
@@ -16715,6 +16829,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-23",
       "Artículo 23. Limitaciones al empleo de armas de caza."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-77",
+      "Artículo 77. Medidas de seguridad y defensa de los mont"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-187",
+      "Artículo 187. Cuota tributaria."
     ]
   ],
   "lapso": [
@@ -17099,6 +17225,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-5",
       "Artículo 5. Colaboración y coordinación."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title4",
+      "art-132",
+      "Artículo 132. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title5",
+      "art-84",
+      "Artículo 84. Criterios de proporcionalidad."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title7",
+      "art-142",
+      "Artículo 142. Multas coercitivas y ejecución subsidiari"
     ]
   ],
   "laboratoriales": [
@@ -17621,6 +17765,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-5",
       "Artículo 5. Laboreo del suelo y erosión."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title5",
+      "art-81",
+      "Artículo 81. Modificación de la cubierta vegetal y dive"
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title7",
+      "art-131",
+      "Artículo 131. Tipificación de las infracciones."
     ]
   ],
   "lacteos": [
@@ -18115,6 +18271,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title11",
       "art-52",
       "Artículo 52. Tipo de gravamen cero."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-38",
+      "Artículo 38. Productos derivados de origen agrario."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-178",
+      "Artículo 178. Cuota tributaria."
     ]
   ],
   "largos": [
@@ -19853,6 +20021,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-61",
       "Artículo 61. Prohibiciones."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-93",
+      "Artículo 93. Efectos de la inclusión en el Listado de e"
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-7",
+      "Artículo 7. Régimen general de protección."
     ]
   ],
   "lazaretos": [
@@ -20977,6 +21157,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-21",
       "Artículo 21. Inspecciones periódicas de las líneas."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title4",
+      "art-48-bis",
+      "Artículo 48 bis. Control municipal de las instalaciones"
     ]
   ],
   "labajos": [
@@ -21303,6 +21489,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-73",
       "Artículo 73. Formación e innovación en turismo."
+    ],
+    [
+      "BOE-A-2025-2145",
+      "title1",
+      "art-12",
+      "Artículo 12. Hecho imponible."
     ]
   ],
   "labios": [
@@ -21513,6 +21705,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-858",
+      "title2",
+      "art-11",
+      "Artículo 11. Comisión Técnica de la Memoria Histórica."
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "lanos": [
@@ -21739,6 +21949,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-202",
       "Artículo 202. Disponibilidad de medios y recursos."
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "lavabos": [
@@ -22587,6 +22803,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-8",
       "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title5",
+      "art-85",
+      "Artículo 85. Restauración hidrológico-forestal."
     ]
   ],
   "lagar": [
@@ -22839,6 +23061,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-76",
       "Artículo 76. Establecimientos de primera transformación"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-69",
+      "Artículo 69. Apoyo a los sectores agrícola, ganadero, p"
     ]
   ],
   "lanzador": [
@@ -22953,6 +23181,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-85",
+      "Artículo 85. Cuota tributaria."
     ]
   ],
   "latiguillos": [
@@ -23885,6 +24119,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-100",
       "Artículo 100. Infracciones graves."
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "laboriosidad": [
@@ -23987,6 +24227,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-42-sexies",
       "Artículo 42 sexies. Registro de Viviendas Deshabitadas."
+    ],
+    [
+      "BOE-A-2019-750",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley Foral 10/2010, de 10"
     ]
   ],
   "lazarillo": [
@@ -24457,6 +24703,22 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-43",
       "Artículo 43. Políticas de empleo."
+    ]
+  ],
+  "lanzadas": [
+    [
+      "BOE-A-2026-423",
+      "title5",
+      "art-46",
+      "Artículo 46. Sistema Andaluz de Información y Asesorami"
+    ]
+  ],
+  "lapida": [
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-13",
+      "Artículo 13. Protocolo de exhumación y convenios."
     ]
   ]
 };

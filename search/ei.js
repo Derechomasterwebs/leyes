@@ -713,6 +713,24 @@ window.BOE_SEARCH_SHARDS["ei"] = {
       "title4",
       "art-27",
       "Artículo 27. Obligaciones."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-73",
+      "Artículo 73. Instrumentos de gestión forestal sostenibl"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title6",
+      "art-108",
+      "Artículo 108. Unidad mínima de cultivo y forestal."
     ]
   ],
   "einecs": [

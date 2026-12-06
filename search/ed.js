@@ -2615,6 +2615,24 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-115",
       "Artículo 115."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title2",
+      "art-15",
+      "Artículo 15. Procedimiento de alteración de términos mu"
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title3",
+      "art-54",
+      "Artículo 54. Procedimiento de aprobación de los estatut"
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title3",
+      "art-56",
+      "Artículo 56. Modificación de los estatutos."
     ]
   ],
   "edicto": [
@@ -2947,6 +2965,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-50",
       "Artículo 50. Declaración de alta."
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-10",
+      "Artículo 10. Tipos tributarios, cuotas fijas, devengo, "
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del Texto Refundido de las Dis"
     ]
   ],
   "editar": [
@@ -3087,6 +3117,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-2",
       "Artículo 2. Conceptos legales."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title3",
+      "art-18",
+      "Artículo 18. Competencias ejecutivas."
     ]
   ],
   "educacion": [
@@ -9361,6 +9397,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-35-ter",
       "Artículo 35 ter. Segunda actividad por disminución de a"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-51",
+      "Artículo 51. Promoción del deporte."
     ]
   ],
   "edificio": [
@@ -12929,6 +12971,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title7",
       "art-207",
       "Artículo 207. Indivisibilidad de parcelas."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title8",
+      "art-188",
+      "Artículo 188. Enajenación de bienes patrimoniales a tít"
     ]
   ],
   "editores": [
@@ -15299,6 +15347,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-88",
       "Artículo 88. Servicios del monte."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title6",
+      "art-40",
+      "Artículo 40. Alcance y régimen jurídico de la actividad"
     ]
   ],
   "edictal": [
@@ -16839,6 +16893,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-51",
       "Artículo 51. Publicaciones."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title3",
+      "art-31",
+      "Artículo 31. Libro del Edificio y Manual del Usuario de"
     ]
   ],
   "editaran": [
@@ -17395,6 +17455,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-147",
       "Artículo 147. Reglas para la reparcelación."
+    ],
+    [
+      "BOE-A-2025-2145",
+      "title2",
+      "art-76",
+      "Artículo 76. Cambio de uso de locales a vivienda."
     ]
   ],
   "editando": [
@@ -17807,6 +17873,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones legales."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title4",
+      "art-36",
+      "Artículo 36. Fomento de la rehabilitación."
     ]
   ],
   "edificatorio": [
@@ -17977,6 +18049,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-14",
       "Artículo 14. Requisitos de la calidad de la edificación"
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title7",
+      "art-36",
+      "Artículo 36. Medidas específicas de mitigación por área"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title4",
+      "art-37",
+      "Artículo 37. Actuaciones en materia de rehabilitación."
     ]
   ],
   "editado": [
@@ -18363,6 +18447,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-2145",
+      "title2",
+      "art-97",
+      "Artículo 97. Modificación de la Ley 2/2015, de 29 de ab"
     ]
   ],
   "educadores": [
@@ -19225,6 +19315,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title10",
       "art-317",
       "Artículo 317. Publicidad."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title2",
+      "art-8",
+      "Artículo 8. Se modifica la Ley 6/2009, de 9 de octubre,"
     ]
   ],
   "edim": [
@@ -19367,6 +19463,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-1",
       "Artículo 1. Regímenes de viviendas protegidas."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title7",
+      "art-89",
+      "Artículo 89. Principios para la gestión del parque públ"
     ]
   ],
   "edificaren": [
@@ -19803,6 +19905,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title8",
       "art-230",
       "Artículo 230. Delimitación del área objeto de regulariz"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "edifica": [
@@ -19979,6 +20087,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-2",
       "Artículo 2. Normas subsidiarias y complementarias de pl"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title4",
+      "art-39",
+      "Artículo 39. Medidas para la eliminación de la infraviv"
     ]
   ],
   "edificada": [
@@ -20381,6 +20495,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-121",
       "Artículo 121. Objeto."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-15",
+      "Artículo 15. Planes y contenidos educativos."
     ]
   ],
   "edu": [
@@ -21701,6 +21821,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title8",
       "art-73",
       "Artículo 73. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title5",
+      "art-85",
+      "Artículo 85. Restauración hidrológico-forestal."
     ]
   ],
   "educan": [
@@ -21785,6 +21911,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-40",
       "Artículo 40. Transformaciones con fines agrícolas."
+    ],
+    [
+      "BOE-A-1999-23524",
+      "title4",
+      "art-25",
+      "Artículo 25. Recursos edáficos y geológicos."
     ]
   ],
   "educadora": [
@@ -22047,6 +22179,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title7",
       "art-143",
       "Artículo 143. Información y publicidad en obras."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title4",
+      "art-38",
+      "Artículo 38. Áreas para la regeneración y renovación ur"
     ]
   ],
   "edafologicos": [
@@ -22169,6 +22307,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title8",
       "art-136",
       "Artículo 136. Planes Especiales de adecuación urbanísti"
+    ],
+    [
+      "BOE-A-2019-750",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley Foral 10/2010, de 10"
     ]
   ],
   "educarla": [
@@ -22341,6 +22485,14 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title10",
       "art-241",
       "Artículo 241. Obligaciones del adquirente."
+    ]
+  ],
+  "edafologico": [
+    [
+      "BOE-A-2019-3911",
+      "title6",
+      "art-118",
+      "Artículo 118. Régimen de infraestructuras y dotaciones "
     ]
   ]
 };

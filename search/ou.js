@@ -179,6 +179,18 @@ window.BOE_SEARCH_SHARDS["ou"] = {
       "title4",
       "art-62",
       "Artículo 62. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title3",
+      "art-23",
+      "Artículo 23. Venta de excedentes."
     ]
   ],
   "outlets": [

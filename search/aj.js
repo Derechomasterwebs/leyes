@@ -4079,6 +4079,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title6",
       "art-65",
       "Artículo 65. Convenios."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title4",
+      "art-39",
+      "Artículo 39. Medidas para la eliminación de la infraviv"
     ]
   ],
   "ajena": [
@@ -16251,6 +16257,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-34",
       "Artículo 34. Intervenciones públicas sobre actividades,"
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title5",
+      "art-62",
+      "Artículo 62. Infracciones muy graves."
     ]
   ],
   "ajustandolo": [

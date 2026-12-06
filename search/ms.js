@@ -242,5 +242,21 @@ window.BOE_SEARCH_SHARDS["ms"] = {
       "art-3-8",
       "Artículo 3.2-4 Cuota íntegra."
     ]
+  ],
+  "msi": [
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-169",
+      "Artículo 169. Cuota tributaria."
+    ]
+  ],
+  "msuelos": [
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-169",
+      "Artículo 169. Cuota tributaria."
+    ]
   ]
 };

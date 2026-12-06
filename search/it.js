@@ -2009,6 +2009,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title9",
       "art-112",
       "Artículo 112. Las medidas provisionalísimas."
+    ],
+    [
+      "BOE-A-2023-9958",
+      "title4",
+      "art-29",
+      "Artículo 29. Actuaciones en memoria y dignidad de las v"
     ]
   ],
   "italia": [
@@ -3595,6 +3601,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title1",
       "art-3",
       "Artículo 3. Modalidades de venta ambulante."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title2",
+      "art-15",
+      "Artículo 15. Venta de mercancías y prestación de servic"
     ]
   ],
   "ites": [

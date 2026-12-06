@@ -4131,6 +4131,24 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-31",
       "Artículo 31. Actuaciones de nueva urbanización."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-36",
+      "Artículo 36. Zona periférica de protección."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title2",
+      "art-19",
+      "Artículo 19. Planes municipales de vivienda y suelo."
+    ],
+    [
+      "BOE-A-2025-1392",
+      "title5",
+      "art-49",
+      "Artículo 49. Ordenación de infraestructuras de generaci"
     ]
   ],
   "ubicaciones": [
@@ -4535,6 +4553,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title5",
       "art-92",
       "Artículo 92. De los aprovechamientos madereros sujetos "
+    ],
+    [
+      "BOE-A-2019-750",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley Foral 10/2010, de 10"
     ]
   ],
   "ubiquen": [
@@ -6117,6 +6141,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-25",
       "Artículo 25. Base imponible corregida."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-73",
+      "Artículo 73. Junta rectora."
     ]
   ],
   "ubicada": [
@@ -7281,6 +7311,24 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title5",
       "art-61",
       "Artículo 61. Criterios para la ordenación urbanística."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title4",
+      "art-52",
+      "Artículo 52. Autoconsumo."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title1",
+      "art-4",
+      "Artículo 4. Concepto de monte."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title4",
+      "art-35",
+      "Artículo 35. Principios rectores de la actividad de reh"
     ]
   ],
   "ubicado": [
@@ -8365,6 +8413,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title9",
       "art-112",
       "Artículo 112. Del material forestal de reproducción."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title6",
+      "art-118",
+      "Artículo 118. Régimen de infraestructuras y dotaciones "
+    ],
+    [
+      "BOE-A-2025-1392",
+      "title5",
+      "art-49",
+      "Artículo 49. Ordenación de infraestructuras de generaci"
     ]
   ],
   "ubicar": [
@@ -8715,6 +8775,24 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-60",
       "Artículo 60. Deberes de los propietarios en suelo urban"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title6",
+      "art-111",
+      "Artículo 111. Parámetros y condiciones de las edificaci"
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title4",
+      "art-48",
+      "Artículo 48. Tramitación de instalaciones de generación"
+    ],
+    [
+      "BOE-A-2025-1392",
+      "title5",
+      "art-41",
+      "Artículo 41. Requisitos para la declaración de proyecto"
     ]
   ],
   "ubicara": [
@@ -9045,6 +9123,14 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "ubg": [
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ]
 };

@@ -142,5 +142,69 @@ window.BOE_SEARCH_SHARDS["mr"] = {
       "art-12",
       "Artículo 12. Contenido del Documento Nacional de Identi"
     ]
+  ],
+  "mres": [
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-169",
+      "Artículo 169. Cuota tributaria."
+    ]
+  ],
+  "mresi": [
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-169",
+      "Artículo 169. Cuota tributaria."
+    ]
+  ],
+  "mr2": [
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-169",
+      "Artículo 169. Cuota tributaria."
+    ]
+  ],
+  "mr1c": [
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-169",
+      "Artículo 169. Cuota tributaria."
+    ]
+  ],
+  "mrui": [
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-169",
+      "Artículo 169. Cuota tributaria."
+    ]
+  ],
+  "mr1b": [
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-169",
+      "Artículo 169. Cuota tributaria."
+    ]
+  ],
+  "mr1a": [
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-169",
+      "Artículo 169. Cuota tributaria."
+    ]
+  ],
+  "mr1d": [
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-169",
+      "Artículo 169. Cuota tributaria."
+    ]
   ]
 };

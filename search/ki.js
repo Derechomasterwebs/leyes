@@ -2457,6 +2457,18 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title4",
       "art-21",
       "Artículo 21. Modificación de la Ley de Cantabria 2/2002"
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title6",
+      "art-12",
+      "Artículo 12. Tipos de gravamen."
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title10",
+      "art-19",
+      "Artículo 19. Infracciones y sanciones."
     ]
   ],
   "kioto": [
@@ -3297,6 +3309,24 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title3",
       "art-46",
       "Artículo 46. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title12",
+      "art-146",
+      "Artículo 146. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-183",
+      "Artículo 183. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-226",
+      "Artículo 226. Cuota tributaria."
     ]
   ],
   "kilotoneladas": [
@@ -3329,6 +3359,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title7",
       "art-127",
       "Artículo 127. Declaración-liquidación y cuota diferenci"
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title7",
+      "art-33",
+      "Artículo 33. Objetivos de mitigación de emisiones difus"
     ]
   ],
   "kiev": [
@@ -3441,6 +3477,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title7",
+      "art-65",
+      "Artículo 65. Cuota tributaria."
     ]
   ],
   "kindelan": [

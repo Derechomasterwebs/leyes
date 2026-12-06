@@ -469,6 +469,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title3",
+      "art-34",
+      "Artículo 34. Derechos del estudiantado."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title2",
+      "art-16",
+      "Artículo 16. Venta de productos y prestación de servici"
     ]
   ],
   "lecho": [
@@ -825,6 +849,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-41",
       "Artículo 41. Ejecución de obras e instalaciones."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-62",
+      "Artículo 62. Bienestar animal."
     ]
   ],
   "les": [
@@ -14109,6 +14139,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-51",
       "Artículo 51. Acta."
+    ],
+    [
+      "BOE-A-2020-5648",
+      "title1",
+      "art-6",
+      "Artículo 6. Aplazamiento de pago de deudas de canon del"
     ]
   ],
   "lenguaje": [
@@ -15391,6 +15427,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-91",
       "Artículo 91. Jornada de trabajo."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-58",
+      "Artículo 58. Conciliación y corresponsabilidad en los c"
     ]
   ],
   "lectiva": [
@@ -16995,6 +17037,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-36",
       "Artículo 36. Prestación puntual de servicios por conven"
+    ],
+    [
+      "BOE-A-1984-11906",
+      "title5",
+      "art-44",
+      "Art. 44."
     ]
   ],
   "legitimados": [
@@ -20111,6 +20159,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title12",
       "art-174",
       "Artículo 174. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title3",
+      "art-68",
+      "Artículo 68. Potestades de la comarca."
     ]
   ],
   "legitimacion": [
@@ -25253,6 +25307,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-27",
       "Artículo 27. Atribuciones."
+    ],
+    [
+      "BOE-A-2014-7534",
+      "title2",
+      "art-13",
+      "Artículo 13. Información de relevancia jurídica."
     ]
   ],
   "legislador": [
@@ -26789,6 +26849,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-156",
       "Artículo 156. Restablecimiento de la legalidad frente a"
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title7",
+      "art-147",
+      "Artículo 147. Revisión de actos y acuerdos."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title3",
+      "art-28",
+      "Artículo 28. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title3",
+      "art-29",
+      "Artículo 29. Competencias y funciones de la Agencia Tri"
     ]
   ],
   "legados": [
@@ -30075,6 +30153,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-21",
       "Artículo 21. Información de relevancia jurídica."
+    ],
+    [
+      "BOE-A-1987-9475",
+      "title3",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2011-7887",
+      "title2",
+      "art-6",
+      "Artículo 6. Plan estratégico de igualdad de oportunidad"
     ]
   ],
   "legitimos": [
@@ -31611,6 +31701,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-60",
       "Artículo 60. Actuación inspectora."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2003-7404",
+      "title10",
+      "art-70",
+      "Artículo 70. Régimen jurídico y obligaciones legales."
     ]
   ],
   "leve": [
@@ -34335,6 +34437,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-36",
       "Artículo 36. Retención de pagos."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title10",
+      "art-63",
+      "Artículo 63. Inicio del procedimiento."
     ]
   ],
   "levantandose": [
@@ -34481,6 +34589,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-226",
       "Artículo 226. Procedimiento de ocupación."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-231",
+      "Artículo 231. Cumplimiento de los contratos y recepción"
     ]
   ],
   "lenas": [
@@ -34633,6 +34747,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-200",
+      "Artículo 200. Hecho imponible."
     ]
   ],
   "legitimado": [
@@ -38631,6 +38757,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title4",
+      "art-28",
+      "Artículo 28. Zonas rurales naturalizadas."
     ]
   ],
   "lesa": [
@@ -40859,6 +40991,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-7887",
+      "title2",
+      "art-12",
+      "Artículo 12. Formación de profesionales."
     ]
   ],
   "leera": [
@@ -41601,6 +41739,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-27",
       "Artículo 27. Recursos y firmeza de las bases de reestru"
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title3",
+      "art-34",
+      "Artículo 34. Derechos del estudiantado."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title4",
+      "art-56",
+      "Artículo 56. Régimen disciplinario."
     ]
   ],
   "lesionen": [
@@ -42005,6 +42161,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-47",
       "Artículo 47. Caducidad."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title7",
+      "art-162",
+      "Artículo 162. Impugnación por las entidades locales de "
     ]
   ],
   "legitime": [
@@ -42175,6 +42337,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-116",
       "Artículo 116. Ocupación y expropiación de los terrenos "
+    ],
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-220",
+      "Artículo 220. Sujetos pasivos."
     ]
   ],
   "legado": [
@@ -43971,6 +44139,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-46",
       "Artículo 46. Medidas provisionales previas a la apertur"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title12",
+      "art-178",
+      "Artículo 178. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title4",
+      "art-131",
+      "Artículo 131. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title7",
+      "art-98",
+      "Artículo 98. Medidas provisionales y disposiciones caut"
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title10",
+      "art-70",
+      "Artículo 70. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2003-7404",
+      "title9",
+      "art-62",
+      "Artículo 62. Medidas provisionales."
     ]
   ],
   "legalizada": [
@@ -44737,6 +44935,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-113",
       "Artículo 113. Procedimiento de inmovilización."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title4",
+      "art-119",
+      "Artículo 119. Actuación inspectora del personal dependi"
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-33",
+      "Artículo 33. Sostenibilidad de los recursos."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2003-8336",
+      "title7",
+      "art-54",
+      "Artículo 54. Informes y actas de inspección."
     ]
   ],
   "legatarios": [
@@ -45419,6 +45641,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-57",
       "Artículo 57. Vehículos y características."
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-1",
+      "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title3",
+      "art-18",
+      "Artículo 18. Centralización y coordinación del endeudam"
     ]
   ],
   "lectivas": [
@@ -45955,6 +46189,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Texto Refundido de las dis"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title5",
+      "art-52",
+      "Artículo 52. Requisitos para la inscripción en el Regis"
     ]
   ],
   "lechos": [
@@ -46047,6 +46287,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title11",
       "art-106",
       "Artículo 106. Infracciones sobre el dominio público hid"
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title5",
+      "art-75",
+      "Artículo 75. Muy graves."
+    ],
+    [
+      "BOE-A-2025-2145",
+      "title1",
+      "art-8",
+      "Artículo 8. Tasas."
     ]
   ],
   "levantarla": [
@@ -48623,6 +48875,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-8",
       "Artículo 8. Daños en viviendas."
+    ],
+    [
+      "BOE-A-2023-9958",
+      "title3",
+      "art-9",
+      "Artículo 9. Reparación de los daños."
     ]
   ],
   "legitiman": [
@@ -48939,6 +49197,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-25-bis",
       "Artículo 25 bis. Derechos en relación con la atención s"
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title1",
+      "art-5",
+      "Artículo 5. Tutela y apoyo institucional."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-20",
+      "Artículo 20. Personas jóvenes."
     ]
   ],
   "legatario": [
@@ -49917,6 +50193,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-135",
       "Artículo 135. Base imponible."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title9",
+      "art-105",
+      "Artículo 105. Obligación de información en las actuacio"
     ]
   ],
   "leyenda": [
@@ -50359,6 +50641,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-51",
       "Artículo 51. Movimiento de residuos en las Illes Balear"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-40",
+      "Artículo 40. Otros residuos no peligrosos generados en "
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-41",
+      "Artículo 41. Gestión de los residuos con característica"
     ]
   ],
   "letonia": [
@@ -50639,6 +50933,48 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-89",
       "Artículo 89. Modificación del Decreto 73/2020, de 24 de"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-69",
+      "Artículo 69. Concepto y clases de aprovechamientos fore"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-70",
+      "Artículo 70. Régimen jurídico de los aprovechamientos f"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-74",
+      "Artículo 74. Requisitos para aprovechamientos forestale"
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title4",
+      "art-59",
+      "Artículo 59. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title4",
+      "art-62",
+      "Artículo 62. Aprovechamientos forestales en montes priv"
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title5",
+      "art-81",
+      "Artículo 81. Modificación de la cubierta vegetal y dive"
     ]
   ],
   "lenosas": [
@@ -50737,6 +51073,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-5",
       "Artículo 5. Laboreo del suelo y erosión."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-80",
+      "Artículo 80. Plantaciones de cultivos agrícolas de espe"
     ]
   ],
   "legibles": [
@@ -51015,6 +51363,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-39",
       "Artículo 39. Restricciones a las comunicaciones comerci"
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title4",
+      "art-21",
+      "Artículo 21. Del Registro de la huella hídrica de produ"
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title7",
+      "art-52",
+      "Artículo 52. Del Registro de la huella de carbono de pr"
     ]
   ],
   "lenguajes": [
@@ -51239,6 +51599,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-24",
       "Artículo 24. El derecho de acceso a la información públ"
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title5",
+      "art-28",
+      "Artículo 28. Acceso a la información en materia de camb"
     ]
   ],
   "lecto": [
@@ -52601,6 +52967,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-69",
+      "Artículo 69. Concepto y clases de aprovechamientos fore"
     ]
   ],
   "legislativo1": [
@@ -52721,6 +53093,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-28",
       "Artículo 28. Inspección."
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title8",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "leyendo": [
@@ -52949,6 +53327,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-164",
       "Artículo 164."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-69",
+      "Artículo 69. Concepto y clases de aprovechamientos fore"
     ]
   ],
   "ley38": [
@@ -54671,6 +55055,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title29",
       "art-29-23",
       "Artículo 29.3-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-113",
+      "Artículo 113. Cuota tributaria."
     ]
   ],
   "legionelosis": [
@@ -54745,6 +55135,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-71",
       "Artículo 71. Las actuaciones en materia de protección d"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-79",
+      "Artículo 79. Cuota tributaria."
     ]
   ],
   "leanse": [
@@ -55019,6 +55415,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-14",
       "Artículo 14. Importación."
+    ],
+    [
+      "BOE-A-2026-1258",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "legitimar": [
@@ -55673,6 +56075,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-59",
       "Artículo 59. Acción individual de responsabilidad."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-79",
+      "Artículo 79. Cuota tributaria."
     ]
   ],
   "legitimaban": [
@@ -56069,6 +56477,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-297",
       "Artículo 297. Hechos constitutivos de infracción discip"
+    ],
+    [
+      "BOE-A-2003-7404",
+      "title9",
+      "art-55",
+      "Artículo 55. Infracciones leves."
     ]
   ],
   "levedad": [
@@ -57641,6 +58055,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-94",
       "Artículo 94. Disposiciones comunes al régimen administr"
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title4",
+      "art-59",
+      "Artículo 59. Disposiciones generales."
     ]
   ],
   "leguminosa": [
@@ -58293,6 +58713,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-34",
       "Artículo 34. Secretaría del Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-2025-2145",
+      "title1",
+      "art-12",
+      "Artículo 12. Hecho imponible."
     ]
   ],
   "letizia": [
@@ -58509,6 +58935,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-45",
       "Artículo 45. Condecoración de la Medalla Militar Indivi"
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title2",
+      "art-4",
+      "Artículo 4. Reconocimiento del origen castellano y leon"
     ]
   ],
   "leoneses": [
@@ -58547,6 +58985,108 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Objeto social."
+    ],
+    [
+      "BOE-A-1987-9475",
+      "title2",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title3",
+      "art-8",
+      "Artículo 8. Participación en los asuntos públicos."
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title3",
+      "art-9",
+      "Artículo 9. Acceso al Procurador del Común."
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title3",
+      "art-10",
+      "Artículo 10. Presentación de peticiones."
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title3",
+      "art-11",
+      "Artículo 11. Participación en los órganos consultivos d"
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title3",
+      "art-12",
+      "Artículo 12. Promoción de la protección de la salud."
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title3",
+      "art-13",
+      "Artículo 13. Asistencia social."
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title3",
+      "art-14",
+      "Artículo 14. Jóvenes castellanos y leoneses en el exter"
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title3",
+      "art-15",
+      "Artículo 15. Igualdad de oportunidades."
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title3",
+      "art-16",
+      "Artículo 16. Acceso a la educación."
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title3",
+      "art-18",
+      "Artículo 18. Formación orientada al empleo."
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title3",
+      "art-19",
+      "Artículo 19. Inserción laboral."
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title4",
+      "art-24",
+      "Artículo 24. Tratados y acuerdos internacionales."
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title4",
+      "art-25",
+      "Artículo 25. Órgano autonómico de coordinación y partic"
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title5",
+      "art-28",
+      "Artículo 28. Funciones de las comunidades castellanas y"
     ]
   ],
   "leonesa": [
@@ -58567,6 +59107,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-68",
       "Artículo 68. Competiciones y exhibiciones."
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title3",
+      "art-17",
+      "Artículo 17. Integración en el sistema educativo de los"
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title4",
+      "art-25",
+      "Artículo 25. Órgano autonómico de coordinación y partic"
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title5",
+      "art-27",
+      "Artículo 27. Comunidades castellanas y leonesas en el e"
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title5",
+      "art-30",
+      "Artículo 30. Funciones de las federaciones de las comun"
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title5",
+      "art-33",
+      "Artículo 33. Reconocimiento e inscripción."
     ]
   ],
   "lesionare": [
@@ -58641,6 +59211,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-4",
       "Artículo 4. Deducciones autonómicas."
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-1",
+      "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
     ]
   ],
   "leonor": [
@@ -58995,6 +59571,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "legazpi": [
@@ -59329,6 +59911,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-32",
       "Artículo 32. Elementos contrarios a la Memoria Históric"
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-31",
+      "Artículo 31. Elementos contrarios a la memoria democrát"
+    ],
+    [
+      "BOE-A-2019-466",
+      "title5",
+      "art-46",
+      "Artículo 46. Infracciones."
     ]
   ],
   "lesbofobia": [
@@ -59343,6 +59937,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-8",
       "Artículo 8. Principios orientadores de la actuación de "
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-43",
+      "Artículo 43. Medidas de asistencia en el ámbito de la A"
     ]
   ],
   "lesionarse": [
@@ -59615,6 +60221,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-209",
       "Artículo 209."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title9",
+      "art-205",
+      "Artículo 205. Requisitos para la prestación de servicio"
     ]
   ],
   "leco": [
@@ -59665,6 +60277,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-31",
       "Artículo 31. Actuaciones previas."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title6",
+      "art-113",
+      "Artículo 113. Condiciones específicas en determinadas c"
     ]
   ],
   "legalizarlas": [
@@ -59799,6 +60417,106 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-89",
       "Artículo 89. Formulación de planeamiento de desarrollo."
+    ]
+  ],
+  "len": [
+    [
+      "BOE-A-2019-3911",
+      "title6",
+      "art-113",
+      "Artículo 113. Condiciones específicas en determinadas c"
+    ]
+  ],
+  "lesbofobica": [
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-39",
+      "Artículo 39. Medidas en el ámbito del deporte."
+    ]
+  ],
+  "lentejuela": [
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ]
+  ],
+  "leonesas": [
+    [
+      "BOE-A-2013-11941",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title4",
+      "art-25",
+      "Artículo 25. Órgano autonómico de coordinación y partic"
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title5",
+      "art-27",
+      "Artículo 27. Comunidades castellanas y leonesas en el e"
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title5",
+      "art-28",
+      "Artículo 28. Funciones de las comunidades castellanas y"
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title5",
+      "art-29",
+      "Artículo 29. Federaciones de las comunidades castellana"
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title5",
+      "art-30",
+      "Artículo 30. Funciones de las federaciones de las comun"
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title5",
+      "art-32",
+      "Artículo 32. Registro de las comunidades castellanas y "
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title5",
+      "art-33",
+      "Artículo 33. Reconocimiento e inscripción."
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title5",
+      "art-34",
+      "Artículo 34. Ámbito general de colaboración."
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title5",
+      "art-35",
+      "Artículo 35. Participación en la Administración de la C"
+    ]
+  ],
+  "lease": [
+    [
+      "BOE-A-2013-1927",
+      "title3",
+      "art-18",
+      "Artículo 18. Centralización y coordinación del endeudam"
     ]
   ]
 };

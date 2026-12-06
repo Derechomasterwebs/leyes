@@ -673,6 +673,12 @@ window.BOE_SEARCH_SHARDS["xe"] = {
       "title5",
       "art-41",
       "Artículo 41. Publicidad y protecciones específicas."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-39",
+      "Artículo 39. Medidas en el ámbito del deporte."
     ]
   ],
   "xenofobos": [

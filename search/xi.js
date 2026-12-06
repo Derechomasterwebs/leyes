@@ -1449,6 +1449,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title9",
       "art-44",
       "Artículo 44. Modificación del texto refundido de las di"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-98",
+      "Artículo 98. Ofertas anormalmente bajas."
     ]
   ],
   "xiii": [

@@ -16,5 +16,13 @@ window.BOE_SEARCH_SHARDS["t3"] = {
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
+  ],
+  "t310": [
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Decreto Legislativo 1/2004"
+    ]
   ]
 };

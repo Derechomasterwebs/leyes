@@ -17069,6 +17069,36 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-36",
       "Artículo 36. Obligaciones de las personas titulares de "
+    ],
+    [
+      "BOE-A-1984-11906",
+      "title4",
+      "art-35",
+      "Art. 35."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios inspiradores."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title4",
+      "art-41",
+      "Artículo 41. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title2",
+      "art-22",
+      "Artículo 22. El Padrón de habitantes."
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title2",
+      "art-26",
+      "Artículo 26. Departamento competente en materia de prot"
     ]
   ],
   "embargo": [
@@ -18633,6 +18663,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-42",
       "Artículo 42. Informes de la Administración hidraúlica."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title2",
+      "art-22",
+      "Artículo 22. Coordinación de las competencias en materi"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title6",
+      "art-66",
+      "Artículo 66. Procedimiento para la calificación de vivi"
     ]
   ],
   "empleados": [
@@ -24005,6 +24047,30 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Objeto."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios informadores del sistema univers"
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title3",
+      "art-26",
+      "Artículo 26. Fomento de una comunidad en valores."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-76",
+      "Artículo 76. Fomento del empleo y apoyo a la emprendedu"
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title3",
+      "art-19",
+      "Artículo 19. Inserción laboral."
     ]
   ],
   "emprendedoras": [
@@ -24277,6 +24343,30 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-17",
       "Artículo 17. Trabajo autónomo y emprendimiento."
+    ],
+    [
+      "BOE-A-2011-7887",
+      "title3",
+      "art-32",
+      "Artículo 32. Fomento y consolidación del autoempleo fem"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-60",
+      "Artículo 60. Apoyo a la actividad industrial y a la tra"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-72",
+      "Artículo 72. Clarificación de la propiedad, acceso y mo"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-76",
+      "Artículo 76. Fomento del empleo y apoyo a la emprendedu"
     ]
   ],
   "emprendimiento": [
@@ -27237,6 +27327,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-64",
       "Artículo 64. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2011-7887",
+      "title2",
+      "art-16",
+      "Artículo 16. Materiales didácticos."
     ]
   ],
   "embutida": [
@@ -27697,6 +27793,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title9",
       "art-73",
       "Artículo 73. Ética asistencial."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-41",
+      "Artículo 41. Medidas de fomento en los medios de comuni"
     ]
   ],
   "empleen": [
@@ -29857,6 +29959,30 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-119",
       "Artículo 119. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-162",
+      "Artículo 162. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-169",
+      "Artículo 169. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-170-bis",
+      "Artículo 170 bis. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Decreto Legislativo 1/2004"
     ]
   ],
   "emitidas": [
@@ -31547,6 +31673,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title9",
       "art-119-ter",
       "Artículo 119 ter. Registro gallego de actos de violenci"
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title7",
+      "art-37",
+      "Artículo 37. Proyectos de absorción de emisiones."
     ]
   ],
   "emplean": [
@@ -31855,6 +31987,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "empleado": [
@@ -40573,6 +40711,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-76",
       "Artículo 76."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "embriaguez": [
@@ -45017,6 +45161,30 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-29",
       "Artículo 29. Titulares del derecho."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-53",
+      "Artículo 53. Fomento del retorno y atención a los emigr"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title4",
+      "art-25",
+      "Artículo 25. Órgano autonómico de coordinación y partic"
+    ],
+    [
+      "BOE-A-2003-7404",
+      "title1",
+      "art-4",
+      "Artículo 4. Titulares del derecho."
     ]
   ],
   "emitan": [
@@ -46059,6 +46227,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-40",
       "Artículo 40. Forma de las disposiciones reglamentarias."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-65",
+      "Artículo 65. Fomento de la diversificación económica en"
     ]
   ],
   "emitida": [
@@ -47737,6 +47917,36 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-27",
       "Artículo 27. Contenido mínimo de la Cartera de Servicio"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios, criterios rectores y objetivos."
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title1",
+      "art-8",
+      "Artículo 8. Vivienda, alojamiento o espacio habitaciona"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores de la política de vivie"
+    ],
+    [
+      "BOE-A-2019-750",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley Foral 10/2010, de 10"
+    ],
+    [
+      "BOE-A-2019-750",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Texto Refundido de la Ley "
     ]
   ],
   "emprendedor": [
@@ -48249,6 +48459,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-6",
       "Artículo 6. Empleo, educación, formación y orientación "
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title2",
+      "art-9",
+      "Artículo 9. Formación docente."
     ]
   ],
   "emprendedores": [
@@ -48839,6 +49055,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-11",
       "Artículo 11. Colaboración con organizaciones profesiona"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-39",
+      "Artículo 39. Atención a la juventud."
     ]
   ],
   "embalaje": [
@@ -57181,6 +57403,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-22",
       "Artículo 22. Venta de viviendas en proyecto o en constr"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-130",
+      "Artículo 130. Emplazamiento de las partes ante los órga"
     ]
   ],
   "emanaron": [
@@ -57583,6 +57811,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-74",
       "Artículo 74. El contrato de servicios sanitarios."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-67",
+      "Artículo 67. Información sobre las condiciones de subro"
     ]
   ],
   "empatado": [
@@ -58705,6 +58939,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-63",
       "Artículo 63. Proyectos de obras."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-183",
+      "Artículo 183. Estudio de viabilidad."
     ]
   ],
   "emano": [
@@ -59753,6 +59993,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-74-ter",
       "Artículo 74 ter. Infracciones graves."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Decreto Legislativo 1/2004"
     ]
   ],
   "embarquen": [
@@ -60575,6 +60821,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title8",
       "art-123",
       "Artículo 123. Prescripción."
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title5",
+      "art-99",
+      "Artículo 99. Prescripción."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Decreto Legislativo 1/2004"
     ]
   ],
   "emitiendose": [
@@ -61311,6 +61569,30 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-21",
       "Artículo 21. Medidas."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title3",
+      "art-34",
+      "Artículo 34. Derechos del estudiantado."
+    ],
+    [
+      "BOE-A-2019-858",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de víctimas canarias."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "emana": [
@@ -61865,6 +62147,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-28",
       "Artículo 28. Foro de Participación Institucional de San"
+    ],
+    [
+      "BOE-A-2011-7887",
+      "title3",
+      "art-32",
+      "Artículo 32. Fomento y consolidación del autoempleo fem"
     ]
   ],
   "empezada": [
@@ -62791,6 +63079,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-6",
       "Artículo 6. Requisitos de acceso y mantenimiento de la "
+    ],
+    [
+      "BOE-A-2025-2145",
+      "title1",
+      "art-13",
+      "Artículo 13. Supuestos de no sujeción y de exención."
     ]
   ],
   "empadronamiento": [
@@ -63585,6 +63879,36 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-4",
       "Artículo 4. Titulares del derecho a la protección de la"
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title2",
+      "art-12",
+      "Artículo 12. Requisitos generales."
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title2",
+      "art-23",
+      "Artículo 23. Solicitud."
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-1",
+      "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
+    ],
+    [
+      "BOE-A-2019-3309",
+      "title3",
+      "art-16",
+      "Artículo 16. Documentación general a aportar según la s"
+    ],
+    [
+      "BOE-A-2019-750",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley Foral 10/2010, de 10"
     ]
   ],
   "empadronada": [
@@ -63647,6 +63971,36 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-6",
       "Artículo 6. Obligaciones de las personas responsables l"
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title5",
+      "art-38",
+      "Artículo 38. Determinación de los municipios turísticos"
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title2",
+      "art-12",
+      "Artículo 12. Requisitos generales."
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title5",
+      "art-60",
+      "Artículo 60. Financiación."
+    ],
+    [
+      "BOE-A-2023-9958",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito temporal y subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2019-750",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley Foral 10/2010, de 10"
     ]
   ],
   "empadronados": [
@@ -63781,6 +64135,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-5",
       "Artículo 5. Titulares del derecho de acceso a los servi"
+    ],
+    [
+      "BOE-A-2003-7404",
+      "title1",
+      "art-4",
+      "Artículo 4. Titulares del derecho."
     ]
   ],
   "emanar": [
@@ -64319,6 +64679,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-10",
       "Artículo 10. Apoyo a proyectos emblemáticos para la des"
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title9",
+      "art-53",
+      "Artículo 53. Fomento de la competitividad del comercio."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title9",
+      "art-53-bis",
+      "Artículo 53 bis. Fomento de los establecimientos emblem"
     ]
   ],
   "emocionales": [
@@ -65123,6 +65495,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-9",
       "Artículo 9. Uniformidad."
+    ],
+    [
+      "BOE-A-1987-9475",
+      "title6",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "emprestito": [
@@ -66811,6 +67189,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title9",
       "art-98",
       "Artículo 98. Dimensiones del índice de protección."
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-226",
+      "Artículo 226. Cuota tributaria."
     ]
   ],
   "embarcaderos": [
@@ -67465,6 +67855,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title14",
       "art-90",
       "Artículo 90. Normas específicas."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title3",
+      "art-52",
+      "Artículo 52. Profesorado emérito."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title3",
+      "art-55",
+      "Artículo 55. Selección del profesorado contratado."
     ]
   ],
   "embarazada": [
@@ -67841,6 +68243,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-45",
       "Artículo 45. Requisitos básicos de acceso a viviendas p"
+    ],
+    [
+      "BOE-A-2023-9958",
+      "title3",
+      "art-9",
+      "Artículo 9. Reparación de los daños."
     ]
   ],
   "embotellado": [
@@ -68559,6 +68967,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-128",
       "Artículo 128."
+    ],
+    [
+      "BOE-A-1987-9475",
+      "title6",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "emplazado": [
@@ -68681,6 +69095,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-46",
       "Artículo 46. Condiciones de la cesión de suelo con apro"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-37",
+      "Artículo 37. Áreas de influencia socioeconómica."
     ]
   ],
   "emplazaran": [
@@ -69005,6 +69425,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-52",
       "Artículo 52. Delimitación de la utilización de los espa"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-114",
+      "Artículo 114. Catálogo de los hábitats en peligro de de"
+    ],
+    [
+      "BOE-A-1999-17140",
+      "title3",
+      "art-31",
+      "Artículo 31. Vertederos, vías de comunicación y conducc"
     ]
   ],
   "emplazara": [
@@ -69405,6 +69837,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-23-bis",
       "Artículo 23 bis. Prohibición de disposición sobre biene"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-168",
+      "Artículo 168. Expedición de certificaciones."
     ]
   ],
   "embargada": [
@@ -70003,6 +70441,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-6",
       "Artículo 6. Voluntario."
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title2",
+      "art-15",
+      "Artículo 15. Modalidades."
     ]
   ],
   "emplazando": [
@@ -70757,6 +71201,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-15",
       "Artículo 15. Formación de mujeres rurales."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios, criterios rectores y objetivos."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-58",
+      "Artículo 58. Conciliación y corresponsabilidad en los c"
     ]
   ],
   "empadronadas": [
@@ -71041,6 +71497,42 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-18",
       "Artículo 18. Modificación de la Ley de Cantabria 2/2007"
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title1",
+      "art-2",
+      "Artículo 2. Del derecho a la inclusión social."
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title2",
+      "art-12",
+      "Artículo 12. Requisitos generales."
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title3",
+      "art-44",
+      "Artículo 44. Personas titulares del derecho a los progr"
+    ],
+    [
+      "BOE-A-2023-9958",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito temporal y subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title6",
+      "art-56",
+      "Artículo 56. Sujetos destinatarios de las viviendas pro"
+    ],
+    [
+      "BOE-A-2019-750",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley Foral 10/2010, de 10"
     ]
   ],
   "emprendidas": [
@@ -71521,6 +72013,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-51",
       "Artículo 51. Actuaciones en el ámbito de la salud."
+    ],
+    [
+      "BOE-A-2011-7887",
+      "title2",
+      "art-20",
+      "Artículo 20. La integración del principio de igualdad e"
     ]
   ],
   "emigracion": [
@@ -71979,6 +72477,48 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-19",
       "Artículo 19. Ámbito de actuación."
+    ],
+    [
+      "BOE-A-2017-9489",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios, criterios rectores y objetivos."
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title3",
+      "art-11",
+      "Artículo 11. Participación en los órganos consultivos d"
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title4",
+      "art-25",
+      "Artículo 25. Órgano autonómico de coordinación y partic"
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title4",
+      "art-26",
+      "Artículo 26. Coordinación con las entidades locales."
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title5",
+      "art-28",
+      "Artículo 28. Funciones de las comunidades castellanas y"
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title5",
+      "art-32",
+      "Artículo 32. Registro de las comunidades castellanas y "
     ]
   ],
   "ema": [
@@ -73037,6 +73577,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-142",
       "Artículo 142."
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title2",
+      "art-14",
+      "Artículo 14. Requisitos relativos a la edad y a otras c"
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title2",
+      "art-16",
+      "Artículo 16. Requisitos específicos para la modalidad d"
     ]
   ],
   "empeorado": [
@@ -73065,6 +73617,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-29",
       "Artículo 29. Fincas de reemplazo."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-64",
+      "Artículo 64. Contenido."
     ]
   ],
   "empaquetados": [
@@ -73153,6 +73711,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-25",
       "Artículo 25. Montes vecinales en mancomún."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title9",
+      "art-194",
+      "Artículo 194. Sujeción a autorizaciones y licencias."
     ]
   ],
   "emitirlos": [
@@ -75225,6 +75789,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-193",
       "Artículo 193. Medida cautelar de suspensión de actos de"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title9",
+      "art-107",
+      "Artículo 107. Criterios para la graduación de las sanci"
     ]
   ],
   "empuje": [
@@ -76979,6 +77549,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-21",
       "Artículo 21. Hecho imponible."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title5",
+      "art-49",
+      "Artículo 49. Agentes inmobiliarios especializados del s"
     ]
   ],
   "empleare": [
@@ -77293,6 +77875,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-22",
       "Artículo 22. Atracción, retorno y retención del talento"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-39",
+      "Artículo 39. Atención a la juventud."
     ]
   ],
   "empeoran": [
@@ -77701,6 +78289,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-56",
       "Artículo 56. Órganos competentes."
+    ],
+    [
+      "BOE-A-2014-8608",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas contra la transfobia."
     ]
   ],
   "emulsionar": [
@@ -77957,6 +78551,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-97",
       "Artículo 97. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title11",
+      "art-80",
+      "Artículo 80. Cancelación de antecedentes."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title9",
+      "art-110",
+      "Artículo 110. Prescripción de las infracciones."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title9",
+      "art-111",
+      "Artículo 111. Prescripción de las sanciones."
     ]
   ],
   "embarcarlos": [
@@ -78001,6 +78613,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-17",
       "Artículo 17. Funciones del Ministerio de Agricultura y "
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title1",
+      "art-7",
+      "Artículo 7. Unidad de convivencia."
     ]
   ],
   "emparentado": [
@@ -78077,6 +78695,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-general-de-la-seguri",
       "Artículo primero. Modificación de la Ley General de la "
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title2",
+      "art-14",
+      "Artículo 14. Requisitos relativos a la edad y a otras c"
     ]
   ],
   "emplease": [
@@ -78493,6 +79117,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-69",
       "Artículo 69. Faltas graves."
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title4",
+      "art-56",
+      "Artículo 56. Régimen disciplinario."
     ]
   ],
   "emission": [
@@ -78665,6 +79295,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-296",
       "Artículo 296. Cuotas tributarias de la tasa."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-85",
+      "Artículo 85. Cuota tributaria."
     ]
   ],
   "emancipen": [
@@ -78735,6 +79371,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-8",
       "Artículo 8. El Consejo General de Empleo."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title10",
+      "art-160",
+      "Artículo 160. La perspectiva de igualdad de género."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-76",
+      "Artículo 76. Fomento del empleo y apoyo a la emprendedu"
     ]
   ],
   "emplearlo": [
@@ -79037,6 +79685,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos de la ley."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "empriu": [
@@ -79059,6 +79713,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-40",
       "Artículo 40. Carné Joven Europeo."
+    ],
+    [
+      "BOE-A-2025-1392",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
     ]
   ],
   "empoderador": [
@@ -79161,6 +79821,14 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-47",
       "Artículo 47. Rol de persona cuidadora."
+    ]
+  ],
+  "emigran": [
+    [
+      "BOE-A-2013-11941",
+      "title5",
+      "art-28",
+      "Artículo 28. Funciones de las comunidades castellanas y"
     ]
   ]
 };

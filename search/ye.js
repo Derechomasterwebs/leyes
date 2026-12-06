@@ -357,6 +357,18 @@ window.BOE_SEARCH_SHARDS["ye"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de monte o terreno forestal."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-67",
+      "Artículo 67. Concepto de terreno forestal."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title1",
+      "art-4",
+      "Artículo 4. Concepto de monte."
     ]
   ],
   "yemeda": [
@@ -379,6 +391,12 @@ window.BOE_SEARCH_SHARDS["ye"] = {
       "title9",
       "art-333",
       "Artículo 333. Actuaciones exentas."
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "yesosos": [

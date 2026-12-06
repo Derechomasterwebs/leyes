@@ -2857,6 +2857,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-13",
       "Artículo 13. La Subdirección General de Políticas Activ"
+    ],
+    [
+      "BOE-A-2005-15160",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "europeos": [
@@ -7549,6 +7555,18 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title3",
       "art-29",
       "Artículo 29. Convocatoria de los concursos de acceso."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title3",
+      "art-42",
+      "Artículo 42. Selección y concursos de los cuerpos docen"
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title3",
+      "art-55",
+      "Artículo 55. Selección del profesorado contratado."
     ]
   ],
   "euda": [
@@ -9131,6 +9149,18 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-1999-23524",
+      "title4",
+      "art-24",
+      "Artículo 24. Recursos hídricos."
+    ],
+    [
+      "BOE-A-1999-23524",
+      "title6",
+      "art-42",
+      "Artículo 42. Infracciones administrativas respecto de l"
     ]
   ],
   "eutrofizadas": [

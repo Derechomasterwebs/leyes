@@ -4467,6 +4467,48 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2019-858",
+      "title2",
+      "art-8",
+      "Artículo 8. Banco de ADN humano."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title5",
+      "art-24",
+      "Artículo 24. Fomento de la investigación, el desarrollo"
+    ],
+    [
+      "BOE-A-1999-23524",
+      "title6",
+      "art-44",
+      "Artículo 44. Infracciones administrativas respecto de o"
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "hundimiento": [
@@ -9999,6 +10041,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-30",
       "Artículo 30. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title7",
+      "art-65",
+      "Artículo 65. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title3",
+      "art-32",
+      "Artículo 32. Energía y sostenibilidad ambiental y conec"
     ]
   ],
   "huida": [
@@ -10875,6 +10929,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-77",
       "Artículo 77."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title9",
+      "art-202",
+      "Artículo 202. Continuidad de la prestación."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title3",
+      "art-160",
+      "Artículo 160. Causas de resolución de los contratos adm"
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title4",
+      "art-56",
+      "Artículo 56. Régimen disciplinario."
     ]
   ],
   "huespedes": [
@@ -10919,6 +10991,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-26",
       "Artículo 26. Establecimientos hoteleros."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-56",
+      "Artículo 56. La sanidad vegetal."
     ]
   ],
   "humo": [
@@ -11137,6 +11215,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title8",
       "art-47",
       "Artículo 47. Prohibiciones."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-55",
+      "Artículo 55. Limitaciones y prohibiciones en beneficio "
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title5",
+      "art-78",
+      "Artículo 78. Muy graves."
     ]
   ],
   "humos": [
@@ -11385,6 +11475,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-71",
       "Artículo 71. Actividades no permanentes de recorrido."
+    ],
+    [
+      "BOE-A-2025-2145",
+      "title2",
+      "art-76",
+      "Artículo 76. Cambio de uso de locales a vivienda."
     ]
   ],
   "humanitaria": [
@@ -12783,6 +12879,36 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title11",
       "art-146",
       "Artículo 146. Servicios especiales."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-54",
+      "Artículo 54. Atención a las personas refugiadas, solici"
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title2",
+      "art-12",
+      "Artículo 12. Requisitos generales."
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title2",
+      "art-14",
+      "Artículo 14. Requisitos relativos a la edad y a otras c"
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title2",
+      "art-16",
+      "Artículo 16. Requisitos específicos para la modalidad d"
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title9",
+      "art-225",
+      "Artículo 225. Ayudas por razones de solidaridad."
     ]
   ],
   "huevos": [
@@ -13487,6 +13613,48 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-89",
+      "Artículo 89. Régimen de protección general. Prohibicion"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-93",
+      "Artículo 93. Efectos de la inclusión en el Listado de e"
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-7",
+      "Artículo 7. Régimen general de protección."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-55",
+      "Artículo 55. Limitaciones y prohibiciones en beneficio "
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title5",
+      "art-78",
+      "Artículo 78. Muy graves."
+    ],
+    [
+      "BOE-A-1999-23524",
+      "title4",
+      "art-29",
+      "Artículo 29. Flora y fauna."
+    ],
+    [
+      "BOE-A-1999-23524",
+      "title6",
+      "art-41",
+      "Artículo 41. Infracciones administrativas respecto de l"
     ]
   ],
   "humanidades": [
@@ -14473,6 +14641,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-32",
       "Artículo 32. Educación infantil, obligatoria y postobli"
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title5",
+      "art-38",
+      "Artículo 38. Determinación de los municipios turísticos"
+    ],
+    [
+      "BOE-A-2019-466",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios y valores."
     ]
   ],
   "humillen": [
@@ -15025,6 +15205,72 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-33",
       "Artículo 33. Armas, dispositivos auxiliares y municione"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-18",
+      "Artículo 18. Reestructuración parcelaria."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-26",
+      "Artículo 26. Humedal protegido."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-38",
+      "Artículo 38. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-41",
+      "Artículo 41. Declaración."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-42",
+      "Artículo 42. De los espacios protegidos Red Natura 2000"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-49",
+      "Artículo 49. Clasificación."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-59",
+      "Artículo 59. Definición y ámbito."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-75",
+      "Artículo 75. Áreas protegidas por instrumentos internac"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-76",
+      "Artículo 76. Humedales de importancia internacional."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-115",
+      "Artículo 115. Inventario gallego del patrimonio natural"
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title7",
+      "art-37",
+      "Artículo 37. Proyectos de absorción de emisiones."
     ]
   ],
   "huerfanos": [
@@ -16463,6 +16709,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-17",
       "Artículo 17. Modificación parcial de la Ley 4/2014, de "
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-18",
+      "Artículo 18. Protección de los hábitats y otros element"
+    ],
+    [
+      "BOE-A-1999-23524",
+      "title4",
+      "art-24",
+      "Artículo 24. Recursos hídricos."
+    ],
+    [
+      "BOE-A-1999-23524",
+      "title6",
+      "art-42",
+      "Artículo 42. Infracciones administrativas respecto de l"
     ]
   ],
   "huerfano": [
@@ -16831,6 +17095,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title12",
       "art-213",
       "Artículo 213. Modificación de la Ley 14/2010 (Derechos "
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title2",
+      "art-14",
+      "Artículo 14. Requisitos relativos a la edad y a otras c"
     ]
   ],
   "huerfanas": [
@@ -17165,6 +17435,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title8",
       "art-136",
       "Artículo 136. Planes Especiales de adecuación urbanísti"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title5",
+      "art-81",
+      "Artículo 81. Modificación de la cubierta vegetal y dive"
     ]
   ],
   "hulla": [
@@ -17927,6 +18209,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-22",
       "Artículo 22. Autorización de los costes de personal de "
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "huella": [
@@ -18457,6 +18757,96 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-100",
       "Artículo 100. Implantación y renovación del plan de cir"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title8",
+      "art-144",
+      "Artículo 144. Contratación pública de productos agrario"
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title4",
+      "art-24",
+      "Artículo 24. Principios de actuación."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title4",
+      "art-25",
+      "Artículo 25. Emisiones no difusas."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title4",
+      "art-26",
+      "Artículo 26. Emisiones difusas."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title4",
+      "art-28",
+      "Artículo 28. Registro balear de huella de carbono."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title4",
+      "art-31",
+      "Artículo 31. Medidas de fomento."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title6",
+      "art-68",
+      "Artículo 68. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title7",
+      "art-93",
+      "Artículo 93. Infracciones leves."
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title4",
+      "art-21",
+      "Artículo 21. Del Registro de la huella hídrica de produ"
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title7",
+      "art-36",
+      "Artículo 36. Medidas específicas de mitigación por área"
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title7",
+      "art-51",
+      "Artículo 51. Coordinación con el Registro nacional de h"
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title7",
+      "art-52",
+      "Artículo 52. Del Registro de la huella de carbono de pr"
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title7",
+      "art-53",
+      "Artículo 53. Huella de carbono en la contratación públi"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title3",
+      "art-32",
+      "Artículo 32. Energía y sostenibilidad ambiental y conec"
     ]
   ],
   "hurtados": [
@@ -19173,6 +19563,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title11",
       "art-88",
       "Artículo 88. Decomisos."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Decreto Legislativo 1/2004"
     ]
   ],
   "huron": [
@@ -19199,6 +19595,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title8",
       "art-47",
       "Artículo 47. Prohibiciones."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Decreto Legislativo 1/2004"
     ]
   ],
   "humedo": [
@@ -19399,6 +19801,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-32",
       "Artículo 32. Elementos contrarios a la Memoria Históric"
+    ],
+    [
+      "BOE-A-2023-9958",
+      "title4",
+      "art-29",
+      "Artículo 29. Actuaciones en memoria y dignidad de las v"
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-33",
+      "Artículo 33. Incumplimiento de la obligación de elimina"
     ]
   ],
   "huerfana": [
@@ -19583,6 +19997,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-11",
       "Artículo 11. Locales de características especiales."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-32",
+      "Artículo 32. Reservas ecológicas."
     ]
   ],
   "humedal": [
@@ -19603,6 +20023,30 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-273-quater",
       "Artículo 273 quater. Recarga artificial de acuíferos."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-22",
+      "Artículo 22. Categorías de espacios naturales protegido"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-26",
+      "Artículo 26. Humedal protegido."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-33",
+      "Artículo 33. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-76",
+      "Artículo 76. Humedales de importancia internacional."
     ]
   ],
   "hubie": [
@@ -20327,6 +20771,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-37",
       "Artículo 37. Suelo urbano."
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title7",
+      "art-50",
+      "Artículo 50. Registro del Sistema Andaluz de Compensaci"
     ]
   ],
   "hurtada": [
@@ -20715,6 +21165,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "humanes": [
@@ -20811,6 +21267,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-5",
       "Artículo 5. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title2",
+      "art-6",
+      "Artículo 6. Consideración de víctimas."
     ]
   ],
   "hunter": [

@@ -2477,6 +2477,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-79",
       "Artículo 79. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title7",
+      "art-72",
+      "Artículo 72. Hecho imponible."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title7",
+      "art-74",
+      "Artículo 74. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title15",
+      "art-243",
+      "Artículo 243. Hecho imponible."
     ]
   ],
   "nacional": [
@@ -3585,6 +3603,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-50",
       "Artículo 50. Zonas de Seguridad."
+    ],
+    [
+      "BOE-A-2025-2145",
+      "title1",
+      "art-12",
+      "Artículo 12. Hecho imponible."
     ]
   ],
   "nauticas": [
@@ -4355,6 +4379,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title8",
       "art-120",
       "Artículo 120. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación espacial."
     ]
   ],
   "navegaciones": [
@@ -7593,6 +7623,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Decreto Legislativo 1/2004"
     ]
   ],
   "naturaleza": [
@@ -8707,6 +8743,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title6",
+      "art-89",
+      "Artículo 89. Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title3",
+      "art-50",
+      "Artículo 50. Presidencia."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title3",
+      "art-61",
+      "Artículo 61. Presidencia."
     ]
   ],
   "naviero": [
@@ -9153,6 +9207,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title8",
       "art-101",
       "Artículo 101. Medidas relativas a embarcaciones, vehícu"
+    ],
+    [
+      "BOE-A-2025-2145",
+      "title1",
+      "art-14",
+      "Artículo 14. Obligados tributarios."
     ]
   ],
   "nacionalidad": [
@@ -12087,6 +12147,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-3",
       "Artículo 3. Conceptos generales."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-81",
+      "Artículo 81. Recuperaciones de cultivos."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-29",
+      "Artículo 29. Atención sanitaria a personas intersexuale"
     ]
   ],
   "naufragados": [
@@ -19169,6 +19241,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-14",
       "Artículo 14. El comité técnico asesor de reestructuraci"
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title6",
+      "art-88",
+      "Artículo 88. Claustro Universitario."
+    ],
+    [
+      "BOE-A-2003-8336",
+      "title4",
+      "art-25",
+      "Artículo 25. Composición."
     ]
   ],
   "nauticos": [
@@ -19573,6 +19657,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-5",
       "Artículo 5. Bienes del dominio público portuario."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title15",
+      "art-243",
+      "Artículo 243. Hecho imponible."
     ]
   ],
   "naciones": [
@@ -22311,6 +22401,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-59",
       "Artículo 59. Competencia y procedimiento."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-24",
+      "Artículo 24. Competencia y Procedimiento para su declar"
     ]
   ],
   "nacionalidades": [
@@ -23753,6 +23849,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title13",
       "art-105",
       "Artículo 105. Contenido del régimen especial del criter"
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title2",
+      "art-50",
+      "Artículo 50. Adquisiciones con pago diferido."
     ]
   ],
   "navegado": [
@@ -25189,6 +25291,42 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-5",
       "Artículo 5. Identificación de las víctimas."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-29",
+      "Artículo 29. Atención sanitaria a personas intersexuale"
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-11",
+      "Artículo 11. Tenencia y cría en cautividad de fauna sil"
+    ],
+    [
+      "BOE-A-2003-7404",
+      "title4",
+      "art-28",
+      "Artículo 28. Inserción social de personas con discapaci"
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-1",
+      "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
+    ],
+    [
+      "BOE-A-2019-466",
+      "title2",
+      "art-6",
+      "Artículo 6. Consideración de víctimas."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-12",
+      "Artículo 12. Exhumaciones."
     ]
   ],
   "nacionalizado": [
@@ -25653,6 +25791,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones y siglas."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "nazcan": [
@@ -26217,6 +26361,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title2",
+      "art-4",
+      "Artículo 4. Conceptos y definiciones de labores del tab"
     ]
   ],
   "nariz": [
@@ -26243,6 +26393,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title11",
       "art-54",
       "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title2",
+      "art-4",
+      "Artículo 4. Conceptos y definiciones de labores del tab"
     ]
   ],
   "nalgas": [
@@ -26475,6 +26631,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-106",
+      "Artículo 106. Acceso y utilización de los recursos gené"
     ]
   ],
   "nacen": [
@@ -26639,6 +26801,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-20",
       "Artículo 20. Fuentes de las obligaciones."
+    ],
+    [
+      "BOE-A-2014-8608",
+      "title1",
+      "art-6",
+      "Artículo 6. Principio de no discriminación por motivos "
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title1",
+      "art-13",
+      "Artículo 13. Nacimiento, adquisición y extinción de los"
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title1",
+      "art-21",
+      "Artículo 21. Fuentes y exigibilidad de las obligaciones"
     ]
   ],
   "naceran": [
@@ -27121,6 +27301,48 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title6",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title4",
+      "art-121",
+      "Artículo 121. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title4",
+      "art-122",
+      "Artículo 122. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title4",
+      "art-123",
+      "Artículo 123. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-7",
+      "Artículo 7. Régimen general de protección."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-15",
+      "Artículo 15. Naturalización de ejemplares de fauna silv"
+    ],
+    [
+      "BOE-A-1999-23524",
+      "title4",
+      "art-29",
+      "Artículo 29. Flora y fauna."
+    ],
+    [
+      "BOE-A-1999-23524",
+      "title6",
+      "art-41",
+      "Artículo 41. Infracciones administrativas respecto de l"
     ]
   ],
   "navegantes": [
@@ -27237,6 +27459,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-69",
       "Artículo 69. Domicilio, composición y cargos directivos"
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title4",
+      "art-73",
+      "Artículo 73. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title4",
+      "art-77",
+      "Artículo 77. Distrito único universitario."
     ]
   ],
   "nasas": [
@@ -28381,6 +28615,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones y siglas."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "naturalizada": [
@@ -28401,6 +28641,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones y siglas."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "naturalizar": [
@@ -28433,6 +28679,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-93",
+      "Artículo 93. Efectos de la inclusión en el Listado de e"
     ]
   ],
   "naturalizadas": [
@@ -28465,6 +28717,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title4",
+      "art-25",
+      "Artículo 25. Criterios para la tipificación de las zona"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title4",
+      "art-28",
+      "Artículo 28. Zonas rurales naturalizadas."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "naturalezas": [
@@ -29101,6 +29371,36 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title6",
       "art-76",
       "Artículo 76."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-8608",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-8608",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito de aplicación de la Ley."
+    ],
+    [
+      "BOE-A-2014-8608",
+      "title3",
+      "art-14",
+      "Artículo 14. Políticas activas de ocupación."
+    ],
+    [
+      "BOE-A-2014-8608",
+      "title4",
+      "art-15",
+      "Artículo 15. Actuaciones respecto a la identidad de gén"
     ]
   ],
   "naufragada": [
@@ -29529,6 +29829,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title4",
+      "art-23",
+      "Artículo 23. Criterios para la zonificación demográfica"
     ]
   ],
   "naoh": [
@@ -30249,6 +30555,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-296",
       "Artículo 296. Cuotas tributarias de la tasa."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-85",
+      "Artículo 85. Cuota tributaria."
     ]
   ],
   "nacederas": [
@@ -30305,6 +30617,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title6",
       "art-34",
       "Artículo 34. Otros instrumentos, medios y procedimiento"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-100",
+      "Artículo 100. Disposiciones específicas en relación con"
     ]
   ],
   "naturalesoalaexistencia": [
@@ -30479,6 +30797,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title9",
       "art-126",
       "Artículo 126. Responsabilidad patrimonial."
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title5",
+      "art-85",
+      "Artículo 85. Relación con las entidades financieras."
     ]
   ],
   "navaridas": [

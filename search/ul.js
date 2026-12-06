@@ -5985,6 +5985,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title4",
       "art-17",
       "Artículo 17. Carácter vinculante de la publicidad."
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title3",
+      "art-15",
+      "Artículo 15. Normas de gestión."
     ]
   ],
   "ultimacion": [
@@ -6179,6 +6185,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 1/2011, de 21 de ene"
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title3",
+      "art-8",
+      "Artículo 8. Ultimación del régimen suspensivo."
     ]
   ],
   "ultimen": [
@@ -6205,6 +6217,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title4",
       "art-49",
       "Artículo 49."
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title3",
+      "art-7",
+      "Artículo 7. Devengo."
     ]
   ],
   "ultimasen": [
@@ -6745,6 +6763,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 1/2011, de 21 de ene"
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title3",
+      "art-8",
+      "Artículo 8. Ultimación del régimen suspensivo."
     ]
   ],
   "ultraperiferica": [
@@ -7089,6 +7113,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios generales."
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios básicos."
     ]
   ],
   "ultrarrapida": [
@@ -7437,6 +7467,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title7",
       "art-169",
       "Artículo 169. Personal laboral al servicio de los conso"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-44",
+      "Artículo 44. Contenido mínimo del contrato."
     ]
   ],
   "ultraterrestre": [
@@ -7615,6 +7651,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title3",
       "art-3-8",
       "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title7",
+      "art-65",
+      "Artículo 65. Cuota tributaria."
     ]
   ],
   "ultrarrapidas": [

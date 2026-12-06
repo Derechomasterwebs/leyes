@@ -103,6 +103,54 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-52",
       "Artículo 52. Servicios prestados en los puertos de comp"
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title5",
+      "art-36",
+      "Artículo 36. Horario general."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title6",
+      "art-40",
+      "Artículo 40. Alcance y régimen jurídico de la actividad"
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title6",
+      "art-42",
+      "Artículo 42. Clasificación de las actividades feriales."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title6",
+      "art-43",
+      "Artículo 43. Publicidad."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title6",
+      "art-44",
+      "Artículo 44. Régimen de intervención administrativa."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title6",
+      "art-46",
+      "Artículo 46. Registro de actividades feriales."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title6",
+      "art-47",
+      "Artículo 47. Organización."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title6",
+      "art-48",
+      "Artículo 48. Ferias internacionales."
     ]
   ],
   "ferroviarias": [
@@ -4025,6 +4073,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-55",
       "Artículo 55. Políticas de ordenación territorial, urban"
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title3",
+      "art-26",
+      "Artículo 26. Fomento de una comunidad en valores."
+    ],
+    [
+      "BOE-A-2011-7887",
+      "title2",
+      "art-10",
+      "Artículo 10. Violencia de género."
     ]
   ],
   "fermentacion": [
@@ -4369,6 +4429,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-68",
       "Artículo 68. Agricultura, ganadería, pesca y gestión fo"
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title7",
+      "art-36",
+      "Artículo 36. Medidas específicas de mitigación por área"
     ]
   ],
   "febrero": [
@@ -6961,6 +7027,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-6",
       "Artículo 6. Procedimiento de determinación de los domin"
+    ],
+    [
+      "BOE-A-2020-4556",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title5",
+      "art-36",
+      "Artículo 36. Horario general."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title5",
+      "art-37",
+      "Artículo 37. Exclusiones del horario comercial general."
     ]
   ],
   "fenomenos": [
@@ -7791,6 +7875,42 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-29",
       "Artículo 29. Obras de interés de la Comunidad Autónoma "
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title10",
+      "art-164",
+      "Artículo 164. Seguros agrarios."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-32",
+      "Artículo 32. Efectos."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-84",
+      "Artículo 84. Evaluación de los planes, programas y proy"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-114",
+      "Artículo 114. Catálogo de los hábitats en peligro de de"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-170",
+      "Artículo 170. Fuerza mayor."
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title2",
+      "art-34",
+      "Artículo 34. El voluntariado de protección civil."
     ]
   ],
   "fechadas": [
@@ -7909,6 +8029,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-147",
       "Artículo 147. Federaciones de cooperativas."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-233",
+      "Artículo 233. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title5",
+      "art-30",
+      "Artículo 30. Funciones de las federaciones de las comun"
     ]
   ],
   "federacion": [
@@ -13643,6 +13775,42 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-63",
       "Artículo 63. Establecimientos comerciales de venta o su"
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title5",
+      "art-37",
+      "Artículo 37. Exclusiones del horario comercial general."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title6",
+      "art-40",
+      "Artículo 40. Alcance y régimen jurídico de la actividad"
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title6",
+      "art-41",
+      "Artículo 41. Conceptos de feria y feria-mercado."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title6",
+      "art-44",
+      "Artículo 44. Régimen de intervención administrativa."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title6",
+      "art-45",
+      "Artículo 45. Seguridad y orden público."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title6",
+      "art-47",
+      "Artículo 47. Organización."
     ]
   ],
   "feria": [
@@ -13825,6 +13993,30 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-8",
       "Artículo 8. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title6",
+      "art-40",
+      "Artículo 40. Alcance y régimen jurídico de la actividad"
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title6",
+      "art-41",
+      "Artículo 41. Conceptos de feria y feria-mercado."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title6",
+      "art-44",
+      "Artículo 44. Régimen de intervención administrativa."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title7",
+      "art-50",
+      "Artículo 50. Eventos artesanos."
     ]
   ],
   "ferroviarios": [
@@ -15981,6 +16173,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title10",
+      "art-160",
+      "Artículo 160. La perspectiva de igualdad de género."
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios básicos."
     ]
   ],
   "fedatario": [
@@ -16409,6 +16613,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-100",
       "Artículo 100. Régimen de transmisión de la Deuda."
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title5",
+      "art-98",
+      "Artículo 98. Régimen jurídico de los valores representa"
     ]
   ],
   "federal": [
@@ -17335,6 +17545,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-55",
       "Artículo 55. Perímetro de protección de las masas de ag"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-52",
+      "Artículo 52. Líneas de actuación."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-21",
+      "Artículo 21. Control de sustancias tóxicas."
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title5",
+      "art-24",
+      "Artículo 24. Fomento de la investigación, el desarrollo"
     ]
   ],
   "fermentada": [
@@ -19059,6 +19287,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-52",
       "Artículo 52. Impugnación de los acuerdos sociales de la"
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title6",
+      "art-121",
+      "Artículo 121. Entidades selvícolas de colaboración."
     ]
   ],
   "fes": [
@@ -19261,6 +19495,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-4",
       "Artículo 4. Manifestaciones de la violencia de género."
+    ],
+    [
+      "BOE-A-2011-7887",
+      "title2",
+      "art-23",
+      "Artículo 23. La integración del principio de igualdad e"
     ]
   ],
   "federativa": [
@@ -19593,6 +19833,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title8",
       "art-166",
       "Artículo 166. Órganos y plazos."
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title5",
+      "art-30",
+      "Artículo 30. Funciones de las federaciones de las comun"
     ]
   ],
   "federativos": [
@@ -19837,6 +20083,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title8",
       "art-119",
       "Artículo 119. Potestad jurisdiccional deportiva en el á"
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-46",
+      "Artículo 46. Cotos de caza."
+    ],
+    [
+      "BOE-A-2025-2145",
+      "title1",
+      "art-13",
+      "Artículo 13. Supuestos de no sujeción y de exención."
     ]
   ],
   "federativo": [
@@ -20699,6 +20957,42 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2011-7887",
+      "title3",
+      "art-31",
+      "Artículo 31. Políticas activas de empleo para la iguald"
+    ],
+    [
+      "BOE-A-2011-7887",
+      "title3",
+      "art-32",
+      "Artículo 32. Fomento y consolidación del autoempleo fem"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-51",
+      "Artículo 51. Promoción del deporte."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-60",
+      "Artículo 60. Apoyo a la actividad industrial y a la tra"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-61",
+      "Artículo 61. Atracción de inversiones y desarrollo de n"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-67",
+      "Artículo 67. Dinamización de las energías renovables y "
     ]
   ],
   "fehacientes": [
@@ -21273,6 +21567,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-13",
       "Artículo 13. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title5",
+      "art-37",
+      "Artículo 37. Exclusiones del horario comercial general."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title11",
+      "art-72",
+      "Artículo 72. Infracciones leves."
     ]
   ],
   "ferreas": [
@@ -21545,6 +21851,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-23",
       "Artículo 23. Limitaciones al empleo de armas de caza."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-49",
+      "Artículo 49. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title5",
+      "art-77",
+      "Artículo 77. Graves."
     ]
   ],
   "ferrea": [
@@ -21953,6 +22271,42 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-23",
       "Artículo 23. Infracciones."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-43",
+      "Artículo 43. Producción, almacenamiento, gestión y uso."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-48",
+      "Artículo 48. Gestión."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-49",
+      "Artículo 49. Utilización."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-51",
+      "Artículo 51. Libro de producción y gestión del estiérco"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-62",
+      "Artículo 62. Bienestar animal."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title12",
+      "art-185",
+      "Artículo 185. Infracciones en materia de estiércol."
     ]
   ],
   "fechado": [
@@ -25173,6 +25527,42 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibición de apilamiento temporal de esti"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-38",
+      "Artículo 38. Productos derivados de origen agrario."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-52",
+      "Artículo 52. Líneas de actuación."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-54",
+      "Artículo 54. Abonos y mantenimiento de la fertilidad de"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-16",
+      "Artículo 16. Actuaciones agrícolas."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-17",
+      "Artículo 17. Actuaciones forestales."
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title7",
+      "art-36",
+      "Artículo 36. Medidas específicas de mitigación por área"
     ]
   ],
   "ferreteria": [
@@ -25547,6 +25937,30 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos y deberes agrarios de los propieta"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-54",
+      "Artículo 54. Abonos y mantenimiento de la fertilidad de"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title6",
+      "art-103",
+      "Artículo 103. Las zonas de alto valor agrario."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title5",
+      "art-85",
+      "Artículo 85. Restauración hidrológico-forestal."
     ]
   ],
   "fechara": [
@@ -26479,6 +26893,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-39",
       "Artículo 39. Igualdad en la cultura."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title2",
+      "art-33",
+      "Artículo 33. Juntas de Vecinos."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title1",
+      "art-7",
+      "Artículo 7. Negocios jurídicos excluidos."
     ]
   ],
   "festividad": [
@@ -26681,6 +27107,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "articulo-sesenta-y-cuatro",
       "Artículo sesenta y cuatro"
+    ],
+    [
+      "BOE-A-1987-9475",
+      "title6",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "feministas": [
@@ -28657,6 +29089,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-71",
       "Artículo 71. Criterios generales."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title6",
+      "art-105",
+      "Artículo 105. Régimen jurídico urbanístico y de usos en"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title6",
+      "art-111",
+      "Artículo 111. Parámetros y condiciones de las edificaci"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ferreos": [
@@ -28723,6 +29173,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-8",
       "Artículo 8. Especialidades en la comercialización y rep"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title10",
+      "art-160",
+      "Artículo 160. La perspectiva de igualdad de género."
     ]
   ],
   "ferrico": [

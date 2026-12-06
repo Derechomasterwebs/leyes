@@ -1425,6 +1425,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-34",
       "Artículo 34. Determinaciones de los planes directores d"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title7",
+      "art-80",
+      "Artículo 80. Transición y adaptación al cambio demográf"
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title7",
+      "art-42",
+      "Artículo 42. Modalidad de reducción de emisiones del Si"
     ]
   ],
   "homologaciones": [
@@ -1745,6 +1757,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias del Gobierno de las Illes Bale"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title16",
+      "art-250",
+      "Artículo 250. Cuota tributaria."
     ]
   ],
   "homologacion": [
@@ -4343,6 +4361,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-76",
       "Artículo 76."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-91",
+      "Artículo 91. Cuota tributaria."
     ]
   ],
   "hora": [
@@ -7663,6 +7687,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-18",
       "Artículo 18. Coordinación."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title11",
+      "art-128",
+      "Artículo 128. Evaluación de la calidad."
     ]
   ],
   "homogeneidad": [
@@ -9335,6 +9365,60 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-36",
       "Artículo 36. Educación universitaria e investigación."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-44",
+      "Artículo 44. Pérdida de la categoría de espacio natural"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-79",
+      "Artículo 79. Reservas de la biosfera en Galicia."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-80",
+      "Artículo 80. Criterios para la elaboración de una propu"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-81",
+      "Artículo 81. Procedimiento de elaboración de una propue"
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-1258",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-106",
+      "Artículo 106. Condiciones especiales de ejecución del c"
     ]
   ],
   "homologado": [
@@ -17173,6 +17257,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-51",
       "Artículo 51. Atención hospitalaria."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-36",
+      "Artículo 36. Fomento de las nuevas tecnologías para la "
     ]
   ],
   "hospitalizados": [
@@ -19233,6 +19323,36 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title4",
+      "art-66",
+      "Artículo 66. Objetivos y fines."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title4",
+      "art-26",
+      "Artículo 26. Emisiones difusas."
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title5",
+      "art-94",
+      "Artículo 94. Emisión de valores."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title4",
+      "art-52",
+      "Artículo 52. Planes de ordenación de los recursos fores"
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title7",
+      "art-45",
+      "Artículo 45. Valores de referencia."
     ]
   ],
   "homogenea": [
@@ -20853,6 +20973,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-8",
       "Artículo 8. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title5",
+      "art-36",
+      "Artículo 36. Horario general."
+    ],
+    [
+      "BOE-A-2025-2145",
+      "title1",
+      "art-16",
+      "Artículo 16. Tipo de gravamen y cuota tributaria."
     ]
   ],
   "hostales": [
@@ -21691,6 +21823,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-22",
       "Artículo 22. Supuestos de no sujeción."
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title6",
+      "art-30",
+      "Artículo 30. Contratación pública verde."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-179",
+      "Artículo 179. Zonas complementarias de explotación come"
     ]
   ],
   "homofobia": [
@@ -21747,6 +21897,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-44",
       "Artículo 44. Fomento de la actividad asociativa."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title1",
+      "art-5",
+      "Artículo 5. Tutela y apoyo institucional."
     ]
   ],
   "hogares": [
@@ -22415,6 +22577,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-5",
       "Artículo 5. Deducciones en la cuota íntegra autonómica "
+    ],
+    [
+      "BOE-A-2026-423",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines de la ley."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title3",
+      "art-32",
+      "Artículo 32. Energía y sostenibilidad ambiental y conec"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title5",
+      "art-47",
+      "Artículo 47. Unidad Municipal de Asesoramiento en Mater"
     ]
   ],
   "honorabilidad": [
@@ -24081,6 +24261,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-44",
       "Artículo 44. Formación."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Decreto Legislativo 1/2004"
     ]
   ],
   "honorables": [
@@ -27993,6 +28179,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-30",
       "Artículo 30. Pruebas selectivas para el acceso al Cuerp"
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title6",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title3",
+      "art-40",
+      "Artículo 40. Educación forestal."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title3",
+      "art-46",
+      "Artículo 46. Actividades y fines."
     ]
   ],
   "homologada": [
@@ -28271,6 +28475,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-29",
       "Artículo 29. Formación externa."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title5",
+      "art-52",
+      "Artículo 52. Requisitos para la inscripción en el Regis"
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-16",
+      "Artículo 16. Depósito de ADN y pruebas de identificació"
     ]
   ],
   "hotelera": [
@@ -28345,6 +28561,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-15386",
+      "title1",
+      "art-2",
+      "Artículo 2. Suspensión de los instrumentos de ordenació"
     ]
   ],
   "horticolas": [
@@ -28721,6 +28943,60 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-32",
       "Artículo 32. Elementos contrarios a la Memoria Históric"
+    ],
+    [
+      "BOE-A-2023-9958",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-9958",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito temporal y subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2023-9958",
+      "title4",
+      "art-29",
+      "Artículo 29. Actuaciones en memoria y dignidad de las v"
+    ],
+    [
+      "BOE-A-2023-9958",
+      "title5",
+      "art-30",
+      "Artículo 30. Protección de datos y confidencialidad."
+    ],
+    [
+      "BOE-A-2007-20348",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title1",
+      "art-3",
+      "Artículo 3. Día de recuerdo y homenaje a la democracia."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-31",
+      "Artículo 31. Elementos contrarios a la memoria democrát"
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-33",
+      "Artículo 33. Incumplimiento de la obligación de elimina"
+    ],
+    [
+      "BOE-A-2019-466",
+      "title5",
+      "art-46",
+      "Artículo 46. Infracciones."
     ]
   ],
   "hoteleras": [
@@ -29645,6 +29921,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title11",
       "art-52",
       "Artículo 52. Tipo de gravamen cero."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title8",
+      "art-136",
+      "Artículo 136. Concepto y desarrollo de la industria de "
     ]
   ],
   "hospedaje": [
@@ -30027,6 +30309,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-34",
       "Artículo 34. Evaluación externa."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title11",
+      "art-136",
+      "Artículo 136. Infracciones graves."
     ]
   ],
   "horquilla": [
@@ -30423,6 +30711,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-35",
       "Artículo 35. Ejercicio de la acción popular."
+    ],
+    [
+      "BOE-A-2019-3309",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos de familia monoparental y de fami"
     ]
   ],
   "honores": [
@@ -31175,6 +31469,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-15",
       "Artículo 15. Derechos inherentes al cargo."
+    ],
+    [
+      "BOE-A-2019-858",
+      "title3",
+      "art-14",
+      "Artículo 14. Anulación de distinciones, nombramientos, "
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title2",
+      "art-26",
+      "Artículo 26. Símbolos de las entidades locales."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title7",
+      "art-115",
+      "Artículo 115. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2023-9958",
+      "title4",
+      "art-27",
+      "Artículo 27. Distinciones honoríficas."
     ]
   ],
   "horarias": [
@@ -32701,6 +33019,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-29",
       "Artículo 29. Portal de transparencia y Gobierno abierto"
+    ],
+    [
+      "BOE-A-2007-15545",
+      "title1",
+      "art-4",
+      "Artículo 4. Características de la prestación del servic"
     ]
   ],
   "honorario": [
@@ -33267,6 +33591,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-39",
+      "Artículo 39. Sistema de calidad."
     ]
   ],
   "hospitalarios": [
@@ -34409,6 +34739,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-108",
       "Artículo 108. Los bienes inmuebles del patrimonio etnol"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-75",
+      "Artículo 75. Aprovechamientos forestales de carácter tr"
     ]
   ],
   "horticultura": [
@@ -34795,6 +35131,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title9",
       "art-130",
       "Artículo 130. Régimen de incompatibilidades."
+    ],
+    [
+      "BOE-A-2019-858",
+      "title3",
+      "art-14",
+      "Artículo 14. Anulación de distinciones, nombramientos, "
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-32",
+      "Artículo 32. Procedimiento para su eliminación."
     ]
   ],
   "homologo": [
@@ -35083,6 +35431,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-24",
       "Artículo 24. Planes Hidrológicos de Demarcación."
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title3",
+      "art-17",
+      "Artículo 17. Escenarios Climáticos de Andalucía."
     ]
   ],
   "how": [
@@ -35693,6 +36047,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-21",
       "Artículo 21. Entornos de protección subsidiarios."
+    ],
+    [
+      "BOE-A-2019-750",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley Foral 10/2010, de 10"
     ]
   ],
   "hormigon": [
@@ -36221,6 +36581,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-5",
       "Artículo 5. Clases de ayudas y medidas contempladas en "
+    ],
+    [
+      "BOE-A-2023-9958",
+      "title1",
+      "art-3",
+      "Artículo 3. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2023-9958",
+      "title1",
+      "art-4",
+      "Artículo 4. Clases y cuantía de las ayudas, medidas y r"
+    ],
+    [
+      "BOE-A-2023-9958",
+      "title4",
+      "art-27",
+      "Artículo 27. Distinciones honoríficas."
     ]
   ],
   "honorifico": [
@@ -36487,6 +36865,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-75",
       "Artículo 75. Medidas de reconocimiento público."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title3",
+      "art-52",
+      "Artículo 52. Profesorado emérito."
     ]
   ],
   "horquillas": [
@@ -36935,6 +37319,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-92",
       "Artículo 92. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "hostiles": [
@@ -37053,6 +37443,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-16",
       "Artículo 16. Atención sanitaria de menores."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-28",
+      "Artículo 28. Medidas en el ámbito de la salud integral,"
     ]
   ],
   "horticola": [
@@ -37777,6 +38179,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-8",
       "Artículo 8. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title5",
+      "art-37",
+      "Artículo 37. Exclusiones del horario comercial general."
+    ],
+    [
+      "BOE-A-2025-2145",
+      "title1",
+      "art-12",
+      "Artículo 12. Hecho imponible."
+    ],
+    [
+      "BOE-A-2025-2145",
+      "title1",
+      "art-16",
+      "Artículo 16. Tipo de gravamen y cuota tributaria."
     ]
   ],
   "homogeneizados": [
@@ -38047,6 +38467,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-51",
       "Artículo 51. Atención hospitalaria."
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title3",
+      "art-39-bis",
+      "Artículo 39 bis. Los servicios de intervención y asiste"
     ]
   ],
   "homonimas": [
@@ -38651,6 +39077,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-15",
       "Artículo 15. Reparación."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title2",
+      "art-9",
+      "Artículo 9. Acciones y medidas para la reparación y el "
     ]
   ],
   "hongos": [
@@ -38833,6 +39265,42 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-8",
       "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-69",
+      "Artículo 69. Concepto y clases de aprovechamientos fore"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-93",
+      "Artículo 93. Efectos de la inclusión en el Listado de e"
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-31",
+      "Artículo 31. Autorización administrativa."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title4",
+      "art-59",
+      "Artículo 59. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title4",
+      "art-62",
+      "Artículo 62. Aprovechamientos forestales en montes priv"
     ]
   ],
   "homologandolo": [
@@ -39405,6 +39873,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-61",
       "Artículo 61. Modificación de la Ley 2/2016, de 10 de fe"
+    ],
+    [
+      "BOE-A-2023-9958",
+      "title3",
+      "art-10",
+      "Artículo 10. Alojamiento provisional."
     ]
   ],
   "hormigonado": [
@@ -39633,6 +40107,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-12",
       "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "hostias": [
@@ -39783,6 +40263,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-38",
+      "Artículo 38. Productos derivados de origen agrario."
     ]
   ],
   "holding": [
@@ -40003,6 +40489,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-8",
       "Artículo 8. Cuota."
+    ],
+    [
+      "BOE-A-2001-15386",
+      "title1",
+      "art-2",
+      "Artículo 2. Suspensión de los instrumentos de ordenació"
     ]
   ],
   "honoraria": [
@@ -40233,6 +40725,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-35",
       "Artículo 35. Deporte, actividad física, ocio y tiempo l"
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-13",
+      "Artículo 13. Actuaciones en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-37",
+      "Artículo 37. Medidas en el ámbito del ocio."
+    ],
+    [
+      "BOE-A-2014-8608",
+      "title4",
+      "art-15",
+      "Artículo 15. Actuaciones respecto a la identidad de gén"
     ]
   ],
   "hostilizar": [
@@ -40541,6 +41051,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
     ]
   ],
   "homoparentales": [
@@ -40561,6 +41077,42 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-99",
       "Artículo 99. Asociacionismo de familias LGTBI."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas de acción positiva."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-11",
+      "Artículo 11. Consejo Andaluz LGTBI."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-18",
+      "Artículo 18. Medidas de apoyo y protección en el ámbito"
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-25",
+      "Artículo 25. Protección de la diversidad familiar."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-41",
+      "Artículo 41. Medidas de fomento en los medios de comuni"
     ]
   ],
   "homosexual": [
@@ -40679,6 +41231,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title2",
+      "art-6",
+      "Artículo 6. El derecho a la igualdad de trato y no disc"
     ]
   ],
   "honorificamente": [
@@ -40913,6 +41471,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "horcajo": [
@@ -41489,6 +42053,84 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-71",
       "Artículo 71. Tipo de gravamen."
+    ]
+  ],
+  "homoparental": [
+    [
+      "BOE-A-2018-1549",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y efectividad de los derechos."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-14",
+      "Artículo 14. Combatir el acoso escolar."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-15",
+      "Artículo 15. Planes y contenidos educativos."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title4",
+      "art-50",
+      "Artículo 50. Derecho a una protección integral, real y "
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title4",
+      "art-54",
+      "Artículo 54. Informe estadístico."
+    ]
+  ],
+  "homosexualidad": [
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-30",
+      "Artículo 30. Medidas de información y formación del per"
+    ]
+  ],
+  "homofobica": [
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-39",
+      "Artículo 39. Medidas en el ámbito del deporte."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-43",
+      "Artículo 43. Medidas de asistencia en el ámbito de la A"
+    ]
+  ],
+  "horreos": [
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-49",
+      "Artículo 49. Promoción de la cultura."
+    ]
+  ],
+  "honda": [
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ]
+  ],
+  "homenajeados": [
+    [
+      "BOE-A-2019-466",
+      "title5",
+      "art-46",
+      "Artículo 46. Infracciones."
     ]
   ]
 };

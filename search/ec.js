@@ -7073,6 +7073,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos de los medios personales."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title2",
+      "art-16",
+      "Artículo 16. Microcredenciales."
     ]
   ],
   "ecologia": [
@@ -8249,6 +8255,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title6",
       "art-60",
       "Artículo 60. Fines."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title3",
+      "art-22",
+      "Artículo 22. Observatorio y Consejo Social para el Reto"
+    ],
+    [
+      "BOE-A-2025-1392",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
     ]
   ],
   "eco": [
@@ -9045,6 +9063,108 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-20",
       "Artículo 20. Medidas de fomento."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title8",
+      "art-133",
+      "Artículo 133. Carácter estratégico de la producción agr"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title8",
+      "art-136",
+      "Artículo 136. Concepto y desarrollo de la industria de "
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-47",
+      "Artículo 47. Medidas de conservación de los espacios pr"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-86",
+      "Artículo 86. Estrategia gallega de infraestructura verd"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-113",
+      "Artículo 113. Hábitats en peligro de desaparición."
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-21",
+      "Artículo 21. Control de sustancias tóxicas."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-32",
+      "Artículo 32. Reservas ecológicas."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-57",
+      "Artículo 57. Cursos y masas de agua continental."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title4",
+      "art-52",
+      "Artículo 52. Planes de ordenación de los recursos fores"
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title4",
+      "art-56",
+      "Artículo 56. Instrucciones Generales para la Ordenación"
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title5",
+      "art-88",
+      "Artículo 88. Materiales forestales de reproducción."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title5",
+      "art-91",
+      "Artículo 91. Protección de los montes contra agentes no"
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title5",
+      "art-111",
+      "Artículo 111. Mantenimiento y restauración del carácter"
+    ],
+    [
+      "BOE-A-1999-23524",
+      "title2",
+      "art-5",
+      "Artículo 5. Definición y delimitación del Espacio Natur"
     ]
   ],
   "ecologicos": [
@@ -11615,6 +11735,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-6",
       "Artículo 6. Composición y funcionamiento de la Mesa de "
+    ],
+    [
+      "BOE-A-1993-1776",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "ecodiseno": [
@@ -11743,6 +11869,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title6",
       "art-95",
       "Artículo 95. Objetivos."
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title5",
+      "art-24",
+      "Artículo 24. Fomento de la investigación, el desarrollo"
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title7",
+      "art-36",
+      "Artículo 36. Medidas específicas de mitigación por área"
     ]
   ],
   "eci": [
@@ -11845,6 +11983,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-8",
       "Artículo 8. Instrucción y trámites para la concesión de"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "economistas": [
@@ -12131,6 +12275,24 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-8",
       "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title6",
+      "art-125",
+      "Artículo 125. Incentivos por los servicios ambientales."
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title3",
+      "art-11",
+      "Artículo 11. Del Programa de Adaptación."
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title4",
+      "art-20",
+      "Artículo 20. Impactos principales del cambio climático."
     ]
   ],
   "ecoinnovacion": [
@@ -13423,6 +13585,54 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-11",
       "Artículo 11. Entidades singulares: agentes de dinamizac"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title2",
+      "art-16",
+      "Artículo 16. Obligaciones."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-83",
+      "Artículo 83. Usos admitidos de la biomasa."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias de la Comunidad Autónoma de Ga"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-22",
+      "Artículo 22. Categorías de espacios naturales protegido"
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-40",
+      "Artículo 40. Atención a las personas mayores y al envej"
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title7",
+      "art-141",
+      "Artículo 141. Reparación del daño e indemnización."
     ]
   ],
   "ecr": [
@@ -14115,6 +14325,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-35",
       "Artículo 35. Promoción del turismo sostenible."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title4",
+      "art-67",
+      "Artículo 67. Uso público."
     ]
   ],
   "ecirpfm": [
@@ -15651,6 +15867,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-13",
       "Artículo 13. Formación necesaria para el ejercicio de l"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title5",
+      "art-100",
+      "Artículo 100. Actividades complementarias relacionadas "
     ]
   ],
   "echarle": [
@@ -16233,6 +16461,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title5",
+      "art-44",
+      "Artículo 44. Cuota tributaria."
     ]
   ],
   "ecsa": [
@@ -16591,6 +16831,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-14",
       "Artículo 14. Agricultura y ganadería."
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title7",
+      "art-36",
+      "Artículo 36. Medidas específicas de mitigación por área"
     ]
   ],
   "ecoparque": [
@@ -16675,6 +16921,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title5",
       "art-143",
       "Artículo 143. Etiquetado Ecológico Europeo (Ecolabel)."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-162",
+      "Artículo 162. Beneficios fiscales."
     ]
   ],
   "ecomuseos": [

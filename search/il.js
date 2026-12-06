@@ -4243,6 +4243,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title8",
       "art-151",
       "Artículo 151. Restablecimiento de la legalidad ante act"
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title10",
+      "art-158",
+      "Artículo 158. Responsabilidad de los interventores y or"
     ]
   ],
   "ilimitada": [
@@ -4783,6 +4789,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title13",
       "art-136",
       "Artículo 136. Decomisos."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title7",
+      "art-143",
+      "Artículo 143. Decomiso."
+    ],
+    [
+      "BOE-A-1999-23524",
+      "title6",
+      "art-49",
+      "Artículo 49. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title5",
+      "art-46",
+      "Artículo 46. Sistema Andaluz de Información y Asesorami"
     ]
   ],
   "ilicitos": [
@@ -7653,6 +7677,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title6",
       "art-92",
       "Artículo 92. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title2",
+      "art-6",
+      "Artículo 6. Consideración de víctimas."
     ]
   ],
   "ilustrado": [
@@ -8057,6 +8087,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title10",
       "art-68",
       "Artículo 68. Sanciones."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title4",
+      "art-125",
+      "Artículo 125. Criterios para la graduación de las sanci"
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title6",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "ilustrada": [
@@ -8913,6 +8955,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-544-6",
       "Artículo 544-6. Contenido."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title2",
+      "art-9",
+      "Artículo 9. Acciones y medidas para la reparación y el "
     ]
   ],
   "ilustres": [

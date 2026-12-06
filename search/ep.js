@@ -391,6 +391,24 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-16",
+      "Artículo 16. Sistema de protección sanitaria."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title5",
+      "art-93",
+      "Artículo 93. Seguimiento y evaluación del estado de sal"
+    ],
+    [
+      "BOE-A-2019-466",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos."
     ]
   ],
   "epoca": [
@@ -921,6 +939,24 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-5",
       "Artículo 5. Contenido del Patrimonio Documental."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-55",
+      "Artículo 55. Limitaciones y prohibiciones en beneficio "
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title5",
+      "art-77",
+      "Artículo 77. Graves."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title5",
+      "art-80",
+      "Artículo 80. Graves."
     ]
   ],
   "epidemiologica": [
@@ -1673,6 +1709,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title5",
       "art-30",
       "Artículo 30. Contenido del Plan."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-16",
+      "Artículo 16. Sistema de protección sanitaria."
     ]
   ],
   "epigrafes": [
@@ -4007,6 +4049,36 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-20",
       "Artículo 20. Criterios de conservación."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-55",
+      "Artículo 55. Aplicación de lodos de depuración en los s"
+    ],
+    [
+      "BOE-A-1999-17140",
+      "title1",
+      "art-6",
+      "Artículo 6. Épocas de peligro."
+    ],
+    [
+      "BOE-A-1999-17140",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias de la Comunidad Autónoma."
+    ],
+    [
+      "BOE-A-1999-17140",
+      "title3",
+      "art-28",
+      "Artículo 28. Usos y actividades prohibidos."
+    ],
+    [
+      "BOE-A-1999-17140",
+      "title4",
+      "art-37",
+      "Artículo 37. Contenido."
     ]
   ],
   "epidemiologicas": [
@@ -4183,6 +4255,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-70",
       "Artículo 70. Zonas sanitarias."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-40",
+      "Artículo 40. Atención a las personas mayores y al envej"
     ]
   ],
   "epidemiologicos": [
@@ -4931,6 +5009,30 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title4",
       "art-34",
       "Artículo 34."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-16",
+      "Artículo 16. Sistema de protección sanitaria."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-55",
+      "Artículo 55. Limitaciones y prohibiciones en beneficio "
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title5",
+      "art-74",
+      "Artículo 74. Graves."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title5",
+      "art-75",
+      "Artículo 75. Muy graves."
     ]
   ],
   "episiotomia": [
@@ -6075,6 +6177,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-38-quinquies",
       "Artículo 38 quinquies. Cooperación y colaboración admin"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-64",
+      "Artículo 64. Obligaciones en materia de sanidad animal."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title10",
+      "art-165",
+      "Artículo 165. Zonas catastróficas."
     ]
   ],
   "epitome": [
@@ -6121,6 +6235,24 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-20",
       "Artículo 20. Requisitos de los establecimientos para el"
+    ],
+    [
+      "BOE-A-2020-5648",
+      "title2",
+      "art-7",
+      "Artículo 7. Prestación económica de emergencia para la "
+    ],
+    [
+      "BOE-A-2020-5648",
+      "title2",
+      "art-8",
+      "Artículo 8. Medidas para impulsar la búsqueda de famili"
+    ],
+    [
+      "BOE-A-2020-5648",
+      "title2",
+      "art-9",
+      "Artículo 9. Cooperación y apoyo sanitarios por necesida"
     ]
   ],
   "epep102": [
@@ -6975,6 +7107,14 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title5",
       "art-47",
       "Artículo 47."
+    ]
+  ],
+  "eprtr": [
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-169",
+      "Artículo 169. Cuota tributaria."
     ]
   ]
 };

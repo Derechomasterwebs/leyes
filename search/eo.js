@@ -235,6 +235,84 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title6",
       "art-64-bis",
       "Artículo 64 bis. Deducción por inversiones en inmoviliz"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-36",
+      "Artículo 36. Energías renovables."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-15",
+      "Artículo 15. Protección de la avifauna y de los quirópt"
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencia."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title2",
+      "art-5",
+      "Artículo 5. Criterios de planificación."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title2",
+      "art-6",
+      "Artículo 6. El Plan sectorial eólico de Galicia."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title2",
+      "art-6-bis",
+      "Artículo 6 bis. Contenido del Plan sectorial eólico de "
+    ],
+    [
+      "BOE-A-2025-1392",
+      "title7",
+      "art-53",
+      "Artículo 53. Creación."
+    ],
+    [
+      "BOE-A-2025-1392",
+      "title7",
+      "art-54",
+      "Artículo 54. Destino."
+    ],
+    [
+      "BOE-A-2025-1392",
+      "title7",
+      "art-56",
+      "Artículo 56. Destinatarios."
+    ],
+    [
+      "BOE-A-2025-1392",
+      "title9",
+      "art-63",
+      "Artículo 63. Criterios para la comunicación al gestor d"
     ]
   ],
   "eolicidad": [
@@ -463,6 +541,150 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title2",
       "art-13",
       "Artículo 13. Criterios generales de ordenación e integr"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-187",
+      "Artículo 187. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2025-2145",
+      "title2",
+      "art-31",
+      "Artículo 31. Modificación de la Ley 2/2024, de 7 de nov"
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title2",
+      "art-5",
+      "Artículo 5. Criterios de planificación."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title2",
+      "art-6",
+      "Artículo 6. El Plan sectorial eólico de Galicia."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title3",
+      "art-7",
+      "Artículo 7. Objetivos de equilibrio territorial."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title3",
+      "art-9",
+      "Artículo 9. Afectación de los ingresos generados por el"
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title3",
+      "art-11",
+      "Artículo 11. Hecho imponible."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title3",
+      "art-11-bis",
+      "Artículo 11 bis. Supuestos de exención."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title3",
+      "art-14",
+      "Artículo 14. Base imponible."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title3",
+      "art-17",
+      "Artículo 17. Presentación de declaraciones y autoliquid"
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title4",
+      "art-27",
+      "Artículo 27. Régimen de autorizaciones administrativas."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title4",
+      "art-29",
+      "Artículo 29. Presentación de solicitudes de autorizació"
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title4",
+      "art-31",
+      "Artículo 31. Requisitos de las solicitudes de autorizac"
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title4",
+      "art-32",
+      "Artículo 32. Red Natura."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title4",
+      "art-33",
+      "Artículo 33. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title4",
+      "art-36",
+      "Artículo 36. Transmisión de la titularidad de parques e"
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title4",
+      "art-37",
+      "Artículo 37. Modificaciones no sustanciales de parques "
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title4",
+      "art-38",
+      "Artículo 38. Procedimiento de autorización de modificac"
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title4",
+      "art-40",
+      "Artículo 40. Implantación de proyectos eólicos en suelo"
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title5",
+      "art-42",
+      "Artículo 42. Registro Eólico de Galicia."
     ]
   ],
   "eolicas": [
@@ -567,6 +789,18 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title2",
       "art-4",
       "Artículo 4. Implantación de instalaciones de energías r"
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title2",
+      "art-5",
+      "Artículo 5. Criterios de planificación."
     ]
   ],
   "eod": [
@@ -739,6 +973,228 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title2",
       "art-24",
       "Artículo 24. Modificación de la Ley 8/2009, de 22 de di"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-15",
+      "Artículo 15. Protección de la avifauna y de los quirópt"
+    ],
+    [
+      "BOE-A-2025-2145",
+      "title2",
+      "art-30",
+      "Artículo 30. Modificación de la Ley 8/2009, de 22 de di"
+    ],
+    [
+      "BOE-A-2025-2145",
+      "title2",
+      "art-31",
+      "Artículo 31. Modificación de la Ley 2/2024, de 7 de nov"
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title2",
+      "art-5",
+      "Artículo 5. Criterios de planificación."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title2",
+      "art-6",
+      "Artículo 6. El Plan sectorial eólico de Galicia."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title2",
+      "art-6-bis",
+      "Artículo 6 bis. Contenido del Plan sectorial eólico de "
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title2",
+      "art-6-ter",
+      "Artículo 6 ter. Eficacia del Plan sectorial eólico de G"
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title2",
+      "art-6-quater",
+      "Artículo 6 quater. Evaluación ambiental y procedimiento"
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title2",
+      "art-6-quinquies",
+      "Artículo 6 quinquies. Modificación, efectos y vigencia "
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title3",
+      "art-7",
+      "Artículo 7. Objetivos de equilibrio territorial."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title3",
+      "art-8",
+      "Artículo 8. Creación, naturaleza, objeto y ámbito de ap"
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title3",
+      "art-10",
+      "Artículo 10. Normativa de aplicación."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title3",
+      "art-11",
+      "Artículo 11. Hecho imponible."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title3",
+      "art-11-bis",
+      "Artículo 11 bis. Supuestos de exención."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title3",
+      "art-12",
+      "Artículo 12. Periodo impositivo y devengo."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title3",
+      "art-13",
+      "Artículo 13. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title3",
+      "art-14",
+      "Artículo 14. Base imponible."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title3",
+      "art-15",
+      "Artículo 15. Tipo de gravamen y cuota tributaria."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title3",
+      "art-17",
+      "Artículo 17. Presentación de declaraciones y autoliquid"
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title3",
+      "art-20",
+      "Artículo 20. Aplicación del canon eólico."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title3",
+      "art-24",
+      "Artículo 24. Financiación."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title3",
+      "art-25",
+      "Artículo 25. Destino."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title4",
+      "art-27",
+      "Artículo 27. Régimen de autorizaciones administrativas."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title4",
+      "art-29",
+      "Artículo 29. Presentación de solicitudes de autorizació"
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title4",
+      "art-31",
+      "Artículo 31. Requisitos de las solicitudes de autorizac"
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title4",
+      "art-33",
+      "Artículo 33. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title4",
+      "art-34",
+      "Artículo 34. Resolución de la autorización administrati"
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title4",
+      "art-36",
+      "Artículo 36. Transmisión de la titularidad de parques e"
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title4",
+      "art-37",
+      "Artículo 37. Modificaciones no sustanciales de parques "
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title4",
+      "art-38",
+      "Artículo 38. Procedimiento de autorización de modificac"
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title4",
+      "art-41",
+      "Artículo 41. Cierre."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title4",
+      "art-41-bis",
+      "Artículo 41 bis. Cumplimiento de la normativa aplicable"
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title5",
+      "art-42",
+      "Artículo 42. Registro Eólico de Galicia."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title5",
+      "art-43",
+      "Artículo 43. Funcionamiento y gestión del Registro."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title6",
+      "art-45",
+      "Artículo 45. Concurrencia de utilidades o interés públi"
     ]
   ],
   "eot": [

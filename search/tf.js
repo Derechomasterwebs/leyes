@@ -37,6 +37,12 @@ window.BOE_SEARCH_SHARDS["tf"] = {
       "title1",
       "articulo-primero-modificacion-del-real-decreto-949-2001-de-3",
       "Artículo primero. Modificación del Real Decreto 949/200"
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title3",
+      "art-40",
+      "Artículo 40. Dedicación del profesorado universitario."
     ]
   ],
   "tfue": [
@@ -317,6 +323,14 @@ window.BOE_SEARCH_SHARDS["tf"] = {
       "title1",
       "articulo-primero-modificacion-del-real-decreto-949-2001-de-3",
       "Artículo primero. Modificación del Real Decreto 949/200"
+    ]
+  ],
+  "tfm": [
+    [
+      "BOE-A-2026-6643",
+      "title3",
+      "art-40",
+      "Artículo 40. Dedicación del profesorado universitario."
     ]
   ]
 };

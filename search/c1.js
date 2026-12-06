@@ -368,5 +368,13 @@ window.BOE_SEARCH_SHARDS["c1"] = {
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
     ]
+  ],
+  "c1i": [
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-169",
+      "Artículo 169. Cuota tributaria."
+    ]
   ]
 };

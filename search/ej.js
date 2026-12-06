@@ -4601,6 +4601,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-29",
       "Artículo 29. Atribución de la potestad sancionadora."
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title2",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "ejecucion": [
@@ -9461,6 +9467,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-53",
       "Artículo 53. Prescripción de las infracciones y sancion"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title4",
+      "art-136",
+      "Artículo 136. Prescripción."
     ]
   ],
   "ejercitar": [
@@ -13865,6 +13877,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-98",
       "Artículo 98. Ejecutividad del planeamiento."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title1",
+      "art-6",
+      "Artículo 6. Prerrogativas y potestades de las universid"
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title3",
+      "art-68",
+      "Artículo 68. Potestades de la comarca."
     ]
   ],
   "ejes": [
@@ -14509,6 +14533,42 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-72",
+      "Artículo 72. Planificación forestal."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title2",
+      "art-6",
+      "Artículo 6. Estrategia demográfica."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-37",
+      "Artículo 37. Promoción de la salud y de los hábitos sal"
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title9",
+      "art-54",
+      "Artículo 54. Áreas de promoción económica urbana."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title6",
+      "art-112",
+      "Artículo 112. Fomento de la iniciativa social."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title2",
+      "art-17",
+      "Artículo 17. El Plan Andaluz de Vivienda y Suelo."
     ]
   ],
   "eje": [
@@ -15219,6 +15279,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios y actuaciones."
+    ],
+    [
+      "BOE-A-2003-7404",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title2",
+      "art-7",
+      "Artículo 7. Censo de memoria democrática de Aragón."
     ]
   ],
   "ejecutiva": [
@@ -18797,6 +18869,36 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-7",
       "Artículo 7. Función de investigación."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title5",
+      "art-46",
+      "Artículo 46. Sistema Andaluz de Información y Asesorami"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title6",
+      "art-61",
+      "Artículo 61. Selección de adjudicatarios de vivienda pr"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title6",
+      "art-81",
+      "Artículo 81. Segundas y sucesivas transmisiones forzosa"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title9",
+      "art-115",
+      "Artículo 115. Clasificación de las infracciones en mate"
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-6",
+      "Artículo 6. Tipos de gravamen en la modalidad de Transm"
     ]
   ],
   "ejercido": [
@@ -24397,6 +24499,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-103",
       "Artículo 103. Revisión del planeamiento."
+    ],
+    [
+      "BOE-A-2019-750",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley Foral 10/2010, de 10"
     ]
   ],
   "ejercerlos": [
@@ -24887,6 +24995,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-34",
       "Artículo 34. Eficacia en la Comunidad Autónoma de La Ri"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title7",
+      "art-90",
+      "Artículo 90. Concesión para construir y/o gestionar viv"
+    ],
+    [
+      "BOE-A-2019-750",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley Foral 10/2010, de 10"
     ]
   ],
   "ejecutarse": [
@@ -31211,6 +31331,30 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-38",
       "Artículo 38. Municipios."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title4",
+      "art-52",
+      "Artículo 52. Planes de ordenación de los recursos fores"
+    ],
+    [
+      "BOE-A-2025-2145",
+      "title2",
+      "art-71",
+      "Artículo 71. Proyectos de urbanización."
+    ],
+    [
+      "BOE-A-2003-7404",
+      "title3",
+      "art-12",
+      "Artículo 12. Servicios sociales especializados."
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title2",
+      "art-27",
+      "Artículo 27. Municipios."
     ]
   ],
   "ejercerse": [
@@ -37303,6 +37447,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-39",
       "Artículo 39. Explotación y gestión de las concesiones."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-77",
+      "Artículo 77. Medidas de seguridad y defensa de los mont"
     ]
   ],
   "ejecute": [
@@ -40773,6 +40923,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-77",
       "Artículo 77. Deducción de retribuciones."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title6",
+      "art-81",
+      "Artículo 81. Segundas y sucesivas transmisiones forzosa"
     ]
   ],
   "ejercerlo": [
@@ -41715,6 +41871,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-31",
       "Artículo 31. Coordinación y control interno en materia "
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-102",
+      "Artículo 102. Comunicación de las autorizaciones."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "ejemplaridad": [
@@ -41921,6 +42089,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-6",
       "Artículo 6. Función de prevención."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title2",
+      "art-9",
+      "Artículo 9. La gestión energética en el sector público."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title11",
+      "art-81",
+      "Artículo 81. Publicidad de las sanciones."
+    ],
+    [
+      "BOE-A-2003-7404",
+      "title9",
+      "art-64",
+      "Artículo 64. Publicidad de las sanciones."
     ]
   ],
   "ejercientes": [
@@ -44993,6 +45179,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title6",
+      "art-81",
+      "Artículo 81. Segundas y sucesivas transmisiones forzosa"
     ]
   ],
   "ejerciera": [
@@ -46377,6 +46569,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-42",
       "Artículo 42. La Comisión de Protección Civil de Cantabr"
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title2",
+      "art-29",
+      "Artículo 29. Naturaleza y funciones."
     ]
   ],
   "ejerciere": [
@@ -48021,6 +48219,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-39",
       "Artículo 39. Explotación y gestión de las concesiones."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title9",
+      "art-230",
+      "Artículo 230. Normas generales."
     ]
   ],
   "ejercito": [
@@ -49305,6 +49509,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-84",
       "Artículo 84. Criterios para la planificación."
+    ],
+    [
+      "BOE-A-2018-5393",
+      "title2",
+      "art-25",
+      "Artículo 25. Transparencia organizativa e institucional"
     ]
   ],
   "ejercitan": [

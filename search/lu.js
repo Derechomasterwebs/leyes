@@ -4705,6 +4705,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-18",
       "Artículo 18. Calendario de domingos y otros días festiv"
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title5",
+      "art-36",
+      "Artículo 36. Horario general."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-85",
+      "Artículo 85. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Decreto Legislativo 1/2004"
     ]
   ],
   "lucrativos": [
@@ -5981,6 +5999,42 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title4",
       "art-28",
       "Artículo 28. Empoderamiento de las mujeres del mundo ru"
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-34",
+      "Artículo 34. Implantación de medidas para el empleo."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title4",
+      "art-29",
+      "Artículo 29. Ordenación territorial y urbanística."
+    ],
+    [
+      "BOE-A-1999-17140",
+      "title4",
+      "art-39",
+      "Artículo 39. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title7",
+      "art-89",
+      "Artículo 89. Principios para la gestión del parque públ"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-52",
+      "Artículo 52. Resolución de conflictos de interés."
+    ],
+    [
+      "BOE-A-2025-1392",
+      "title7",
+      "art-53",
+      "Artículo 53. Creación."
     ]
   ],
   "lugano": [
@@ -6579,6 +6633,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-8",
       "Artículo 8. Reducciones de carácter objetivo."
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "lubricantes": [
@@ -8281,6 +8341,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-40",
       "Artículo 40. El Registro de entidades de voluntariado."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "luminica": [
@@ -8427,6 +8493,30 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title4",
       "art-40",
       "Artículo 40. Alumbrado público."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title4",
+      "art-38",
+      "Artículo 38. Alumbrado público."
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title3",
+      "art-15",
+      "Artículo 15. Planes municipales contra el cambio climát"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-169",
+      "Artículo 169. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title3",
+      "art-28",
+      "Artículo 28. Principios rectores de la calidad de las v"
     ]
   ],
   "lucrativamente": [
@@ -9369,6 +9459,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-12",
       "Artículo 12. El derecho a la promoción de la salud."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title5",
+      "art-61",
+      "Artículo 61. Movilidad sostenible en los centros de tra"
     ]
   ],
   "lujo": [
@@ -9439,6 +9535,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-37",
       "Artículo 37. Principios rectores."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title2",
+      "art-6",
+      "Artículo 6. El Plan sectorial eólico de Galicia."
     ]
   ],
   "luc": [
@@ -9703,6 +9805,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title5",
+      "art-61",
+      "Artículo 61. Infracciones graves."
     ]
   ],
   "lusitania": [
@@ -10949,6 +11057,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title4",
       "art-16",
       "Artículo 16. Defectos específicos importantes de los co"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title7",
+      "art-65",
+      "Artículo 65. Cuota tributaria."
     ]
   ],
   "lunch": [
@@ -11001,6 +11115,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-36",
+      "Artículo 36. Planes andaluces de caza y de pesca contin"
     ]
   ],
   "lugones": [

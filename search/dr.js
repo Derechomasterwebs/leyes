@@ -1807,6 +1807,18 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title3",
       "art-87",
       "Artículo 87. Cuota variable reducida aplicable a determ"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos y deberes agrarios de los propieta"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title6",
+      "art-105",
+      "Artículo 105. Régimen jurídico urbanístico y de usos en"
     ]
   ],
   "dragados": [
@@ -1977,6 +1989,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title6",
       "art-52",
       "Artículo 52. Autorizaciones de actividades arqueológica"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-172",
+      "Artículo 172. Recepción de las obras."
     ]
   ],
   "dramaticas": [
@@ -2311,6 +2329,18 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title2",
       "art-38",
       "Artículo 38. Características y objetivos de las enseñan"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title9",
+      "art-117",
+      "Artículo 117. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Decreto Legislativo 1/2004"
     ]
   ],
   "drenajes": [
@@ -3463,6 +3493,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-113",
+      "Artículo 113. Hábitats en peligro de desaparición."
     ]
   ],
   "drenar": [
@@ -4125,6 +4161,14 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title5",
       "art-155",
       "Artículo 155. El sistema de agente urbanizador."
+    ]
+  ],
+  "drop": [
+    [
+      "BOE-A-2017-11320",
+      "title2",
+      "art-16",
+      "Artículo 16. Venta de productos y prestación de servici"
     ]
   ]
 };

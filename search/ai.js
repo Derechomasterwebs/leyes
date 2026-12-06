@@ -3193,6 +3193,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-18",
       "Artículo 18. Financiación de las actividades subvencion"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-41",
+      "Artículo 41. El diseño de lotes."
     ]
   ],
   "aislada": [
@@ -6643,6 +6649,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas que deben reunir las ex"
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-50",
+      "Artículo 50. Cercados cinegéticos."
     ]
   ],
   "airbag": [
@@ -7175,6 +7187,14 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "aia": [
+    [
+      "BOE-A-2019-3911",
+      "title6",
+      "art-103",
+      "Artículo 103. Las zonas de alto valor agrario."
     ]
   ]
 };

@@ -37,6 +37,18 @@ window.BOE_SEARCH_SHARDS["dv"] = {
       "title3",
       "art-66",
       "Artículo 66. Tasa por prestación de servicios administr"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title11",
+      "art-136",
+      "Artículo 136. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title12",
+      "art-151",
+      "Artículo 151. Cuota tributaria."
     ]
   ],
   "dvb": [

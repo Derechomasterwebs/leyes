@@ -3569,6 +3569,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "art-19",
       "Artículo 19. Información sobre la gestión de subvencion"
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-28",
+      "Artículo 28. Medidas en el ámbito de la salud integral,"
     ]
   ],
   "bloque": [
@@ -4893,6 +4899,24 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title5",
       "art-33",
       "Artículo 33. Armas y municiones."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title12",
+      "art-143",
+      "Artículo 143. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-189",
+      "Artículo 189. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title18",
+      "art-261",
+      "Artículo 261. Beneficios fiscales."
     ]
   ],
   "blandas": [
@@ -5895,6 +5919,14 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title5",
       "art-163",
       "Artículo 163. El agente urbanizador de titularidad pú­b"
+    ]
+  ],
+  "blindar": [
+    [
+      "BOE-A-2026-423",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación de la ley."
     ]
   ]
 };

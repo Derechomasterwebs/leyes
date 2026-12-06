@@ -3555,6 +3555,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title11",
       "art-146",
       "Artículo 146. Servicios especiales."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title5",
+      "art-93",
+      "Artículo 93. Actividades complementarias."
+    ],
+    [
+      "BOE-A-2023-9958",
+      "title3",
+      "art-11",
+      "Artículo 11. Cambio de vivienda."
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-1",
+      "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
     ]
   ],
   "pierdan": [
@@ -3929,6 +3947,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-55",
       "Artículo 55."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title2",
+      "art-12",
+      "Artículo 12. Registro de Montes Públicos de Andalucía."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title8",
+      "art-177",
+      "Artículo 177. Cambio de calificación jurídica mediante "
     ]
   ],
   "piden": [
@@ -4257,6 +4287,66 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-69",
+      "Artículo 69. Apoyo a los sectores agrícola, ganadero, p"
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-7",
+      "Artículo 7. Régimen general de protección."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-34",
+      "Artículo 34. Responsabilidad por daños."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-35",
+      "Artículo 35. Régimen general."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-41",
+      "Artículo 41. Sueltas y repoblaciones."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title4",
+      "art-65",
+      "Artículo 65. Vigilancia."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title5",
+      "art-74",
+      "Artículo 74. Graves."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title5",
+      "art-75",
+      "Artículo 75. Muy graves."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-226",
+      "Artículo 226. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Decreto Legislativo 1/2004"
     ]
   ],
   "pisos": [
@@ -4613,6 +4703,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-19",
       "Artículo 19. Tercer nivel."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-18",
+      "Artículo 18. Medidas de apoyo y protección en el ámbito"
+    ],
+    [
+      "BOE-A-2011-7887",
+      "title2",
+      "art-13",
+      "Artículo 13. Red de casas de acogida del Principado de "
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title1",
+      "art-8",
+      "Artículo 8. Vivienda, alojamiento o espacio habitaciona"
     ]
   ],
   "pignoraticios": [
@@ -4887,6 +4995,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-54",
       "Artículo 54. Adjudicación de los contratos basados en u"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-83",
+      "Artículo 83. Adjudicación de contratos basados en un ac"
     ]
   ],
   "pierde": [
@@ -5525,6 +5639,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title4",
+      "art-27",
+      "Artículo 27. Régimen de autorizaciones administrativas."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-182",
+      "Artículo 182. La concesión de obras públicas y la const"
     ]
   ],
   "pignoracion": [
@@ -6785,6 +6911,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-23",
       "Artículo 23. Gastos fiscalmente no deducibles."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title9",
+      "art-153",
+      "Artículo 153. Objetivos."
     ]
   ],
   "piedras": [
@@ -7027,6 +7159,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "pinos": [
@@ -7705,6 +7843,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-49",
       "Artículo 49. Deber de firmar la negativa a las actuacio"
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title7",
+      "art-134",
+      "Artículo 134. Debate y votación."
     ]
   ],
   "pidieren": [
@@ -8335,6 +8479,54 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-69",
+      "Artículo 69. Apoyo a los sectores agrícola, ganadero, p"
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-38",
+      "Artículo 38. Planes técnicos de caza y de pesca."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-39",
+      "Artículo 39. Sistema de calidad."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-42",
+      "Artículo 42. Instituto Andaluz de Caza y Pesca Continen"
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-63",
+      "Artículo 63. Instalaciones de acuicultura continental."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title5",
+      "art-75",
+      "Artículo 75. Muy graves."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Decreto Legislativo 1/2004"
     ]
   ],
   "piedra": [
@@ -8481,6 +8673,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-108",
       "Artículo 108. Los bienes inmuebles del patrimonio etnol"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title6",
+      "art-119",
+      "Artículo 119. Cerramientos de las explotaciones agraria"
     ]
   ],
   "piezometros": [
@@ -8821,6 +9019,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-22",
       "Artículo 22. Información económica, presupuestaria y fi"
+    ],
+    [
+      "BOE-A-2018-5393",
+      "title2",
+      "art-30",
+      "Artículo 30. Transparencia en la gestión económica, pre"
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title7",
+      "art-33",
+      "Artículo 33. Objetivos de mitigación de emisiones difus"
     ]
   ],
   "piscinas": [
@@ -9575,6 +9785,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 1/2011, de 21 de ene"
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title2",
+      "art-4",
+      "Artículo 4. Conceptos y definiciones de labores del tab"
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title6",
+      "art-12",
+      "Artículo 12. Tipos de gravamen."
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title10",
+      "art-19",
+      "Artículo 19. Infracciones y sanciones."
     ]
   ],
   "piloto": [
@@ -12151,6 +12379,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-27",
       "Artículo 27. Obligaciones de las personas titulares."
+    ],
+    [
+      "BOE-A-2007-15545",
+      "title3",
+      "art-31",
+      "Artículo 31. Creación de ficheros."
     ]
   ],
   "pide": [
@@ -12453,6 +12687,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-9",
       "Artículo 9. Determinación de las zonas de gran afluenci"
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title5",
+      "art-38",
+      "Artículo 38. Determinación de los municipios turísticos"
     ]
   ],
   "pidiera": [
@@ -13549,6 +13789,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-17",
       "Artículo 17. Etiquetado de los productos del tabaco par"
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title2",
+      "art-4",
+      "Artículo 4. Conceptos y definiciones de labores del tab"
     ]
   ],
   "piquera": [
@@ -13845,6 +14091,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-23",
       "Artículo 23. Base imponible."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title4",
+      "art-53",
+      "Artículo 53. Aprovechamiento de los grandes aparcamient"
     ]
   ],
   "pilar": [
@@ -13919,6 +14171,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title8",
       "art-108",
       "Artículo 108. Programas de divulgación."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title3",
+      "art-42",
+      "Artículo 42. Alianzas para la divulgación de los valore"
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title6",
+      "art-118",
+      "Artículo 118. Fomento de la profesionalización del teji"
     ]
   ],
   "pirotecnia": [
@@ -14595,6 +14859,30 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-60",
       "Artículo 60. El plan de obras."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-83",
+      "Artículo 83. Usos admitidos de la biomasa."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-89",
+      "Artículo 89. Señalización."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title4",
+      "art-68",
+      "Artículo 68. Acceso a los montes públicos."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title7",
+      "art-131",
+      "Artículo 131. Tipificación de las infracciones."
     ]
   ],
   "pignorado": [
@@ -14709,6 +14997,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title10",
       "art-101",
       "Artículo 101. Determinación de la cuantía."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-63",
+      "Artículo 63. Instalaciones de acuicultura continental."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-178",
+      "Artículo 178. Cuota tributaria."
     ]
   ],
   "pisshiki": [
@@ -18801,6 +19101,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-73",
       "Artículo 73."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-85",
+      "Artículo 85. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title5",
+      "art-46",
+      "Artículo 46. Infracciones."
     ]
   ],
   "pistolas": [
@@ -18887,6 +19199,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-26",
       "Artículo 26. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-82",
+      "Artículo 82. Biomasa de origen agrario."
     ]
   ],
   "pivotantes": [
@@ -19635,6 +19959,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-116",
       "Artículo 116. Otras actividades productivas."
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title2",
+      "art-12",
+      "Artículo 12. Requisitos generales."
     ]
   ],
   "piadosas": [
@@ -19891,6 +20221,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title14",
       "art-139",
       "Artículo 139. Cría de especies autóctonas."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-16",
+      "Artículo 16. Sistema de protección sanitaria."
     ]
   ],
   "pizarra": [
@@ -19957,6 +20293,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-83",
       "Artículo 83. Aprovechamientos en montes no gestionados "
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title4",
+      "art-62",
+      "Artículo 62. Aprovechamientos forestales en montes priv"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-200",
+      "Artículo 200. Hecho imponible."
     ]
   ],
   "pinana": [
@@ -20745,6 +21093,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-62",
       "Artículo 62. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title4",
+      "art-29",
+      "Artículo 29. Prohibición de la venta en cadena o en pir"
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title11",
+      "art-72",
+      "Artículo 72. Infracciones leves."
     ]
   ],
   "picos": [
@@ -20783,6 +21143,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-2",
       "Artículo 2. Régimen sancionador."
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "pistacia": [
@@ -21467,6 +21833,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "piperita": [
@@ -22319,6 +22691,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title11",
       "art-54",
       "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-1",
+      "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
     ]
   ],
   "picaduras": [
@@ -22327,6 +22705,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 1/2011, de 21 de ene"
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title4",
+      "art-9",
+      "Artículo 9. Sujetos pasivos y responsables del impuesto"
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title6",
+      "art-12",
+      "Artículo 12. Tipos de gravamen."
     ]
   ],
   "piac": [
@@ -22575,6 +22965,22 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-13",
       "Artículo 13. Derechos y deberes."
+    ]
+  ],
+  "pilon": [
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ]
+  ],
+  "pistachos": [
+    [
+      "BOE-A-2026-7559",
+      "title5",
+      "art-81",
+      "Artículo 81. Modificación de la cubierta vegetal y dive"
     ]
   ]
 };

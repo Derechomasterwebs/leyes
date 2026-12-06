@@ -2201,6 +2201,24 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title5",
       "art-63",
       "Artículo 63."
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title5",
+      "art-93",
+      "Artículo 93. Competencia para la formalización de las o"
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title5",
+      "art-95",
+      "Artículo 95. Operaciones de crédito."
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title6",
+      "art-104",
+      "Artículo 104. Contenido."
     ]
   ],
   "uso": [
@@ -5401,6 +5419,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "art-43",
       "Artículo 43. Actuaciones protegibles."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title2",
+      "art-21",
+      "Artículo 21. Áreas prioritarias de vivienda."
+    ],
+    [
+      "BOE-A-2019-750",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley Foral 10/2010, de 10"
     ]
   ],
   "usados": [
@@ -8889,6 +8919,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-55",
       "Artículo 55. Información en materia de consumo."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title8",
+      "art-127",
+      "Artículo 127. Identificación de los productos agrarios "
     ]
   ],
   "usaran": [
@@ -9113,6 +9149,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-54",
       "Artículo 54. Criterios generales de intervención del pr"
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title2",
+      "art-6",
+      "Artículo 6. El derecho a la igualdad de trato y no disc"
     ]
   ],
   "usuaria": [
@@ -11313,6 +11355,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "art-93",
       "Artículo 93. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title6",
+      "art-109",
+      "Artículo 109. Concentraciones de fincas rústicas."
     ]
   ],
   "usado": [
@@ -12095,6 +12143,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title5",
       "art-32",
       "Artículo 32. Pasadores de las Medallas del Ejército, Na"
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title6",
+      "art-30",
+      "Artículo 30. Contratación pública verde."
     ]
   ],
   "use": [
@@ -12313,6 +12367,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-26",
       "Artículo 26. Adopción de medidas cautelares."
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "usa": [
@@ -12735,6 +12795,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-61",
       "Artículo 61. Finalidades de la gobernanza de los activo"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title3",
+      "art-28",
+      "Artículo 28. Principios rectores de la calidad de las v"
     ]
   ],
   "usada": [
@@ -12929,6 +12995,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title7",
       "art-46",
       "Artículo 46. Bancos Públicos del Agua."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title6",
+      "art-81",
+      "Artículo 81. Segundas y sucesivas transmisiones forzosa"
     ]
   ],
   "usb": [
@@ -13595,6 +13667,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-23",
       "Artículo 23. Reducción por adquisición de la vivienda h"
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title2",
+      "art-13",
+      "Artículo 13. Requisitos económicos."
     ]
   ],
   "usarlo": [
@@ -13809,6 +13887,36 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title8",
       "art-67",
       "Artículo 67. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title2",
+      "art-20",
+      "Artículo 20. Investigación y recuperación posesoria de "
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title7",
+      "art-131",
+      "Artículo 131. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title8",
+      "art-173",
+      "Artículo 173. Prerrogativas."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title5",
+      "art-43",
+      "Artículo 43. Medidas frente a ocupaciones ilegales de v"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title6",
+      "art-56",
+      "Artículo 56. Sujetos destinatarios de las viviendas pro"
     ]
   ],
   "usurpados": [
@@ -13987,6 +14095,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title5",
       "art-103",
       "Artículo 103."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title2",
+      "art-18",
+      "Artículo 18. Características jurídicas de los montes pa"
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title8",
+      "art-178",
+      "Artículo 178. Alteración tácita."
     ]
   ],
   "usuj": [

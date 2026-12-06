@@ -199,6 +199,36 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title3",
+      "art-19",
+      "Artículo 19. Concepto y condiciones."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title3",
+      "art-20",
+      "Artículo 20. Venta en rebajas."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title3",
+      "art-23",
+      "Artículo 23. Venta de excedentes."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title4",
+      "art-32",
+      "Artículo 32. Rotura de stocks."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title11",
+      "art-72",
+      "Artículo 72. Infracciones leves."
     ]
   ],
   "status": [
@@ -403,6 +433,12 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title8",
       "art-98",
       "Artículo 98. Políticas y actuaciones de fomento para pr"
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title3",
+      "art-23",
+      "Artículo 23. Venta de excedentes."
     ]
   ],
   "statu": [

@@ -1899,6 +1899,12 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title5",
       "art-62",
       "Artículo 62. Concepto de transformación."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "ahogo": [
@@ -1959,6 +1965,12 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title2",
       "art-8",
       "Artículo 8. Naturaleza y objetivos."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-52",
+      "Artículo 52. Líneas de actuación."
     ]
   ],
   "ahorradoras": [

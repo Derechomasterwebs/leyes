@@ -22,5 +22,37 @@ window.BOE_SEARCH_SHARDS["t2"] = {
       "art-9",
       "Artículo 9. Declaración de recogida."
     ]
+  ],
+  "t231": [
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Decreto Legislativo 1/2004"
+    ]
+  ],
+  "t230": [
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Decreto Legislativo 1/2004"
+    ]
+  ],
+  "t220": [
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Decreto Legislativo 1/2004"
+    ]
+  ],
+  "t210": [
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Decreto Legislativo 1/2004"
+    ]
   ]
 };

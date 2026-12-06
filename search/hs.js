@@ -96,5 +96,31 @@ window.BOE_SEARCH_SHARDS["hs"] = {
       "art-4",
       "Artículo 4. Definiciones."
     ]
+  ],
+  "hsue": [
+    [
+      "BOE-A-2003-7404",
+      "title10",
+      "art-68",
+      "Artículo 68. Contenido."
+    ],
+    [
+      "BOE-A-2003-7404",
+      "title10",
+      "art-69",
+      "Artículo 69. Bases jurídicas para el tratamiento de dat"
+    ],
+    [
+      "BOE-A-2003-7404",
+      "title10",
+      "art-70",
+      "Artículo 70. Régimen jurídico y obligaciones legales."
+    ],
+    [
+      "BOE-A-2003-7404",
+      "title10",
+      "art-71",
+      "Artículo 71. Acceso a la información contenida en la HS"
+    ]
   ]
 };

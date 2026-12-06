@@ -10157,6 +10157,42 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-61",
       "Artículo 61. Órgano de coordinación interdepartamental."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title8",
+      "art-109",
+      "Artículo 109. Rendición de cuentas."
+    ],
+    [
+      "BOE-A-2026-1258",
+      "title2",
+      "art-23",
+      "Artículo 23. El Programa de Participación Ciudadana."
+    ],
+    [
+      "BOE-A-2019-858",
+      "title2",
+      "art-9",
+      "Artículo 9. Estrategia para la Memoria Histórica de Can"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title7",
+      "art-98",
+      "Artículo 98. Evaluación del parque público de vivienda "
+    ],
+    [
+      "BOE-A-2019-466",
+      "title4",
+      "art-38",
+      "Artículo 38. Plan de acción de la memoria democrática."
+    ],
+    [
+      "BOE-A-2019-750",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley Foral 10/2010, de 10"
     ]
   ],
   "biblioteca": [
@@ -11981,6 +12017,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones generales."
+    ],
+    [
+      "BOE-A-1999-23524",
+      "title4",
+      "art-29",
+      "Artículo 29. Flora y fauna."
     ]
   ],
   "bilateralidad": [
@@ -13241,6 +13283,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-57",
       "Artículo 57. Tipos de sanciones."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-49",
+      "Artículo 49. Promoción de la cultura."
     ]
   ],
   "bibliografico": [
@@ -14065,6 +14113,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Documento."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-35",
+      "Artículo 35. Promoción de una cultura inclusiva."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-36",
+      "Artículo 36. Centro de documentación."
+    ],
+    [
+      "BOE-A-2023-9958",
+      "title4",
+      "art-29",
+      "Artículo 29. Actuaciones en memoria y dignidad de las v"
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-24",
+      "Artículo 24. Documentos de la memoria democrática."
     ]
   ],
   "bibliograficos": [
@@ -14367,6 +14439,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-15",
       "Artículo 15. Naturaleza, objetivos y composición."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title2",
+      "art-17",
+      "Artículo 17. Investigación."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-49",
+      "Artículo 49. Promoción de la cultura."
+    ],
+    [
+      "BOE-A-2003-8336",
+      "title3",
+      "art-10",
+      "Artículo 10. Criterios Generales."
     ]
   ],
   "biometricos": [
@@ -15335,6 +15425,66 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-12",
       "Artículo 12. Hecho imponible."
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title2",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title3",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title16",
+      "art-250",
+      "Artículo 250. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-10",
+      "Artículo 10. Tipos tributarios, cuotas fijas, devengo, "
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del Texto Refundido de las Dis"
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 12/1984, de 27 de di"
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificación del Reglamento de Juego del Bi"
     ]
   ],
   "bisuteria": [
@@ -15769,6 +15919,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-27",
       "Artículo 27. Contenido mínimo de la Cartera de Servicio"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-75",
+      "Artículo 75. Administración digital."
     ]
   ],
   "biotecnologia": [
@@ -15885,6 +16041,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-4",
       "Artículo 4. Deducciones autonómicas."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-31",
+      "Artículo 31. Principios de la producción agraria."
     ]
   ],
   "bim": [
@@ -18377,6 +18539,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-117",
       "Artículo 117. Supuestos de no sujeción."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title4",
+      "art-58",
+      "Artículo 58. Biocombustibles."
     ]
   ],
   "bioetanol": [
@@ -19417,6 +19585,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-25-bis",
       "Artículo 25 bis. Derechos en relación con la atención s"
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title1",
+      "art-5",
+      "Artículo 5. Tutela y apoyo institucional."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-20",
+      "Artículo 20. Personas jóvenes."
     ]
   ],
   "bilateralmente": [
@@ -19879,6 +20071,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-119",
       "Artículo 119. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title7",
+      "art-36",
+      "Artículo 36. Medidas específicas de mitigación por área"
     ]
   ],
   "biorresiduos": [
@@ -20092,6 +20290,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
     ],
     [
       "BOE-A-2023-4378",
+      "title4",
+      "art-58",
+      "Artículo 58. Biocombustibles."
+    ],
+    [
+      "BOE-A-2019-5579",
       "title4",
       "art-58",
       "Artículo 58. Biocombustibles."
@@ -20907,6 +21111,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-71",
       "Artículo 71. Las actuaciones en materia de protección d"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-79",
+      "Artículo 79. Cuota tributaria."
     ]
   ],
   "biomedica": [
@@ -21491,6 +21701,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-29",
       "Artículo 29. Gestión de ayudas y subvenciones a la inve"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-105",
+      "Artículo 105. Beneficios fiscales."
     ]
   ],
   "bilingue": [
@@ -21693,6 +21909,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-47",
       "Artículo 47. Fomento del plurilingüismo."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title2",
+      "art-13",
+      "Artículo 13. Competencia lingüística."
     ]
   ],
   "bienales": [
@@ -22053,6 +22275,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-176",
       "Artículo 176. Protección de espacios naturales y declar"
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "biopsicosocial": [
@@ -22175,6 +22403,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-7",
       "Artículo 7. Transparencia y Participación ciudadana. Co"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-73",
+      "Artículo 73. Apoyo a la bioeconomía."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title4",
+      "art-65",
+      "Artículo 65. Uso silvopastoral."
     ]
   ],
   "bicicleta": [
@@ -22441,6 +22681,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-10",
       "Artículo 10. Intermodalidad entre el transporte público"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title5",
+      "art-98",
+      "Artículo 98. Agroocio en explotaciones agrarias prefere"
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title5",
+      "art-60",
+      "Artículo 60. Promoción de la movilidad sostenible."
     ]
   ],
   "bianualmente": [
@@ -23431,6 +23683,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Texto Refundido de las dis"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title16",
+      "art-250",
+      "Artículo 250. Cuota tributaria."
     ]
   ],
   "bioenergia": [
@@ -24005,6 +24263,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-14",
       "Artículo 14. Tipo de gravamen en la modalidad de transm"
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title5",
+      "art-61",
+      "Artículo 61. Movilidad sostenible en los centros de tra"
     ]
   ],
   "biosfera": [
@@ -24247,6 +24511,48 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-38",
       "Artículo 38. Modificaciones de la Ley 3/2023, de 17 de "
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-75",
+      "Artículo 75. Áreas protegidas por instrumentos internac"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-79",
+      "Artículo 79. Reservas de la biosfera en Galicia."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-80",
+      "Artículo 80. Criterios para la elaboración de una propu"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-81",
+      "Artículo 81. Procedimiento de elaboración de una propue"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-82",
+      "Artículo 82. Gestión de las reservas de la biosfera."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-83",
+      "Artículo 83. Revisión de las reservas de la biosfera."
     ]
   ],
   "bilbao": [
@@ -25009,6 +25315,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-32",
       "Artículo 32. Distinción de persona voluntaria de Navarr"
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title4",
+      "art-74",
+      "Artículo 74. Programación universitaria docente plurian"
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title5",
+      "art-29",
+      "Artículo 29. Informe al Parlamento de Andalucía."
     ]
   ],
   "bizkaia": [
@@ -25449,6 +25767,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title29",
       "art-29-23",
       "Artículo 29.3-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title7",
+      "art-65",
+      "Artículo 65. Cuota tributaria."
     ]
   ],
   "bisemanal": [
@@ -25551,6 +25875,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "bioquimica": [
@@ -25711,6 +26041,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "bioticas": [
@@ -25761,6 +26103,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-65",
       "Artículo 65. Restauración hidrológico-forestal."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "biogeneticas": [
@@ -25769,6 +26117,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-50",
       "Artículo 50. Áreas protegidas por instrumentos internac"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-75",
+      "Artículo 75. Áreas protegidas por instrumentos internac"
     ]
   ],
   "bisiestos": [
@@ -25953,6 +26307,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-7",
       "Artículo 7. El comité científico."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title4",
+      "art-25",
+      "Artículo 25. Criterios para la tipificación de las zona"
     ]
   ],
   "biogeografica": [
@@ -26513,6 +26873,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "biotecnologicas": [
@@ -26527,6 +26893,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-7",
       "Artículo 7. Grupos de Trabajo."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title5",
+      "art-91",
+      "Artículo 91. Protección de los montes contra agentes no"
     ]
   ],
   "bioacumulacion": [
@@ -26605,6 +26977,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "biometrico": [
@@ -27091,6 +27469,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-56",
       "Artículo 56. Apoyo a la bioeconomía."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-73",
+      "Artículo 73. Apoyo a la bioeconomía."
     ]
   ],
   "bienio": [
@@ -27131,6 +27515,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "articulo-quinto-regimen",
       "Artículo quinto. Régimen."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title3",
+      "art-28",
+      "Artículo 28. Principios rectores de la calidad de las v"
     ]
   ],
   "bies": [
@@ -27283,6 +27673,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-23",
       "Artículo 23. Acciones de formación, participación y div"
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-15",
+      "Artículo 15. Planes y contenidos educativos."
     ]
   ],
   "binarias": [
@@ -27327,6 +27723,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios y derechos reconocidos."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "binominal": [
@@ -27445,6 +27847,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-8",
       "Artículo 8. Principios orientadores de la actuación de "
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-43",
+      "Artículo 43. Medidas de asistencia en el ámbito de la A"
     ]
   ],
   "bison": [
@@ -27515,6 +27929,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-85",
+      "Artículo 85. Cuota tributaria."
     ]
   ],
   "birf": [
@@ -27603,6 +28023,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-43",
       "Artículo 43. Actuaciones protegibles."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title3",
+      "art-32",
+      "Artículo 32. Energía y sostenibilidad ambiental y conec"
     ]
   ],
   "bigote": [
@@ -27719,6 +28145,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-51",
       "Artículo 51. Actuaciones en el ámbito de la salud."
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title5",
+      "art-24",
+      "Artículo 24. Fomento de la investigación, el desarrollo"
     ]
   ],
   "biofisicas": [
@@ -27733,6 +28165,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-37",
+      "Artículo 37. Planes de caza por áreas cinegéticas y pla"
     ]
   ],
   "bifenilos": [
@@ -28969,6 +29407,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-63",
       "Artículo 63. Promoción de la cultura."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-49",
+      "Artículo 49. Promoción de la cultura."
     ]
   ],
   "biografica": [
@@ -29297,6 +29741,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title10",
       "art-131",
       "Artículo 131. Principios generales."
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-1",
+      "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
     ]
   ],
   "bito": [
@@ -29311,6 +29761,36 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-158",
       "Artículo 158. Información pública y alternativas técnic"
+    ]
+  ],
+  "biocarbon": [
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-82",
+      "Artículo 82. Biomasa de origen agrario."
+    ]
+  ],
+  "bisexualidad": [
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-30",
+      "Artículo 30. Medidas de información y formación del per"
+    ]
+  ],
+  "bifobica": [
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-39",
+      "Artículo 39. Medidas en el ámbito del deporte."
     ]
   ]
 };

@@ -1613,6 +1613,30 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-22",
       "Artículo 22. Finalidades y objetivos de los programas d"
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title2",
+      "art-15",
+      "Artículo 15. Títulos universitarios propios."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title3",
+      "art-34",
+      "Artículo 34. Derechos del estudiantado."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title4",
+      "art-74",
+      "Artículo 74. Programación universitaria docente plurian"
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title6",
+      "art-93",
+      "Artículo 93. Funciones."
     ]
   ],
   "duelo": [
@@ -3367,6 +3391,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-5",
       "Artículo 5. Colaboración y coordinación."
+    ],
+    [
+      "BOE-A-2026-1258",
+      "title2",
+      "art-11",
+      "Artículo 11. Eficacia de los procesos de participación "
     ]
   ],
   "duplicidades": [
@@ -3915,6 +3945,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-26",
       "Artículo 26. Cámara de Comptos y Defensor del Pueblo de"
+    ],
+    [
+      "BOE-A-2011-7887",
+      "title2",
+      "art-13",
+      "Artículo 13. Red de casas de acogida del Principado de "
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title3",
+      "art-11",
+      "Artículo 11. Simplificación, eficiencia y coherencia ad"
+    ],
+    [
+      "BOE-A-2003-7404",
+      "title3",
+      "art-13",
+      "Artículo 13. Funciones de los servicios sociales especi"
     ]
   ],
   "duplo": [
@@ -4205,6 +4253,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-39",
       "Artículo 39."
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title5",
+      "art-61",
+      "Artículo 61. Sanciones."
     ]
   ],
   "dudas": [
@@ -5337,6 +5391,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-85",
       "Artículo 85. Hallazgos casuales."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-126",
+      "Artículo 126. Tramitación de la reclamación."
     ]
   ],
   "duradero": [
@@ -6853,6 +6913,48 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-14",
       "Artículo 14. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title5",
+      "art-44",
+      "Artículo 44. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title7",
+      "art-72",
+      "Artículo 72. Hecho imponible."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title7",
+      "art-74",
+      "Artículo 74. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title9",
+      "art-115",
+      "Artículo 115. Hecho imponible."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title9",
+      "art-116",
+      "Artículo 116. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title9",
+      "art-117",
+      "Artículo 117. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title15",
+      "art-243",
+      "Artículo 243. Hecho imponible."
     ]
   ],
   "duda": [
@@ -7671,6 +7773,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-34",
       "Artículo 34. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-96",
+      "Artículo 96. Admisión de participantes."
     ]
   ],
   "duren": [
@@ -10919,6 +11027,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-58",
       "Artículo 58. Prestaciones complementarias."
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title6",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-2019-750",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley Foral 10/2010, de 10"
     ]
   ],
   "duplicadas": [
@@ -11883,6 +12003,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "duchas": [
@@ -12619,6 +12751,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-162",
       "Artículo 162. Retribución del agente urbanizador."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-52",
+      "Artículo 52. Medios auxiliares de caza."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title8",
+      "art-192",
+      "Artículo 192. Fomento de la reforestación."
     ]
   ],
   "duplicaran": [
@@ -13039,6 +13183,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-544-11",
       "Artículo 544-11. Criterios de delimitación."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title3",
+      "art-155",
+      "Artículo 155. Plazo para el pago e intereses de demora."
     ]
   ],
   "dudoso": [
@@ -13319,6 +13469,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title6",
       "art-132",
       "Artículo 132. Suspensión de la relación de trabajo."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title8",
+      "art-192",
+      "Artículo 192. Fomento de la reforestación."
     ]
   ],
   "dura": [
@@ -13809,6 +13965,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-14",
       "Artículo 14. Requisitos de la calidad de la edificación"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title3",
+      "art-26",
+      "Artículo 26. Calidad de la vivienda."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title3",
+      "art-28",
+      "Artículo 28. Principios rectores de la calidad de las v"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title4",
+      "art-35",
+      "Artículo 35. Principios rectores de la actividad de reh"
     ]
   ],
   "duraderos": [
@@ -13877,6 +14051,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-22",
       "Artículo 22. Medidas de prevención, reutilización y dis"
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title3",
+      "art-18",
+      "Artículo 18. Centralización y coordinación del endeudam"
     ]
   ],
   "duales": [
@@ -14655,6 +14835,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-3-8",
       "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-26",
+      "Artículo 26. Humedal protegido."
     ]
   ],
   "duelas": [
@@ -15193,6 +15379,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-67",
       "Artículo 67. Modificación de la denominación ayudante t"
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title3",
+      "art-41-quater",
+      "Artículo 41 quater. Régimen de personal de los Servicio"
     ]
   ],
   "dudan": [
@@ -15929,6 +16121,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-27",
       "Artículo 27. Declaración de montes de utilidad pública."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-18",
+      "Artículo 18. Protección de los hábitats y otros element"
     ]
   ],
   "dup": [

@@ -14239,6 +14239,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title10",
       "art-67",
       "Artículo 67. Infracciones leves."
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones leves."
     ]
   ],
   "titulados": [
@@ -15431,6 +15437,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-8",
       "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title4",
+      "art-78",
+      "Artículo 78. Internacionalización del sistema universit"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-76",
+      "Artículo 76. Fomento del empleo y apoyo a la emprendedu"
     ]
   ],
   "tipificacion": [
@@ -16569,6 +16587,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-48",
       "Artículo 48. Tipicidad."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title5",
+      "art-71",
+      "Artículo 71. Procedimiento sancionador."
     ]
   ],
   "tipificar": [
@@ -16781,6 +16805,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-51",
       "Artículo 51. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title9",
+      "art-197",
+      "Artículo 197. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines de la ley."
     ]
   ],
   "tir": [
@@ -17439,6 +17475,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2014-8608",
+      "title2",
+      "art-10",
+      "Artículo 10. Asistencia sanitaria a través del Servicio"
     ]
   ],
   "tiendas": [
@@ -17825,6 +17867,30 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-8",
       "Artículo 8. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title5",
+      "art-37",
+      "Artículo 37. Exclusiones del horario comercial general."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-11",
+      "Artículo 11. Tenencia y cría en cautividad de fauna sil"
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title2",
+      "art-6",
+      "Artículo 6. Exenciones."
     ]
   ],
   "tiendan": [
@@ -18301,6 +18367,30 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-38",
       "Artículo 38. Concepto."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title4",
+      "art-66",
+      "Artículo 66. Objetivos y fines."
+    ],
+    [
+      "BOE-A-2014-8608",
+      "title2",
+      "art-10",
+      "Artículo 10. Asistencia sanitaria a través del Servicio"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title4",
+      "art-34",
+      "Artículo 34. Objeto y finalidad de la rehabilitación."
+    ],
+    [
+      "BOE-A-2003-8336",
+      "title2",
+      "art-3",
+      "Artículo 3. Objetivos y fines."
     ]
   ],
   "ticu": [
@@ -20503,6 +20593,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title11",
       "art-385",
       "Artículo 385. Atentados a bienes histórico-culturales"
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "tipicos": [
@@ -20589,6 +20685,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-58",
       "Artículo 58. Determinaciones de ordenación de directa a"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title8",
+      "art-135",
+      "Artículo 135. Los alimentos tradicionales de las Illes "
     ]
   ],
   "tic": [
@@ -21011,6 +21113,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-43",
       "Artículo 43. Políticas de empleo."
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title3",
+      "art-12",
+      "Artículo 12. Del Programa de Comunicación y Participaci"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-61",
+      "Artículo 61. Definición de determinadas especificacione"
     ]
   ],
   "tipifique": [
@@ -21093,6 +21207,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title7",
       "art-35",
       "Artículo 35. Operaciones financieras."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-190",
+      "Artículo 190. Derechos del concesionario."
     ]
   ],
   "titulizacion": [
@@ -22351,6 +22471,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title11",
       "art-50",
       "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title5",
+      "art-86",
+      "Artículo 86. Medios de cobro y pago."
     ]
   ],
   "tierras": [
@@ -23333,6 +23459,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title8",
       "art-74",
       "Artículo 74. Sueltas para tirada."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Decreto Legislativo 1/2004"
     ]
   ],
   "tiradas": [
@@ -26359,6 +26491,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title8",
       "art-164",
       "Artículo 164. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title3",
+      "art-34",
+      "Artículo 34. Derechos del estudiantado."
     ]
   ],
   "ticket": [
@@ -26731,6 +26869,60 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-8",
       "Artículo 8. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title12",
+      "art-192",
+      "Artículo 192. Infracciones por obstrucción a la inspecc"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-65",
+      "Artículo 65. Fomento de la diversificación económica en"
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title2",
+      "art-12",
+      "Artículo 12. Ejercicio de la actividad comercial y la p"
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title2",
+      "art-15",
+      "Artículo 15. Venta de mercancías y prestación de servic"
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title11",
+      "art-72",
+      "Artículo 72. Infracciones leves."
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title7",
+      "art-34",
+      "Artículo 34. Objetivos para la transición hacia un nuev"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title2",
+      "art-9",
+      "Artículo 9. Principio de equivalencia y determinación d"
     ]
   ],
   "tipologicas": [
@@ -26853,6 +27045,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-6",
       "Artículo 6. Normas de aplicación directa."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title6",
+      "art-114",
+      "Artículo 114. Exoneración de condiciones urbanísticas."
     ]
   ],
   "tipifican": [
@@ -27227,6 +27425,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title7",
       "art-50",
       "Artículo 50. Infracciones."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title12",
+      "art-191",
+      "Artículo 191. Calificación de las infracciones en mater"
     ]
   ],
   "titularidades": [
@@ -28673,6 +28877,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidad."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "tipicamente": [
@@ -30517,6 +30727,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-31",
       "Artículo 31. Baja voluntaria."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title12",
+      "art-190",
+      "Artículo 190. Infracciones en materia de venta directa."
+    ],
+    [
+      "BOE-A-2007-15545",
+      "title4",
+      "art-36",
+      "Artículo 36. Sanciones."
     ]
   ],
   "tirfaa": [
@@ -30671,6 +30893,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-143",
       "Artículo 143. Deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-55",
+      "Artículo 55. Limitaciones y prohibiciones en beneficio "
     ]
   ],
   "tipo1": [

@@ -451,6 +451,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-131",
       "Artículo 131. Infracciones leves."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Decreto Legislativo 1/2004"
     ]
   ],
   "municipal": [
@@ -9405,6 +9411,54 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-42",
+      "Artículo 42. Gestión de subproductos de origen animal n"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-89",
+      "Artículo 89. Régimen de protección general. Prohibicion"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-93",
+      "Artículo 93. Efectos de la inclusión en el Listado de e"
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-7",
+      "Artículo 7. Régimen general de protección."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-40",
+      "Artículo 40. Comercialización y transporte de especies "
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title5",
+      "art-78",
+      "Artículo 78. Muy graves."
+    ],
+    [
+      "BOE-A-1999-23524",
+      "title4",
+      "art-29",
+      "Artículo 29. Flora y fauna."
+    ],
+    [
+      "BOE-A-1999-23524",
+      "title6",
+      "art-41",
+      "Artículo 41. Infracciones administrativas respecto de l"
     ]
   ],
   "muladares": [
@@ -9835,6 +9889,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-92",
       "Artículo 92. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-3309",
+      "title3",
+      "art-16",
+      "Artículo 16. Documentación general a aportar según la s"
     ]
   ],
   "muestreo": [
@@ -12013,6 +12073,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-9",
       "Artículo 9. Universidades, institutos de investigación "
+    ],
+    [
+      "BOE-A-2011-7887",
+      "title2",
+      "art-13",
+      "Artículo 13. Red de casas de acogida del Principado de "
+    ],
+    [
+      "BOE-A-2003-7404",
+      "title3",
+      "art-10",
+      "Artículo 10. Servicios sociales generales."
     ]
   ],
   "multilingues": [
@@ -12413,6 +12485,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-101",
       "Artículo 101. Medidas relativas a embarcaciones, vehícu"
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title2",
+      "art-41",
+      "Artículo 41. Personas en situación de urgencia o emerge"
     ]
   ],
   "multidisciplinares": [
@@ -24023,6 +24101,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-22",
       "Artículo 22. Contenido de las bases de reestructuración"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title6",
+      "art-119",
+      "Artículo 119. Cerramientos de las explotaciones agraria"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-174",
+      "Artículo 174. Responsabilidad por vicios."
     ]
   ],
   "multilaterales": [
@@ -26525,6 +26615,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-84",
       "Artículo 84. Proceso negociador."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios informadores del sistema univers"
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title2",
+      "art-5",
+      "Artículo 5. Ejercicio de las competencias de las Admini"
     ]
   ],
   "mutua": [
@@ -31675,6 +31777,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-43",
       "Artículo 43. Rescate."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-42",
+      "Artículo 42. Método para calcular el valor estimado de "
     ]
   ],
   "multiplo": [
@@ -31863,6 +31971,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-66",
       "Artículo 66. Tasa por prestación de servicios administr"
+    ],
+    [
+      "BOE-A-1999-23524",
+      "title6",
+      "art-54",
+      "Artículo 54. Multas coercitivas y ejecución subsidiaria"
     ]
   ],
   "multimedia": [
@@ -32093,6 +32207,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-14",
       "Artículo 14. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "murales": [
@@ -34413,6 +34533,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-segundo-seguimiento-de-la-evolucion-de-la-morosidad",
       "Artículo segundo. Seguimiento de la evolución de la mor"
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title6",
+      "art-42",
+      "Artículo 42. Clasificación de las actividades feriales."
     ]
   ],
   "murcia": [
@@ -36675,6 +36801,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-36",
       "Artículo 36. Colaboración y cooperación internacionales"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-79",
+      "Artículo 79. Reservas de la biosfera en Galicia."
     ]
   ],
   "multidisciplinariedad": [
@@ -39751,6 +39883,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title10",
       "art-128",
       "Artículo 128. Retribuciones del personal funcionario qu"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title6",
+      "art-50",
+      "Artículo 50. Cuota tributaria."
     ]
   ],
   "mueran": [
@@ -39971,6 +40109,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-42",
       "Artículo 42. Cuota íntegra."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Decreto Legislativo 1/2004"
     ]
   ],
   "multiplicadores": [
@@ -40423,6 +40567,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-27",
       "Artículo 27. Comprobación de valores."
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-3",
+      "Artículo 3. Beneficios fiscales en la modalidad de Suce"
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-4",
+      "Artículo 4. Beneficios fiscales en la modalidad de Dona"
     ]
   ],
   "multigrupo": [
@@ -40665,6 +40821,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-82",
       "Artículo 82. Concepto y condiciones para su aplicación."
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title7",
+      "art-113",
+      "Artículo 113. Competencias de la Intervención General."
     ]
   ],
   "multado": [
@@ -40807,6 +40969,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-118",
       "Artículo 118. Prevención y detección de la desescolariz"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title4",
+      "art-24",
+      "Artículo 24. Zonificación demográfica."
     ]
   ],
   "mutualizacion": [
@@ -40991,6 +41159,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-52",
       "Artículo 52. Capacidad, equipamiento mínimo y presentac"
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificación del Reglamento de Juego del Bi"
     ]
   ],
   "mutagenicas": [
@@ -42415,6 +42589,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-30",
       "Artículo 30. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-53",
+      "Artículo 53. Semillas y productos fitosanitarios."
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title2",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "multiplicados": [
@@ -44297,6 +44489,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-5",
       "Artículo 5. Identificación de las víctimas."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title4",
+      "art-36",
+      "Artículo 36. Fomento de la rehabilitación."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title2",
+      "art-6",
+      "Artículo 6. Consideración de víctimas."
     ]
   ],
   "multiculturales": [
@@ -46153,6 +46357,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-40",
+      "Artículo 40. Comercialización y transporte de especies "
     ]
   ],
   "multidivisa": [
@@ -47285,6 +47495,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-5",
       "Artículo 5. Cotización en el Sistema Especial para Trab"
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Decreto Legislativo 1/2004"
     ]
   ],
   "muchas": [
@@ -47951,6 +48167,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title9",
       "art-75",
       "Artículo 75. Actas de inspección."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-169",
+      "Artículo 169. Cuota tributaria."
     ]
   ],
   "mudas": [
@@ -48563,6 +48785,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title2",
+      "art-14",
+      "Artículo 14. Régimen jurídico de los montes demaniales."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title8",
+      "art-177",
+      "Artículo 177. Cambio de calificación jurídica mediante "
     ]
   ],
   "mutilado": [
@@ -48813,6 +49047,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-33",
       "Artículo 33. Armas, dispositivos auxiliares y municione"
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title5",
+      "art-77",
+      "Artículo 77. Graves."
     ]
   ],
   "multipunto": [
@@ -49301,6 +49541,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title3",
+      "art-24",
+      "Artículo 24. Extinción del ente."
     ]
   ],
   "multipantalla": [
@@ -49433,6 +49679,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-90",
       "Artículo 90. Programas y comisiones técnicas de seguimi"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-94",
+      "Artículo 94. Medidas de seguimiento."
     ]
   ],
   "muere": [
@@ -50237,6 +50489,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title10",
       "art-73",
       "Artículo 73. Comisos."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-51",
+      "Artículo 51. Propiedad de las piezas de caza."
     ]
   ],
   "muda": [
@@ -50257,6 +50515,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-42",
+      "Artículo 42. De los espacios protegidos Red Natura 2000"
     ]
   ],
   "mutilarlas": [
@@ -50375,6 +50639,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title8",
+      "art-177",
+      "Artículo 177. Cambio de calificación jurídica mediante "
     ]
   ],
   "musicas": [
@@ -50919,6 +51189,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-160",
       "Artículo 160. Evaluación de los centros educativos."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y criterios de actuación y organ"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title3",
+      "art-19",
+      "Artículo 19. Nuevos modelos de gobernanza y Administrac"
     ]
   ],
   "multiprofesional": [
@@ -52233,6 +52515,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales de funcionamiento e in"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-53",
+      "Artículo 53. Fomento del retorno y atención a los emigr"
     ]
   ],
   "museografica": [
@@ -52541,6 +52829,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title11",
       "art-122-bis",
       "Artículo 122 bis. Objeto de las agrupaciones forestales"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-82",
+      "Artículo 82. Biomasa de origen agrario."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title4",
+      "art-26",
+      "Artículo 26. Zonas rurales periurbanas."
     ]
   ],
   "multirriesgo": [
@@ -53233,6 +53545,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-6",
       "Artículo 6. Objetivos."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title7",
+      "art-121",
+      "Artículo 121. Contratos territoriales."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title5",
+      "art-89",
+      "Artículo 89. Viveros forestales."
     ]
   ],
   "multiuso": [
@@ -53459,6 +53783,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-8",
       "Artículo 8. Objetivos específicos de los Planes de Gest"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-72",
+      "Artículo 72. Planificación forestal."
     ]
   ],
   "multilingue": [
@@ -53627,6 +53957,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-51",
       "Artículo 51. Simplificación normativa y administrativa."
+    ],
+    [
+      "BOE-A-2007-20348",
+      "title1",
+      "art-12",
+      "Artículo 12. El Consejo de participación."
     ]
   ],
   "multidosis": [
@@ -54381,6 +54717,54 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidades de la actividad en materia de o"
+    ]
+  ],
+  "mutilarlos": [
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-93",
+      "Artículo 93. Efectos de la inclusión en el Listado de e"
+    ]
+  ],
+  "multiservicio": [
+    [
+      "BOE-A-2017-11320",
+      "title9",
+      "art-54-bis",
+      "Artículo 54 bis. Fomento de la actividad comercial en l"
+    ]
+  ],
+  "municipes": [
+    [
+      "BOE-A-2026-7559",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ]
+  ],
+  "multirresiduos": [
+    [
+      "BOE-A-2022-758",
+      "title7",
+      "art-65",
+      "Artículo 65. Cuota tributaria."
+    ]
+  ],
+  "multijuegos": [
+    [
+      "BOE-A-2022-758",
+      "title16",
+      "art-250",
+      "Artículo 250. Cuota tributaria."
+    ]
+  ],
+  "mulidisciplinar": [
+    [
+      "BOE-A-2025-2145",
+      "title2",
+      "art-97",
+      "Artículo 97. Modificación de la Ley 2/2015, de 29 de ab"
     ]
   ]
 };

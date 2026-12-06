@@ -2321,6 +2321,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-29",
       "Artículo 29. Revocación."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title3",
+      "art-47",
+      "Artículo 47. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title3",
+      "art-58",
+      "Artículo 58. Naturaleza jurídica."
     ]
   ],
   "uniformes": [
@@ -2899,6 +2911,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-15",
       "Artículo 15. Sistema tarifario integrado."
+    ],
+    [
+      "BOE-A-2023-9958",
+      "title3",
+      "art-19",
+      "Artículo 19. Atención social."
     ]
   ],
   "unicamente": [
@@ -15571,6 +15589,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-15",
       "Artículo 15. Funciones del personal funcionario y labor"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-202",
+      "Artículo 202. Causas de resolución de la concesión."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-207",
+      "Artículo 207. Contenido del contrato."
     ]
   ],
   "unilaterales": [
@@ -15707,6 +15737,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-8",
       "Artículo 8. Clasificación profesional."
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title1",
+      "art-15",
+      "Artículo 15. Compensación de deudas."
     ]
   ],
   "unanime": [
@@ -18353,6 +18389,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-78",
       "Artículo 78. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2026-1258",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones."
     ]
   ],
   "unanimidad": [
@@ -19015,6 +19057,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-12",
       "Artículo 12. Cese."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title3",
+      "art-84",
+      "Artículo 84. Normas peculiares y su modificación."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title7",
+      "art-128",
+      "Artículo 128. Orden del día."
     ]
   ],
   "unidas": [
@@ -21283,6 +21337,48 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores e informadores."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-58",
+      "Artículo 58. Conciliación y corresponsabilidad en los c"
+    ],
+    [
+      "BOE-A-2026-1258",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios básicos."
+    ],
+    [
+      "BOE-A-2005-15160",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title3",
+      "art-28",
+      "Artículo 28. Principios rectores de la calidad de las v"
+    ],
+    [
+      "BOE-A-2003-7404",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-191",
+      "Artículo 191. Obligaciones del concesionario."
     ]
   ],
   "unificacion": [
@@ -23125,6 +23221,42 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-111",
       "Artículo 111. Instrumentos específicos de documentación"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-75",
+      "Artículo 75. Áreas protegidas por instrumentos internac"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-77",
+      "Artículo 77. Geoparques."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-78",
+      "Artículo 78. Procedimiento de elaboración de una propue"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-79",
+      "Artículo 79. Reservas de la biosfera en Galicia."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-80",
+      "Artículo 80. Criterios para la elaboración de una propu"
     ]
   ],
   "univocamente": [
@@ -25467,6 +25599,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title10",
+      "art-162",
+      "Artículo 162. Titularidad compartida."
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title2",
+      "art-35",
+      "Artículo 35. Extinción."
     ]
   ],
   "unido": [
@@ -28669,6 +28813,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-36",
       "Artículo 36. Deberes específicos."
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title5",
+      "art-58",
+      "Artículo 58. Competencias de la Administración de la Co"
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title4",
+      "art-52",
+      "Artículo 52. Deberes específicos."
     ]
   ],
   "univoca": [
@@ -29123,6 +29279,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-139",
       "Artículo 139."
+    ],
+    [
+      "BOE-A-1987-9475",
+      "title6",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1987-9475",
+      "title7",
+      "art-44",
+      "Artículo 44."
     ]
   ],
   "unifamiliares": [
@@ -29581,6 +29749,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-22",
       "Artículo 22. Venta de viviendas en proyecto o en constr"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-77",
+      "Artículo 77. Medidas de seguridad y defensa de los mont"
+    ],
+    [
+      "BOE-A-2019-750",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley Foral 10/2010, de 10"
     ]
   ],
   "unir": [
@@ -31949,6 +32129,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-18",
       "Artículo 18. Observatorio de Innovación de Navarra."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title6",
+      "art-40",
+      "Artículo 40. Alcance y régimen jurídico de la actividad"
     ]
   ],
   "uniran": [
@@ -33209,6 +33395,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-7-bis",
       "Artículo 7 bis."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title2",
+      "art-10",
+      "Artículo 10. Supuestos de incorporación o fusión de mun"
     ]
   ],
   "unicas": [
@@ -34431,6 +34623,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-1",
       "Artículo 1. Denominación y objetivo."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title2",
+      "art-15",
+      "Artículo 15. Derechos."
+    ],
+    [
+      "BOE-A-1987-9475",
+      "title3",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "unira": [
@@ -35659,6 +35863,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-21",
       "Artículo 21. Hecho imponible."
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title1",
+      "art-7",
+      "Artículo 7. Unidad de convivencia."
     ]
   ],
   "unificadas": [
@@ -35757,6 +35967,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title34",
       "art-34-4",
       "Artículo 34.1-4. Contribuyentes."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-175",
+      "Artículo 175. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-180",
+      "Artículo 180. Beneficios fiscales."
     ]
   ],
   "uniprovincial": [
@@ -35897,6 +36119,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-22",
       "Artículo 22. Sustitución de las Diputaciones catalanas."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title1",
+      "art-7",
+      "Artículo 7. Competencias y funciones atribuidas a la Co"
     ]
   ],
   "unicameral": [
@@ -36755,6 +36983,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-34",
       "Artículo 34. Dirección del Plan Regional sobre Drogas."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title5",
+      "art-86",
+      "Artículo 86. Unidades básicas."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title6",
+      "art-90",
+      "Artículo 90. Órganos unipersonales universitarios."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title3",
+      "art-80",
+      "Artículo 80. Organización."
     ]
   ],
   "unifican": [
@@ -36909,6 +37155,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title8",
       "art-170",
       "Artículo 170. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title3",
+      "art-78",
+      "Artículo 78. Procedimiento de creación y disolución."
     ]
   ],
   "unificadora": [
@@ -37541,6 +37793,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2025-2145",
+      "title2",
+      "art-41",
+      "Artículo 41. Reducción de ratios por agrupamientos de a"
     ]
   ],
   "unifilar": [
@@ -37823,6 +38081,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios inspiradores."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "unicliente": [
@@ -38159,6 +38423,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-52",
       "Artículo 52. Viviendas unifamiliares autónomas en suelo"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title6",
+      "art-110",
+      "Artículo 110. Régimen de las edificaciones, las constru"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title3",
+      "art-31",
+      "Artículo 31. Libro del Edificio y Manual del Usuario de"
     ]
   ],
   "uniformados": [
@@ -38549,6 +38825,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-64",
       "Artículo 64. Deducciones por inversiones en instalacion"
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title4",
+      "art-37",
+      "Artículo 37. Infraestructuras portuarias."
     ]
   ],
   "uniclientes": [
@@ -38785,6 +39067,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title26",
       "art-26-2",
       "Artículo 26.1-2 Exenciones."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-85",
+      "Artículo 85. Cuota tributaria."
     ]
   ],
   "univoco": [
@@ -38929,6 +39217,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-15",
       "Artículo 15. Portal único y servicios ofrecidos."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title3",
+      "art-64",
+      "Artículo 64. Configuración de la demarcación."
     ]
   ],
   "unipersonalidad": [
@@ -39045,6 +39339,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-39",
       "Artículo 39. Forma de prestación."
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title4",
+      "art-56",
+      "Artículo 56. Régimen disciplinario."
     ]
   ],
   "unado": [
@@ -39455,6 +39755,14 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-27",
       "Artículo 27. Principios y reglas de gestión presupuesta"
+    ]
+  ],
+  "unificarla": [
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-33",
+      "Artículo 33. Control de la cadena agraria y agroaliment"
     ]
   ]
 };

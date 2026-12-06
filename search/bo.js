@@ -5179,6 +5179,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Decreto Legislativo 1/2004"
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title2",
+      "art-8",
+      "Artículo 8. Se modifica la Ley 6/2009, de 9 de octubre,"
     ]
   ],
   "bolsa": [
@@ -6045,6 +6057,42 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-78",
       "Artículo 78."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title3",
+      "art-55",
+      "Artículo 55. Selección del profesorado contratado."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title4",
+      "art-49",
+      "Artículo 49. Participación local en instalaciones de ge"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title2",
+      "art-12",
+      "Artículo 12. Bolsa de suelo para vivienda asequible."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-75",
+      "Artículo 75. Procedimiento negociado sin convocatoria d"
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 12/1984, de 27 de di"
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificación del Reglamento de Juego del Bi"
     ]
   ],
   "bolsas": [
@@ -8733,6 +8781,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-12",
       "Artículo 12. Derechos de las personas destinatarias de "
+    ],
+    [
+      "BOE-A-2025-1392",
+      "title3",
+      "art-27",
+      "Artículo 27. Consumidores vulnerables."
     ]
   ],
   "botanicos": [
@@ -8861,6 +8915,30 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-26",
       "Artículo 26. Conceptos."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title5",
+      "art-94",
+      "Artículo 94. Concepto."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-104",
+      "Artículo 104. Propagación de las especies silvestres in"
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-12",
+      "Artículo 12. Centros de conservación, recuperación y re"
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title5",
+      "art-89",
+      "Artículo 89. Viveros forestales."
     ]
   ],
   "botella": [
@@ -9663,6 +9741,48 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-73",
+      "Artículo 73. Instrumentos de gestión forestal sostenibl"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-99",
+      "Artículo 99. Excepciones a las prohibiciones."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title4",
+      "art-58",
+      "Artículo 58. Biocombustibles."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-9",
+      "Artículo 9. Excepciones al régimen general."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-18",
+      "Artículo 18. Protección de los hábitats y otros element"
     ]
   ],
   "botanica": [
@@ -10477,6 +10597,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-37",
       "Artículo 37. Causas de inadmisión de las solicitudes."
+    ],
+    [
+      "BOE-A-2018-5393",
+      "title1",
+      "art-12",
+      "Artículo 12. Causas de inadmisión a trámite."
     ]
   ],
   "borrara": [
@@ -11195,6 +11321,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-50",
       "Artículo 50. Ejecución de los trabajos técnicos."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-53",
+      "Artículo 53. Procedimiento de aprobación."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-57",
+      "Artículo 57. Procedimiento de aprobación."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-96",
+      "Artículo 96. Procedimiento de aprobación del plan de re"
     ]
   ],
   "bonificara": [
@@ -11293,6 +11437,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-33",
       "Artículo 33. Ayudas y subvenciones."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title4",
+      "art-45",
+      "Artículo 45. Contratación administrativa y subvenciones"
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-33",
+      "Artículo 33. Incumplimiento de la obligación de elimina"
     ]
   ],
   "bombeo": [
@@ -12097,6 +12253,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title7",
       "art-101",
       "Artículo 101. Modificación de la Orden de 1 de junio de"
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Decreto Legislativo 1/2004"
     ]
   ],
   "bocas": [
@@ -12405,6 +12567,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title2",
+      "art-4",
+      "Artículo 4. Conceptos y definiciones de labores del tab"
     ]
   ],
   "bolsitas": [
@@ -12677,6 +12845,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-11",
       "Artículo 11. Funciones de Financiación, Aseguramiento y"
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Decreto Legislativo 1/2004"
     ]
   ],
   "bomberos": [
@@ -13483,6 +13657,42 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-44",
       "Artículo 44. Planes de igualdad de mujeres y hombres en"
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title2",
+      "art-31",
+      "Artículo 31. Derecho a la información y participación."
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title3",
+      "art-39-bis",
+      "Artículo 39 bis. Los servicios de intervención y asiste"
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title3",
+      "art-41-quater",
+      "Artículo 41 quater. Régimen de personal de los Servicio"
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title4",
+      "art-53",
+      "Artículo 53. Puestos de trabajo y funciones."
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title4",
+      "art-54",
+      "Artículo 54. Ingreso y promoción."
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title4",
+      "art-55",
+      "Artículo 55. Segunda actividad."
     ]
   ],
   "borde": [
@@ -14495,6 +14705,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-64",
       "Artículo 64. Deducciones por inversiones en instalacion"
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title4",
+      "art-40",
+      "Artículo 40. Sustitución de instalaciones y aparatos."
     ]
   ],
   "boquillas": [
@@ -14661,6 +14877,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title8",
       "art-93",
       "Artículo 93. Régimen de tributación."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title6",
+      "art-128",
+      "Artículo 128. Créditos."
     ]
   ],
   "boca": [
@@ -15645,6 +15867,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-59",
       "Artículo 59. Tasa por suministro de crotales."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "bonn": [
@@ -16041,6 +16269,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-88",
       "Artículo 88. Prevención y lucha contra la contaminación"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title5",
+      "art-99",
+      "Artículo 99. Agrocultura en explotaciones agrarias pref"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-178",
+      "Artículo 178. Cuota tributaria."
     ]
   ],
   "bolsos": [
@@ -16605,6 +16845,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title13",
       "art-68",
       "Artículo 68. Régimen de objetos de arte, antigüedades y"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "botanicas": [
@@ -18039,6 +18285,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-20",
       "Artículo 20. Tasa sobre juegos de suerte, envite o azar"
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-10",
+      "Artículo 10. Tipos tributarios, cuotas fijas, devengo, "
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del Texto Refundido de las Dis"
     ]
   ],
   "bocadillos": [
@@ -18611,6 +18875,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title8",
       "art-68",
       "Artículo 68."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-73",
+      "Artículo 73. Instrumentos de gestión forestal sostenibl"
     ]
   ],
   "bombeadas": [
@@ -19319,6 +19589,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-91",
+      "Artículo 91. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Decreto Legislativo 1/2004"
     ]
   ],
   "borrado": [
@@ -20019,6 +20301,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "boquera": [
@@ -20639,6 +20927,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title7",
       "art-59",
       "Artículo 59. El Servicio de Bomberos Forestales."
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title4",
+      "art-53",
+      "Artículo 53. Puestos de trabajo y funciones."
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title4",
+      "art-54",
+      "Artículo 54. Ingreso y promoción."
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title4",
+      "art-55",
+      "Artículo 55. Segunda actividad."
     ]
   ],
   "bompus": [
@@ -20811,6 +21117,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-24",
       "Artículo 24. Generalidades."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificación del Reglamento de Juego del Bi"
     ]
   ],
   "borgona": [
@@ -21317,6 +21629,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-22",
       "Artículo 22. Indemnización por daños y perjuicios."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "boscoso": [
@@ -21637,6 +21955,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-11",
       "Artículo 11. Aplicación obligatoria del programa de act"
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title2",
+      "art-8",
+      "Artículo 8. Se modifica la Ley 6/2009, de 9 de octubre,"
     ]
   ],
   "boligrafos": [
@@ -21689,6 +22013,42 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-5",
       "Artículo 5. Deducciones en la cuota íntegra autonómica "
+    ]
+  ],
+  "box": [
+    [
+      "BOE-A-2017-11320",
+      "title2",
+      "art-16",
+      "Artículo 16. Venta de productos y prestación de servici"
+    ]
+  ],
+  "boja": [
+    [
+      "BOE-A-2022-758",
+      "title4",
+      "art-37",
+      "Artículo 37. Hecho imponible."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title4",
+      "art-38",
+      "Artículo 38. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title4",
+      "art-41",
+      "Artículo 41. Beneficios fiscales."
+    ]
+  ],
+  "bombardeo": [
+    [
+      "BOE-A-2019-466",
+      "title1",
+      "art-3",
+      "Artículo 3. Día de recuerdo y homenaje a la democracia."
     ]
   ]
 };

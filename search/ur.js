@@ -12389,6 +12389,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-60",
       "Artículo 60. Deberes de los propietarios en suelo urban"
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title4",
+      "art-53",
+      "Artículo 53. Aprovechamiento de los grandes aparcamient"
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title2",
+      "art-11",
+      "Artículo 11. Creación de nuevos municipios."
     ]
   ],
   "url": [
@@ -13089,6 +13101,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title7",
       "art-197",
       "Artículo 197. Deber de conservación."
+    ],
+    [
+      "BOE-A-1999-17140",
+      "title4",
+      "art-42",
+      "Artículo 42. Objeto."
+    ],
+    [
+      "BOE-A-1999-17140",
+      "title4",
+      "art-44",
+      "Artículo 44. Elaboración y aprobación."
     ]
   ],
   "urbanas": [
@@ -14799,6 +14823,30 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title5",
       "art-44",
       "Artículo 44. Formación."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-34",
+      "Artículo 34. Servicios sanitarios."
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title3",
+      "art-39-bis",
+      "Artículo 39 bis. Los servicios de intervención y asiste"
+    ],
+    [
+      "BOE-A-2007-15545",
+      "title2",
+      "art-29",
+      "Artículo 29. Personal."
+    ],
+    [
+      "BOE-A-2007-15545",
+      "title4",
+      "art-33",
+      "Artículo 33. Infracciones muy graves."
     ]
   ],
   "urbanizado": [
@@ -15963,6 +16011,24 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title7",
       "art-72",
       "Artículo 72. División y segregación de fincas de reempl"
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title4",
+      "art-54",
+      "Artículo 54. Parámetros urbanísticos."
+    ],
+    [
+      "BOE-A-2025-2145",
+      "title2",
+      "art-63",
+      "Artículo 63. Declaración de interés autonómico."
+    ],
+    [
+      "BOE-A-2025-1392",
+      "title5",
+      "art-47",
+      "Artículo 47. Instalaciones solares en Planes o Proyecto"
     ]
   ],
   "urbanizadas": [
@@ -16097,6 +16163,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title5",
       "art-162",
       "Artículo 162. Retribución del agente urbanizador."
+    ],
+    [
+      "BOE-A-2025-2145",
+      "title2",
+      "art-70",
+      "Artículo 70. Proyecto de delimitación de fases de urban"
     ]
   ],
   "urbanizada": [
@@ -18229,6 +18301,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title10",
       "art-234",
       "Artículo 234. Obligaciones relativas a la urbanización."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title5",
+      "art-61",
+      "Artículo 61. Movilidad sostenible en los centros de tra"
     ]
   ],
   "urinarios": [

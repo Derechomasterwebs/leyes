@@ -21257,6 +21257,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-56",
+      "Artículo 56. Granjas cinegéticas."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-63",
+      "Artículo 63. Instalaciones de acuicultura continental."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title7",
+      "art-65",
+      "Artículo 65. Cuota tributaria."
     ]
   ],
   "puro": [
@@ -21607,6 +21625,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "publicitarias": [
@@ -22251,6 +22275,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-8",
       "Artículo 8. Medidas de promoción, prevención y sensibil"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-72",
+      "Artículo 72. Clarificación de la propiedad, acceso y mo"
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title4",
+      "art-28",
+      "Artículo 28. Condiciones para la venta de productos u o"
     ]
   ],
   "publicara": [
@@ -29183,6 +29219,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-23",
       "Artículo 23. Información sobre contratación pública."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title4",
+      "art-28",
+      "Artículo 28. Condiciones para la venta de productos u o"
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title4",
+      "art-32",
+      "Artículo 32. Rotura de stocks."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title10",
+      "art-125",
+      "Artículo 125. Hecho imponible."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title10",
+      "art-127",
+      "Artículo 127. Cuota tributaria."
     ]
   ],
   "pura": [
@@ -29635,6 +29695,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-68",
       "Artículo 68. Modificación de la Ley 6/1998, de 18 de ju"
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title5",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "puntual": [
@@ -32103,6 +32169,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-37",
       "Artículo 37. Instrucción."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-39",
+      "Artículo 39. Iniciación."
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title5",
+      "art-28",
+      "Artículo 28. Acceso a la información en materia de camb"
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title4",
+      "art-41",
+      "Artículo 41. Cierre."
     ]
   ],
   "publicaciones": [
@@ -35651,6 +35735,42 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-12",
       "Artículo 12. El derecho a la promoción de la salud."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title4",
+      "art-29",
+      "Artículo 29. Ordenación territorial y urbanística."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-64",
+      "Artículo 64. Captación, inclusión comunitaria y apoyo a"
+    ],
+    [
+      "BOE-A-2026-1258",
+      "title2",
+      "art-18",
+      "Artículo 18. Desarrollo de los presupuestos participati"
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title9",
+      "art-53",
+      "Artículo 53. Fomento de la competitividad del comercio."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title9",
+      "art-225",
+      "Artículo 225. Ayudas por razones de solidaridad."
     ]
   ],
   "pueblo": [
@@ -36681,6 +36801,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-33",
       "Artículo 33. Armas y municiones."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title4",
+      "art-55",
+      "Artículo 55. Gestión de la demanda."
     ]
   ],
   "pubica": [
@@ -37561,6 +37687,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-68",
       "Artículo 68. Efectos del proceso de mejora de la estruc"
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title8",
+      "art-114",
+      "Artículo 114. Publicidad."
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title8",
+      "art-62",
+      "Artículo 62. Concurrencia de sanciones."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-12",
+      "Artículo 12. Exhumaciones."
     ]
   ],
   "publicarlas": [
@@ -37871,6 +38015,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title11",
       "art-52",
       "Artículo 52. Tipo de gravamen cero."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-200",
+      "Artículo 200. Intervención y secuestro en la concesión."
     ]
   ],
   "publicarlo": [
@@ -37921,6 +38071,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-27",
       "Artículo 27. Infracciones de los cargos públicos."
+    ],
+    [
+      "BOE-A-2007-20348",
+      "title1",
+      "art-16",
+      "Artículo 16. Informe anual."
     ]
   ],
   "publicitado": [
@@ -37995,6 +38151,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-19",
       "Artículo 19. Información sobre contratos."
+    ],
+    [
+      "BOE-A-2018-5393",
+      "title2",
+      "art-27",
+      "Artículo 27. Transparencia en la contratación pública."
+    ],
+    [
+      "BOE-A-2014-7534",
+      "title2",
+      "art-15",
+      "Artículo 15. Información sobre contratos, convenios y s"
     ]
   ],
   "puja": [
@@ -38147,6 +38315,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-569-8",
       "Artículo 569-8. Realización del valor de la finca o del"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-86",
+      "Artículo 86. Puja electrónica."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-87",
+      "Artículo 87. Aplicación de la puja electrónica."
     ]
   ],
   "pujar": [
@@ -38209,6 +38389,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-86",
+      "Artículo 86. Puja electrónica."
     ]
   ],
   "puntuacion": [
@@ -39599,6 +39785,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-251",
       "Artículo 251. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title7",
+      "art-98",
+      "Artículo 98. Medidas provisionales y disposiciones caut"
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title2",
+      "art-52",
+      "Artículo 52. Temporalidad de los créditos."
+    ],
+    [
+      "BOE-A-2003-7404",
+      "title9",
+      "art-62",
+      "Artículo 62. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-125",
+      "Artículo 125. Medidas cautelares."
     ]
   ],
   "publicandolos": [
@@ -39903,6 +40113,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-2",
       "Artículo 2. Exclusiones."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title4",
+      "art-35",
+      "Artículo 35. Principios rectores de la actividad de reh"
     ]
   ],
   "puentes": [
@@ -40379,6 +40595,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-18",
       "Artículo 18. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title8",
+      "art-170",
+      "Artículo 170. Bienes de dominio público."
     ]
   ],
   "publicitarios": [
@@ -41993,6 +42215,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title11",
       "art-56",
       "Artículo 56. Tipo de gravamen incrementado del 15 por c"
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title2",
+      "art-4",
+      "Artículo 4. Conceptos y definiciones de labores del tab"
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-1",
+      "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
     ]
   ],
   "puritos": [
@@ -43733,6 +43967,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-5",
       "Artículo 5. Otras limitaciones."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title2",
+      "art-8",
+      "Artículo 8. Docencia universitaria."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title2",
+      "art-18",
+      "Artículo 18. Relación del Plan Andaluz de Vivienda y Su"
     ]
   ],
   "punible": [
@@ -44823,6 +45069,36 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-76",
       "Artículo 76."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title11",
+      "art-138",
+      "Artículo 138. Sanciones administrativas."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title4",
+      "art-134",
+      "Artículo 134. Responsabilidad penal."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title3",
+      "art-13",
+      "Artículo 13. Acceso a infraestructuras, equipamientos y"
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title6",
+      "art-45",
+      "Artículo 45. Concurrencia de utilidades o interés públi"
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title3",
+      "art-25",
+      "Artículo 25. Denominación y fines generales."
     ]
   ],
   "pudiere": [
@@ -46267,6 +46543,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-8",
       "Artículo 8. Atribuciones en su condición de representac"
+    ],
+    [
+      "BOE-A-2014-7534",
+      "title1",
+      "art-7",
+      "Artículo 7. Derechos."
     ]
   ],
   "pudo": [
@@ -46599,6 +46881,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-25",
       "Artículo 25. Prescripción de las obligaciones."
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title1",
+      "art-16",
+      "Artículo 16. Prescripción de los derechos de la Haciend"
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title1",
+      "art-25",
+      "Artículo 25. Prescripción de las obligaciones."
     ]
   ],
   "puso": [
@@ -46807,6 +47101,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-46",
       "Artículo 46. Actas de inspección."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title11",
+      "art-136",
+      "Artículo 136. Infracciones graves."
     ]
   ],
   "puerta": [
@@ -48325,6 +48625,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-39",
       "Artículo 39. Coeficiente corrector de tasas portuarias "
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title3",
+      "art-14",
+      "Artículo 14. Base imponible."
     ]
   ],
   "publiciten": [
@@ -48581,6 +48899,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-25",
       "Artículo 25. Obligaciones de los prestadores del servic"
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones, reserva de actividad y de denomi"
+    ],
+    [
+      "BOE-A-2019-750",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley Foral 10/2010, de 10"
     ]
   ],
   "publicandolas": [
@@ -48869,6 +49199,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title14",
       "art-138",
       "Artículo 138. Protección de los recursos genéticos pesq"
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-1",
+      "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
     ]
   ],
   "puntualmente": [
@@ -49417,6 +49753,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-77",
       "Artículo 77. Determinación del uso de agua."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title5",
+      "art-100",
+      "Artículo 100. Convenios de Cooperación."
     ]
   ],
   "puntuaciones": [
@@ -49815,6 +50157,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-23",
       "Artículo 23. Información sobre contratación pública."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-88",
+      "Artículo 88. Portal de Contratación de Navarra."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title3",
+      "art-136",
+      "Artículo 136. Propuestas de adjudicación."
     ]
   ],
   "pulverulentos": [
@@ -50589,6 +50943,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por servicios prestados en materia de"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title7",
+      "art-72",
+      "Artículo 72. Hecho imponible."
     ]
   ],
   "pusieren": [
@@ -51501,6 +51861,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-16",
       "Artículo 16. Atención sanitaria de menores."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-28",
+      "Artículo 28. Medidas en el ámbito de la salud integral,"
+    ],
+    [
+      "BOE-A-2014-8608",
+      "title5",
+      "art-19",
+      "Artículo 19. Menores de edad."
     ]
   ],
   "purines": [
@@ -51695,6 +52067,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-68",
       "Artículo 68. Agricultura, ganadería, pesca y gestión fo"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-43",
+      "Artículo 43. Producción, almacenamiento, gestión y uso."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-59",
+      "Artículo 59. Líneas de actuación."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title6",
+      "art-111",
+      "Artículo 111. Parámetros y condiciones de las edificaci"
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title7",
+      "art-36",
+      "Artículo 36. Medidas específicas de mitigación por área"
     ]
   ],
   "publicitarlos": [
@@ -52449,6 +52845,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-32",
       "Artículo 32. Infracciones graves."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title8",
+      "art-114",
+      "Artículo 114. Publicidad."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title10",
+      "art-126",
+      "Artículo 126. Creación y supresión de los centros priva"
     ]
   ],
   "punitivo": [
@@ -52595,6 +53003,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2019-3309",
+      "title2",
+      "art-11",
+      "Artículo 11. Acción protectora en materia de vivienda."
     ]
   ],
   "pupilo": [
@@ -53601,6 +54015,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-19",
       "Artículo 19. Beneficiarios de las ayudas."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title5",
+      "art-100",
+      "Artículo 100. Actividades complementarias relacionadas "
     ]
   ],
   "punitivas": [
@@ -53783,6 +54203,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title6",
+      "art-108",
+      "Artículo 108. Unidad mínima de cultivo y forestal."
     ]
   ],
   "purchena": [
@@ -54205,6 +54631,22 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-17",
       "Artículo 17. Composición del Consejo Asesor en I+D+i de"
+    ]
+  ],
+  "pumuo": [
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-40",
+      "Artículo 40. Atención a las personas mayores y al envej"
+    ]
+  ],
+  "publificadas": [
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-204",
+      "Artículo 204. Objeto y ámbito del contrato de concesión"
     ]
   ]
 };

@@ -321,6 +321,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-124",
       "Artículo 124. Régimen general aplicable a las actividad"
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Decreto Legislativo 1/2004"
     ]
   ],
   "avales": [
@@ -4275,6 +4281,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-23",
       "Artículo 23. Avocación."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title4",
+      "art-93",
+      "Artículo 93. Revocación y avocación de competencias."
     ]
   ],
   "avocado": [
@@ -4489,6 +4501,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-23",
       "Artículo 23. Avocación."
+    ],
+    [
+      "BOE-A-1984-11906",
+      "title3",
+      "art-30",
+      "Art. 30."
     ]
   ],
   "avalada": [
@@ -4833,6 +4851,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-107",
       "Artículo 107. De los avales prestados por sociedades me"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias de la Comunidad Autónoma de Ga"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-22",
+      "Artículo 22. Categorías de espacios naturales protegido"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-17",
+      "Artículo 17. Solvencia técnica o profesional."
     ]
   ],
   "avalados": [
@@ -5189,6 +5225,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-103",
       "Artículo 103. Competencias para autorizar, otorgar y fo"
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title6",
+      "art-102",
+      "Artículo 102. Importe y beneficiarios."
     ]
   ],
   "avanza": [
@@ -5595,6 +5637,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-8",
       "Artículo 8. La fase de ejecución de las obras de constr"
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title6",
+      "art-102",
+      "Artículo 102. Importe y beneficiarios."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title3",
+      "art-58",
+      "Artículo 58. Operaciones de crédito."
     ]
   ],
   "avalar": [
@@ -5783,6 +5837,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title8",
       "art-66",
       "Artículo 66. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title6",
+      "art-103",
+      "Artículo 103. Competencia y procedimiento para el otorg"
     ]
   ],
   "avanzadas": [
@@ -6429,6 +6489,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-105",
       "Artículo 105. Naturaleza de los derechos derivados de l"
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title6",
+      "art-106",
+      "Artículo 106. Ejecución de avales."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title3",
+      "art-160",
+      "Artículo 160. Causas de resolución de los contratos adm"
     ]
   ],
   "avances": [
@@ -8221,6 +8293,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-110",
       "Artículo 110. Caducidad."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-104",
+      "Artículo 104. Riesgo y ventura."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-221",
+      "Artículo 221. Entrega y recepción."
     ]
   ],
   "aviones": [
@@ -8807,6 +8891,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-221",
+      "Artículo 221. Cuota tributaria."
     ]
   ],
   "aviacion": [
@@ -10275,6 +10365,30 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-61",
       "Artículo 61. Deducción por la realización de actividade"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title7",
+      "art-72",
+      "Artículo 72. Hecho imponible."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-91",
+      "Artículo 91. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title9",
+      "art-117",
+      "Artículo 117. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title2",
+      "art-16",
+      "Artículo 16. Contenido de los planes."
     ]
   ],
   "avanzar": [
@@ -10889,6 +11003,54 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-2",
       "Artículo 2. Objeto."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title3",
+      "art-27",
+      "Artículo 27. El Consejo Agrario Interinsular."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-23",
+      "Artículo 23. Personas migrantes y refugiadas."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title2",
+      "art-8",
+      "Artículo 8. El Instituto Balear de la Energía."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title3",
+      "art-15",
+      "Artículo 15. Penetración de energías renovables."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title2",
+      "art-6",
+      "Artículo 6. Estrategia demográfica."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-57",
+      "Artículo 57. Igualdad entre mujeres y hombres."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-58",
+      "Artículo 58. Conciliación y corresponsabilidad en los c"
+    ],
+    [
+      "BOE-A-2019-466",
+      "title4",
+      "art-39",
+      "Artículo 39. Colaboración en investigación y divulgació"
     ]
   ],
   "averiguacion": [
@@ -11581,6 +11743,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-61",
       "Artículo 61. Iniciación."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title12",
+      "art-192",
+      "Artículo 192. Infracciones por obstrucción a la inspecc"
     ]
   ],
   "avenidas": [
@@ -13321,6 +13489,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-16",
+      "Artículo 16. Depósito de ADN y pruebas de identificació"
     ]
   ],
   "avisar": [
@@ -14373,6 +14547,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-46",
       "Artículo 46. Actuaciones ilegales."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title9",
+      "art-104",
+      "Artículo 104. Actuaciones de investigación."
     ]
   ],
   "avalistas": [
@@ -14615,6 +14795,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-91",
       "Artículo 91. De los avales a prestar por el sector públ"
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title3",
+      "art-58",
+      "Artículo 58. Operaciones de crédito."
     ]
   ],
   "averiguados": [
@@ -15619,6 +15805,48 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-42",
       "Artículo 42. Comunicaciones y avisos a las personas int"
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title2",
+      "art-7-bis",
+      "Artículo 7 bis. Red de alarma y alerta."
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title2",
+      "art-33",
+      "Artículo 33. Deberes especiales de colaboración."
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title5",
+      "art-58",
+      "Artículo 58. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-15545",
+      "title4",
+      "art-33",
+      "Artículo 33. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-15545",
+      "title4",
+      "art-34",
+      "Artículo 34. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-15545",
+      "title4",
+      "art-35",
+      "Artículo 35. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-15545",
+      "title4",
+      "art-38",
+      "Artículo 38. Responsabilidad de las infracciones."
     ]
   ],
   "avisado": [
@@ -18147,6 +18375,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidades."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-58",
+      "Artículo 58. Conciliación y corresponsabilidad en los c"
     ]
   ],
   "avituallarse": [
@@ -18891,6 +19125,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-21",
       "Artículo 21. Acondicionamiento e identificación de las "
+    ],
+    [
+      "BOE-A-2023-9958",
+      "title6",
+      "art-33",
+      "Artículo 33. Iniciación."
     ]
   ],
   "averiado": [
@@ -19341,6 +19581,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos del titular de la autorización."
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title2",
+      "art-24",
+      "Artículo 24. Comprobación de los requisitos."
     ]
   ],
   "avd": [
@@ -19413,6 +19659,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-37",
       "Artículo 37. Aves de cetrería."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-231",
+      "Artículo 231. Cuota tributaria."
     ]
   ],
   "avena": [
@@ -19721,6 +19973,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-8",
       "Artículo 8. Objetivos de calidad."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-42",
+      "Artículo 42. Apoyo a la dependencia y la discapacidad."
     ]
   ],
   "aventura": [
@@ -19899,6 +20157,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title9",
       "art-80",
       "Artículo 80. Determinación de las zonas de actuación in"
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title9",
+      "art-117",
+      "Artículo 117. Requisitos específicos para las universid"
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title3",
+      "art-78",
+      "Artículo 78. Procedimiento de creación y disolución."
     ]
   ],
   "avancen": [
@@ -20013,6 +20283,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-151",
       "Artículo 151. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "aviares": [
@@ -20127,6 +20403,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-7",
       "Artículo 7. Criterios generales para la implantación de"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-14",
+      "Artículo 14. Protección de la avifauna y de los quirópt"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-15",
+      "Artículo 15. Protección de la avifauna y de los quirópt"
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-35",
+      "Artículo 35. Régimen general."
     ]
   ],
   "aviar": [
@@ -20379,6 +20673,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-60",
       "Artículo 60. Infracciones."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "avestruces": [
@@ -20623,6 +20923,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-296",
       "Artículo 296. Cuotas tributarias de la tasa."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-85",
+      "Artículo 85. Cuota tributaria."
     ]
   ],
   "averigua": [
@@ -20647,6 +20953,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-39",
       "Artículo 39. Salud."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title2",
+      "art-6",
+      "Artículo 6. El derecho a la igualdad de trato y no disc"
     ]
   ],
   "avalador": [
@@ -20931,6 +21243,22 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los estados de gastos e ingre"
+    ]
+  ],
+  "aventuren": [
+    [
+      "BOE-A-1986-14184",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ]
+  ],
+  "avellanos": [
+    [
+      "BOE-A-2026-7559",
+      "title5",
+      "art-81",
+      "Artículo 81. Modificación de la cubierta vegetal y dive"
     ]
   ]
 };

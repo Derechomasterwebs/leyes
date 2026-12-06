@@ -875,6 +875,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title2",
       "art-10",
       "Artículo 10. Procedimiento de apertura mediante autoriz"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-190",
+      "Artículo 190. Derechos del concesionario."
     ]
   ],
   "giros": [
@@ -1119,6 +1125,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-5",
       "Artículo 5. Vocales."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "gire": [
@@ -2649,6 +2661,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title2",
       "art-14",
       "Artículo 14. Sistemas diseñados para su empleo en fondo"
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "girasol": [
@@ -3355,6 +3373,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title4",
       "art-24",
       "Artículo 24. Publicidad de los servicios deportivos."
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-1",
+      "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
     ]
   ],
   "gimnasia": [

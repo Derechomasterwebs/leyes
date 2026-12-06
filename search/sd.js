@@ -56,5 +56,13 @@ window.BOE_SEARCH_SHARDS["sd"] = {
       "art-6",
       "Artículo 6. Vinculación de los créditos."
     ]
+  ],
+  "sds": [
+    [
+      "BOE-A-2022-758",
+      "title7",
+      "art-65",
+      "Artículo 65. Cuota tributaria."
+    ]
   ]
 };

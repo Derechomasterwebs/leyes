@@ -39,6 +39,12 @@ window.BOE_SEARCH_SHARDS["aq"] = {
       "title4",
       "art-96",
       "Artículo 96. Ocupación directa."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "aquejadas": [

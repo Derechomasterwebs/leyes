@@ -1777,6 +1777,36 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title4",
       "art-45",
       "Artículo 45. Igualdad laboral en el sector privado."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title3",
+      "art-27",
+      "Artículo 27. Igualdad de género."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-40",
+      "Artículo 40. Atención a las personas mayores y al envej"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-59",
+      "Artículo 59. Promoción de la actividad económica e impu"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-74",
+      "Artículo 74. Acceso a las tecnologías de la información"
+    ],
+    [
+      "BOE-A-2026-1258",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "breve": [
@@ -2881,6 +2911,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-3",
       "Artículo 3. Ejercicio de la caza."
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "bruselas": [
@@ -5195,6 +5231,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title5",
       "art-71",
       "Artículo 71. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-10",
+      "Artículo 10. Tipos tributarios, cuotas fijas, devengo, "
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del Texto Refundido de las Dis"
     ]
   ],
   "bruta": [
@@ -6227,6 +6275,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title9",
       "art-217",
       "Artículo 217. Aprobación del Programa de Actuación y co"
+    ],
+    [
+      "BOE-A-2014-7534",
+      "title2",
+      "art-9",
+      "Artículo 9. Normas generales."
+    ],
+    [
+      "BOE-A-2014-7534",
+      "title2",
+      "art-12",
+      "Artículo 12. Información sobre planificación y evaluaci"
     ]
   ],
   "brillo": [
@@ -6447,6 +6507,24 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title2",
       "art-13",
       "Artículo 13. Estudios, estadísticas e informes."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios, criterios rectores y objetivos."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-33",
+      "Artículo 33. Garantía de acceso al Sistema Público de S"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-58",
+      "Artículo 58. Conciliación y corresponsabilidad en los c"
     ]
   ],
   "brinden": [
@@ -7167,6 +7245,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title4",
       "art-45",
       "Artículo 45. Número de ejemplares del Depósito Patrimon"
+    ],
+    [
+      "BOE-A-2018-5393",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "brea": [
@@ -8821,6 +8905,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-19",
       "Artículo 19. Vista ante el Consejo de la Comisión Nacio"
+    ],
+    [
+      "BOE-A-2003-8336",
+      "title7",
+      "art-54",
+      "Artículo 54. Informes y actas de inspección."
     ]
   ],
   "brp": [
@@ -9473,6 +9563,14 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title4",
       "art-126",
       "Artículo 126. Seguimiento de la situación de desequili­"
+    ]
+  ],
+  "brindaran": [
+    [
+      "BOE-A-2019-3911",
+      "title11",
+      "art-170",
+      "Artículo 170. Cooperativismo agrario y sociedades agrar"
     ]
   ]
 };

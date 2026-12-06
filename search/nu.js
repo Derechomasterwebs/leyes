@@ -4601,6 +4601,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones básicas."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title2",
+      "art-22",
+      "Artículo 22. Coordinación de las competencias en materi"
     ]
   ],
   "numeracion": [
@@ -15843,6 +15849,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-78",
       "Artículo 78."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title10",
+      "art-59",
+      "Artículo 59. Actas e informes."
     ]
   ],
   "numismatico": [
@@ -17467,6 +17479,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-33",
       "Artículo 33. Contenido del acuerdo de reestructuración "
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title10",
+      "art-59",
+      "Artículo 59. Actas e informes."
     ]
   ],
   "numericas": [
@@ -18535,6 +18553,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-55",
       "Artículo 55. Políticas de ordenación territorial, urban"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title8",
+      "art-135",
+      "Artículo 135. Los alimentos tradicionales de las Illes "
+    ],
+    [
+      "BOE-A-2019-466",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios y valores."
     ]
   ],
   "nucleares": [
@@ -20077,6 +20107,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title6",
+      "art-50",
+      "Artículo 50. Cuota tributaria."
     ]
   ],
   "nutren": [
@@ -20103,6 +20145,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-46",
       "Artículo 46. La formación juvenil en el tiempo libre."
+    ],
+    [
+      "BOE-A-2007-20348",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "nubes": [
@@ -22041,6 +22089,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title8",
       "art-119",
       "Artículo 119. Infracciones leves."
+    ],
+    [
+      "BOE-A-2025-1392",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2025-1392",
+      "title6",
+      "art-51",
+      "Artículo 51. Ámbito del informe preceptivo."
     ]
   ],
   "numericamente": [
@@ -22519,6 +22579,36 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-7",
+      "Artículo 7. Estrategia gallega de educación ambiental."
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores de la política de vivie"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title2",
+      "art-18",
+      "Artículo 18. Relación del Plan Andaluz de Vivienda y Su"
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title3",
+      "art-21",
+      "Artículo 21. Política integral de retorno."
     ]
   ],
   "nube": [
@@ -23155,6 +23245,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-43",
       "Artículo 43. Corregulación y fomento de la autorregulac"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title2",
+      "art-7",
+      "Artículo 7. Libertad de ejercicio y títulos habilitante"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-37",
+      "Artículo 37. El aprovechamiento circular de recursos y "
     ]
   ],
   "numera": [
@@ -23695,6 +23803,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-30",
       "Artículo 30. Modificación de la Ley 12/2018, de 26 de d"
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificación del texto refundido de la Ley "
     ]
   ],
   "numerarios": [
@@ -24519,6 +24633,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-7",
       "Artículo 7. El fomento del interés por la salud en los "
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-64",
+      "Artículo 64. Captación, inclusión comunitaria y apoyo a"
+    ],
+    [
+      "BOE-A-2026-1258",
+      "title2",
+      "art-18",
+      "Artículo 18. Desarrollo de los presupuestos participati"
     ]
   ],
   "numeraciones": [
@@ -24939,6 +25065,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-57",
       "Artículo 57. Productos dietéticos."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-62",
+      "Artículo 62. Bienestar animal."
     ]
   ],
   "nutritivas": [
@@ -25025,6 +25157,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title9",
       "art-129",
       "Artículo 129. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title8",
+      "art-130",
+      "Artículo 130. Calidad de los productos agrarios y agroa"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title8",
+      "art-137",
+      "Artículo 137. Derechos y obligaciones."
     ]
   ],
   "nutriran": [
@@ -25045,6 +25189,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title9",
       "art-260",
       "Artículo 260."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title6",
+      "art-112",
+      "Artículo 112. Recursos."
     ]
   ],
   "nuts": [
@@ -25677,6 +25827,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title10",
+      "art-162",
+      "Artículo 162. Titularidad compartida."
     ]
   ],
   "nucleido": [

@@ -454,5 +454,13 @@ window.BOE_SEARCH_SHARDS["ui"] = {
       "art-36",
       "Artículo 36. Protección de las personas trans mayores."
     ]
+  ],
+  "uib": [
+    [
+      "BOE-A-2019-3911",
+      "title9",
+      "art-155",
+      "Artículo 155. Principios generales."
+    ]
   ]
 };

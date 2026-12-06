@@ -2965,6 +2965,24 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-67",
       "Artículo 67. Modificación de la denominación ayudante t"
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title2",
+      "art-13",
+      "Artículo 13. Competencia lingüística."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title3",
+      "art-46",
+      "Artículo 46. Profesorado ayudante."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title3",
+      "art-47",
+      "Artículo 47. Profesorado ayudante doctor."
     ]
   ],
   "ayudar": [
@@ -3663,6 +3681,30 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-12",
       "Artículo 12. Coordinador de agentes de ejecución del Si"
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title4",
+      "art-54",
+      "Artículo 54. Informe estadístico."
+    ],
+    [
+      "BOE-A-2014-8608",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas contra la transfobia."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title2",
+      "art-6",
+      "Artículo 6. El Plan sectorial eólico de Galicia."
+    ],
+    [
+      "BOE-A-2014-7534",
+      "title3",
+      "art-31",
+      "Artículo 31. Deber de auxilio y colaboración."
     ]
   ],
   "ayuntamiento": [
@@ -5493,6 +5535,18 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title4",
       "art-52",
       "Artículo 52. Actuaciones en materia de inclusión social"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title3",
+      "art-10",
+      "Artículo 10. Ayudas y subvenciones."
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
     ]
   ],
   "ayude": [
@@ -5915,6 +5969,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title4",
       "art-21",
       "Artículo 21. Principios del proceso de participación."
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title2",
+      "art-23",
+      "Artículo 23. Solicitud."
     ]
   ],
   "ayudantia": [

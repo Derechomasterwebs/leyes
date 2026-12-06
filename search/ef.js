@@ -12489,6 +12489,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title4",
+      "art-35",
+      "Artículo 35. Plazos para el pago a los proveedores."
     ]
   ],
   "efectuara": [
@@ -18113,6 +18119,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-54",
       "Artículo 54. Funciones del órgano de intervención."
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title5",
+      "art-63",
+      "Artículo 63. Competencia sancionadora."
     ]
   ],
   "efectue": [
@@ -23065,6 +23077,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-91",
       "Artículo 91. Procedimiento recaudatorio y autoliquidaci"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title12",
+      "art-142",
+      "Artículo 142. Devengo."
     ]
   ],
   "efectuarla": [
@@ -23595,6 +23613,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-32",
       "Artículo 32. Elementos contrarios a la Memoria Históric"
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title8",
+      "art-189",
+      "Artículo 189. Permutas."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-32",
+      "Artículo 32. Procedimiento para su eliminación."
     ]
   ],
   "eficazmente": [
@@ -24287,6 +24317,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title5",
       "art-49",
       "Artículo 49."
+    ],
+    [
+      "BOE-A-2011-7887",
+      "title5",
+      "art-47",
+      "Artículo 47. Unidades de igualdad entre mujeres y hombr"
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title4",
+      "art-50",
+      "Artículo 50. Agentes de la autoridad."
     ]
   ],
   "eficientes": [
@@ -25761,6 +25803,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-29",
       "Artículo 29. Métodos para la determinación del valor de"
+    ],
+    [
+      "BOE-A-2018-5393",
+      "title3",
+      "art-40",
+      "Artículo 40. Transparencia en la Administración de la C"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-67",
+      "Artículo 67. Información sobre las condiciones de subro"
     ]
   ],
   "efectuarlas": [
@@ -27885,6 +27939,24 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title5",
       "art-109",
       "Artículo 109. Los bienes muebles del patrimonio etnológ"
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title2",
+      "art-14",
+      "Artículo 14. Venta o prestación de servicios fuera de e"
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title5",
+      "art-36",
+      "Artículo 36. Horario general."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title5",
+      "art-37",
+      "Artículo 37. Exclusiones del horario comercial general."
     ]
   ],
   "efg": [
@@ -28061,6 +28133,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-59-bis",
       "Artículo 59 bis. Ventas ocasionales o efímeras."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "efectuandola": [

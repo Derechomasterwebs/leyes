@@ -577,6 +577,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones legales."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-26",
+      "Artículo 26. Humedal protegido."
     ]
   ],
   "rias": [
@@ -3709,6 +3715,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title3",
+      "art-84",
+      "Artículo 84. Normas peculiares y su modificación."
     ]
   ],
   "rinones": [
@@ -5089,6 +5101,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-10",
       "Artículo 10. Protocolos de actuación para las localizac"
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-13",
+      "Artículo 13. Protocolo de exhumación y convenios."
     ]
   ],
   "ritmo": [
@@ -5529,6 +5547,30 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-65",
       "Artículo 65. Convenios."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title5",
+      "art-88",
+      "Artículo 88. Presupuesto de tesorería."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title3",
+      "art-139",
+      "Artículo 139. Expediente de tramitación anticipada."
     ]
   ],
   "rigen": [
@@ -9789,6 +9831,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-3",
       "Artículo 3. Organización y régimen jurídico."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title1",
+      "art-7",
+      "Artículo 7. Negocios jurídicos excluidos."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-41",
+      "Artículo 41. El diseño de lotes."
     ]
   ],
   "rite": [
@@ -10085,6 +10139,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-15",
       "Artículo 15. Exigencias básicas de ahorro de energía (H"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title5",
+      "art-44",
+      "Artículo 44. Cuota tributaria."
     ]
   ],
   "riegos": [
@@ -10811,6 +10871,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title8",
       "art-93",
       "Artículo 93. La investigación en el Sistema Autonómico "
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title11",
+      "art-127",
+      "Artículo 127. Objetivos de la calidad universitaria."
     ]
   ],
   "riqueza": [
@@ -11659,6 +11725,42 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-3",
       "Artículo 3. Objeto social."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-44",
+      "Artículo 44. Relevo generacional."
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación del sector público."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-45",
+      "Artículo 45. Zonas de caza controlada."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-63",
+      "Artículo 63. Instalaciones de acuicultura continental."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title5",
+      "art-75",
+      "Artículo 75. Muy graves."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title6",
+      "art-116",
+      "Artículo 116. Empresas, industrias y cooperativas fores"
     ]
   ],
   "riadas": [
@@ -12177,6 +12279,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-22",
       "Artículo 22. Definición y delimitación de las zonas de "
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-18",
+      "Artículo 18. Protección de los hábitats y otros element"
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title5",
+      "art-79",
+      "Artículo 79. Leves."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title5",
+      "art-80",
+      "Artículo 80. Graves."
     ]
   ],
   "rio": [
@@ -13189,6 +13309,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios informadores del sistema univers"
     ]
   ],
   "rigurosos": [
@@ -14101,6 +14227,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-125",
       "Artículo 125. Transmisión de viviendas."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title2",
+      "art-9",
+      "Artículo 9. Acciones y medidas para la reparación y el "
     ]
   ],
   "ritmos": [
@@ -14351,6 +14483,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-5",
       "Artículo 5. Colaboración y coordinación."
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title8",
+      "art-149",
+      "Artículo 149. Ámbito de la auditoría de cuentas anuales"
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-31",
+      "Artículo 31. Elementos contrarios a la memoria democrát"
     ]
   ],
   "rinv": [
@@ -14973,6 +15117,48 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-30",
       "Artículo 30. Liquidación y pago de la tasa fiscal sobre"
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title2",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title16",
+      "art-250",
+      "Artículo 250. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title16",
+      "art-251-bis",
+      "Artículo 251 bis. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-10",
+      "Artículo 10. Tipos tributarios, cuotas fijas, devengo, "
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del Texto Refundido de las Dis"
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Decreto Legislativo 1/2004"
     ]
   ],
   "rinda": [
@@ -15203,6 +15389,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title9",
       "art-77",
       "Artículo 77. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2018-5393",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title2",
+      "art-19",
+      "Artículo 19. Medidas de emergencia."
     ]
   ],
   "rina": [
@@ -16785,6 +16983,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "rica": [
@@ -17243,6 +17447,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-22",
       "Artículo 22. Corredores Ecológicos y de Biodiversidad."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-58",
+      "Artículo 58. Cotos de pesca."
     ]
   ],
   "rical": [
@@ -17403,6 +17613,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-22",
       "Artículo 22. Contenido de las bases de reestructuración"
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-18",
+      "Artículo 18. Protección de los hábitats y otros element"
     ]
   ],
   "rigio": [
@@ -17467,6 +17683,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-44",
       "Artículo 44. Concepto de vivienda protegida."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title1",
+      "art-5",
+      "Artículo 5. Derecho a los servicios públicos esenciales"
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title3",
+      "art-51",
+      "Artículo 51. Derecho de libre asociación entre municipi"
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title5",
+      "art-109",
+      "Artículo 109. Funciones."
     ]
   ],
   "riojanas": [
@@ -17619,6 +17853,60 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-50",
       "Artículo 50. Doble imposición de sanciones."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title1",
+      "art-2",
+      "Artículo 2. Entidades locales riojanas."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title1",
+      "art-3",
+      "Artículo 3. Potestades y prerrogativas."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title2",
+      "art-26",
+      "Artículo 26. Símbolos de las entidades locales."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title5",
+      "art-96",
+      "Artículo 96. Principios de relación."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title5",
+      "art-97",
+      "Artículo 97. Colaboración y cooperación entre el Gobier"
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title5",
+      "art-99",
+      "Artículo 99. Consorcios."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title5",
+      "art-106",
+      "Artículo 106. Convenios entre entidades locales."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title5",
+      "art-108",
+      "Artículo 108. Naturaleza y composición."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title10",
+      "art-241",
+      "Artículo 241. Movilidad funcional."
     ]
   ],
   "riojana": [
@@ -17747,6 +18035,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title7",
       "art-60",
       "Artículo 60. Actuación inspectora."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title2",
+      "art-25",
+      "Artículo 25. Procedimiento de cambio de denominación o "
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title10",
+      "art-236",
+      "Artículo 236. Formación y perfeccionamiento del persona"
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title10",
+      "art-242",
+      "Artículo 242. Selección."
     ]
   ],
   "riojano": [
@@ -17845,6 +18151,66 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-39",
       "Artículo 39. Obras de rehabilitación."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title1",
+      "art-5",
+      "Artículo 5. Derecho a los servicios públicos esenciales"
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title2",
+      "art-15",
+      "Artículo 15. Procedimiento de alteración de términos mu"
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title4",
+      "art-87",
+      "Artículo 87. Régimen jurídico de la transferencia de co"
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title4",
+      "art-90",
+      "Artículo 90. Aprobación de la delegación."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title4",
+      "art-93",
+      "Artículo 93. Revocación y avocación de competencias."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title4",
+      "art-95",
+      "Artículo 95. Régimen jurídico de la encomienda de gesti"
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title5",
+      "art-98",
+      "Artículo 98. Formas de cooperación y colaboración."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title5",
+      "art-104",
+      "Artículo 104. Planes sectoriales."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title5",
+      "art-108",
+      "Artículo 108. Naturaleza y composición."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title5",
+      "art-109",
+      "Artículo 109. Funciones."
     ]
   ],
   "rivadedeva": [
@@ -17931,6 +18297,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-43",
       "Artículo 43."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title3",
+      "art-54",
+      "Artículo 54. Procedimiento de aprobación de los estatut"
     ]
   ],
   "riores": [

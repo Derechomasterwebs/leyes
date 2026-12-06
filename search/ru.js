@@ -535,6 +535,72 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-30",
       "Artículo 30. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title5",
+      "art-98",
+      "Artículo 98. Agroocio en explotaciones agrarias prefere"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title5",
+      "art-99",
+      "Artículo 99. Agrocultura en explotaciones agrarias pref"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title5",
+      "art-100",
+      "Artículo 100. Actividades complementarias relacionadas "
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-46",
+      "Artículo 46. Medidas complementarias a la educación esc"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-49",
+      "Artículo 49. Promoción de la cultura."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-79",
+      "Artículo 79. Infraestructuras básicas."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-21",
+      "Artículo 21. Rutas de memoria democrática de Aragón."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-22",
+      "Artículo 22. Inventario de lugares y rutas de memoria d"
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-23",
+      "Artículo 23. Identificación, interpretación, señalizaci"
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-28",
+      "Artículo 28. Ámbito educativo."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title5",
+      "art-46",
+      "Artículo 46. Infracciones."
     ]
   ],
   "rural": [
@@ -2135,6 +2201,36 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title6",
       "art-30",
       "Artículo 30. Plan de Voluntariado de Navarra."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-23",
+      "Artículo 23. Identificación, interpretación, señalizaci"
+    ],
+    [
+      "BOE-A-2019-466",
+      "title5",
+      "art-46",
+      "Artículo 46. Infracciones."
+    ],
+    [
+      "BOE-A-2019-3309",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos de familia monoparental y de fami"
+    ],
+    [
+      "BOE-A-2019-3309",
+      "title3",
+      "art-16",
+      "Artículo 16. Documentación general a aportar según la s"
     ]
   ],
   "ruct": [
@@ -2703,6 +2799,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title8",
       "art-25",
       "Artículo 25. Orden del día."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title7",
+      "art-128",
+      "Artículo 128. Orden del día."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title7",
+      "art-138",
+      "Artículo 138. Ruegos y preguntas."
     ]
   ],
   "rubrica": [
@@ -3419,6 +3527,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title10",
       "art-323",
       "Artículo 323."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-44",
+      "Artículo 44. Contenido mínimo del contrato."
     ]
   ],
   "rurales": [
@@ -6373,6 +6487,42 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-16",
       "Artículo 16. Trabajo por cuenta ajena."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-77",
+      "Artículo 77. Formación profesional estratégica."
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title1",
+      "art-7",
+      "Artículo 7. Unidad de convivencia."
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title6",
+      "art-12",
+      "Artículo 12. Tipos de gravamen."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-194",
+      "Artículo 194. Mantenimiento del equilibrio económico de"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-211",
+      "Artículo 211. Mantenimiento de su equilibrio económico."
     ]
   ],
   "ruinosas": [
@@ -6435,6 +6585,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title7",
       "art-146",
       "Artículo 146. Situación legal de ruina urbanística."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title2",
+      "art-12",
+      "Artículo 12. Bolsa de suelo para vivienda asequible."
     ]
   ],
   "rustica": [
@@ -7205,6 +7361,42 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title7",
       "art-72",
       "Artículo 72. División y segregación de fincas de reempl"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title6",
+      "art-108",
+      "Artículo 108. Unidad mínima de cultivo y forestal."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title6",
+      "art-109",
+      "Artículo 109. Concentraciones de fincas rústicas."
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-3",
+      "Artículo 3. Beneficios fiscales en la modalidad de Suce"
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-4",
+      "Artículo 4. Beneficios fiscales en la modalidad de Dona"
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-8",
+      "Artículo 8. Bonificaciones en la cuota."
     ]
   ],
   "rusticos": [
@@ -8023,6 +8215,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title7",
       "art-72",
       "Artículo 72. División y segregación de fincas de reempl"
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title1",
+      "art-4",
+      "Artículo 4. Concepto de monte."
     ]
   ],
   "ruedas": [
@@ -8883,6 +9081,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title6",
       "art-64",
       "Artículo 64. Deducciones por inversiones en instalacion"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title3",
+      "art-33",
+      "Artículo 33. Accesibilidad universal y diseño para toda"
     ]
   ],
   "rubi": [
@@ -10635,6 +10839,66 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title10",
       "art-95",
       "Artículo 95. Responsabilidad."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title2",
+      "art-15",
+      "Artículo 15. Derechos."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-68",
+      "Artículo 68. Titularidad de los aprovechamientos forest"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-73",
+      "Artículo 73. Instrumentos de gestión forestal sostenibl"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-86",
+      "Artículo 86. Reservas y vedados de recursos silvestres."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title6",
+      "art-107",
+      "Artículo 107. División de fincas rústicas."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title6",
+      "art-109",
+      "Artículo 109. Concentraciones de fincas rústicas."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title7",
+      "art-122",
+      "Artículo 122. Bancos de tierras."
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-3",
+      "Artículo 3. Beneficios fiscales en la modalidad de Suce"
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-4",
+      "Artículo 4. Beneficios fiscales en la modalidad de Dona"
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-8",
+      "Artículo 8. Bonificaciones en la cuota."
     ]
   ],
   "ruinas": [
@@ -10691,6 +10955,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-17",
       "Artículo 17. Deducciones y bonificaciones en la cuota í"
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title2",
+      "art-13",
+      "Artículo 13. Requisitos económicos."
     ]
   ],
   "rubricas": [
@@ -11505,6 +11775,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-80",
       "Artículo 80. Competencias de la Administración local."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title4",
+      "art-121",
+      "Artículo 121. Infracciones leves."
     ]
   ],
   "rumania": [
@@ -11699,6 +11975,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-14",
       "Artículo 14. Objetivos."
+    ],
+    [
+      "BOE-A-2026-1258",
+      "title2",
+      "art-18",
+      "Artículo 18. Desarrollo de los presupuestos participati"
     ]
   ],
   "russvi": [
@@ -12557,6 +12839,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-10",
       "Artículo 10. Modificación de la Ley 16/2015, de 23 de a"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-85",
+      "Artículo 85. Cuota tributaria."
     ]
   ],
   "ruleta": [
@@ -12737,6 +13025,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "rubielos": [
@@ -13511,6 +13805,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios y actuaciones."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title4",
+      "art-25",
+      "Artículo 25. Criterios para la tipificación de las zona"
     ]
   ]
 };

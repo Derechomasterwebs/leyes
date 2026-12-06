@@ -2699,6 +2699,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title6",
       "art-66",
       "Artículo 66. Retribuciones complementarias del personal"
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title1",
+      "art-3",
+      "Artículo 3. Acción pública en materia de protección civ"
     ]
   ],
   "jerarquicamente": [
@@ -7735,6 +7741,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-27",
       "Artículo 27. Jefatura del Cuerpo."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title4",
+      "art-128",
+      "Artículo 128. Competencia sancionadora."
     ]
   ],
   "jerez": [

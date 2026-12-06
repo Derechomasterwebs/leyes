@@ -3415,6 +3415,84 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-18",
       "Artículo 18. Medidas específicas de Investigación, Desa"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos y deberes agrarios de los propieta"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-31",
+      "Artículo 31. Principios de la producción agraria."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-52",
+      "Artículo 52. Líneas de actuación."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-54",
+      "Artículo 54. Abonos y mantenimiento de la fertilidad de"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-50",
+      "Artículo 50. Conservación y transmisión de los conocimi"
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title2",
+      "art-19",
+      "Artículo 19. Régimen de usos de los montes públicos."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title5",
+      "art-79",
+      "Artículo 79. Cambio de uso forestal."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title5",
+      "art-104",
+      "Artículo 104. Objetivos prioritarios de la restauración"
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title7",
+      "art-131",
+      "Artículo 131. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title4",
+      "art-20",
+      "Artículo 20. Impactos principales del cambio climático."
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title7",
+      "art-36",
+      "Artículo 36. Medidas específicas de mitigación por área"
+    ],
+    [
+      "BOE-A-1999-23524",
+      "title4",
+      "art-25",
+      "Artículo 25. Recursos edáficos y geológicos."
     ]
   ],
   "erradicar": [
@@ -3999,6 +4077,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title5",
       "art-61",
       "Artículo 61. Infracciones graves."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores de la política de vivie"
     ]
   ],
   "eran": [
@@ -4271,6 +4355,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-12",
       "Artículo 12. Exención del pago del canon del agua y del"
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-6",
+      "Artículo 6. Tipos de gravamen en la modalidad de Transm"
     ]
   ],
   "erupciones": [
@@ -4575,6 +4665,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-43",
       "Artículo 43. Forma o formato de la información."
+    ],
+    [
+      "BOE-A-2018-5393",
+      "title1",
+      "art-16",
+      "Artículo 16. Formalización del acceso a la información "
+    ],
+    [
+      "BOE-A-2014-7534",
+      "title3",
+      "art-34",
+      "Artículo 34. Materialización del acceso a la informació"
     ]
   ],
   "erroneas": [
@@ -4945,6 +5047,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title6",
       "art-49",
       "Artículo 49. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "eruptivos": [
@@ -5489,6 +5597,24 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-115",
       "Artículo 115. Extinción. Activo y pasivo sobrevenidos."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-169",
+      "Artículo 169. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title8",
+      "art-16",
+      "Artículo 16. Irregularidades en la circulación en régim"
     ]
   ],
   "erasmus": [
@@ -5593,6 +5719,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-30",
       "Artículo 30. Normas especiales en materia de financiaci"
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title3",
+      "art-34",
+      "Artículo 34. Derechos del estudiantado."
     ]
   ],
   "erroneo": [
@@ -5745,6 +5877,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-49",
       "Artículo 49. Principio de igualdad y no discriminación."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-39",
+      "Artículo 39. Medidas en el ámbito del deporte."
     ]
   ],
   "erige": [
@@ -7253,6 +7391,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title6",
       "art-65",
       "Artículo 65. Zonas de Especial Interés Hidrológico-Fore"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-78",
+      "Artículo 78. Restauración de zonas forestales incendiad"
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title4",
+      "art-72",
+      "Artículo 72. Servicios ambientales de los montes."
     ]
   ],
   "erosiva": [
@@ -7407,6 +7557,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title5",
       "art-56",
       "Artículo 56. Revocación y rectificación."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title4",
+      "art-41",
+      "Artículo 41. Beneficios fiscales."
     ]
   ],
   "errp": [
@@ -7657,6 +7813,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-6",
       "Artículo 6. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-1",
+      "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
     ]
   ],
   "erijan": [

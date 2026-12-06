@@ -3357,6 +3357,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-28",
       "Artículo 28. Competencias del Consejo de la Xunta."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title4",
+      "art-56",
+      "Artículo 56. Reducción de la generación eléctrica de or"
     ]
   ],
   "optimizacion": [
@@ -18783,6 +18789,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-25",
       "Artículo 25. Venta de viviendas terminadas."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-192",
+      "Artículo 192. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title3",
+      "art-59",
+      "Artículo 59. Obligatoriedad de las aportaciones."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-214",
+      "Artículo 214. Incumplimiento del concesionario."
     ]
   ],
   "optar": [
@@ -27515,6 +27539,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-17",
       "Art. 17."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title2",
+      "art-15",
+      "Artículo 15. Títulos universitarios propios."
     ]
   ],
   "operaran": [
@@ -31361,6 +31391,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title8",
       "art-107",
       "Artículo 107. La organización de la salud pública."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-46",
+      "Artículo 46. Medidas complementarias a la educación esc"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-55",
+      "Artículo 55. Acceso y permanencia en la vivienda."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-72",
+      "Artículo 72. Clarificación de la propiedad, acceso y mo"
     ]
   ],
   "optarse": [
@@ -31513,6 +31561,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-31",
       "Artículo 31. Comisiones municipales."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title2",
+      "art-31",
+      "Artículo 31. Proporcionalidad política de las Comisione"
     ]
   ],
   "opera": [
@@ -32945,6 +32999,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-16",
       "Artículo 16. Continuidad de los niveles de actuación so"
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title5",
+      "art-66",
+      "Artículo 66. Puntos de recarga para vehículos eléctrico"
     ]
   ],
   "oportunamente": [
@@ -33739,6 +33799,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-67",
       "Artículo 67. Nombramiento del auditor por el Registro C"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-98",
+      "Artículo 98. Ofertas anormalmente bajas."
     ]
   ],
   "optase": [
@@ -36759,6 +36825,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-125",
       "Artículo 125. Personas socias trabajadoras."
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-1",
+      "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
     ]
   ],
   "optativo": [
@@ -38839,6 +38911,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-42",
       "Artículo 42. Comisiones de participación."
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title2",
+      "art-9",
+      "Artículo 9. Planes de protección civil."
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title2",
+      "art-15",
+      "Artículo 15. Planes de autoprotección."
+    ],
+    [
+      "BOE-A-2007-15545",
+      "title1",
+      "art-6",
+      "Artículo 6. Creación y naturaleza del Centro de Atenció"
     ]
   ],
   "optimicen": [
@@ -38943,6 +39033,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-96",
       "Artículo 96. Proyecto de urbanización."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title6",
+      "art-119",
+      "Artículo 119. Industrias forestales."
     ]
   ],
   "operadoras": [
@@ -40305,6 +40401,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-31",
+      "Artículo 31. Principios de la producción agraria."
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios básicos."
     ]
   ],
   "oponible": [
@@ -41289,6 +41397,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-7",
       "Artículo 7. Base imponible."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title11",
+      "art-127",
+      "Artículo 127. Objetivos de la calidad universitaria."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title4",
+      "art-25",
+      "Artículo 25. Criterios para la tipificación de las zona"
     ]
   ],
   "opusieron": [
@@ -42199,6 +42325,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-42",
       "Artículo 42. Resolución."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-55",
+      "Artículo 55. Limitaciones y prohibiciones en beneficio "
     ]
   ],
   "opuestas": [
@@ -43079,6 +43211,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-22",
       "Artículo 22. Creación de categorías estatutarias del Se"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-91",
+      "Artículo 91. Cuota tributaria."
     ]
   ],
   "opcionales": [
@@ -43767,6 +43905,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-48",
       "Artículo 48. Contenido sustantivo."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title6",
+      "art-120",
+      "Artículo 120. Organizaciones interprofesionales en el s"
     ]
   ],
   "operada": [
@@ -44353,6 +44497,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-5",
       "Artículo 5. Deducciones en la cuota íntegra autonómica "
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-36",
+      "Artículo 36. Contratos reservados por motivos sociales."
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-1",
+      "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
     ]
   ],
   "opuestos": [
@@ -45251,6 +45407,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2020-4556",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "optimistas": [
@@ -45783,6 +45945,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-81",
       "Artículo 81. Derecho de oposición de los acreedores."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title6",
+      "art-45",
+      "Artículo 45. Concurrencia de utilidades o interés públi"
     ]
   ],
   "optimacion": [

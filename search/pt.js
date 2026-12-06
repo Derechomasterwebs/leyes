@@ -158,5 +158,13 @@ window.BOE_SEARCH_SHARDS["pt"] = {
       "art-22",
       "Artículo 22. Autorización de los costes de personal de "
     ]
+  ],
+  "ptgm": [
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-73",
+      "Artículo 73. Instrumentos de gestión forestal sostenibl"
+    ]
   ]
 };

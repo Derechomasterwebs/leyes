@@ -213,6 +213,12 @@ window.BOE_SEARCH_SHARDS["sn"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title3",
+      "art-41-quater",
+      "Artículo 41 quater. Régimen de personal de los Servicio"
     ]
   ],
   "sng": [

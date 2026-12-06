@@ -6573,6 +6573,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-24",
       "Artículo 24. La formación profesional de las Policías L"
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title3",
+      "art-40",
+      "Artículo 40. Dedicación del profesorado universitario."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-60",
+      "Artículo 60. Apoyo a la actividad industrial y a la tra"
     ]
   ],
   "tutorizado": [
@@ -7237,6 +7249,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title10",
       "art-125",
       "Artículo 125. Principios generales"
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title2",
+      "art-12",
+      "Artículo 12. Modalidades de impartición de las enseñanz"
     ]
   ],
   "tutora": [
@@ -16361,6 +16379,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title7",
       "art-73",
       "Artículo 73. Procedimiento."
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title2",
+      "art-14",
+      "Artículo 14. Requisitos relativos a la edad y a otras c"
     ]
   ],
   "tudela": [
@@ -16833,6 +16857,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title6",
       "art-44",
       "Artículo 44. Concepto de vivienda protegida."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-18",
+      "Artículo 18. Medidas de apoyo y protección en el ámbito"
+    ],
+    [
+      "BOE-A-2011-7887",
+      "title2",
+      "art-13",
+      "Artículo 13. Red de casas de acogida del Principado de "
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title2",
+      "art-14",
+      "Artículo 14. Requisitos relativos a la edad y a otras c"
     ]
   ],
   "turistico": [
@@ -17749,6 +17791,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-21",
       "Artículo 21. Correcciones de los ingresos anuales proce"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-170",
+      "Artículo 170. Fuerza mayor."
     ]
   ],
   "tuneles": [
@@ -19431,6 +19479,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title11",
       "art-52",
       "Artículo 52. Tipo de gravamen cero."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "tunel": [
@@ -20607,6 +20661,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-23",
       "Artículo 23. Red de Recursos para víctimas de violencia"
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title1",
+      "art-7",
+      "Artículo 7. Unidad de convivencia."
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title2",
+      "art-12",
+      "Artículo 12. Requisitos generales."
     ]
   ],
   "tutelando": [
@@ -22611,6 +22677,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title6",
       "art-64",
       "Artículo 64. Deducciones por inversiones en instalacion"
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title6",
+      "art-73",
+      "Artículo 73. Vehículos de las administraciones públicas"
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-1",
+      "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
     ]
   ],
   "turba": [
@@ -23021,6 +23099,30 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title7",
       "art-29",
       "Artículo 29. Reglas sobre la responsabilidad."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-17",
+      "Artículo 17. Medidas de prevención de daños a la agricu"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title1",
+      "art-6",
+      "Artículo 6. Contratos con Sociedades de Capital Mixto."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title2",
+      "art-7",
+      "Artículo 7. Censo de memoria democrática de Aragón."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-23",
+      "Artículo 23. Identificación, interpretación, señalizaci"
     ]
   ],
   "tutelante": [
@@ -24159,6 +24261,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-11",
       "Artículo 11. Menores y voluntariado."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-14",
+      "Artículo 14. Combatir el acoso escolar."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-27",
+      "Artículo 27. Violencia en el ámbito familiar."
     ]
   ],
   "turbinacion": [
@@ -24495,6 +24609,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-58",
       "Artículo 58. Revisiones de las actividades itinerantes."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-40",
+      "Artículo 40. Otros residuos no peligrosos generados en "
     ]
   ],
   "tur": [
@@ -25367,6 +25487,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-30",
       "Artículo 30. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2025-2145",
+      "title1",
+      "art-24",
+      "Artículo 24. Recargo municipal sobre el impuesto galleg"
     ]
   ],
   "tundido": [
@@ -25763,6 +25889,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-30",
       "Artículo 30. Apoyo y protección en situación de especia"
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title2",
+      "art-16",
+      "Artículo 16. Requisitos específicos para la modalidad d"
     ]
   ],
   "turnada": [
@@ -25849,6 +25981,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-26",
+      "Artículo 26. Humedal protegido."
     ]
   ],
   "turbar": [
@@ -27531,6 +27669,14 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title10",
       "art-68",
       "Artículo 68. Sanciones."
+    ]
+  ],
+  "turistificacion": [
+    [
+      "BOE-A-2026-423",
+      "title4",
+      "art-35",
+      "Artículo 35. Principios rectores de la actividad de reh"
     ]
   ]
 };

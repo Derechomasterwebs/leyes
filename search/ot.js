@@ -7045,6 +7045,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title7",
       "art-50",
       "Artículo 50. Infracciones."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title7",
+      "art-121",
+      "Artículo 121. Contratos territoriales."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title2",
+      "art-40",
+      "Artículo 40. Competencias del Alcalde y la Asamblea Vec"
     ]
   ],
   "otorgue": [
@@ -10481,6 +10493,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-76",
       "Artículo 76. Renovación de determinadas concesiones."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title8",
+      "art-114",
+      "Artículo 114. Publicidad."
     ]
   ],
   "otorgaron": [
@@ -11393,6 +11411,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-37",
       "Artículo 37. Toma de posesión provisional y reclamacion"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-228",
+      "Artículo 228. Subsanación de errores y corrección de de"
     ]
   ],
   "otorgantes": [
@@ -14797,6 +14821,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-108",
+      "Artículo 108. Especies exóticas invasoras."
     ]
   ],
   "otorgaren": [
@@ -15041,6 +15071,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-46",
       "Artículo 46. Copias y reproducciones."
+    ],
+    [
+      "BOE-A-2025-1392",
+      "title4",
+      "art-34",
+      "Artículo 34. Titulares de redes de distribución cerrada"
     ]
   ],
   "otorgandose": [
@@ -15495,6 +15531,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title10",
       "art-319",
       "Artículo 319."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title9",
+      "art-194",
+      "Artículo 194. Sujeción a autorizaciones y licencias."
     ]
   ],
   "otorgare": [
@@ -15707,6 +15749,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-18",
       "Artículo 18. Elaboración, implantación, modificación y "
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-96",
+      "Artículo 96. Admisión de participantes."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-99",
+      "Artículo 99. Criterios de resolución de empates en la v"
     ]
   ],
   "otorgaba": [
@@ -15763,6 +15817,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title7",
       "art-72",
       "Artículo 72. Clases."
+    ],
+    [
+      "BOE-A-1999-17140",
+      "title7",
+      "art-62",
+      "Artículo 62. Clases."
     ]
   ],
   "othello": [

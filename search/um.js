@@ -1947,6 +1947,12 @@ window.BOE_SEARCH_SHARDS["um"] = {
       "title5",
       "art-39",
       "Artículo 39. Coeficiente corrector de tasas portuarias "
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "umca": [
@@ -2059,6 +2065,12 @@ window.BOE_SEARCH_SHARDS["um"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title6",
+      "art-111",
+      "Artículo 111. Parámetros y condiciones de las edificaci"
     ]
   ],
   "ums": [

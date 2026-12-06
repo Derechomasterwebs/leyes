@@ -1047,6 +1047,54 @@ window.BOE_SEARCH_SHARDS["lg"] = {
       "title3",
       "art-20",
       "Artículo 20. Líneas de intervención de la Estrategia Va"
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-11",
+      "Artículo 11. Consejo Andaluz LGTBI."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-14",
+      "Artículo 14. Combatir el acoso escolar."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-17",
+      "Artículo 17. Universidad."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-19",
+      "Artículo 19. Servicios de asesoramiento y apoyo."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-33",
+      "Artículo 33. Medidas para la no discriminación en el ám"
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-39",
+      "Artículo 39. Medidas en el ámbito del deporte."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-41",
+      "Artículo 41. Medidas de fomento en los medios de comuni"
     ]
   ],
   "lgtbifobica": [
@@ -1565,6 +1613,12 @@ window.BOE_SEARCH_SHARDS["lg"] = {
       "title2",
       "art-5",
       "Artículo 5. Actividades del tercer sector social."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title5",
+      "art-61",
+      "Artículo 61. Infracciones graves."
     ]
   ],
   "lgtbifobico": [
@@ -1597,6 +1651,12 @@ window.BOE_SEARCH_SHARDS["lg"] = {
       "title2",
       "art-20",
       "Artículo 20. Comisión Estatal contra la Violencia, el R"
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y efectividad de los derechos."
     ]
   ],
   "lgbtifobia": [

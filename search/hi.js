@@ -691,6 +691,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-47",
       "Artículo 47. Caducidad."
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title3",
+      "art-15",
+      "Artículo 15. Normas de gestión."
     ]
   ],
   "historico": [
@@ -2921,6 +2927,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-23-bis",
       "Artículo 23 bis. Asimetrías híbridas."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title2",
+      "art-8",
+      "Artículo 8. Docencia universitaria."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title2",
+      "art-12",
+      "Artículo 12. Modalidades de impartición de las enseñanz"
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title5",
+      "art-75",
+      "Artículo 75. Muy graves."
+    ],
+    [
+      "BOE-A-2025-1392",
+      "title9",
+      "art-62",
+      "Artículo 62. Autorización de aumentos de potencia insta"
     ]
   ],
   "higher": [
@@ -8047,6 +8077,42 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-76",
       "Artículo 76."
+    ],
+    [
+      "BOE-A-2019-3309",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos de familia monoparental y de fami"
+    ],
+    [
+      "BOE-A-2019-3309",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones y requisitos para la acreditaci"
+    ],
+    [
+      "BOE-A-2019-3309",
+      "title3",
+      "art-16",
+      "Artículo 16. Documentación general a aportar según la s"
+    ],
+    [
+      "BOE-A-2019-3309",
+      "title3",
+      "art-21",
+      "Artículo 21. Expedición del título y del carné individu"
+    ],
+    [
+      "BOE-A-2019-3309",
+      "title3",
+      "art-24",
+      "Artículo 24. Vigencia de los títulos."
+    ],
+    [
+      "BOE-A-2019-3309",
+      "title3",
+      "art-29",
+      "Artículo 29. Facultades de comprobación."
     ]
   ],
   "historica": [
@@ -10447,6 +10513,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-25",
       "Artículo 25. Plan Territorial de Protección Civil de Ca"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-49",
+      "Artículo 49. Promoción de la cultura."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-23",
+      "Artículo 23. Identificación, interpretación, señalizaci"
     ]
   ],
   "hidraulicos": [
@@ -25397,6 +25475,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title9",
       "art-266",
       "Artículo 266."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-190",
+      "Artículo 190. Derechos del concesionario."
     ]
   ],
   "hipotecables": [
@@ -26477,6 +26561,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-9",
       "Artículo 9. Control de la obra."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title7",
+      "art-95",
+      "Artículo 95. Procedimiento de desahucio administrativo "
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-213",
+      "Artículo 213. Falta de entrega de contraprestaciones ec"
     ]
   ],
   "hipotecarias": [
@@ -26845,6 +26941,36 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-44",
       "Artículo 44. Modalidades."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title5",
+      "art-46",
+      "Artículo 46. Sistema Andaluz de Información y Asesorami"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title6",
+      "art-61",
+      "Artículo 61. Selección de adjudicatarios de vivienda pr"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title6",
+      "art-81",
+      "Artículo 81. Segundas y sucesivas transmisiones forzosa"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title9",
+      "art-115",
+      "Artículo 115. Clasificación de las infracciones en mate"
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-6",
+      "Artículo 6. Tipos de gravamen en la modalidad de Transm"
     ]
   ],
   "hipotecado": [
@@ -27483,6 +27609,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title7",
       "art-81",
       "Artículo 81. Categorías del suelo urbano."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title2",
+      "art-26",
+      "Artículo 26. Símbolos de las entidades locales."
     ]
   ],
   "hicieren": [
@@ -29193,6 +29331,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-80",
       "Artículo 80. Procedimiento de constitución de los conso"
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title7",
+      "art-131",
+      "Artículo 131. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title2",
+      "art-17",
+      "Artículo 17. El Plan Andaluz de Vivienda y Suelo."
     ]
   ],
   "hidroelectricos": [
@@ -29507,6 +29657,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-30",
       "Artículo 30. Energía hidroeléctrica."
+    ],
+    [
+      "BOE-A-2025-2145",
+      "title1",
+      "art-8",
+      "Artículo 8. Tasas."
     ]
   ],
   "hiciese": [
@@ -30121,6 +30277,36 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-23",
       "Artículo 23. Iniciación."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title4",
+      "art-29",
+      "Artículo 29. Presentación de solicitudes de autorizació"
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title4",
+      "art-36",
+      "Artículo 36. Transmisión de la titularidad de parques e"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title3",
+      "art-144",
+      "Artículo 144. Variaciones de unidades que no precisan e"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-171",
+      "Artículo 171. Fijación de precios en el caso de modific"
+    ],
+    [
+      "BOE-A-2019-3309",
+      "title3",
+      "art-18",
+      "Artículo 18. Tramitación del expediente."
     ]
   ],
   "hipocarbonicos": [
@@ -31107,6 +31293,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-4",
+      "Artículo 4. Beneficios fiscales en la modalidad de Dona"
     ]
   ],
   "hidrologico": [
@@ -32997,6 +33189,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-64",
       "Artículo 64. Proyectos de Restauración Hidrológico-Fore"
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title5",
+      "art-85",
+      "Artículo 85. Restauración hidrológico-forestal."
     ]
   ],
   "hidrogeologica": [
@@ -33633,6 +33831,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-69",
       "Artículo 69. Naturaleza y objeto del impuesto."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title6",
+      "art-105",
+      "Artículo 105. Régimen jurídico urbanístico y de usos en"
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title5",
+      "art-79",
+      "Artículo 79. Cambio de uso forestal."
     ]
   ],
   "hidrogeologicas": [
@@ -34585,6 +34795,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-28",
       "Artículo 28. Transparencia de la información en el merc"
+    ],
+    [
+      "BOE-A-2025-2145",
+      "title1",
+      "art-8",
+      "Artículo 8. Tasas."
     ]
   ],
   "hidroelectrica": [
@@ -34953,6 +35169,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-81",
       "Artículo 81. Conceptos y definiciones del Impuesto sobr"
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title2",
+      "art-4",
+      "Artículo 4. Conceptos y definiciones de labores del tab"
     ]
   ],
   "hipotecadas": [
@@ -35169,6 +35391,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title9",
       "art-75",
       "Artículo 75. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2025-1392",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "hipervinculo": [
@@ -36317,6 +36545,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-48",
       "Artículo 48. Zonas de desarrollo prioritario."
+    ],
+    [
+      "BOE-A-2025-1392",
+      "title5",
+      "art-38",
+      "Artículo 38. Carácter prioritario."
+    ],
+    [
+      "BOE-A-2025-1392",
+      "title5",
+      "art-40",
+      "Artículo 40. Declaración como prioritarios de proyectos"
+    ],
+    [
+      "BOE-A-2025-1392",
+      "title5",
+      "art-43",
+      "Artículo 43. Normas específicas para proyectos declarad"
+    ],
+    [
+      "BOE-A-2025-1392",
+      "title9",
+      "art-62",
+      "Artículo 62. Autorización de aumentos de potencia insta"
     ]
   ],
   "hibridas": [
@@ -36607,6 +36859,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-23-bis",
       "Artículo 23 bis. Asimetrías híbridas."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-7",
+      "Artículo 7. Régimen general de protección."
     ]
   ],
   "hibridos": [
@@ -37173,6 +37431,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-64",
       "Artículo 64. Deducciones por inversiones en instalacion"
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-11",
+      "Artículo 11. Tenencia y cría en cautividad de fauna sil"
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title6",
+      "art-30",
+      "Artículo 30. Contratación pública verde."
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-1",
+      "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
     ]
   ],
   "hibridaciones": [
@@ -38401,6 +38677,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-64-bis",
       "Artículo 64 bis. Deducción por inversiones en inmoviliz"
+    ],
+    [
+      "BOE-A-2025-1392",
+      "title5",
+      "art-48",
+      "Artículo 48. Instalaciones de energía renovable en dota"
     ]
   ],
   "historias": [
@@ -38911,6 +39193,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-120",
       "Artículo 120. Transiciones de entorno de convivencia."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title4",
+      "art-34",
+      "Artículo 34. Resolución de la autorización administrati"
     ]
   ],
   "hidrica": [
@@ -39129,6 +39417,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title11",
       "art-104",
       "Artículo 104. Acceso a terrenos, instalaciones y obras "
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title4",
+      "art-72",
+      "Artículo 72. Servicios ambientales de los montes."
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title4",
+      "art-21",
+      "Artículo 21. Del Registro de la huella hídrica de produ"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title3",
+      "art-26",
+      "Artículo 26. Calidad de la vivienda."
     ]
   ],
   "hidromorfologicas": [
@@ -39279,6 +39585,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-10",
       "Artículo 10. Categorías."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-7",
+      "Artículo 7. Régimen general de protección."
     ]
   ],
   "hidrogeologicos": [
@@ -39793,6 +40105,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-30",
       "Artículo 30. Atribuciones de la consejería competente e"
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Decreto Legislativo 1/2004"
     ]
   ],
   "hibridado": [
@@ -41015,6 +41333,36 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-72",
       "Artículo 72. Tipos y cuotas tributarios."
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title2",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title16",
+      "art-250",
+      "Artículo 250. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-10",
+      "Artículo 10. Tipos tributarios, cuotas fijas, devengo, "
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del Texto Refundido de las Dis"
     ]
   ],
   "hidromasaje": [
@@ -41181,6 +41529,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-51",
       "Artículo 51. Centros sanitarios de atención primaria y "
+    ],
+    [
+      "BOE-A-2020-4556",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "higienizarse": [
@@ -41251,6 +41605,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "hijastros": [
@@ -41479,6 +41839,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-19",
       "Artículo 19. Reglas de difusión de comunicaciones comer"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title5",
+      "art-100",
+      "Artículo 100. Actividades complementarias relacionadas "
     ]
   ],
   "hihi205": [
@@ -41899,6 +42265,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-107",
       "Artículo 107."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-34",
+      "Artículo 34. Carácter estratégico del sector agrario y "
     ]
   ],
   "hidronivel": [
@@ -43733,6 +44105,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-15",
       "Artículo 15. Mención Internacional en el título de Doct"
+    ],
+    [
+      "BOE-A-2003-8336",
+      "title2",
+      "art-3",
+      "Artículo 3. Objetivos y fines."
     ]
   ],
   "historiografia": [
@@ -43793,6 +44171,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title2",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title16",
+      "art-250",
+      "Artículo 250. Cuota tributaria."
     ]
   ],
   "histidina": [
@@ -44623,6 +45013,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-9",
       "Artículo 9. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-51",
+      "Artículo 51. Propiedad de las piezas de caza."
     ]
   ],
   "hipersexualizadas": [
@@ -44735,6 +45131,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-113",
+      "Artículo 113. Cuota tributaria."
     ]
   ],
   "hialuronico": [

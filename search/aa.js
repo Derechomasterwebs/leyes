@@ -219,6 +219,12 @@ window.BOE_SEARCH_SHARDS["aa"] = {
       "title26",
       "art-26-10",
       "Artículo 26.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2025-2145",
+      "title1",
+      "art-8",
+      "Artículo 8. Tasas."
     ]
   ],
   "aarhus": [

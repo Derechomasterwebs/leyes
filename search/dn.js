@@ -655,6 +655,12 @@ window.BOE_SEARCH_SHARDS["dn"] = {
       "title2",
       "art-11",
       "Artículo 11. Licencia de apertura."
+    ],
+    [
+      "BOE-A-2019-3309",
+      "title3",
+      "art-16",
+      "Artículo 16. Documentación general a aportar según la s"
     ]
   ],
   "dnsh": [
@@ -843,6 +849,12 @@ window.BOE_SEARCH_SHARDS["dn"] = {
       "title1",
       "art-13-ter",
       "Artículo 13 ter. Obligaciones vinculadas al Plan de Rec"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title2",
+      "art-25",
+      "Artículo 25. Asignación de iniciativas residenciales a "
     ]
   ],
   "dns": [

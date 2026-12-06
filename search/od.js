@@ -831,6 +831,30 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos del titular de la autorización."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title4",
+      "art-54",
+      "Artículo 54. Informe estadístico."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title5",
+      "art-62",
+      "Artículo 62. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-8608",
+      "title5",
+      "art-22",
+      "Artículo 22. Principios para la atención, apoyo y prote"
+    ],
+    [
+      "BOE-A-2019-466",
+      "title5",
+      "art-46",
+      "Artículo 46. Infracciones."
     ]
   ],
   "odontologo": [

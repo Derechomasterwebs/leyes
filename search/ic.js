@@ -2759,6 +2759,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title3",
       "art-74",
       "Artículo 74. Exenciones."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-63",
+      "Artículo 63. Instalaciones de acuicultura continental."
     ]
   ],
   "iconograficos": [
@@ -2791,6 +2797,38 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title3",
       "art-74",
       "Artículo 74. Exenciones."
+    ]
+  ],
+  "ica": [
+    [
+      "BOE-A-2013-1927",
+      "title3",
+      "art-45",
+      "Artículo 45. Creación y adscripción."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title3",
+      "art-46",
+      "Artículo 46. Finalidad."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title3",
+      "art-47",
+      "Artículo 47. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title3",
+      "art-50",
+      "Artículo 50. Presidencia."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title3",
+      "art-51",
+      "Artículo 51. Dirección General."
     ]
   ]
 };

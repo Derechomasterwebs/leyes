@@ -343,6 +343,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-74",
       "Artículo 74. Base imponible."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Decreto Legislativo 1/2004"
     ]
   ],
   "frecuencias": [
@@ -4551,6 +4563,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-53",
       "Artículo 53. Lugares de desembarco y descarga."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title8",
+      "art-140",
+      "Artículo 140. Actuaciones de información y promoción."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title3",
+      "art-9",
+      "Artículo 9. Contratación del sector público."
     ]
   ],
   "frontera": [
@@ -7929,6 +7953,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title3",
+      "art-7",
+      "Artículo 7. Devengo."
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title3",
+      "art-8",
+      "Artículo 8. Ultimación del régimen suspensivo."
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title8",
+      "art-16",
+      "Artículo 16. Irregularidades en la circulación en régim"
     ]
   ],
   "fraudulentos": [
@@ -8563,6 +8605,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-11",
       "Artículo 11. Concepto exportación."
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title3",
+      "art-7",
+      "Artículo 7. Devengo."
     ]
   ],
   "fronterizos": [
@@ -8865,6 +8913,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-8",
       "Artículo 8. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title5",
+      "art-37",
+      "Artículo 37. Exclusiones del horario comercial general."
     ]
   ],
   "fraudulentas": [
@@ -9301,6 +9355,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-42",
       "Artículo 42. Inteligencia artificial y robotización apl"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-22",
+      "Artículo 22. Prohibiciones de contratar."
     ]
   ],
   "frecuencia": [
@@ -10947,6 +11007,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-19",
       "Artículo 19. Derechos de naturaleza privada de la Hacie"
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title1",
+      "art-20",
+      "Artículo 20. Derechos de naturaleza privada de la Hacie"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title2",
+      "art-20",
+      "Artículo 20. Aplazamiento y fraccionamiento del pago."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title3",
+      "art-33",
+      "Artículo 33. Aplazamiento y fraccionamiento del pago."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-39",
+      "Artículo 39. Objeto del contrato."
     ]
   ],
   "frecuentes": [
@@ -11285,6 +11369,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-23",
       "Artículo 23. Información sobre contratación pública."
+    ],
+    [
+      "BOE-A-2018-5393",
+      "title1",
+      "art-9",
+      "Artículo 9. Solicitud de acceso a la información públic"
+    ],
+    [
+      "BOE-A-2018-5393",
+      "title2",
+      "art-25",
+      "Artículo 25. Transparencia organizativa e institucional"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-88",
+      "Artículo 88. Portal de Contratación de Navarra."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-119",
+      "Artículo 119. Junta de Contratación Pública."
     ]
   ],
   "francesa": [
@@ -12079,6 +12187,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title13",
       "art-111",
       "Artículo 111. Obligaciones de los sujetos pasivos acogi"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title5",
+      "art-52",
+      "Artículo 52. Requisitos para la inscripción en el Regis"
     ]
   ],
   "frio": [
@@ -12645,6 +12759,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title11",
       "art-54",
       "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title2",
+      "art-7",
+      "Artículo 7. Libertad de ejercicio y títulos habilitante"
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title4",
+      "art-20",
+      "Artículo 20. Impactos principales del cambio climático."
     ]
   ],
   "fronteriza": [
@@ -13183,6 +13309,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-451-22",
       "Artículo 451-22. Inoficiosidad legitimaria."
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title3",
+      "art-7",
+      "Artículo 7. Devengo."
     ]
   ],
   "frutos": [
@@ -14441,6 +14573,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-97",
       "Artículo 97. Instrumentos de organización y gestión."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-84",
+      "Artículo 84. Evaluación de los planes, programas y proy"
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-18",
+      "Artículo 18. Protección de los hábitats y otros element"
     ]
   ],
   "frutas": [
@@ -15833,6 +15977,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 1/2011, de 21 de ene"
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title3",
+      "art-8",
+      "Artículo 8. Ultimación del régimen suspensivo."
     ]
   ],
   "frances": [
@@ -18239,6 +18389,36 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-79",
       "Artículo 79. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title6",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title2",
+      "art-25",
+      "Artículo 25. Subsanación."
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title2",
+      "art-35",
+      "Artículo 35. Extinción."
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title4",
+      "art-52",
+      "Artículo 52. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-55",
+      "Artículo 55. Limitaciones y prohibiciones en beneficio "
     ]
   ],
   "fraccionados": [
@@ -19949,6 +20129,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-32",
       "Artículo 32. Liquidación y pago."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-26",
+      "Artículo 26. Categorías de especies amenazadas."
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title2",
+      "art-4",
+      "Artículo 4. Conceptos y definiciones de labores del tab"
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 9/2005, de 29 de dic"
     ]
   ],
   "franjas": [
@@ -20497,6 +20695,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-48",
       "Artículo 48. Clases de servicios de transporte a la dem"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-77",
+      "Artículo 77. Medidas de seguridad y defensa de los mont"
     ]
   ],
   "frustrar": [
@@ -20583,6 +20787,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-40",
       "Artículo 40. El personal inspector."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title10",
+      "art-59",
+      "Artículo 59. Actas e informes."
     ]
   ],
   "fraccionamiento": [
@@ -22041,6 +22251,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-49",
       "Artículo 49. Actividades y usos prohibidos."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title3",
+      "art-30",
+      "Artículo 30. Órganos competentes para la gestión, liqui"
     ]
   ],
   "fraudulento": [
@@ -22893,6 +23109,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-154",
       "Artículo 154. Objeto, ámbito de actuación y operaciones"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title5",
+      "art-44",
+      "Artículo 44. Cuota tributaria."
     ]
   ],
   "frenado": [
@@ -23315,6 +23537,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-31",
       "Artículo 31. Medidas en materia de subvenciones y contr"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-114",
+      "Artículo 114. Catálogo de los hábitats en peligro de de"
     ]
   ],
   "frutales": [
@@ -23467,6 +23695,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-69",
+      "Artículo 69. Apoyo a los sectores agrícola, ganadero, p"
     ]
   ],
   "fructificaciones": [
@@ -24075,6 +24309,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-97",
       "Artículo 97. Instrumentos de organización y gestión."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title3",
+      "art-40",
+      "Artículo 40. Dedicación del profesorado universitario."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title5",
+      "art-81",
+      "Artículo 81. Modificación de la cubierta vegetal y dive"
     ]
   ],
   "fracturacion": [
@@ -24165,6 +24411,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de la Ley 11/2006, de 11 de di"
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title5",
+      "art-92",
+      "Artículo 92. Aplicación de los ingresos y gastos proven"
     ]
   ],
   "fraccionario": [
@@ -24209,6 +24461,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de la Ley 11/2006, de 11 de di"
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title5",
+      "art-92",
+      "Artículo 92. Aplicación de los ingresos y gastos proven"
     ]
   ],
   "fragmentarse": [
@@ -24241,6 +24499,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-95",
       "Artículo 95. Emisiones de valores."
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title5",
+      "art-94",
+      "Artículo 94. Emisión de valores."
     ]
   ],
   "frob": [
@@ -25751,6 +26015,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-23",
       "Artículo 23. Estudio de Integración Paisajística para a"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-23",
+      "Artículo 23. Reserva natural."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-43",
+      "Artículo 43. Apoyo a la vida en soledad no deseada o en"
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title1",
+      "art-3",
+      "Artículo 3. De las situaciones de exclusión, vulnerabil"
     ]
   ],
   "franquicias": [
@@ -25897,6 +26179,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-92",
       "Artículo 92. Naturaleza."
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title2",
+      "art-6",
+      "Artículo 6. Exenciones."
     ]
   ],
   "fruncirse": [
@@ -26227,6 +26515,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-146",
       "Artículo 146."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-22",
+      "Artículo 22. Infraestructuras y barreras a la circulaci"
     ]
   ],
   "fregeneda": [
@@ -26645,6 +26939,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-1999-23524",
+      "title4",
+      "art-29",
+      "Artículo 29. Flora y fauna."
+    ],
+    [
+      "BOE-A-1999-23524",
+      "title6",
+      "art-41",
+      "Artículo 41. Infracciones administrativas respecto de l"
     ]
   ],
   "fringilidas": [
@@ -26805,6 +27111,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-3-8",
       "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "freir": [
@@ -26989,6 +27301,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-64",
       "Artículo 64. Promoción de los productos pesqueros."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-85",
+      "Artículo 85. Cuota tributaria."
     ]
   ],
   "franquista": [
@@ -27309,6 +27627,132 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-41",
       "Artículo 41. Del grupo de trabajo o comisión independie"
+    ],
+    [
+      "BOE-A-2019-858",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2019-858",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de víctimas canarias."
+    ],
+    [
+      "BOE-A-2019-858",
+      "title2",
+      "art-3",
+      "Artículo 3. Registro de víctimas canarias de la Guerra "
+    ],
+    [
+      "BOE-A-2019-858",
+      "title2",
+      "art-8",
+      "Artículo 8. Banco de ADN humano."
+    ],
+    [
+      "BOE-A-2019-858",
+      "title3",
+      "art-13",
+      "Artículo 13. Retirada de simbología franquista."
+    ],
+    [
+      "BOE-A-2019-858",
+      "title3",
+      "art-14",
+      "Artículo 14. Anulación de distinciones, nombramientos, "
+    ],
+    [
+      "BOE-A-2019-858",
+      "title4",
+      "art-15",
+      "Artículo 15. Documentos de la memoria histórica de Cana"
+    ],
+    [
+      "BOE-A-2019-858",
+      "title4",
+      "art-18",
+      "Artículo 18. Lugares y monumentos para el conocimiento "
+    ],
+    [
+      "BOE-A-2007-20348",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2007-20348",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title2",
+      "art-6",
+      "Artículo 6. Consideración de víctimas."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-12",
+      "Artículo 12. Exhumaciones."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-15",
+      "Artículo 15. Dignificación de fosas comunes."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-23",
+      "Artículo 23. Identificación, interpretación, señalizaci"
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-24",
+      "Artículo 24. Documentos de la memoria democrática."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-28",
+      "Artículo 28. Ámbito educativo."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-31",
+      "Artículo 31. Elementos contrarios a la memoria democrát"
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-32",
+      "Artículo 32. Procedimiento para su eliminación."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title5",
+      "art-46",
+      "Artículo 46. Infracciones."
     ]
   ],
   "franquistas": [
@@ -27341,6 +27785,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-25",
       "Artículo 25. Retirada de símbolos, leyendas y menciones"
+    ],
+    [
+      "BOE-A-2019-858",
+      "title2",
+      "art-11",
+      "Artículo 11. Comisión Técnica de la Memoria Histórica."
+    ],
+    [
+      "BOE-A-2019-858",
+      "title3",
+      "art-12",
+      "Artículo 12. Catálogo de símbolos, calles, monumentos y"
     ]
   ],
   "franquismo": [
@@ -27433,6 +27889,48 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-32",
       "Artículo 32. Elementos contrarios a la Memoria Históric"
+    ],
+    [
+      "BOE-A-2019-858",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de víctimas canarias."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title2",
+      "art-7",
+      "Artículo 7. Censo de memoria democrática de Aragón."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-13",
+      "Artículo 13. Protocolo de exhumación y convenios."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-23",
+      "Artículo 23. Identificación, interpretación, señalizaci"
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-28",
+      "Artículo 28. Ámbito educativo."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-31",
+      "Artículo 31. Elementos contrarios a la memoria democrát"
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-33",
+      "Artículo 33. Incumplimiento de la obligación de elimina"
     ]
   ],
   "fragiles": [
@@ -27513,6 +28011,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-22",
       "Artículo 22. Zonificación de los espacios naturales pro"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-21",
+      "Artículo 21. Concepto de espacio natural protegido."
     ]
   ],
   "fragmentarios": [
@@ -27709,6 +28213,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-42",
       "Artículo 42. Bienes muebles integrantes del Patrimonio "
+    ],
+    [
+      "BOE-A-1999-23524",
+      "title6",
+      "art-41",
+      "Artículo 41. Infracciones administrativas respecto de l"
     ]
   ],
   "friccion": [
@@ -28457,6 +28967,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-57",
       "Artículo 57. Gestión de la demanda."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title4",
+      "art-55",
+      "Artículo 55. Gestión de la demanda."
     ]
   ],
   "franquearlas": [
@@ -28595,6 +29111,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-6",
       "Artículo 6. Requerimientos territoriales."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-24",
+      "Artículo 24. Parque."
     ]
   ],
   "fragancias": [
@@ -28783,6 +29305,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title29",
       "art-29-23",
       "Artículo 29.3-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-10",
+      "Artículo 10. Tipos tributarios, cuotas fijas, devengo, "
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del Texto Refundido de las Dis"
     ]
   ],
   "francobordo": [
@@ -30109,6 +30643,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title14",
       "art-143",
       "Artículo 143. Protección de frezaderos y zonas de alevi"
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-7",
+      "Artículo 7. Régimen general de protección."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-63",
+      "Artículo 63. Instalaciones de acuicultura continental."
     ]
   ],
   "freza": [

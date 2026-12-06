@@ -8263,6 +8263,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-61",
       "Artículo 61. Modificación de la Ley 2/2016, de 10 de fe"
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title4",
+      "art-44",
+      "Artículo 44. Adecuación de las redes eléctricas."
     ]
   ],
   "nombrara": [
@@ -13743,6 +13749,36 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-39",
       "Artículo 39. Intervención del servicio."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title11",
+      "art-137",
+      "Artículo 137. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title11",
+      "art-138",
+      "Artículo 138. Sanciones administrativas."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title5",
+      "art-61",
+      "Artículo 61. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-55",
+      "Artículo 55. Limitaciones y prohibiciones en beneficio "
+    ],
+    [
+      "BOE-A-2003-8336",
+      "title7",
+      "art-58",
+      "Artículo 58. Sanciones."
     ]
   ],
   "normalidad": [
@@ -14315,6 +14351,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-31",
       "Artículo 31. Acciones de recuperación."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title10",
+      "art-165",
+      "Artículo 165. Zonas catastróficas."
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title2",
+      "art-5",
+      "Artículo 5. Actuaciones básicas."
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title2",
+      "art-10",
+      "Artículo 10. Planes territoriales."
     ]
   ],
   "notificado": [
@@ -25129,6 +25183,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-172",
       "Artículo 172. Diligencias previas."
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title10",
+      "art-159",
+      "Artículo 159. Diligencias previas."
     ]
   ],
   "notaria": [
@@ -25527,6 +25587,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-91",
       "Artículo 91. Parcelación urbanística."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title6",
+      "art-84",
+      "Artículo 84. Ejercicio del derecho de tanteo y retracto"
     ]
   ],
   "notificar": [
@@ -29017,6 +29083,36 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-23",
       "Artículo 23. Prohibiciones."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title4",
+      "art-38",
+      "Artículo 38. Alumbrado público."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title2",
+      "art-17",
+      "Artículo 17. Venta o prestación de servicios mediante m"
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title5",
+      "art-37",
+      "Artículo 37. Exclusiones del horario comercial general."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-79",
+      "Artículo 79. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-169",
+      "Artículo 169. Cuota tributaria."
     ]
   ],
   "noche": [
@@ -29445,6 +29541,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title10",
       "art-61",
       "Artículo 61. Retribuciones complementarias."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title5",
+      "art-37",
+      "Artículo 37. Exclusiones del horario comercial general."
     ]
   ],
   "normalmente": [
@@ -38119,6 +38221,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-13",
       "Artículo 13. Decretos de estructuras orgánicas."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "nomenclatura": [
@@ -41065,6 +41173,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-5",
       "Artículo 5. Contenido del Patrimonio Documental."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title6",
+      "art-73",
+      "Artículo 73. Colaboración notarial y colaboración de la"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title6",
+      "art-76",
+      "Artículo 76. Otorgamiento de escritura pública de venta"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title9",
+      "art-105",
+      "Artículo 105. Obligación de información en las actuacio"
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title3",
+      "art-15",
+      "Artículo 15. Normas de gestión."
     ]
   ],
   "nombren": [
@@ -41205,6 +41337,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-3",
       "Artículo 3. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2018-5393",
+      "title1",
+      "art-4",
+      "Artículo 4. Sujetos obligados."
     ]
   ],
   "nota": [
@@ -44467,6 +44605,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title14",
       "art-144",
       "Artículo 144. Gestión de caudales y volúmenes hidráulic"
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "notificarlo": [
@@ -45057,6 +45201,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-43",
       "Artículo 43. Conflicto de intereses."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-73",
+      "Artículo 73. Instrumentos de gestión forestal sostenibl"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title8",
+      "art-148",
+      "Artículo 148. Requisitos para la venta directa."
     ]
   ],
   "normalizados": [
@@ -46785,6 +46941,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-164",
       "Artículo 164. Tramitación de Planes Parciales y Especia"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-85",
+      "Artículo 85. Aplicación del sistema dinámico de compra."
     ]
   ],
   "notoriamente": [
@@ -47381,6 +47543,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-105",
       "Artículo 105. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title2",
+      "art-48",
+      "Artículo 48. Régimen especial."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title8",
+      "art-184",
+      "Artículo 184. Utilización de los bienes patrimoniales."
     ]
   ],
   "notifican": [
@@ -47981,6 +48155,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-85",
       "Artículo 85."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title7",
+      "art-136",
+      "Artículo 136. Clases de votaciones."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 3/2002, de 20 de may"
     ]
   ],
   "notificados": [
@@ -49673,6 +49859,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-53",
       "Artículo 53. Cooperación al desarrollo y proyectos de a"
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios informadores del sistema univers"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title6",
+      "art-108",
+      "Artículo 108. Unidad mínima de cultivo y forestal."
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title2",
+      "art-6",
+      "Artículo 6. Exenciones."
     ]
   ],
   "noches": [
@@ -49729,6 +49933,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-25",
       "Artículo 25. Derechos."
+    ],
+    [
+      "BOE-A-2025-2145",
+      "title1",
+      "art-12",
+      "Artículo 12. Hecho imponible."
     ]
   ],
   "notas": [
@@ -50939,6 +51149,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-2",
       "Artículo 2. Capital."
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-1",
+      "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
     ]
   ],
   "noniesdecies": [
@@ -51807,6 +52023,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-5",
       "Artículo 5. Deducciones en la cuota íntegra autonómica "
+    ],
+    [
+      "BOE-A-1987-9475",
+      "title6",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1987-9475",
+      "title7",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-2019-750",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley Foral 10/2010, de 10"
     ]
   ],
   "nonies": [
@@ -52477,6 +52711,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-28",
       "Artículo 28. Competencias del Consejo de Gobierno para "
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-88",
+      "Artículo 88. Efectos."
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title2",
+      "art-10",
+      "Artículo 10. Naturaleza."
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title2",
+      "art-43",
+      "Artículo 43. Complemento a las pensiones no contributiv"
     ]
   ],
   "notoria": [
@@ -53199,6 +53451,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-35",
       "Artículo 35. Cese."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-25",
+      "Artículo 25. Monumento natural."
     ]
   ],
   "nombrarse": [
@@ -53459,6 +53717,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-10",
       "Artículo 10. Beneficiarios."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title10",
+      "art-64",
+      "Artículo 64. Instrucción."
     ]
   ],
   "nombradas": [
@@ -56263,6 +56527,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-30",
       "Artículo 30. Derecho al consentimiento informado."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title2",
+      "art-24",
+      "Artículo 24. Cambio de capitalidad."
+    ],
+    [
+      "BOE-A-2003-7404",
+      "title9",
+      "art-56",
+      "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-54",
+      "Artículo 54. Confidencialidad y sigilo."
     ]
   ],
   "normalizadoras": [
@@ -60615,6 +60897,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-16",
       "Artículo 16. Transmisión de los títulos habilitantes."
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-7",
+      "Artículo 7. Tipos de gravamen en la modalidad de Actos "
     ]
   ],
   "notoriedad": [
@@ -60893,6 +61181,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-98",
       "Artículo 98. Reducción de plazos."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "nobiliarios": [
@@ -62241,6 +62535,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-39",
       "Artículo 39. Acta de reorganización de la propiedad."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title6",
+      "art-84",
+      "Artículo 84. Ejercicio del derecho de tanteo y retracto"
     ]
   ],
   "notificase": [
@@ -62373,6 +62673,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-31",
       "Artículo 31. Prohibición de derribo y expedientes de ru"
+    ],
+    [
+      "BOE-A-2007-15545",
+      "title4",
+      "art-38",
+      "Artículo 38. Responsabilidad de las infracciones."
     ]
   ],
   "notare": [
@@ -62945,6 +63251,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-59",
       "Artículo 59. Tratamientos obligatorios."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title12",
+      "art-195",
+      "Artículo 195. Criterios de graduación y régimen de sanc"
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-22",
+      "Artículo 22. Infraestructuras y barreras a la circulaci"
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "nociva": [
@@ -63725,6 +64049,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-61",
       "Artículo 61. Deducción por la realización de actividade"
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title3",
+      "art-51",
+      "Artículo 51. Profesorado visitante y profesorado singul"
     ]
   ],
   "novedosas": [
@@ -64121,6 +64451,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-5",
       "Artículo 5. Ámbito territorial de los colegios."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-75",
+      "Artículo 75. Áreas protegidas por instrumentos internac"
     ]
   ],
   "nocturna": [
@@ -64291,6 +64627,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-6",
       "Artículo 6. Derechos específicos de las personas usuari"
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-55",
+      "Artículo 55. Limitaciones y prohibiciones en beneficio "
+    ],
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-79",
+      "Artículo 79. Cuota tributaria."
     ]
   ],
   "novatorios": [
@@ -67801,6 +68149,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-76",
+      "Artículo 76. Fomento del empleo y apoyo a la emprendedu"
     ]
   ],
   "nofin": [
@@ -68117,6 +68471,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-58-novies",
       "Artículo 58 novies. Seguimiento y control de la activid"
+    ],
+    [
+      "BOE-A-2020-5648",
+      "title1",
+      "art-3",
+      "Artículo 3. Reducciones en los tipos de gravamen de los"
     ]
   ],
   "norminativa": [
@@ -68327,6 +68687,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title2",
+      "art-54",
+      "Artículo 54. Transferencias de crédito."
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title8",
+      "art-132",
+      "Artículo 132. No sujeción a la fiscalización previa."
     ]
   ],
   "nodales": [
@@ -68349,6 +68721,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-62",
       "Artículo 62. Supuestos especiales de cambio de activida"
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title5",
+      "art-81",
+      "Artículo 81. Modificación de la cubierta vegetal y dive"
     ]
   ],
   "normaliza": [

@@ -1,7 +1,7 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-06T06:06:39.084349+00:00",
-  "totalNormas": 3630,
+  "actualizado": "2026-12-06T06:35:18.066101+00:00",
+  "totalNormas": 3680,
   "meta": {},
   "normas": {
     "BOE-A-2014-318": {
@@ -467500,6 +467500,8489 @@ window.BOE_CATALOGO = {
       "relevancia": 2,
       "alias": [
         "6/2006"
+      ]
+    },
+    "BOE-A-2026-6643": {
+      "idBoe": "BOE-A-2026-6643",
+      "titulo": "Ley 1/2026, de 20 de febrero, Universitaria para Andalucía.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20260220",
+      "fechaPublicacion": "20260323",
+      "fechaActualizacionBoe": "20260420T065824Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20260326",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-an/l/2026/02/20/1",
+      "indiceScript": "leyes/BOE-A-2026-6643/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 144,
+      "totalBloques": 11,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 144,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-6643 (vigencia 2026-03-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Sistema universitario andaluz.",
+          "nota": "Ref. BOE-A-2026-6643 (vigencia 2026-03-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principios informadores del sistema universitario andaluz.",
+          "nota": "Ref. BOE-A-2026-6643 (vigencia 2026-03-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2026-6643 (vigencia 2026-03-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Funciones, reserva de actividad y de denominación.",
+          "nota": "Ref. BOE-A-2026-6643 (vigencia 2026-03-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Prerrogativas y potestades de las universidades públicas de Andalucía.",
+          "nota": "Ref. BOE-A-2026-6643 (vigencia 2026-03-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Docencia, investigación y transferencia de conocimiento.",
+          "nota": "Ref. BOE-A-2026-6643 (vigencia 2026-03-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Docencia universitaria.",
+          "nota": "Ref. BOE-A-2026-6643 (vigencia 2026-03-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Formación docente.",
+          "nota": "Ref. BOE-A-2026-6643 (vigencia 2026-03-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Evaluación de la docencia.",
+          "nota": "Ref. BOE-A-2026-6643 (vigencia 2026-03-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Enseñanzas y planes de estudios.",
+          "nota": "Ref. BOE-A-2026-6643 (vigencia 2026-03-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Modalidades de impartición de las enseñanzas universitarias.",
+          "nota": "Ref. BOE-A-2026-6643 (vigencia 2026-03-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Competencia lingüística.",
+          "nota": "Ref. BOE-A-2026-6643 (vigencia 2026-03-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Implantación y supresión de títulos universitarios oficiales.",
+          "nota": "Ref. BOE-A-2026-6643 (vigencia 2026-03-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Títulos universitarios propios.",
+          "nota": "Ref. BOE-A-2026-6643 (vigencia 2026-03-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Microcredenciales.",
+          "nota": "Ref. BOE-A-2026-6643 (vigencia 2026-03-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Investigación.",
+          "nota": "Ref. BOE-A-2026-6643 (vigencia 2026-03-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Estructuras de investigación.",
+          "nota": "Ref. BOE-A-2026-6643 (vigencia 2026-03-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Personal para proyectos concretos de investigación.",
+          "nota": "Ref. BOE-A-2026-6643 (vigencia 2026-03-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Personal investigador en formación.",
+          "nota": "Ref. BOE-A-2026-6643 (vigencia 2026-03-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Transferencia e intercambio del conocimiento e innovación.",
+          "nota": "Ref. BOE-A-2026-6643 (vigencia 2026-03-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Entidades o empresas basadas en el conocimiento.",
+          "nota": "Ref. BOE-A-2026-6643 (vigencia 2026-03-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Ciencia abierta y ciudadana.",
+          "nota": "Ref. BOE-A-2026-6643 (vigencia 2026-03-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Participación del sistema público universitario andaluz en la compra pública de innovación.",
+          "nota": "Ref. BOE-A-2026-6643 (vigencia 2026-03-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Composición de la comunidad universitaria.",
+          "nota": "Ref. BOE-A-2026-6643 (vigencia 2026-03-26)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2026"
+      ]
+    },
+    "BOE-A-2019-3911": {
+      "idBoe": "BOE-A-2019-3911",
+      "titulo": "Ley 3/2019, de 31 de enero, Agraria de las Illes Balears.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20190131",
+      "fechaPublicacion": "20190319",
+      "fechaActualizacionBoe": "20260417T074102Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20190301",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ib/l/2019/01/31/3",
+      "indiceScript": "leyes/BOE-A-2019-3911/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 201,
+      "totalBloques": 12,
+      "articulosConHistorial": 8,
+      "modificadosUltimaPasada": 201,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2019-3911 (vigencia 2019-03-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito material.",
+          "nota": "Ref. BOE-A-2019-3911 (vigencia 2019-03-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2019-3911 (vigencia 2019-03-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Insularidad.",
+          "nota": "Ref. BOE-A-2019-3911 (vigencia 2019-03-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Definiciones.",
+          "nota": "Se modifica el apartado 1.c) 6 por la disposición final 2 de la Ley 2/2025, de 18 de junio. Ref. BOE-A-2025-14461",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Objetivos.",
+          "nota": "Ref. BOE-A-2019-3911 (vigencia 2019-03-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Libertad de ejercicio y títulos habilitantes.",
+          "nota": "Ref. BOE-A-2019-3911 (vigencia 2019-03-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Derechos y deberes agrarios de los propietarios de suelo rústico.",
+          "nota": "Ref. BOE-A-2019-3911 (vigencia 2019-03-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Declaración responsable de inicio de la actividad agraria.",
+          "nota": "Ref. BOE-A-2019-3911 (vigencia 2019-03-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Efectos.",
+          "nota": "Ref. BOE-A-2019-3911 (vigencia 2019-03-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Exenciones.",
+          "nota": "Se modifica el apartado 1 por el art. 11.3 de la Ley 7/2024, de 11 de diciembre. Ref. BOE-A-2025-720#a1-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Los registros insulares agrarios.",
+          "nota": "Ref. BOE-A-2019-3911 (vigencia 2019-03-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Clasificación de las explotaciones que deben incluirse en los registros agrarios.",
+          "nota": "Ref. BOE-A-2019-3911 (vigencia 2019-03-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. El Registro interinsular agrario.",
+          "nota": "Ref. BOE-A-2019-3911 (vigencia 2019-03-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Derechos.",
+          "nota": "Ref. BOE-A-2019-3911 (vigencia 2019-03-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Obligaciones.",
+          "nota": "Ref. BOE-A-2019-3911 (vigencia 2019-03-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Competencias reglamentarias.",
+          "nota": "Ref. BOE-A-2019-3911 (vigencia 2019-03-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Competencias ejecutivas.",
+          "nota": "Ref. BOE-A-2019-3911 (vigencia 2019-03-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Promoción de la actividad agraria en el ámbito local.",
+          "nota": "Ref. BOE-A-2019-3911 (vigencia 2019-03-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Actividad de fomento.",
+          "nota": "Ref. BOE-A-2019-3911 (vigencia 2019-03-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Relaciones entre la Administración de la comunidad autónoma de las Illes Balears y los consejos insulares.",
+          "nota": "Ref. BOE-A-2019-3911 (vigencia 2019-03-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Cooperación o colaboración interadministrativa.",
+          "nota": "Ref. BOE-A-2019-3911 (vigencia 2019-03-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Coordinación interadministrativa.",
+          "nota": "Ref. BOE-A-2019-3911 (vigencia 2019-03-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Conferencia Sectorial de Consejeros Competentes en Materia Agraria.",
+          "nota": "Ref. BOE-A-2019-3911 (vigencia 2019-03-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Denominación.",
+          "nota": "Ref. BOE-A-2019-3911 (vigencia 2019-03-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2019"
+      ]
+    },
+    "BOE-A-2019-13519": {
+      "idBoe": "BOE-A-2019-13519",
+      "titulo": "Ley 5/2019, de 2 de agosto, del patrimonio natural y de la biodiversidad de Galicia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20190802",
+      "fechaPublicacion": "20190924",
+      "fechaActualizacionBoe": "20260417T073033Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20190827",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ga/l/2019/08/02/5",
+      "indiceScript": "leyes/BOE-A-2019-13519/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 136,
+      "totalBloques": 4,
+      "articulosConHistorial": 14,
+      "modificadosUltimaPasada": 136,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2019-13519 (vigencia 2019-08-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Principios generales.",
+          "nota": "Ref. BOE-A-2019-13519 (vigencia 2019-08-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Se modifica el apartado 25 por el art. 10.1 de la Ley 4/2021, de 28 de enero. Ref. BOE-A-2021-4633",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Competencias de la Comunidad Autónoma de Galicia.",
+          "nota": "Se modifica por el art. 10.2 de la Ley 4/2021, de 28 de enero. Ref. BOE-A-2021-4633",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Deberes de conservación.",
+          "nota": "Ref. BOE-A-2019-13519 (vigencia 2019-08-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Mecanismos de colaboración y cooperación.",
+          "nota": "Ref. BOE-A-2019-13519 (vigencia 2019-08-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Estrategia gallega de educación ambiental.",
+          "nota": "Ref. BOE-A-2019-13519 (vigencia 2019-08-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Información.",
+          "nota": "Ref. BOE-A-2019-13519 (vigencia 2019-08-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Participación pública.",
+          "nota": "Ref. BOE-A-2019-13519 (vigencia 2019-08-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Financiación.",
+          "nota": "Ref. BOE-A-2019-13519 (vigencia 2019-08-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Ayudas.",
+          "nota": "Ref. BOE-A-2019-13519 (vigencia 2019-08-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Actuaciones vinculadas con usos recreativos, deportivos y turísticos.",
+          "nota": "Ref. BOE-A-2019-13519 (vigencia 2019-08-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Control de las plagas ocasionadas por la fauna silvestre autóctona.",
+          "nota": "Se modifica el apartado 1 por el art. 10.3 de la Ley 4/2021, de 28 de enero. Ref. BOE-A-2021-4633",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Protección de la avifauna y de los quirópteros contra la colisión y electrocución en líneas eléctricas.",
+          "nota": "Ref. BOE-A-2019-13519 (vigencia 2019-08-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Protección de la avifauna y de los quirópteros en el desarrollo del sector eólico.",
+          "nota": "Ref. BOE-A-2019-13519 (vigencia 2019-08-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Actuaciones agrícolas.",
+          "nota": "Ref. BOE-A-2019-13519 (vigencia 2019-08-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Actuaciones forestales.",
+          "nota": "Ref. BOE-A-2019-13519 (vigencia 2019-08-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Reestructuración parcelaria.",
+          "nota": "Ref. BOE-A-2019-13519 (vigencia 2019-08-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Planificación sectorial del aprovechamiento de los recursos naturales.",
+          "nota": "Ref. BOE-A-2019-13519 (vigencia 2019-08-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Garantía financiera.",
+          "nota": "Ref. BOE-A-2019-13519 (vigencia 2019-08-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Concepto de espacio natural protegido.",
+          "nota": "Ref. BOE-A-2019-13519 (vigencia 2019-08-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Categorías de espacios naturales protegidos.",
+          "nota": "Ref. BOE-A-2019-13519 (vigencia 2019-08-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Reserva natural.",
+          "nota": "Ref. BOE-A-2019-13519 (vigencia 2019-08-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Parque.",
+          "nota": "Ref. BOE-A-2019-13519 (vigencia 2019-08-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Monumento natural.",
+          "nota": "Ref. BOE-A-2019-13519 (vigencia 2019-08-27)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2019"
+      ]
+    },
+    "BOE-A-1986-14184": {
+      "idBoe": "BOE-A-1986-14184",
+      "titulo": "Ley 2/1986, de 19 de abril, del juego y apuestas, de la Comunidad Autónoma de Andalucía.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "19860419",
+      "fechaPublicacion": "19860603",
+      "fechaActualizacionBoe": "20260417T064101Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19860515",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-an/l/1986/04/19/2",
+      "indiceScript": "leyes/BOE-A-1986-14184/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 46,
+      "totalBloques": 10,
+      "articulosConHistorial": 19,
+      "modificadosUltimaPasada": 46,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Ref. BOE-A-1986-14184 (vigencia 1986-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Se modifica por el art. único.1 del Decreto-ley 6/2019, de 17 de diciembre. Ref. BOJA-b-2019-90590",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Se modifica el apartado 2 por la disposición final 8.1 de la Ley 7/2013, de 23 de diciembre. Ref. BOE-A-2014-592",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4.",
+          "nota": "Se modifica por la disposición final 8.2 de la Ley 7/2013, de 23 de diciembre. Ref. BOE-A-2014-592",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5.",
+          "nota": "Ref. BOE-A-1986-14184 (vigencia 1986-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6.",
+          "nota": "Ref. BOE-A-1986-14184 (vigencia 1986-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7.",
+          "nota": "Se modifica por el art. único.2 del Decreto-ley 6/2019, de 17 de diciembre. Ref. BOJA-b-2019-90590",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8.",
+          "nota": "Ref. BOE-A-1986-14184 (vigencia 1986-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9.",
+          "nota": "Se modifica por el art. único.3 del Decreto-ley 6/2019, de 17 de diciembre. Ref. BOJA-b-2019-90590",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10.",
+          "nota": "Se modifica por el art. único.4 del Decreto-ley 6/2019, de 17 de diciembre. Ref. BOJA-b-2019-90590",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11.",
+          "nota": "Se modifica el apartado 4 por la disposición final 8.4 de la Ley 7/2013, de 23 de diciembre. Ref. BOE-A-2014-592",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12.",
+          "nota": "Ref. BOE-A-1986-14184 (vigencia 1986-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13.",
+          "nota": "Se modifica el apartado 1 por el art. único.5 del Decreto-ley 6/2019, de 17 de diciembre. Ref. BOJA-b-2019-90590",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14.",
+          "nota": "Se deroga, con efectos de 1 de enero de 2013, por la disposición derogatoria 2.c) de la Ley 7/2013, de 23 de diciembre. Ref. BOE-A-2014-592",
+          "derogado": true
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15.",
+          "nota": "Se modifica por la disposición final 8.5 de la Ley 7/2013, de 23 de diciembre. Ref. BOE-A-2014-592",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16.",
+          "nota": "Ref. BOE-A-1986-14184 (vigencia 1986-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17.",
+          "nota": "Ref. BOE-A-1986-14184 (vigencia 1986-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18.",
+          "nota": "Ref. BOE-A-1986-14184 (vigencia 1986-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19.",
+          "nota": "Se deroga el apartado 5, con efectos de 1 de enero de 2013, por la disposición derogatoria 2.c) de la Ley 7/2013, de 23 de diciembre. Ref. BOE-A-2014-592",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20.",
+          "nota": "Se modifica por la disposición final 8.6 de la Ley 7/2013, de 23 de diciembre. Ref. BOE-A-2014-592",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21.",
+          "nota": "Ref. BOE-A-1986-14184 (vigencia 1986-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22.",
+          "nota": "Se modifica el apartado 4 por el art. único.6 del Decreto-ley 6/2019, de 17 de diciembre. Ref. BOJA-b-2019-90590",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23.",
+          "nota": "Se modifica por el art. único.7 del Decreto-ley 6/2019, de 17 de diciembre. Ref. BOJA-b-2019-90590",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24.",
+          "nota": "Ref. BOE-A-1986-14184 (vigencia 1986-05-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25.",
+          "nota": "Se modifica por la disposición final 8.7 de la Ley 7/2013, de 23 de diciembre. Ref. BOE-A-2014-592",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/1986"
+      ]
+    },
+    "BOE-A-1984-11906": {
+      "idBoe": "BOE-A-1984-11906",
+      "titulo": "Ley 3/1984, de 25 de abril, sobre Régimen Jurídico del Gobierno y de la Administración de la Junta de Comunidades de Castilla-La Mancha.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "19840425",
+      "fechaPublicacion": "19840526",
+      "fechaActualizacionBoe": "20260417T063802Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19840508",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cm/l/1984/04/25/3",
+      "indiceScript": "leyes/BOE-A-1984-11906/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 45,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 45,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Se derogan por la disposición derogatoria de la Ley 7/1997, de 5 de septiembre. Ref. BOE-A-1997-21914.",
+          "derogado": true
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Se derogan por la disposición derogatoria de la Ley 7/1997, de 5 de septiembre. Ref. BOE-A-1997-21914.",
+          "derogado": true
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Se derogan por la disposición derogatoria de la Ley 7/1997, de 5 de septiembre. Ref. BOE-A-1997-21914.",
+          "derogado": true
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4.",
+          "nota": "Se derogan por la disposición derogatoria de la Ley 7/1997, de 5 de septiembre. Ref. BOE-A-1997-21914.",
+          "derogado": true
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5.",
+          "nota": "Se derogan por la disposición derogatoria de la Ley 7/1997, de 5 de septiembre. Ref. BOE-A-1997-21914.",
+          "derogado": true
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6.",
+          "nota": "Se derogan por la disposición derogatoria de la Ley 7/1997, de 5 de septiembre. Ref. BOE-A-1997-21914.",
+          "derogado": true
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7.",
+          "nota": "Se derogan por la disposición derogatoria de la Ley 7/1997, de 5 de septiembre. Ref. BOE-A-1997-21914.",
+          "derogado": true
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8.",
+          "nota": "Se derogan por la disposición derogatoria de la Ley 7/1997, de 5 de septiembre. Ref. BOE-A-1997-21914.",
+          "derogado": true
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9.",
+          "nota": "Se derogan por la disposición derogatoria de la Ley 7/1997, de 5 de septiembre. Ref. BOE-A-1997-21914.",
+          "derogado": true
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10.",
+          "nota": "Se derogan por la disposición derogatoria de la Ley 7/1997, de 5 de septiembre. Ref. BOE-A-1997-21914.",
+          "derogado": true
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11.",
+          "nota": "Se derogan por la disposición derogatoria de la Ley 7/1997, de 5 de septiembre. Ref. BOE-A-1997-21914.",
+          "derogado": true
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12.",
+          "nota": "Se derogan por la disposición derogatoria de la Ley 7/1997, de 5 de septiembre. Ref. BOE-A-1997-21914.",
+          "derogado": true
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13.",
+          "nota": "Se derogan por la disposición derogatoria de la Ley 7/1997, de 5 de septiembre. Ref. BOE-A-1997-21914.",
+          "derogado": true
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14.",
+          "nota": "Se derogan por la disposición derogatoria de la Ley 7/1997, de 5 de septiembre. Ref. BOE-A-1997-21914.",
+          "derogado": true
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15.",
+          "nota": "Se derogan por la disposición derogatoria de la Ley 7/1997, de 5 de septiembre. Ref. BOE-A-1997-21914.",
+          "derogado": true
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16.",
+          "nota": "Se derogan por la disposición derogatoria de la Ley 7/1997, de 5 de septiembre. Ref. BOE-A-1997-21914.",
+          "derogado": true
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17.",
+          "nota": "Se derogan por la disposición derogatoria de la Ley 7/1997, de 5 de septiembre. Ref. BOE-A-1997-21914.",
+          "derogado": true
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18.",
+          "nota": "Se derogan por la disposición derogatoria de la Ley 7/1997, de 5 de septiembre. Ref. BOE-A-1997-21914.",
+          "derogado": true
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19.",
+          "nota": "Se derogan por la disposición derogatoria de la Ley 7/1997, de 5 de septiembre. Ref. BOE-A-1997-21914.",
+          "derogado": true
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20.",
+          "nota": "Se derogan por la disposición derogatoria de la Ley 7/1997, de 5 de septiembre. Ref. BOE-A-1997-21914.",
+          "derogado": true
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21.",
+          "nota": "Se derogan por la disposición derogatoria de la Ley 7/1997, de 5 de septiembre. Ref. BOE-A-1997-21914.",
+          "derogado": true
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22.",
+          "nota": "Se derogan por la disposición derogatoria de la Ley 7/1997, de 5 de septiembre. Ref. BOE-A-1997-21914.",
+          "derogado": true
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23.",
+          "nota": "Se derogan por la disposición derogatoria de la Ley 7/1997, de 5 de septiembre. Ref. BOE-A-1997-21914.",
+          "derogado": true
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24.",
+          "nota": "Se derogan por la disposición derogatoria de la Ley 7/1997, de 5 de septiembre. Ref. BOE-A-1997-21914.",
+          "derogado": true
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25.",
+          "nota": "Se derogan por la disposición derogatoria de la Ley 7/1997, de 5 de septiembre. Ref. BOE-A-1997-21914.",
+          "derogado": true
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/1984"
+      ]
+    },
+    "BOE-A-2018-1549": {
+      "idBoe": "BOE-A-2018-1549",
+      "titulo": "Ley 8/2017, de 28 de diciembre, para garantizar los derechos, la igualdad de trato y no discriminación de las personas LGTBI y sus familiares en Andalucía.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20171228",
+      "fechaPublicacion": "20180206",
+      "fechaActualizacionBoe": "20260416T120039Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20180204",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-an/l/2017/12/28/8",
+      "indiceScript": "leyes/BOE-A-2018-1549/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 71,
+      "totalBloques": 5,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 71,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la ley.",
+          "nota": "Ref. BOE-A-2018-1549 (vigencia 2018-02-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2018-1549 (vigencia 2018-02-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Ref. BOE-A-2018-1549 (vigencia 2018-02-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios y efectividad de los derechos.",
+          "nota": "Ref. BOE-A-2018-1549 (vigencia 2018-02-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Tutela y apoyo institucional.",
+          "nota": "Ref. BOE-A-2018-1549 (vigencia 2018-02-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. El derecho a la igualdad de trato y no discriminación.",
+          "nota": "Ref. BOE-A-2018-1549 (vigencia 2018-02-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Medidas de acción positiva.",
+          "nota": "Ref. BOE-A-2018-1549 (vigencia 2018-02-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Cláusula general antidiscriminatoria.",
+          "nota": "Ref. BOE-A-2018-1549 (vigencia 2018-02-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Carácter transversal de las políticas públicas.",
+          "nota": "Ref. BOE-A-2018-1549 (vigencia 2018-02-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Plan de acción interdepartamental para la igualdad y no discriminación LGTBI.",
+          "nota": "Ref. BOE-A-2018-1549 (vigencia 2018-02-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Consejo Andaluz LGTBI.",
+          "nota": "Ref. BOE-A-2018-1549 (vigencia 2018-02-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Coordinación administrativa.",
+          "nota": "Ref. BOE-A-2018-1549 (vigencia 2018-02-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Actuaciones en el ámbito educativo.",
+          "nota": "Ref. BOE-A-2018-1549 (vigencia 2018-02-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Combatir el acoso escolar.",
+          "nota": "Ref. BOE-A-2018-1549 (vigencia 2018-02-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Planes y contenidos educativos.",
+          "nota": "Ref. BOE-A-2018-1549 (vigencia 2018-02-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Acciones de formación y divulgación.",
+          "nota": "Ref. BOE-A-2018-1549 (vigencia 2018-02-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Universidad.",
+          "nota": "Ref. BOE-A-2018-1549 (vigencia 2018-02-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Medidas de apoyo y protección en el ámbito social.",
+          "nota": "Ref. BOE-A-2018-1549 (vigencia 2018-02-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Servicios de asesoramiento y apoyo.",
+          "nota": "Ref. BOE-A-2018-1549 (vigencia 2018-02-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Personas jóvenes.",
+          "nota": "Ref. BOE-A-2018-1549 (vigencia 2018-02-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Personas mayores.",
+          "nota": "Ref. BOE-A-2018-1549 (vigencia 2018-02-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Personas con discapacidad.",
+          "nota": "Ref. BOE-A-2018-1549 (vigencia 2018-02-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Personas migrantes y refugiadas.",
+          "nota": "Ref. BOE-A-2018-1549 (vigencia 2018-02-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Atención a las personas LGTBI y sus familiares.",
+          "nota": "Ref. BOE-A-2018-1549 (vigencia 2018-02-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Protección de la diversidad familiar.",
+          "nota": "Ref. BOE-A-2018-1549 (vigencia 2018-02-04)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "8/2017"
+      ]
+    },
+    "BOE-A-2014-8608": {
+      "idBoe": "BOE-A-2014-8608",
+      "titulo": "Ley 2/2014, de 8 de julio, integral para la no discriminación por motivos de identidad de género y reconocimiento de los derechos de las personas transexuales de Andalucía.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20140708",
+      "fechaPublicacion": "20140809",
+      "fechaActualizacionBoe": "20260416T092539Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20140719",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-an/l/2014/07/08/2",
+      "indiceScript": "leyes/BOE-A-2014-8608/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 23,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 23,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2014-8608 (vigencia 2014-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Derecho a la autodeterminación de género.",
+          "nota": "Ref. BOE-A-2014-8608 (vigencia 2014-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Identidad de género.",
+          "nota": "Ref. BOE-A-2014-8608 (vigencia 2014-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ámbito de aplicación de la Ley.",
+          "nota": "Ref. BOE-A-2014-8608 (vigencia 2014-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Criterios generales de actuación.",
+          "nota": "Ref. BOE-A-2014-8608 (vigencia 2014-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Principio de no discriminación por motivos de identidad de género.",
+          "nota": "Ref. BOE-A-2014-8608 (vigencia 2014-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Medidas contra la transfobia.",
+          "nota": "Ref. BOE-A-2014-8608 (vigencia 2014-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Confidencialidad y respeto a la privacidad.",
+          "nota": "Ref. BOE-A-2014-8608 (vigencia 2014-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Documentación administrativa.",
+          "nota": "Ref. BOE-A-2014-8608 (vigencia 2014-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Asistencia sanitaria a través del Servicio Andaluz de Salud.",
+          "nota": "Ref. BOE-A-2014-8608 (vigencia 2014-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Formación de los profesionales clínicos.",
+          "nota": "Ref. BOE-A-2014-8608 (vigencia 2014-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Indicadores de seguimiento.",
+          "nota": "Ref. BOE-A-2014-8608 (vigencia 2014-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. No discriminación en el trabajo.",
+          "nota": "Ref. BOE-A-2014-8608 (vigencia 2014-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Políticas activas de ocupación.",
+          "nota": "Ref. BOE-A-2014-8608 (vigencia 2014-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Actuaciones respecto a la identidad de género de las personas en el ámbito educativo.",
+          "nota": "Ref. BOE-A-2014-8608 (vigencia 2014-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Combatir el acoso escolar.",
+          "nota": "Ref. BOE-A-2014-8608 (vigencia 2014-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Medidas para la inserción social.",
+          "nota": "Ref. BOE-A-2014-8608 (vigencia 2014-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Servicios de asesoramiento y apoyo.",
+          "nota": "Ref. BOE-A-2014-8608 (vigencia 2014-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Menores de edad.",
+          "nota": "Ref. BOE-A-2014-8608 (vigencia 2014-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Personas jóvenes.",
+          "nota": "Ref. BOE-A-2014-8608 (vigencia 2014-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Personas mayores.",
+          "nota": "Ref. BOE-A-2014-8608 (vigencia 2014-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Principios para la atención, apoyo y protección de las víctimas.",
+          "nota": "Ref. BOE-A-2014-8608 (vigencia 2014-07-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Acceso a los servicios de apoyo y protección de víctimas de violencia de género.",
+          "nota": "Ref. BOE-A-2014-8608 (vigencia 2014-07-19)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2014"
+      ]
+    },
+    "BOE-A-1987-9475": {
+      "idBoe": "BOE-A-1987-9475",
+      "titulo": "Ley 3/1987, de 30 de marzo, Electoral de Castilla y León.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "19870330",
+      "fechaPublicacion": "19870420",
+      "fechaActualizacionBoe": "20260415T120542Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19870402",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cl/l/1987/03/30/3",
+      "indiceScript": "leyes/BOE-A-1987-9475/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 51,
+      "totalBloques": 7,
+      "articulosConHistorial": 12,
+      "modificadosUltimaPasada": 51,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Ref. BOE-A-1987-9475 (vigencia 1987-04-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Ref. BOE-A-1987-9475 (vigencia 1987-04-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Se modifica el apartado 2 y se deja sin contenido el apartado 3 por la disposición final 1.1 y 2 de la Ley 3/2016, de 30 de noviembre. Ref. BOE-A-2016-12435#df.",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4.",
+          "nota": "Ref. BOE-A-1987-9475 (vigencia 1987-04-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5.",
+          "nota": "Se modifica el apartado 2 por la disposición final 1.3 de la Ley 3/2016, de 30 de noviembre. Ref. BOE-A-2016-12435#df.",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6.",
+          "nota": "Ref. BOE-A-1987-9475 (vigencia 1987-04-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7.",
+          "nota": "Ref. BOE-A-1987-9475 (vigencia 1987-04-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8.",
+          "nota": "Se modifica el apartado 1.b), se renumeran el 5 y 6 como 6 y 7 y se añande un apartado 5 por el art. único.1 a 3 de la Ley 4/1991, de 20 de marzo. Ref. BOE-A-1991-10366.",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9.",
+          "nota": "Ref. BOE-A-1987-9475 (vigencia 1987-04-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10.",
+          "nota": "Ref. BOE-A-1987-9475 (vigencia 1987-04-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11.",
+          "nota": "Ref. BOE-A-1987-9475 (vigencia 1987-04-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12.",
+          "nota": "Ref. BOE-A-1987-9475 (vigencia 1987-04-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13.",
+          "nota": "Ref. BOE-A-1987-9475 (vigencia 1987-04-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14.",
+          "nota": "Se modifica por el art. único.4 de la Ley 4/1991, de 20 de marzo. Ref. BOE-A-1991-10366.",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15.",
+          "nota": "Ref. BOE-A-1987-9475 (vigencia 1987-04-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16.",
+          "nota": "Se modifica el apartado 1 por el art. único.5 de la Ley 4/1991, de 20 de marzo. Ref. BOE-A-1991-10366.",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17.",
+          "nota": "Ref. BOE-A-1987-9475 (vigencia 1987-04-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18.",
+          "nota": "Ref. BOE-A-1987-9475 (vigencia 1987-04-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19.",
+          "nota": "Ref. BOE-A-1987-9475 (vigencia 1987-04-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20.",
+          "nota": "Ref. BOE-A-1987-9475 (vigencia 1987-04-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21.",
+          "nota": "Ref. BOE-A-1987-9475 (vigencia 1987-04-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22.",
+          "nota": "Ref. BOE-A-1987-9475 (vigencia 1987-04-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23.",
+          "nota": "Ref. BOE-A-1987-9475 (vigencia 1987-04-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24.",
+          "nota": "Ref. BOE-A-1987-9475 (vigencia 1987-04-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25.",
+          "nota": "Ref. BOE-A-1987-9475 (vigencia 1987-04-02)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/1987"
+      ]
+    },
+    "BOE-A-2019-5579": {
+      "idBoe": "BOE-A-2019-5579",
+      "titulo": "Ley 10/2019, de 22 de febrero, de cambio climático y transición energética.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20190222",
+      "fechaPublicacion": "20190413",
+      "fechaActualizacionBoe": "20260415T112438Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20190502",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ib/l/2019/02/22/10",
+      "indiceScript": "leyes/BOE-A-2019-5579/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 101,
+      "totalBloques": 7,
+      "articulosConHistorial": 19,
+      "modificadosUltimaPasada": 101,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2019-5579 (vigencia 2019-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Finalidades.",
+          "nota": "Ref. BOE-A-2019-5579 (vigencia 2019-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Políticas climáticas.",
+          "nota": "Ref. BOE-A-2019-5579 (vigencia 2019-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Definiciones.",
+          "nota": "Se deja sin efecto la adición de la letra ab) por Resolución de 2 de octubre de 2025, por la que se publica el acuerdo del Parlamento de las Illes Balears por el que se deroga el Decreto-ley 6/2025. Ref. BOIB-i-2025-90242",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. La Comisión Interdepartamental de Cambio Climático.",
+          "nota": "Ref. BOE-A-2019-5579 (vigencia 2019-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. El Consejo Balear del Clima.",
+          "nota": "Ref. BOE-A-2019-5579 (vigencia 2019-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Comité de Expertos para la Transición Energética y el Cambio Climático.",
+          "nota": "Ref. BOE-A-2019-5579 (vigencia 2019-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. El Instituto Balear de la Energía.",
+          "nota": "Se modifica el apartado 2 y se añaden los apartados 8 y 9 por la disposición final 7.1 y 2 de la Ley 4/2021, de 17 de diciembre de 2021. Ref. BOE-A-2022-230",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. La gestión energética en el sector público.",
+          "nota": "Ref. BOE-A-2019-5579 (vigencia 2019-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Naturaleza y contenido.",
+          "nota": "Ref. BOE-A-2019-5579 (vigencia 2019-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Marco estratégico de adaptación.",
+          "nota": "Ref. BOE-A-2019-5579 (vigencia 2019-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Objetivos de reducción de emisiones.",
+          "nota": "Ref. BOE-A-2019-5579 (vigencia 2019-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Presupuestos de carbono.",
+          "nota": "Ref. BOE-A-2019-5579 (vigencia 2019-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Objetivos de ahorro y eficiencia energética.",
+          "nota": "Ref. BOE-A-2019-5579 (vigencia 2019-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Penetración de energías renovables.",
+          "nota": "Ref. BOE-A-2019-5579 (vigencia 2019-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Actualización y territorialización de los objetivos.",
+          "nota": "Ref. BOE-A-2019-5579 (vigencia 2019-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Líneas estratégicas de actuación sectoriales.",
+          "nota": "Ref. BOE-A-2019-5579 (vigencia 2019-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Perspectiva climática.",
+          "nota": "Ref. BOE-A-2019-5579 (vigencia 2019-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Perspectiva climática en los presupuestos.",
+          "nota": "Ref. BOE-A-2019-5579 (vigencia 2019-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Perspectiva climática en los instrumentos de planificación.",
+          "nota": "Se modifica el apartado 2 por el art. 26.1 de la Ley 7/2024, de 11 de diciembre. Ref. BOE-A-2025-720#a2-8",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. El Plan Director Sectorial Energético.",
+          "nota": "Ref. BOE-A-2019-5579 (vigencia 2019-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Planes de acción municipales para el clima y la energía sostenible.",
+          "nota": "Ref. BOE-A-2019-5579 (vigencia 2019-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Evaluación ambiental.",
+          "nota": "Ref. BOE-A-2019-5579 (vigencia 2019-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Principios de actuación.",
+          "nota": "Ref. BOE-A-2019-5579 (vigencia 2019-05-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Emisiones no difusas.",
+          "nota": "Ref. BOE-A-2019-5579 (vigencia 2019-05-02)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "10/2019"
+      ]
+    },
+    "BOE-A-2020-4556": {
+      "idBoe": "BOE-A-2020-4556",
+      "titulo": "Decreto-ley 1/2020, de 18 de marzo, por el que se establecen medidas liberalizadoras de los horarios de apertura de las actividades comerciales habilitadas por el Real Decreto 463/2020, de 14 de marzo, por el que se declara el estado de alarma para la gestión de la situación de crisis sanitaria ocasionado por el COVID-19.",
+      "rango": "Decreto-ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20200318",
+      "fechaPublicacion": "20200422",
+      "fechaActualizacionBoe": "20260415T105343Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20200321",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ex/dl/2020/03/18/1",
+      "indiceScript": "leyes/BOE-A-2020-4556/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico",
+          "titulo": "Artículo único.",
+          "nota": "Ref. BOE-A-2020-4556 (vigencia 2020-03-21)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2020",
+        "463/2020"
+      ]
+    },
+    "BOE-A-2020-5648": {
+      "idBoe": "BOE-A-2020-5648",
+      "titulo": "Decreto-ley 11/2020, de 7 de abril, por el que se adoptan medidas económicas, sociales y administrativas para paliar los efectos de la pandemia generada por la COVID-19 y otras complementarias.",
+      "rango": "Decreto-ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20200407",
+      "fechaPublicacion": "20200604",
+      "fechaActualizacionBoe": "20260414T110610Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20200409",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/dl/2020/04/07/11",
+      "indiceScript": "leyes/BOE-A-2020-5648/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 11,
+      "totalBloques": 4,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 11,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Suspensión de las autoliquidaciones.",
+          "nota": "Ref. BOE-A-2020-5648 (vigencia 2020-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Plazos de presentación e ingreso en periodo voluntario.",
+          "nota": "Ref. BOE-A-2020-5648 (vigencia 2020-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Reducciones en los tipos de gravamen de los cánones sobre la deposición controlada de residuos industriales y sobre la deposición controlada de los residuos de la construcción.",
+          "nota": "Ref. BOE-A-2020-5648 (vigencia 2020-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Bonificaciones en las tasas de la Agencia de Residuos de Cataluña.",
+          "nota": "Ref. BOE-A-2020-5648 (vigencia 2020-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Tasa fiscal sobre los juegos de suerte, envite o azar. Máquinas recreativas y de azar.",
+          "nota": "Ref. BOE-A-2020-5648 (vigencia 2020-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Aplazamiento de pago de deudas de canon del agua para pequeñas empresas y autónomos.",
+          "nota": "Se modifica el apartado 2.a) por el art. 3 del Decreto-ley 23/2020, de 9 de junio. Ref. BOE-A-2020-8753#a3-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Prestación económica de emergencia para la acogida familiar de niños separados involuntariamente de su núcleo familiar por efecto de la epidemia de la COVID-19.",
+          "nota": "Ref. BOE-A-2020-5648 (vigencia 2020-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Medidas para impulsar la búsqueda de familias de acogida para atender las necesidades de la infancia derivadas de la COVID-19.",
+          "nota": "Téngase en cuenta que se declara la vigencia de este artículo, mientras se mantenga activado el plan de actuación PROCICAT para emergencias asociadas a enfermedades transmisibles emergentes con potencial alto riesgo, por la disposicion adicional 2 del Decreto-ley 29/2020, de 28 de julio. Ref. BOE-A-2020-12361#da-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Cooperación y apoyo sanitarios por necesidades de protección de la infancia y la adolescencia derivadas de la COVID-19.",
+          "nota": "Téngase en cuenta que se declara la vigencia de este artículo, mientras se mantenga activado el plan de actuación PROCICAT para emergencias asociadas a enfermedades transmisibles emergentes con potencial alto riesgo, por la disposicion adicional 2 del Decreto-ley 29/2020, de 28 de julio. Ref. BOE-A-2020-12361#da-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Donaciones para contribuir a la financiación de gastos sanitarios y asistenciales a causa de la COVID-19.",
+          "nota": "Ref. BOE-A-2020-5648 (vigencia 2020-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Incremento retributivo.",
+          "nota": "Ref. BOE-A-2020-5648 (vigencia 2020-04-09)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "11/2020"
+      ]
+    },
+    "BOE-A-2017-9489": {
+      "idBoe": "BOE-A-2017-9489",
+      "titulo": "Ley 5/2017, de 5 de julio, de participación institucional de las organizaciones sindicales y empresariales más representativas en el ámbito de la Región de Murcia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20170705",
+      "fechaPublicacion": "20170809",
+      "fechaActualizacionBoe": "20260414T105827Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20170709",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-mc/l/2017/07/05/5",
+      "indiceScript": "leyes/BOE-A-2017-9489/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 7,
+      "totalBloques": 1,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 7,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2017-9489 (vigencia 2017-07-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Criterios de representatividad.",
+          "nota": "Ref. BOE-A-2017-9489 (vigencia 2017-07-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Criterios de participación.",
+          "nota": "Ref. BOE-A-2017-9489 (vigencia 2017-07-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Contenido de la participación institucional.",
+          "nota": "Ref. BOE-A-2017-9489 (vigencia 2017-07-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Competencias y facultades.",
+          "nota": "Ref. BOE-A-2017-9489 (vigencia 2017-07-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Acciones y medidas de fomento.",
+          "nota": "Téngase en cuenta que se suspende la vigencia y aplicación de este artículo, en la redacción dada por el art. único.1 de la Ley 2/2025, de 4 de julio, Ref. BOE-A-2025-16146, desde el 29 de octubre de 2025 para las partes del proceso y desde el 25 de noviembre de 2025 para los terceros, por providencia del TC de 18 de noviembre de 2025 que admite a trámite el recurso de inconstitucionalidad nº 7512-2025. Ref. BOE-A-2025-23828, y se mantiene la suspensión por Auto del TC 23/2026, de 11 de marzo. Ref. BOE-A-2026-8282",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Justificación y control de las compensaciones económicas y obligaciones de colaboración.",
+          "nota": "Téngase en cuenta que se suspende la supresión de este artículo, establecida por el art. único.2 de la Ley 2/2025, de 4 de julio, Ref. BOE-A-2025-16146, desde el 29 de octubre de 2025 para las partes del proceso y desde el 25 de noviembre de 2025 para los terceros, por providencia del TC de 18 de noviembre de 2025 que admite a trámite el recurso de inconstitucionalidad nº 7512-2025. Ref. BOE-A-2025-23828, y se mantiene la suspensión por Auto del TC 23/2026, de 11 de marzo. Ref. BOE-A-2026-8282",
+          "derogado": true
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2017"
+      ]
+    },
+    "BOE-A-2011-7887": {
+      "idBoe": "BOE-A-2011-7887",
+      "titulo": "Ley 2/2011, de 11 de marzo, para la igualdad de mujeres y hombres y la erradicación de la violencia de género.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20110311",
+      "fechaPublicacion": "20110504",
+      "fechaActualizacionBoe": "20260413T062517Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20110407",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-as/l/2011/03/11/2",
+      "indiceScript": "leyes/BOE-A-2011-7887/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 49,
+      "totalBloques": 6,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 49,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2011-7887 (vigencia 2011-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Conceptos.",
+          "nota": "Ref. BOE-A-2011-7887 (vigencia 2011-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Transversalidad.",
+          "nota": "Ref. BOE-A-2011-7887 (vigencia 2011-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Informe de evaluación de impacto de género.",
+          "nota": "Ref. BOE-A-2011-7887 (vigencia 2011-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Lenguaje no sexista e imagen de mujeres y hombres.",
+          "nota": "Ref. BOE-A-2011-7887 (vigencia 2011-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Plan estratégico de igualdad de oportunidades.",
+          "nota": "Ref. BOE-A-2011-7887 (vigencia 2011-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Adecuación de estadísticas e investigaciones y estudios a la perspectiva de género.",
+          "nota": "Ref. BOE-A-2011-7887 (vigencia 2011-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Composición equilibrada de los órganos directivos y colegiados.",
+          "nota": "Ref. BOE-A-2011-7887 (vigencia 2011-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Subvenciones.",
+          "nota": "Ref. BOE-A-2011-7887 (vigencia 2011-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Violencia de género.",
+          "nota": "Ref. BOE-A-2011-7887 (vigencia 2011-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Colaboración entre los poderes públicos.",
+          "nota": "Ref. BOE-A-2011-7887 (vigencia 2011-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Formación de profesionales.",
+          "nota": "Ref. BOE-A-2011-7887 (vigencia 2011-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Red de casas de acogida del Principado de Asturias.",
+          "nota": "Ref. BOE-A-2011-7887 (vigencia 2011-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. La igualdad entre mujeres y hombres en la educación.",
+          "nota": "Ref. BOE-A-2011-7887 (vigencia 2011-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. La integración del principio de igualdad entre mujeres y hombres en la educación.",
+          "nota": "Ref. BOE-A-2011-7887 (vigencia 2011-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Materiales didácticos.",
+          "nota": "Ref. BOE-A-2011-7887 (vigencia 2011-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Formación del profesorado.",
+          "nota": "Ref. BOE-A-2011-7887 (vigencia 2011-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Articulo 18. Formación de los miembros de los consejos escolares.",
+          "nota": "Ref. BOE-A-2011-7887 (vigencia 2011-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. La igualdad en el ámbito de la educación universitaria.",
+          "nota": "Ref. BOE-A-2011-7887 (vigencia 2011-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. La integración del principio de igualdad entre mujeres y hombres en la salud",
+          "nota": "Ref. BOE-A-2011-7887 (vigencia 2011-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. La integración del principio de igualdad entre mujeres y hombres en las políticas de bienestar social.",
+          "nota": "Ref. BOE-A-2011-7887 (vigencia 2011-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. La integración del principio de igualdad entre mujeres y hombres en la cultura.",
+          "nota": "Ref. BOE-A-2011-7887 (vigencia 2011-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. La integración del principio de igualdad entre mujeres y hombres en el deporte.",
+          "nota": "Ref. BOE-A-2011-7887 (vigencia 2011-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. El principio de igualdad entre mujeres y hombres en la sociedad de la información.",
+          "nota": "Ref. BOE-A-2011-7887 (vigencia 2011-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. El principio de igualdad entre mujeres y hombres en las políticas de desarrollo rural.",
+          "nota": "Ref. BOE-A-2011-7887 (vigencia 2011-04-07)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2011"
+      ]
+    },
+    "BOE-A-2024-11191": {
+      "idBoe": "BOE-A-2024-11191",
+      "titulo": "Ley 2/2024, de 30 de abril, de Impulso Demográfico.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20240430",
+      "fechaPublicacion": "20240603",
+      "fechaActualizacionBoe": "20260413T062517Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20240511",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-as/l/2024/04/30/2",
+      "indiceScript": "leyes/BOE-A-2024-11191/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 81,
+      "totalBloques": 7,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 81,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la ley.",
+          "nota": "Ref. BOE-A-2024-11191 (vigencia 2024-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2024-11191 (vigencia 2024-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principios, criterios rectores y objetivos.",
+          "nota": "Ref. BOE-A-2024-11191 (vigencia 2024-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios y criterios de actuación y organización.",
+          "nota": "Ref. BOE-A-2024-11191 (vigencia 2024-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Competencias de las Administraciones públicas.",
+          "nota": "Ref. BOE-A-2024-11191 (vigencia 2024-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Estrategia demográfica.",
+          "nota": "Ref. BOE-A-2024-11191 (vigencia 2024-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Planificación demográfica.",
+          "nota": "Ref. BOE-A-2024-11191 (vigencia 2024-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Informe de impacto demográfico.",
+          "nota": "Ref. BOE-A-2024-11191 (vigencia 2024-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Contratación del sector público.",
+          "nota": "Se modifica el apartado 1 por la disposición final 4 de la Ley 4/2025, de 19 de noviembre. Ref. BOE-A-2025-25708",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Ayudas y subvenciones.",
+          "nota": "Ref. BOE-A-2024-11191 (vigencia 2024-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Simplificación, eficiencia y coherencia administrativa.",
+          "nota": "Ref. BOE-A-2024-11191 (vigencia 2024-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Empleo público.",
+          "nota": "Ref. BOE-A-2024-11191 (vigencia 2024-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Acceso a infraestructuras, equipamientos y servicios públicos.",
+          "nota": "Ref. BOE-A-2024-11191 (vigencia 2024-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Acceso y fomento de servicios privados de interés público.",
+          "nota": "Ref. BOE-A-2024-11191 (vigencia 2024-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Colaboración público-privada.",
+          "nota": "Ref. BOE-A-2024-11191 (vigencia 2024-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Sensibilización y participación social.",
+          "nota": "Ref. BOE-A-2024-11191 (vigencia 2024-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Medios de comunicación social.",
+          "nota": "Ref. BOE-A-2024-11191 (vigencia 2024-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Colaboración con los Grupos de Desarrollo Rural.",
+          "nota": "Ref. BOE-A-2024-11191 (vigencia 2024-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Nuevos modelos de gobernanza y Administración pública.",
+          "nota": "Ref. BOE-A-2024-11191 (vigencia 2024-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Financiación de las medidas y actuaciones.",
+          "nota": "Ref. BOE-A-2024-11191 (vigencia 2024-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Comisión Gubernamental para el Reto Demográfico.",
+          "nota": "Ref. BOE-A-2024-11191 (vigencia 2024-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Observatorio y Consejo Social para el Reto Demográfico.",
+          "nota": "Ref. BOE-A-2024-11191 (vigencia 2024-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Criterios para la zonificación demográfica.",
+          "nota": "Ref. BOE-A-2024-11191 (vigencia 2024-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Zonificación demográfica.",
+          "nota": "Ref. BOE-A-2024-11191 (vigencia 2024-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Criterios para la tipificación de las zonas rurales.",
+          "nota": "Ref. BOE-A-2024-11191 (vigencia 2024-05-11)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2024"
+      ]
+    },
+    "BOE-A-2018-5393": {
+      "idBoe": "BOE-A-2018-5393",
+      "titulo": "Ley 1/2018, de 21 de marzo, de Transparencia de la Actividad Pública.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20180321",
+      "fechaPublicacion": "20180420",
+      "fechaActualizacionBoe": "20260409T130759Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20180929",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cb/l/2018/03/21/1",
+      "indiceScript": "leyes/BOE-A-2018-5393/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 52,
+      "totalBloques": 4,
+      "articulosConHistorial": 6,
+      "modificadosUltimaPasada": 52,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y finalidad.",
+          "nota": "Ref. BOE-A-2018-5393 (vigencia 2018-09-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Principios generales.",
+          "nota": "Ref. BOE-A-2018-5393 (vigencia 2018-09-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Ref. BOE-A-2018-5393 (vigencia 2018-09-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Sujetos obligados.",
+          "nota": "Ref. BOE-A-2018-5393 (vigencia 2018-09-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Otros sujetos obligados.",
+          "nota": "Ref. BOE-A-2018-5393 (vigencia 2018-09-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Obligación de suministrar información.",
+          "nota": "Se modifica el apartado 2 por el art. 15.1 Ley 11/2021, de 23 de diciembre. Ref. BOE-A-2022-2180",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Derecho de acceso a la información pública.",
+          "nota": "Ref. BOE-A-2018-5393 (vigencia 2018-09-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Límites al derecho de acceso a la información pública.",
+          "nota": "Ref. BOE-A-2018-5393 (vigencia 2018-09-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Solicitud de acceso a la información pública.",
+          "nota": "Ref. BOE-A-2018-5393 (vigencia 2018-09-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Solicitudes incompletas o imprecisas.",
+          "nota": "Ref. BOE-A-2018-5393 (vigencia 2018-09-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Información previa.",
+          "nota": "Ref. BOE-A-2018-5393 (vigencia 2018-09-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Causas de inadmisión a trámite.",
+          "nota": "Ref. BOE-A-2018-5393 (vigencia 2018-09-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Plazo máximo para resolver y notificar.",
+          "nota": "Ref. BOE-A-2018-5393 (vigencia 2018-09-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Afectación de los derechos e intereses de terceros.",
+          "nota": "Ref. BOE-A-2018-5393 (vigencia 2018-09-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Resolución.",
+          "nota": "Ref. BOE-A-2018-5393 (vigencia 2018-09-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Formalización del acceso a la información pública.",
+          "nota": "Ref. BOE-A-2018-5393 (vigencia 2018-09-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Gratuidad en el acceso a la información.",
+          "nota": "Ref. BOE-A-2018-5393 (vigencia 2018-09-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Reclamación en materia de acceso a la información pública.",
+          "nota": "Ref. BOE-A-2018-5393 (vigencia 2018-09-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Reutilización de la información pública.",
+          "nota": "Ref. BOE-A-2018-5393 (vigencia 2018-09-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Objetivos de la reutilización.",
+          "nota": "Ref. BOE-A-2018-5393 (vigencia 2018-09-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Condiciones para la reutilización.",
+          "nota": "Ref. BOE-A-2018-5393 (vigencia 2018-09-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Interoperabilidad.",
+          "nota": "Ref. BOE-A-2018-5393 (vigencia 2018-09-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Información estadística.",
+          "nota": "Ref. BOE-A-2018-5393 (vigencia 2018-09-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Normas generales.",
+          "nota": "Ref. BOE-A-2018-5393 (vigencia 2018-09-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Transparencia organizativa e institucional.",
+          "nota": "Ref. BOE-A-2018-5393 (vigencia 2018-09-29)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2018"
+      ]
+    },
+    "BOE-A-2026-1258": {
+      "idBoe": "BOE-A-2026-1258",
+      "titulo": "Ley 1/2026, de 5 de enero, de Participación Ciudadana en la Administración de la Comunidad Autónoma de Cantabria.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20260105",
+      "fechaPublicacion": "20260120",
+      "fechaActualizacionBoe": "20260409T125229Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20260113",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cb/l/2026/01/05/1",
+      "indiceScript": "leyes/BOE-A-2026-1258/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 30,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 30,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-1258 (vigencia 2026-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2026-1258 (vigencia 2026-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Finalidad.",
+          "nota": "Ref. BOE-A-2026-1258 (vigencia 2026-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios rectores.",
+          "nota": "Ref. BOE-A-2026-1258 (vigencia 2026-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. El derecho a la participación ciudadana.",
+          "nota": "Ref. BOE-A-2026-1258 (vigencia 2026-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. La Administración.",
+          "nota": "Ref. BOE-A-2026-1258 (vigencia 2026-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Titulares del derecho.",
+          "nota": "Ref. BOE-A-2026-1258 (vigencia 2026-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Obligaciones.",
+          "nota": "Ref. BOE-A-2026-1258 (vigencia 2026-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Protección de datos personales.",
+          "nota": "Ref. BOE-A-2026-1258 (vigencia 2026-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Límites.",
+          "nota": "Ref. BOE-A-2026-1258 (vigencia 2026-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Eficacia de los procesos de participación ciudadana.",
+          "nota": "Ref. BOE-A-2026-1258 (vigencia 2026-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Concepto.",
+          "nota": "Ref. BOE-A-2026-1258 (vigencia 2026-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Tipos de procesos de participación ciudadana.",
+          "nota": "Ref. BOE-A-2026-1258 (vigencia 2026-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Procesos de deliberación participativa.",
+          "nota": "Ref. BOE-A-2026-1258 (vigencia 2026-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Iniciativa ciudadana para proponer políticas y servicios públicos.",
+          "nota": "Ref. BOE-A-2026-1258 (vigencia 2026-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Presupuestos participativos.",
+          "nota": "Ref. BOE-A-2026-1258 (vigencia 2026-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Principios aplicables a los presupuestos participativos.",
+          "nota": "Ref. BOE-A-2026-1258 (vigencia 2026-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Desarrollo de los presupuestos participativos.",
+          "nota": "Ref. BOE-A-2026-1258 (vigencia 2026-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Consultas ciudadanas.",
+          "nota": "Ref. BOE-A-2026-1258 (vigencia 2026-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Seguimiento y evaluación de las políticas y servicios públicos.",
+          "nota": "Ref. BOE-A-2026-1258 (vigencia 2026-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Disposiciones comunes sobre los procesos de participación ciudadana.",
+          "nota": "Ref. BOE-A-2026-1258 (vigencia 2026-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. El Portal de Participación Ciudadana de Cantabria.",
+          "nota": "Ref. BOE-A-2026-1258 (vigencia 2026-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. El Programa de Participación Ciudadana.",
+          "nota": "Ref. BOE-A-2026-1258 (vigencia 2026-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Tramitación del Programa de Participación Ciudadana.",
+          "nota": "Ref. BOE-A-2026-1258 (vigencia 2026-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Efectos del Programa de Participación Ciudadana.",
+          "nota": "Ref. BOE-A-2026-1258 (vigencia 2026-01-13)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2026"
+      ]
+    },
+    "BOE-A-2017-11320": {
+      "idBoe": "BOE-A-2017-11320",
+      "titulo": "Ley 18/2017, de 1 de agosto, de comercio, servicios y ferias.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20170801",
+      "fechaPublicacion": "20171005",
+      "fechaActualizacionBoe": "20260408T074509Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20170804",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/l/2017/08/01/18",
+      "indiceScript": "leyes/BOE-A-2017-11320/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 87,
+      "totalBloques": 11,
+      "articulosConHistorial": 24,
+      "modificadosUltimaPasada": 87,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Se modifica el apartado 1 y se añade el apartado 1 bis por el art. 1 de la Ley 12/2025, de 29 de diciembre. Ref. BOE-A-2026-7828",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Finalidades.",
+          "nota": "Se añaden las letras f) y g) por el art. 2 de la Ley 12/2025, de 29 de diciembre. Ref. BOE-A-2026-7828",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principios rectores.",
+          "nota": "Se añade la letra f) por el art. 3 de la Ley 12/2025, de 29 de diciembre. Ref. BOE-A-2026-7828",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Definiciones.",
+          "nota": "Se modifican las letras g) y m), y se añade la letra m bis) por el art. 4 de la Ley 12/2025, de 29 de diciembre. Ref. BOE-A-2026-7828",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Actividad comercial.",
+          "nota": "Se modifica el apartado 1 la disposición final 1.2 de la Ley 15/2020, de 22 de diciembre. Ref. BOE-A-2021-462#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Prestación de servicios.",
+          "nota": "Ref. BOE-A-2017-11320 (vigencia 2017-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Acceso a la actividad comercial y la prestación de servicios.",
+          "nota": "Ref. BOE-A-2017-11320 (vigencia 2017-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Ejercicio de la actividad comercial y la prestación de servicios.",
+          "nota": "Téngase en cuenta que el inciso \"y deben estar en condiciones de poder atender a los consumidores cuando se expresen en cualquiera de las lenguas oficiales en Cataluña\" del apartado 3 no es inconstitucionalidad interpretado en los términos del fundamento jurídico 6, por Sentencia del TC 117/2022, de 29 de septiembre. Ref. BOE-A-2022-17973",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Censo de empresas dedicadas a la actividad comercial y la prestación de servicios.",
+          "nota": "Ref. BOE-A-2017-11320 (vigencia 2017-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Compatibilidad entre actividad comercial minorista y otras actividades comerciales o de prestación de servicios.",
+          "nota": "Ref. BOE-A-2017-11320 (vigencia 2017-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Establecimiento comercial con zona de degustación.",
+          "nota": "Ref. BOE-A-2017-11320 (vigencia 2017-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Ejercicio de la actividad comercial y la prestación de servicios.",
+          "nota": "Ref. BOE-A-2017-11320 (vigencia 2017-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Condiciones de los establecimientos.",
+          "nota": "Ref. BOE-A-2017-11320 (vigencia 2017-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Venta o prestación de servicios fuera de establecimiento y actividad comercial o prestación de servicios efímeras.",
+          "nota": "Se modifican los apartados 2 y 3 por la disposición final 1.3 de la Ley 15/2020, de 22 de diciembre. Ref. BOE-A-2021-462#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Venta de mercancías y prestación de servicios mediante estructuras o puestos desmontables o vehículos tienda.",
+          "nota": "Se modifica el apartado 7.a) por la disposición final 1.4 de la Ley 15/2020, de 22 de diciembre. Ref. BOE-A-2021-462#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Venta de productos y prestación de servicios por Internet o a distancia.",
+          "nota": "Se modifica el apartado 3 y se añade el 7 por el art. 5 de la Ley 12/2025, de 29 de diciembre. Ref. BOE-A-2026-7828",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Venta o prestación de servicios mediante máquinas automáticas.",
+          "nota": "Ref. BOE-A-2017-11320 (vigencia 2017-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Venta en subasta pública.",
+          "nota": "Ref. BOE-A-2017-11320 (vigencia 2017-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Concepto y condiciones.",
+          "nota": "Se modifican los apartados 1, 2 y 3 por el art. 7 de la Ley 12/2025, de 29 de diciembre. Ref. BOE-A-2026-7828",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Venta en rebajas.",
+          "nota": "Se modifica el apartado 6 por el art. 8 de la Ley 12/2025, de 29 de diciembre. Ref. BOE-A-2026-7828",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Venta en liquidación.",
+          "nota": "Ref. BOE-A-2017-11320 (vigencia 2017-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Venta de saldos.",
+          "nota": "Ref. BOE-A-2017-11320 (vigencia 2017-08-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Venta de excedentes.",
+          "nota": "Se modifican los apartados 1.a) y c), 2, 3 y 4 y se deroga el apartado 6 por el art. 9 y la disposición derogatoria de la Ley 12/2025, de 29 de diciembre. Ref. BOE-A-2026-7828",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Venta en oferta o promoción.",
+          "nota": "Se modifica por el art. 10 de la Ley 12/2025, de 29 de diciembre. Ref. BOE-A-2026-7828",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Ventas de mercancías y prestación de servicios con obsequio.",
+          "nota": "Ref. BOE-A-2017-11320 (vigencia 2017-08-04)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "18/2017"
+      ]
+    },
+    "BOE-A-1993-1776": {
+      "idBoe": "BOE-A-1993-1776",
+      "titulo": "Ley 4/1992, de 30 de julio, de Ordenación y Protección del Territorio de la Región de Murcia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "19920730",
+      "fechaPublicacion": "19930126",
+      "fechaActualizacionBoe": "20260407T095409Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19920903",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-mc/l/1992/07/30/4",
+      "indiceScript": "leyes/BOE-A-1993-1776/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 51,
+      "totalBloques": 7,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 51,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Se derogan por la disposición derogatoria 1.c) de la Ley autonómica 1/2001, de 24 de abril. Ref. BOE-A-2001-18797.",
+          "derogado": true
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Se derogan por la disposición derogatoria 1.c) de la Ley autonómica 1/2001, de 24 de abril. Ref. BOE-A-2001-18797.",
+          "derogado": true
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Se derogan por la disposición derogatoria 1.c) de la Ley autonómica 1/2001, de 24 de abril. Ref. BOE-A-2001-18797.",
+          "derogado": true
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4.",
+          "nota": "Se derogan por la disposición derogatoria 1.c) de la Ley autonómica 1/2001, de 24 de abril. Ref. BOE-A-2001-18797.",
+          "derogado": true
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5.",
+          "nota": "Se derogan por la disposición derogatoria 1.c) de la Ley autonómica 1/2001, de 24 de abril. Ref. BOE-A-2001-18797.",
+          "derogado": true
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6.",
+          "nota": "Se derogan por la disposición derogatoria 1.c) de la Ley autonómica 1/2001, de 24 de abril. Ref. BOE-A-2001-18797.",
+          "derogado": true
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7.",
+          "nota": "Se derogan por la disposición derogatoria 1.c) de la Ley autonómica 1/2001, de 24 de abril. Ref. BOE-A-2001-18797.",
+          "derogado": true
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8.",
+          "nota": "Se derogan por la disposición derogatoria 1.c) de la Ley autonómica 1/2001, de 24 de abril. Ref. BOE-A-2001-18797.",
+          "derogado": true
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9.",
+          "nota": "Se derogan por la disposición derogatoria 1.c) de la Ley autonómica 1/2001, de 24 de abril. Ref. BOE-A-2001-18797.",
+          "derogado": true
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10.",
+          "nota": "Se derogan por la disposición derogatoria 1.c) de la Ley autonómica 1/2001, de 24 de abril. Ref. BOE-A-2001-18797.",
+          "derogado": true
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11.",
+          "nota": "Se derogan por la disposición derogatoria 1.c) de la Ley autonómica 1/2001, de 24 de abril. Ref. BOE-A-2001-18797.",
+          "derogado": true
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12.",
+          "nota": "Se derogan por la disposición derogatoria 1.c) de la Ley autonómica 1/2001, de 24 de abril. Ref. BOE-A-2001-18797.",
+          "derogado": true
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13.",
+          "nota": "Se derogan por la disposición derogatoria 1.c) de la Ley autonómica 1/2001, de 24 de abril. Ref. BOE-A-2001-18797.",
+          "derogado": true
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14.",
+          "nota": "Se derogan por la disposición derogatoria 1.c) de la Ley autonómica 1/2001, de 24 de abril. Ref. BOE-A-2001-18797.",
+          "derogado": true
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15.",
+          "nota": "Se derogan por la disposición derogatoria 1.c) de la Ley autonómica 1/2001, de 24 de abril. Ref. BOE-A-2001-18797.",
+          "derogado": true
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16.",
+          "nota": "Se derogan por la disposición derogatoria 1.c) de la Ley autonómica 1/2001, de 24 de abril. Ref. BOE-A-2001-18797.",
+          "derogado": true
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17.",
+          "nota": "Se derogan por la disposición derogatoria 1.c) de la Ley autonómica 1/2001, de 24 de abril. Ref. BOE-A-2001-18797.",
+          "derogado": true
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18.",
+          "nota": "Se derogan por la disposición derogatoria 1.c) de la Ley autonómica 1/2001, de 24 de abril. Ref. BOE-A-2001-18797.",
+          "derogado": true
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19.",
+          "nota": "Se derogan por la disposición derogatoria 1.c) de la Ley autonómica 1/2001, de 24 de abril. Ref. BOE-A-2001-18797.",
+          "derogado": true
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20.",
+          "nota": "Se derogan por la disposición derogatoria 1.c) de la Ley autonómica 1/2001, de 24 de abril. Ref. BOE-A-2001-18797.",
+          "derogado": true
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21.",
+          "nota": "Se derogan por la disposición derogatoria 1.c) de la Ley autonómica 1/2001, de 24 de abril. Ref. BOE-A-2001-18797.",
+          "derogado": true
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22.",
+          "nota": "Se derogan por la disposición derogatoria 1.c) de la Ley autonómica 1/2001, de 24 de abril. Ref. BOE-A-2001-18797.",
+          "derogado": true
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23.",
+          "nota": "Se derogan por la disposición derogatoria 1.c) de la Ley autonómica 1/2001, de 24 de abril. Ref. BOE-A-2001-18797.",
+          "derogado": true
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24.",
+          "nota": "Se derogan por la disposición derogatoria 1.c) de la Ley autonómica 1/2001, de 24 de abril. Ref. BOE-A-2001-18797.",
+          "derogado": true
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25.",
+          "nota": "Se derogan por la disposición derogatoria 1.c) de la Ley autonómica 1/2001, de 24 de abril. Ref. BOE-A-2001-18797.",
+          "derogado": true
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/1992"
+      ]
+    },
+    "BOE-A-2023-2940": {
+      "idBoe": "BOE-A-2023-2940",
+      "titulo": "Ley 5/2022, de 19 de diciembre, de la renta canaria de ciudadanía.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20221219",
+      "fechaPublicacion": "20230204",
+      "fechaActualizacionBoe": "20260407T074817Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230329",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cn/l/2022/12/19/5",
+      "indiceScript": "leyes/BOE-A-2023-2940/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 61,
+      "totalBloques": 5,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 61,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2023-2940 (vigencia 2023-03-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Del derecho a la inclusión social.",
+          "nota": "Ref. BOE-A-2023-2940 (vigencia 2023-03-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. De las situaciones de exclusión, vulnerabilidad social y pobreza.",
+          "nota": "Ref. BOE-A-2023-2940 (vigencia 2023-03-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios básicos.",
+          "nota": "Ref. BOE-A-2023-2940 (vigencia 2023-03-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Modelo de atención.",
+          "nota": "Ref. BOE-A-2023-2940 (vigencia 2023-03-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Personas titulares y beneficiarias de la renta de ciudadanía.",
+          "nota": "Ref. BOE-A-2023-2940 (vigencia 2023-03-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Unidad de convivencia.",
+          "nota": "Ref. BOE-A-2023-2940 (vigencia 2023-03-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Vivienda, alojamiento o espacio habitacional.",
+          "nota": "Ref. BOE-A-2023-2940 (vigencia 2023-03-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Concepto.",
+          "nota": "Ref. BOE-A-2023-2940 (vigencia 2023-03-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Naturaleza.",
+          "nota": "Ref. BOE-A-2023-2940 (vigencia 2023-03-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Carácter subsidiario y complementario.",
+          "nota": "Ref. BOE-A-2023-2940 (vigencia 2023-03-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Requisitos generales.",
+          "nota": "Ref. BOE-A-2023-2940 (vigencia 2023-03-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Requisitos económicos.",
+          "nota": "Ref. BOE-A-2023-2940 (vigencia 2023-03-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Requisitos relativos a la edad y a otras circunstancias personales.",
+          "nota": "Ref. BOE-A-2023-2940 (vigencia 2023-03-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Modalidades.",
+          "nota": "Ref. BOE-A-2023-2940 (vigencia 2023-03-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Requisitos específicos para la modalidad de renta de ciudadanía para la inclusión social de jóvenes.",
+          "nota": "Ref. BOE-A-2023-2940 (vigencia 2023-03-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Cambio de modalidad.",
+          "nota": "Ref. BOE-A-2023-2940 (vigencia 2023-03-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Incompatibilidades.",
+          "nota": "Ref. BOE-A-2023-2940 (vigencia 2023-03-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Determinación de recursos.",
+          "nota": "Ref. BOE-A-2023-2940 (vigencia 2023-03-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Importe de la renta de ciudadanía.",
+          "nota": "Ref. BOE-A-2023-2940 (vigencia 2023-03-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Estímulos al empleo.",
+          "nota": "Ref. BOE-A-2023-2940 (vigencia 2023-03-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Devengo y pago.",
+          "nota": "Ref. BOE-A-2023-2940 (vigencia 2023-03-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Solicitud.",
+          "nota": "Ref. BOE-A-2023-2940 (vigencia 2023-03-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Comprobación de los requisitos.",
+          "nota": "Ref. BOE-A-2023-2940 (vigencia 2023-03-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Subsanación.",
+          "nota": "Ref. BOE-A-2023-2940 (vigencia 2023-03-29)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2022"
+      ]
+    },
+    "BOE-A-2007-3825": {
+      "idBoe": "BOE-A-2007-3825",
+      "titulo": "Ley 11/2006, de 11 de diciembre, de la Hacienda Pública Canaria.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20061211",
+      "fechaPublicacion": "20070223",
+      "fechaActualizacionBoe": "20260406T125514Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cn/l/2006/12/11/11",
+      "indiceScript": "leyes/BOE-A-2007-3825/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 169,
+      "totalBloques": 10,
+      "articulosConHistorial": 44,
+      "modificadosUltimaPasada": 169,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2007-3825 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Sector público autonómico.",
+          "nota": "Se modifica por la disposición final 2.1 de la Ley 6/2021, de 28 de diciembre de 2021. Ref. BOE-A-2022-2544",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Clasificación del sector público.",
+          "nota": "Ref. BOE-A-2007-3825 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Régimen jurídico aplicable.",
+          "nota": "Se añade el apartado 3 por la disposición final 4.1 de la Ley 7/2022, de 28 de diciembre. Ref. BOE-A-2023-5961",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Principios de la actividad económico-financiera.",
+          "nota": "Ref. BOE-A-2007-3825 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Concepto.",
+          "nota": "Ref. BOE-A-2007-3825 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Recursos de la Hacienda Pública.",
+          "nota": "Ref. BOE-A-2007-3825 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Derechos de la Hacienda Pública.",
+          "nota": "Ref. BOE-A-2007-3825 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Administración de los derechos.",
+          "nota": "Ref. BOE-A-2007-3825 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Límites a que están sujetos los derechos de la Hacienda Pública.",
+          "nota": "Ref. BOE-A-2007-3825 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Normas generales.",
+          "nota": "Ref. BOE-A-2007-3825 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Prerrogativas correspondientes a los derechos de naturaleza pública.",
+          "nota": "Se añade el apartado 4 por la disposición final 4.2 de la Ley 7/2022, de 28 de diciembre. Ref. BOE-A-2023-5961",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Nacimiento, adquisición y extinción de los derechos de naturaleza pública de la Hacienda Pública.",
+          "nota": "Ref. BOE-A-2007-3825 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Aplazamiento o fraccionamiento de las cantidades adeudadas a la Hacienda Pública.",
+          "nota": "Ref. BOE-A-2007-3825 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Compensación de deudas.",
+          "nota": "Ref. BOE-A-2007-3825 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Prescripción de los derechos de la Hacienda Pública.",
+          "nota": "Ref. BOE-A-2007-3825 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Revisión de los actos recaudatorios.",
+          "nota": "Ref. BOE-A-2007-3825 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Derechos económicos de baja cuantía.",
+          "nota": "Se modifica por el art. 63 de la Ley 4/2012, de 25 de junio. Ref. BOE-A-2012-9282.",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Intereses de demora.",
+          "nota": "Ref. BOE-A-2007-3825 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Derechos de naturaleza privada de la Hacienda Pública.",
+          "nota": "Ref. BOE-A-2007-3825 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Fuentes y exigibilidad de las obligaciones.",
+          "nota": "Se modifica el apartado 3 por la disposición final 1.1 de la Ley 7/2023, de 27 de diciembre. Ref. BOE-A-2024-10011",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Extinción de las obligaciones.",
+          "nota": "Ref. BOE-A-2007-3825 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Prerrogativas.",
+          "nota": "Ref. BOE-A-2007-3825 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Intereses de demora.",
+          "nota": "Ref. BOE-A-2007-3825 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Prescripción de las obligaciones.",
+          "nota": "Ref. BOE-A-2007-3825 (vigencia 2008-01-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "11/2006"
+      ]
+    },
+    "BOE-A-2019-858": {
+      "idBoe": "BOE-A-2019-858",
+      "titulo": "Ley 5/2018, de 14 de diciembre, de memoria histórica de Canarias y de reconocimiento y reparación moral de las víctimas canarias de la guerra civil y la dictadura franquista.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20181214",
+      "fechaPublicacion": "20190125",
+      "fechaActualizacionBoe": "20260406T121922Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20181228",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cn/l/2018/12/14/5",
+      "indiceScript": "leyes/BOE-A-2019-858/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 18,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 18,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y finalidad.",
+          "nota": "Ref. BOE-A-2019-858 (vigencia 2018-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definición de víctimas canarias.",
+          "nota": "Ref. BOE-A-2019-858 (vigencia 2018-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Registro de víctimas canarias de la Guerra Civil y la dictadura franquista.",
+          "nota": "Ref. BOE-A-2019-858 (vigencia 2018-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Mapa de fosas de la Comunidad Autónoma de Canarias.",
+          "nota": "Ref. BOE-A-2019-858 (vigencia 2018-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Protocolo y procedimiento de exhumaciones.",
+          "nota": "Ref. BOE-A-2019-858 (vigencia 2018-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Hallazgos fortuitos.",
+          "nota": "Ref. BOE-A-2019-858 (vigencia 2018-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Coordinación y cooperación judicial.",
+          "nota": "Ref. BOE-A-2019-858 (vigencia 2018-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Banco de ADN humano.",
+          "nota": "Ref. BOE-A-2019-858 (vigencia 2018-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Estrategia para la Memoria Histórica de Canarias.",
+          "nota": "Ref. BOE-A-2019-858 (vigencia 2018-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Coordinación de las acciones.",
+          "nota": "Ref. BOE-A-2019-858 (vigencia 2018-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Comisión Técnica de la Memoria Histórica.",
+          "nota": "Ref. BOE-A-2019-858 (vigencia 2018-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Catálogo de símbolos, calles, monumentos y menciones franquistas en Canarias.",
+          "nota": "Ref. BOE-A-2019-858 (vigencia 2018-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Retirada de simbología franquista.",
+          "nota": "Ref. BOE-A-2019-858 (vigencia 2018-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Anulación de distinciones, nombramientos, títulos y honores institucionales.",
+          "nota": "Ref. BOE-A-2019-858 (vigencia 2018-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Documentos de la memoria histórica de Canarias.",
+          "nota": "Ref. BOE-A-2019-858 (vigencia 2018-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Centro Virtual Documental de la Memoria Histórica de Canarias.",
+          "nota": "Ref. BOE-A-2019-858 (vigencia 2018-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Actuaciones en el ámbito educativo y de enseñanza superior de Canarias.",
+          "nota": "Ref. BOE-A-2019-858 (vigencia 2018-12-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Lugares y monumentos para el conocimiento de la memoria histórica de Canarias.",
+          "nota": "Ref. BOE-A-2019-858 (vigencia 2018-12-28)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2018"
+      ]
+    },
+    "BOE-A-1989-20636": {
+      "idBoe": "BOE-A-1989-20636",
+      "titulo": "Ley 2/1989, de 18 de julio, por la que se aprueba el Inventario de Espacios Naturales Protegidos de Andalucía y se establecen medidas adicionales para su protección.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "19890718",
+      "fechaPublicacion": "19890823",
+      "fechaActualizacionBoe": "20260406T112836Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19890728",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-an/l/1989/07/18/2",
+      "indiceScript": "leyes/BOE-A-1989-20636/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 39,
+      "totalBloques": 7,
+      "articulosConHistorial": 12,
+      "modificadosUltimaPasada": 39,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Ref. BOE-A-1989-20636 (vigencia 1989-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Se modifican las letras b) y c) del apartado 1 por la disposición final 1.1 y 2 de la Ley 3/2026, de 13 de marzo. Ref. BOE-A-2026-7559#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Ref. BOE-A-1989-20636 (vigencia 1989-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4.",
+          "nota": "Ref. BOE-A-1989-20636 (vigencia 1989-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5.",
+          "nota": "Ref. BOE-A-1989-20636 (vigencia 1989-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6.",
+          "nota": "Ref. BOE-A-1989-20636 (vigencia 1989-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7.",
+          "nota": "Se modifica por la disposición final 1 de la Ley 3/2023, de 30 de marzo. Ref. BOE-A-2023-9957#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8.",
+          "nota": "Ref. BOE-A-1989-20636 (vigencia 1989-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9.",
+          "nota": "Ref. BOE-A-1989-20636 (vigencia 1989-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10.",
+          "nota": "Ref. BOE-A-1989-20636 (vigencia 1989-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11.",
+          "nota": "Redacción anterior:",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12.",
+          "nota": "Ref. BOE-A-1989-20636 (vigencia 1989-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13.",
+          "nota": "Ref. BOE-A-1989-20636 (vigencia 1989-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14.",
+          "nota": "Ref. BOE-A-1989-20636 (vigencia 1989-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15.",
+          "nota": "Ref. BOE-A-1989-20636 (vigencia 1989-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15-bis",
+          "titulo": "Artículo 15 bis.",
+          "nota": "Se modifica por el art. 12.1 de la Ley 3/2010, de 21 de mayo. Ref. BOE-A-2010-9887.",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16.",
+          "nota": "Ref. BOE-A-1989-20636 (vigencia 1989-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17.",
+          "nota": "Ref. BOE-A-1989-20636 (vigencia 1989-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18.",
+          "nota": "Ref. BOE-A-1989-20636 (vigencia 1989-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19.",
+          "nota": "Ref. BOE-A-1989-20636 (vigencia 1989-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20.",
+          "nota": "Se modifican los apartados 1 a 3 por el art. único de la Ley 6/1996, de 18 de julio. Ref. BOE-A-1996-18758.",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21.",
+          "nota": "Ref. BOE-A-1989-20636 (vigencia 1989-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22.",
+          "nota": "Ref. BOE-A-1989-20636 (vigencia 1989-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23.",
+          "nota": "Ref. BOE-A-1989-20636 (vigencia 1989-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24.",
+          "nota": "Se modifica por la disposición final 1.3 de la Ley 3/2026, de 13 de marzo. Ref. BOE-A-2026-7559#df",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/1989"
+      ]
+    },
+    "BOE-A-2003-21941": {
+      "idBoe": "BOE-A-2003-21941",
+      "titulo": "Ley 8/2003, de 28 de octubre, de la Flora y la Fauna Silvestres.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20031028",
+      "fechaPublicacion": "20031202",
+      "fechaActualizacionBoe": "20260406T102611Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20031113",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-an/l/2003/10/28/8",
+      "indiceScript": "leyes/BOE-A-2003-21941/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 86,
+      "totalBloques": 5,
+      "articulosConHistorial": 18,
+      "modificadosUltimaPasada": 86,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2003-21941 (vigencia 2003-11-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2003-21941 (vigencia 2003-11-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Fines.",
+          "nota": "Ref. BOE-A-2003-21941 (vigencia 2003-11-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios de actuación.",
+          "nota": "Ref. BOE-A-2003-21941 (vigencia 2003-11-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Colaboración y cooperación.",
+          "nota": "Se añade el apartado 5 por el art. 25.1 del Decreto-ley 26/2021, de 14 de diciembre de 2021. Ref. BOJA-b-2021-90434#a2-7",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Régimen fiscal y económico.",
+          "nota": "Ref. BOE-A-2003-21941 (vigencia 2003-11-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Régimen general de protección.",
+          "nota": "Ref. BOE-A-2003-21941 (vigencia 2003-11-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Medios prohibidos.",
+          "nota": "Ref. BOE-A-2003-21941 (vigencia 2003-11-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Excepciones al régimen general.",
+          "nota": "Ref. BOE-A-2003-21941 (vigencia 2003-11-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Autorización de las excepciones.",
+          "nota": "Se modifica el apartado 2 por la disposición final 5 de la Ley 1/2008, de 27 de noviembre. Ref. BOE-A-2008-20752.",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Tenencia y cría en cautividad de fauna silvestre.",
+          "nota": "Ref. BOE-A-2003-21941 (vigencia 2003-11-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Centros de conservación, recuperación y reintroducción de especies silvestres.",
+          "nota": "Ref. BOE-A-2003-21941 (vigencia 2003-11-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Proyectos científicos.",
+          "nota": "Ref. BOE-A-2003-21941 (vigencia 2003-11-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Colecciones científicas.",
+          "nota": "Ref. BOE-A-2003-21941 (vigencia 2003-11-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Naturalización de ejemplares de fauna silvestre.",
+          "nota": "Ref. BOE-A-2003-21941 (vigencia 2003-11-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Sistema de protección sanitaria.",
+          "nota": "Ref. BOE-A-2003-21941 (vigencia 2003-11-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Medidas de prevención de daños a la agricultura y la ganadería.",
+          "nota": "Se modifica el apartado 2 por el art. 25.2 del Decreto-ley 26/2021, de 14 de diciembre de 2021. Ref. BOJA-b-2021-90434#a2-7",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Protección de los hábitats y otros elementos del paisaje.",
+          "nota": "Ref. BOE-A-2003-21941 (vigencia 2003-11-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Control.",
+          "nota": "Ref. BOE-A-2003-21941 (vigencia 2003-11-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Situaciones excepcionales de daño o riesgo.",
+          "nota": "Ref. BOE-A-2003-21941 (vigencia 2003-11-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Control de sustancias tóxicas.",
+          "nota": "Ref. BOE-A-2003-21941 (vigencia 2003-11-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Infraestructuras y barreras a la circulación de la fauna.",
+          "nota": "Ref. BOE-A-2003-21941 (vigencia 2003-11-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Actividades deportivas, de ocio y turismo activo.",
+          "nota": "Ref. BOE-A-2003-21941 (vigencia 2003-11-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Limitaciones de derechos.",
+          "nota": "Ref. BOE-A-2003-21941 (vigencia 2003-11-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Catálogo Andaluz de Especies Amenazadas.",
+          "nota": "Ref. BOE-A-2003-21941 (vigencia 2003-11-13)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "8/2003"
+      ]
+    },
+    "BOE-A-1999-17140": {
+      "idBoe": "BOE-A-1999-17140",
+      "titulo": "Ley 5/1999, de 29 de junio, de Prevención y Lucha Contra los Incendios Forestales.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "19990629",
+      "fechaPublicacion": "19990810",
+      "fechaActualizacionBoe": "20260406T101912Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19990806",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-an/l/1999/06/29/5",
+      "indiceScript": "leyes/BOE-A-1999-17140/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 78,
+      "totalBloques": 8,
+      "articulosConHistorial": 17,
+      "modificadosUltimaPasada": 78,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la Ley.",
+          "nota": "Ref. BOE-A-1999-17140 (vigencia 1999-08-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Incendios forestales.",
+          "nota": "Ref. BOE-A-1999-17140 (vigencia 1999-08-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Zona de Influencia Forestal.",
+          "nota": "Ref. BOE-A-1999-17140 (vigencia 1999-08-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Uso, disfrute y explotación de los terrenos forestales.",
+          "nota": "Ref. BOE-A-1999-17140 (vigencia 1999-08-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Zonas de Peligro.",
+          "nota": "Ref. BOE-A-1999-17140 (vigencia 1999-08-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Épocas de peligro.",
+          "nota": "Se modifica el apartado 2 por el art. 1.1 del Decreto-ley 2/2023, de 11 de abril. Ref. BOJA-b-2023-90144",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Competencias de la Comunidad Autónoma.",
+          "nota": "Ref. BOE-A-1999-17140 (vigencia 1999-08-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Competencias de las Entidades Locales.",
+          "nota": "Ref. BOE-A-1999-17140 (vigencia 1999-08-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Cooperación interadministrativa.",
+          "nota": "Ref. BOE-A-1999-17140 (vigencia 1999-08-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Órgano competente.",
+          "nota": "Se modifica por el art. 1.2 del Decreto-ley 2/2023, de 11 de abril. Ref. BOJA-b-2023-90144",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Competencias de los Alcaldes.",
+          "nota": "Ref. BOE-A-1999-17140 (vigencia 1999-08-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Agentes de Medio Ambiente y funcionarios adscritos al Plan de Emergencia por Incendios Forestales.",
+          "nota": "Ref. BOE-A-1999-17140 (vigencia 1999-08-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Obligaciones generales.",
+          "nota": "Ref. BOE-A-1999-17140 (vigencia 1999-08-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Obligaciones de los propietarios y titulares de derechos.",
+          "nota": "Ref. BOE-A-1999-17140 (vigencia 1999-08-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Colaboración de particulares y entidades.",
+          "nota": "Se modifica el apartado 2 por el art. 1.3 del Decreto-ley 2/2023, de 11 de abril. Ref. BOJA-b-2023-90144",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Agrupaciones de Defensa Forestal.",
+          "nota": "Ref. BOE-A-1999-17140 (vigencia 1999-08-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Grupos Locales de Pronto Auxilio y equivalentes.",
+          "nota": "Se modifica por el art. 1.4 del Decreto-ley 2/2023, de 11 de abril. Ref. BOJA-b-2023-90144",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Adscripción.",
+          "nota": "Ref. BOE-A-1999-17140 (vigencia 1999-08-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Colaboración en la extinción.",
+          "nota": "Ref. BOE-A-1999-17140 (vigencia 1999-08-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Instrumentos de planificación.",
+          "nota": "Ref. BOE-A-1999-17140 (vigencia 1999-08-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Contenido.",
+          "nota": "Ref. BOE-A-1999-17140 (vigencia 1999-08-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Deberes relativos a la prevención de incendios.",
+          "nota": "Se deroga por la disposición derogatoria única.1 de la Ley 3/2026, de 13 de marzo. Ref. BOE-A-2026-7559#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Instrumentos de gestión.",
+          "nota": "Se deroga por la disposición derogatoria única.1 de la Ley 3/2026, de 13 de marzo. Ref. BOE-A-2026-7559#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Planes de Prevención de Incendios Forestales.",
+          "nota": "Se deroga por la disposición derogatoria única.1 de la Ley 3/2026, de 13 de marzo. Ref. BOE-A-2026-7559#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Actuaciones de los propietarios y titulares de derechos.",
+          "nota": "Se deroga por la disposición derogatoria única.1 de la Ley 3/2026, de 13 de marzo. Ref. BOE-A-2026-7559#dd",
+          "derogado": true
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/1999"
+      ]
+    },
+    "BOE-A-2026-7559": {
+      "idBoe": "BOE-A-2026-7559",
+      "titulo": "Ley 3/2026, de 13 de marzo, de Montes de Andalucía.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20260313",
+      "fechaPublicacion": "20260403",
+      "fechaActualizacionBoe": "20260406T101448Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20260409",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-an/l/2026/03/13/3",
+      "indiceScript": "leyes/BOE-A-2026-7559/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 145,
+      "totalBloques": 7,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 145,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-7559 (vigencia 2026-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Principios inspiradores.",
+          "nota": "Ref. BOE-A-2026-7559 (vigencia 2026-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2026-7559 (vigencia 2026-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Concepto de monte.",
+          "nota": "Ref. BOE-A-2026-7559 (vigencia 2026-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Definiciones.",
+          "nota": "Ref. BOE-A-2026-7559 (vigencia 2026-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Objetivos generales.",
+          "nota": "Ref. BOE-A-2026-7559 (vigencia 2026-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Competencias de la Comunidad Autónoma de Andalucía.",
+          "nota": "Ref. BOE-A-2026-7559 (vigencia 2026-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Competencias de la Administración local.",
+          "nota": "Ref. BOE-A-2026-7559 (vigencia 2026-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Órganos consultivos y de participación.",
+          "nota": "Ref. BOE-A-2026-7559 (vigencia 2026-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Montes públicos y montes privados.",
+          "nota": "Ref. BOE-A-2026-7559 (vigencia 2026-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Montes públicos. Dominio público forestal y montes patrimoniales.",
+          "nota": "Ref. BOE-A-2026-7559 (vigencia 2026-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Registro de Montes Públicos de Andalucía.",
+          "nota": "Ref. BOE-A-2026-7559 (vigencia 2026-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Catálogo de Montes de Utilidad Pública.",
+          "nota": "Ref. BOE-A-2026-7559 (vigencia 2026-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Régimen jurídico de los montes demaniales.",
+          "nota": "Ref. BOE-A-2026-7559 (vigencia 2026-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Desafectación de montes demaniales.",
+          "nota": "Ref. BOE-A-2026-7559 (vigencia 2026-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Efectos jurídicos de la inclusión de los montes en el Catálogo de Montes de Utilidad Pública.",
+          "nota": "Ref. BOE-A-2026-7559 (vigencia 2026-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Segregación de fincas parcialmente afectadas al dominio público forestal.",
+          "nota": "Ref. BOE-A-2026-7559 (vigencia 2026-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Características jurídicas de los montes patrimoniales de las Administraciones públicas incluidos en el Registro de Montes Públicos de Andalucía.",
+          "nota": "Ref. BOE-A-2026-7559 (vigencia 2026-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Régimen de usos de los montes públicos.",
+          "nota": "Ref. BOE-A-2026-7559 (vigencia 2026-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Investigación y recuperación posesoria de los montes públicos.",
+          "nota": "Ref. BOE-A-2026-7559 (vigencia 2026-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Deslinde de montes públicos.",
+          "nota": "Ref. BOE-A-2026-7559 (vigencia 2026-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Asientos registrales de montes privados.",
+          "nota": "Ref. BOE-A-2026-7559 (vigencia 2026-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Gestión de los montes privados.",
+          "nota": "Ref. BOE-A-2026-7559 (vigencia 2026-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Declaración de montes protectores.",
+          "nota": "Ref. BOE-A-2026-7559 (vigencia 2026-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Derecho de adquisición preferente. Tanteo y retracto.",
+          "nota": "Ref. BOE-A-2026-7559 (vigencia 2026-04-09)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2026"
+      ]
+    },
+    "BOE-A-2018-15238": {
+      "idBoe": "BOE-A-2018-15238",
+      "titulo": "Ley 8/2018, de 8 de octubre, de medidas frente al cambio climático y para la transición hacia un nuevo modelo energético en Andalucía.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20181008",
+      "fechaPublicacion": "20181107",
+      "fechaActualizacionBoe": "20260406T092146Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20190207",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-an/l/2018/10/08/8",
+      "indiceScript": "leyes/BOE-A-2018-15238/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 64,
+      "totalBloques": 8,
+      "articulosConHistorial": 16,
+      "modificadosUltimaPasada": 64,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la ley.",
+          "nota": "Ref. BOE-A-2018-15238 (vigencia 2019-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2018-15238 (vigencia 2019-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2018-15238 (vigencia 2019-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios rectores.",
+          "nota": "Ref. BOE-A-2018-15238 (vigencia 2019-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Ejercicio de las competencias de las Administraciones públicas.",
+          "nota": "Ref. BOE-A-2018-15238 (vigencia 2019-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Comisión Interdepartamental de Cambio Climático.",
+          "nota": "Ref. BOE-A-2018-15238 (vigencia 2019-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Oficina Andaluza de Cambio Climático.",
+          "nota": "Ref. BOE-A-2018-15238 (vigencia 2019-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Objeto y naturaleza jurídica del Plan Andaluz de Acción por el Clima.",
+          "nota": "Ref. BOE-A-2018-15238 (vigencia 2019-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Alcance y contenido del Plan Andaluz de Acción por el Clima.",
+          "nota": "Ref. BOE-A-2018-15238 (vigencia 2019-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Del Programa de Mitigación de Emisiones para la Transición Energética.",
+          "nota": "Ref. BOE-A-2018-15238 (vigencia 2019-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Del Programa de Adaptación.",
+          "nota": "Ref. BOE-A-2018-15238 (vigencia 2019-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Del Programa de Comunicación y Participación.",
+          "nota": "Ref. BOE-A-2018-15238 (vigencia 2019-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Tramitación y aprobación del Plan Andaluz de Acción por el Clima.",
+          "nota": "Ref. BOE-A-2018-15238 (vigencia 2019-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Seguimiento del Plan Andaluz de Acción por el Clima.",
+          "nota": "Ref. BOE-A-2018-15238 (vigencia 2019-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Planes municipales contra el cambio climático.",
+          "nota": "Ref. BOE-A-2018-15238 (vigencia 2019-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. De la colaboración con la Administración General del Estado en materia de cambio climático.",
+          "nota": "Ref. BOE-A-2018-15238 (vigencia 2019-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Escenarios Climáticos de Andalucía.",
+          "nota": "Ref. BOE-A-2018-15238 (vigencia 2019-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Inventario Andaluz de Emisiones de Gases de Efecto Invernadero.",
+          "nota": "Ref. BOE-A-2018-15238 (vigencia 2019-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Planes con incidencia en materia de cambio climático y evaluación ambiental.",
+          "nota": "Ref. BOE-A-2018-15238 (vigencia 2019-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Impactos principales del cambio climático.",
+          "nota": "Ref. BOE-A-2018-15238 (vigencia 2019-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Del Registro de la huella hídrica de productos, servicios y organizaciones.",
+          "nota": "Ref. BOE-A-2018-15238 (vigencia 2019-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Red de Observatorios de Cambio Climático de Andalucía.",
+          "nota": "Ref. BOE-A-2018-15238 (vigencia 2019-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Actividades estadísticas en materia de cambio climático.",
+          "nota": "Ref. BOE-A-2018-15238 (vigencia 2019-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Fomento de la investigación, el desarrollo y la innovación.",
+          "nota": "Ref. BOE-A-2018-15238 (vigencia 2019-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. El cambio climático en los estudios universitarios y no universitarios.",
+          "nota": "Ref. BOE-A-2018-15238 (vigencia 2019-01-15)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "8/2018"
+      ]
+    },
+    "BOE-A-2022-758": {
+      "idBoe": "BOE-A-2022-758",
+      "titulo": "Ley 10/2021, de 28 de diciembre, de tasas y precios públicos de la Comunidad Autónoma de Andalucía.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20211228",
+      "fechaPublicacion": "20220118",
+      "fechaActualizacionBoe": "20260406T091712Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20220101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-an/l/2021/12/28/10",
+      "indiceScript": "leyes/BOE-A-2022-758/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 274,
+      "totalBloques": 20,
+      "articulosConHistorial": 43,
+      "modificadosUltimaPasada": 274,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2022-758 (vigencia 2022-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2022-758 (vigencia 2022-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Fuentes normativas.",
+          "nota": "Se modifica por la disposición final 10.1 de la Ley 8/2025, de 22 de diciembre. Ref. BOE-A-2026-945",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Concepto de tasa.",
+          "nota": "Ref. BOE-A-2022-758 (vigencia 2022-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Concepto de precio público.",
+          "nota": "Ref. BOE-A-2022-758 (vigencia 2022-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Régimen presupuestario y de tesorería: principios de unidad de caja, de intervención y de no afectación de los ingresos.",
+          "nota": "Ref. BOE-A-2022-758 (vigencia 2022-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Responsabilidades disciplinaria y patrimonial de las autoridades y del personal de la Administración de la Junta de Andalucía, agencias y consorcios.",
+          "nota": "Ref. BOE-A-2022-758 (vigencia 2022-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Establecimiento y regulación.",
+          "nota": "Ref. BOE-A-2022-758 (vigencia 2022-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Principio de equivalencia y determinación de la cuantía.",
+          "nota": "Ref. BOE-A-2022-758 (vigencia 2022-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Hecho imponible.",
+          "nota": "Ref. BOE-A-2022-758 (vigencia 2022-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Devengo.",
+          "nota": "Ref. BOE-A-2022-758 (vigencia 2022-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Beneficios fiscales.",
+          "nota": "Ref. BOE-A-2022-758 (vigencia 2022-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Sujetos pasivos.",
+          "nota": "Ref. BOE-A-2022-758 (vigencia 2022-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Responsables tributarios.",
+          "nota": "Ref. BOE-A-2022-758 (vigencia 2022-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Cuota tributaria.",
+          "nota": "Ref. BOE-A-2022-758 (vigencia 2022-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Órganos competentes para la gestión, liquidación, recaudación, inspección e imposición de sanciones en materia de tasas.",
+          "nota": "Ref. BOE-A-2022-758 (vigencia 2022-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Autoliquidación y liquidación por la Administración.",
+          "nota": "Ref. BOE-A-2022-758 (vigencia 2022-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Extinción de la deuda tributaria.",
+          "nota": "Ref. BOE-A-2022-758 (vigencia 2022-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Pago.",
+          "nota": "Ref. BOE-A-2022-758 (vigencia 2022-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Aplazamiento y fraccionamiento del pago.",
+          "nota": "Ref. BOE-A-2022-758 (vigencia 2022-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Devolución.",
+          "nota": "Ref. BOE-A-2022-758 (vigencia 2022-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Recursos y reclamaciones.",
+          "nota": "Ref. BOE-A-2022-758 (vigencia 2022-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Infracciones y sanciones.",
+          "nota": "Ref. BOE-A-2022-758 (vigencia 2022-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Memoria económico-financiera.",
+          "nota": "Ref. BOE-A-2022-758 (vigencia 2022-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Establecimiento y regulación.",
+          "nota": "Se modifican los apartados 1 y 3 por la disposición final 6.1 de la Ley 7/2024, de 23 de diciembre. Ref. BOE-A-2025-413",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "10/2021"
+      ]
+    },
+    "BOE-A-2011-2106": {
+      "idBoe": "BOE-A-2011-2106",
+      "titulo": "Ley 1/2011, de 21 de enero, del impuesto sobre las labores del tabaco y otras medidas tributarias.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20110121",
+      "fechaPublicacion": "20110204",
+      "fechaActualizacionBoe": "20260406T091336Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20110201",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cn/l/2011/01/21/1",
+      "indiceScript": "leyes/BOE-A-2011-2106/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 20,
+      "totalBloques": 11,
+      "articulosConHistorial": 11,
+      "modificadosUltimaPasada": 20,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza del impuesto.",
+          "nota": "Ref. BOE-A-2011-2106 (vigencia 2011-02-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación espacial.",
+          "nota": "Ref. BOE-A-2011-2106 (vigencia 2011-02-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Hecho imponible.",
+          "nota": "Ref. BOE-A-2011-2106 (vigencia 2011-02-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Conceptos y definiciones de labores del tabaco.",
+          "nota": "Se modifican los apartados 1 y 7 y se añaden los apartados 8 a 11 por la disposición final 9.1 a 2 de la Ley 7/2023, de 27 de diciembre. Ref. BOE-A-2024-10011",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Supuestos de no sujeción.",
+          "nota": "Ref. BOE-A-2011-2106 (vigencia 2011-02-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Exenciones.",
+          "nota": "Ref. BOE-A-2011-2106 (vigencia 2011-02-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Devengo.",
+          "nota": "Se modifica el apartado 1.3º por el art. 37.2 de la Ley 4/2012, de 25 de junio. Ref. BOE-A-2012-9282",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Ultimación del régimen suspensivo.",
+          "nota": "Se modifica por el art. 1.1 de la Ley 9/2014, de 6 de noviembre. Ref. BOE-A-2014-11996",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Sujetos pasivos y responsables del impuesto.",
+          "nota": "Se modifica por el art. 1.2 de la Ley 9/2014, de 6 de noviembre. Ref. BOE-A-2014-11996",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Repercusión del impuesto.",
+          "nota": "Se modifica por el art. 1.3 de la Ley 9/2014, de 6 de noviembre. Ref. BOE-A-2014-11996",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Determinación de la base imponible.",
+          "nota": "Se modifica el apartado 2 por el art. 37.3 de la Ley 4/2012, de 25 de junio. Ref. BOE-A-2012-9282",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Tipos de gravamen.",
+          "nota": "Se modifican los apartados 1 y 2 por la disposición final 13 de la Ley 9/2025, de 23 de diciembre. Ref. BOE-A-2026-7560",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Devoluciones del impuesto.",
+          "nota": "Ref. BOE-A-2011-2106 (vigencia 2011-02-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Fabricación y transformación de labores del tabaco.",
+          "nota": "Ref. BOE-A-2011-2106 (vigencia 2011-02-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Circulación de las labores del tabaco.",
+          "nota": "Ref. BOE-A-2011-2106 (vigencia 2011-02-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Irregularidades en la circulación en régimen suspensivo.",
+          "nota": "Se modifica por el art. 1.5 de la Ley 9/2014, de 6 de noviembre. Ref. BOE-A-2014-11996",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Gestión del impuesto.",
+          "nota": "Se añade la letra e) al apartado 4 por la disposición final 9.4 de la Ley 7/2023, de 27 de diciembre. Ref. BOE-A-2024-10011",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Control de actividades y locales.",
+          "nota": "Se modifica por el art. 1.6 de la Ley 9/2014, de 6 de noviembre. Ref. BOE-A-2014-11996",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Infracciones y sanciones.",
+          "nota": "Se modifica el apartado 4 y se añaden el 8 y 9 por la disposición final 6.1 y 2 de la Ley 6/2021, de 28 de diciembre de 2021. Ref. BOE-A-2022-2544",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Reclamación económico-administrativa.",
+          "nota": "Ref. BOE-A-2011-2106 (vigencia 2011-02-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2011"
+      ]
+    },
+    "BOE-A-1999-23524": {
+      "idBoe": "BOE-A-1999-23524",
+      "titulo": "Ley 8/1999, de 27 de octubre, del Espacio Natural de Doñana.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "19991027",
+      "fechaPublicacion": "19991210",
+      "fechaActualizacionBoe": "20260406T084409Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19991215",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-an/l/1999/10/27/8",
+      "indiceScript": "leyes/BOE-A-1999-23524/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 56,
+      "totalBloques": 6,
+      "articulosConHistorial": 7,
+      "modificadosUltimaPasada": 56,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Propósito y principios inspiradores.",
+          "nota": "Ref. BOE-A-1999-23524 (vigencia 1999-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Objeto.",
+          "nota": "Ref. BOE-A-1999-23524 (vigencia 1999-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Administración y gestión del Espacio Natural Doñana.",
+          "nota": "Ref. BOE-A-1999-23524 (vigencia 1999-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-1999-23524 (vigencia 1999-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Definición y delimitación del Espacio Natural Doñana.",
+          "nota": "Ref. BOE-A-1999-23524 (vigencia 1999-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Delimitación del Área de Influencia Socioeconómica.",
+          "nota": "Ref. BOE-A-1999-23524 (vigencia 1999-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Inclusiones en el Área de Influencia Socioeconómica.",
+          "nota": "Ref. BOE-A-1999-23524 (vigencia 1999-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Actividad administrativa de fomento en el Área de Influencia Económica.",
+          "nota": "Ref. BOE-A-1999-23524 (vigencia 1999-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Inversiones en el Área de Influencia Socioeconómica.",
+          "nota": "Ref. BOE-A-1999-23524 (vigencia 1999-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Concepto.",
+          "nota": "Ref. BOE-A-1999-23524 (vigencia 1999-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Composición.",
+          "nota": "Ref. BOE-A-1999-23524 (vigencia 1999-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Nombramiento.",
+          "nota": "Ref. BOE-A-1999-23524 (vigencia 1999-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Funciones.",
+          "nota": "Ref. BOE-A-1999-23524 (vigencia 1999-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Creación.",
+          "nota": "Ref. BOE-A-1999-23524 (vigencia 1999-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Composición y funcionamiento.",
+          "nota": "Ref. BOE-A-1999-23524 (vigencia 1999-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Competencias.",
+          "nota": "Se declara la inconstitucionalidad del apartado 7 destacado, por Sentencia del TC 331/2005, de 15 de diciembre. Ref. BOE-T-2006-413.",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Medios para la gestión del Espacio Natural Doñana.",
+          "nota": "Ref. BOE-A-1999-23524 (vigencia 1999-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Disposiciones comunes.",
+          "nota": "Ref. BOE-A-1999-23524 (vigencia 1999-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Finalidad y competencia.",
+          "nota": "Ref. BOE-A-1999-23524 (vigencia 1999-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Objetivos y contenidos.",
+          "nota": "Ref. BOE-A-1999-23524 (vigencia 1999-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Prohibiciones y autorizaciones.",
+          "nota": "Se modifica por la disposición final 8 de la Ley 1/2008, de 27 de noviembre. Ref. BOE-A-2008-20752.",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Vías pecuarias.",
+          "nota": "Ref. BOE-A-1999-23524 (vigencia 1999-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Cauces fluviales.",
+          "nota": "Ref. BOE-A-1999-23524 (vigencia 1999-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Recursos hídricos.",
+          "nota": "Ref. BOE-A-1999-23524 (vigencia 1999-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Recursos edáficos y geológicos.",
+          "nota": "Ref. BOE-A-1999-23524 (vigencia 1999-12-15)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "8/1999"
+      ]
+    },
+    "BOE-A-2005-15160": {
+      "idBoe": "BOE-A-2005-15160",
+      "titulo": "Ley 3/2005, de 8 de julio, del Servicio Público de Empleo.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20050708",
+      "fechaPublicacion": "20050913",
+      "fechaActualizacionBoe": "20260401T082900Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20051018",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-as/l/2005/07/08/3",
+      "indiceScript": "leyes/BOE-A-2005-15160/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 26,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 26,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza.",
+          "nota": "Ref. BOE-A-2005-15160 (vigencia 2005-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Principios rectores.",
+          "nota": "Ref. BOE-A-2005-15160 (vigencia 2005-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Derechos y deberes de los usuarios.",
+          "nota": "Ref. BOE-A-2005-15160 (vigencia 2005-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Objetivos.",
+          "nota": "Ref. BOE-A-2005-15160 (vigencia 2005-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Funciones.",
+          "nota": "Ref. BOE-A-2005-15160 (vigencia 2005-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Atribuciones del Consejo de Gobierno.",
+          "nota": "Ref. BOE-A-2005-15160 (vigencia 2005-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Atribuciones de la Consejería de adscripción.",
+          "nota": "Ref. BOE-A-2005-15160 (vigencia 2005-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Órganos.",
+          "nota": "Ref. BOE-A-2005-15160 (vigencia 2005-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Estructura administrativa.",
+          "nota": "Ref. BOE-A-2005-15160 (vigencia 2005-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Naturaleza y funciones.",
+          "nota": "Ref. BOE-A-2005-15160 (vigencia 2005-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Composición.",
+          "nota": "Ref. BOE-A-2005-15160 (vigencia 2005-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Titularidad.",
+          "nota": "Ref. BOE-A-2005-15160 (vigencia 2005-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Funciones.",
+          "nota": "Ref. BOE-A-2005-15160 (vigencia 2005-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Nombramiento y cese.",
+          "nota": "Ref. BOE-A-2005-15160 (vigencia 2005-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Incompatibilidades.",
+          "nota": "Ref. BOE-A-2005-15160 (vigencia 2005-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Funciones.",
+          "nota": "Ref. BOE-A-2005-15160 (vigencia 2005-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Principios rectores.",
+          "nota": "Ref. BOE-A-2005-15160 (vigencia 2005-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Naturaleza.",
+          "nota": "Ref. BOE-A-2005-15160 (vigencia 2005-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Funciones.",
+          "nota": "Ref. BOE-A-2005-15160 (vigencia 2005-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Composición y funcionamiento.",
+          "nota": "Ref. BOE-A-2005-15160 (vigencia 2005-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Programación, Planes y Observatorio de las Ocupaciones.",
+          "nota": "Ref. BOE-A-2005-15160 (vigencia 2005-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Entidades colaboradoras.",
+          "nota": "Ref. BOE-A-2005-15160 (vigencia 2005-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Régimen presupuestario y contable.",
+          "nota": "Ref. BOE-A-2005-15160 (vigencia 2005-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Recursos económicos.",
+          "nota": "Ref. BOE-A-2005-15160 (vigencia 2005-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Régimen patrimonial y de contratación.",
+          "nota": "Ref. BOE-A-2005-15160 (vigencia 2005-10-18)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2005"
+      ]
+    },
+    "BOE-A-2003-5909": {
+      "idBoe": "BOE-A-2003-5909",
+      "titulo": "Ley 1/2003, de 3 de marzo, de la Administración Local de La Rioja.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20030303",
+      "fechaPublicacion": "20030324",
+      "fechaActualizacionBoe": "20260331T063458Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20030611",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ri/l/2003/03/03/1",
+      "indiceScript": "leyes/BOE-A-2003-5909/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 251,
+      "totalBloques": 10,
+      "articulosConHistorial": 11,
+      "modificadosUltimaPasada": 251,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. La Administración local de la Comunidad Autónoma de La Rioja.",
+          "nota": "Ref. BOE-A-2003-5909 (vigencia 2003-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Entidades locales riojanas.",
+          "nota": "Ref. BOE-A-2003-5909 (vigencia 2003-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Potestades y prerrogativas.",
+          "nota": "Ref. BOE-A-2003-5909 (vigencia 2003-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios de actuación de las Administraciones públicas sobre el territorio.",
+          "nota": "Ref. BOE-A-2003-5909 (vigencia 2003-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Derecho a los servicios públicos esenciales.",
+          "nota": "Ref. BOE-A-2003-5909 (vigencia 2003-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Registro de entidades locales de La Rioja.",
+          "nota": "Ref. BOE-A-2003-5909 (vigencia 2003-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Competencias y funciones atribuidas a la Comunidad Autónoma de La Rioja por su carácter uniprovincial.",
+          "nota": "Ref. BOE-A-2003-5909 (vigencia 2003-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. El término municipal y sus alteraciones.",
+          "nota": "Ref. BOE-A-2003-5909 (vigencia 2003-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Supuestos de alteración de términos municipales.",
+          "nota": "Ref. BOE-A-2003-5909 (vigencia 2003-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Supuestos de incorporación o fusión de municipios.",
+          "nota": "Ref. BOE-A-2003-5909 (vigencia 2003-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Creación de nuevos municipios.",
+          "nota": "Ref. BOE-A-2003-5909 (vigencia 2003-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Requisitos para constituir un nuevo municipio por segregación.",
+          "nota": "Ref. BOE-A-2003-5909 (vigencia 2003-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Segregación parcial.",
+          "nota": "Ref. BOE-A-2003-5909 (vigencia 2003-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Iniciativa para la alteración de términos municipales.",
+          "nota": "Ref. BOE-A-2003-5909 (vigencia 2003-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Procedimiento de alteración de términos municipales.",
+          "nota": "Ref. BOE-A-2003-5909 (vigencia 2003-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Efectos de las alteraciones de términos en el gobierno municipal.",
+          "nota": "Ref. BOE-A-2003-5909 (vigencia 2003-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Fomento de la reestructuración municipal.",
+          "nota": "Ref. BOE-A-2003-5909 (vigencia 2003-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Programas de reorganización del territorio.",
+          "nota": "Ref. BOE-A-2003-5909 (vigencia 2003-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Rectificación de límites territoriales.",
+          "nota": "Ref. BOE-A-2003-5909 (vigencia 2003-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Deslinde y amojonamiento.",
+          "nota": "Ref. BOE-A-2003-5909 (vigencia 2003-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Población municipal.",
+          "nota": "Ref. BOE-A-2003-5909 (vigencia 2003-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. El Padrón de habitantes.",
+          "nota": "Ref. BOE-A-2003-5909 (vigencia 2003-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Denominación.",
+          "nota": "Ref. BOE-A-2003-5909 (vigencia 2003-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Cambio de capitalidad.",
+          "nota": "Ref. BOE-A-2003-5909 (vigencia 2003-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Procedimiento de cambio de denominación o capitalidad.",
+          "nota": "Ref. BOE-A-2003-5909 (vigencia 2003-06-11)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2003"
+      ]
+    },
+    "BOE-A-2025-2145": {
+      "idBoe": "BOE-A-2025-2145",
+      "titulo": "Ley 5/2024, de 27 de diciembre, de medidas fiscales y administrativas.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20241227",
+      "fechaPublicacion": "20250206",
+      "fechaActualizacionBoe": "20260327T132015Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20250101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ga/l/2024/12/27/5",
+      "indiceScript": "leyes/BOE-A-2025-2145/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 102,
+      "totalBloques": 2,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 102,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Conceptos generales.",
+          "nota": "«Siete. Equiparación de local comercial a vivienda.",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Deducciones en la cuota íntegra autonómica del impuesto sobre la renta de las personas físicas.",
+          "nota": "«Seis. Deducción por sujetos pasivos discapacitados, de edad igual o superior a sesenta y cinco años, que precisen ayuda de terceras personas.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Reducciones de carácter subjetivo.",
+          "nota": "«c) Grupo III: adquisiciones por colaterales de segundo y tercero grado y ascendientes y descendientes por afinidad: 25.000 euros.»",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Tarifa.",
+          "nota": "«b) En el caso de los hechos imponibles recogidos en el párrafo b) del artículo 3.1 de la Ley 29/1987, de 18 de diciembre, del impuesto sobre sucesiones y donaciones, y siempre que los sujetos pasivos estén incluidos en los grupos I y II del artículo 6.dos de este texto refundido y la donación se formalice en escritura pública, se aplicará la siguiente tarifa:",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Deducción para la promoción de suelo residencial con destino a vivienda protegida.",
+          "nota": "«Once. Deducción para la promoción de suelo residencial con destino a vivienda protegida de promoción pública.",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Deducciones y bonificaciones en la cuota íntegra en la modalidad de actos jurídicos documentados.",
+          "nota": "1. Se establece una bonificación del 75 % de la cuota resultante de aplicar el gravamen gradual de documentos notariales en las escrituras públicas otorgadas para formalizar la adquisición, declaración de obra nueva, división horizontal, así como la constitución, modificación y cancelación de derechos reales de garantía, en la promoción, construcción y rehabilitación de edificios destinados a alquiler.",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Terminología.",
+          "nota": "«Disposición adicional única. Terminología.",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Tasas.",
+          "nota": "A las concesiones, autorizaciones o cualquier otro título habilitante indicados en el párrafo anterior que sean actualizados o modificados respetando el plazo inicial de la original y mantengan su destino y actividad conforme a los títulos habilitantes iniciales, la tasa que se les aplicará será de acuerdo con lo indicado en el párrafo anterior. En el supuesto de que la modificación del título implique una ampliación de plazo o de uso serán de aplicación los límites indicados en el párrafo siguiente.",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Creación, naturaleza, objeto y finalidad.",
+          "nota": "Ref. BOE-A-2025-2145 (vigencia 2025-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Normativa de aplicación.",
+          "nota": "Ref. BOE-A-2025-2145 (vigencia 2025-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Relación con otros ingresos de derecho público vinculados a la Administración turística.",
+          "nota": "Ref. BOE-A-2025-2145 (vigencia 2025-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Hecho imponible.",
+          "nota": "Ref. BOE-A-2025-2145 (vigencia 2025-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Supuestos de no sujeción y de exención.",
+          "nota": "Ref. BOE-A-2025-2145 (vigencia 2025-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Obligados tributarios.",
+          "nota": "Ref. BOE-A-2025-2145 (vigencia 2025-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Base imponible.",
+          "nota": "Ref. BOE-A-2025-2145 (vigencia 2025-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Tipo de gravamen y cuota tributaria.",
+          "nota": "Ref. BOE-A-2025-2145 (vigencia 2025-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Bonificación.",
+          "nota": "Ref. BOE-A-2025-2145 (vigencia 2025-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Devengo.",
+          "nota": "Ref. BOE-A-2025-2145 (vigencia 2025-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Normas de aplicación.",
+          "nota": "Ref. BOE-A-2025-2145 (vigencia 2025-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Presentación de declaraciones y autoliquidaciones.",
+          "nota": "Ref. BOE-A-2025-2145 (vigencia 2025-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Liquidaciones provisionales.",
+          "nota": "Ref. BOE-A-2025-2145 (vigencia 2025-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Potestad sancionadora.",
+          "nota": "Ref. BOE-A-2025-2145 (vigencia 2025-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Revisión.",
+          "nota": "Ref. BOE-A-2025-2145 (vigencia 2025-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Recargo municipal sobre el impuesto gallego sobre las estancias turísticas en la Comunidad Autónoma de Galicia.",
+          "nota": "Ref. BOE-A-2025-2145 (vigencia 2025-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Supresión del Consejo Asesor de Telecomunicaciones y Audiovisual de Galicia.",
+          "nota": "Ref. BOE-A-2025-2145 (vigencia 2025-01-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2024"
+      ]
+    },
+    "BOE-A-2010-1708": {
+      "idBoe": "BOE-A-2010-1708",
+      "titulo": "Ley 8/2009, de 22 de diciembre, por la que se regula el aprovechamiento eólico en Galicia y se crean el canon eólico y el Fondo de Compensación Ambiental.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20091222",
+      "fechaPublicacion": "20100204",
+      "fechaActualizacionBoe": "20260327T123411Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20091230",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ga/l/2009/12/22/8",
+      "indiceScript": "leyes/BOE-A-2010-1708/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 51,
+      "totalBloques": 6,
+      "articulosConHistorial": 34,
+      "modificadosUltimaPasada": 51,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Se modifica el apartado 1.c) por la disposición final 7.1 de la Ley 5/2017, de 19 de octubre. Ref. BOE-A-2017-12949",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Se modifican los apartados 5, 6 y se deroga el apartado 7 por la disposición final 7.2 y derogatoria 1.b) de la Ley 5/2017, de 19 de octubre. Ref. BOE-A-2017-12949",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación.",
+          "nota": "Se modifica la letra c) del apartado 2 por el art. 39.1 de la Ley 10/2023, de 28 de diciembre. Ref. BOE-A-2024-2777",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Competencia.",
+          "nota": "Se modifica por el art. 30.1 de la Ley 5/2024, de 27 de diciembre. Ref. BOE-A-2025-2145#a3-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Criterios de planificación.",
+          "nota": "Ref. BOE-A-2010-1708 (vigencia 2009-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. El Plan sectorial eólico de Galicia.",
+          "nota": "Se levanta la suspensión de la vigencia y aplicación del párrafo primero del apartado 3, en la redacción dada por el art. 30.2 de la Ley 5/2024, de 27 de diciembre, por Auto del TC 20/2026, de 24 de febrero. Ref. BOE-A-2026-7123",
+          "derogado": false
+        },
+        {
+          "slug": "art-6-bis",
+          "titulo": "Artículo 6 bis. Contenido del Plan sectorial eólico de Galicia.",
+          "nota": "Se añade por el art. 30.3 de la Ley 5/2024, de 27 de diciembre. Ref. BOE-A-2025-2145#a3-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-6-ter",
+          "titulo": "Artículo 6 ter. Eficacia del Plan sectorial eólico de Galicia.",
+          "nota": "Se añade por el art. 30.4 de la Ley 5/2024, de 27 de diciembre. Ref. BOE-A-2025-2145#a3-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-6-quater",
+          "titulo": "Artículo 6 quater. Evaluación ambiental y procedimiento de aprobación del Plan sectorial eólico de Galicia.",
+          "nota": "Se añade por el art. 30.5 de la Ley 5/2024, de 27 de diciembre. Ref. BOE-A-2025-2145#a3-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-6-quinquies",
+          "titulo": "Artículo 6 quinquies. Modificación, efectos y vigencia del Plan sectorial eólico de Galicia.",
+          "nota": "Se añade por el art. 30.6 de la Ley 5/2024, de 27 de diciembre. Ref. BOE-A-2025-2145#a3-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Objetivos de equilibrio territorial.",
+          "nota": "Ref. BOE-A-2010-1708 (vigencia 2009-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Creación, naturaleza, objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2010-1708 (vigencia 2009-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Afectación de los ingresos generados por el canon.",
+          "nota": "Ref. BOE-A-2010-1708 (vigencia 2009-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Normativa de aplicación.",
+          "nota": "Ref. BOE-A-2010-1708 (vigencia 2009-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Hecho imponible.",
+          "nota": "Ref. BOE-A-2010-1708 (vigencia 2009-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11-bis",
+          "titulo": "Artículo 11 bis. Supuestos de exención.",
+          "nota": "Se añade por el art. 30.7 de la Ley 5/2024, de 27 de diciembre. Ref. BOE-A-2025-2145#a3-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Periodo impositivo y devengo.",
+          "nota": "Se modifica el apartado 2 por la disposición final 7.4 de la Ley 5/2017, de 19 de octubre. Ref. BOE-A-2017-12949",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Sujetos pasivos.",
+          "nota": "Ref. BOE-A-2010-1708 (vigencia 2009-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Base imponible.",
+          "nota": "Redacción anterior:",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Tipo de gravamen y cuota tributaria.",
+          "nota": "Redacción anterior:",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Bonificaciones en la cuota.",
+          "nota": "Redacción anterior:",
+          "derogado": true
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Presentación de declaraciones y autoliquidaciones.",
+          "nota": "Se modifica por la disposición final 4.1 de la Ley 2/2013, de 27 de febrero. Ref. BOE-A-2013-4088.",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Liquidaciones provisionales.",
+          "nota": "Se modifica por la disposición final 4.2 de la Ley 2/2013, de 27 de febrero. Ref. BOE-A-2013-4088.",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Utilización de tecnologías informáticas y telemáticas.",
+          "nota": "Se modifica por la disposición final 4.3 de la Ley 2/2013, de 27 de febrero. Ref. BOE-A-2013-4088.",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Aplicación del canon eólico.",
+          "nota": "Se modifica por la disposición final 4.4 de la Ley 2/2013, de 27 de febrero. Ref. BOE-A-2013-4088.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "20270101",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "8/2009"
+      ]
+    },
+    "BOE-A-2023-9958": {
+      "idBoe": "BOE-A-2023-9958",
+      "titulo": "Ley 1/2023, de 5 de abril, de Reconocimiento, Homenaje, Memoria y Dignidad a las Víctimas del Terrorismo.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20230405",
+      "fechaPublicacion": "20230425",
+      "fechaActualizacionBoe": "20260323T124356Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230415",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cb/l/2023/04/05/1",
+      "indiceScript": "leyes/BOE-A-2023-9958/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 40,
+      "totalBloques": 6,
+      "articulosConHistorial": 12,
+      "modificadosUltimaPasada": 40,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2023-9958 (vigencia 2023-04-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito temporal y subjetivo de aplicación.",
+          "nota": "Se modifica el apartado 2 por el art. único.1 de la Ley 3/2026, de 6 de marzo. Ref. BOE-A-2026-6548",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Personas beneficiarias.",
+          "nota": "Se modifica la letra g) por el art. único.2 de la Ley 3/2026, de 6 de marzo. Ref. BOE-A-2026-6548",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Clases y cuantía de las ayudas, medidas y reconocimientos.",
+          "nota": "Se modifica la letra j) y se añade la letra k) al apartado 1 por el art. único.3 de la Ley 3/2026, de 6 de marzo. Ref. BOE-A-2026-6548",
+          "derogado": false
+        },
+        {
+          "slug": "art-4-bis",
+          "titulo": "Artículo 4 bis. Indemnizaciones complementarias.",
+          "nota": "Se modifica por el art. único.4 de la Ley 3/2026, de 6 de marzo. Ref. BOE-A-2026-6548",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Indemnizaciones por fallecimiento y beneficiarios.",
+          "nota": "Se modifica el apartado 2 por el art. único.6 de la Ley 3/2026, de 6 de marzo. Ref. BOE-A-2026-6548",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Indemnizaciones por daños físicos o psíquicos.",
+          "nota": "Se modifica el título y los apartados 1, 2 y 3 por el art. único.7 de la Ley 3/2026, de 6 de marzo. Ref. BOE-A-2026-6548",
+          "derogado": false
+        },
+        {
+          "slug": "art-6-bis",
+          "titulo": "Artículo 6 bis. Indemnizaciones por amenazas o coacciones directas y reiteradas y secuestro.",
+          "nota": "Se añade por el art. único.8 de la Ley 3/2026, de 6 de marzo. Ref. BOE-A-2026-6548",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Objeto de las ayudas y medidas por daños materiales.",
+          "nota": "Ref. BOE-A-2023-9958 (vigencia 2023-04-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Cuantía de las ayudas y peritación de los daños.",
+          "nota": "Ref. BOE-A-2023-9958 (vigencia 2023-04-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Reparación de los daños.",
+          "nota": "Ref. BOE-A-2023-9958 (vigencia 2023-04-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Alojamiento provisional.",
+          "nota": "Ref. BOE-A-2023-9958 (vigencia 2023-04-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Cambio de vivienda.",
+          "nota": "Ref. BOE-A-2023-9958 (vigencia 2023-04-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Concurrencia con indemnizaciones de entidades colaboradoras.",
+          "nota": "Se modifica por el art. 27.6 de la Ley 3/2023, de 26 de diciembre de 2023. Ref. BOE-A-2024-1373",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Daños en establecimientos mercantiles, comerciales o industriales.",
+          "nota": "Ref. BOE-A-2023-9958 (vigencia 2023-04-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Daños en sedes de entidades privadas sin ánimo de lucro, partidos políticos y sindicatos.",
+          "nota": "Ref. BOE-A-2023-9958 (vigencia 2023-04-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Concurrencia con indemnizaciones de entidades aseguradoras.",
+          "nota": "Se modifica por el art. 27.7 de la Ley 3/2023, de 26 de diciembre de 2023. Ref. BOE-A-2024-1373",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Daños en vehículos.",
+          "nota": "Ref. BOE-A-2023-9958 (vigencia 2023-04-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Asistencia sanitaria y psicológica.",
+          "nota": "Ref. BOE-A-2023-9958 (vigencia 2023-04-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17-bis",
+          "titulo": "Artículo 17 bis. Asistencia psicológica.",
+          "nota": "Se añade por el art. único.6 de la Ley 6/2025, de 15 de diciembre. Ref. BOE-A-2026-74",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Asistencia psicopedagógica.",
+          "nota": "Se modifica el apartado 1 por el art. 27.8 de la Ley 3/2023, de 26 de diciembre de 2023. Ref. BOE-A-2024-1373",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Atención social.",
+          "nota": "Ref. BOE-A-2023-9958 (vigencia 2023-04-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Beneficiarios, prestación y procedimiento.",
+          "nota": "Ref. BOE-A-2023-9958 (vigencia 2023-04-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20-bis",
+          "titulo": "Artículo 20 bis. Espacio físico para asociaciones de víctimas.",
+          "nota": "Se añade por el art. único.7 de la Ley 6/2025, de 15 de diciembre. Ref. BOE-A-2026-74",
+          "derogado": false
+        },
+        {
+          "slug": "art-20-ter",
+          "titulo": "Artículo 20 ter. Programas educativos.",
+          "nota": "Se añade por el art. único.8 de la Ley 6/2025, de 15 de diciembre. Ref. BOE-A-2026-74",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2023"
+      ]
+    },
+    "BOE-A-2014-7534": {
+      "idBoe": "BOE-A-2014-7534",
+      "titulo": "Ley 1/2014, de 24 de junio, de Transparencia Pública de Andalucía.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20140624",
+      "fechaPublicacion": "20140716",
+      "fechaActualizacionBoe": "20260323T102614Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20150630",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-an/l/2014/06/24/1",
+      "indiceScript": "leyes/BOE-A-2014-7534/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 58,
+      "totalBloques": 6,
+      "articulosConHistorial": 12,
+      "modificadosUltimaPasada": 58,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2014-7534 (vigencia 2015-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2014-7534 (vigencia 2015-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito subjetivo de aplicación.",
+          "nota": "Ref. BOE-A-2014-7534 (vigencia 2015-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Obligación de suministrar información.",
+          "nota": "Ref. BOE-A-2014-7534 (vigencia 2015-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Otros sujetos obligados.",
+          "nota": "Ref. BOE-A-2014-7534 (vigencia 2015-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Principios básicos.",
+          "nota": "Ref. BOE-A-2014-7534 (vigencia 2015-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Derechos.",
+          "nota": "Ref. BOE-A-2014-7534 (vigencia 2015-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Obligaciones.",
+          "nota": "Ref. BOE-A-2014-7534 (vigencia 2015-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Normas generales.",
+          "nota": "Ref. BOE-A-2014-7534 (vigencia 2015-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Información institucional y organizativa.",
+          "nota": "Ref. BOE-A-2014-7534 (vigencia 2015-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Información sobre altos cargos y personas que ejerzan la máxima responsabilidad de las entidades incluidas en el ámbito de aplicación de la Ley.",
+          "nota": "Se modifica la letra d) por el art. 2 del Decreto-ley 6/2024, de 28 de mayo. Ref. BOJA-b-2024-90111",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Información sobre planificación y evaluación.",
+          "nota": "Ref. BOE-A-2014-7534 (vigencia 2015-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Información de relevancia jurídica.",
+          "nota": "Se modifica el apartado 1.d) por el art. 11 del Decreto-ley 3/2024, de 6 de febrero. Ref. BOJA-b-2024-90030",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Información sobre procedimientos, cartas de servicio y participación ciudadana.",
+          "nota": "Ref. BOE-A-2014-7534 (vigencia 2015-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Información sobre contratos, convenios y subvenciones.",
+          "nota": "Ref. BOE-A-2014-7534 (vigencia 2015-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Información económica, financiera y presupuestaria.",
+          "nota": "Ref. BOE-A-2014-7534 (vigencia 2015-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Ampliación de las obligaciones de publicidad activa.",
+          "nota": "Ref. BOE-A-2014-7534 (vigencia 2015-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Acceso a la publicidad activa.",
+          "nota": "Ref. BOE-A-2014-7534 (vigencia 2015-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Reutilización de la información.",
+          "nota": "Ref. BOE-A-2014-7534 (vigencia 2015-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Auxilio institucional.",
+          "nota": "Ref. BOE-A-2014-7534 (vigencia 2015-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Publicidad de los plenos de las entidades locales.",
+          "nota": "Ref. BOE-A-2014-7534 (vigencia 2015-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Transparencia del funcionamiento de los gobiernos.",
+          "nota": "Ref. BOE-A-2014-7534 (vigencia 2015-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Control.",
+          "nota": "Ref. BOE-A-2014-7534 (vigencia 2015-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Derecho de acceso a la información pública.",
+          "nota": "Ref. BOE-A-2014-7534 (vigencia 2015-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Límites al derecho de acceso a la información pública.",
+          "nota": "Ref. BOE-A-2014-7534 (vigencia 2015-06-30)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2014"
+      ]
+    },
+    "BOE-A-2026-423": {
+      "idBoe": "BOE-A-2026-423",
+      "titulo": "Ley 5/2025, de 16 de diciembre, de Vivienda de Andalucía.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20251216",
+      "fechaPublicacion": "20260108",
+      "fechaActualizacionBoe": "20260323T091811Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20260124",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-an/l/2025/12/16/5",
+      "indiceScript": "leyes/BOE-A-2026-423/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 118,
+      "totalBloques": 9,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 118,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y fines de la ley.",
+          "nota": "Ref. BOE-A-2026-423 (vigencia 2026-01-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación de la ley.",
+          "nota": "Ref. BOE-A-2026-423 (vigencia 2026-01-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principios rectores de la política de vivienda.",
+          "nota": "Ref. BOE-A-2026-423 (vigencia 2026-01-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Definiciones.",
+          "nota": "Ref. BOE-A-2026-423 (vigencia 2026-01-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Derecho a la vivienda. Uso adecuado de la vivienda.",
+          "nota": "Ref. BOE-A-2026-423 (vigencia 2026-01-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Derechos y deberes de la ciudadanía en materia de vivienda.",
+          "nota": "Ref. BOE-A-2026-423 (vigencia 2026-01-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Competencias en materia de vivienda.",
+          "nota": "Ref. BOE-A-2026-423 (vigencia 2026-01-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Competencias de la Comunidad Autónoma.",
+          "nota": "Ref. BOE-A-2026-423 (vigencia 2026-01-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Competencias de los ayuntamientos.",
+          "nota": "Ref. BOE-A-2026-423 (vigencia 2026-01-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Consejo Andaluz de la Vivienda.",
+          "nota": "Ref. BOE-A-2026-423 (vigencia 2026-01-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Colaboración público-privada.",
+          "nota": "Ref. BOE-A-2026-423 (vigencia 2026-01-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Bolsa de suelo para vivienda asequible.",
+          "nota": "Ref. BOE-A-2026-423 (vigencia 2026-01-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Medios de colaboración público-privada para la construcción de vivienda protegida o asequible.",
+          "nota": "Ref. BOE-A-2026-423 (vigencia 2026-01-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Otras fórmulas de colaboración público-privada.",
+          "nota": "Ref. BOE-A-2026-423 (vigencia 2026-01-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Comisión Andaluza de Colaboración Público-Privada en Materia de Vivienda.",
+          "nota": "Ref. BOE-A-2026-423 (vigencia 2026-01-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Instrumentos de planificación.",
+          "nota": "Ref. BOE-A-2026-423 (vigencia 2026-01-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. El Plan Andaluz de Vivienda y Suelo.",
+          "nota": "Ref. BOE-A-2026-423 (vigencia 2026-01-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Relación del Plan Andaluz de Vivienda y Suelo con otros instrumentos de planificación en materia de vivienda.",
+          "nota": "Ref. BOE-A-2026-423 (vigencia 2026-01-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Planes municipales de vivienda y suelo.",
+          "nota": "Ref. BOE-A-2026-423 (vigencia 2026-01-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Planes supramunicipales de vivienda y suelo.",
+          "nota": "Ref. BOE-A-2026-423 (vigencia 2026-01-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Áreas prioritarias de vivienda.",
+          "nota": "Ref. BOE-A-2026-423 (vigencia 2026-01-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Coordinación de las competencias en materia de vivienda y el planeamiento urbanístico.",
+          "nota": "Ref. BOE-A-2026-423 (vigencia 2026-01-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Reservas para viviendas protegidas.",
+          "nota": "Ref. BOE-A-2026-423 (vigencia 2026-01-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Usos compatibles en los suelos calificados como equipamiento comunitario público.",
+          "nota": "Ref. BOE-A-2026-423 (vigencia 2026-01-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Asignación de iniciativas residenciales a la Unidad Aceleradora de Proyectos.",
+          "nota": "Ref. BOE-A-2026-423 (vigencia 2026-01-24)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2025"
+      ]
+    },
+    "BOE-A-2001-15386": {
+      "idBoe": "BOE-A-2001-15386",
+      "titulo": "Ley 6/2001, de 23 de julio, de Medidas Urgentes en Materia de Ordenación del Territorio y del Turismo de Canarias.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20010723",
+      "fechaPublicacion": "20010807",
+      "fechaActualizacionBoe": "20260320T104247Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20010727",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cn/l/2001/07/23/6",
+      "indiceScript": "leyes/BOE-A-2001-15386/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la Ley.",
+          "nota": "Ref. BOE-A-2001-15386 (vigencia 2001-07-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Suspensión de los instrumentos de ordenación de los recursos naturales, territorial y urbanística vigentes y de su ejecución.",
+          "nota": "Ref. BOE-A-2001-15386 (vigencia 2001-07-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Suspensión de la aprobación de los Planes Generales de Ordenación y Normas Subsidiarias.",
+          "nota": "Ref. BOE-A-2001-15386 (vigencia 2001-07-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Suspensión de la tramitación del Planeamiento Urbanístico de Desarrollo.",
+          "nota": "Ref. BOE-A-2001-15386 (vigencia 2001-07-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Ámbito temporal de aplicación de las medidas cautelares.",
+          "nota": "Ref. BOE-A-2001-15386 (vigencia 2001-07-27)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/2001"
+      ]
+    },
+    "BOE-A-2013-11941": {
+      "idBoe": "BOE-A-2013-11941",
+      "titulo": "Ley 8/2013, de 29 de octubre, de la Ciudadanía Castellana y Leonesa en el Exterior.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20131029",
+      "fechaPublicacion": "20131115",
+      "fechaActualizacionBoe": "20260320T091137Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20131125",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cl/l/2013/10/29/8",
+      "indiceScript": "leyes/BOE-A-2013-11941/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 35,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 35,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2013-11941 (vigencia 2013-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2013-11941 (vigencia 2013-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2013-11941 (vigencia 2013-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Reconocimiento del origen castellano y leonés.",
+          "nota": "Ref. BOE-A-2013-11941 (vigencia 2013-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Participación en la vida social de Castilla y León.",
+          "nota": "Ref. BOE-A-2013-11941 (vigencia 2013-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Participación en la vida cultural de Castilla y León.",
+          "nota": "Ref. BOE-A-2013-11941 (vigencia 2013-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Participación en la vida política de la Comunidad.",
+          "nota": "Ref. BOE-A-2013-11941 (vigencia 2013-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Participación en los asuntos públicos.",
+          "nota": "Ref. BOE-A-2013-11941 (vigencia 2013-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Acceso al Procurador del Común.",
+          "nota": "Ref. BOE-A-2013-11941 (vigencia 2013-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Presentación de peticiones.",
+          "nota": "Ref. BOE-A-2013-11941 (vigencia 2013-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Participación en los órganos consultivos de emigración.",
+          "nota": "Ref. BOE-A-2013-11941 (vigencia 2013-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Promoción de la protección de la salud.",
+          "nota": "Ref. BOE-A-2013-11941 (vigencia 2013-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Asistencia social.",
+          "nota": "Ref. BOE-A-2013-11941 (vigencia 2013-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Jóvenes castellanos y leoneses en el exterior.",
+          "nota": "Ref. BOE-A-2013-11941 (vigencia 2013-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Igualdad de oportunidades.",
+          "nota": "Ref. BOE-A-2013-11941 (vigencia 2013-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Acceso a la educación.",
+          "nota": "Ref. BOE-A-2013-11941 (vigencia 2013-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Integración en el sistema educativo de los ciudadanos retornados a Castilla y León.",
+          "nota": "Ref. BOE-A-2013-11941 (vigencia 2013-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Formación orientada al empleo.",
+          "nota": "Ref. BOE-A-2013-11941 (vigencia 2013-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Inserción laboral.",
+          "nota": "Ref. BOE-A-2013-11941 (vigencia 2013-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Incorporación al empleo de los ciudadanos retornados a Castilla y León.",
+          "nota": "Ref. BOE-A-2013-11941 (vigencia 2013-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Política integral de retorno.",
+          "nota": "Ref. BOE-A-2013-11941 (vigencia 2013-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Planes y programas.",
+          "nota": "Ref. BOE-A-2013-11941 (vigencia 2013-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Relaciones de colaboración con otras Comunidades Autónomas.",
+          "nota": "Ref. BOE-A-2013-11941 (vigencia 2013-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Tratados y acuerdos internacionales.",
+          "nota": "Ref. BOE-A-2013-11941 (vigencia 2013-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Órgano autonómico de coordinación y participación.",
+          "nota": "Ref. BOE-A-2013-11941 (vigencia 2013-11-25)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "8/2013"
+      ]
+    },
+    "BOE-A-2003-7404": {
+      "idBoe": "BOE-A-2003-7404",
+      "titulo": "Ley 1/2003, de 24 de febrero, de servicios sociales.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20030224",
+      "fechaPublicacion": "20030410",
+      "fechaActualizacionBoe": "20260320T074136Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20030309",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-as/l/2003/02/24/1",
+      "indiceScript": "leyes/BOE-A-2003-7404/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 79,
+      "totalBloques": 10,
+      "articulosConHistorial": 12,
+      "modificadosUltimaPasada": 79,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2003-7404 (vigencia 2003-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Sistema público de servicios sociales.",
+          "nota": "Ref. BOE-A-2003-7404 (vigencia 2003-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Funciones del sistema público de servicios sociales.",
+          "nota": "Ref. BOE-A-2003-7404 (vigencia 2003-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Titulares del derecho.",
+          "nota": "Ref. BOE-A-2003-7404 (vigencia 2003-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Principios generales.",
+          "nota": "Ref. BOE-A-2003-7404 (vigencia 2003-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Funciones de la Administración del Principado de Asturias.",
+          "nota": "Se modifica la letra c) por el art. único.1 de la Ley 4/2019, de 15 de marzo. Ref. BOE-A-2019-6663",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Administración local.",
+          "nota": "Se modifica la letra b) por el art. único.2 de la Ley 4/2019, de 15 de marzo. Ref. BOE-A-2019-6663",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Delegación o encomienda de gestión.",
+          "nota": "Ref. BOE-A-2003-7404 (vigencia 2003-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Estructura del sistema.",
+          "nota": "Ref. BOE-A-2003-7404 (vigencia 2003-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Servicios sociales generales.",
+          "nota": "Ref. BOE-A-2003-7404 (vigencia 2003-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Funciones de los servicios sociales generales.",
+          "nota": "Ref. BOE-A-2003-7404 (vigencia 2003-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Servicios sociales especializados.",
+          "nota": "Ref. BOE-A-2003-7404 (vigencia 2003-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Funciones de los servicios sociales especializados.",
+          "nota": "Ref. BOE-A-2003-7404 (vigencia 2003-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Organización territorial.",
+          "nota": "Ref. BOE-A-2003-7404 (vigencia 2003-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Áreas de servicios sociales.",
+          "nota": "Ref. BOE-A-2003-7404 (vigencia 2003-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Distritos.",
+          "nota": "Ref. BOE-A-2003-7404 (vigencia 2003-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Zonas básicas de servicios sociales.",
+          "nota": "Ref. BOE-A-2003-7404 (vigencia 2003-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Zonas especiales de servicios sociales.",
+          "nota": "Ref. BOE-A-2003-7404 (vigencia 2003-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Prestaciones.",
+          "nota": "Ref. BOE-A-2003-7404 (vigencia 2003-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Catálogo de prestaciones.",
+          "nota": "Ref. BOE-A-2003-7404 (vigencia 2003-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Información general y especializada.",
+          "nota": "Ref. BOE-A-2003-7404 (vigencia 2003-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Valoración y diagnóstico.",
+          "nota": "Ref. BOE-A-2003-7404 (vigencia 2003-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Orientación individual y familiar.",
+          "nota": "Ref. BOE-A-2003-7404 (vigencia 2003-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Prevención de la exclusión social.",
+          "nota": "Ref. BOE-A-2003-7404 (vigencia 2003-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Protección de los menores.",
+          "nota": "Ref. BOE-A-2003-7404 (vigencia 2003-03-09)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2003"
+      ]
+    },
+    "BOE-A-2018-6001": {
+      "idBoe": "BOE-A-2018-6001",
+      "titulo": "Ley Foral 2/2018, de 13 de abril, de Contratos Públicos.",
+      "rango": "Ley Foral",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20180413",
+      "fechaPublicacion": "20180504",
+      "fechaActualizacionBoe": "20260320T065340Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20180507",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-nc/lf/2018/04/13/2",
+      "indiceScript": "leyes/BOE-A-2018-6001/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 237,
+      "totalBloques": 4,
+      "articulosConHistorial": 59,
+      "modificadosUltimaPasada": 237,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la Ley Foral.",
+          "nota": "Ref. BOE-A-2018-6001 (vigencia 2018-05-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Principios de la contratación pública.",
+          "nota": "Ref. BOE-A-2018-6001 (vigencia 2018-05-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación objetivo.",
+          "nota": "Ref. BOE-A-2018-6001 (vigencia 2018-05-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ámbito de aplicación subjetivo.",
+          "nota": "Ref. BOE-A-2018-6001 (vigencia 2018-05-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Extensión a contratos celebrados por otras entidades.",
+          "nota": "Ref. BOE-A-2018-6001 (vigencia 2018-05-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Contratos con Sociedades de Capital Mixto.",
+          "nota": "Ref. BOE-A-2018-6001 (vigencia 2018-05-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Negocios jurídicos excluidos.",
+          "nota": "Se declara la inconstitucional y nulidad del apartado 1.l), con los efectos previstos en el fundamento jurídico 5, por Sentencia del TC 65/2024, de 11 de abril. Ref. BOE-A-2024-9848",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Encargos a entes instrumentales.",
+          "nota": "Se modifica el apartado 4 por la disposición final 4.1 de la Ley Foral 20/2020, de 29 de diciembre. Ref. BOE-A-2021-1354",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Poderes adjudicadores.",
+          "nota": "Ref. BOE-A-2018-6001 (vigencia 2018-05-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Centrales de compras.",
+          "nota": "Ref. BOE-A-2018-6001 (vigencia 2018-05-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Contratación conjunta.",
+          "nota": "Ref. BOE-A-2018-6001 (vigencia 2018-05-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Los contratistas.",
+          "nota": "Ref. BOE-A-2018-6001 (vigencia 2018-05-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Licitación en participación conjunta.",
+          "nota": "Se añade el apartado 4 por la disposición final 3.1 de la Ley Foral 16/2025, de 22 de diciembre. Ref. BOE-A-2026-5611",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Acreditación de la capacidad de obrar.",
+          "nota": "Se modifican la denominación y los apartados 1 y 2 por el art. único.3 y 4 de la Ley Foral 17/2021, de 21 de octubre. Ref. BOE-A-2021-18406",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Empresas no pertenecientes a la Unión Europea y principio de reciprocidad.",
+          "nota": "Se modifica por la disposición final 3.2 de la Ley Foral 16/2025, de 22 de diciembre. Ref. BOE-A-2026-5611",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Solvencia económica y financiera.",
+          "nota": "Se modifica la letra c) del apartado 2 por la disposición final 1.1 de la Ley Foral 19/2024, de 26 de diciembre. Ref. BOE-A-2025-718",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Solvencia técnica o profesional.",
+          "nota": "Se modifica la denominación y los apartados 1 y 3 por el art. único.9 a 11 de la Ley Foral 17/2021, de 21 de octubre. Ref. BOE-A-2021-18406",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Valoración de la solvencia económica y técnica de quien licite, por referencia a otras empresas.",
+          "nota": "Se modifica por el art. único.12 de la Ley Foral 17/2021, de 21 de octubre. Ref. BOE-A-2021-18406",
+          "derogado": false
+        },
+        {
+          "slug": "art-18-bis",
+          "titulo": "Artículo 18 bis. Reutilización de la documentación acreditativa de la aptitud para contratar.",
+          "nota": "Se añade por el art. único.13 de la Ley Foral 17/2021, de 21 de octubre. Ref. BOE-A-2021-18406",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Condiciones especiales de compatibilidad.",
+          "nota": "Ref. BOE-A-2018-6001 (vigencia 2018-05-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Empresas vinculadas.",
+          "nota": "Ref. BOE-A-2018-6001 (vigencia 2018-05-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Certificados de garantía de calidad.",
+          "nota": "Se modifica por el art. único.14 de la Ley Foral 17/2021, de 21 de octubre. Ref. BOE-A-2021-18406",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Prohibiciones de contratar.",
+          "nota": "Se modifica el punto 1.f) por la disposición final 1.2 de la Ley Foral 19/2024, de 26 de diciembre. Ref. BOE-A-2025-718",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Apreciación de la prohibición de contratar.",
+          "nota": "Se modifica el apartado 2 por el art. único.7 de la Ley Foral 15/2019, de 26 de marzo. Ref. BOE-A-2019-5737",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Competencia y Procedimiento para su declaración.",
+          "nota": "Se modifica el apartado 4.a) por el art. único.15 de la Ley Foral 17/2021, de 21 de octubre. Ref. BOE-A-2021-18406",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2018"
+      ]
+    },
+    "BOE-A-2025-1392": {
+      "idBoe": "BOE-A-2025-1392",
+      "titulo": "Ley 5/2024, de 19 de diciembre, de medidas de fomento de comunidades energéticas y autoconsumo industrial en Aragón.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20241219",
+      "fechaPublicacion": "20250127",
+      "fechaActualizacionBoe": "20260319T143839Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20241231",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ar/l/2024/12/19/5",
+      "indiceScript": "leyes/BOE-A-2025-1392/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 63,
+      "totalBloques": 9,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 63,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2025-1392 (vigencia 2024-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Fines.",
+          "nota": "Ref. BOE-A-2025-1392 (vigencia 2024-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2025-1392 (vigencia 2024-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Instalaciones próximas de producción a efectos de autoconsumo.",
+          "nota": "Se suspende la vigencia y aplicación del apartado 3, desde el 25 de septiembre de 2025 para las partes del proceso, y desde el 25 de noviembre de 2025 para los terceros, por providencia del TC de 18 de noviembre de 2025, que admite a trámite el recurso de inconstitucionalidad nº 6697/2025. Ref. BOE-A-2025-23825",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Autoconsumo sin excedentes.",
+          "nota": "Ref. BOE-A-2025-1392 (vigencia 2024-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Autoconsumo con excedentes.",
+          "nota": "Ref. BOE-A-2025-1392 (vigencia 2024-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Declaración responsable para la construcción de líneas directas.",
+          "nota": "Ref. BOE-A-2025-1392 (vigencia 2024-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Declaración de utilidad pública e interés social.",
+          "nota": "Ref. BOE-A-2025-1392 (vigencia 2024-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Protección territorial, ambiental y paisajística.",
+          "nota": "Ref. BOE-A-2025-1392 (vigencia 2024-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Exclusión de las redes.",
+          "nota": "Ref. BOE-A-2025-1392 (vigencia 2024-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Propiedad y titularidad de líneas directas para autoconsumo.",
+          "nota": "Se suspende la vigencia y aplicación de este artículo, desde el 25 de septiembre de 2025 para las partes del proceso, y desde el 25 de noviembre de 2025 para los terceros, por providencia del TC de 18 de noviembre de 2025, que admite a trámite el recurso de inconstitucionalidad nº 6697/2025. Ref. BOE-A-2025-23825",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Contratación de suministro de electricidad por consumidores con líneas directas.",
+          "nota": "Ref. BOE-A-2025-1392 (vigencia 2024-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2025-1392 (vigencia 2024-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Concepto y tipos de comunidades de energía.",
+          "nota": "Ref. BOE-A-2025-1392 (vigencia 2024-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Comunidad ciudadana de energía.",
+          "nota": "Ref. BOE-A-2025-1392 (vigencia 2024-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Comunidades de energías renovables.",
+          "nota": "Ref. BOE-A-2025-1392 (vigencia 2024-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Mancomunidades de energía.",
+          "nota": "Ref. BOE-A-2025-1392 (vigencia 2024-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Forma jurídica.",
+          "nota": "Ref. BOE-A-2025-1392 (vigencia 2024-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Requisitos.",
+          "nota": "Ref. BOE-A-2025-1392 (vigencia 2024-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Actividad propia de las comunidades de energía.",
+          "nota": "Ref. BOE-A-2025-1392 (vigencia 2024-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Derechos de sus miembros.",
+          "nota": "Ref. BOE-A-2025-1392 (vigencia 2024-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Obligaciones de sus miembros.",
+          "nota": "Ref. BOE-A-2025-1392 (vigencia 2024-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Derechos y obligaciones de las comunidades de energía.",
+          "nota": "Ref. BOE-A-2025-1392 (vigencia 2024-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Representación legal.",
+          "nota": "Ref. BOE-A-2025-1392 (vigencia 2024-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Derecho de superficie.",
+          "nota": "Ref. BOE-A-2025-1392 (vigencia 2024-12-31)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2024"
+      ]
+    },
+    "BOE-A-2005-13891": {
+      "idBoe": "BOE-A-2005-13891",
+      "titulo": "Ley Foral 8/2005, de 1 de julio, de protección civil y atención de emergencias de Navarra.",
+      "rango": "Ley Foral",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20050701",
+      "fechaPublicacion": "20050812",
+      "fechaActualizacionBoe": "20260319T125934Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20050809",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-nc/lf/2005/07/01/8",
+      "indiceScript": "leyes/BOE-A-2005-13891/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 77,
+      "totalBloques": 5,
+      "articulosConHistorial": 37,
+      "modificadosUltimaPasada": 77,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2005-13891 (vigencia 2005-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Se modifica por el art. único.1 de la Ley Foral 8/2023, de 9 de marzo. Ref. BOE-A-2023-8483",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Acción pública en materia de protección civil y gestión de emergencias.",
+          "nota": "Se modifica el apartado e) y se añade el i) y j) por el art. único.2 de la Ley Foral 8/2023, de 9 de marzo. Ref. BOE-A-2023-8483",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios de actuación.",
+          "nota": "Se añade el apartado 4 por el art. único.3 de la Ley Foral 8/2023, de 9 de marzo. Ref. BOE-A-2023-8483",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Actuaciones básicas.",
+          "nota": "Se modifica por el art. único.4 de la Ley Foral 8/2019, de 28 de febrero. Ref. BOE-A-2019-3644",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Previsión.",
+          "nota": "Ref. BOE-A-2005-13891 (vigencia 2005-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Prevención.",
+          "nota": "Se modifican los apartados 3 a 6 por el art. único.5 de la Ley Foral 8/2019, de 28 de febrero. Ref. BOE-A-2019-3644",
+          "derogado": false
+        },
+        {
+          "slug": "art-7-bis",
+          "titulo": "Artículo 7 bis. Red de alarma y alerta.",
+          "nota": "Se añade por el art. único.6 de la Ley Foral 8/2019, de 28 de febrero. Ref. BOE-A-2019-3644",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Ordenación del territorio y urbanismo.",
+          "nota": "Se modifica el apartado 3 por el art. único.7 de la Ley Foral 8/2019, de 28 de febrero. Ref. BOE-A-2019-3644",
+          "derogado": false
+        },
+        {
+          "slug": "art-8-bis",
+          "titulo": "Artículo 8 bis. Formación e información.",
+          "nota": "Se añade por el art. único.8 de la Ley Foral 8/2019, de 28 de febrero. Ref. BOE-A-2019-3644",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Planes de protección civil.",
+          "nota": "Se añade el apartado 5 por el art. único.4 de la Ley Foral 8/2023, de 9 de marzo. Ref. BOE-A-2023-8483",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Planes territoriales.",
+          "nota": "Ref. BOE-A-2005-13891 (vigencia 2005-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Plan Territorial de Protección Civil de Navarra.",
+          "nota": "Se modifican los apartados 3 y 4 por el art. único.9 de la Ley Foral 8/2019, de 28 de febrero. Ref. BOE-A-2019-3644",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Planes territoriales de protección civil municipales o supramunicipales.",
+          "nota": "Ref. BOE-A-2005-13891 (vigencia 2005-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Planes especiales y planes específicos.",
+          "nota": "Se modifican los apartados 3, 4, 5 y se añade el 6 por el art. único.11 de la Ley Foral 8/2019, de 28 de febrero. Ref. BOE-A-2019-3644",
+          "derogado": false
+        },
+        {
+          "slug": "art-13-bis",
+          "titulo": "Artículo 13 bis. Planes de contingencia para los servicios esenciales básicos.",
+          "nota": "Se añade por el art. único.12 de la Ley Foral 8/2019, de 28 de febrero. Ref. BOE-A-2019-3644",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Planes de actuación municipal.",
+          "nota": "Se suprime el apartado 2 por el art. único.10 de la Ley Foral 8/2019, de 28 de febrero. Ref. BOE-A-2019-3644",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Planes de autoprotección.",
+          "nota": "Se modifica por el art. único.13 de la Ley Foral 8/2019, de 28 de febrero. Ref. BOE-A-2019-3644",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Contenido de los planes.",
+          "nota": "Se modifica el apartado 2 por el art. único.14 de la Ley Foral 8/2019, de 28 de febrero. Ref. BOE-A-2019-3644",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Activación de los Planes de protección civil territoriales, especiales y específicos.",
+          "nota": "Ref. BOE-A-2005-13891 (vigencia 2005-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Activación de los planes de autoprotección.",
+          "nota": "Ref. BOE-A-2005-13891 (vigencia 2005-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Medidas de emergencia.",
+          "nota": "Ref. BOE-A-2005-13891 (vigencia 2005-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Coordinación y dirección.",
+          "nota": "Se modifica la denominación y se añade el 4 por el art. único.15 de la Ley Foral 8/2019, de 28 de febrero. Ref. BOE-A-2019-3644",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Desactivación.",
+          "nota": "Ref. BOE-A-2005-13891 (vigencia 2005-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Situaciones de catástrofe.",
+          "nota": "Se modifica el apartado 1 por el art. único.5 de la Ley Foral 8/2023, de 9 de marzo. Ref. BOE-A-2023-8483",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "8/2005"
+      ]
+    },
+    "BOE-A-2003-8336": {
+      "idBoe": "BOE-A-2003-8336",
+      "titulo": "Ley 3/2003, de 28 de marzo, de Universidades de Castilla y León.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20030328",
+      "fechaPublicacion": "20030423",
+      "fechaActualizacionBoe": "20260319T080817Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20030405",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cl/l/2003/03/28/3",
+      "indiceScript": "leyes/BOE-A-2003-8336/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 62,
+      "totalBloques": 7,
+      "articulosConHistorial": 16,
+      "modificadosUltimaPasada": 62,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y principios de la Ley.",
+          "nota": "Ref. BOE-A-2003-8336 (vigencia 2003-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. La coordinación universitaria.",
+          "nota": "Ref. BOE-A-2003-8336 (vigencia 2003-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Objetivos y fines.",
+          "nota": "Ref. BOE-A-2003-8336 (vigencia 2003-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Naturaleza.",
+          "nota": "Ref. BOE-A-2003-8336 (vigencia 2003-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Adscripción.",
+          "nota": "Ref. BOE-A-2003-8336 (vigencia 2003-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Estructura y composición.",
+          "nota": "Ref. BOE-A-2003-8336 (vigencia 2003-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Funciones.",
+          "nota": "Ref. BOE-A-2003-8336 (vigencia 2003-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Funcionamiento.",
+          "nota": "Ref. BOE-A-2003-8336 (vigencia 2003-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Naturaleza y criterios de elaboración.",
+          "nota": "Ref. BOE-A-2003-8336 (vigencia 2003-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Criterios Generales.",
+          "nota": "Ref. BOE-A-2003-8336 (vigencia 2003-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Normas generales.",
+          "nota": "Ref. BOE-A-2003-8336 (vigencia 2003-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Comienzo de actividades e inspección.",
+          "nota": "Ref. BOE-A-2003-8336 (vigencia 2003-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Estatutos de las Universidades públicas.",
+          "nota": "Ref. BOE-A-2003-8336 (vigencia 2003-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Universidades privadas.",
+          "nota": "Ref. BOE-A-2003-8336 (vigencia 2003-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Normas generales.",
+          "nota": "Se modifica el apartado 2 por el art. único.1 de la Ley 12/2010, de 28 de octubre. Ref. BOE-A-2010-17982",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Normas generales.",
+          "nota": "Se modifica el apartado 1 por el art. único.3 de la Ley 12/2010, de 28 de octubre. Ref. BOE-A-2010-17982",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Comienzo de actividades e inspección.",
+          "nota": "Ref. BOE-A-2003-8336 (vigencia 2003-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Normas generales.",
+          "nota": "Ref. BOE-A-2003-8336 (vigencia 2003-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Requisitos.",
+          "nota": "Ref. BOE-A-2003-8336 (vigencia 2003-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Centros en el extranjero.",
+          "nota": "Ref. BOE-A-2003-8336 (vigencia 2003-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Centros que impartan enseñanzas con arreglo a sistemas educativos extranjeros.",
+          "nota": "Se modifica el apartado 1 por el art. único.4 de la Ley 12/2010, de 28 de octubre. Ref. BOE-A-2010-17982",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Registro de Universidades, centros y títulos.",
+          "nota": "Se modifica por el art. único.6 de la Ley 12/2010, de 28 de octubre. Ref. BOE-A-2010-17982",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Naturaleza.",
+          "nota": "Se modifica por el art. único.7 de la Ley 12/2010, de 28 de octubre. Ref. BOE-A-2010-17982",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Competencias.",
+          "nota": "Se modifican los apartados 3 y 4 por el art. único.8 de la Ley 12/2010, de 28 de octubre. Ref. BOE-A-2010-17982",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Composición.",
+          "nota": "Ref. BOE-A-2003-8336 (vigencia 2003-04-05)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2003"
+      ]
+    },
+    "BOE-A-2007-20348": {
+      "idBoe": "BOE-A-2007-20348",
+      "titulo": "Ley 13/2007, de 31 de octubre, del Memorial Democrático.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20071031",
+      "fechaPublicacion": "20071127",
+      "fechaActualizacionBoe": "20260317T124330Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20071113",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/l/2007/10/31/13",
+      "indiceScript": "leyes/BOE-A-2007-20348/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 16,
+      "totalBloques": 1,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 16,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación y naturaleza jurídica.",
+          "nota": "Ref. BOE-A-2007-20348 (vigencia 2007-11-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Objeto y finalidad.",
+          "nota": "Ref. BOE-A-2007-20348 (vigencia 2007-11-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Funciones.",
+          "nota": "Ref. BOE-A-2007-20348 (vigencia 2007-11-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Facultades.",
+          "nota": "Se añade la letra d) por el art. 188.1 de la Ley 5/2017, de 28 de marzo. Ref. BOE-A-2017-7353#a1-99",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Organización.",
+          "nota": "Ref. BOE-A-2007-20348 (vigencia 2007-11-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. La Junta de Gobierno.",
+          "nota": "Se modifica por el art. 188.2 de la Ley 5/2017, de 28 de marzo. Ref. BOE-A-2017-7353#a1-99",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Estatuto de los miembros de la Junta de Gobierno.",
+          "nota": "Ref. BOE-A-2007-20348 (vigencia 2007-11-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Funciones de la Junta de Gobierno.",
+          "nota": "Ref. BOE-A-2007-20348 (vigencia 2007-11-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. La Presidencia.",
+          "nota": "Ref. BOE-A-2007-20348 (vigencia 2007-11-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. La Dirección.",
+          "nota": "Ref. BOE-A-2007-20348 (vigencia 2007-11-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. El Consejo Asesor.",
+          "nota": "Ref. BOE-A-2007-20348 (vigencia 2007-11-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. El Consejo de participación.",
+          "nota": "Se modifica el apartado 4 por el art. 94 de la Ley 11/2011, de 29 de diciembre. Ref. BOE-A-2012-548",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2007-20348 (vigencia 2007-11-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Recursos humanos.",
+          "nota": "Ref. BOE-A-2007-20348 (vigencia 2007-11-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Recursos económicos y patrimonio.",
+          "nota": "Ref. BOE-A-2007-20348 (vigencia 2007-11-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Informe anual.",
+          "nota": "Ref. BOE-A-2007-20348 (vigencia 2007-11-13)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "13/2007"
+      ]
+    },
+    "BOE-A-2007-15545": {
+      "idBoe": "BOE-A-2007-15545",
+      "titulo": "Ley 9/2007, de 30 de julio, del Centro de Atención y Gestión de Llamadas de Urgencia 112 Cataluña.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20070730",
+      "fechaPublicacion": "20070817",
+      "fechaActualizacionBoe": "20260317T113412Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20070823",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/l/2007/07/30/9",
+      "indiceScript": "leyes/BOE-A-2007-15545/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 40,
+      "totalBloques": 4,
+      "articulosConHistorial": 8,
+      "modificadosUltimaPasada": 40,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la ley.",
+          "nota": "Ref. BOE-A-2007-15545 (vigencia 2007-08-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Finalidad del servicio.",
+          "nota": "Ref. BOE-A-2007-15545 (vigencia 2007-08-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Funciones del servicio.",
+          "nota": "Ref. BOE-A-2007-15545 (vigencia 2007-08-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Características de la prestación del servicio.",
+          "nota": "Ref. BOE-A-2007-15545 (vigencia 2007-08-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Gestión del servicio.",
+          "nota": "Ref. BOE-A-2007-15545 (vigencia 2007-08-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Creación y naturaleza del Centro de Atención y Gestión de Llamadas de Urgencia 112 Cataluña.",
+          "nota": "Ref. BOE-A-2007-15545 (vigencia 2007-08-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Finalidad y funciones del centro.",
+          "nota": "Ref. BOE-A-2007-15545 (vigencia 2007-08-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Prestaciones propias y complementarias del centro.",
+          "nota": "Ref. BOE-A-2007-15545 (vigencia 2007-08-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Colaboración con el centro.",
+          "nota": "Ref. BOE-A-2007-15545 (vigencia 2007-08-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Relaciones del centro y el departamento al que se adscribe.",
+          "nota": "Ref. BOE-A-2007-15545 (vigencia 2007-08-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Convenios de colaboración.",
+          "nota": "Ref. BOE-A-2007-15545 (vigencia 2007-08-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Acuerdos de colaboración.",
+          "nota": "Ref. BOE-A-2007-15545 (vigencia 2007-08-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Órganos de gobierno.",
+          "nota": "Se modifica por el art. 125.1 de la Ley 5/2020, de 29 de abril. Ref. BOE-A-2020-5569",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. El presidente o presidenta y el vicepresidente o vicepresidenta.",
+          "nota": "Ref. BOE-A-2007-15545 (vigencia 2007-08-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. El Consejo Rector.",
+          "nota": "Se modifica por el art. 154.1 de la Ley 2/2014, de 27 de enero. Ref. BOE-A-2014-2999.",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Funciones del Consejo Rector.",
+          "nota": "Se deroga el apartado 4 por el art. 125.2 de la Ley 5/2020, de 29 de abril. Ref. BOE-A-2020-5569",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. La Comisión Ejecutiva.",
+          "nota": "Se deroga por el art. 125.2 de la Ley 5/2020, de 29 de abril. Ref. BOE-A-2020-5569",
+          "derogado": true
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Funciones de la Comisión Ejecutiva.",
+          "nota": "Se deroga por el art. 125.2 de la Ley 5/2020, de 29 de abril. Ref. BOE-A-2020-5569",
+          "derogado": true
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. El director o directora.",
+          "nota": "Ref. BOE-A-2007-15545 (vigencia 2007-08-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Funciones del director o directora.",
+          "nota": "Se modifica por el art. 125.3 de la Ley 5/2020, de 29 de abril. Ref. BOE-A-2020-5569",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Comisión Técnica de Atención y Gestión de las Llamadas de Urgencia.",
+          "nota": "Ref. BOE-A-2007-15545 (vigencia 2007-08-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2007-15545 (vigencia 2007-08-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Recursos económicos.",
+          "nota": "Ref. BOE-A-2007-15545 (vigencia 2007-08-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Patrimonio.",
+          "nota": "Ref. BOE-A-2007-15545 (vigencia 2007-08-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Contratación.",
+          "nota": "Ref. BOE-A-2007-15545 (vigencia 2007-08-23)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "9/2007"
+      ]
+    },
+    "BOE-A-2011-10542": {
+      "idBoe": "BOE-A-2011-10542",
+      "titulo": "Decreto Legislativo 1/2010, de 5 de noviembre, por el que se aprueba el Texto Refundido de las disposiciones legales vigentes en la Región de Murcia en materia de tributos cedidos.",
+      "rango": "Decreto Legislativo",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20101105",
+      "fechaPublicacion": "20110617",
+      "fechaActualizacionBoe": "20260317T103941Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20110201",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-mc/dlg/2010/11/05/1",
+      "indiceScript": "leyes/BOE-A-2011-10542/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 17,
+      "totalBloques": 3,
+      "articulosConHistorial": 15,
+      "modificadosUltimaPasada": 17,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-texto-refundido",
+          "titulo": "Artículo único. Aprobación del Texto Refundido.",
+          "nota": "Ref. BOE-A-2011-10542 (vigencia 2011-02-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Deducciones autonómicas en el Impuesto sobre la Renta de las Personas Físicas.",
+          "nota": "Se modifican los apartados 5, 10, 11, 13, 17, 18 y se añaden los apartados 19 a 25, con efectos de 1 de enero de 2025, por el art. 55.1 a 13 de la Ley 3/2025, de 23 de julio. Ref. BOE-A-2025-16147",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Tarifa autonómica. Escala autonómica del Impuesto sobre la Renta de las Personas Físicas.",
+          "nota": "Se modifica por el art. 56.2 de la Ley 14/2018, de 26 de diciembre. Ref. BOE-A-2019-2039",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Beneficios fiscales en la modalidad de Sucesiones.",
+          "nota": "Se añade el apartado 6 por por el art. 55.11 de la Ley 4/2023, de 28 de diciembre. Ref. BOE-A-2024-2045",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Beneficios fiscales en la modalidad de Donaciones.",
+          "nota": "Se modifica el apartado 9 por el art. 55.12 de la Ley 4/2023, de 28 de diciembre. Ref. BOE-A-2024-2045",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Tarifa del Impuesto de Sucesiones y Donaciones.",
+          "nota": "Se renumera integrándose en el capítulo II del título I, por el art. 1.3 de la Ley 6/2013, de 8 de julio. Ref. BOE-A-2013-8990.",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Tipos de gravamen en la modalidad de Transmisiones Patrimoniales Onerosas.",
+          "nota": "Se modifican los apartados 1 y 7 por el art. 55.14 y 15 de la Ley 3/2025, de 23 de julio. Ref. BOE-A-2025-16147",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Tipos de gravamen en la modalidad de Actos Jurídicos Documentados.",
+          "nota": "Se modifica el apartado 8 por el art. 55.16 de la Ley 3/2025, de 23 de julio. Ref. BOE-A-2025-16147",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Bonificaciones en la cuota.",
+          "nota": "Se modifica el apartado 2.2 por el art. 55.17 de la Ley 4/2023, de 28 de diciembre. Ref. BOE-A-2024-2045",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Normas comunes para la aplicación de los tipos reducidos.",
+          "nota": "Se modifica el apartado 1 y se añade el 4 por el art. 57.3 de la Ley 1/2021, de 23 de junio. Ref. BOE-A-2021-21313#a5-9",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Tipos tributarios, cuotas fijas, devengo, gestión y recaudación.",
+          "nota": "Se modifica el apartado 1 por el art. 56.2 de la Ley 1/2020, de 23 de abril. Ref. BOE-A-2020-9488",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Tipo impositivo autonómico.",
+          "nota": "Se suprime por el art. 56.8 de la Ley 14/2018, de 26 de diciembre. Ref. BOE-A-2019-2039",
+          "derogado": true
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Tipo autonómico de devolución del impuesto.",
+          "nota": "Se suprime por el art. 56.8 de la Ley 14/2018, de 26 de diciembre. Ref. BOE-A-2019-2039",
+          "derogado": true
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Tipo de gravamen.",
+          "nota": "Se modifica, con efectos de 1 de enero de 2025, por el art. 55.17 de la Ley 3/2025, de 23 de julio. Ref. BOE-A-2025-16147",
+          "derogado": false
+        },
+        {
+          "slug": "art-13-bis",
+          "titulo": "Artículo 13 Bis. Deducción por aportaciones a proyectos de excepcional interés público regional.",
+          "nota": "Se añade por el art. 57.3 de la Ley 1/2022, de 24 de enero. Ref. BOE-A-2022-4518",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Tipo de gravamen.",
+          "nota": "Se modifica por el art. 1.7 de la Ley 8/2014, de 21 de noviembre. Ref. BOE-A-2014-13369.",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Normas de gestión.",
+          "nota": "Se añade el apartado 11 por la disposición final 3 del Decreto-ley 5/2022, de 20 de octubre. Ref. BORM-s-2022-90316#df-3",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2010"
+      ]
+    },
+    "BOE-A-2013-1927": {
+      "idBoe": "BOE-A-2013-1927",
+      "titulo": "Ley 14/2012, de 27 de diciembre, de medidas tributarias, administrativas y de reordenación del sector público regional.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20121227",
+      "fechaPublicacion": "20130221",
+      "fechaActualizacionBoe": "20260317T103940Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20130101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-mc/l/2012/12/27/14",
+      "indiceScript": "leyes/BOE-A-2013-1927/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 70,
+      "totalBloques": 3,
+      "articulosConHistorial": 10,
+      "modificadosUltimaPasada": 70,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Modificación del Texto Refundido de las Disposiciones Legales vigentes en la Región de Murcia en materia de Tributos Cedidos aprobado por el Decreto Legislativo 1/2010, de 5 de noviembre.",
+          "nota": "Redactado el apartado 2 conforme a la corrección de errores publicada en en BORM núm.22, de 28 de enero de 2013. Ref. BORM-s-2013-90293",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Modificación de la Ley 12/1984, de 27 de diciembre, de Imposición sobre juegos de suerte, envite o azar.",
+          "nota": "Ref. BOE-A-2013-1927 (vigencia 2013-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Modificación de la Ley 9/2005, de 29 de diciembre, de Medidas Tributarias en materia de Tributos Cedidos y Tributos Propios año 2006.",
+          "nota": "Ref. BOE-A-2013-1927 (vigencia 2013-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Modificación de la Ley 3/2002, de 20 de mayo, de Tarifa del Canon de Saneamiento.",
+          "nota": "Ref. BOE-A-2013-1927 (vigencia 2013-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Modificación del Decreto Legislativo 1/2004, de 9 de julio, por el que se aprueba el Texto Refundido de la Ley de Tasas, Precios Públicos y Contribuciones Especiales.",
+          "nota": "Ref. BOE-A-2013-1927 (vigencia 2013-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Modificación de la Ley 2/1995, de 15 de marzo, reguladora del Juego y Apuestas de la Región de Murcia.",
+          "nota": "Ref. BOE-A-2013-1927 (vigencia 2013-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Modificación del Reglamento de Juego del Bingo de la Región de Murcia.",
+          "nota": "Ref. BOE-A-2013-1927 (vigencia 2013-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Se modifica la Ley 6/2009, de 9 de octubre, de creación del organismo autónomo «Boletín Oficial de la Región de Murcia».",
+          "nota": "Ref. BOE-A-2013-1927 (vigencia 2013-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Modificación del texto refundido de la Ley de la Función Pública de la Región de Murcia y del texto refundido de la Ley de Ordenación de Cuerpos y Escalas de la Administración Pública de la Región de Murcia.",
+          "nota": "Ref. BOE-A-2013-1927 (vigencia 2013-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Ayudas o becas dirigidas a titulados.",
+          "nota": "Ref. BOE-A-2013-1927 (vigencia 2013-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2013-1927 (vigencia 2013-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Principios financieros, presupuestarios y organizativos.",
+          "nota": "Se modifica el apartado 3 por la disposición final 4.1 de la Ley 14/2018, de 26 de diciembre. Ref. BOE-A-2019-2039",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Suministro de información.",
+          "nota": "Ref. BOE-A-2013-1927 (vigencia 2013-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Facultades de la consejería competente en materia de hacienda respecto al sector público empresarial y fundacional.",
+          "nota": "Ref. BOE-A-2013-1927 (vigencia 2013-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Planes de saneamiento.",
+          "nota": "Se deroga por la disposición derogatoria única.a) de la Ley 1/2020, de 23 de abril. Ref. BOE-A-2020-9488",
+          "derogado": true
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Medidas adicionales de control.",
+          "nota": "Se deroga el apartado 2.c) por la disposición derogatoria única.a) de la Ley 1/2020, de 23 de abril. Ref. BOE-A-2020-9488",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Autorización para la realización de gastos de entidades del sector público.",
+          "nota": "Ref. BOE-A-2013-1927 (vigencia 2013-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Centralización y coordinación del endeudamiento.",
+          "nota": "Ref. BOE-A-2013-1927 (vigencia 2013-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Período medio de pago.",
+          "nota": "Se deroga por la disposición derogatoria única.a) de la Ley 1/2020, de 23 de abril. Ref. BOE-A-2020-9488",
+          "derogado": true
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Principios.",
+          "nota": "Ref. BOE-A-2013-1927 (vigencia 2013-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Ofertas de empleo.",
+          "nota": "Ref. BOE-A-2013-1927 (vigencia 2013-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Estructura organizativa y ordenación de los puestos de trabajo.",
+          "nota": "Se modifica por el art. 14 de la Ley 4/2013, de 12 de junio. Ref. BOE-A-2013-7221",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Personal que ocupe puestos de carácter directivo.",
+          "nota": "Ref. BOE-A-2013-1927 (vigencia 2013-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Extinción del ente.",
+          "nota": "Ref. BOE-A-2013-1927 (vigencia 2013-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Denominación y fines generales.",
+          "nota": "Ref. BOE-A-2013-1927 (vigencia 2013-01-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "14/2012"
+      ]
+    },
+    "BOE-A-2019-466": {
+      "idBoe": "BOE-A-2019-466",
+      "titulo": "Ley 14/2018, de 8 de noviembre, de memoria democrática de Aragón.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20181108",
+      "fechaPublicacion": "20190116",
+      "fechaActualizacionBoe": "20260317T092134Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20190222",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ar/l/2018/11/08/14",
+      "indiceScript": "leyes/BOE-A-2019-466/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 50,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 50,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2019-466 (vigencia 2019-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Principios y valores.",
+          "nota": "Ref. BOE-A-2019-466 (vigencia 2019-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Día de recuerdo y homenaje a la democracia.",
+          "nota": "Ref. BOE-A-2019-466 (vigencia 2019-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Derechos.",
+          "nota": "Ref. BOE-A-2019-466 (vigencia 2019-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Definiciones.",
+          "nota": "Ref. BOE-A-2019-466 (vigencia 2019-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Consideración de víctimas.",
+          "nota": "Ref. BOE-A-2019-466 (vigencia 2019-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Censo de memoria democrática de Aragón.",
+          "nota": "Ref. BOE-A-2019-466 (vigencia 2019-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Reparación y reconocimiento.",
+          "nota": "Ref. BOE-A-2019-466 (vigencia 2019-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Acciones y medidas para la reparación y el reconocimiento.",
+          "nota": "Ref. BOE-A-2019-466 (vigencia 2019-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Reparación por trabajos forzados.",
+          "nota": "Ref. BOE-A-2019-466 (vigencia 2019-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Mapa de fosas.",
+          "nota": "Ref. BOE-A-2019-466 (vigencia 2019-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Exhumaciones.",
+          "nota": "Ref. BOE-A-2019-466 (vigencia 2019-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Protocolo de exhumación y convenios.",
+          "nota": "Ref. BOE-A-2019-466 (vigencia 2019-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Acceso a los espacios y terrenos afectados por las actuaciones de localización, delimitación, exhumación e identificación de restos de personas desaparecidas.",
+          "nota": "Ref. BOE-A-2019-466 (vigencia 2019-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Dignificación de fosas comunes.",
+          "nota": "Ref. BOE-A-2019-466 (vigencia 2019-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Depósito de ADN y pruebas de identificación.",
+          "nota": "Ref. BOE-A-2019-466 (vigencia 2019-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Protocolo de puesta en conocimiento por indicios de la comisión de delitos.",
+          "nota": "Ref. BOE-A-2019-466 (vigencia 2019-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Disposición de acciones procesales.",
+          "nota": "Ref. BOE-A-2019-466 (vigencia 2019-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Derecho de información y asistencia a las víctimas.",
+          "nota": "Ref. BOE-A-2019-466 (vigencia 2019-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Lugar de memoria democrática de Aragón.",
+          "nota": "Ref. BOE-A-2019-466 (vigencia 2019-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Rutas de memoria democrática de Aragón.",
+          "nota": "Ref. BOE-A-2019-466 (vigencia 2019-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Inventario de lugares y rutas de memoria democrática de Aragón.",
+          "nota": "Ref. BOE-A-2019-466 (vigencia 2019-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Identificación, interpretación, señalización y difusión.",
+          "nota": "Ref. BOE-A-2019-466 (vigencia 2019-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Documentos de la memoria democrática.",
+          "nota": "Ref. BOE-A-2019-466 (vigencia 2019-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Centro de investigación de la memoria democrática de Aragón.",
+          "nota": "Ref. BOE-A-2019-466 (vigencia 2019-02-22)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "14/2018"
+      ]
+    },
+    "BOE-A-2019-3309": {
+      "idBoe": "BOE-A-2019-3309",
+      "titulo": "Ley Foral 5/2019, de 7 de febrero, para la acreditación de las familias monoparentales en la Comunidad Foral de Navarra.",
+      "rango": "Ley Foral",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20190207",
+      "fechaPublicacion": "20190308",
+      "fechaActualizacionBoe": "20260317T091401Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20190101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-nc/lf/2019/02/07/5",
+      "indiceScript": "leyes/BOE-A-2019-3309/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 32,
+      "totalBloques": 4,
+      "articulosConHistorial": 5,
+      "modificadosUltimaPasada": 32,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la ley foral.",
+          "nota": "Ref. BOE-A-2019-3309 (vigencia 2019-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Se modifica por la disposición final 7.1 de la Ley Foral 5/2020, de 4 de marzo. Ref. BOE-A-2020-3785",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Conceptos de familia monoparental y de familia en situación de monoparentalidad.",
+          "nota": "Se modifica el apartado 2 por el art. único.1 de la Ley Foral 9/2022, de 22 de marzo de 2022. Ref. BOE-A-2022-6452#au",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Condiciones y requisitos para la acreditación como familia monoparental o en condición de monoparentalidad.",
+          "nota": "Ref. BOE-A-2019-3309 (vigencia 2019-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Categoría de las familias monoparentales y en situación de monoparentalidad.",
+          "nota": "Ref. BOE-A-2019-3309 (vigencia 2019-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Acción protectora en la educación no universitaria.",
+          "nota": "Ref. BOE-A-2019-3309 (vigencia 2019-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Acción protectora en la educación universitaria.",
+          "nota": "Ref. BOE-A-2019-3309 (vigencia 2019-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Sistema de bonificación.",
+          "nota": "Ref. BOE-A-2019-3309 (vigencia 2019-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Bonificaciones en el transporte público y escolar.",
+          "nota": "Ref. BOE-A-2019-3309 (vigencia 2019-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Medidas sociales y sanitarias.",
+          "nota": "Ref. BOE-A-2019-3309 (vigencia 2019-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Acción protectora en materia de vivienda.",
+          "nota": "Ref. BOE-A-2019-3309 (vigencia 2019-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Medidas de orden fiscal.",
+          "nota": "Se modifica por la disposición final 7.2 de la Ley Foral 5/2020, de 4 de marzo. Ref. BOE-A-2020-3785",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Otros beneficios y ventajas.",
+          "nota": "Ref. BOE-A-2019-3309 (vigencia 2019-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Inicio del procedimiento.",
+          "nota": "Ref. BOE-A-2019-3309 (vigencia 2019-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Modelo de solicitud.",
+          "nota": "Ref. BOE-A-2019-3309 (vigencia 2019-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Documentación general a aportar según la situación familiar establecida en los artículos 3 y 4.",
+          "nota": "Se modifica el apartado 2 por el art. único.2 de la Ley Foral 9/2022, de 22 de marzo de 2022. Ref. BOE-A-2022-6452#au",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Lugar de presentación.",
+          "nota": "Ref. BOE-A-2019-3309 (vigencia 2019-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Tramitación del expediente.",
+          "nota": "Ref. BOE-A-2019-3309 (vigencia 2019-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Órganos competentes para resolver.",
+          "nota": "Ref. BOE-A-2019-3309 (vigencia 2019-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Plazo máximo para resolver y notificar.",
+          "nota": "Ref. BOE-A-2019-3309 (vigencia 2019-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Expedición del título y del carné individual.",
+          "nota": "Ref. BOE-A-2019-3309 (vigencia 2019-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Solicitud y fecha de efectos.",
+          "nota": "Ref. BOE-A-2019-3309 (vigencia 2019-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Recursos procedentes.",
+          "nota": "Ref. BOE-A-2019-3309 (vigencia 2019-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Vigencia de los títulos.",
+          "nota": "Se modifica el apartado 2 por el art. único.3 de la Ley Foral 9/2022, de 22 de marzo de 2022. Ref. BOE-A-2022-6452#au",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Renovación de los títulos.",
+          "nota": "Ref. BOE-A-2019-3309 (vigencia 2019-01-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2019"
+      ]
+    },
+    "BOE-A-2019-750": {
+      "idBoe": "BOE-A-2019-750",
+      "titulo": "Ley Foral 28/2018, de 26 de diciembre, sobre el derecho subjetivo a la vivienda en Navarra.",
+      "rango": "Ley Foral",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20181226",
+      "fechaPublicacion": "20190123",
+      "fechaActualizacionBoe": "20260317T090859Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20190101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-nc/lf/2018/12/26/28",
+      "indiceScript": "leyes/BOE-A-2019-750/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Modificación de la Ley Foral 10/2010, de 10 de mayo, del Derecho a la Vivienda en Navarra.",
+          "nota": "Ref. BOE-A-2019-750 (vigencia 2019-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Modificación del Texto Refundido de la Ley Foral del Impuesto sobre la Renta de las Personas Físicas, aprobado por Decreto Foral Legislativo 4/2008, de 2 de junio.",
+          "nota": "Ref. BOE-A-2019-750 (vigencia 2019-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Modificación del decreto foral 61/2013, de 18 de septiembre, por el que se regulan las actuaciones protegibles en materia de vivienda.",
+          "nota": "Ref. BOE-A-2019-750 (vigencia 2019-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Modificación del Decreto Foral 25/2011, de 28 de marzo, que regula el censo de solicitantes de vivienda protegida.",
+          "nota": "Ref. BOE-A-2019-750 (vigencia 2019-01-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "28/2018"
       ]
     }
   }

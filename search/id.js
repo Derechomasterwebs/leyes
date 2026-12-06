@@ -14293,6 +14293,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-32",
       "Artículo 32. Protección de datos personales."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title6",
+      "art-76",
+      "Artículo 76. Otorgamiento de escritura pública de venta"
     ]
   ],
   "ideas": [
@@ -14745,6 +14751,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-74",
       "Artículo 74."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title2",
+      "art-16",
+      "Artículo 16. Venta de productos y prestación de servici"
     ]
   ],
   "identificarse": [
@@ -18239,6 +18251,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-25",
       "Artículo 25. Plan Territorial de Protección Civil de Ca"
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title5",
+      "art-85",
+      "Artículo 85. Campus universitarios."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-84",
+      "Artículo 84. Los gestores, la recogida, el tratamiento,"
+    ],
+    [
+      "BOE-A-2014-8608",
+      "title1",
+      "art-2",
+      "Artículo 2. Derecho a la autodeterminación de género."
+    ],
+    [
+      "BOE-A-2007-15545",
+      "title4",
+      "art-34",
+      "Artículo 34. Infracciones graves."
     ]
   ],
   "identificativa": [
@@ -19761,6 +19797,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title9",
       "art-115",
       "Artículo 115. Selección de personal funcionario interin"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-64",
+      "Artículo 64. Captación, inclusión comunitaria y apoyo a"
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title8",
+      "art-151-bis",
+      "Artículo 151 bis. Ámbito de aplicación, finalidad y pri"
     ]
   ],
   "ideologicas": [
@@ -19895,6 +19943,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-5",
       "Artículo 5. Reconocimiento de las víctimas."
+    ],
+    [
+      "BOE-A-2019-858",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de víctimas canarias."
+    ],
+    [
+      "BOE-A-2007-20348",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "idae": [
@@ -20575,6 +20635,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title2",
+      "art-5",
+      "Artículo 5. Criterios de planificación."
     ]
   ],
   "idoneas": [
@@ -21297,6 +21363,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title2",
+      "art-6",
+      "Artículo 6. El Plan sectorial eólico de Galicia."
+    ],
+    [
+      "BOE-A-2003-7404",
+      "title4",
+      "art-23",
+      "Artículo 23. Orientación individual y familiar."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-76",
+      "Artículo 76. Diálogo competitivo."
     ]
   ],
   "identifique": [
@@ -22675,6 +22759,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-13",
       "Artículo 13. Suelo urbano."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title6",
+      "art-40",
+      "Artículo 40. Alcance y régimen jurídico de la actividad"
     ]
   ],
   "idiomas": [
@@ -23729,6 +23819,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-13",
+      "Artículo 13. Actuaciones en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2014-8608",
+      "title4",
+      "art-15",
+      "Artículo 15. Actuaciones respecto a la identidad de gén"
     ]
   ],
   "identidades": [
@@ -23965,6 +24073,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-32",
       "Artículo 32. Educación infantil, obligatoria y postobli"
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-13",
+      "Artículo 13. Actuaciones en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2014-8608",
+      "title4",
+      "art-15",
+      "Artículo 15. Actuaciones respecto a la identidad de gén"
+    ],
+    [
+      "BOE-A-2011-7887",
+      "title2",
+      "art-15",
+      "Artículo 15. La integración del principio de igualdad e"
+    ],
+    [
+      "BOE-A-2011-7887",
+      "title2",
+      "art-20",
+      "Artículo 20. La integración del principio de igualdad e"
     ]
   ],
   "identificadores": [
@@ -24959,6 +25091,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title9",
       "art-59",
       "Artículo 59. Suelta de especies cinegéticas."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title8",
+      "art-150",
+      "Artículo 150. Identificación."
     ]
   ],
   "identificables": [
@@ -25465,6 +25603,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-10",
       "Artículo 10. El Espacio Digital del Gobierno Abierto."
+    ],
+    [
+      "BOE-A-2018-5393",
+      "title1",
+      "art-14",
+      "Artículo 14. Afectación de los derechos e intereses de "
+    ],
+    [
+      "BOE-A-2018-5393",
+      "title2",
+      "art-29",
+      "Artículo 29. Transparencia en las cuentas bancarias."
+    ],
+    [
+      "BOE-A-2018-5393",
+      "title2",
+      "art-31",
+      "Artículo 31. Transparencia en la ordenación del territo"
     ]
   ],
   "ida": [
@@ -27507,6 +27663,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title10",
+      "art-56",
+      "Artículo 56. Obligaciones de los inspectores."
+    ],
+    [
+      "BOE-A-2007-15545",
+      "title4",
+      "art-38",
+      "Artículo 38. Responsabilidad de las infracciones."
     ]
   ],
   "identificandose": [
@@ -28271,6 +28445,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-74",
+      "Artículo 74. Procedimiento negociado."
     ]
   ],
   "identifican": [
@@ -28729,6 +28909,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title11",
       "art-137",
       "Artículo 137. Instrumento de coordinación."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title3",
+      "art-69",
+      "Artículo 69. Territorio, denominación y capitalidad."
     ]
   ],
   "identification": [
@@ -29125,6 +29311,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-7",
       "Artículo 7. Principios rectores."
+    ],
+    [
+      "BOE-A-2003-7404",
+      "title5",
+      "art-39",
+      "Artículo 39. Derechos."
     ]
   ],
   "ideologia": [
@@ -29565,6 +29757,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-9",
       "Artículo 9. Derechos relacionados con la confidencialid"
+    ],
+    [
+      "BOE-A-2003-7404",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2003-7404",
+      "title5",
+      "art-39",
+      "Artículo 39. Derechos."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos."
     ]
   ],
   "identificarlas": [
@@ -30055,6 +30271,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-42",
       "Artículo 42. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-17",
+      "Artículo 17. Protocolo de puesta en conocimiento por in"
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-18",
+      "Artículo 18. Disposición de acciones procesales."
     ]
   ],
   "idem": [
@@ -30157,6 +30385,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-10",
       "Artículo 10. Requisitos y documentación necesaria para "
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-41",
+      "Artículo 41. Sueltas y repoblaciones."
     ]
   ],
   "ideologico": [
@@ -30245,6 +30479,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores generales de las políti"
+    ],
+    [
+      "BOE-A-2007-20348",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto y finalidad."
     ]
   ],
   "ideduero": [
@@ -30645,6 +30885,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-109",
       "Artículo 109. Los bienes muebles del patrimonio etnológ"
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title5",
+      "art-27",
+      "Artículo 27. Comunidades castellanas y leonesas en el e"
     ]
   ],
   "identitaria": [
@@ -30769,6 +31015,14 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-46",
       "Artículo 46."
+    ]
+  ],
+  "ideario": [
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-15",
+      "Artículo 15. Planes y contenidos educativos."
     ]
   ]
 };

@@ -68,5 +68,13 @@ window.BOE_SEARCH_SHARDS["xa"] = {
       "art-25",
       "Artículo 25. Acceso a la vivienda."
     ]
+  ],
+  "xacobeo": [
+    [
+      "BOE-A-2025-2145",
+      "title1",
+      "art-13",
+      "Artículo 13. Supuestos de no sujeción y de exención."
+    ]
   ]
 };

@@ -72,5 +72,13 @@ window.BOE_SEARCH_SHARDS["lm"] = {
       "art-1",
       "Artículo 1. Modificaciones relativas al Impuesto sobre "
     ]
+  ],
+  "lmpulsar": [
+    [
+      "BOE-A-2025-1392",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ]
   ]
 };

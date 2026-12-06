@@ -89,6 +89,24 @@ window.BOE_SEARCH_SHARDS["mb"] = {
       "title1",
       "art-6",
       "Artículo 6. Banda de frecuencias de 800 MHz."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title12",
+      "art-143",
+      "Artículo 143. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-189",
+      "Artículo 189. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title18",
+      "art-261",
+      "Artículo 261. Beneficios fiscales."
     ]
   ],
   "mbt": [

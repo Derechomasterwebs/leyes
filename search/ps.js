@@ -871,6 +871,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-27",
       "Artículo 27. Estupefacientes y psicótropos."
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title4",
+      "art-56",
+      "Artículo 56. Régimen disciplinario."
     ]
   ],
   "psicologicos": [
@@ -1257,6 +1263,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2014-8608",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios generales de actuación."
+    ],
+    [
+      "BOE-A-2023-9958",
+      "title3",
+      "art-17",
+      "Artículo 17. Asistencia sanitaria y psicológica."
+    ],
+    [
+      "BOE-A-2019-3309",
+      "title2",
+      "art-10",
+      "Artículo 10. Medidas sociales y sanitarias."
     ]
   ],
   "psicologica": [
@@ -2123,6 +2147,42 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-15",
+      "Artículo 15. Planes y contenidos educativos."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-24",
+      "Artículo 24. Atención a las personas LGTBI y sus famili"
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-28",
+      "Artículo 28. Medidas en el ámbito de la salud integral,"
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-37",
+      "Artículo 37. Medidas en el ámbito del ocio."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-43",
+      "Artículo 43. Medidas de asistencia en el ámbito de la A"
+    ],
+    [
+      "BOE-A-2011-7887",
+      "title2",
+      "art-13",
+      "Artículo 13. Red de casas de acogida del Principado de "
     ]
   ],
   "psiquiatricos": [
@@ -2209,6 +2269,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-15",
       "Artículo 15. Atención a la salud mental y los trastorno"
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title2",
+      "art-6",
+      "Artículo 6. El derecho a la igualdad de trato y no disc"
     ]
   ],
   "psiquica": [
@@ -5637,6 +5703,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-35-ter",
       "Artículo 35 ter. Segunda actividad por disminución de a"
+    ],
+    [
+      "BOE-A-2019-858",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de víctimas canarias."
     ]
   ],
   "psiquicos": [
@@ -6089,6 +6161,30 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-9958",
+      "title1",
+      "art-4",
+      "Artículo 4. Clases y cuantía de las ayudas, medidas y r"
+    ],
+    [
+      "BOE-A-2023-9958",
+      "title2",
+      "art-6",
+      "Artículo 6. Indemnizaciones por daños físicos o psíquic"
+    ],
+    [
+      "BOE-A-2023-9958",
+      "title6",
+      "art-34",
+      "Artículo 34. Tramitación."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title2",
+      "art-6",
+      "Artículo 6. Consideración de víctimas."
     ]
   ],
   "psicotecnicas": [
@@ -6425,6 +6521,30 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-16",
       "Artículo 16. Prestación psicopedagógica."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-13",
+      "Artículo 13. Actuaciones en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2014-8608",
+      "title4",
+      "art-15",
+      "Artículo 15. Actuaciones respecto a la identidad de gén"
+    ],
+    [
+      "BOE-A-2023-9958",
+      "title1",
+      "art-4",
+      "Artículo 4. Clases y cuantía de las ayudas, medidas y r"
+    ],
+    [
+      "BOE-A-2023-9958",
+      "title3",
+      "art-18",
+      "Artículo 18. Asistencia psicopedagógica."
     ]
   ],
   "psicofisica": [
@@ -8237,6 +8357,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-28",
+      "Artículo 28. Medidas en el ámbito de la salud integral,"
     ]
   ],
   "psicosocial": [
@@ -8683,6 +8809,30 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-45",
       "Artículo 45. Igualdad laboral en el sector privado."
+    ],
+    [
+      "BOE-A-2014-8608",
+      "title5",
+      "art-18",
+      "Artículo 18. Servicios de asesoramiento y apoyo."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-40",
+      "Artículo 40. Atención a las personas mayores y al envej"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-43",
+      "Artículo 43. Apoyo a la vida en soledad no deseada o en"
+    ],
+    [
+      "BOE-A-2023-9958",
+      "title3",
+      "art-17",
+      "Artículo 17. Asistencia sanitaria y psicológica."
     ]
   ],
   "psicofisico": [
@@ -9441,6 +9591,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-18",
       "Artículo 18. Prestación laboral."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-9958",
+      "title3",
+      "art-21",
+      "Artículo 21. Medidas en el ámbito del empleo."
+    ],
+    [
+      "BOE-A-2023-9958",
+      "title3",
+      "art-22",
+      "Artículo 22. Medidas en el ámbito del empleo público."
     ]
   ],
   "psicopedagogia": [
@@ -9545,6 +9713,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-64",
       "Artículo 64. Equipo de profesionales de la zona básica "
+    ],
+    [
+      "BOE-A-2025-2145",
+      "title2",
+      "art-97",
+      "Artículo 97. Modificación de la Ley 2/2015, de 29 de ab"
     ]
   ],
   "psicomotriz": [
@@ -9933,6 +10107,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-36",
       "Artículo 36. Derecho a la atención temprana."
+    ],
+    [
+      "BOE-A-2025-2145",
+      "title2",
+      "art-97",
+      "Artículo 97. Modificación de la Ley 2/2015, de 29 de ab"
     ]
   ],
   "psicofarmacos": [
@@ -10333,6 +10513,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-17",
       "Artículo 17. Prestación en materia de estudios."
+    ],
+    [
+      "BOE-A-2023-9958",
+      "title3",
+      "art-20",
+      "Artículo 20. Beneficiarios, prestación y procedimiento."
     ]
   ],
   "psicoterapia": [
@@ -10423,6 +10609,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-67",
       "Artículo 67. Actuaciones relacionadas con la asistencia"
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "psics": [

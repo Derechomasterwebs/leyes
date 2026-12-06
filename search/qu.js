@@ -8845,6 +8845,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-49",
       "Artículo 49. Actividades y usos prohibidos."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title6",
+      "art-108",
+      "Artículo 108. Unidad mínima de cultivo y forestal."
     ]
   ],
   "quality": [
@@ -9125,6 +9137,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-70",
       "Artículo 70. Contenido de la historia clínica."
+    ],
+    [
+      "BOE-A-2014-8608",
+      "title2",
+      "art-10",
+      "Artículo 10. Asistencia sanitaria a través del Servicio"
     ]
   ],
   "quinientos": [
@@ -9589,6 +9607,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title14",
       "art-115",
       "Artículo 115. Órganos sancionadores."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title7",
+      "art-132",
+      "Artículo 132. Clasificación de las infracciones."
     ]
   ],
   "quorum": [
@@ -16703,6 +16727,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-15",
       "Artículo 15. Presupuestos de carbono."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title3",
+      "art-13",
+      "Artículo 13. Presupuestos de carbono."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title5",
+      "art-100",
+      "Artículo 100. Instrumentos de ordenación forestal y pla"
     ]
   ],
   "quintos": [
@@ -17047,6 +17083,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-30",
       "Artículo 30. Elección y mandato del Síndico Mayor."
+    ],
+    [
+      "BOE-A-2003-8336",
+      "title2",
+      "art-6",
+      "Artículo 6. Estructura y composición."
     ]
   ],
   "quieran": [
@@ -18083,6 +18125,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-146",
       "Artículo 146. Reparos."
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title8",
+      "art-134",
+      "Artículo 134. Reparos."
     ]
   ],
   "quebrados": [
@@ -19797,6 +19845,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificación de la Ley 9/2006, de 11 de dic"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title3",
+      "art-161",
+      "Artículo 161. Efectos de la resolución del contrato."
     ]
   ],
   "quirofano": [
@@ -21213,6 +21267,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-48",
       "Artículo 48. Asamblea general de personas delegadas."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-24",
+      "Artículo 24. Parque."
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title2",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "quepa": [
@@ -23205,6 +23271,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-35-bis",
       "Artículo 35 bis. Segunda actividad por razón de edad."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-84",
+      "Artículo 84. Los gestores, la recogida, el tratamiento,"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title6",
+      "art-111",
+      "Artículo 111. Parámetros y condiciones de las edificaci"
     ]
   ],
   "quisiera": [
@@ -24453,6 +24531,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title10",
       "art-65",
       "Artículo 65. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title10",
+      "art-19",
+      "Artículo 19. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title9",
+      "art-115",
+      "Artículo 115. Clasificación de las infracciones en mate"
     ]
   ],
   "quebrantado": [
@@ -24939,6 +25029,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-43",
       "Artículo 43. Reducción de bases liquidables negativas."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title7",
+      "art-137",
+      "Artículo 137. Quórum de adopción de acuerdos."
     ]
   ],
   "quimica": [
@@ -27845,6 +27941,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-68",
       "Artículo 68. Garantía de la promoción interna."
+    ],
+    [
+      "BOE-A-2019-750",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Texto Refundido de la Ley "
     ]
   ],
   "quirurgicos": [
@@ -28153,6 +28255,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-51",
       "Artículo 51. Atención hospitalaria."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title2",
+      "art-6",
+      "Artículo 6. El derecho a la igualdad de trato y no disc"
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-29",
+      "Artículo 29. Atención sanitaria a personas intersexuale"
+    ],
+    [
+      "BOE-A-2014-8608",
+      "title1",
+      "art-3",
+      "Artículo 3. Identidad de género."
     ]
   ],
   "quirurgicas": [
@@ -29521,6 +29647,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title8",
       "art-75",
       "Artículo 75. Reparación del daño e indemnizaciones."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title7",
+      "art-131",
+      "Artículo 131. Tipificación de las infracciones."
     ]
   ],
   "quieren": [
@@ -29757,6 +29889,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-57",
       "Artículo 57. Definición."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-84",
+      "Artículo 84. Los gestores, la recogida, el tratamiento,"
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title5",
+      "art-37",
+      "Artículo 37. Exclusiones del horario comercial general."
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title2",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "quemador": [
@@ -30029,6 +30179,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-53",
       "Artículo 53. Contenido de la historia clínica."
+    ],
+    [
+      "BOE-A-2014-8608",
+      "title3",
+      "art-13",
+      "Artículo 13. No discriminación en el trabajo."
     ]
   ],
   "quedaria": [
@@ -30145,6 +30301,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-29",
       "Artículo 29. Modificación de la Ley 2/2008, de 16 de ju"
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title3",
+      "art-12",
+      "Artículo 12. Principios financieros, presupuestarios y "
     ]
   ],
   "quemar": [
@@ -30587,6 +30749,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-5",
       "Artículo 5. Definición."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title3",
+      "art-10",
+      "Artículo 10. Naturaleza y contenido."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title3",
+      "art-12",
+      "Artículo 12. Objetivos de reducción de emisiones."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title3",
+      "art-14",
+      "Artículo 14. Objetivos de ahorro y eficiencia energétic"
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title3",
+      "art-15",
+      "Artículo 15. Penetración de energías renovables."
     ]
   ],
   "quinquenio": [
@@ -31201,6 +31387,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-6",
       "Artículo 6. Objetivos informativos."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-203",
+      "Artículo 203. Efectos de la resolución."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-217",
+      "Artículo 217. Efectos de la resolución."
     ]
   ],
   "quedasen": [
@@ -31915,6 +32113,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-46",
       "Artículo 46."
+    ],
+    [
+      "BOE-A-1987-9475",
+      "title4",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "quincenas": [
@@ -32353,6 +32557,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-7",
+      "Artículo 7. Régimen general de protección."
     ]
   ],
   "queserias": [
@@ -32417,6 +32627,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-86",
       "Artículo 86. Pastoreo."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-78",
+      "Artículo 78. Restauración de zonas forestales incendiad"
     ]
   ],
   "quitanieves": [
@@ -32773,6 +32989,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-12",
       "Artículo 12. Modificación de la Ley 17/1975, de 2 de ma"
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title6",
+      "art-90",
+      "Artículo 90. Órganos unipersonales universitarios."
     ]
   ],
   "quemandose": [
@@ -33077,6 +33299,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-8",
       "Artículo 8. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title6",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "quebraren": [
@@ -33539,6 +33767,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-23",
       "Artículo 23. Beneficiarios."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "quimeras": [
@@ -33641,6 +33875,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-56",
       "Artículo 56. Vigencia del cargo, efectos y representaci"
+    ],
+    [
+      "BOE-A-2020-5648",
+      "title1",
+      "art-2",
+      "Artículo 2. Plazos de presentación e ingreso en periodo"
     ]
   ],
   "quiropraxia": [
@@ -33965,6 +34205,20 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "quiropteros": [
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-14",
+      "Artículo 14. Protección de la avifauna y de los quirópt"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-15",
+      "Artículo 15. Protección de la avifauna y de los quirópt"
     ]
   ]
 };

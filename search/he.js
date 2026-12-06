@@ -7509,6 +7509,30 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-6",
       "Artículo 6. Empleo, educación, formación y orientación "
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-25",
+      "Artículo 25. Protección de la diversidad familiar."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-33",
+      "Artículo 33. Medidas para la no discriminación en el ám"
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-34",
+      "Artículo 34. Implantación de medidas para el empleo."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title4",
+      "art-47",
+      "Artículo 47. Documentos administrativos."
     ]
   ],
   "hechas": [
@@ -10617,6 +10641,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Texto Refundido de las dis"
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-29",
+      "Artículo 29. Colaboración ciudadana."
     ]
   ],
   "herbicidas": [
@@ -10685,6 +10715,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-68",
       "Artículo 68. Agricultura, ganadería, pesca y gestión fo"
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title7",
+      "art-36",
+      "Artículo 36. Medidas específicas de mitigación por área"
     ]
   ],
   "heraldica": [
@@ -10693,6 +10729,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title2",
+      "art-26",
+      "Artículo 26. Símbolos de las entidades locales."
     ]
   ],
   "hermanos": [
@@ -15225,6 +15267,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-152",
       "Artículo 152. Régimen general."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title2",
+      "art-6",
+      "Artículo 6. Consideración de víctimas."
     ]
   ],
   "heterogenea": [
@@ -16247,6 +16295,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title29",
       "art-29-12",
       "Artículo 29.1-12 Cuota íntegra por otros conceptos."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-91",
+      "Artículo 91. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-221",
+      "Artículo 221. Cuota tributaria."
     ]
   ],
   "helipuerto": [
@@ -18083,6 +18143,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-49",
       "Artículo 49."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-51",
+      "Artículo 51. Propiedad de las piezas de caza."
     ]
   ],
   "herido": [
@@ -18365,6 +18431,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title7",
       "art-225",
       "Artículo 225. Prohibiciones."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title5",
+      "art-83",
+      "Artículo 83. Cultivos herbáceos para el control del mat"
     ]
   ],
   "hemicelulosa": [
@@ -18639,6 +18717,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-18",
+      "Artículo 18. Protección de los hábitats y otros element"
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title5",
+      "art-81",
+      "Artículo 81. Modificación de la cubierta vegetal y dive"
     ]
   ],
   "heterogeneo": [
@@ -19705,6 +19795,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "herbaceas": [
@@ -19761,6 +19857,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de monte o terreno forestal."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-67",
+      "Artículo 67. Concepto de terreno forestal."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title5",
+      "art-83",
+      "Artículo 83. Cultivos herbáceos para el control del mat"
     ]
   ],
   "henificado": [
@@ -20327,6 +20435,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title5",
+      "art-62",
+      "Artículo 62. Infracciones muy graves."
     ]
   ],
   "herbicida": [
@@ -21627,6 +21741,14 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-173",
       "Artículo 173."
+    ]
+  ],
+  "herrizas": [
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-18",
+      "Artículo 18. Protección de los hábitats y otros element"
     ]
   ]
 };

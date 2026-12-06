@@ -6283,6 +6283,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-76",
       "Artículo 76."
+    ],
+    [
+      "BOE-A-2019-750",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Texto Refundido de la Ley "
     ]
   ],
   "gestores": [
@@ -11077,6 +11083,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-36",
       "Artículo 36. Órganos competentes para la resolución del"
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title4",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "geograficos": [
@@ -18589,6 +18601,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-193",
       "Artículo 193."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title9",
+      "art-207",
+      "Artículo 207. Gestión directa e indirecta."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title9",
+      "art-210",
+      "Artículo 210. Gestión directa mediante sociedad mercant"
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title9",
+      "art-211",
+      "Artículo 211. Normas generales de la gestión indirecta."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title4",
+      "art-38",
+      "Artículo 38. Áreas para la regeneración y renovación ur"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title5",
+      "art-47",
+      "Artículo 47. Unidad Municipal de Asesoramiento en Mater"
     ]
   ],
   "gestionan": [
@@ -19559,6 +19601,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Manifestaciones de la violencia de género."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "genetico": [
@@ -20287,6 +20335,60 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Fines."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-87",
+      "Artículo 87. Coherencia y conectividad ecológica."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-105",
+      "Artículo 105. Conservación ex situ de material biológic"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-115",
+      "Artículo 115. Inventario gallego del patrimonio natural"
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de actuación."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-12",
+      "Artículo 12. Centros de conservación, recuperación y re"
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-13",
+      "Artículo 13. Proyectos científicos."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title5",
+      "art-87",
+      "Artículo 87. Conservación y mejora de los recursos gené"
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title5",
+      "art-89",
+      "Artículo 89. Viveros forestales."
     ]
   ],
   "genetica": [
@@ -23139,6 +23241,60 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-41",
       "Artículo 41."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-82",
+      "Artículo 82. Biomasa de origen agrario."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title8",
+      "art-125",
+      "Artículo 125. Objetivos."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title8",
+      "art-126",
+      "Artículo 126. Participación del sector productivo en la"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title8",
+      "art-146",
+      "Artículo 146. Fines de la venta directa."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title5",
+      "art-38",
+      "Artículo 38. Determinación de los municipios turísticos"
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title6",
+      "art-30",
+      "Artículo 30. Contratación pública verde."
+    ],
+    [
+      "BOE-A-1999-23524",
+      "title6",
+      "art-46",
+      "Artículo 46. Circunstancias agravantes."
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title2",
+      "art-15",
+      "Artículo 15. Planes de autoprotección."
     ]
   ],
   "generador": [
@@ -23657,6 +23813,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos de las políticas de servicios soc"
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-1392",
+      "title2",
+      "art-11",
+      "Artículo 11. Propiedad y titularidad de líneas directas"
     ]
   ],
   "generalista": [
@@ -24243,6 +24411,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title13",
       "art-105",
       "Artículo 105. Plan de Inspección y actuaciones inspecto"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-93",
+      "Artículo 93. Efectos de la inclusión en el Listado de e"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title8",
+      "art-103",
+      "Artículo 103. Plan de Inspección en materia de vivienda"
     ]
   ],
   "gestionado": [
@@ -25963,6 +26143,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-23",
       "Artículo 23. Medidas de promoción."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title3",
+      "art-136",
+      "Artículo 136. Propuestas de adjudicación."
     ]
   ],
   "geolocalizacion": [
@@ -28465,6 +28651,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-41",
       "Artículo 41. Del grupo de trabajo o comisión independie"
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title3",
+      "art-24",
+      "Artículo 24. Venta en oferta o promoción."
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title7",
+      "art-36",
+      "Artículo 36. Medidas específicas de mitigación por área"
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "generalizado": [
@@ -30457,6 +30661,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-44",
       "Artículo 44. Definición y alcance del servicio público "
+    ],
+    [
+      "BOE-A-2007-20348",
+      "title1",
+      "art-12",
+      "Artículo 12. El Consejo de participación."
     ]
   ],
   "geotermicos": [
@@ -30573,6 +30783,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-44",
       "Artículo 44. Obligaciones de los explotadores autorizad"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "generalitat": [
@@ -35757,6 +35973,42 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-19",
       "Artículo 19. Estadística y estudios."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title7",
+      "art-83",
+      "Artículo 83. Servicios públicos de inspección."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title7",
+      "art-86",
+      "Artículo 86. Inspección por organismos de control."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title7",
+      "art-87",
+      "Artículo 87. Inspecciones de eficiencia energética."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-40",
+      "Artículo 40. Atención a las personas mayores y al envej"
+    ],
+    [
+      "BOE-A-1999-17140",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias de la Comunidad Autónoma."
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title2",
+      "art-15",
+      "Artículo 15. Planes de autoprotección."
     ]
   ],
   "generadora": [
@@ -36029,6 +36281,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-18",
       "Artículo 18. De la repercusión de las normas y planes s"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title9",
+      "art-153",
+      "Artículo 153. Objetivos."
+    ],
+    [
+      "BOE-A-2011-7887",
+      "title2",
+      "art-7",
+      "Artículo 7. Adecuación de estadísticas e investigacione"
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title3",
+      "art-25",
+      "Artículo 25. Destino."
     ]
   ],
   "gestiones": [
@@ -36883,6 +37153,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-77",
       "Artículo 77. Instrumentos de gestión de la Consellería "
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-25",
+      "Artículo 25. Protección de la diversidad familiar."
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title4",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "generica": [
@@ -40553,6 +40835,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-15",
       "Artículo 15. Solicitudes de derechos mineros."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title3",
+      "art-27",
+      "Artículo 27. Fomento de la calidad."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title3",
+      "art-29",
+      "Artículo 29. Responsabilidades y obligaciones."
     ]
   ],
   "geometrica": [
@@ -40717,6 +41011,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-10",
       "Artículo 10. Replanteo de la obra y documentación de la"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-165",
+      "Artículo 165. Replanteo de las obras y disponibilidad d"
     ]
   ],
   "generalizar": [
@@ -45475,6 +45775,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-49",
       "Artículo 49. Padrón de contribuyentes."
+    ],
+    [
+      "BOE-A-2014-7534",
+      "title2",
+      "art-14",
+      "Artículo 14. Información sobre procedimientos, cartas d"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "geograficamente": [
@@ -45923,6 +46235,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Manifestaciones de la violencia de género."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-29",
+      "Artículo 29. Atención sanitaria a personas intersexuale"
     ]
   ],
   "genocidio": [
@@ -47899,6 +48217,48 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-27",
       "Artículo 27. Formas de gestión."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title2",
+      "art-14",
+      "Artículo 14. El Registro interinsular agrario."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-38",
+      "Artículo 38. Productos derivados de origen agrario."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-39",
+      "Artículo 39. Residuos de envases de productos fitosanit"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-91",
+      "Artículo 91. Régimen de gestión de los recursos silvest"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title10",
+      "art-162",
+      "Artículo 162. Titularidad compartida."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title2",
+      "art-19",
+      "Artículo 19. Régimen de usos de los montes públicos."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title4",
+      "art-38",
+      "Artículo 38. Áreas para la regeneración y renovación ur"
     ]
   ],
   "gestoria": [
@@ -48275,6 +48635,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y fines de la ley foral."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title9",
+      "art-113",
+      "Artículo 113. Clasificación de las infracciones en mate"
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title4",
+      "art-55",
+      "Artículo 55. Segunda actividad."
     ]
   ],
   "generaria": [
@@ -50289,6 +50661,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-94",
       "Artículo 94. La incorporación de municipios."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-19",
+      "Artículo 19. Planificación sectorial del aprovechamient"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-25",
+      "Artículo 25. Monumento natural."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-52",
+      "Artículo 52. Contenido."
     ]
   ],
   "geologicos": [
@@ -50915,6 +51311,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-47",
       "Artículo 47. Concepto."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title7",
+      "art-120",
+      "Artículo 120. Custodia del territorio y agrocompromisos"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title5",
+      "art-44",
+      "Artículo 44. Cuota tributaria."
+    ],
+    [
+      "BOE-A-1999-23524",
+      "title4",
+      "art-25",
+      "Artículo 25. Recursos edáficos y geológicos."
     ]
   ],
   "geologico": [
@@ -51523,6 +51943,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-16",
       "Artículo 16. Solicitudes de derechos mineros en zonas d"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-21",
+      "Artículo 21. Concepto de espacio natural protegido."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-23",
+      "Artículo 23. Reserva natural."
     ]
   ],
   "generaran": [
@@ -51969,6 +52401,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2020-5648",
+      "title3",
+      "art-10",
+      "Artículo 10. Donaciones para contribuir a la financiaci"
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-24",
+      "Artículo 24. Limitaciones de derechos."
     ]
   ],
   "generarse": [
@@ -52241,6 +52685,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-8",
       "Artículo 8. Deberes específicos."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title5",
+      "art-67",
+      "Artículo 67. Ámbito."
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title2",
+      "art-15",
+      "Artículo 15. Planes de autoprotección."
     ]
   ],
   "generaron": [
@@ -53235,6 +53691,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-50",
+      "Artículo 50. Plan de producción y gestión."
     ]
   ],
   "germenes": [
@@ -53375,6 +53837,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-43",
       "Artículo 43. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title7",
+      "art-65",
+      "Artículo 65. Cuota tributaria."
     ]
   ],
   "generase": [
@@ -53961,6 +54429,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-44",
       "Artículo 44. Gestión de los montes privados."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-42",
+      "Artículo 42. Gestión de subproductos de origen animal n"
     ]
   ],
   "generalist": [
@@ -54043,6 +54517,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title26",
       "art-26-20",
       "Artículo 26.4-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title7",
+      "art-65",
+      "Artículo 65. Cuota tributaria."
     ]
   ],
   "genealogicos": [
@@ -54213,6 +54693,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-12",
       "Artículo 12. Clubes de razas y asociaciones de criadore"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-65",
+      "Artículo 65. Razas ganaderas autóctonas."
     ]
   ],
   "gestionables": [
@@ -54309,6 +54795,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-42",
       "Artículo 42. Sustitución de instalaciones y aparatos."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title4",
+      "art-40",
+      "Artículo 40. Sustitución de instalaciones y aparatos."
     ]
   ],
   "generarle": [
@@ -55063,6 +55555,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-15",
       "Artículo 15. Solicitudes de derechos mineros."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "ged": [
@@ -55423,6 +55921,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-13",
       "Artículo 13. Traslado de los restos y pruebas genéticas"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-88",
+      "Artículo 88. Garantía de conservación de las especies."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-104",
+      "Artículo 104. Propagación de las especies silvestres in"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-110",
+      "Artículo 110. Liberación de especies no autóctonas."
     ]
   ],
   "gerontologica": [
@@ -55461,6 +55977,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-36",
       "Artículo 36. Protección de las personas trans mayores."
+    ],
+    [
+      "BOE-A-2014-8608",
+      "title5",
+      "art-21",
+      "Artículo 21. Personas mayores."
     ]
   ],
   "geriatrica": [
@@ -55635,6 +56157,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-64",
       "Artículo 64. Deducciones por inversiones en instalacion"
+    ],
+    [
+      "BOE-A-2025-1392",
+      "title7",
+      "art-53",
+      "Artículo 53. Creación."
+    ],
+    [
+      "BOE-A-2025-1392",
+      "title7",
+      "art-54",
+      "Artículo 54. Destino."
     ]
   ],
   "geoquimicos": [
@@ -56577,6 +57111,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-30",
       "Artículo 30. Protección de datos personales en las soli"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos."
     ]
   ],
   "geoespaciales": [
@@ -56657,6 +57197,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title11",
       "art-75",
       "Artículo 75. Medidas de apoyo del Instituto Geográfico "
+    ],
+    [
+      "BOE-A-2022-758",
+      "title19",
+      "art-262",
+      "Artículo 262. Hecho imponible."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title19",
+      "art-264",
+      "Artículo 264. Cuota tributaria."
     ]
   ],
   "geoetiquetadas": [
@@ -56939,6 +57491,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-140",
       "Artículo 140. Competencia y procedimiento de otorgamien"
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-17",
+      "Artículo 17. Medidas de prevención de daños a la agricu"
     ]
   ],
   "gespro": [
@@ -57202,6 +57760,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
     ],
     [
       "BOE-A-2023-2941",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5579",
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
@@ -57537,6 +58101,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title10",
       "art-51",
       "Artículo 51. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-24",
+      "Artículo 24. Parque."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-45",
+      "Artículo 45. Régimen de protección cautelar."
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title6",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "gestcuotas": [
@@ -58327,6 +58921,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title7",
+      "art-65",
+      "Artículo 65. Cuota tributaria."
     ]
   ],
   "gesiton": [
@@ -58671,6 +59271,60 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-38",
       "Artículo 38. Impulso a la gestión forestal sostenible y"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title7",
+      "art-120",
+      "Artículo 120. Custodia del territorio y agrocompromisos"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-8",
+      "Artículo 8. Información."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-21",
+      "Artículo 21. Concepto de espacio natural protegido."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-52",
+      "Artículo 52. Contenido."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title1",
+      "art-9",
+      "Artículo 9. Órganos consultivos y de participación."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title4",
+      "art-72",
+      "Artículo 72. Servicios ambientales de los montes."
     ]
   ],
   "gea": [
@@ -58721,6 +59375,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-12",
       "Artículo 12. Parques naturales."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-12",
+      "Artículo 12. Actuaciones vinculadas con usos recreativo"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-25",
+      "Artículo 25. Monumento natural."
     ]
   ],
   "geoparques": [
@@ -58741,6 +59413,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-75",
+      "Artículo 75. Áreas protegidas por instrumentos internac"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-77",
+      "Artículo 77. Geoparques."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-187",
+      "Artículo 187. Cuota tributaria."
     ]
   ],
   "georeferenciar": [
@@ -58841,6 +59537,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-26",
       "Artículo 26. Planes Hidrológicos Específicos y Programa"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-24",
+      "Artículo 24. Parque."
     ]
   ],
   "gerencial": [
@@ -58959,6 +59661,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-12",
       "Artículo 12. Condiciones de las zonas de recuperación d"
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title2",
+      "art-8",
+      "Artículo 8. Ordenación del territorio y urbanismo."
     ]
   ],
   "geotecnicos": [
@@ -59759,6 +60467,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-53",
       "Artículo 53. De las actuaciones e intervenciones sobre "
+    ],
+    [
+      "BOE-A-1999-23524",
+      "title4",
+      "art-25",
+      "Artículo 25. Recursos edáficos y geológicos."
+    ],
+    [
+      "BOE-A-1999-23524",
+      "title6",
+      "art-42",
+      "Artículo 42. Infracciones administrativas respecto de l"
     ]
   ],
   "geomorfologicos": [
@@ -59999,6 +60719,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "germoplasma": [
@@ -60193,6 +60919,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-84",
       "Artículo 84. Centros de manejo de especies amenazadas."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-12",
+      "Artículo 12. Centros de conservación, recuperación y re"
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title5",
+      "art-89",
+      "Artículo 89. Viveros forestales."
     ]
   ],
   "generacional": [
@@ -60387,6 +61125,78 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-68",
       "Artículo 68. La promoción de la salud."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title3",
+      "art-39",
+      "Artículo 39. Gestión de plantillas."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title10",
+      "art-159",
+      "Artículo 159. Principio de discriminación positiva."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-39",
+      "Artículo 39. Atención a la juventud."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-44",
+      "Artículo 44. Relevo generacional."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-59",
+      "Artículo 59. Promoción de la actividad económica e impu"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-65",
+      "Artículo 65. Fomento de la diversificación económica en"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-69",
+      "Artículo 69. Apoyo a los sectores agrícola, ganadero, p"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-71",
+      "Artículo 71. Relevo generacional en el campo."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-72",
+      "Artículo 72. Clarificación de la propiedad, acceso y mo"
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title9",
+      "art-53",
+      "Artículo 53. Fomento de la competitividad del comercio."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title9",
+      "art-54-bis",
+      "Artículo 54 bis. Fomento de la actividad comercial en l"
     ]
   ],
   "genica": [
@@ -60525,6 +61335,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "genotipado": [
@@ -60633,6 +61449,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-13",
       "Artículo 13. Otros casos que requieren la autorización "
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "gelatina": [
@@ -60927,6 +61749,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-26",
       "Artículo 26. Contenido y documentación."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-25",
+      "Artículo 25. Monumento natural."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-115",
+      "Artículo 115. Inventario gallego del patrimonio natural"
     ]
   ],
   "georeferenciada": [
@@ -61149,6 +61983,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title5",
+      "art-27",
+      "Artículo 27. Comunidades castellanas y leonesas en el e"
     ]
   ],
   "generalizara": [
@@ -61177,6 +62017,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones y denominaciones."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-113",
+      "Artículo 113. Cuota tributaria."
     ]
   ],
   "gelatinas": [
@@ -62113,6 +62959,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-14",
       "Artículo 14. Vivienda."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title4",
+      "art-35",
+      "Artículo 35. Principios rectores de la actividad de reh"
     ]
   ],
   "gestiono": [
@@ -62429,6 +63281,46 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-16",
       "Artículo 16. Reutilización de la información pública."
+    ]
+  ],
+  "gerenta": [
+    [
+      "BOE-A-2026-6643",
+      "title6",
+      "art-88",
+      "Artículo 88. Claustro Universitario."
+    ]
+  ],
+  "geoparque": [
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-78",
+      "Artículo 78. Procedimiento de elaboración de una propue"
+    ]
+  ],
+  "germanico": [
+    [
+      "BOE-A-2026-7559",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ]
+  ],
+  "generarlos": [
+    [
+      "BOE-A-2010-1708",
+      "title4",
+      "art-29",
+      "Artículo 29. Presentación de solicitudes de autorizació"
+    ]
+  ],
+  "generandose": [
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-234",
+      "Artículo 234. Adjudicación conjunta de contratos de ser"
     ]
   ]
 };

@@ -12239,6 +12239,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-36",
       "Artículo 36. El archivo digital seguro."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title4",
+      "art-57",
+      "Artículo 57. Certificación forestal."
     ]
   ],
   "vayan": [
@@ -15115,6 +15121,36 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title18",
+      "art-259",
+      "Artículo 259. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2023-9958",
+      "title3",
+      "art-20",
+      "Artículo 20. Beneficiarios, prestación y procedimiento."
+    ],
+    [
+      "BOE-A-2014-7534",
+      "title3",
+      "art-25",
+      "Artículo 25. Límites al derecho de acceso a la informac"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-97",
+      "Artículo 97. Apertura y valoración de las ofertas."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-168",
+      "Artículo 168. Expedición de certificaciones."
     ]
   ],
   "validaciones": [
@@ -20107,6 +20143,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-17",
       "Artículo 17. Contratación pública."
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title2",
+      "art-7",
+      "Artículo 7. Participación en la vida política de la Com"
     ]
   ],
   "variables": [
@@ -24539,6 +24581,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-59",
       "Artículo 59."
+    ],
+    [
+      "BOE-A-2003-7404",
+      "title4",
+      "art-19",
+      "Artículo 19. Prestaciones."
+    ],
+    [
+      "BOE-A-2003-7404",
+      "title4",
+      "art-31",
+      "Artículo 31. Protección jurídica de las personas que te"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-126",
+      "Artículo 126. Tramitación de la reclamación."
     ]
   ],
   "valoraciones": [
@@ -27221,6 +27281,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-52",
       "Artículo 52. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title6",
+      "art-114",
+      "Artículo 114. Exoneración de condiciones urbanísticas."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title2",
+      "art-24",
+      "Artículo 24. Usos compatibles en los suelos calificados"
     ]
   ],
   "valorando": [
@@ -30999,6 +31071,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-8",
       "Artículo 8. Derechos relacionados con la autonomía de d"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title2",
+      "art-11",
+      "Artículo 11. Exenciones."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title8",
+      "art-146",
+      "Artículo 146. Fines de la venta directa."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title8",
+      "art-175",
+      "Artículo 175. Inventario."
     ]
   ],
   "valoren": [
@@ -31313,6 +31403,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title9",
       "art-112",
       "Artículo 112. Contenido y características de los proces"
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title6",
+      "art-30",
+      "Artículo 30. Contratación pública verde."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title3",
+      "art-143",
+      "Artículo 143. Tramitación del expediente de modificació"
     ]
   ],
   "variar": [
@@ -32071,6 +32173,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-8",
       "Artículo 8. Derechos de las personas voluntarias."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-38",
+      "Artículo 38. Planes técnicos de caza y de pesca."
     ]
   ],
   "valorativas": [
@@ -33621,6 +33729,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-22",
       "Artículo 22. Publicidad."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title3",
+      "art-26",
+      "Artículo 26. Determinación y revisión de la cuantía."
     ]
   ],
   "validas": [
@@ -35095,6 +35209,36 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-10",
       "Artículo 10. Información pública."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-53",
+      "Artículo 53. Proposiciones en la licitación."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-57",
+      "Artículo 57. Admisibilidad de variantes."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-87",
+      "Artículo 87. Aplicación de la puja electrónica."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-184",
+      "Artículo 184. Anteproyecto de construcción y explotació"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-186",
+      "Artículo 186. Contenido de los pliegos reguladores de l"
     ]
   ],
   "variaran": [
@@ -35175,6 +35319,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-115",
       "Artículo 115. Principios contables públicos."
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title7",
+      "art-110",
+      "Artículo 110. Principios contables públicos."
     ]
   ],
   "valorarse": [
@@ -35897,6 +36047,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title10",
       "art-131",
       "Artículo 131. Movilidad forzosa provisional por cargas "
+    ],
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-187",
+      "Artículo 187. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-31",
+      "Artículo 31. Elementos contrarios a la memoria democrát"
     ]
   ],
   "valorados": [
@@ -42889,6 +43051,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-20",
       "Artículo 20. La Comisión Intersectorial del Empleo Públ"
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title6",
+      "art-91",
+      "Artículo 91. Elecciones a rector o rectora."
     ]
   ],
   "valora": [
@@ -43167,6 +43335,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-68",
       "Artículo 68."
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title5",
+      "art-60",
+      "Artículo 60. Financiación."
+    ],
+    [
+      "BOE-A-2025-2145",
+      "title1",
+      "art-8",
+      "Artículo 8. Tasas."
     ]
   ],
   "vacacional": [
@@ -43971,6 +44151,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-27",
       "Artículo 27. Comprobación de valores."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title2",
+      "art-6",
+      "Artículo 6. El Plan sectorial eólico de Galicia."
     ]
   ],
   "valuable": [
@@ -44027,6 +44225,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-48",
       "Artículo 48. Tipo de gravamen general para documentos n"
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-7",
+      "Artículo 7. Tipos de gravamen en la modalidad de Actos "
     ]
   ],
   "vaciado": [
@@ -44541,6 +44745,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-18",
       "Artículo 18. Cuantía de la prestación económica."
+    ],
+    [
+      "BOE-A-2019-3309",
+      "title3",
+      "art-24",
+      "Artículo 24. Vigencia de los títulos."
+    ],
+    [
+      "BOE-A-2019-3309",
+      "title3",
+      "art-25",
+      "Artículo 25. Renovación de los títulos."
     ]
   ],
   "variara": [
@@ -44989,6 +45205,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-29",
       "Artículo 29. Actuaciones de reforma interior."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-53",
+      "Artículo 53. Semillas y productos fitosanitarios."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-89",
+      "Artículo 89. Régimen de protección general. Prohibicion"
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-7",
+      "Artículo 7. Régimen general de protección."
     ]
   ],
   "variado": [
@@ -45363,6 +45597,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-1",
       "Artículo 1. Régimen jurídico de las ayudas extraordinar"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-18-bis",
+      "Artículo 18 bis. Reutilización de la documentación acre"
     ]
   ],
   "variedades": [
@@ -46819,6 +47059,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title11",
       "art-54",
       "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title2",
+      "art-4",
+      "Artículo 4. Conceptos y definiciones de labores del tab"
     ]
   ],
   "variante": [
@@ -47037,6 +47283,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-10",
       "Artículo 10. Información pública."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-87",
+      "Artículo 87. Aplicación de la puja electrónica."
     ]
   ],
   "vaselina": [
@@ -47089,6 +47341,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-79",
       "Artículo 79. Tarifas."
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title2",
+      "art-4",
+      "Artículo 4. Conceptos y definiciones de labores del tab"
     ]
   ],
   "valdra": [
@@ -48013,6 +48271,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-59",
       "Artículo 59. Actuaciones arqueológicas previas a la int"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-187",
+      "Artículo 187. Cuota tributaria."
     ]
   ],
   "valorizar": [
@@ -48557,6 +48821,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-5",
       "Artículo 5. Deducciones en la cuota íntegra autonómica "
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-55",
+      "Artículo 55. Acceso y permanencia en la vivienda."
     ]
   ],
   "varian": [
@@ -50557,6 +50827,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-40",
       "Artículo 40. Menciones de las variedades de uva en la p"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title7",
+      "art-65",
+      "Artículo 65. Cuota tributaria."
     ]
   ],
   "vacacion": [
@@ -51189,6 +51465,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-19",
       "Artículo 19. Proactividad de la Administración."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title5",
+      "art-63",
+      "Artículo 63. Alquiler, adquisición y otras formas de te"
     ]
   ],
   "vatios": [
@@ -51295,6 +51577,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-19",
       "Artículo 19. Fomento del sector audiovisual."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title2",
+      "art-18",
+      "Artículo 18. Venta en subasta pública."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title11",
+      "art-73",
+      "Artículo 73. Infracciones graves."
     ]
   ],
   "valorable": [
@@ -51385,6 +51679,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-12",
       "Artículo 12. Procedimiento de elaboración."
+    ],
+    [
+      "BOE-A-2014-7534",
+      "title2",
+      "art-12",
+      "Artículo 12. Información sobre planificación y evaluaci"
     ]
   ],
   "vajdmi": [
@@ -52259,6 +52559,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-37",
       "Artículo 37. Preterición, supervivencia y supervenienci"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title7",
+      "art-59",
+      "Artículo 59. Sujetos pasivos."
     ]
   ],
   "vaca": [
@@ -56077,6 +56383,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-86",
       "Artículo 86. Pastoreo."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-85",
+      "Artículo 85. Cuota tributaria."
     ]
   ],
   "valorizara": [
@@ -56561,6 +56873,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title8",
       "art-89",
       "Artículo 89. Grado de desarrollo profesional. Concepto."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title9",
+      "art-216",
+      "Artículo 216. Gestión indirecta mediante sociedad merca"
+    ],
+    [
+      "BOE-A-2003-8336",
+      "title7",
+      "art-58",
+      "Artículo 58. Sanciones."
     ]
   ],
   "validara": [
@@ -58283,6 +58607,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-22",
       "Artículo 22. Contenido de las bases de reestructuración"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-187",
+      "Artículo 187. Cuota tributaria."
     ]
   ],
   "valiosa": [
@@ -60481,6 +60811,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-50",
       "Artículo 50. Certificación de ejecución de actividades."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-54",
+      "Artículo 54. Abonos y mantenimiento de la fertilidad de"
     ]
   ],
   "vandalicos": [
@@ -60547,6 +60883,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-51",
       "Artículo 51."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title3",
+      "art-14",
+      "Artículo 14. Base imponible."
     ]
   ],
   "vaginal": [
@@ -61601,6 +61943,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title6",
+      "art-108",
+      "Artículo 108. Unidad mínima de cultivo y forestal."
     ]
   ],
   "valencina": [

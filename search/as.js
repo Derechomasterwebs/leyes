@@ -6975,6 +6975,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-69",
       "Artículo 69."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title2",
+      "art-25",
+      "Artículo 25. Asignación de iniciativas residenciales a "
     ]
   ],
   "asistencia": [
@@ -15269,6 +15275,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones legales."
+    ],
+    [
+      "BOE-A-2020-5648",
+      "title1",
+      "art-6",
+      "Artículo 6. Aplazamiento de pago de deudas de canon del"
+    ],
+    [
+      "BOE-A-2018-5393",
+      "title1",
+      "art-4",
+      "Artículo 4. Sujetos obligados."
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title7",
+      "art-48",
+      "Artículo 48. Organismos de verificación."
+    ],
+    [
+      "BOE-A-2014-7534",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito subjetivo de aplicación."
     ]
   ],
   "asegurar": [
@@ -26905,6 +26935,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios y actuaciones."
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title7",
+      "art-116",
+      "Artículo 116. Contenido de las cuentas anuales del sect"
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title8",
+      "art-148",
+      "Artículo 148. Auditoría de las cuentas anuales."
     ]
   ],
   "asistencial": [
@@ -29481,6 +29523,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-3",
       "Artículo 3. Afectación de los ingresos del impuesto."
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title1",
+      "art-5",
+      "Artículo 5. Modelo de atención."
+    ],
+    [
+      "BOE-A-2014-7534",
+      "title5",
+      "art-41",
+      "Artículo 41. Unidades y comisiones de transparencia."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificación del Reglamento de Juego del Bi"
     ]
   ],
   "aspecto": [
@@ -41035,6 +41095,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-32",
       "Artículo 32. Prestaciones de servicios por socios profe"
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title2",
+      "art-8",
+      "Artículo 8. Ejercicio de la actividad comercial y la pr"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title10",
+      "art-127",
+      "Artículo 127. Cuota tributaria."
     ]
   ],
   "asumiendo": [
@@ -55385,6 +55457,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-13",
       "Artículo 13. Campañas de información."
+    ],
+    [
+      "BOE-A-2018-5393",
+      "title1",
+      "art-11",
+      "Artículo 11. Información previa."
+    ],
+    [
+      "BOE-A-2026-1258",
+      "title2",
+      "art-9",
+      "Artículo 9. Protección de datos personales."
+    ],
+    [
+      "BOE-A-2005-15160",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos y deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2007-20348",
+      "title1",
+      "art-6",
+      "Artículo 6. La Junta de Gobierno."
     ]
   ],
   "asistentes": [
@@ -56799,6 +56895,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-91",
       "Artículo 91. Parcelación urbanística."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title6",
+      "art-74",
+      "Artículo 74. Requisitos para la transmisión, alquiler o"
     ]
   ],
   "asistenciales": [
@@ -63615,6 +63717,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-62",
       "Artículo 62. Condiciones básicas de accesibilidad y no "
+    ],
+    [
+      "BOE-A-2022-758",
+      "title5",
+      "art-44",
+      "Artículo 44. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title5",
+      "art-46",
+      "Artículo 46. Autoliquidación, presentación y pago.*"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title4",
+      "art-34",
+      "Artículo 34. Objeto y finalidad de la rehabilitación."
     ]
   ],
   "asesorara": [
@@ -63971,6 +64091,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-64",
       "Artículo 64. Instrumentos archivísticos para facilitar "
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title4",
+      "art-31",
+      "Artículo 31. Medidas de fomento."
     ]
   ],
   "asesoria": [
@@ -67833,6 +67959,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-5",
       "Artículo 5. Derecho de información."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title8",
+      "art-51",
+      "Artículo 51. Consejo Local de Comercio."
+    ],
+    [
+      "BOE-A-2007-20348",
+      "title1",
+      "art-11",
+      "Artículo 11. El Consejo Asesor."
+    ],
+    [
+      "BOE-A-2007-20348",
+      "title1",
+      "art-12",
+      "Artículo 12. El Consejo de participación."
+    ],
+    [
+      "BOE-A-2007-15545",
+      "title1",
+      "art-15",
+      "Artículo 15. El Consejo Rector."
     ]
   ],
   "asociativas": [
@@ -69577,6 +69727,36 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-4",
       "Artículo 4. Actividades de interés general."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title8",
+      "art-134",
+      "Artículo 134. Los consejos reguladores y otros organism"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title11",
+      "art-171",
+      "Artículo 171. Integración cooperativa agraria."
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title3",
+      "art-15",
+      "Artículo 15. Igualdad de oportunidades."
+    ],
+    [
+      "BOE-A-2025-1392",
+      "title3",
+      "art-25",
+      "Artículo 25. Derecho de superficie."
     ]
   ],
   "asesora": [
@@ -70389,6 +70569,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-16",
       "Artículo 16. La junta local."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-74",
+      "Artículo 74. Funciones de la junta rectora."
     ]
   ],
   "asociarse": [
@@ -70895,6 +71081,60 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-54",
       "Artículo 54. Funciones de la gestión documental."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title5",
+      "art-99",
+      "Artículo 99. Agrocultura en explotaciones agrarias pref"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title5",
+      "art-100",
+      "Artículo 100. Actividades complementarias relacionadas "
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title6",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title3",
+      "art-51",
+      "Artículo 51. Derecho de libre asociación entre municipi"
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title5",
+      "art-107",
+      "Artículo 107. Federación y asociación de entidades loca"
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title5",
+      "art-29",
+      "Artículo 29. Federaciones de las comunidades castellana"
+    ],
+    [
+      "BOE-A-2003-7404",
+      "title5",
+      "art-39",
+      "Artículo 39. Derechos."
+    ],
+    [
+      "BOE-A-2025-1392",
+      "title5",
+      "art-38",
+      "Artículo 38. Carácter prioritario."
+    ],
+    [
+      "BOE-A-2025-1392",
+      "title5",
+      "art-46",
+      "Artículo 46. Registro de entidades productoras de energ"
     ]
   ],
   "asume": [
@@ -74283,6 +74523,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-14",
       "Artículo 14. Personal funcionario interino."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title6",
+      "art-110",
+      "Artículo 110. Suficiencia de las haciendas locales."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title3",
+      "art-26",
+      "Artículo 26. Naturaleza y adscripción."
     ]
   ],
   "asamblearios": [
@@ -79097,6 +79349,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-164",
       "Artículo 164. Sistemas generales."
+    ],
+    [
+      "BOE-A-2007-15545",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones del servicio."
     ]
   ],
   "aseguradores": [
@@ -80435,6 +80693,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-13",
       "Artículo 13. Derechos y deberes."
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title2",
+      "art-18",
+      "Artículo 18. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title4",
+      "art-50",
+      "Artículo 50. Infracciones leves."
     ]
   ],
   "asignable": [
@@ -80503,6 +80773,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-181",
       "Artículo 181. Base imponible."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Decreto Legislativo 1/2004"
     ]
   ],
   "asignarsele": [
@@ -81941,6 +82217,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-20",
       "Artículo 20. Tramitación."
+    ],
+    [
+      "BOE-A-2007-20348",
+      "title1",
+      "art-5",
+      "Artículo 5. Organización."
     ]
   ],
   "asegurables": [
@@ -82407,6 +82689,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title8",
       "art-92",
       "Artículo 92. Entidades dedicadas al arrendamiento de vi"
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title2",
+      "art-4",
+      "Artículo 4. Conceptos y definiciones de labores del tab"
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-1",
+      "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
     ]
   ],
   "asimiladas": [
@@ -84227,6 +84521,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-5",
       "Artículo 5. Deducciones en la cuota íntegra autonómica "
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-1",
+      "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
     ]
   ],
   "astillado": [
@@ -84277,6 +84577,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title13",
       "art-79",
       "Artículo 79. Servicios accesorios incluidos en el régim"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-83",
+      "Artículo 83. Usos admitidos de la biomasa."
     ]
   ],
   "asistencias": [
@@ -85041,6 +85347,54 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title8",
       "art-77",
       "Artículo 77. Evaluación final de costes del proceso."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title7",
+      "art-120",
+      "Artículo 120. Retribuciones y compensaciones económicas"
+    ],
+    [
+      "BOE-A-2023-9958",
+      "title1",
+      "art-4",
+      "Artículo 4. Clases y cuantía de las ayudas, medidas y r"
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title3",
+      "art-41-ter",
+      "Artículo 41 ter. Recogida y tratamiento de datos en el "
+    ],
+    [
+      "BOE-A-2007-15545",
+      "title1",
+      "art-9",
+      "Artículo 9. Colaboración con el centro."
+    ],
+    [
+      "BOE-A-2007-15545",
+      "title1",
+      "art-11",
+      "Artículo 11. Convenios de colaboración."
+    ],
+    [
+      "BOE-A-2007-15545",
+      "title3",
+      "art-32",
+      "Artículo 32. Recogida y cesión de datos personales."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title3",
+      "art-47",
+      "Artículo 47. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title3",
+      "art-58",
+      "Artículo 58. Naturaleza jurídica."
     ]
   ],
   "asentadas": [
@@ -85199,6 +85553,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title5",
+      "art-27",
+      "Artículo 27. Comunidades castellanas y leonesas en el e"
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title5",
+      "art-29",
+      "Artículo 29. Federaciones de las comunidades castellana"
     ]
   ],
   "asta": [
@@ -85811,6 +86177,48 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-18",
       "Artículo 18. Concepto y finalidad."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios, criterios rectores y objetivos."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-53",
+      "Artículo 53. Fomento del retorno y atención a los emigr"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-59",
+      "Artículo 59. Promoción de la actividad económica e impu"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-76",
+      "Artículo 76. Fomento del empleo y apoyo a la emprendedu"
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title2",
+      "art-8",
+      "Artículo 8. El término municipal y sus alteraciones."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title2",
+      "art-9",
+      "Artículo 9. Supuestos de alteración de términos municip"
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title2",
+      "art-11",
+      "Artículo 11. Creación de nuevos municipios."
     ]
   ],
   "asilo": [
@@ -86563,6 +86971,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-29",
       "Artículo 29. Titulares del derecho."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-54",
+      "Artículo 54. Atención a las personas refugiadas, solici"
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title2",
+      "art-12",
+      "Artículo 12. Requisitos generales."
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title2",
+      "art-14",
+      "Artículo 14. Requisitos relativos a la edad y a otras c"
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title2",
+      "art-16",
+      "Artículo 16. Requisitos específicos para la modalidad d"
     ]
   ],
   "ascendiente": [
@@ -87165,6 +87597,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-4-bis",
       "Artículo 4 bis. Mínimo personal y familiar."
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-1",
+      "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
+    ],
+    [
+      "BOE-A-2019-3309",
+      "title3",
+      "art-16",
+      "Artículo 16. Documentación general a aportar según la s"
+    ],
+    [
+      "BOE-A-2019-3309",
+      "title3",
+      "art-29",
+      "Artículo 29. Facultades de comprobación."
     ]
   ],
   "asegurarles": [
@@ -88957,6 +89407,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-19",
       "Artículo 19. Composición."
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title2",
+      "art-40",
+      "Artículo 40. Disposiciones generales."
     ]
   ],
   "asistieren": [
@@ -89563,6 +90019,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-136",
       "Artículo 136. Principios de actuación y prerrogativas."
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title8",
+      "art-126",
+      "Artículo 126. Principios de actuación y prerrogativas."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title3",
+      "art-53",
+      "Artículo 53. Recursos económicos."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title3",
+      "art-64",
+      "Artículo 64. Recursos económicos."
     ]
   ],
   "ascienda": [
@@ -91985,6 +92459,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios y actuaciones."
+    ],
+    [
+      "BOE-A-2011-7887",
+      "title2",
+      "art-7",
+      "Artículo 7. Adecuación de estadísticas e investigacione"
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "asumiendolas": [
@@ -93221,6 +93707,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-15",
       "Artículo 15. Sistema tarifario integrado."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-55",
+      "Artículo 55. Acceso y permanencia en la vivienda."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-79",
+      "Artículo 79. Infraestructuras básicas."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores de la política de vivie"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "astronomia": [
@@ -94189,6 +94699,90 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios y actuaciones."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title3",
+      "art-22",
+      "Artículo 22. Observatorio y Consejo Social para el Reto"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-37",
+      "Artículo 37. Promoción de la salud y de los hábitos sal"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-56",
+      "Artículo 56. Dinamización del movimiento asociativo."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-60",
+      "Artículo 60. Apoyo a la actividad industrial y a la tra"
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title3",
+      "art-74",
+      "Artículo 74. Traspaso de competencias de mancomunidades"
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title9",
+      "art-219",
+      "Artículo 219. Objeto y creación."
+    ],
+    [
+      "BOE-A-2023-9958",
+      "title3",
+      "art-26",
+      "Artículo 26. Ayudas a entidades sin ánimo de lucro de v"
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title2",
+      "art-5",
+      "Artículo 5. Participación en la vida social de Castilla"
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title3",
+      "art-14",
+      "Artículo 14. Jóvenes castellanos y leoneses en el exter"
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title5",
+      "art-34",
+      "Artículo 34. Ámbito general de colaboración."
+    ],
+    [
+      "BOE-A-2007-20348",
+      "title1",
+      "art-4",
+      "Artículo 4. Facultades."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title3",
+      "art-49",
+      "Artículo 49. Consejo de Administración"
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title3",
+      "art-60",
+      "Artículo 60. El Consejo de Administración."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-26",
+      "Artículo 26. Movimiento asociativo."
     ]
   ],
   "aseguramientos": [
@@ -96005,6 +96599,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-19",
       "Artículo 19. Contenido de la Estrategia Territorial de "
+    ],
+    [
+      "BOE-A-2026-423",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores de la política de vivie"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title2",
+      "art-19",
+      "Artículo 19. Planes municipales de vivienda y suelo."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title4",
+      "art-39",
+      "Artículo 39. Medidas para la eliminación de la infraviv"
     ]
   ],
   "asalariado": [
@@ -96259,6 +96871,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-12",
       "Artículo 12. Concepto."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title10",
+      "art-125",
+      "Artículo 125. Hecho imponible."
     ]
   ],
   "aseguraba": [
@@ -97011,6 +97629,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-84",
       "Artículo 84."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title7",
+      "art-134",
+      "Artículo 134. Debate y votación."
     ]
   ],
   "aseos": [
@@ -97549,6 +98173,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-5",
       "Artículo 5. Colaboración y coordinación."
+    ],
+    [
+      "BOE-A-2019-858",
+      "title2",
+      "art-11",
+      "Artículo 11. Comisión Técnica de la Memoria Histórica."
     ]
   ],
   "asumirse": [
@@ -97957,6 +98587,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-8",
       "Artículo 8. Reducciones de carácter objetivo."
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title1",
+      "art-8",
+      "Artículo 8. Vivienda, alojamiento o espacio habitaciona"
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title2",
+      "art-4",
+      "Artículo 4. Conceptos y definiciones de labores del tab"
     ]
   ],
   "asistent": [
@@ -98151,6 +98793,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-147",
       "Artículo 147. Objeto."
+    ],
+    [
+      "BOE-A-2025-1392",
+      "title5",
+      "art-46",
+      "Artículo 46. Registro de entidades productoras de energ"
     ]
   ],
   "asociase": [
@@ -98245,6 +98893,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-12",
       "Artículo 12. Programa de adaptación al cambio climático"
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title3",
+      "art-11",
+      "Artículo 11. Del Programa de Adaptación."
     ]
   ],
   "asincronamente": [
@@ -98545,6 +99199,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-87",
       "Artículo 87. El Consejo Consultivo de la Autoridad Vasc"
+    ],
+    [
+      "BOE-A-2014-7534",
+      "title5",
+      "art-48",
+      "Artículo 48. Funciones de la Dirección."
     ]
   ],
   "asincrono": [
@@ -99441,6 +100101,54 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-13",
       "Artículo 13. Principios de aplicación a los sistemas de"
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title3",
+      "art-37",
+      "Artículo 37. Becas y ayudas al estudio."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title2",
+      "art-12",
+      "Artículo 12. Bolsa de suelo para vivienda asequible."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title2",
+      "art-13",
+      "Artículo 13. Medios de colaboración público-privada par"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title2",
+      "art-19",
+      "Artículo 19. Planes municipales de vivienda y suelo."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title3",
+      "art-28",
+      "Artículo 28. Principios rectores de la calidad de las v"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title4",
+      "art-39",
+      "Artículo 39. Medidas para la eliminación de la infraviv"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title5",
+      "art-42",
+      "Artículo 42. Medidas de fomento del alquiler."
     ]
   ],
   "asesoren": [
@@ -100161,6 +100869,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-16",
       "Artículo 16. Criterios de adjudicación vinculados a la "
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title7",
+      "art-92",
+      "Artículo 92. Fórmulas de acceso al parque público de vi"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-37",
+      "Artículo 37. Reglas especiales para los contratos en lo"
     ]
   ],
   "asia": [
@@ -100511,6 +101243,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-41",
       "Artículo 41. Suelo urbano."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-61",
+      "Artículo 61. Atracción de inversiones y desarrollo de n"
     ]
   ],
   "ascensor": [
@@ -100821,6 +101559,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Reducción de rendimientos netos en el régim"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title12",
+      "art-143",
+      "Artículo 143. Beneficios fiscales."
     ]
   ],
   "ascienden": [
@@ -101207,6 +101957,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-82",
       "Artículo 82. Autorización de endeudamiento."
+    ],
+    [
+      "BOE-A-2023-9958",
+      "title2",
+      "art-6-bis",
+      "Artículo 6 bis. Indemnizaciones por amenazas o coaccion"
     ]
   ],
   "astilleros": [
@@ -101791,6 +102547,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-4",
       "Artículo 4. Cobertura del sistema."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title8",
+      "art-136",
+      "Artículo 136. Concepto y desarrollo de la industria de "
     ]
   ],
   "asas": [
@@ -101843,6 +102605,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-164",
       "Artículo 164. Sistemas generales."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "astm": [
@@ -101913,6 +102681,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-51",
       "Artículo 51. Foros de participación."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-49",
+      "Artículo 49. Promoción de la cultura."
     ]
   ],
   "asistiesen": [
@@ -102169,6 +102943,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-36",
       "Artículo 36. Deberes específicos."
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title4",
+      "art-52",
+      "Artículo 52. Deberes específicos."
     ]
   ],
   "aspiradoras": [
@@ -103191,6 +103971,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-15",
       "Artículo 15. Competencias de las entidades locales."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title3",
+      "art-74",
+      "Artículo 74. Traspaso de competencias de mancomunidades"
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title4",
+      "art-23",
+      "Artículo 23. Relaciones de colaboración con otras Comun"
+    ],
+    [
+      "BOE-A-2007-20348",
+      "title1",
+      "art-8",
+      "Artículo 8. Funciones de la Junta de Gobierno."
     ]
   ],
   "aspiracion": [
@@ -103495,6 +104293,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-25",
       "Artículo 25. Prohibiciones generales con respecto a los"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title4",
+      "art-26",
+      "Artículo 26. Zonas rurales periurbanas."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title4",
+      "art-28",
+      "Artículo 28. Zonas rurales naturalizadas."
     ]
   ],
   "asocien": [
@@ -103725,6 +104535,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-20",
       "Artículo 20. Condiciones de la publicidad."
+    ],
+    [
+      "BOE-A-2025-1392",
+      "title3",
+      "art-19",
+      "Artículo 19. Requisitos."
+    ],
+    [
+      "BOE-A-2025-1392",
+      "title5",
+      "art-38",
+      "Artículo 38. Carácter prioritario."
     ]
   ],
   "asesoraran": [
@@ -103945,6 +104767,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-105",
       "Artículo 105. Listas de espera."
+    ],
+    [
+      "BOE-A-1987-9475",
+      "title5",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "asimilen": [
@@ -104171,6 +104999,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title9",
       "art-128",
       "Artículo 128. Funciones de la Inspección de Servicios S"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title5",
+      "art-43",
+      "Artículo 43. Medidas frente a ocupaciones ilegales de v"
     ]
   ],
   "asilada": [
@@ -104265,6 +105099,126 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-24",
       "Artículo 24. Constitución y composición."
+    ],
+    [
+      "BOE-A-2011-7887",
+      "title2",
+      "art-16",
+      "Artículo 16. Materiales didácticos."
+    ],
+    [
+      "BOE-A-2011-7887",
+      "title2",
+      "art-20",
+      "Artículo 20. La integración del principio de igualdad e"
+    ],
+    [
+      "BOE-A-2011-7887",
+      "title2",
+      "art-26",
+      "Artículo 26. El principio de igualdad entre mujeres y h"
+    ],
+    [
+      "BOE-A-2011-7887",
+      "title4",
+      "art-40",
+      "Artículo 40. Marca asturiana de excelencia en igualdad."
+    ],
+    [
+      "BOE-A-2011-7887",
+      "title4",
+      "art-44",
+      "Artículo 44. Compromiso con la corresponsabilidad y la "
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios, criterios rectores y objetivos."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title2",
+      "art-7",
+      "Artículo 7. Planificación demográfica."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title3",
+      "art-9",
+      "Artículo 9. Contratación del sector público."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title3",
+      "art-22",
+      "Artículo 22. Observatorio y Consejo Social para el Reto"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-32",
+      "Artículo 32. Garantía de acceso al bienestar social."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-33",
+      "Artículo 33. Garantía de acceso al Sistema Público de S"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-37",
+      "Artículo 37. Promoción de la salud y de los hábitos sal"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-40",
+      "Artículo 40. Atención a las personas mayores y al envej"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-42",
+      "Artículo 42. Apoyo a la dependencia y la discapacidad."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-43",
+      "Artículo 43. Apoyo a la vida en soledad no deseada o en"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-49",
+      "Artículo 49. Promoción de la cultura."
+    ],
+    [
+      "BOE-A-2003-7404",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones de la Administración del Principa"
+    ],
+    [
+      "BOE-A-2003-7404",
+      "title3",
+      "art-11",
+      "Artículo 11. Funciones de los servicios sociales genera"
+    ],
+    [
+      "BOE-A-2003-7404",
+      "title3",
+      "art-13",
+      "Artículo 13. Funciones de los servicios sociales especi"
+    ],
+    [
+      "BOE-A-2003-7404",
+      "title5",
+      "art-35",
+      "Artículo 35. Consejo Asesor de Bienestar Social del Pri"
     ]
   ],
   "asturianos": [
@@ -104309,6 +105263,66 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-23",
       "Artículo 23. Excepciones."
+    ],
+    [
+      "BOE-A-2011-7887",
+      "title2",
+      "art-5",
+      "Artículo 5. Lenguaje no sexista e imagen de mujeres y h"
+    ],
+    [
+      "BOE-A-2011-7887",
+      "title2",
+      "art-13",
+      "Artículo 13. Red de casas de acogida del Principado de "
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title4",
+      "art-24",
+      "Artículo 24. Zonificación demográfica."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-32",
+      "Artículo 32. Garantía de acceso al bienestar social."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-40",
+      "Artículo 40. Atención a las personas mayores y al envej"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-49",
+      "Artículo 49. Promoción de la cultura."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-53",
+      "Artículo 53. Fomento del retorno y atención a los emigr"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-56",
+      "Artículo 56. Dinamización del movimiento asociativo."
+    ],
+    [
+      "BOE-A-2003-7404",
+      "title1",
+      "art-4",
+      "Artículo 4. Titulares del derecho."
+    ],
+    [
+      "BOE-A-2003-7404",
+      "title5",
+      "art-35",
+      "Artículo 35. Consejo Asesor de Bienestar Social del Pri"
     ]
   ],
   "asturianas": [
@@ -104503,6 +105517,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-31",
       "Artículo 31. Promoción de los derechos de las personas "
+    ],
+    [
+      "BOE-A-2011-7887",
+      "title2",
+      "art-24",
+      "Artículo 24. El principio de igualdad entre mujeres y h"
+    ],
+    [
+      "BOE-A-2011-7887",
+      "title3",
+      "art-31",
+      "Artículo 31. Políticas activas de empleo para la iguald"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-53",
+      "Artículo 53. Fomento del retorno y atención a los emigr"
     ]
   ],
   "asturiania": [
@@ -104651,6 +105683,108 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de actuación."
+    ],
+    [
+      "BOE-A-2011-7887",
+      "title2",
+      "art-15",
+      "Artículo 15. La integración del principio de igualdad e"
+    ],
+    [
+      "BOE-A-2011-7887",
+      "title2",
+      "art-19",
+      "Artículo 19. La igualdad en el ámbito de la educación u"
+    ],
+    [
+      "BOE-A-2011-7887",
+      "title2",
+      "art-25",
+      "Artículo 25. El principio de igualdad entre mujeres y h"
+    ],
+    [
+      "BOE-A-2011-7887",
+      "title5",
+      "art-46",
+      "Artículo 46. Instituto Asturiano de la Mujer."
+    ],
+    [
+      "BOE-A-2011-7887",
+      "title5",
+      "art-48",
+      "Artículo 48. Consejo Asturiano de la Mujer."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios, criterios rectores y objetivos."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-33",
+      "Artículo 33. Garantía de acceso al Sistema Público de S"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-38",
+      "Artículo 38. Atención a la infancia y a las familias."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-43",
+      "Artículo 43. Apoyo a la vida en soledad no deseada o en"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-58",
+      "Artículo 58. Conciliación y corresponsabilidad en los c"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-61",
+      "Artículo 61. Atracción de inversiones y desarrollo de n"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-64",
+      "Artículo 64. Captación, inclusión comunitaria y apoyo a"
+    ],
+    [
+      "BOE-A-2003-7404",
+      "title3",
+      "art-10",
+      "Artículo 10. Servicios sociales generales."
+    ],
+    [
+      "BOE-A-2003-7404",
+      "title3",
+      "art-12",
+      "Artículo 12. Servicios sociales especializados."
+    ],
+    [
+      "BOE-A-2003-7404",
+      "title3",
+      "art-14",
+      "Artículo 14. Organización territorial."
+    ],
+    [
+      "BOE-A-2003-7404",
+      "title3",
+      "art-15",
+      "Artículo 15. Áreas de servicios sociales."
+    ],
+    [
+      "BOE-A-2003-7404",
+      "title5",
+      "art-35",
+      "Artículo 35. Consejo Asesor de Bienestar Social del Pri"
     ]
   ],
   "asumiere": [
@@ -104713,6 +105847,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-11",
       "Artículo 11. Reconocimiento de la memoria democrática d"
+    ],
+    [
+      "BOE-A-2019-466",
+      "title2",
+      "art-6",
+      "Artículo 6. Consideración de víctimas."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-15",
+      "Artículo 15. Dignificación de fosas comunes."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title4",
+      "art-41",
+      "Artículo 41. Colaboración con las comunidades autónomas"
     ]
   ],
   "asumible": [
@@ -104897,6 +106049,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Articulo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title2",
+      "art-7",
+      "Artículo 7. Libertad de ejercicio y títulos habilitante"
     ]
   ],
   "asesorados": [
@@ -105583,6 +106741,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-17",
       "Artículo 17. Derechos de los colegiados."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title9",
+      "art-230",
+      "Artículo 230. Normas generales."
     ]
   ],
   "asegurarle": [
@@ -106651,6 +107815,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-6",
       "Artículo 6. Autorización del servicio de taxi."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-69",
+      "Artículo 69. Apoyo a los sectores agrícola, ganadero, p"
     ]
   ],
   "asiente": [
@@ -106689,6 +107859,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title2",
+      "art-24",
+      "Artículo 24. Cambio de capitalidad."
     ]
   ],
   "aseverara": [
@@ -107315,6 +108491,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-19",
       "Artículo 19. Obligaciones de las personas y entidades t"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-59",
+      "Artículo 59. Promoción de la actividad económica e impu"
     ]
   ],
   "asideros": [
@@ -108401,6 +109583,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-31",
       "Artículo 31. Obligaciones ante la ciudadanía."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-31",
+      "Artículo 31. Elementos contrarios a la memoria democrát"
     ]
   ],
   "asociadamente": [
@@ -108651,6 +109839,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-24",
       "Artículo 24. Investigación científica y divulgación."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title2",
+      "art-6",
+      "Artículo 6. Consideración de víctimas."
     ]
   ],
   "assesor": [
@@ -108739,6 +109933,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title8",
       "art-126",
       "Artículo 126. Deber de asistencia a sesiones."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title7",
+      "art-116",
+      "Artículo 116. Deber de asistencia."
     ]
   ],
   "astilla": [
@@ -108847,6 +110047,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-115",
       "Artículo 115. Formas de obtención del suelo destinado a"
+    ]
+  ],
+  "asincronos": [
+    [
+      "BOE-A-2026-6643",
+      "title2",
+      "art-12",
+      "Artículo 12. Modalidades de impartición de las enseñanz"
+    ]
+  ],
+  "aserrador": [
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ]
+  ],
+  "asociable": [
+    [
+      "BOE-A-2025-1392",
+      "title5",
+      "art-46",
+      "Artículo 46. Registro de entidades productoras de energ"
     ]
   ]
 };

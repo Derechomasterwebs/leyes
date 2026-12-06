@@ -993,6 +993,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-621-66",
       "Artículo 621-67. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación objetivo."
     ]
   ],
   "oneroso": [
@@ -3635,6 +3641,24 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title10",
       "art-92",
       "Artículo 92. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title12",
+      "art-195",
+      "Artículo 195. Criterios de graduación y régimen de sanc"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-157-bis",
+      "Artículo 157 bis. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title7",
+      "art-86",
+      "Artículo 86. Infraestructura residencial para la funció"
     ]
   ],
   "onomastica": [
@@ -3783,6 +3807,18 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title3",
       "art-46-ter",
       "Artículo 46 ter. Medidas provisionales durante el proce"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title4",
+      "art-131",
+      "Artículo 131. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title7",
+      "art-98",
+      "Artículo 98. Medidas provisionales y disposiciones caut"
     ]
   ],
   "onda": [
@@ -4229,6 +4265,18 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title3",
       "art-23",
       "Artículo 23. Red Vasca para la Emancipación Juvenil."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title2",
+      "art-12",
+      "Artículo 12. Modalidades de impartición de las enseñanz"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-53",
+      "Artículo 53. Fomento del retorno y atención a los emigr"
     ]
   ],
   "ondas": [

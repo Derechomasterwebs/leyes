@@ -17679,6 +17679,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title10",
       "art-66",
       "Artículo 66. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title4",
+      "art-122",
+      "Artículo 122. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title7",
+      "art-92",
+      "Artículo 92. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-8336",
+      "title7",
+      "art-57",
+      "Artículo 57. Infracciones."
     ]
   ],
   "obstaculizar": [
@@ -20591,6 +20609,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-20",
       "Artículo 20. Información sobre altos cargos y personal "
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title3",
+      "art-25",
+      "Artículo 25. Ventas de mercancías y prestación de servi"
     ]
   ],
   "obtendra": [
@@ -28571,6 +28595,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-166",
       "Artículo 166. Dotaciones en el suelo urbano consolidado"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-49",
+      "Artículo 49. Acceso a la información de la licitación."
     ]
   ],
   "obran": [
@@ -28741,6 +28771,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2014-8608",
+      "title1",
+      "art-9",
+      "Artículo 9. Documentación administrativa."
     ]
   ],
   "obstaculos": [
@@ -29837,6 +29873,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-47",
       "Artículo 47. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "obtenga": [
@@ -32327,6 +32369,48 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-146",
       "Artículo 146. Reparos."
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title2",
+      "art-32",
+      "Artículo 32. Modificación."
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title8",
+      "art-134",
+      "Artículo 134. Reparos."
+    ],
+    [
+      "BOE-A-1999-17140",
+      "title2",
+      "art-12",
+      "Artículo 12. Agentes de Medio Ambiente y funcionarios a"
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title4",
+      "art-91",
+      "Artículo 91. Control de las competencias delegadas."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-172",
+      "Artículo 172. Recepción de las obras."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-221",
+      "Artículo 221. Entrega y recepción."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-231",
+      "Artículo 231. Cumplimiento de los contratos y recepción"
     ]
   ],
   "obrantes": [
@@ -36291,6 +36375,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-72",
       "Artículo 72. Limitación del aprovechamiento urbanístico"
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title1",
+      "art-7",
+      "Artículo 7. Unidad de convivencia."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title3",
+      "art-161",
+      "Artículo 161. Efectos de la resolución del contrato."
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title3",
+      "art-15",
+      "Artículo 15. Normas de gestión."
     ]
   ],
   "objetividad": [
@@ -42419,6 +42521,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-46",
+      "Artículo 46. Medidas complementarias a la educación esc"
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title10",
+      "art-59",
+      "Artículo 59. Actas e informes."
+    ],
+    [
+      "BOE-A-2003-7404",
+      "title5",
+      "art-40",
+      "Artículo 40. Deberes."
     ]
   ],
   "obsta": [
@@ -45025,6 +45145,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-92",
       "Artículo 92. Cuentas anuales."
+    ],
+    [
+      "BOE-A-2026-1258",
+      "title2",
+      "art-25",
+      "Artículo 25. Efectos del Programa de Participación Ciud"
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title3",
+      "art-8",
+      "Artículo 8. Objeto y naturaleza jurídica del Plan Andal"
     ]
   ],
   "observado": [
@@ -47083,6 +47215,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-84",
       "Artículo 84."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title7",
+      "art-134",
+      "Artículo 134. Debate y votación."
     ]
   ],
   "obligarse": [
@@ -47457,6 +47595,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-64",
       "Artículo 64. Conflicto de intereses."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title1",
+      "art-6",
+      "Artículo 6. Prerrogativas y potestades de las universid"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-176",
+      "Artículo 176. Contrato de concesión de obras públicas."
     ]
   ],
   "objeciones": [
@@ -48317,6 +48467,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title11",
       "art-358",
       "Artículo 358."
+    ],
+    [
+      "BOE-A-2025-2145",
+      "title2",
+      "art-74",
+      "Artículo 74. Obras públicas de interés general."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title3",
+      "art-159",
+      "Artículo 159. Plazo de garantía de los contratos admini"
     ]
   ],
   "observaciones": [
@@ -49623,6 +49785,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title2",
+      "art-13",
+      "Artículo 13. Requisitos económicos."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title3",
+      "art-83",
+      "Artículo 83. Vacante de Alcalde pedáneo y Comisiones ge"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-80",
+      "Artículo 80. Procedimiento simplificado."
     ]
   ],
   "obtenerla": [
@@ -50147,6 +50327,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-180",
+      "Artículo 180. Financiación de las obras públicas constr"
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title3",
+      "art-15",
+      "Artículo 15. Normas de gestión."
     ]
   ],
   "obtuviese": [
@@ -52315,6 +52507,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-18-2",
       "Artículo 18. Asesores y expertos externos."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title4",
+      "art-65",
+      "Artículo 65. Vigilancia."
     ]
   ],
   "obli": [
@@ -53039,6 +53237,42 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-17",
       "Artículo 17. Deducciones y bonificaciones en la cuota í"
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title11",
+      "art-130",
+      "Artículo 130. Funciones y composición de la inspección "
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title2",
+      "art-41",
+      "Artículo 41. Personas en situación de urgencia o emerge"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-29",
+      "Artículo 29. Definición del contrato de suministros."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-30",
+      "Artículo 30. Definición del contrato de servicios."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-75",
+      "Artículo 75. Procedimiento negociado sin convocatoria d"
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Decreto Legislativo 1/2004"
     ]
   ],
   "observen": [
@@ -54567,6 +54801,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-37",
       "Artículo 37. Causas de inadmisión de las solicitudes."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title8",
+      "art-111",
+      "Artículo 111. Transparencia."
     ]
   ],
   "obstara": [
@@ -54719,6 +54959,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-42",
       "Artículo 42. Resolución."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-105",
+      "Artículo 105. Obligaciones relativas a las disposicione"
     ]
   ],
   "observadas": [
@@ -56687,6 +56933,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-78",
       "Artículo 78. Contabilidad y determinación de los result"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-21",
+      "Artículo 21. Certificados de garantía de calidad."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-69",
+      "Artículo 69. Informes de pruebas, certificación y otros"
     ]
   ],
   "obstaculice": [
@@ -57283,6 +57541,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-84",
       "Artículo 84."
+    ],
+    [
+      "BOE-A-1987-9475",
+      "title6",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1987-9475",
+      "title6",
+      "art-34",
+      "Artículo 34."
     ]
   ],
   "obligara": [
@@ -57771,6 +58041,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-23",
       "Artículo 23. Garantía de devolución de cantidades antic"
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title5",
+      "art-85",
+      "Artículo 85. Retirada de armas o medios y ocupación de "
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-49",
+      "Artículo 49. Acceso a la información de la licitación."
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-6",
+      "Artículo 6. Tipos de gravamen en la modalidad de Transm"
     ]
   ],
   "obstaculizada": [
@@ -58507,6 +58795,30 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title9",
       "art-119",
       "Artículo 119. Salud laboral."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title5",
+      "art-84",
+      "Artículo 84. Criterios de proporcionalidad."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-65",
+      "Artículo 65. Coste del ciclo de vida."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-66",
+      "Artículo 66. Requerimientos de carácter social, medioam"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-166",
+      "Artículo 166. Contratación conjunta de proyecto y obra."
     ]
   ],
   "observaren": [
@@ -58575,6 +58887,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-194",
       "Artículo 194. Proyecto técnico y visado."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-166",
+      "Artículo 166. Contratación conjunta de proyecto y obra."
     ]
   ],
   "obligo": [
@@ -58637,6 +58955,36 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-35",
       "Artículo 35. Extinción de los contratos de servicio púb"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-202",
+      "Artículo 202. Causas de resolución de la concesión."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-203",
+      "Artículo 203. Efectos de la resolución."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-213",
+      "Artículo 213. Falta de entrega de contraprestaciones ec"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-215",
+      "Artículo 215. Causas de resolución."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-217",
+      "Artículo 217. Efectos de la resolución."
     ]
   ],
   "obligarla": [
@@ -58755,6 +59103,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-62",
       "Artículo 62. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title3",
+      "art-24",
+      "Artículo 24. Venta en oferta o promoción."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title3",
+      "art-25",
+      "Artículo 25. Ventas de mercancías y prestación de servi"
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title11",
+      "art-72",
+      "Artículo 72. Infracciones leves."
     ]
   ],
   "obligandose": [
@@ -59215,6 +59581,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-78",
       "Artículo 78. Base imponible."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title3",
+      "art-20",
+      "Artículo 20. Venta en rebajas."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title3",
+      "art-22",
+      "Artículo 22. Venta de saldos."
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title8",
+      "art-151",
+      "Artículo 151. Auditoría operativa."
     ]
   ],
   "obliterados": [
@@ -59899,6 +60283,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-18",
       "Artículo 18. Elaboración, implantación, modificación y "
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title7",
+      "art-124",
+      "Artículo 124. Junta de portavoces."
     ]
   ],
   "obstaculicen": [
@@ -60455,6 +60845,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title8",
       "art-105",
       "Artículo 105. Reglas especiales aplicables en la determ"
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title6",
+      "art-44",
+      "Artículo 44. Declaración de utilidad pública."
     ]
   ],
   "obteniendo": [
@@ -60901,6 +61297,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-45",
       "Artículo 45. Valoración de los recursos."
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title4",
+      "art-53",
+      "Artículo 53. Sanciones."
     ]
   ],
   "obedecieren": [
@@ -61375,6 +61777,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-11",
       "Artículo 11. Acceso a los terrenos."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-14",
+      "Artículo 14. Acceso a los espacios y terrenos afectados"
     ]
   ],
   "obtuvieren": [
@@ -62105,6 +62513,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-5",
       "Artículo 5. Criterios de simplificación administrativa."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title4",
+      "art-40",
+      "Artículo 40. Sustitución de instalaciones y aparatos."
     ]
   ],
   "obesidad": [
@@ -64379,6 +64793,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-58",
       "Artículo 58."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-38",
+      "Artículo 38. Productos derivados de origen agrario."
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title2",
+      "art-3",
+      "Artículo 3. Hecho imponible."
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title2",
+      "art-5",
+      "Artículo 5. Supuestos de no sujeción."
     ]
   ],
   "obrante": [
@@ -64789,6 +65221,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title8",
       "art-226",
       "Artículo 226. Facultades de los inspectores urbanístico"
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title2",
+      "art-24",
+      "Artículo 24. Comprobación de los requisitos."
     ]
   ],
   "objetivadas": [
@@ -65703,6 +66141,30 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title8",
       "art-148",
       "Artículo 148. Naturaleza y funciones de la inspección."
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title5",
+      "art-93",
+      "Artículo 93. Competencia para la formalización de las o"
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title6",
+      "art-104",
+      "Artículo 104. Contenido."
+    ],
+    [
+      "BOE-A-1999-17140",
+      "title4",
+      "art-45",
+      "Artículo 45. Comunicación."
+    ],
+    [
+      "BOE-A-2023-9958",
+      "title3",
+      "art-25",
+      "Artículo 25. Situaciones excepcionales de necesidad."
     ]
   ],
   "obtendria": [
@@ -66951,6 +67413,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-61",
       "Artículo 61. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-7404",
+      "title9",
+      "art-56",
+      "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-7404",
+      "title9",
+      "art-57",
+      "Artículo 57. Infracciones muy graves."
     ]
   ],
   "observadora": [
@@ -67903,6 +68377,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-20",
       "Artículo 20. Líneas de intervención de la Estrategia Va"
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title3",
+      "art-11",
+      "Artículo 11. Del Programa de Adaptación."
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title5",
+      "art-22",
+      "Artículo 22. Red de Observatorios de Cambio Climático d"
     ]
   ],
   "obteniendose": [
@@ -67989,6 +68475,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-20",
       "Artículo 20. Portal de subvenciones de la Comunidad Aut"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-169",
+      "Artículo 169. Cuota tributaria."
     ]
   ],
   "obstativo": [
@@ -68285,6 +68777,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title29",
       "art-29-23",
       "Artículo 29.3-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-101",
+      "Artículo 101. Hecho imponible."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-103",
+      "Artículo 103. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Decreto Legislativo 1/2004"
     ]
   ],
   "observadoras": [
@@ -68439,6 +68949,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-9",
       "Artículo 9. Colaboración público-privada."
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title5",
+      "art-97",
+      "Artículo 97. Otras operaciones relativas a la deuda."
     ]
   ],
   "observandose": [
@@ -68735,6 +69251,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-38",
       "Artículo 38. Inspectores."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title4",
+      "art-119",
+      "Artículo 119. Actuación inspectora del personal dependi"
     ]
   ],
   "obtenerlo": [
@@ -69847,6 +70369,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-56",
       "Artículo 56. Facultades."
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title1",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "observador": [
@@ -70097,6 +70625,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-35",
       "Artículo 35. Ventas en rebajas."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title11",
+      "art-73",
+      "Artículo 73. Infracciones graves."
     ]
   ],
   "obvio": [
@@ -70489,6 +71023,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-73",
       "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-33",
+      "Artículo 33. Incumplimiento de la obligación de elimina"
     ]
   ],
   "obligadamente": [
@@ -70521,6 +71061,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-56",
       "Artículo 56. Planes directores urbanísticos."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title7",
+      "art-108",
+      "Artículo 108. Endeudamiento."
     ]
   ],
   "obstetras": [
@@ -70733,6 +71279,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-378",
       "Artículo 378. Tarifa."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Decreto Legislativo 1/2004"
     ]
   ],
   "obstruya": [
@@ -71577,6 +72129,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-9",
       "Artículo 9. Derecho de recuperación de envíos y modific"
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title11",
+      "art-132",
+      "Artículo 132. Acta de inspección."
     ]
   ],
   "obstruidas": [

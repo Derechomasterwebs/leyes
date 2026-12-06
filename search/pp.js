@@ -319,6 +319,12 @@ window.BOE_SEARCH_SHARDS["pp"] = {
       "title1",
       "art-5",
       "Artículo 5. Obligaciones y responsabilidades."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title5",
+      "art-44",
+      "Artículo 44. Cuota tributaria."
     ]
   ],
   "ppi": [

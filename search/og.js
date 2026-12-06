@@ -124,5 +124,13 @@ window.BOE_SEARCH_SHARDS["og"] = {
       "art-30",
       "Artículo 30. Encargo de intermediación a la oficina ges"
     ]
+  ],
+  "ogm": [
+    [
+      "BOE-A-2022-758",
+      "title7",
+      "art-65",
+      "Artículo 65. Cuota tributaria."
+    ]
   ]
 };

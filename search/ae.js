@@ -14403,6 +14403,36 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-26",
       "Artículo 26. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-187",
+      "Artículo 187. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title3",
+      "art-14",
+      "Artículo 14. Base imponible."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title3",
+      "art-15",
+      "Artículo 15. Tipo de gravamen y cuota tributaria."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title4",
+      "art-38",
+      "Artículo 38. Procedimiento de autorización de modificac"
     ]
   ],
   "aerogeneradores": [
@@ -14531,6 +14561,66 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-13",
       "Artículo 13. Criterios generales de ordenación e integr"
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title3",
+      "art-7",
+      "Artículo 7. Objetivos de equilibrio territorial."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title3",
+      "art-11",
+      "Artículo 11. Hecho imponible."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title3",
+      "art-13",
+      "Artículo 13. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title3",
+      "art-14",
+      "Artículo 14. Base imponible."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title3",
+      "art-17",
+      "Artículo 17. Presentación de declaraciones y autoliquid"
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title4",
+      "art-32",
+      "Artículo 32. Red Natura."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title4",
+      "art-37",
+      "Artículo 37. Modificaciones no sustanciales de parques "
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title4",
+      "art-38",
+      "Artículo 38. Procedimiento de autorización de modificac"
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title4",
+      "art-40",
+      "Artículo 40. Implantación de proyectos eólicos en suelo"
     ]
   ],
   "aeroespacial": [

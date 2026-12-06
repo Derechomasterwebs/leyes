@@ -1152,5 +1152,13 @@ window.BOE_SEARCH_SHARDS["io"] = {
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
+  ],
+  "ionica": [
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-113",
+      "Artículo 113. Cuota tributaria."
+    ]
   ]
 };

@@ -1995,6 +1995,12 @@ window.BOE_SEARCH_SHARDS["ii"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-55",
+      "Artículo 55. Aplicación de lodos de depuración en los s"
     ]
   ],
   "iia": [

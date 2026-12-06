@@ -859,6 +859,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-196",
       "Artículo 196. Actos u obras promovidos por Administraci"
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title2",
+      "art-8",
+      "Artículo 8. Ordenación del territorio y urbanismo."
     ]
   ],
   "evaluacion": [
@@ -7967,6 +7973,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-35",
       "Artículo 35. Principios básicos para la ordenación del "
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title4",
+      "art-125",
+      "Artículo 125. Criterios para la graduación de las sanci"
+    ],
+    [
+      "BOE-A-2011-7887",
+      "title4",
+      "art-44",
+      "Artículo 44. Compromiso con la corresponsabilidad y la "
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-59",
+      "Artículo 59. Promoción de la actividad económica e impu"
     ]
   ],
   "evaluara": [
@@ -13781,6 +13805,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-10",
       "Artículo 10. Bomberos voluntarios."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title3",
+      "art-27",
+      "Artículo 27. Igualdad de género."
     ]
   ],
   "evidencia": [
@@ -15393,6 +15423,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-58",
       "Artículo 58. Iniciación y principios de los procesos pa"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-76",
+      "Artículo 76. Diálogo competitivo."
     ]
   ],
   "evaluaciones": [
@@ -17149,6 +17185,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-32",
       "Artículo 32. Educación infantil, obligatoria y postobli"
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-14",
+      "Artículo 14. Combatir el acoso escolar."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-28",
+      "Artículo 28. Medidas en el ámbito de la salud integral,"
+    ],
+    [
+      "BOE-A-2014-8608",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas contra la transfobia."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title4",
+      "art-48-bis",
+      "Artículo 48 bis. Control municipal de las instalaciones"
     ]
   ],
   "evaluada": [
@@ -17709,6 +17769,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-23",
       "Artículo 23. Deberes respecto a quienes pueden hallarse"
+    ],
+    [
+      "BOE-A-2011-7887",
+      "title2",
+      "art-26",
+      "Artículo 26. El principio de igualdad entre mujeres y h"
     ]
   ],
   "evita": [
@@ -17795,6 +17861,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-27",
       "Artículo 27. Modalidad de acceso a la información públi"
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title4",
+      "art-48-bis",
+      "Artículo 48 bis. Control municipal de las instalaciones"
     ]
   ],
   "evidentes": [
@@ -18195,6 +18267,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-41",
       "Artículo 41. Definición."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title4",
+      "art-31",
+      "Artículo 31. Medidas de fomento."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-65",
+      "Artículo 65. Coste del ciclo de vida."
     ]
   ],
   "evaluarse": [
@@ -19111,6 +19195,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-31",
       "Artículo 31. Comisión Andaluza de Valoración de Documen"
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title4",
+      "art-46",
+      "Artículo 46. Zonas de desarrollo prioritario."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title4",
+      "art-27",
+      "Artículo 27. Régimen de autorizaciones administrativas."
     ]
   ],
   "evaluadas": [
@@ -19623,6 +19725,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-63",
       "Artículo 63. Tramitación de la Estrategia gallega de sa"
+    ],
+    [
+      "BOE-A-2003-7404",
+      "title4",
+      "art-23",
+      "Artículo 23. Orientación individual y familiar."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-64",
+      "Artículo 64. Criterios de adjudicación."
     ]
   ],
   "evaluables": [
@@ -19955,6 +20069,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-6",
       "Artículo 6. Criterios de actuación."
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2023-9958",
+      "title3",
+      "art-25",
+      "Artículo 25. Situaciones excepcionales de necesidad."
     ]
   ],
   "evacuados": [
@@ -20457,6 +20583,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-71",
       "Artículo 71. Secretario general y Servicios del Consejo"
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title3",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "evidente": [
@@ -21113,6 +21245,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-40",
       "Artículo 40. Supuestos de no sujeción."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title11",
+      "art-77",
+      "Artículo 77. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title2",
+      "art-15",
+      "Artículo 15. Planes de autoprotección."
     ]
   ],
   "evaporada": [
@@ -26219,6 +26363,36 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-39",
       "Artículo 39. Concepto y procedimiento."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-108",
+      "Artículo 108. Especies exóticas invasoras."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title5",
+      "art-102",
+      "Artículo 102. Deberes relativos a la prevención de ince"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title8",
+      "art-102",
+      "Artículo 102. Criterios generales de planificación."
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title2",
+      "art-23",
+      "Artículo 23. Medidas."
     ]
   ],
   "evacuen": [
@@ -26281,6 +26455,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-3",
       "Artículo 3. Conformidad de las solicitudes de autorizac"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title6",
+      "art-117",
+      "Artículo 117. Régimen de infraestructuras y dotaciones "
     ]
   ],
   "evaluativas": [
@@ -27087,6 +27267,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-60",
       "Artículo 60. Sistemas y criterios de valoración."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title5",
+      "art-44",
+      "Artículo 44. Cuota tributaria."
     ]
   ],
   "evaluarlos": [
@@ -27807,6 +27993,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title11",
       "art-269",
       "Artículo 269. Actos promovidos por Administraciones púb"
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title4",
+      "art-38",
+      "Artículo 38. Procedimiento de autorización de modificac"
     ]
   ],
   "evitados": [
@@ -28327,6 +28519,36 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title10",
       "art-131",
       "Artículo 131. Principios generales."
+    ],
+    [
+      "BOE-A-1999-17140",
+      "title5",
+      "art-51",
+      "Artículo 51. Obligación de restauración."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title5",
+      "art-108",
+      "Artículo 108. Medidas de restauración de terrenos afect"
+    ],
+    [
+      "BOE-A-2025-2145",
+      "title1",
+      "art-24",
+      "Artículo 24. Recargo municipal sobre el impuesto galleg"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-17",
+      "Artículo 17. Solvencia técnica o profesional."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title4",
+      "art-37",
+      "Artículo 37. Comisión técnica de memoria democrática."
     ]
   ],
   "evaluadoras": [
@@ -28419,6 +28641,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-68",
       "Artículo 68. Relaciones con la Administración de la com"
+    ],
+    [
+      "BOE-A-2003-8336",
+      "title5",
+      "art-37",
+      "Artículo 37. Cooperación."
     ]
   ],
   "evocaciones": [
@@ -29007,6 +29235,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-32",
       "Artículo 32. Elementos contrarios a la Memoria Históric"
+    ],
+    [
+      "BOE-A-2011-7887",
+      "title4",
+      "art-36",
+      "Artículo 36. Compromiso con el trabajo digno e igualita"
     ]
   ],
   "eventualidad": [
@@ -29275,6 +29509,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-37",
       "Artículo 37. Instrucción."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title3",
+      "art-161-bis",
+      "Artículo 161 bis. Acumulación de procedimientos de reso"
     ]
   ],
   "evaluativa": [
@@ -29571,6 +29811,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-37",
       "Artículo 37. Procedimiento."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title3",
+      "art-41",
+      "Artículo 41. Programa de Divulgación Forestal."
     ]
   ],
   "evidenciase": [
@@ -29739,6 +29985,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-91",
       "Artículo 91. Principios de actuación."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title2",
+      "art-15",
+      "Artículo 15. Derechos."
     ]
   ],
   "evitada": [
@@ -30441,6 +30693,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title4",
+      "art-121",
+      "Artículo 121. Infracciones leves."
     ]
   ],
   "evacuo": [
@@ -30867,6 +31125,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-32",
       "Artículo 32. Medidas de transparencia, acceso a la info"
+    ],
+    [
+      "BOE-A-2014-8608",
+      "title5",
+      "art-19",
+      "Artículo 19. Menores de edad."
     ]
   ],
   "evolucionen": [
@@ -30923,6 +31187,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-66",
       "Artículo 66. Fines y objetivos."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title2",
+      "art-6",
+      "Artículo 6. Estrategia demográfica."
     ]
   ],
   "evaluarlo": [
@@ -30993,6 +31263,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-1987-9475",
+      "title3",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "evaluarlas": [
@@ -31027,6 +31303,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-37",
       "Artículo 37. Procedimiento."
+    ],
+    [
+      "BOE-A-2023-9958",
+      "title3",
+      "art-17",
+      "Artículo 17. Asistencia sanitaria y psicológica."
     ]
   ],
   "evolutiva": [
@@ -31155,6 +31437,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-90",
       "Artículo 90. Definición y clasificación de las activida"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "evitandose": [
@@ -31367,6 +31655,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-21",
+      "Artículo 21. Concepto de espacio natural protegido."
     ]
   ],
   "evitase": [
@@ -31819,6 +32113,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title9",
       "art-78",
       "Artículo 78. Responsabilidad de las infracciones."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title5",
+      "art-72",
+      "Artículo 72. Normas complementarias."
     ]
   ],
   "eventulaes": [
@@ -32033,6 +32333,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title8",
       "art-51",
       "Artículo 51. Sustitución de las medidas."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title3",
+      "art-28",
+      "Artículo 28. Principios rectores de la calidad de las v"
     ]
   ],
   "evoluciona": [

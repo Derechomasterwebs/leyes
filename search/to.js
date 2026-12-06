@@ -529,6 +529,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-87",
       "Artículo 87. Deuda de la Comunidad Autónoma de Can­tabr"
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title5",
+      "art-89",
+      "Artículo 89. Conceptos."
     ]
   ],
   "totalidad": [
@@ -3001,6 +3007,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-39",
       "Artículo 39."
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title4",
+      "art-47",
+      "Artículo 47. Contribución especial por establecimiento "
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificación del Reglamento de Juego del Bi"
     ]
   ],
   "toxicas": [
@@ -3897,6 +3915,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-21",
+      "Artículo 21. Control de sustancias tóxicas."
     ]
   ],
   "totalmente": [
@@ -6465,6 +6489,30 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-14",
       "Artículo 14. Funciones."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title3",
+      "art-26",
+      "Artículo 26. Fomento de una comunidad en valores."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title4",
+      "art-31",
+      "Artículo 31. Movilidad, accesibilidad y transporte públ"
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios inspiradores."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-28",
+      "Artículo 28. Ámbito educativo."
     ]
   ],
   "torax": [
@@ -8883,6 +8931,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title7",
       "art-37",
       "Artículo 37. Medidas cautelares por la comisión de las "
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title7",
+      "art-115",
+      "Artículo 115. Régimen jurídico."
     ]
   ],
   "tomo": [
@@ -13783,6 +13837,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-43",
       "Artículo 43. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title7",
+      "art-65",
+      "Artículo 65. Cuota tributaria."
     ]
   ],
   "toxinicas": [
@@ -15789,6 +15849,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-98",
       "Artículo 98."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title12",
+      "art-195",
+      "Artículo 195. Criterios de graduación y régimen de sanc"
     ]
   ],
   "tomadora": [
@@ -20541,6 +20607,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-5",
       "Artículo 5. Identificación de las víctimas."
+    ],
+    [
+      "BOE-A-2019-858",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de víctimas canarias."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title2",
+      "art-6",
+      "Artículo 6. Consideración de víctimas."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-31",
+      "Artículo 31. Elementos contrarios a la memoria democrát"
     ]
   ],
   "toga": [
@@ -21367,6 +21451,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-43",
       "Artículo 43. Base imponible."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-187",
+      "Artículo 187. Cuota tributaria."
     ]
   ],
   "toxico": [
@@ -21525,6 +21615,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-6",
       "Artículo 6. Reducciones de carácter subjetivo."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title7",
+      "art-65",
+      "Artículo 65. Cuota tributaria."
     ]
   ],
   "tormentas": [
@@ -22159,6 +22255,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-22",
       "Artículo 22. Modificación de la tasa de gestión final d"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-85",
+      "Artículo 85. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del Texto Refundido de las Dis"
     ]
   ],
   "toponimia": [
@@ -22275,6 +22383,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title7",
       "art-107",
       "Artículo 107. Cambio de denominación."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title2",
+      "art-23",
+      "Artículo 23. Denominación."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title2",
+      "art-25",
+      "Artículo 25. Procedimiento de cambio de denominación o "
     ]
   ],
   "topografico": [
@@ -25701,6 +25821,30 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title10",
       "art-40",
       "Artículo 40. Personal."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title12",
+      "art-192",
+      "Artículo 192. Infracciones por obstrucción a la inspecc"
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title5",
+      "art-80",
+      "Artículo 80. Graves."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title5",
+      "art-81",
+      "Artículo 81. Muy graves."
+    ],
+    [
+      "BOE-A-2003-7404",
+      "title8",
+      "art-50",
+      "Artículo 50. Personal inspector."
     ]
   ],
   "tolerancias": [
@@ -26225,6 +26369,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-37",
       "Artículo 37. Concepto de paisaje y criterios de integra"
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title3",
+      "art-48",
+      "Artículo 48. Funciones de extensión, capacitación y gua"
     ]
   ],
   "tocante": [
@@ -26605,6 +26755,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-18",
       "Artículo 18. Ayudas públicas."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title4",
+      "art-45",
+      "Artículo 45. Contratación administrativa y subvenciones"
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title5",
+      "art-61",
+      "Artículo 61. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-33",
+      "Artículo 33. Incumplimiento de la obligación de elimina"
     ]
   ],
   "torre": [
@@ -26817,6 +26985,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-46",
       "Artículo 46. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title5",
+      "art-44",
+      "Artículo 44. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-187",
+      "Artículo 187. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tomarlos": [
@@ -29681,6 +29867,48 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-30",
       "Artículo 30. Liquidación y pago de la tasa fiscal sobre"
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title2",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title16",
+      "art-250",
+      "Artículo 250. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title16",
+      "art-251-bis",
+      "Artículo 251 bis. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-10",
+      "Artículo 10. Tipos tributarios, cuotas fijas, devengo, "
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del Texto Refundido de las Dis"
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Decreto Legislativo 1/2004"
     ]
   ],
   "torremolinos": [
@@ -30847,6 +31075,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title4",
+      "art-20",
+      "Artículo 20. Impactos principales del cambio climático."
     ]
   ],
   "toxicocinetica": [
@@ -31627,6 +31861,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-85",
+      "Artículo 85. Silvipasticultura."
     ]
   ],
   "torrente": [
@@ -33185,6 +33425,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-15",
       "Artículo 15. Atención sanitaria a las personas trans."
+    ],
+    [
+      "BOE-A-2014-8608",
+      "title2",
+      "art-10",
+      "Artículo 10. Asistencia sanitaria a través del Servicio"
     ]
   ],
   "torica": [
@@ -33591,6 +33837,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-68",
       "Artículo 68. Modificación de la Ley 6/1998, de 18 de ju"
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title5",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "topologicamente": [
@@ -33733,6 +33985,22 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-32",
       "Artículo 32. Procedimiento de aprobación de una Zona de"
+    ]
+  ],
+  "torcal": [
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ]
+  ],
+  "todoterrenos": [
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-6",
+      "Artículo 6. Tipos de gravamen en la modalidad de Transm"
     ]
   ]
 };

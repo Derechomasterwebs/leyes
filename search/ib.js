@@ -243,6 +243,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title2",
       "articulo-vigesimo-segundo-creacion-del-mercado-iberico-de-la",
       "Artículo vigésimo segundo. Creación del Mercado Ibérico"
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "iberico": [
@@ -569,6 +575,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title4",
       "art-23",
       "Artículo 23. Medidas de promoción."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-17",
+      "Artículo 17. Medidas de prevención de daños a la agricu"
     ]
   ],
   "ibericas": [
@@ -1217,6 +1229,18 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title2",
       "art-9",
       "Artículo 9. Composición."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title3",
+      "art-23",
+      "Artículo 23. Coordinación interadministrativa."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title6",
+      "art-112",
+      "Artículo 112. Informe de la administración pública comp"
     ]
   ],
   "ibc": [
@@ -1467,6 +1491,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title3",
       "art-15",
       "Artículo 15. Cauces de participación juvenil."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios informadores del sistema univers"
     ]
   ],
   "iberoamerica": [
@@ -2031,6 +2061,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title1",
       "art-6",
       "Artículo 6. El Embajador Extraordinario y Plenipotencia"
+    ],
+    [
+      "BOE-A-2003-8336",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y principios de la Ley."
     ]
   ],
   "iberoamericanos": [

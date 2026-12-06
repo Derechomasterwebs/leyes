@@ -555,6 +555,12 @@ window.BOE_SEARCH_SHARDS["rt"] = {
       "title6",
       "art-51",
       "Artículo 51. El servicio público de comunicación audiov"
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title3",
+      "art-12",
+      "Artículo 12. Del Programa de Comunicación y Participaci"
     ]
   ]
 };

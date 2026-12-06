@@ -12125,6 +12125,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-133",
       "Artículo 133. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-29",
+      "Artículo 29. Colaboración ciudadana."
     ]
   ],
   "vinculado": [
@@ -25591,6 +25597,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-42",
       "Artículo 42. Inteligencia artificial y robotización apl"
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title2",
+      "art-17",
+      "Artículo 17. Investigación."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-49",
+      "Artículo 49. Promoción de la cultura."
     ]
   ],
   "viabilidad": [
@@ -27847,6 +27865,36 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-14",
       "Artículo 14. Derechos relacionados con grupos especiale"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-95",
+      "Artículo 95. Efectos de la inclusión en el Catálogo gal"
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-25",
+      "Artículo 25. Protección de la diversidad familiar."
+    ],
+    [
+      "BOE-A-1987-9475",
+      "title6",
+      "art-37",
+      "Artículo 37."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-36",
+      "Artículo 36. Fomento de las nuevas tecnologías para la "
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title1",
+      "art-7",
+      "Artículo 7. Unidad de convivencia."
     ]
   ],
   "viceversa": [
@@ -28581,6 +28629,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title9",
       "art-265",
       "Artículo 265."
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title2",
+      "art-6",
+      "Artículo 6. Exenciones."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title6",
+      "art-114",
+      "Artículo 114. Compensaciones."
     ]
   ],
   "vinculos": [
@@ -37599,6 +37659,36 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-80",
       "Artículo 80. Plazos de prescripción."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title3",
+      "art-149",
+      "Artículo 149. Indemnización de daños y perjuicios causa"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-172",
+      "Artículo 172. Recepción de las obras."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-174",
+      "Artículo 174. Responsabilidad por vicios."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-223",
+      "Artículo 223. Vicios o defectos durante el plazo de gar"
+    ],
+    [
+      "BOE-A-2019-750",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley Foral 10/2010, de 10"
     ]
   ],
   "videoconferencias": [
@@ -37751,6 +37841,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-10",
       "Artículo 10. Funcionamiento del Consejo Asesor."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-75",
+      "Artículo 75. Administración digital."
     ]
   ],
   "visto": [
@@ -42623,6 +42719,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-12",
       "Artículo 12. Hallazgo casual de restos humanos."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-48",
+      "Artículo 48. Vigilancia y seguimiento de la Red Natura "
+    ],
+    [
+      "BOE-A-2011-7887",
+      "title4",
+      "art-41",
+      "Artículo 41. Incorporación de la perspectiva de género "
     ]
   ],
   "vinieran": [
@@ -43423,6 +43531,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-29",
       "Artículo 29. Titulares del derecho."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-67",
+      "Artículo 67. Información sobre las condiciones de subro"
     ]
   ],
   "videoconferencia": [
@@ -43965,6 +44079,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-57",
       "Artículo 57. Funcionamiento."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-75",
+      "Artículo 75. Administración digital."
     ]
   ],
   "viajeros": [
@@ -45977,6 +46097,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-8",
       "Artículo 8. Reducciones de carácter objetivo."
+    ],
+    [
+      "BOE-A-2025-2145",
+      "title1",
+      "art-16",
+      "Artículo 16. Tipo de gravamen y cuota tributaria."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title3",
+      "art-15",
+      "Artículo 15. Tipo de gravamen y cuota tributaria."
+    ],
+    [
+      "BOE-A-2014-7534",
+      "title2",
+      "art-10",
+      "Artículo 10. Información institucional y organizativa."
     ]
   ],
   "vial": [
@@ -48559,6 +48697,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title6",
+      "art-102",
+      "Artículo 102. Vinculación del planeamiento económico, t"
     ]
   ],
   "viviendas": [
@@ -49835,6 +49979,42 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title8",
       "art-239",
       "Artículo 239."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title6",
+      "art-101",
+      "Artículo 101. Concepto."
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title3",
+      "art-7",
+      "Artículo 7. Devengo."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-105",
+      "Artículo 105. Obligaciones relativas a las disposicione"
+    ],
+    [
+      "BOE-A-2025-1392",
+      "title5",
+      "art-38",
+      "Artículo 38. Carácter prioritario."
+    ],
+    [
+      "BOE-A-2025-1392",
+      "title5",
+      "art-40",
+      "Artículo 40. Declaración como prioritarios de proyectos"
     ]
   ],
   "vicepresidencia": [
@@ -52259,6 +52439,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title8",
       "art-232",
       "Artículo 232. Tramitación de la declaración."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title2",
+      "art-19",
+      "Artículo 19. Personal para proyectos concretos de inves"
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title3",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title7",
+      "art-150",
+      "Artículo 150. Reglamentos y Ordenanzas."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-89",
+      "Artículo 89. Publicidad en contratos de valor estimado "
     ]
   ],
   "viniendo": [
@@ -53413,6 +53617,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-47",
       "Artículo 47. Deberes y derechos en suelo no urbanizable"
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title2",
+      "art-8",
+      "Artículo 8. Cláusula general antidiscriminatoria."
     ]
   ],
   "vital": [
@@ -56385,6 +56595,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-57",
       "Artículo 57. Excedencia voluntaria."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-67",
+      "Artículo 67. Información sobre las condiciones de subro"
     ]
   ],
   "viables": [
@@ -57625,6 +57841,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidades de la actividad urbanística."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-166",
+      "Artículo 166. Contratación conjunta de proyecto y obra."
     ]
   ],
   "violentamente": [
@@ -57699,6 +57921,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-41",
       "Artículo 41. Reconocimiento del papel y la relevancia d"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-170",
+      "Artículo 170. Fuerza mayor."
     ]
   ],
   "vigas": [
@@ -57785,6 +58013,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-80",
       "Artículo 80. Plazos de prescripción."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-174",
+      "Artículo 174. Responsabilidad por vicios."
     ]
   ],
   "viarias": [
@@ -58309,6 +58543,36 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-76",
       "Artículo 76. Determinaciones para la incorporación de s"
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title5",
+      "art-67",
+      "Artículo 67. Vehículos de combustión interna."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-50",
+      "Artículo 50. Cercados cinegéticos."
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title3",
+      "art-11",
+      "Artículo 11. Del Programa de Adaptación."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-165",
+      "Artículo 165. Replanteo de las obras y disponibilidad d"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-183",
+      "Artículo 183. Estudio de viabilidad."
     ]
   ],
   "visitas": [
@@ -61343,6 +61607,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-40",
+      "Artículo 40. Comercialización y transporte de especies "
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-41",
+      "Artículo 41. Sueltas y repoblaciones."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-56",
+      "Artículo 56. Granjas cinegéticas."
     ]
   ],
   "viaductos": [
@@ -64551,6 +64833,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-3-8",
       "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Decreto Legislativo 1/2004"
     ]
   ],
   "vino": [
@@ -66151,6 +66439,60 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-54",
       "Artículo 54. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title8",
+      "art-125",
+      "Artículo 125. Objetivos."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-24",
+      "Artículo 24. Parque."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-79",
+      "Artículo 79. Infraestructuras básicas."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title5",
+      "art-38",
+      "Artículo 38. Determinación de los municipios turísticos"
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title6",
+      "art-40",
+      "Artículo 40. Alcance y régimen jurídico de la actividad"
+    ],
+    [
+      "BOE-A-2025-2145",
+      "title1",
+      "art-24",
+      "Artículo 24. Recargo municipal sobre el impuesto galleg"
+    ],
+    [
+      "BOE-A-2003-7404",
+      "title9",
+      "art-55",
+      "Artículo 55. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-7404",
+      "title9",
+      "art-56",
+      "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-7404",
+      "title9",
+      "art-57",
+      "Artículo 57. Infracciones muy graves."
     ]
   ],
   "visuales": [
@@ -66711,6 +67053,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-72",
       "Artículo 72. Catálogos."
+    ],
+    [
+      "BOE-A-1999-23524",
+      "title4",
+      "art-27",
+      "Artículo 27. Recursos paisajísticos."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title3",
+      "art-11",
+      "Artículo 11. Hecho imponible."
     ]
   ],
   "vistos": [
@@ -67753,6 +68107,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-45",
       "Artículo 45. Número de ejemplares del Depósito Patrimon"
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title5",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1999-23524",
+      "title6",
+      "art-44",
+      "Artículo 44. Infracciones administrativas respecto de o"
     ]
   ],
   "videocasetes": [
@@ -69825,6 +70197,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-47",
       "Artículo 47. Competencias de la Consejería de Sanidad, "
+    ],
+    [
+      "BOE-A-2020-4556",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "viajen": [
@@ -70865,6 +71243,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-12",
       "Artículo 12. Protección frente a la violencia sobre la "
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title3",
+      "art-14",
+      "Artículo 14. Acceso y fomento de servicios privados de "
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "violencias": [
@@ -71743,6 +72145,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-34",
       "Artículo 34. Requisitos de carácter general."
+    ],
+    [
+      "BOE-A-2025-2145",
+      "title1",
+      "art-12",
+      "Artículo 12. Hecho imponible."
     ]
   ],
   "vigila": [
@@ -72787,6 +73195,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-229",
       "Artículo 229."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-58",
+      "Artículo 58. Cotos de pesca."
     ]
   ],
   "vinieren": [
@@ -73565,6 +73979,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title8",
       "art-94",
       "Artículo 94. Entidades de capital-riesgo y sus socios."
+    ],
+    [
+      "BOE-A-1987-9475",
+      "title6",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-1987-9475",
+      "title6",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-1987-9475",
+      "title6",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1987-9475",
+      "title7",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "vinculaciones": [
@@ -74489,6 +74927,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-37",
       "Artículo 37. Efectos."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title11",
+      "art-130",
+      "Artículo 130. Funciones y composición de la inspección "
+    ],
+    [
+      "BOE-A-1999-17140",
+      "title4",
+      "art-35",
+      "Artículo 35. Efectos."
     ]
   ],
   "viese": [
@@ -74751,6 +75201,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2011-7887",
+      "title4",
+      "art-36",
+      "Artículo 36. Compromiso con el trabajo digno e igualita"
     ]
   ],
   "vive": [
@@ -74975,6 +75431,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-23",
+      "Artículo 23. Reserva natural."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-88",
+      "Artículo 88. Garantía de conservación de las especies."
     ]
   ],
   "violentos": [
@@ -75415,6 +75889,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-32",
       "Artículo 32. Educación infantil, obligatoria y postobli"
+    ],
+    [
+      "BOE-A-2003-7404",
+      "title9",
+      "art-55",
+      "Artículo 55. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-12",
+      "Artículo 12. Exhumaciones."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-28",
+      "Artículo 28. Ámbito educativo."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-31",
+      "Artículo 31. Elementos contrarios a la memoria democrát"
     ]
   ],
   "virus": [
@@ -77823,6 +78321,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-134",
       "Artículo 134. Gastos de urbanización."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-79",
+      "Artículo 79. Infraestructuras básicas."
     ]
   ],
   "vision": [
@@ -79641,6 +80145,42 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-32",
       "Artículo 32. Educación infantil, obligatoria y postobli"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-39",
+      "Artículo 39. Atención a la juventud."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-41",
+      "Artículo 41. Promoción de la autonomía personal y la ac"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-42",
+      "Artículo 42. Apoyo a la dependencia y la discapacidad."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-57",
+      "Artículo 57. Igualdad entre mujeres y hombres."
+    ],
+    [
+      "BOE-A-2003-7404",
+      "title10",
+      "art-69",
+      "Artículo 69. Bases jurídicas para el tratamiento de dat"
     ]
   ],
   "videos": [
@@ -80159,6 +80699,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-8",
       "Artículo 8. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title4",
+      "art-65",
+      "Artículo 65. Vigilancia."
     ]
   ],
   "victimizacion": [
@@ -80425,6 +80971,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-65",
       "Artículo 65. Concreción y graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "visibilizando": [
@@ -80789,6 +81341,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-16",
       "Artículo 16. Garantías normativas y de organización."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y efectividad de los derechos."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title4",
+      "art-55",
+      "Artículo 55. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title2",
+      "art-6",
+      "Artículo 6. Consideración de víctimas."
     ]
   ],
   "viera": [
@@ -81649,6 +82219,36 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-18",
       "Artículo 18. Composición."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title4",
+      "art-70",
+      "Artículo 70. Comisión Académica y de Programación."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title4",
+      "art-71",
+      "Artículo 71. Comisión del Sistema Público Universitario"
+    ],
+    [
+      "BOE-A-2007-15545",
+      "title1",
+      "art-13",
+      "Artículo 13. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-2007-15545",
+      "title1",
+      "art-14",
+      "Artículo 14. El presidente o presidenta y el vicepresid"
+    ],
+    [
+      "BOE-A-2007-15545",
+      "title1",
+      "art-15",
+      "Artículo 15. El Consejo Rector."
     ]
   ],
   "vicerrectoras": [
@@ -81669,6 +82269,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
       "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title6",
+      "art-90",
+      "Artículo 90. Órganos unipersonales universitarios."
     ]
   ],
   "vicerrectores": [
@@ -81725,6 +82331,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-34",
       "Artículo 34. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title6",
+      "art-90",
+      "Artículo 90. Órganos unipersonales universitarios."
     ]
   ],
   "vicerrectorias": [
@@ -82499,6 +83111,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. Especialidades en la tributación del contra"
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title3",
+      "art-52",
+      "Artículo 52. Profesorado emérito."
     ]
   ],
   "videollamada": [
@@ -82713,6 +83331,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. Unidad de convivencia."
+    ],
+    [
+      "BOE-A-2019-3309",
+      "title3",
+      "art-24",
+      "Artículo 24. Vigencia de los títulos."
     ]
   ],
   "vitrinas": [
@@ -82951,6 +83575,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title7",
+      "art-65",
+      "Artículo 65. Cuota tributaria."
     ]
   ],
   "visada": [
@@ -83333,6 +83963,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-7",
       "Artículo 7. Derechos del menor como usuario de los serv"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-85",
+      "Artículo 85. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Decreto Legislativo 1/2004"
     ]
   ],
   "viere": [
@@ -84205,6 +84847,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2-bis",
       "Artículo 2 bis. Deducción por familia monoparental."
+    ],
+    [
+      "BOE-A-2019-3309",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos de familia monoparental y de fami"
+    ],
+    [
+      "BOE-A-2019-3309",
+      "title3",
+      "art-16",
+      "Artículo 16. Documentación general a aportar según la s"
     ]
   ],
   "visibles": [
@@ -85053,6 +85707,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-39",
       "Artículo 39. Igualdad en la cultura."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title7",
+      "art-52",
+      "Artículo 52. Del Registro de la huella de carbono de pr"
     ]
   ],
   "vispera": [
@@ -85925,6 +86591,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-92",
       "Artículo 92. Realización de actividades arqueológicas."
+    ],
+    [
+      "BOE-A-2025-2145",
+      "title2",
+      "art-35",
+      "Artículo 35. Modificación de la Ley 11/2013, de 26 de d"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title1",
+      "art-7",
+      "Artículo 7. Negocios jurídicos excluidos."
     ]
   ],
   "vierta": [
@@ -86073,6 +86751,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title11",
       "art-89",
       "Artículo 89. Cesión de inmuebles de titularidad autonóm"
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title5",
+      "art-93",
+      "Artículo 93. Seguimiento y evaluación del estado de sal"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title4",
+      "art-35",
+      "Artículo 35. Principios rectores de la actividad de reh"
     ]
   ],
   "vitaminas": [
@@ -86279,6 +86975,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-41",
       "Artículo 41. Preparación para la reutilización, recicla"
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "viajar": [
@@ -86485,6 +87187,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title8",
       "art-60",
       "Artículo 60. Deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-79",
+      "Artículo 79. Infraestructuras básicas."
     ]
   ],
   "virgen": [
@@ -87425,6 +88133,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-53",
+      "Artículo 53. Semillas y productos fitosanitarios."
     ]
   ],
   "vid": [
@@ -87733,6 +88453,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-3-45",
       "Artículo 3.10-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "visitados": [
@@ -87789,6 +88515,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-36",
       "Artículo 36. Difusión e interpretación."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-23",
+      "Artículo 23. Identificación, interpretación, señalizaci"
     ]
   ],
   "vigesimotercera": [
@@ -88369,6 +89101,42 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-154",
       "Artículo 154. Objeto, ámbito de actuación y operaciones"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-12",
+      "Artículo 12. Centros de conservación, recuperación y re"
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title5",
+      "art-80",
+      "Artículo 80. Graves."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title5",
+      "art-81",
+      "Artículo 81. Muy graves."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title1",
+      "art-4",
+      "Artículo 4. Concepto de monte."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title5",
+      "art-89",
+      "Artículo 89. Viveros forestales."
     ]
   ],
   "visitan": [
@@ -88589,6 +89357,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-68",
       "Artículo 68. La promoción de la salud."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-8608",
+      "title1",
+      "art-3",
+      "Artículo 3. Identidad de género."
     ]
   ],
   "vih": [
@@ -88741,6 +89521,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-18",
       "Artículo 18. Segundo nivel."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-31",
+      "Artículo 31. Campañas de prevención de infecciones de t"
     ]
   ],
   "visor": [
@@ -89313,6 +90099,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-64",
       "Artículo 64. Determinaciones en suelo urbano consolidad"
+    ],
+    [
+      "BOE-A-2025-2145",
+      "title2",
+      "art-72",
+      "Artículo 72. Proyectos de parcelación o proyectos de re"
     ]
   ],
   "vigesimocuarta": [
@@ -89509,6 +90301,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-30",
       "Artículo 30. Gabinetes de los miembros del Gobierno."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title3",
+      "art-53",
+      "Artículo 53. Profesorado distinguido."
     ]
   ],
   "visibilizacion": [
@@ -89691,6 +90489,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-46",
       "Artículo 46. Conocimiento, visibilización y sensibiliza"
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title1",
+      "art-5",
+      "Artículo 5. Tutela y apoyo institucional."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-25",
+      "Artículo 25. Protección de la diversidad familiar."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-35",
+      "Artículo 35. Promoción de una cultura inclusiva."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-36",
+      "Artículo 36. Centro de documentación."
     ]
   ],
   "viesen": [
@@ -89901,6 +90723,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-66",
       "Artículo 66. Convenios con la Comunidad Autónoma."
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title3",
+      "art-68",
+      "Artículo 68. Fases del procedimiento de la gestión de l"
     ]
   ],
   "violento": [
@@ -90451,6 +91279,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-46",
       "Artículo 46. Requisitos mínimos."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title7",
+      "art-55",
+      "Artículo 55. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title7",
+      "art-57",
+      "Artículo 57. Beneficios fiscales."
     ]
   ],
   "vitivinicola": [
@@ -92267,6 +93107,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificaciones de la Ley 8/2012, de 19 de j"
+    ],
+    [
+      "BOE-A-2025-2145",
+      "title2",
+      "art-79",
+      "Artículo 79. Modificación de la Ley 8/2012, de 29 de ju"
+    ],
+    [
+      "BOE-A-2025-1392",
+      "title6",
+      "art-51",
+      "Artículo 51. Ámbito del informe preceptivo."
     ]
   ],
   "visibilizar": [
@@ -92413,6 +93265,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-52",
       "Artículo 52. Actuaciones en materia de inclusión social"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-71",
+      "Artículo 71. Relevo generacional en el campo."
     ]
   ],
   "vitoria": [
@@ -93013,6 +93871,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-134",
       "Artículo 134. Intérpretes del patrimonio."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title3",
+      "art-51",
+      "Artículo 51. Profesorado visitante y profesorado singul"
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title3",
+      "art-55",
+      "Artículo 55. Selección del profesorado contratado."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title3",
+      "art-56",
+      "Artículo 56. Régimen retributivo del personal docente e"
     ]
   ],
   "viceconsejeria": [
@@ -93147,6 +94023,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title10",
       "art-136",
       "Artículo 136. Atribución temporal de funciones."
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title2",
+      "art-6",
+      "Artículo 6. Comisión Interdepartamental de Cambio Climá"
+    ],
+    [
+      "BOE-A-2014-7534",
+      "title5",
+      "art-41",
+      "Artículo 41. Unidades y comisiones de transparencia."
     ]
   ],
   "visceras": [
@@ -93659,6 +94547,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-54",
       "Artículo 54. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title7",
+      "art-55",
+      "Artículo 55. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title7",
+      "art-57",
+      "Artículo 57. Beneficios fiscales."
     ]
   ],
   "viticultora": [
@@ -93973,6 +94873,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title9",
       "art-74",
       "Artículo 74. Fomento de la cultura del vino."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title8",
+      "art-136",
+      "Artículo 136. Concepto y desarrollo de la industria de "
     ]
   ],
   "vinilos": [
@@ -94325,6 +95231,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-68",
       "Artículo 68. Distancias de las repoblaciones."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title2",
+      "art-7",
+      "Artículo 7. Libertad de ejercicio y títulos habilitante"
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "viticultoras": [
@@ -94909,6 +95827,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-36",
       "Artículo 36. Reincidencia."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "videollamadas": [
@@ -96669,6 +97593,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-59",
       "Artículo 59. Modificación de la Ley 8/2012, de 29 de ju"
+    ],
+    [
+      "BOE-A-2019-750",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley Foral 10/2010, de 10"
+    ],
+    [
+      "BOE-A-2019-750",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Texto Refundido de la Ley "
     ]
   ],
   "vilagarcia": [
@@ -97125,6 +98061,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title9",
       "art-81",
       "Artículo 81. Plan de actuación integral."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-76",
+      "Artículo 76. Planificación de la defensa contra incendi"
     ]
   ],
   "vigi": [
@@ -97959,6 +98901,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-29",
       "Artículo 29. Derecho de admisión."
+    ],
+    [
+      "BOE-A-2011-7887",
+      "title2",
+      "art-13",
+      "Artículo 13. Red de casas de acogida del Principado de "
     ]
   ],
   "violando": [
@@ -98161,6 +99109,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "vivares": [
@@ -98223,6 +99177,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title8",
       "art-47",
       "Artículo 47. Prohibiciones."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-93",
+      "Artículo 93. Efectos de la inclusión en el Listado de e"
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-55",
+      "Artículo 55. Limitaciones y prohibiciones en beneficio "
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title5",
+      "art-78",
+      "Artículo 78. Muy graves."
     ]
   ],
   "viviere": [
@@ -98329,6 +99301,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-5",
       "Artículo 5. Determinación de las víctimas."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title4",
+      "art-41",
+      "Artículo 41. Colaboración con las comunidades autónomas"
     ]
   ],
   "vigilandolas": [
@@ -98647,6 +99625,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-30",
       "Artículo 30. Mantenimiento."
+    ],
+    [
+      "BOE-A-2025-1392",
+      "title8",
+      "art-59",
+      "Artículo 59. Tipología."
     ]
   ],
   "visitable": [
@@ -99299,6 +100283,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title5",
+      "art-99",
+      "Artículo 99. Agrocultura en explotaciones agrarias pref"
     ]
   ],
   "victorias": [
@@ -100653,6 +101643,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-29",
       "Artículo 29. Régimen funcional de los Síndicos."
+    ],
+    [
+      "BOE-A-2003-8336",
+      "title2",
+      "art-6",
+      "Artículo 6. Estructura y composición."
     ]
   ],
   "viroides": [
@@ -101583,6 +102579,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Aprobación de los presupuestos de las entid"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios, criterios rectores y objetivos."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title4",
+      "art-27",
+      "Artículo 27. Zonas rurales intermedias."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title4",
+      "art-29",
+      "Artículo 29. Ordenación territorial y urbanística."
     ]
   ],
   "virica": [
@@ -101973,6 +102987,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-13",
       "Artículo 13. Vicerrectores."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title4",
+      "art-77",
+      "Artículo 77. Distrito único universitario."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title8",
+      "art-113",
+      "Artículo 113. Consejo de Integridad."
     ]
   ],
   "vicedecanos": [
@@ -102567,6 +103593,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-59",
       "Artículo 59. Modificación de la Ley 8/2012, de 29 de ju"
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title6",
+      "art-90",
+      "Artículo 90. Órganos unipersonales universitarios."
     ]
   ],
   "virologia": [
@@ -102669,6 +103701,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-122",
       "Artículo 122. Vicerrectorados."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title4",
+      "art-73",
+      "Artículo 73. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title6",
+      "art-90",
+      "Artículo 90. Órganos unipersonales universitarios."
     ]
   ],
   "vicedecanatos": [
@@ -103057,6 +104101,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-46",
       "Artículo 46. Constitución de la asamblea."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "viceconsulado": [
@@ -103487,6 +104537,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios de actuación."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-15",
+      "Artículo 15. Planes y contenidos educativos."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-34",
+      "Artículo 34. Implantación de medidas para el empleo."
     ]
   ],
   "villares": [
@@ -103831,6 +104893,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-34",
       "Artículo 34. Dispositivos auxiliares."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-55",
+      "Artículo 55. Limitaciones y prohibiciones en beneficio "
     ]
   ],
   "viroticas": [
@@ -104053,6 +105121,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-2",
       "Artículo 2. Composición."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title4",
+      "art-77",
+      "Artículo 77. Distrito único universitario."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title8",
+      "art-113",
+      "Artículo 113. Consejo de Integridad."
     ]
   ],
   "vicecancilleria": [
@@ -104123,6 +105203,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-47",
       "Artículo 47. Derecho a la tutela judicial efectiva y a "
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title4",
+      "art-53",
+      "Artículo 53. Deber de reparación."
     ]
   ],
   "vitamina": [
@@ -104361,6 +105447,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-858",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de víctimas canarias."
     ]
   ],
   "viciadas": [
@@ -105181,6 +106273,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-70",
       "Artículo 70. Jóvenes y memoria democrática."
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title4",
+      "art-55",
+      "Artículo 55. Segunda actividad."
     ]
   ],
   "vidual": [
@@ -105443,6 +106541,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-37",
       "Artículo 37. Medidas cautelares por la comisión de las "
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-79",
+      "Artículo 79. Infraestructuras básicas."
     ]
   ],
   "vincularlos": [
@@ -105925,6 +107029,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-36",
       "Artículo 36. Comisión General de Viceconsejeros y Vicec"
+    ],
+    [
+      "BOE-A-2014-7534",
+      "title2",
+      "art-22",
+      "Artículo 22. Transparencia del funcionamiento de los go"
+    ],
+    [
+      "BOE-A-2014-7534",
+      "title5",
+      "art-40",
+      "Artículo 40. Coordinación administrativa."
     ]
   ],
   "viceconsejeros": [
@@ -105975,6 +107091,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-36",
       "Artículo 36. Comisión General de Viceconsejeros y Vicec"
+    ],
+    [
+      "BOE-A-1984-11906",
+      "title3",
+      "art-30",
+      "Art. 30."
+    ],
+    [
+      "BOE-A-1984-11906",
+      "title4",
+      "art-38",
+      "Art. 38."
+    ],
+    [
+      "BOE-A-2014-7534",
+      "title2",
+      "art-22",
+      "Artículo 22. Transparencia del funcionamiento de los go"
+    ],
+    [
+      "BOE-A-2014-7534",
+      "title5",
+      "art-40",
+      "Artículo 40. Coordinación administrativa."
     ]
   ],
   "viajera": [
@@ -106059,6 +107199,22 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-11",
       "Artículo 11. Derechos relacionados con las sugerencias "
+    ]
+  ],
+  "vincularlas": [
+    [
+      "BOE-A-2026-423",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ]
+  ],
+  "videocintas": [
+    [
+      "BOE-A-2018-6001",
+      "title1",
+      "art-7",
+      "Artículo 7. Negocios jurídicos excluidos."
     ]
   ]
 };

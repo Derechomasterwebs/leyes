@@ -363,6 +363,36 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title3",
       "art-15",
       "Artículo 15. Dictámenes preceptivos."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-16",
+      "Artículo 16. Depósito de ADN y pruebas de identificació"
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-25",
+      "Artículo 25. Centro de investigación de la memoria demo"
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-28",
+      "Artículo 28. Ámbito educativo."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title4",
+      "art-37",
+      "Artículo 37. Comisión técnica de memoria democrática."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title4",
+      "art-43",
+      "Artículo 43. Colaboración con otras entidades e institu"
     ]
   ],
   "zanjas": [
@@ -461,6 +491,12 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title5",
       "art-43",
       "Artículo 43."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "zanja": [
@@ -555,6 +591,24 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title2",
       "art-58",
       "Artículo 58. Competencias del Gobierno de Cantabria."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-74",
+      "Artículo 74. Requisitos para aprovechamientos forestale"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-76",
+      "Artículo 76. Planificación de la defensa contra incendi"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-77",
+      "Artículo 77. Medidas de seguridad y defensa de los mont"
     ]
   ],
   "zahorras": [
@@ -841,6 +895,12 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title2",
       "art-6-2",
       "Artículo 6. Prescripciones de seguridad de la instalaci"
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "zambrano": [
@@ -1241,6 +1301,30 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title9",
       "art-80",
       "Artículo 80. Determinación de las zonas de actuación in"
+    ]
+  ],
+  "zava": [
+    [
+      "BOE-A-2019-3911",
+      "title6",
+      "art-112",
+      "Artículo 112. Informe de la administración pública comp"
+    ]
+  ],
+  "zaframagon": [
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ]
+  ],
+  "zarracatin": [
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ]
 };

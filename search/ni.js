@@ -4951,6 +4951,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title7",
       "art-44",
       "Artículo 44. Asignación de recursos."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title11",
+      "art-132",
+      "Artículo 132. Acta de inspección."
     ]
   ],
   "ninos": [
@@ -7117,6 +7123,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title10",
       "art-338",
       "Artículo 338."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title7",
+      "art-104",
+      "Artículo 104. Principios."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title2",
+      "art-7",
+      "Artículo 7. Libertad de ejercicio y títulos habilitante"
     ]
   ],
   "niquel": [
@@ -8569,6 +8587,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title3",
       "art-17",
       "Artículo 17. Expedición y registro de diplomas."
+    ],
+    [
+      "BOE-A-2019-3309",
+      "title3",
+      "art-16",
+      "Artículo 16. Documentación general a aportar según la s"
     ]
   ],
   "nietos": [
@@ -11099,6 +11123,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title11",
       "art-108-bis",
       "Artículo 108 bis. Infracciones en materia de calidad de"
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title5",
+      "art-24",
+      "Artículo 24. Fomento de la investigación, el desarrollo"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-113",
+      "Artículo 113. Cuota tributaria."
     ]
   ],
   "nieve": [
@@ -11305,6 +11341,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title5",
       "art-108",
       "Artículo 108. Los bienes inmuebles del patrimonio etnol"
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-55",
+      "Artículo 55. Limitaciones y prohibiciones en beneficio "
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title5",
+      "art-78",
+      "Artículo 78. Muy graves."
     ]
   ],
   "nicotina": [
@@ -11595,6 +11643,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title7",
       "art-53",
       "Artículo 53. Infracciones con carácter general en mater"
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title2",
+      "art-4",
+      "Artículo 4. Conceptos y definiciones de labores del tab"
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title6",
+      "art-12",
+      "Artículo 12. Tipos de gravamen."
     ]
   ],
   "nieguen": [
@@ -11699,6 +11759,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-11",
       "Artículo 11. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-28",
+      "Artículo 28. Ámbito educativo."
     ]
   ],
   "niepi": [
@@ -12735,6 +12801,30 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title4",
       "art-21",
       "Artículo 21. Modificación de la Ley de Cantabria 2/2002"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-50",
+      "Artículo 50. Plan de producción y gestión."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-51",
+      "Artículo 51. Libro de producción y gestión del estiérco"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title12",
+      "art-185",
+      "Artículo 185. Infracciones en materia de estiércol."
     ]
   ],
   "niif": [
@@ -13083,6 +13173,36 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-89",
+      "Artículo 89. Régimen de protección general. Prohibicion"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-93",
+      "Artículo 93. Efectos de la inclusión en el Listado de e"
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-7",
+      "Artículo 7. Régimen general de protección."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-55",
+      "Artículo 55. Limitaciones y prohibiciones en beneficio "
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title5",
+      "art-78",
+      "Artículo 78. Muy graves."
     ]
   ],
   "nitrico": [
@@ -13235,6 +13355,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title8",
       "art-47",
       "Artículo 47. Prohibiciones."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-55",
+      "Artículo 55. Limitaciones y prohibiciones en beneficio "
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title5",
+      "art-78",
+      "Artículo 78. Muy graves."
     ]
   ],
   "nieblas": [
@@ -13311,6 +13443,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title5",
       "art-6-2",
       "Artículo 6. Condiciones de almacenamiento."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-113",
+      "Artículo 113. Cuota tributaria."
     ]
   ],
   "nitrogenados": [
@@ -13889,6 +14027,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title4",
       "art-68",
       "Artículo 68. Agricultura, ganadería, pesca y gestión fo"
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title7",
+      "art-36",
+      "Artículo 36. Medidas específicas de mitigación por área"
     ]
   ],
   "nid": [
@@ -13995,6 +14139,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-13",
       "Artículo 13. Régimen sancionador."
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "nisr": [
@@ -14489,6 +14639,14 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title8",
       "art-223",
       "Artículo 223. Multas coercitivas."
+    ]
+  ],
+  "nizaciones": [
+    [
+      "BOE-A-2007-3825",
+      "title2",
+      "art-55",
+      "Artículo 55. Generaciones de crédito."
     ]
   ]
 };

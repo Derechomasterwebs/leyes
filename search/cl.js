@@ -649,6 +649,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-77",
       "Artículo 77. Contenido."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title2",
+      "art-13",
+      "Artículo 13. Clasificación de las explotaciones que deb"
     ]
   ],
   "clasificacion": [
@@ -2785,6 +2791,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-52",
       "Artículo 52. Modelos de intervención."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "clausulas": [
@@ -6571,6 +6583,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-28",
       "Artículo 28. Ejercicio profesional ilegal o clandestino"
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-15",
+      "Artículo 15. Dignificación de fosas comunes."
     ]
   ],
   "cliente": [
@@ -17873,6 +17903,66 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-20",
       "Artículo 20. Líneas de intervención de la Estrategia Va"
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title1",
+      "art-3",
+      "Artículo 3. Políticas climáticas."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title2",
+      "art-6",
+      "Artículo 6. El Consejo Balear del Clima."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title3",
+      "art-16",
+      "Artículo 16. Actualización y territorialización de los "
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title3",
+      "art-18",
+      "Artículo 18. Perspectiva climática."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title3",
+      "art-19",
+      "Artículo 19. Perspectiva climática en los presupuestos."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title3",
+      "art-20",
+      "Artículo 20. Perspectiva climática en los instrumentos "
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title6",
+      "art-31",
+      "Artículo 31. Perspectiva climática del Presupuesto."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title2",
+      "art-6",
+      "Artículo 6. El Plan sectorial eólico de Galicia."
     ]
   ],
   "claramente": [
@@ -19245,6 +19335,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-6",
       "Artículo 6. Contenido."
+    ],
+    [
+      "BOE-A-1999-23524",
+      "title4",
+      "art-22",
+      "Artículo 22. Vías pecuarias."
+    ],
+    [
+      "BOE-A-1999-23524",
+      "title4",
+      "art-23",
+      "Artículo 23. Cauces fluviales."
     ]
   ],
   "clave": [
@@ -20305,6 +20407,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-4",
       "Artículo 4. Exclusiones del ámbito de aplicación de la "
+    ],
+    [
+      "BOE-A-2022-758",
+      "title18",
+      "art-257",
+      "Artículo 257. Hecho imponible."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title18",
+      "art-259",
+      "Artículo 259. Cuota tributaria."
     ]
   ],
   "claras": [
@@ -21515,6 +21629,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-42",
       "Artículo 42. Igualdad en el empleo."
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title2",
+      "art-42",
+      "Artículo 42. Estructura de los estados de gastos de los"
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title2",
+      "art-43",
+      "Artículo 43. Estructura de los estados de ingresos del "
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title2",
+      "art-44",
+      "Artículo 44. Competencias del titular del departamento "
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title7",
+      "art-117",
+      "Artículo 117. Contenido de la Cuenta General de la Comu"
     ]
   ],
   "clemencia": [
@@ -24539,6 +24677,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y fines de la ley foral."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title12",
+      "art-178",
+      "Artículo 178. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title3",
+      "art-17",
+      "Artículo 17. Líneas estratégicas de actuación sectorial"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-79",
+      "Artículo 79. Concurso de proyectos."
     ]
   ],
   "claro": [
@@ -26795,6 +26951,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-13",
       "Artículo 13. Libro del Edificio."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title5",
+      "art-44",
+      "Artículo 44. Cuota tributaria."
     ]
   ],
   "clinicas": [
@@ -31133,6 +31295,72 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-16",
       "Artículo 16. Ahorro energético y fomento de materiales "
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title10",
+      "art-164",
+      "Artículo 164. Seguros agrarios."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title1",
+      "art-3",
+      "Artículo 3. Políticas climáticas."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title2",
+      "art-5",
+      "Artículo 5. La Comisión Interdepartamental de Cambio Cl"
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title2",
+      "art-6",
+      "Artículo 6. El Consejo Balear del Clima."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title2",
+      "art-7",
+      "Artículo 7. Comité de Expertos para la Transición Energ"
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title2",
+      "art-8",
+      "Artículo 8. El Instituto Balear de la Energía."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title3",
+      "art-11",
+      "Artículo 11. Marco estratégico de adaptación."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title7",
+      "art-82",
+      "Artículo 82. Principios de la actuación inspectora."
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title5",
+      "art-24",
+      "Artículo 24. Fomento de la investigación, el desarrollo"
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title7",
+      "art-36",
+      "Artículo 36. Medidas específicas de mitigación por área"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title3",
+      "art-32",
+      "Artículo 32. Energía y sostenibilidad ambiental y conec"
     ]
   ],
   "climaticamente": [
@@ -31815,6 +32043,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-29",
       "Artículo 29. De las escuelas de formación de personas e"
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title5",
+      "art-86",
+      "Artículo 86. Unidades básicas."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title6",
+      "art-88",
+      "Artículo 88. Claustro Universitario."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title8",
+      "art-113",
+      "Artículo 113. Consejo de Integridad."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title11",
+      "art-129",
+      "Artículo 129. Calidad normativa de las universidades pú"
     ]
   ],
   "clasico": [
@@ -32541,6 +32793,36 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-65",
       "Artículo 65."
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title5",
+      "art-89",
+      "Artículo 89. Conceptos."
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title5",
+      "art-100-ter",
+      "Artículo 100 ter. Operaciones de deuda de las empresas,"
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title5",
+      "art-100-quater",
+      "Artículo 100 quater. Operaciones de deuda del resto de "
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title5",
+      "art-100-sexies",
+      "Artículo 100 sexies. Central de información."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title3",
+      "art-28",
+      "Artículo 28. Fuentes de información forestal."
     ]
   ],
   "clasifique": [
@@ -33355,6 +33637,48 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-9",
       "Artículo 9. Derecho a la información."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title3",
+      "art-11",
+      "Artículo 11. Marco estratégico de adaptación."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos generales."
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title3",
+      "art-9",
+      "Artículo 9. Alcance y contenido del Plan Andaluz de Acc"
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title3",
+      "art-15",
+      "Artículo 15. Planes municipales contra el cambio climát"
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title3",
+      "art-17",
+      "Artículo 17. Escenarios Climáticos de Andalucía."
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title5",
+      "art-22",
+      "Artículo 22. Red de Observatorios de Cambio Climático d"
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title7",
+      "art-36",
+      "Artículo 36. Medidas específicas de mitigación por área"
     ]
   ],
   "cloro": [
@@ -33659,6 +33983,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-9",
       "Artículo 9. Conservación de las variedades comerciales."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "climatologicas": [
@@ -33961,6 +34291,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "clarificar": [
@@ -34023,6 +34359,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-65",
       "Artículo 65. Sistema de provisión."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-72",
+      "Artículo 72. Clarificación de la propiedad, acceso y mo"
     ]
   ],
   "cluster": [
@@ -34357,6 +34699,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-6",
       "Artículo 6. Objetivos."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-72",
+      "Artículo 72. Clarificación de la propiedad, acceso y mo"
     ]
   ],
   "clerigos": [
@@ -35015,6 +35363,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-26",
       "Artículo 26. Suelo agrario infrautilizado."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title4",
+      "art-54",
+      "Artículo 54. Gestión forestal sostenible."
     ]
   ],
   "cl2020m": [
@@ -35165,6 +35519,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title8",
       "art-117",
       "Artículo 117. Determinaciones en suelo urbano."
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title4",
+      "art-20",
+      "Artículo 20. Impactos principales del cambio climático."
     ]
   ],
   "climatizado": [
@@ -35513,6 +35873,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-5",
       "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title6",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "clemente": [
@@ -36269,6 +36635,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-68",
       "Artículo 68. Modificación de la Ley 6/1998, de 18 de ju"
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-13",
+      "Artículo 13. Protocolo de exhumación y convenios."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title5",
+      "art-46",
+      "Artículo 46. Infracciones."
     ]
   ],
   "cl2006m": [
@@ -36713,6 +37091,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-4",
       "Artículo 4. Catálogo."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-68",
+      "Artículo 68. Regulación de los usos y actividades."
     ]
   ],
   "cl2012m": [

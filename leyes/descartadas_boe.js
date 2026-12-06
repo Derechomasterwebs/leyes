@@ -3307,5 +3307,13 @@ window.BOE_DESCARTADAS = {
   "BOE-A-1989-2072": {
     "fechaAct": "20260420T121017Z",
     "motivo": "sin fecha informada"
+  },
+  "BOE-A-2014-11990": {
+    "fechaAct": "20260414T064009Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-1992-15996": {
+    "fechaAct": "20260408T221002Z",
+    "motivo": "sin fecha informada"
   }
 };

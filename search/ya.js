@@ -895,6 +895,12 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title14",
       "art-109",
       "Artículo 109. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-25",
+      "Artículo 25. Monumento natural."
     ]
   ],
   "yacentes": [
@@ -1113,6 +1119,24 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title10",
       "art-95",
       "Artículo 95. Responsabilidad."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title2",
+      "art-13",
+      "Artículo 13. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title3",
+      "art-29",
+      "Artículo 29. Obligados al pago."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title9",
+      "art-106",
+      "Artículo 106. Sujetos responsables."
     ]
   ],
   "yacente": [
@@ -1591,6 +1615,12 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title14",
       "art-109",
       "Artículo 109. Infracciones graves."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-42",
+      "Artículo 42. Apoyo a la dependencia y la discapacidad."
     ]
   ],
   "yacijas": [
@@ -1777,6 +1807,12 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title11",
       "art-11-11",
       "Artículo 11.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title15",
+      "art-245",
+      "Artículo 245. Cuota tributaria."
     ]
   ],
   "yan": [
@@ -1847,6 +1883,14 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "yazcan": [
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-15",
+      "Artículo 15. Dignificación de fosas comunes."
     ]
   ]
 };

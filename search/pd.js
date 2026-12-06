@@ -88,5 +88,13 @@ window.BOE_SEARCH_SHARDS["pd"] = {
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
+  ],
+  "pde": [
+    [
+      "BOE-A-2018-5393",
+      "title2",
+      "art-30",
+      "Artículo 30. Transparencia en la gestión económica, pre"
+    ]
   ]
 };

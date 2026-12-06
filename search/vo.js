@@ -12563,6 +12563,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-53",
       "Artículo 53. Prescripción de las infracciones y sancion"
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title7",
+      "art-144",
+      "Artículo 144. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-1999-23524",
+      "title6",
+      "art-56",
+      "Artículo 56. Prescripción de las infracciones y sancion"
     ]
   ],
   "votado": [
@@ -15713,6 +15725,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-219",
       "Artículo 219. Derechos de las personas menores de edad "
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-89",
+      "Artículo 89. Publicidad en contratos de valor estimado "
     ]
   ],
   "vocacion": [
@@ -17027,6 +17045,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-5",
       "Artículo 5. Principios de la acción voluntaria."
+    ],
+    [
+      "BOE-A-2025-1392",
+      "title3",
+      "art-18",
+      "Artículo 18. Forma jurídica."
     ]
   ],
   "volado": [
@@ -17747,6 +17771,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-21",
       "Artículo 21. Régimen jurídico y retributivo del persona"
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title5",
+      "art-64",
+      "Artículo 64. Prescripción de las infracciones."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title5",
+      "art-67",
+      "Artículo 67. Prescripción de las sanciones."
     ]
   ],
   "voluntarios": [
@@ -19499,6 +19535,30 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-47",
       "Artículo 47. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-1987-9475",
+      "title6",
+      "art-39",
+      "Artículo 39."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title7",
+      "art-117",
+      "Artículo 117. Intervención en debates y votaciones."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title7",
+      "art-135",
+      "Artículo 135. Forma de expresión del voto."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title7",
+      "art-135-bis",
+      "Artículo 135 bis. Votación telemática."
     ]
   ],
   "votarse": [
@@ -19713,6 +19773,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-112",
       "Artículo 112."
+    ],
+    [
+      "BOE-A-1987-9475",
+      "title6",
+      "art-32",
+      "Artículo 32."
     ]
   ],
   "votara": [
@@ -20037,6 +20103,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-140",
       "Artículo 140."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title8",
+      "art-180",
+      "Artículo 180. Desafectación de bienes comunales para su"
     ]
   ],
   "votantes": [
@@ -23447,6 +23519,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-132-quater",
       "Artículo 132 quáter. Votación electrónica."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title7",
+      "art-135-bis",
+      "Artículo 135 bis. Votación telemática."
     ]
   ],
   "voluntades": [
@@ -24393,6 +24471,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title20",
       "art-20-4",
       "Artículo 20.1-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title5",
+      "art-44",
+      "Artículo 44. Cuota tributaria."
     ]
   ],
   "volcarlos": [
@@ -24615,6 +24699,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-19",
       "Artículo 19. Contaminación visual o perceptiva."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title7",
+      "art-65",
+      "Artículo 65. Cuota tributaria."
     ]
   ],
   "voladizos": [
@@ -25193,6 +25283,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title5",
+      "art-44",
+      "Artículo 44. Cuota tributaria."
     ]
   ],
   "vos": [
@@ -25815,6 +25911,22 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-37",
       "Artículo 37. Aves de cetrería."
+    ]
+  ],
+  "voladoras": [
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-51",
+      "Artículo 51. Propiedad de las piezas de caza."
+    ]
+  ],
+  "vocabulary": [
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-89",
+      "Artículo 89. Publicidad en contratos de valor estimado "
     ]
   ]
 };

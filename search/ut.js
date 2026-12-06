@@ -5671,6 +5671,30 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-19",
       "Artículo 19. Prestaciones en vivienda."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-69",
+      "Artículo 69. Concepto y clases de aprovechamientos fore"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-82",
+      "Artículo 82. Biomasa de origen agrario."
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title2",
+      "art-6",
+      "Artículo 6. Exenciones."
+    ],
+    [
+      "BOE-A-2023-9958",
+      "title3",
+      "art-10",
+      "Artículo 10. Alojamiento provisional."
     ]
   ],
   "utiles": [
@@ -12525,6 +12549,24 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-49",
       "Artículo 49. Sistema informativo de servicios sociales."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-48",
+      "Artículo 48. Gestión."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-209",
+      "Artículo 209. Obligaciones generales."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-227",
+      "Artículo 227. Especialidades de los contratos de servic"
     ]
   ],
   "utilizadas": [
@@ -15755,6 +15797,42 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-14",
       "Artículo 14. Requisitos de la calidad de la edificación"
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title2",
+      "art-8",
+      "Artículo 8. El Instituto Balear de la Energía."
+    ],
+    [
+      "BOE-A-2026-1258",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title8",
+      "art-171",
+      "Artículo 171. Bienes patrimoniales o de propios."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title8",
+      "art-188",
+      "Artículo 188. Enajenación de bienes patrimoniales a tít"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title3",
+      "art-33",
+      "Artículo 33. Accesibilidad universal y diseño para toda"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title3",
+      "art-150",
+      "Artículo 150. Suspensión de los contratos de las Admini"
     ]
   ],
   "utensilios": [
@@ -16165,6 +16243,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title11",
       "art-112-quinquies",
       "Artículo 112 quinquies. Medidas de carácter provisional"
+    ],
+    [
+      "BOE-A-1999-23524",
+      "title6",
+      "art-44",
+      "Artículo 44. Infracciones administrativas respecto de o"
     ]
   ],
   "utilizo": [
@@ -16655,6 +16739,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title10",
       "art-67",
       "Artículo 67. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title8",
+      "art-127",
+      "Artículo 127. Identificación de los productos agrarios "
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title3",
+      "art-40",
+      "Artículo 40. Patrimonio."
     ]
   ],
   "utiliza": [
@@ -18079,6 +18175,30 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-16",
       "Artículo 16. Competencia."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title5",
+      "art-100",
+      "Artículo 100. Actividades complementarias relacionadas "
+    ],
+    [
+      "BOE-A-2018-5393",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title4",
+      "art-54",
+      "Artículo 54. Gestión forestal sostenible."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title6",
+      "art-45",
+      "Artículo 45. Concurrencia de utilidades o interés públi"
     ]
   ],
   "utilizable": [
@@ -18273,6 +18393,24 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-5393",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title7",
+      "art-131",
+      "Artículo 131. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2025-2145",
+      "title2",
+      "art-70",
+      "Artículo 70. Proyecto de delimitación de fases de urban"
     ]
   ],
   "utilizaciones": [
@@ -18839,6 +18977,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title7",
       "art-140",
       "Artículo 140. Competencia y procedimiento de otorgamien"
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "utillaje": [
@@ -19003,6 +19147,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Decreto Legislativo 1/2004"
     ]
   ],
   "uterinos": [
@@ -19125,6 +19275,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title11",
       "art-85",
       "Artículo 85. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-23524",
+      "title6",
+      "art-44",
+      "Artículo 44. Infracciones administrativas respecto de o"
     ]
   ],
   "utillajes": [
@@ -19213,6 +19369,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-19",
       "Artículo 19. Reparación por trabajos forzados."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title2",
+      "art-10",
+      "Artículo 10. Reparación por trabajos forzados."
     ]
   ],
   "utcuts": [
@@ -19301,6 +19463,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
       "Artículo tercero. Modificación de las Normas para la Fo"
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title3",
+      "art-25",
+      "Artículo 25. Destino."
     ]
   ],
   "utilizaren": [
@@ -19565,6 +19733,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "utilizaban": [
@@ -19629,6 +19803,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-2",
       "Artículo 2. Proyectos empresariales de interés autonómi"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-8",
+      "Artículo 8. Bonificaciones en la cuota."
     ]
   ],
   "uts": [

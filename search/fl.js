@@ -1831,6 +1831,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title6",
       "art-88",
       "Artículo 88. Prevención y lucha contra la contaminación"
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-62",
+      "Artículo 62. Embarcaciones."
     ]
   ],
   "flote": [
@@ -4871,6 +4877,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title6",
       "art-76",
       "Artículo 76."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-42",
+      "Artículo 42. Apoyo a la dependencia y la discapacidad."
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title4",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "flora": [
@@ -6863,6 +6881,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-226",
+      "Artículo 226. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Decreto Legislativo 1/2004"
     ]
   ],
   "flujo": [
@@ -8271,6 +8301,24 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-113",
       "Artículo 113. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-87",
+      "Artículo 87. Coherencia y conectividad ecológica."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-18",
+      "Artículo 18. Protección de los hábitats y otros element"
+    ],
+    [
+      "BOE-A-1999-23524",
+      "title4",
+      "art-23",
+      "Artículo 23. Cauces fluviales."
     ]
   ],
   "fletamento": [
@@ -9083,6 +9131,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-8",
       "Artículo 8. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title5",
+      "art-37",
+      "Artículo 37. Exclusiones del horario comercial general."
     ]
   ],
   "fletadores": [
@@ -9943,6 +9997,24 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-46",
+      "Artículo 46. Medidas complementarias a la educación esc"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-58",
+      "Artículo 58. Conciliación y corresponsabilidad en los c"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-76",
+      "Artículo 76. Fomento del empleo y apoyo a la emprendedu"
     ]
   ],
   "flexibles": [
@@ -10365,6 +10437,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-48",
       "Artículo 48. Conciliación."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title11",
+      "art-127",
+      "Artículo 127. Objetivos de la calidad universitaria."
     ]
   ],
   "fluye": [
@@ -11449,6 +11527,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-55",
       "Artículo 55. Residuos de vehículos al final de su vida "
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title7",
+      "art-36",
+      "Artículo 36. Medidas específicas de mitigación por área"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title5",
+      "art-44",
+      "Artículo 44. Cuota tributaria."
     ]
   ],
   "fluorado": [
@@ -12165,6 +12255,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-14",
       "Artículo 14. Explotación."
+    ],
+    [
+      "BOE-A-2026-1258",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad."
     ]
   ],
   "flamenco": [
@@ -12671,6 +12767,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title6",
       "art-87",
       "Artículo 87. Obligaciones de los concesionarios en mate"
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title5",
+      "art-63",
+      "Artículo 63. Alquiler, adquisición y otras formas de te"
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title7",
+      "art-93",
+      "Artículo 93. Infracciones leves."
     ]
   ],
   "flojamente": [
@@ -13567,6 +13675,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title12",
       "art-114",
       "Artículo 114. Artes de pesca prohibidas."
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "fli": [
@@ -13779,6 +13893,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-94",
       "Artículo 94. Adopción de las medidas."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title10",
+      "art-67",
+      "Artículo 67. Procedimiento sancionador abreviado."
     ]
   ],
   "flama": [
@@ -14603,6 +14723,22 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-33",
       "Artículo 33. Libre iniciativa económica."
+    ]
+  ],
+  "fluorescencia": [
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-113",
+      "Artículo 113. Cuota tributaria."
+    ]
+  ],
+  "flexliving": [
+    [
+      "BOE-A-2026-423",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ]
 };

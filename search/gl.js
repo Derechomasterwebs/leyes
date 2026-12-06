@@ -451,6 +451,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title2",
       "art-23",
       "Artículo 23. Contenido y documentación."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos."
     ]
   ],
   "globales": [
@@ -2485,6 +2491,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title3",
       "art-10",
       "Artículo 10. Principios."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title5",
+      "art-103",
+      "Artículo 103. Coordinación del ejercicio de las compete"
     ]
   ],
   "glp": [
@@ -3333,6 +3345,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title5",
       "art-7",
       "Artículo 7. Lista de ingredientes."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-113",
+      "Artículo 113. Cuota tributaria."
     ]
   ],
   "glifosato": [

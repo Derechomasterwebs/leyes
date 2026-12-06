@@ -3617,6 +3617,24 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title6",
       "art-57",
       "Artículo 57. Derecho de retracto."
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title8",
+      "art-134",
+      "Artículo 134. Reparos."
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title8",
+      "art-136",
+      "Artículo 136. La omisión de fiscalización."
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title10",
+      "art-19",
+      "Artículo 19. Infracciones y sanciones."
     ]
   ],
   "omitida": [
@@ -4563,6 +4581,18 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title2",
       "art-20",
       "Artículo 20. Información sobre altos cargos y personal "
+    ],
+    [
+      "BOE-A-2018-5393",
+      "title2",
+      "art-26",
+      "Artículo 26. Transparencia política."
+    ],
+    [
+      "BOE-A-2014-7534",
+      "title2",
+      "art-11",
+      "Artículo 11. Información sobre altos cargos y personas "
     ]
   ],
   "omc": [
@@ -5149,6 +5179,18 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title1",
       "art-24",
       "Artículo 24. Procedimientos y servicios."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-33",
+      "Artículo 33. Garantía de acceso al Sistema Público de S"
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title2",
+      "art-16",
+      "Artículo 16. Venta de productos y prestación de servici"
     ]
   ],
   "omt": [

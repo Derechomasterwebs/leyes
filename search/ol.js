@@ -1729,6 +1729,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title5",
       "art-74",
       "Artículo 74. Salud pública."
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title4",
+      "art-20",
+      "Artículo 20. Impactos principales del cambio climático."
     ]
   ],
   "oleoducto": [
@@ -2341,6 +2347,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title4",
       "art-18",
       "Artículo 18. Clasificación de infracciones."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title8",
+      "art-136",
+      "Artículo 136. Concepto y desarrollo de la industria de "
     ]
   ],
   "oleoso": [
@@ -3159,6 +3171,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title5",
       "art-24",
       "Artículo 24. Financiación de la protección y la gestión"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title5",
+      "art-99",
+      "Artículo 99. Agrocultura en explotaciones agrarias pref"
     ]
   ],
   "olfatometria": [
@@ -3191,6 +3209,22 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "oleocultura": [
+    [
+      "BOE-A-2019-3911",
+      "title5",
+      "art-99",
+      "Artículo 99. Agrocultura en explotaciones agrarias pref"
+    ]
+  ],
+  "olfativas": [
+    [
+      "BOE-A-1999-23524",
+      "title4",
+      "art-27",
+      "Artículo 27. Recursos paisajísticos."
     ]
   ]
 };

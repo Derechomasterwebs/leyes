@@ -4989,6 +4989,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-39-bis",
       "Artículo 39 bis. Sujetos responsables de las infraccion"
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-27",
+      "Artículo 27. Violencia en el ámbito familiar."
     ]
   ],
   "guardadores": [
@@ -5423,6 +5429,36 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-39-bis",
       "Artículo 39 bis. Sujetos responsables de las infraccion"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title9",
+      "art-119",
+      "Artículo 119. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title9",
+      "art-124",
+      "Artículo 124. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2023-9958",
+      "title3",
+      "art-20",
+      "Artículo 20. Beneficiarios, prestación y procedimiento."
+    ],
+    [
+      "BOE-A-2007-15545",
+      "title4",
+      "art-36",
+      "Artículo 36. Sanciones."
+    ],
+    [
+      "BOE-A-2007-15545",
+      "title4",
+      "art-38",
+      "Artículo 38. Responsabilidad de las infracciones."
     ]
   ],
   "guardador": [
@@ -6233,6 +6269,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title9",
       "art-112",
       "Artículo 112. Contenido y características de los proces"
+    ],
+    [
+      "BOE-A-1987-9475",
+      "title6",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "guardar": [
@@ -9019,6 +9061,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-32",
       "Artículo 32. Protección de datos personales."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title17",
+      "art-254",
+      "Artículo 254. Cuota tributaria."
     ]
   ],
   "guie": [
@@ -11839,6 +11887,36 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title3",
+      "art-47",
+      "Artículo 47. Extensión, capacitación y guardería forest"
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title3",
+      "art-48",
+      "Artículo 48. Funciones de extensión, capacitación y gua"
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title3",
+      "art-49",
+      "Artículo 49. Comarcas forestales de Andalucía."
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title3",
+      "art-39-bis",
+      "Artículo 39 bis. Los servicios de intervención y asiste"
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-1",
+      "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
     ]
   ],
   "gubernamental": [
@@ -11955,6 +12033,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-61",
       "Artículo 61. Garantías y derechos comunes a los diferen"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title3",
+      "art-21",
+      "Artículo 21. Comisión Gubernamental para el Reto Demogr"
     ]
   ],
   "guipuzcoa": [
@@ -14031,6 +14115,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-59",
       "Artículo 59. Concepto."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title1",
+      "art-3",
+      "Artículo 3. Políticas climáticas."
     ]
   ],
   "guiada": [
@@ -14769,6 +14859,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title10",
       "art-65",
       "Artículo 65. De la vigilancia."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title4",
+      "art-65",
+      "Artículo 65. Vigilancia."
     ]
   ],
   "guinovart": [
@@ -14973,6 +15069,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-1",
+      "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
     ]
   ],
   "guarismos": [
@@ -15157,6 +15259,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title7",
       "art-464-8",
       "Artículo 464-8. Reglas de adjudicación."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title4",
+      "art-125",
+      "Artículo 125. Criterios para la graduación de las sanci"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title9",
+      "art-107",
+      "Artículo 107. Criterios para la graduación de las sanci"
     ]
   ],
   "guardadas": [
@@ -16021,6 +16135,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-20",
       "Artículo 20. Elaboración de la planificación."
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "guardan": [
@@ -16137,6 +16257,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title9",
       "art-113",
       "Artículo 113. Redistribución de efectivos."
+    ],
+    [
+      "BOE-A-2003-7404",
+      "title10",
+      "art-68",
+      "Artículo 68. Contenido."
     ]
   ],
   "guiarse": [
@@ -17207,6 +17333,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "guadassuar": [
@@ -17619,6 +17751,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-58",
       "Artículo 58. Museos."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title5",
+      "art-94",
+      "Artículo 94. Concepto."
     ]
   ],
   "guardada": [
@@ -17773,6 +17911,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "guma": [
@@ -18547,6 +18691,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-23",
       "Artículo 23. Derechos de las personas usuarias del taxi"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "guardamuelles": [
@@ -18581,6 +18731,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-8",
       "Artículo 8. Suspensión de los plazos máximos de respues"
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title9",
+      "art-225",
+      "Artículo 225. Ayudas por razones de solidaridad."
     ]
   ],
   "guaguas": [
@@ -18719,6 +18875,22 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-78",
       "Artículo 78. Finalidades de los planes especiales."
+    ]
+  ],
+  "guadiaro": [
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ]
+  ],
+  "guerrilleros": [
+    [
+      "BOE-A-2019-466",
+      "title2",
+      "art-6",
+      "Artículo 6. Consideración de víctimas."
     ]
   ]
 };

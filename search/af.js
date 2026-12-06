@@ -12555,6 +12555,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-178",
+      "Artículo 178. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Decreto Legislativo 1/2004"
     ]
   ],
   "afinidad": [
@@ -15809,6 +15821,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-15",
       "Artículo 15. La junta de titulares."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-199",
+      "Artículo 199. Modificación de la obra pública."
     ]
   ],
   "afiliado": [
@@ -16945,6 +16963,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-9",
       "Artículo 9. Información oficial."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title7",
+      "art-135",
+      "Artículo 135. Forma de expresión del voto."
     ]
   ],
   "afectarse": [
@@ -17115,6 +17139,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-27",
       "Artículo 27. Reglas de valoración en los supuestos de o"
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-4",
+      "Artículo 4. Beneficios fiscales en la modalidad de Dona"
     ]
   ],
   "afiliados": [
@@ -18931,6 +18961,36 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-64",
       "Artículo 64. Entrega y recepción de las obras."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title2",
+      "art-7",
+      "Artículo 7. Libertad de ejercicio y títulos habilitante"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-66",
+      "Artículo 66. Requerimientos de carácter social, medioam"
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-3",
+      "Artículo 3. Beneficios fiscales en la modalidad de Suce"
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-8",
+      "Artículo 8. Bonificaciones en la cuota."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 2/1995, de 15 de mar"
     ]
   ],
   "afectaran": [
@@ -19755,6 +19815,54 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title7",
       "art-46",
       "Artículo 46. Forma de las disposiciones y resoluciones "
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-78",
+      "Artículo 78. Restauración de zonas forestales incendiad"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-108",
+      "Artículo 108. Especies exóticas invasoras."
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title2",
+      "art-21",
+      "Artículo 21. Estímulos al empleo."
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title2",
+      "art-54",
+      "Artículo 54. Transferencias de crédito."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title7",
+      "art-135",
+      "Artículo 135. Prescripción de las infracciones."
+    ],
+    [
+      "BOE-A-1999-23524",
+      "title5",
+      "art-39",
+      "Artículo 39. Afectación de ingresos."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title5",
+      "art-103",
+      "Artículo 103. Coordinación del ejercicio de las compete"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-22",
+      "Artículo 22. Prohibiciones de contratar."
     ]
   ],
   "afectiva": [
@@ -20039,6 +20147,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-34",
       "Artículo 34. Formación del profesorado."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-15",
+      "Artículo 15. Planes y contenidos educativos."
+    ],
+    [
+      "BOE-A-2011-7887",
+      "title2",
+      "art-15",
+      "Artículo 15. La integración del principio de igualdad e"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-22",
+      "Artículo 22. Prohibiciones de contratar."
     ]
   ],
   "afloren": [
@@ -20059,6 +20185,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title10",
       "art-80",
       "Artículo 80. Modelo de atención y de intervención."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-190",
+      "Artículo 190. Derechos del concesionario."
     ]
   ],
   "afectaciones": [
@@ -20781,6 +20913,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-45",
       "Artículo 45. Comisión parlamentaria."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title2",
+      "art-15",
+      "Artículo 15. Derechos."
     ]
   ],
   "afectividad": [
@@ -22171,6 +22309,36 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-9",
       "Artículo 9. Determinación de las zonas de gran afluenci"
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title2",
+      "art-9",
+      "Artículo 9. La gestión energética en el sector público."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title5",
+      "art-37",
+      "Artículo 37. Exclusiones del horario comercial general."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title5",
+      "art-38",
+      "Artículo 38. Determinación de los municipios turísticos"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-187",
+      "Artículo 187. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2025-2145",
+      "title1",
+      "art-24",
+      "Artículo 24. Recargo municipal sobre el impuesto galleg"
     ]
   ],
   "afirmada": [
@@ -23277,6 +23445,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-87",
       "Artículo 87."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title7",
+      "art-137",
+      "Artículo 137. Quórum de adopción de acuerdos."
     ]
   ],
   "aforo": [
@@ -25967,6 +26141,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-19",
       "Artículo 19. Registro de la población estacional."
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title2",
+      "art-31",
+      "Artículo 31. Derecho a la información y participación."
     ]
   ],
   "afectaren": [
@@ -26041,6 +26221,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-96",
       "Artículo 96. Tramitación."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title8",
+      "art-173",
+      "Artículo 173. Prerrogativas."
     ]
   ],
   "afirmadas": [
@@ -26309,6 +26495,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-96",
       "Artículo 96."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title1",
+      "art-5",
+      "Artículo 5. Tutela y apoyo institucional."
     ]
   ],
   "afianzamiento": [
@@ -26497,6 +26695,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-36",
       "Artículo 36. De las operaciones de endeudamiento de las"
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title2",
+      "art-5",
+      "Artículo 5. Participación en la vida social de Castilla"
     ]
   ],
   "afirma": [
@@ -27209,6 +27413,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-8",
       "Artículo 8. Función de evaluación."
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title1",
+      "art-7",
+      "Artículo 7. Unidad de convivencia."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title9",
+      "art-115",
+      "Artículo 115. Clasificación de las infracciones en mate"
     ]
   ],
   "afianzar": [
@@ -27457,6 +27673,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-102",
       "Artículo 102. Objeto de los avales."
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title6",
+      "art-101",
+      "Artículo 101. Objeto de los avales."
     ]
   ],
   "afinidades": [
@@ -27489,6 +27711,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-24",
       "Artículo 24. Definición y alcance del servicio público "
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title5",
+      "art-82",
+      "Artículo 82. Facultades y escuelas."
     ]
   ],
   "afectivo": [
@@ -28061,6 +28289,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-32",
       "Artículo 32. Educación infantil, obligatoria y postobli"
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title1",
+      "art-5",
+      "Artículo 5. Tutela y apoyo institucional."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-13",
+      "Artículo 13. Actuaciones en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2014-8608",
+      "title4",
+      "art-15",
+      "Artículo 15. Actuaciones respecto a la identidad de gén"
     ]
   ],
   "afectivas": [
@@ -28285,6 +28531,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-32",
       "Artículo 32. Educación infantil, obligatoria y postobli"
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-25",
+      "Artículo 25. Protección de la diversidad familiar."
     ]
   ],
   "afianzando": [
@@ -28645,6 +28903,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-17",
       "Artículo 17. Funcionamiento del sistema público de cult"
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios informadores del sistema univers"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-85",
+      "Artículo 85. Cuota tributaria."
     ]
   ],
   "aflore": [
@@ -28931,6 +29201,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "articulo-sesenta-y-siete",
       "Artículo sesenta y siete."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title2",
+      "art-7",
+      "Artículo 7. Censo de memoria democrática de Aragón."
     ]
   ],
   "afirmaciones": [
@@ -29079,6 +29355,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-8",
       "Artículo 8. Académicos y Académicas supernumerarios."
+    ],
+    [
+      "BOE-A-2003-7404",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
     ]
   ],
   "afis": [
@@ -30717,6 +30999,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-22",
       "Artículo 22. Prestaciones económicas."
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title2",
+      "art-7",
+      "Artículo 7. Prevención."
     ]
   ],
   "afd160": [
@@ -31113,6 +31401,14 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-32",
       "Artículo 32. Educación infantil, obligatoria y postobli"
+    ]
+  ],
+  "afirmandolo": [
+    [
+      "BOE-A-2026-423",
+      "title6",
+      "art-62",
+      "Artículo 62. Registros Públicos Municipales de Demandan"
     ]
   ]
 };

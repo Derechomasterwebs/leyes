@@ -6435,6 +6435,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title8",
       "art-119",
       "Artículo 119. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-23524",
+      "title4",
+      "art-25",
+      "Artículo 25. Recursos edáficos y geológicos."
+    ],
+    [
+      "BOE-A-1999-23524",
+      "title6",
+      "art-42",
+      "Artículo 42. Infracciones administrativas respecto de l"
     ]
   ],
   "garantizan": [
@@ -11829,6 +11841,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-76",
       "Artículo 76."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title3",
+      "art-34",
+      "Artículo 34. Derechos del estudiantado."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title9",
+      "art-117",
+      "Artículo 117. Requisitos específicos para las universid"
+    ],
+    [
+      "BOE-A-2005-15160",
+      "title2",
+      "art-20",
+      "Artículo 20. Composición y funcionamiento."
     ]
   ],
   "garantizando": [
@@ -22259,6 +22289,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-82",
       "Artículo 82. Relación con otros países e instituciones "
+    ],
+    [
+      "BOE-A-2026-423",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "gases": [
@@ -26673,6 +26709,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-20",
       "Artículo 20. Información para la venta."
+    ],
+    [
+      "BOE-A-2014-7534",
+      "title5",
+      "art-45",
+      "Artículo 45. Finalidad."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title3",
+      "art-28",
+      "Artículo 28. Principios rectores de la calidad de las v"
     ]
   ],
   "garantes": [
@@ -26967,6 +27015,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-88",
       "Artículo 88. Prolongación de la explotación."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-75",
+      "Artículo 75. Procedimiento negociado sin convocatoria d"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-79",
+      "Artículo 79. Concurso de proyectos."
     ]
   ],
   "ganadores": [
@@ -27011,6 +27071,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-61",
       "Artículo 61. Concursos y sorteos."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-75",
+      "Artículo 75. Procedimiento negociado sin convocatoria d"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-79",
+      "Artículo 79. Concurso de proyectos."
     ]
   ],
   "gasolinas": [
@@ -28445,6 +28517,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones legales."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title7",
+      "art-87",
+      "Artículo 87. Parque público de vivienda de Andalucía."
+    ],
+    [
+      "BOE-A-2019-750",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley Foral 10/2010, de 10"
     ]
   ],
   "galvanicos": [
@@ -29767,6 +29857,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-55",
       "Artículo 55. Políticas de ordenación territorial, urban"
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-1",
+      "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
     ]
   ],
   "gaseosas": [
@@ -32315,6 +32411,132 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-76",
       "Artículo 76."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-7",
+      "Artículo 7. Estrategia gallega de educación ambiental."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-9",
+      "Artículo 9. Participación pública."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-10",
+      "Artículo 10. Financiación."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-11",
+      "Artículo 11. Ayudas."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-22",
+      "Artículo 22. Categorías de espacios naturales protegido"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-29",
+      "Artículo 29. Espacio natural de interés local."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-30",
+      "Artículo 30. Espacio privado de interés natural."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-31",
+      "Artículo 31. Composición."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-32",
+      "Artículo 32. Efectos."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-34",
+      "Artículo 34. Servidumbre de instalación de señales."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-35",
+      "Artículo 35. Limitaciones derivadas de la declaración d"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-36",
+      "Artículo 36. Zona periférica de protección."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-37",
+      "Artículo 37. Áreas de influencia socioeconómica."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-40",
+      "Artículo 40. Tramitación."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-45",
+      "Artículo 45. Régimen de protección cautelar."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-72",
+      "Artículo 72. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-85",
+      "Artículo 85. Evaluación de los planes, programas y proy"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-86",
+      "Artículo 86. Estrategia gallega de infraestructura verd"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-90",
+      "Artículo 90. Listado de especies silvestres en régimen "
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-95",
+      "Artículo 95. Efectos de la inclusión en el Catálogo gal"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-115",
+      "Artículo 115. Inventario gallego del patrimonio natural"
     ]
   ],
   "gallegos": [
@@ -32419,6 +32641,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title2",
+      "art-6",
+      "Artículo 6. El Plan sectorial eólico de Galicia."
     ]
   ],
   "gallegas": [
@@ -32577,6 +32805,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-7",
       "Artículo 7. Días de las Letras Gallegas."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-5",
+      "Artículo 5. Deberes de conservación."
     ]
   ],
   "galleguidad": [
@@ -32817,6 +33057,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-36",
       "Artículo 36. La participación ciudadana en el sistema e"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-33",
+      "Artículo 33. Garantía de acceso al Sistema Público de S"
     ]
   ],
   "ganancia": [
@@ -33275,6 +33521,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-29",
       "Artículo 29. Métodos para la determinación del valor de"
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-1",
+      "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
     ]
   ],
   "gama": [
@@ -33625,6 +33877,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-135",
       "Artículo 135. Base imponible."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title8",
+      "art-146",
+      "Artículo 146. Fines de la venta directa."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title3",
+      "art-21",
+      "Artículo 21. Venta en liquidación."
     ]
   ],
   "gananciales": [
@@ -34113,6 +34383,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title10",
       "art-95",
       "Artículo 95. Responsabilidad."
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-1",
+      "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-4",
+      "Artículo 4. Beneficios fiscales en la modalidad de Dona"
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-8",
+      "Artículo 8. Bonificaciones en la cuota."
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-9",
+      "Artículo 9. Normas comunes para la aplicación de los ti"
     ]
   ],
   "gastronomia": [
@@ -34711,6 +35005,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-27",
       "Artículo 27. De los usos comunes compatibles."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-17",
+      "Artículo 17. Medidas de prevención de daños a la agricu"
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-52",
+      "Artículo 52. Medios auxiliares de caza."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title8",
+      "art-192",
+      "Artículo 192. Fomento de la reforestación."
     ]
   ],
   "garantizarlo": [
@@ -35153,6 +35465,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-106",
       "Artículo 106. Base imponible."
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title2",
+      "art-13-bis",
+      "Artículo 13 bis. Planes de contingencia para los servic"
     ]
   ],
   "gasoleo": [
@@ -35869,6 +36187,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-102",
       "Artículo 102. Medidas ambientales y de eficiencia en el"
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del Texto Refundido de las Dis"
     ]
   ],
   "gaseoso": [
@@ -36139,6 +36463,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title1",
+      "art-5",
+      "Artículo 5. Tutela y apoyo institucional."
     ]
   ],
   "garantizaba": [
@@ -38015,6 +38351,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-69",
       "Artículo 69. Prohibiciones."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title5",
+      "art-37",
+      "Artículo 37. Exclusiones del horario comercial general."
     ]
   ],
   "gancho": [
@@ -39641,6 +39983,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-120",
       "Artículo 120. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title2",
+      "art-13-bis",
+      "Artículo 13 bis. Planes de contingencia para los servic"
     ]
   ],
   "galianas": [
@@ -40529,6 +40877,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-38",
       "Artículo 38. Bases y tipos."
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-10",
+      "Artículo 10. Tipos tributarios, cuotas fijas, devengo, "
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del Texto Refundido de las Dis"
     ]
   ],
   "gafo": [
@@ -40867,6 +41227,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-68",
       "Artículo 68. Competiciones y exhibiciones."
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "gasteiz": [
@@ -41505,6 +41871,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title11",
       "art-84",
       "Artículo 84. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-55",
+      "Artículo 55. Limitaciones y prohibiciones en beneficio "
     ]
   ],
   "gaj": [
@@ -41615,6 +41987,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-283",
       "Artículo 283. Cuota tributaria de la tasa por inspecció"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-85",
+      "Artículo 85. Cuota tributaria."
     ]
   ],
   "gasteropodos": [
@@ -41763,6 +42141,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title11",
+      "art-171",
+      "Artículo 171. Integración cooperativa agraria."
     ]
   ],
   "garantizables": [
@@ -42265,6 +42649,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-15",
       "Artículo 15. Devengo."
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title6",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "gaseta": [
@@ -42369,6 +42759,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-55",
       "Artículo 55. Especialización."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-63",
+      "Artículo 63. Apoyo al turismo."
     ]
   ],
   "gastronomicos": [
@@ -42667,6 +43063,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-51",
       "Artículo 51. Medidas de protección para determinadas es"
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-51",
+      "Artículo 51. Propiedad de las piezas de caza."
     ]
   ],
   "garra": [
@@ -43051,6 +43453,22 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-106",
       "Artículo 106. Modificaciones del planeamiento general m"
+    ]
+  ],
+  "galiana": [
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ]
+  ],
+  "gaitanes": [
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ]
 };

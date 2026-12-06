@@ -2333,6 +2333,24 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title5",
       "art-47",
       "Artículo 47."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-104",
+      "Artículo 104. Propagación de las especies silvestres in"
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-11",
+      "Artículo 11. Tenencia y cría en cautividad de fauna sil"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-215",
+      "Artículo 215. Hecho imponible."
     ]
   ],
   "zoologia": [
@@ -3311,6 +3329,78 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios y actuaciones."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-52",
+      "Artículo 52. Contenido."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-56",
+      "Artículo 56. Contenido."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-60",
+      "Artículo 60. Contenido."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-67",
+      "Artículo 67. Zonificación de los espacios naturales pro"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-69",
+      "Artículo 69. Usos y actividades permitidos."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-98",
+      "Artículo 98. Contenido de los planes de recuperación y "
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title4",
+      "art-23",
+      "Artículo 23. Criterios para la zonificación demográfica"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title4",
+      "art-24",
+      "Artículo 24. Zonificación demográfica."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-33",
+      "Artículo 33. Garantía de acceso al Sistema Público de S"
+    ],
+    [
+      "BOE-A-1999-17140",
+      "title4",
+      "art-37",
+      "Artículo 37. Contenido."
+    ],
+    [
+      "BOE-A-1999-17140",
+      "title4",
+      "art-40",
+      "Artículo 40. Contenido."
+    ],
+    [
+      "BOE-A-1999-23524",
+      "title4",
+      "art-31",
+      "Artículo 31. Objetivos y contenidos."
     ]
   ],
   "zonificaran": [
@@ -3935,6 +4025,24 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title6",
       "art-64",
       "Artículo 64. Actuaciones relacionadas con la salud públ"
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-16",
+      "Artículo 16. Sistema de protección sanitaria."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title5",
+      "art-74",
+      "Artículo 74. Graves."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title5",
+      "art-75",
+      "Artículo 75. Muy graves."
     ]
   ],
   "zootecnica": [
@@ -5321,6 +5429,18 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title3",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title2",
+      "art-16",
+      "Artículo 16. Obligaciones."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title7",
+      "art-65",
+      "Artículo 65. Cuota tributaria."
     ]
   ],
   "zoosanitario": [
@@ -5497,6 +5617,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title2",
       "art-6",
       "Artículo 6. Ámbitos materiales de competencias de los c"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-79",
+      "Artículo 79. Cuota tributaria."
     ]
   ],
   "zoologico": [
@@ -5691,6 +5817,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-6",
       "Artículo 6. Entidades de adiestramiento."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-11",
+      "Artículo 11. Tenencia y cría en cautividad de fauna sil"
     ]
   ],
   "zoo": [
@@ -6457,6 +6589,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title4",
       "art-42",
       "Artículo 42. Instrumentos de planeamiento en los munici"
+    ],
+    [
+      "BOE-A-1999-17140",
+      "title4",
+      "art-39",
+      "Artículo 39. Objeto y ámbito."
     ]
   ],
   "zoosafaris": [

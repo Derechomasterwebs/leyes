@@ -21153,6 +21153,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-90",
       "Artículo 90. Obras de dragado."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title4",
+      "art-53",
+      "Artículo 53. Aprovechamiento de los grandes aparcamient"
     ]
   ],
   "maquinas": [
@@ -24853,6 +24859,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-100",
       "Artículo 100. Deber de conservación y protección."
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
     ]
   ],
   "matriculado": [
@@ -25647,6 +25659,48 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-5",
       "Artículo 5. Deducciones en la cuota íntegra autonómica "
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title3",
+      "art-37",
+      "Artículo 37. Becas y ayudas al estudio."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title10",
+      "art-122",
+      "Artículo 122. Contenido del convenio de adscripción."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title11",
+      "art-136",
+      "Artículo 136. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title9",
+      "art-120",
+      "Artículo 120. Hecho imponible."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title9",
+      "art-122",
+      "Artículo 122. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2023-9958",
+      "title3",
+      "art-20",
+      "Artículo 20. Beneficiarios, prestación y procedimiento."
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-1",
+      "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
     ]
   ],
   "marcadas": [
@@ -26129,6 +26183,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title10",
       "art-131",
       "Artículo 131. Principios generales."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title3",
+      "art-50",
+      "Artículo 50. Presidencia."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title3",
+      "art-61",
+      "Artículo 61. Presidencia."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title4",
+      "art-38",
+      "Artículo 38. Plan de acción de la memoria democrática."
     ]
   ],
   "matricula": [
@@ -34779,6 +34851,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-62",
       "Artículo 62. Concepto de transformación."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "manejo": [
@@ -39471,6 +39549,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title9",
       "art-150",
       "Artículo 150. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-61",
+      "Artículo 61. Movimientos de animales."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-83",
+      "Artículo 83. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-85",
+      "Artículo 85. Cuota tributaria."
     ]
   ],
   "marca": [
@@ -44673,6 +44769,60 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-64",
       "Artículo 64. Actuaciones relacionadas con la salud públ"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title3",
+      "art-19",
+      "Artículo 19. Promoción de la actividad agraria en el ám"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-66",
+      "Artículo 66. Medidas para hacer efectivo el carácter es"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title8",
+      "art-136",
+      "Artículo 136. Concepto y desarrollo de la industria de "
+    ],
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-79",
+      "Artículo 79. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-82",
+      "Artículo 82. Hecho imponible."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-84",
+      "Artículo 84. Responsables subsidiarios."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-85",
+      "Artículo 85. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-178",
+      "Artículo 178. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title8",
+      "art-170",
+      "Artículo 170. Bienes de dominio público."
     ]
   ],
   "mantendran": [
@@ -47599,6 +47749,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-23",
       "Artículo 23. Inembargabilidad de los bienes patrimonial"
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title1",
+      "art-23",
+      "Artículo 23. Prerrogativas."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title3",
+      "art-156",
+      "Artículo 156. Transmisión de los derechos de cobro."
     ]
   ],
   "matriz": [
@@ -50421,6 +50583,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-36",
       "Artículo 36. Educación universitaria e investigación."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title2",
+      "art-8",
+      "Artículo 8. Docencia universitaria."
     ]
   ],
   "maximos": [
@@ -53977,6 +54145,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-41",
+      "Artículo 41. Medidas de fomento en los medios de comuni"
+    ],
+    [
+      "BOE-A-2014-8608",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios generales de actuación."
+    ],
+    [
+      "BOE-A-2014-8608",
+      "title1",
+      "art-9",
+      "Artículo 9. Documentación administrativa."
     ]
   ],
   "marcados": [
@@ -54771,6 +54957,36 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-21",
       "Artículo 21. Dehesa y desarrollo rural sostenible."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-100",
+      "Artículo 100. Disposiciones específicas en relación con"
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title2",
+      "art-7",
+      "Artículo 7. Comité de Expertos para la Transición Energ"
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-40",
+      "Artículo 40. Comercialización y transporte de especies "
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-41",
+      "Artículo 41. Sueltas y repoblaciones."
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "mantenga": [
@@ -57393,6 +57609,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-94",
       "Artículo 94. Actividades arqueológicas sometidas a régi"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-10",
+      "Artículo 10. Centrales de compras."
     ]
   ],
   "manana": [
@@ -57593,6 +57815,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-125",
       "Artículo 125."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title5",
+      "art-37",
+      "Artículo 37. Exclusiones del horario comercial general."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title6",
+      "art-40",
+      "Artículo 40. Alcance y régimen jurídico de la actividad"
     ]
   ],
   "matrimonio": [
@@ -59889,6 +60123,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title3",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title8",
+      "art-187",
+      "Artículo 187. Cesiones gratuitas."
+    ],
+    [
+      "BOE-A-2014-7534",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito subjetivo de aplicación."
     ]
   ],
   "mandatarios": [
@@ -60889,6 +61141,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-7-2",
       "Artículo 7. Composición."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title2",
+      "art-31",
+      "Artículo 31. Proporcionalidad política de las Comisione"
+    ],
+    [
+      "BOE-A-2003-8336",
+      "title4",
+      "art-29",
+      "Artículo 29. Organización y funcionamiento."
     ]
   ],
   "mayoritariamente": [
@@ -65309,6 +65573,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-18",
       "Artículo 18. Coordinación."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title2",
+      "art-6",
+      "Artículo 6. El Consejo Balear del Clima."
     ]
   ],
   "maximas": [
@@ -70989,6 +71259,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-255",
       "Artículo 255. Propuesta de resolución y trámite de audi"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-50",
+      "Artículo 50. Conservación y transmisión de los conocimi"
     ]
   ],
   "manifestadas": [
@@ -73399,6 +73675,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-72",
       "Artículo 72. Terminación."
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title8",
+      "art-136",
+      "Artículo 136. La omisión de fiscalización."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title6",
+      "art-62",
+      "Artículo 62. Registros Públicos Municipales de Demandan"
     ]
   ],
   "manifestado": [
@@ -75511,6 +75799,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-18",
       "Artículo 18."
+    ],
+    [
+      "BOE-A-2003-7404",
+      "title9",
+      "art-57",
+      "Artículo 57. Infracciones muy graves."
     ]
   ],
   "madres": [
@@ -77243,6 +77537,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-26",
       "Artículo 26. Convenios de financiación y contratos de s"
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title9",
+      "art-197",
+      "Artículo 197. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2013-11941",
+      "title2",
+      "art-4",
+      "Artículo 4. Reconocimiento del origen castellano y leon"
     ]
   ],
   "mancomunidades": [
@@ -78771,6 +79077,30 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-19",
+      "Artículo 19. Planificación sectorial del aprovechamient"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-89",
+      "Artículo 89. Régimen de protección general. Prohibicion"
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-7",
+      "Artículo 7. Régimen general de protección."
     ]
   ],
   "mancomunadas": [
@@ -78905,6 +79235,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title11",
       "art-370",
       "Artículo 370."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-13",
+      "Artículo 13. Licitación en participación conjunta."
+    ],
+    [
+      "BOE-A-2025-1392",
+      "title3",
+      "art-17",
+      "Artículo 17. Mancomunidades de energía."
     ]
   ],
   "manteniendose": [
@@ -79537,6 +79879,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-5",
       "Artículo 5. Deducciones en la cuota íntegra autonómica "
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title5",
+      "art-92",
+      "Artículo 92. Aplicación de los ingresos y gastos proven"
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title4",
+      "art-37",
+      "Artículo 37. Modificaciones no sustanciales de parques "
     ]
   ],
   "mantenidos": [
@@ -80409,6 +80763,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-9",
       "Artículo 9. Función de protección."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-100",
+      "Artículo 100. Disposiciones específicas en relación con"
     ]
   ],
   "margen": [
@@ -81727,6 +82087,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-11",
       "Artículo 11. Entidades singulares: agentes de dinamizac"
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "marginal": [
@@ -82967,6 +83333,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-59",
       "Artículo 59. Requisitos."
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title5",
+      "art-95",
+      "Artículo 95. Operaciones de crédito."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-176",
+      "Artículo 176. Hecho imponible."
     ]
   ],
   "materializado": [
@@ -83433,6 +83811,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title12",
       "art-168",
       "Artículo 168. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title10",
+      "art-156",
+      "Artículo 156. Las infracciones y su plazo de prescripci"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-22",
+      "Artículo 22. Prohibiciones de contratar."
     ]
   ],
   "matematica": [
@@ -83777,6 +84167,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-36",
       "Artículo 36. Plan de financiación de las primas de cont"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-87",
+      "Artículo 87. Aplicación de la puja electrónica."
     ]
   ],
   "materializacion": [
@@ -86351,6 +86747,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-20",
       "Artículo 20. Tasa sobre juegos de suerte, envite o azar"
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title2",
+      "art-9",
+      "Artículo 9. Censo de empresas dedicadas a la actividad "
     ]
   ],
   "materializan": [
@@ -86769,6 +87171,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title10",
       "art-130",
       "Artículo 130. Movilidad temporal y estructural."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title2",
+      "art-17",
+      "Artículo 17. Venta o prestación de servicios mediante m"
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title5",
+      "art-98",
+      "Artículo 98. Formas de cooperación y colaboración."
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-1",
+      "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
     ]
   ],
   "marcan": [
@@ -89277,6 +89697,36 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title11",
       "art-361",
       "Artículo 361."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title3",
+      "art-53",
+      "Artículo 53. Estatutos."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title3",
+      "art-55",
+      "Artículo 55. Constitución de las mancomunidades y de su"
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title3",
+      "art-59",
+      "Artículo 59. Obligatoriedad de las aportaciones."
+    ],
+    [
+      "BOE-A-2003-7404",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones de la Administración del Principa"
+    ],
+    [
+      "BOE-A-2019-750",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley Foral 10/2010, de 10"
     ]
   ],
   "manifestados": [
@@ -89923,6 +90373,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-84",
       "Artículo 84. Escrituras de cancelación hipotecaria y an"
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title3",
+      "art-71",
+      "Artículo 71. Embargo de derechos de cobro."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title3",
+      "art-156",
+      "Artículo 156. Transmisión de los derechos de cobro."
     ]
   ],
   "materialmente": [
@@ -91183,6 +91645,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-41",
       "Artículo 41. Funciones del formador."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-118",
+      "Artículo 118. Fiscalización por la Cámara de Comptos."
     ]
   ],
   "manuales": [
@@ -94461,6 +94935,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-20",
       "Artículo 20. Colaboración entre el Servicio de Salud de"
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Decreto Legislativo 1/2004"
     ]
   ],
   "mapas": [
@@ -96571,6 +97051,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-21",
       "Artículo 21. Hecho imponible."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title2",
+      "art-5",
+      "Artículo 5. Actividad comercial."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title3",
+      "art-23",
+      "Artículo 23. Venta de excedentes."
     ]
   ],
   "mantenedora": [
@@ -97723,6 +98215,36 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title9",
       "art-174",
       "Artículo 174. Calificación como entidades sin ánimo de "
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title3",
+      "art-34",
+      "Artículo 34. Derechos del estudiantado."
+    ],
+    [
+      "BOE-A-2003-7404",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones del sistema público de servicios "
+    ],
+    [
+      "BOE-A-2003-7404",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2003-7404",
+      "title4",
+      "art-24",
+      "Artículo 24. Prevención de la exclusión social."
+    ],
+    [
+      "BOE-A-2003-7404",
+      "title4",
+      "art-26",
+      "Artículo 26. Apoyo familiar."
     ]
   ],
   "maltratadas": [
@@ -99635,6 +100157,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-5",
       "Artículo 5. Deducciones en la cuota íntegra autonómica "
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-1",
+      "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
     ]
   ],
   "masiva": [
@@ -99937,6 +100465,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-42",
       "Artículo 42. Inteligencia artificial y robotización apl"
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title9",
+      "art-53",
+      "Artículo 53. Fomento de la competitividad del comercio."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-8",
+      "Artículo 8. Medios prohibidos."
     ]
   ],
   "materializar": [
@@ -100629,6 +101169,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-5",
       "Artículo 5. Deducciones en la cuota íntegra autonómica "
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios de la contratación pública."
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-1",
+      "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
     ]
   ],
   "materialicen": [
@@ -100919,6 +101471,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-46",
       "Artículo 46. Requisitos formales y aplicación de la Res"
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title2",
+      "art-39",
+      "Artículo 39. Obligaciones."
     ]
   ],
   "magistrado": [
@@ -102767,6 +103325,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-68",
       "Artículo 68. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title2",
+      "art-35",
+      "Artículo 35. Extinción."
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title2",
+      "art-36",
+      "Artículo 36. Efectos de la suspensión y extinción."
     ]
   ],
   "mandar": [
@@ -103525,6 +104095,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-40",
       "Artículo 40. Prescripción."
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title9",
+      "art-153",
+      "Artículo 153. Prescripción en materia de subvenciones."
     ]
   ],
   "mantenida": [
@@ -104701,6 +105277,84 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-7",
       "Artículo 7. Actuaciones prioritarias."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title3",
+      "art-51",
+      "Artículo 51. Derecho de libre asociación entre municipi"
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title3",
+      "art-52",
+      "Artículo 52. Potestades."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title3",
+      "art-53",
+      "Artículo 53. Estatutos."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title3",
+      "art-54",
+      "Artículo 54. Procedimiento de aprobación de los estatut"
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title3",
+      "art-55",
+      "Artículo 55. Constitución de las mancomunidades y de su"
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title3",
+      "art-56",
+      "Artículo 56. Modificación de los estatutos."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title3",
+      "art-57",
+      "Artículo 57. Fomento de las mancomunidades."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title3",
+      "art-58",
+      "Artículo 58. Operaciones de crédito."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title3",
+      "art-59",
+      "Artículo 59. Obligatoriedad de las aportaciones."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title3",
+      "art-60",
+      "Artículo 60. Mancomunidades de interés comunitario."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title3",
+      "art-61",
+      "Artículo 61. Funciones."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title3",
+      "art-62",
+      "Artículo 62. Procedimiento de declaración."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title3",
+      "art-74",
+      "Artículo 74. Traspaso de competencias de mancomunidades"
     ]
   ],
   "mancomunarse": [
@@ -104751,6 +105405,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-49",
       "Artículo 49. Archivos de las entidades locales de Andal"
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title3",
+      "art-51",
+      "Artículo 51. Derecho de libre asociación entre municipi"
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title3",
+      "art-54",
+      "Artículo 54. Procedimiento de aprobación de los estatut"
     ]
   ],
   "manuscrita": [
@@ -107479,6 +108145,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-113",
       "Artículo 113. Concepto y enumeración de los servicios g"
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "magnetico": [
@@ -107971,6 +108643,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-114",
       "Artículo 114. Aplicación íntegra de los ingresos y gast"
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title2",
+      "art-61",
+      "Artículo 61. Competencias del titular del departamento "
     ]
   ],
   "maquinacion": [
@@ -108027,6 +108705,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificación de la Ley 9/2006, de 11 de dic"
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title4",
+      "art-52",
+      "Artículo 52. Infracciones muy graves."
     ]
   ],
   "magneticos": [
@@ -109079,6 +109763,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title3",
+      "art-31",
+      "Artículo 31. Libro del Edificio y Manual del Usuario de"
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-1",
+      "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
     ]
   ],
   "mayoracion": [
@@ -111715,6 +112411,30 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-36",
       "Artículo 36. Planes Contra la Exclusión."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title2",
+      "art-9",
+      "Artículo 9. La gestión energética en el sector público."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title3",
+      "art-22",
+      "Artículo 22. Planes de acción municipales para el clima"
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title10",
+      "art-157",
+      "Artículo 157. Tipos de responsabilidad."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title2",
+      "art-36",
+      "Artículo 36. Dispensa de la prestación de los servicios"
     ]
   ],
   "materializaciones": [
@@ -112461,6 +113181,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-1-10",
       "Artículo 1.3-1 Hecho imponible."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title3",
+      "art-34",
+      "Artículo 34. Derechos del estudiantado."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title9",
+      "art-123",
+      "Artículo 123. Devengo."
     ]
   ],
   "marquesinas": [
@@ -113799,6 +114531,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-18-bis",
+      "Artículo 18 bis. Reutilización de la documentación acre"
     ]
   ],
   "marcadores": [
@@ -114077,6 +114815,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title7",
+      "art-65",
+      "Artículo 65. Cuota tributaria."
     ]
   ],
   "malta": [
@@ -114765,6 +115509,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title14",
       "art-14-31",
       "Artículo 14.5-3 Devengo y exigibilidad."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title9",
+      "art-123",
+      "Artículo 123. Devengo."
     ]
   ],
   "matriculen": [
@@ -114881,6 +115631,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title14",
       "art-14-11",
       "Artículo 14.2-4 Contribuyentes."
+    ],
+    [
+      "BOE-A-2003-8336",
+      "title3",
+      "art-21",
+      "Artículo 21. Centros que impartan enseñanzas con arregl"
+    ],
+    [
+      "BOE-A-2003-8336",
+      "title7",
+      "art-57",
+      "Artículo 57. Infracciones."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Decreto Legislativo 1/2004"
     ]
   ],
   "manejada": [
@@ -117481,6 +118249,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-62",
       "Artículo 62. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title2",
+      "art-5",
+      "Artículo 5. Actividad comercial."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title2",
+      "art-10",
+      "Artículo 10. Compatibilidad entre actividad comercial m"
     ]
   ],
   "manejen": [
@@ -117723,6 +118503,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-18",
       "Artículo 18. Órganos competentes para la administración"
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title5",
+      "art-58",
+      "Artículo 58. Competencias de la Administración de la Co"
     ]
   ],
   "maeztu": [
@@ -118521,6 +119307,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title2",
+      "art-11",
+      "Artículo 11. Establecimiento comercial con zona de degu"
+    ],
+    [
+      "BOE-A-2025-2145",
+      "title2",
+      "art-97",
+      "Artículo 97. Modificación de la Ley 2/2015, de 29 de ab"
     ]
   ],
   "maestros": [
@@ -118939,6 +119737,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title10",
       "art-147",
       "Artículo 147. Normas generales."
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-4",
+      "Artículo 4. Beneficios fiscales en la modalidad de Dona"
     ]
   ],
   "main": [
@@ -119033,6 +119837,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title2",
+      "art-4",
+      "Artículo 4. Conceptos y definiciones de labores del tab"
     ]
   ],
   "manda": [
@@ -119199,6 +120009,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-11",
       "Artículo 11. Marcado de fechas."
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title2",
+      "art-4",
+      "Artículo 4. Conceptos y definiciones de labores del tab"
     ]
   ],
   "mata": [
@@ -120091,6 +120907,36 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-22",
       "Artículo 22. Formatos disponibles."
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title6",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title6",
+      "art-31",
+      "Artículo 31."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-10",
+      "Artículo 10. Tipos tributarios, cuotas fijas, devengo, "
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del Texto Refundido de las Dis"
     ]
   ],
   "manipulaciones": [
@@ -120851,6 +121697,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-56",
       "Artículo 56. Infracciones de carácter disciplinario."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title12",
+      "art-192",
+      "Artículo 192. Infracciones por obstrucción a la inspecc"
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title11",
+      "art-73",
+      "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Decreto Legislativo 1/2004"
     ]
   ],
   "marquista": [
@@ -121453,6 +122317,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-136",
       "Artículo 136. Principios de actuación y prerrogativas."
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title8",
+      "art-126",
+      "Artículo 126. Principios de actuación y prerrogativas."
+    ],
+    [
+      "BOE-A-2025-2145",
+      "title2",
+      "art-67-bis",
+      "Artículo 67 bis. Participación de las personas propieta"
     ]
   ],
   "marginales": [
@@ -121851,6 +122727,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-17",
       "Artículo 17. Organización."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title6",
+      "art-118",
+      "Artículo 118. Régimen de infraestructuras y dotaciones "
     ]
   ],
   "manipuladora": [
@@ -122865,6 +123747,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-75",
       "Artículo 75. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-14",
+      "Artículo 14. Colecciones científicas."
     ]
   ],
   "matematico": [
@@ -123073,6 +123961,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-30",
       "Artículo 30."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-178",
+      "Artículo 178. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Decreto Legislativo 1/2004"
     ]
   ],
   "matriculada": [
@@ -123413,6 +124313,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines generales."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-33",
+      "Artículo 33. Sostenibilidad de los recursos."
     ]
   ],
   "macro": [
@@ -123537,6 +124443,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-47",
       "Artículo 47."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-99",
+      "Artículo 99. Excepciones a las prohibiciones."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title5",
+      "art-73",
+      "Artículo 73. Leves."
     ]
   ],
   "maltrato": [
@@ -126935,6 +127853,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-22",
       "Artículo 22. Autorización de los costes de personal de "
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "marismas": [
@@ -126973,6 +127909,30 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-26",
+      "Artículo 26. Humedal protegido."
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-18",
+      "Artículo 18. Protección de los hábitats y otros element"
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-57",
+      "Artículo 57. Cursos y masas de agua continental."
     ]
   ],
   "mancomunales": [
@@ -128241,6 +129201,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-171",
       "Artículo 171. Régimen jurídico del importe de los perju"
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title10",
+      "art-161",
+      "Artículo 161. Régimen jurídico del importe de los perju"
     ]
   ],
   "mantuvieran": [
@@ -128719,6 +129685,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-55",
       "Artículo 55. Información en materia de consumo."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-85",
+      "Artículo 85. Cuota tributaria."
     ]
   ],
   "macroprudenciales": [
@@ -129015,6 +129987,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-26",
       "Artículo 26. Contenido y documentación."
+    ],
+    [
+      "BOE-A-2018-15238",
+      "title7",
+      "art-37",
+      "Artículo 37. Proyectos de absorción de emisiones."
     ]
   ],
   "manipulables": [
@@ -129199,6 +130177,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title9",
       "art-72",
       "Artículo 72. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title7",
+      "art-65",
+      "Artículo 65. Cuota tributaria."
     ]
   ],
   "martas": [
@@ -130481,6 +131465,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-51",
       "Artículo 51. Contenido mínimo del código de conducta."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title1",
+      "art-6",
+      "Artículo 6. Derechos y deberes de la ciudadanía en mate"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title5",
+      "art-53",
+      "Artículo 53. Garantías y seguros de responsabilidad civ"
     ]
   ],
   "marea": [
@@ -130615,6 +131611,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-108",
       "Artículo 108. Los bienes inmuebles del patrimonio etnol"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-26",
+      "Artículo 26. Humedal protegido."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-18",
+      "Artículo 18. Protección de los hábitats y otros element"
     ]
   ],
   "malla": [
@@ -131215,6 +132223,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title12",
       "art-119",
       "Artículo 119. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title3",
+      "art-13",
+      "Artículo 13. Presupuestos de carbono."
     ]
   ],
   "manto": [
@@ -132513,6 +133527,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-85",
+      "Artículo 85. Cuota tributaria."
     ]
   ],
   "marcacion": [
@@ -134473,6 +135493,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title26",
       "art-26-2",
       "Artículo 26.1-2 Exenciones."
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Decreto Legislativo 1/2004"
     ]
   ],
   "masticar": [
@@ -134667,6 +135693,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-41",
       "Artículo 41. Innovación y tecnología."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title3",
+      "art-74",
+      "Artículo 74. Traspaso de competencias de mancomunidades"
     ]
   ],
   "maltratarlos": [
@@ -135329,6 +136361,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-44",
       "Artículo 44. Planes de igualdad de mujeres y hombres en"
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-27",
+      "Artículo 27. Violencia en el ámbito familiar."
+    ],
+    [
+      "BOE-A-2014-8608",
+      "title5",
+      "art-23",
+      "Artículo 23. Acceso a los servicios de apoyo y protecci"
+    ],
+    [
+      "BOE-A-2007-15545",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones del servicio."
     ]
   ],
   "mancomunacion": [
@@ -135969,6 +137019,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-51",
       "Artículo 51. Aprovechamientos de aguas subterráneas."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title5",
+      "art-44",
+      "Artículo 44. Cuota tributaria."
     ]
   ],
   "macromoleculares": [
@@ -136525,6 +137581,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-5",
       "Artículo 5. Identificación de las víctimas."
+    ],
+    [
+      "BOE-A-2019-858",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de víctimas canarias."
     ]
   ],
   "marques": [
@@ -136921,6 +137983,30 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-8",
       "Artículo 8. Funcionamiento del Comité Español del Progr"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-79",
+      "Artículo 79. Reservas de la biosfera en Galicia."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-80",
+      "Artículo 80. Criterios para la elaboración de una propu"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-81",
+      "Artículo 81. Procedimiento de elaboración de una propue"
     ]
   ],
   "macroencuesta": [
@@ -137407,6 +138493,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title6",
+      "art-119",
+      "Artículo 119. Cerramientos de las explotaciones agraria"
     ]
   ],
   "macastre": [
@@ -138075,6 +139167,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-56",
       "Artículo 56. Turismo marinero."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title7",
+      "art-72",
+      "Artículo 72. Hecho imponible."
     ]
   ],
   "marineros": [
@@ -138121,6 +139219,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-8",
       "Artículo 8. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "marchas": [
@@ -139237,6 +140341,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title10",
       "art-322-3",
       "Artículo 322-3. Deberes de las personas inspeccionadas."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title5",
+      "art-44",
+      "Artículo 44. Cuota tributaria."
     ]
   ],
   "matematicos": [
@@ -139681,6 +140791,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title4",
+      "art-93",
+      "Artículo 93. Revocación y avocación de competencias."
     ]
   ],
   "magistral": [
@@ -140373,6 +141489,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-23",
       "Artículo 23. Condiciones."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title3",
+      "art-31",
+      "Artículo 31. Libro del Edificio y Manual del Usuario de"
     ]
   ],
   "matanza": [
@@ -141915,6 +143037,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-170",
       "Artículo 170."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-69",
+      "Artículo 69. Apoyo a los sectores agrícola, ganadero, p"
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title4",
+      "art-59",
+      "Artículo 59. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title4",
+      "art-62",
+      "Artículo 62. Aprovechamientos forestales en montes priv"
     ]
   ],
   "materializando": [
@@ -141953,6 +143093,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-96",
       "Artículo 96. Proyecto de urbanización."
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title4",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "mam": [
@@ -142367,6 +143513,42 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-8",
       "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-67",
+      "Artículo 67. Concepto de terreno forestal."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-18",
+      "Artículo 18. Protección de los hábitats y otros element"
+    ],
+    [
+      "BOE-A-1999-17140",
+      "title8",
+      "art-66",
+      "Artículo 66. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-17140",
+      "title8",
+      "art-67",
+      "Artículo 67. Infracciones graves."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title5",
+      "art-83",
+      "Artículo 83. Cultivos herbáceos para el control del mat"
     ]
   ],
   "matachispas": [
@@ -142403,6 +143585,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-5",
       "Artículo 5. Deducciones en la cuota íntegra autonómica "
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-1",
+      "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
     ]
   ],
   "mauritania": [
@@ -142471,6 +143659,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title5",
+      "art-75",
+      "Artículo 75. Muy graves."
     ]
   ],
   "marmalades": [
@@ -142821,6 +144015,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-44-bis",
       "Artículo 44 bis. Sanciones en materia de salud pública."
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-4",
+      "Artículo 4. Beneficios fiscales en la modalidad de Dona"
     ]
   ],
   "manden": [
@@ -144231,6 +145431,48 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-89",
       "Artículo 89. Modificación del Decreto 73/2020, de 24 de"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-68",
+      "Artículo 68. Titularidad de los aprovechamientos forest"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-69",
+      "Artículo 69. Concepto y clases de aprovechamientos fore"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-70",
+      "Artículo 70. Régimen jurídico de los aprovechamientos f"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-74",
+      "Artículo 74. Requisitos para aprovechamientos forestale"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-45",
+      "Artículo 45. Régimen de protección cautelar."
     ]
   ],
   "manchado": [
@@ -144591,6 +145833,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-94",
       "Artículo 94. Disposiciones comunes al régimen administr"
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title4",
+      "art-59",
+      "Artículo 59. Disposiciones generales."
     ]
   ],
   "marinus": [
@@ -145285,6 +146533,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title9",
       "art-41",
       "Artículo 41. Autorización de la oferta competidora."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title6",
+      "art-84",
+      "Artículo 84. Ejercicio del derecho de tanteo y retracto"
     ]
   ],
   "mac": [
@@ -146065,6 +147319,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "marti": [
@@ -146965,6 +148225,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "mapeado": [
@@ -147305,6 +148571,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-169",
+      "Artículo 169. Cuota tributaria."
     ]
   ],
   "macroprolactina": [
@@ -147895,6 +149167,106 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-11",
       "Artículo 11. Entidades singulares: agentes de dinamizac"
+    ]
+  ],
+  "matricularon": [
+    [
+      "BOE-A-2026-6643",
+      "title10",
+      "art-122",
+      "Artículo 122. Contenido del convenio de adscripción."
+    ]
+  ],
+  "marinada": [
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ]
+  ],
+  "margine": [
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-13",
+      "Artículo 13. Actuaciones en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2014-8608",
+      "title4",
+      "art-15",
+      "Artículo 15. Actuaciones respecto a la identidad de gén"
+    ]
+  ],
+  "masculinidad": [
+    [
+      "BOE-A-2024-11191",
+      "title4",
+      "art-23",
+      "Artículo 23. Criterios para la zonificación demográfica"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-57",
+      "Artículo 57. Igualdad entre mujeres y hombres."
+    ]
+  ],
+  "matorralizacion": [
+    [
+      "BOE-A-2024-11191",
+      "title4",
+      "art-26",
+      "Artículo 26. Zonas rurales periurbanas."
+    ]
+  ],
+  "madrugadores": [
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-58",
+      "Artículo 58. Conciliación y corresponsabilidad en los c"
+    ]
+  ],
+  "maro": [
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ]
+  ],
+  "malpasillo": [
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ]
+  ],
+  "mareales": [
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-57",
+      "Artículo 57. Cursos y masas de agua continental."
+    ]
+  ],
+  "magi": [
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-169",
+      "Artículo 169. Cuota tributaria."
+    ]
+  ],
+  "maguas": [
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-169",
+      "Artículo 169. Cuota tributaria."
     ]
   ]
 };

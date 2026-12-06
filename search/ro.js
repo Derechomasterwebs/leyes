@@ -1939,6 +1939,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-189",
       "Artículo 189. Constitución y fines."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-55",
+      "Artículo 55. Acceso y permanencia en la vivienda."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title5",
+      "art-47",
+      "Artículo 47. Unidad Municipal de Asesoramiento en Mater"
     ]
   ],
   "roles": [
@@ -2319,6 +2331,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-49",
       "Artículo 49. Corresponsabilidad."
+    ],
+    [
+      "BOE-A-2011-7887",
+      "title2",
+      "art-7",
+      "Artículo 7. Adecuación de estadísticas e investigacione"
+    ],
+    [
+      "BOE-A-2011-7887",
+      "title2",
+      "art-15",
+      "Artículo 15. La integración del principio de igualdad e"
     ]
   ],
   "rodeado": [
@@ -2649,6 +2673,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-61",
       "Artículo 61. Criterios para la ordenación urbanística."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title2",
+      "art-24",
+      "Artículo 24. Usos compatibles en los suelos calificados"
     ]
   ],
   "robos": [
@@ -2687,6 +2717,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-20",
       "Artículo 20. Reconocimiento de las víctimas."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-170",
+      "Artículo 170. Fuerza mayor."
     ]
   ],
   "rotulaciones": [
@@ -3305,6 +3341,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación parcial del Texto Refundido de"
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title5",
+      "art-78",
+      "Artículo 78. Muy graves."
     ]
   ],
   "rodio": [
@@ -4281,6 +4323,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-23",
       "Artículo 23. Turnos de trabajo."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2003-8336",
+      "title5",
+      "art-40",
+      "Artículo 40. El Consejo de Dirección."
     ]
   ],
   "rotulacion": [
@@ -4941,6 +4995,24 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación parcial del Texto Refundido de"
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title4",
+      "art-32",
+      "Artículo 32. Rotura de stocks."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title11",
+      "art-72",
+      "Artículo 72. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title5",
+      "art-46",
+      "Artículo 46. Infracciones."
     ]
   ],
   "rodaje": [
@@ -5253,6 +5325,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-15",
       "Artículo 15. Transferencia de documentos judiciales mil"
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title2",
+      "art-4",
+      "Artículo 4. Conceptos y definiciones de labores del tab"
     ]
   ],
   "rollo": [
@@ -5315,6 +5393,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-97",
       "Artículo 97. De la incidencia de la normativa urbanísti"
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title2",
+      "art-4",
+      "Artículo 4. Conceptos y definiciones de labores del tab"
     ]
   ],
   "rodillas": [
@@ -7395,6 +7479,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-33",
       "Artículo 33. Autorización de intervenciones, prohibicio"
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title3",
+      "art-23",
+      "Artículo 23. Venta de excedentes."
     ]
   ],
   "rotaciones": [
@@ -7553,6 +7643,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-34",
+      "Artículo 34. Servicios sanitarios."
     ]
   ],
   "romper": [
@@ -7657,6 +7753,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-24",
       "Artículo 24. Armamento."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-77",
+      "Artículo 77. Medidas de seguridad y defensa de los mont"
     ]
   ],
   "rodea": [
@@ -8023,6 +8125,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-27",
       "Artículo 27. Declaración de montes de utilidad pública."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "roj": [
@@ -8123,6 +8231,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-99",
       "Artículo 99. Régimen de los valores representativos de "
+    ],
+    [
+      "BOE-A-2019-466",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-466",
+      "title3",
+      "art-27",
+      "Artículo 27. Registro de entidades de memoria democráti"
     ]
   ],
   "roma": [
@@ -8887,6 +9007,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title9",
       "art-111",
       "Artículo 111. Las medidas cautelares."
+    ],
+    [
+      "BOE-A-2019-3309",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones y requisitos para la acreditaci"
+    ],
+    [
+      "BOE-A-2019-3309",
+      "title3",
+      "art-29",
+      "Artículo 29. Facultades de comprobación."
     ]
   ],
   "ropciv": [
@@ -8901,6 +9033,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title8",
       "art-28",
       "Artículo 28. Procedimiento de autorización y registro."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title7",
+      "art-55",
+      "Artículo 55. Cuota tributaria."
     ]
   ],
   "rocoso": [
@@ -9159,6 +9297,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-42",
       "Artículo 42. Inteligencia artificial y robotización apl"
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title9",
+      "art-53",
+      "Artículo 53. Fomento de la competitividad del comercio."
     ]
   ],
   "roac": [
@@ -9519,6 +9663,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-30",
       "Artículo 30. Compostaje doméstico y comunitario."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title2",
+      "art-7",
+      "Artículo 7. Libertad de ejercicio y títulos habilitante"
     ]
   ],
   "rodenticida": [
@@ -9801,6 +9951,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-61",
       "Artículo 61. Obras de acondicionamiento y mejora de la "
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title2",
+      "art-7",
+      "Artículo 7. Libertad de ejercicio y títulos habilitante"
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title6",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "romfea": [
@@ -10227,6 +10389,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-9",
       "Artículo 9. Obligaciones y responsabilidades."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title7",
+      "art-55",
+      "Artículo 55. Cuota tributaria."
     ]
   ],
   "rociadas": [
@@ -10409,6 +10577,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title9",
       "art-49",
       "Artículo 49. Promoción exterior."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title10",
+      "art-133",
+      "Artículo 133. Beneficios fiscales."
     ]
   ],
   "roce": [
@@ -11037,6 +11211,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-31",
       "Artículo 31. Uso de dispositivos pirotécnicos en aconte"
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-18",
+      "Artículo 18. Protección de los hábitats y otros element"
     ]
   ],
   "rociadores": [
@@ -11749,6 +11929,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "rostochiensis": [
@@ -11779,6 +11965,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-16",
       "Artículo 16. Modificaciones que requieren un nuevo cert"
+    ],
+    [
+      "BOE-A-2010-1708",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "rompera": [
@@ -11849,6 +12041,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-6",
       "Artículo 6. Disponibilidad y colocación."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title2",
+      "art-10",
+      "Artículo 10. Compatibilidad entre actividad comercial m"
     ]
   ],
   "rotulada": [
@@ -12063,6 +12261,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-42",
       "Artículo 42. Denominación de las secciones."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "rociana": [
@@ -12173,6 +12377,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de monte o terreno forestal."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title1",
+      "art-4",
+      "Artículo 4. Concepto de monte."
     ]
   ],
   "romanones": [
@@ -12487,6 +12697,22 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-7",
       "Artículo 7. Corresponsabilidad de las administraciones "
+    ]
+  ],
+  "rompido": [
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ]
+  ],
+  "rotacional": [
+    [
+      "BOE-A-2010-1708",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

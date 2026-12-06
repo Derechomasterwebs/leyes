@@ -242,5 +242,13 @@ window.BOE_SEARCH_SHARDS["pf"] = {
       "art-21",
       "Artículo 21."
     ]
+  ],
+  "pfib": [
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-72",
+      "Artículo 72. Planificación forestal."
+    ]
   ]
 };

@@ -82,5 +82,13 @@ window.BOE_SEARCH_SHARDS["pg"] = {
       "art-27",
       "Artículo 27. Planes de ordenación de los recursos turís"
     ]
+  ],
+  "pgif": [
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-76",
+      "Artículo 76. Planificación de la defensa contra incendi"
+    ]
   ]
 };

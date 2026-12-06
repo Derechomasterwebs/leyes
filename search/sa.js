@@ -13561,6 +13561,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-89",
       "Artículo 89. Políticas de prevención en materia de form"
+    ],
+    [
+      "BOE-A-1987-9475",
+      "title5",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-2023-2940",
+      "title2",
+      "art-39",
+      "Artículo 39. Obligaciones."
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title3",
+      "art-7",
+      "Artículo 7. Devengo."
     ]
   ],
   "salvaguardar": [
@@ -20425,6 +20443,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-34",
       "Artículo 34."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-61",
+      "Artículo 61. Movimientos de animales."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-107",
+      "Artículo 107. Centros de recuperación de fauna."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-82",
+      "Artículo 82. Hecho imponible."
     ]
   ],
   "sacrificio": [
@@ -21419,6 +21461,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title8",
+      "art-147",
+      "Artículo 147. Productos objeto de venta directa."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title8",
+      "art-85",
+      "Artículo 85. Cuota tributaria."
     ]
   ],
   "salado": [
@@ -21853,6 +21907,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-43",
       "Artículo 43. Corregulación y fomento de la autorregulac"
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Decreto Legislativo 1/2004"
     ]
   ],
   "sala": [
@@ -26829,6 +26889,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-17",
       "Artículo 17. Trabajo autónomo y emprendimiento."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "salariales": [
@@ -30299,6 +30365,48 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-197",
       "Artículo 197. Deber de conservación."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-29",
+      "Artículo 29. Atención sanitaria a personas intersexuale"
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title1",
+      "art-25",
+      "Artículo 25. Prescripción de las obligaciones."
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title3",
+      "art-69",
+      "Artículo 69. Competencias en materia de gestión de gast"
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title3",
+      "art-66",
+      "Artículo 66. Modificación de la demarcación."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-53",
+      "Artículo 53. Proposiciones en la licitación."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-125",
+      "Artículo 125. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-227",
+      "Artículo 227. Especialidades de los contratos de servic"
     ]
   ],
   "salario": [
@@ -31791,6 +31899,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title5",
+      "art-68",
+      "Artículo 68. Responsabilidad penal."
     ]
   ],
   "satisfaga": [
@@ -37271,6 +37385,42 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-62",
       "Artículo 62. Ocupación y expropiación."
+    ],
+    [
+      "BOE-A-2019-5579",
+      "title4",
+      "art-56",
+      "Artículo 56. Reducción de la generación eléctrica de or"
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title3",
+      "art-74",
+      "Artículo 74. Pagos a justificar."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title10",
+      "art-132",
+      "Artículo 132. Devengo."
+    ],
+    [
+      "BOE-A-2023-9958",
+      "title3",
+      "art-9",
+      "Artículo 9. Reparación de los daños."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-43",
+      "Artículo 43. Precio y financiación de los contratos."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-206",
+      "Artículo 206. Pliegos y anteproyecto de obra y explotac"
     ]
   ],
   "sancionarse": [
@@ -37819,6 +37969,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-71",
       "Artículo 71. Concurrencia de sanciones e instrucción de"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title4",
+      "art-130",
+      "Artículo 130. Concurrencia de sanciones."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title5",
+      "art-58",
+      "Artículo 58. Concurrencia con otros órdenes."
     ]
   ],
   "satisfactoria": [
@@ -38379,6 +38541,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title11",
+      "art-139",
+      "Artículo 139. Graduación de sanciones."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title8",
+      "art-127",
+      "Artículo 127. Identificación de los productos agrarios "
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-99",
+      "Artículo 99. Excepciones a las prohibiciones."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-9",
+      "Artículo 9. Excepciones al régimen general."
     ]
   ],
   "sancionaran": [
@@ -41757,6 +41943,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-87",
       "Artículo 87. Imputación de pérdidas."
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-10",
+      "Artículo 10. Tipos tributarios, cuotas fijas, devengo, "
+    ],
+    [
+      "BOE-A-2013-1927",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del Texto Refundido de las Dis"
     ]
   ],
   "satisfactorio": [
@@ -42323,6 +42521,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title6",
+      "art-108",
+      "Artículo 108. Unidad mínima de cultivo y forestal."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title3",
+      "art-29",
+      "Artículo 29. Responsabilidades y obligaciones."
     ]
   ],
   "salvaguardando": [
@@ -42631,6 +42847,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-8",
       "Artículo 8. Derechos de las personas voluntarias."
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title4",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "satisfacerla": [
@@ -45111,6 +45333,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores de la ley."
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title8",
+      "art-147",
+      "Artículo 147. Informes de auditoría."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-8",
+      "Artículo 8. Medios prohibidos."
     ]
   ],
   "satisfacerlas": [
@@ -45257,6 +45491,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-72",
       "Artículo 72. Extinción de la responsabilidad derivada d"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-75",
+      "Artículo 75. Procedimiento negociado sin convocatoria d"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title3",
+      "art-138",
+      "Artículo 138. Expediente de contratación de tramitación"
     ]
   ],
   "satisfactoriamente": [
@@ -45649,6 +45895,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-62",
       "Artículo 62. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-98",
+      "Artículo 98. Ofertas anormalmente bajas."
     ]
   ],
   "satisface": [
@@ -47925,6 +48177,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-10",
       "Artículo 10. Piezas de caza."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-51",
+      "Artículo 51. Propiedad de las piezas de caza."
     ]
   ],
   "sanatorios": [
@@ -48995,6 +49253,48 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-18",
       "Artículo 18. Modificación parcial de la Ley 6/2001, de "
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title2",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title2",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title6",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title10",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title16",
+      "art-250",
+      "Artículo 250. Cuota tributaria."
     ]
   ],
   "sabia": [
@@ -53807,6 +54107,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-24",
       "Artículo 24. Elección del síndico o síndica mayor."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title6",
+      "art-91",
+      "Artículo 91. Elecciones a rector o rectora."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title6",
+      "art-95",
+      "Artículo 95. Ceses y vacantes."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-67",
+      "Artículo 67. Información sobre las condiciones de subro"
     ]
   ],
   "salientes": [
@@ -56229,6 +56547,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-48",
       "Artículo 48. Tipicidad."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title11",
+      "art-134",
+      "Artículo 134. Infracciones administrativas."
     ]
   ],
   "salvado": [
@@ -56543,6 +56867,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-169",
       "Artículo 169. Responsabilidad de los interventores y or"
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title10",
+      "art-158",
+      "Artículo 158. Responsabilidad de los interventores y or"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title9",
+      "art-106",
+      "Artículo 106. Sujetos responsables."
     ]
   ],
   "saneen": [
@@ -59013,6 +59349,36 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-51",
       "Artículo 51. Actuaciones en el ámbito de la salud."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-34",
+      "Artículo 34. Servicios sanitarios."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-37",
+      "Artículo 37. Promoción de la salud y de los hábitos sal"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-40",
+      "Artículo 40. Atención a las personas mayores y al envej"
+    ],
+    [
+      "BOE-A-2026-423",
+      "title4",
+      "art-35",
+      "Artículo 35. Principios rectores de la actividad de reh"
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title2",
+      "art-1",
+      "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
     ]
   ],
   "sancionen": [
@@ -59171,6 +59537,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title10",
       "art-92",
       "Artículo 92. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title12",
+      "art-195",
+      "Artículo 195. Criterios de graduación y régimen de sanc"
     ]
   ],
   "sad": [
@@ -59383,6 +59755,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-36",
       "Artículo 36. Inspecciones y reconocimientos programados"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title2",
+      "art-76",
+      "Artículo 76. Diálogo competitivo."
     ]
   ],
   "sancionarla": [
@@ -60005,6 +60383,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title13",
       "art-128",
       "Artículo 128. Infracciones en materia de montes."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-83",
+      "Artículo 83. Usos admitidos de la biomasa."
     ]
   ],
   "santander": [
@@ -60549,6 +60939,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-106",
       "Artículo 106. Características del sistema de actuación "
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios inspiradores."
+    ],
+    [
+      "BOE-A-2026-423",
+      "title3",
+      "art-26",
+      "Artículo 26. Calidad de la vivienda."
     ]
   ],
   "salvamentos": [
@@ -60767,6 +61169,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-14",
       "Artículo 14. Municipios."
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title4",
+      "art-48",
+      "Artículo 48. Régimen de personal."
     ]
   ],
   "sacas": [
@@ -62787,6 +63195,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-151",
       "Artículo 151. Sanciones."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title11",
+      "art-76",
+      "Artículo 76. Cuantía de las sanciones."
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title11",
+      "art-84",
+      "Artículo 84. Cierre del establecimiento."
+    ],
+    [
+      "BOE-A-2007-15545",
+      "title4",
+      "art-36",
+      "Artículo 36. Sanciones."
     ]
   ],
   "sanos": [
@@ -63627,6 +64053,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-38",
       "Artículo 38. Medidas preventivas en materia de salud pú"
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title3",
+      "art-52",
+      "Artículo 52. Medios auxiliares de caza."
     ]
   ],
   "satisfacen": [
@@ -64935,6 +65367,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-60",
       "Artículo 60. Bonificaciones de la cuota para usos no do"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title11",
+      "art-170",
+      "Artículo 170. Cooperativismo agrario y sociedades agrar"
     ]
   ],
   "saldra": [
@@ -66245,6 +66683,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-69",
       "Artículo 69. Distritos sanitarios."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-49",
+      "Artículo 49. Promoción de la cultura."
     ]
   ],
   "salamanca": [
@@ -66991,6 +67435,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-67",
       "Artículo 67."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-26",
+      "Artículo 26. Humedal protegido."
     ]
   ],
   "saliera": [
@@ -67583,6 +68033,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-14",
       "Artículo 14. Establecimiento de líneas de interés estra"
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title5",
+      "art-37",
+      "Artículo 37. Exclusiones del horario comercial general."
     ]
   ],
   "sahagun": [
@@ -68267,6 +68723,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title29",
       "art-29-23",
       "Artículo 29.3-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title7",
+      "art-65",
+      "Artículo 65. Cuota tributaria."
     ]
   ],
   "sancionando": [
@@ -68391,6 +68853,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-43",
       "Artículo 43. Prohibiciones especiales."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-69",
+      "Artículo 69. Apoyo a los sectores agrícola, ganadero, p"
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "salmo": [
@@ -69141,6 +69621,36 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-27",
       "Artículo 27. Tramos de renta."
+    ],
+    [
+      "BOE-A-2019-3309",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos de familia monoparental y de fami"
+    ],
+    [
+      "BOE-A-2019-3309",
+      "title1",
+      "art-5",
+      "Artículo 5. Categoría de las familias monoparentales y "
+    ],
+    [
+      "BOE-A-2019-3309",
+      "title3",
+      "art-16",
+      "Artículo 16. Documentación general a aportar según la s"
+    ],
+    [
+      "BOE-A-2019-750",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley Foral 10/2010, de 10"
+    ],
+    [
+      "BOE-A-2019-750",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Texto Refundido de la Ley "
     ]
   ],
   "salina": [
@@ -69273,6 +69783,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title14",
       "art-147",
       "Artículo 147. Mejora de la conectividad del hábitat."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-226",
+      "Artículo 226. Cuota tributaria."
     ]
   ],
   "salinizacion": [
@@ -69551,6 +70067,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-11",
       "Artículo 11. Derivados cárnicos curado-madurados."
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "sagunto": [
@@ -69625,6 +70147,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-20",
       "Artículo 20. Montes Preservados."
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "saltacion": [
@@ -69789,6 +70323,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title2",
+      "art-26",
+      "Artículo 26. Humedal protegido."
     ]
   ],
   "salmueras": [
@@ -73047,6 +73587,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-113",
       "Artículo 113. Concepto y enumeración de los servicios g"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-42",
+      "Artículo 42. Gestión de subproductos de origen animal n"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title7",
+      "art-60",
+      "Artículo 60. Cuota tributaria."
     ]
   ],
   "salchicherias": [
@@ -73865,6 +74417,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "sadurni": [
@@ -74637,6 +75195,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-144",
       "Artículo 144. Inscripción de huella de carbono en el Si"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-170-bis",
+      "Artículo 170 bis. Beneficios fiscales."
     ]
   ],
   "salobrar": [
@@ -74881,6 +75445,60 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-48",
       "Artículo 48."
+    ]
+  ],
+  "satisficiese": [
+    [
+      "BOE-A-2019-13519",
+      "title4",
+      "art-129",
+      "Artículo 129. Sujetos responsables."
+    ]
+  ],
+  "sava": [
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-27",
+      "Artículo 27. Violencia en el ámbito familiar."
+    ],
+    [
+      "BOE-A-2018-1549",
+      "title3",
+      "art-43",
+      "Artículo 43. Medidas de asistencia en el ámbito de la A"
+    ]
+  ],
+  "sa01": [
+    [
+      "BOE-A-2020-5648",
+      "title3",
+      "art-10",
+      "Artículo 10. Donaciones para contribuir a la financiaci"
+    ]
+  ],
+  "salmonicolas": [
+    [
+      "BOE-A-2003-21941",
+      "title5",
+      "art-79",
+      "Artículo 79. Leves."
+    ]
+  ],
+  "saer": [
+    [
+      "BOE-A-2018-15238",
+      "title7",
+      "art-41",
+      "Artículo 41. Régimen jurídico del Sistema Andaluz de Em"
+    ]
+  ],
+  "sancionarles": [
+    [
+      "BOE-A-2003-5909",
+      "title7",
+      "art-116",
+      "Artículo 116. Deber de asistencia."
     ]
   ]
 };

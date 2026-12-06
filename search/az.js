@@ -3313,6 +3313,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title1",
       "art-82",
       "Artículo 82. Datos estadísticos."
+    ],
+    [
+      "BOE-A-2020-5648",
+      "title1",
+      "art-2",
+      "Artículo 2. Plazos de presentación e ingreso en periodo"
     ]
   ],
   "azucarar": [

@@ -4475,6 +4475,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title10",
       "art-66",
       "Artículo 66. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-184",
+      "Artículo 184. Anteproyecto de construcción y explotació"
     ]
   ],
   "tasa": [
@@ -6833,6 +6839,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-40",
       "Artículo 40. Medios de comunicación social."
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title6",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title6",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-2026-7559",
+      "title2",
+      "art-11",
+      "Artículo 11. Montes públicos. Dominio público forestal "
+    ],
+    [
+      "BOE-A-2026-423",
+      "title9",
+      "art-113",
+      "Artículo 113. Clasificación de las infracciones en mate"
     ]
   ],
   "tareas": [
@@ -10299,6 +10329,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title10",
       "art-65",
       "Artículo 65. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title8",
+      "art-178",
+      "Artículo 178. Alteración tácita."
     ]
   ],
   "tablon": [
@@ -11503,6 +11539,36 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-213",
       "Artículo 213. Mancomunidades de planificación general."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title2",
+      "art-15",
+      "Artículo 15. Procedimiento de alteración de términos mu"
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title2",
+      "art-43",
+      "Artículo 43. Funcionamiento de la Asamblea Vecinal."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title2",
+      "art-47",
+      "Artículo 47. Actas de las sesiones."
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title3",
+      "art-54",
+      "Artículo 54. Procedimiento de aprobación de los estatut"
+    ],
+    [
+      "BOE-A-2003-5909",
+      "title3",
+      "art-56",
+      "Artículo 56. Modificación de los estatutos."
     ]
   ],
   "tasacion": [
@@ -13767,6 +13833,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-46",
+      "Artículo 46. Medidas complementarias a la educación esc"
     ]
   ],
   "tabaquica": [
@@ -14461,6 +14533,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-42",
       "Artículo 42. Modificación de la Ley 13/1998, de 4 de ma"
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title2",
+      "art-4",
+      "Artículo 4. Conceptos y definiciones de labores del tab"
+    ],
+    [
+      "BOE-A-2011-2106",
+      "title6",
+      "art-12",
+      "Artículo 12. Tipos de gravamen."
     ]
   ],
   "tarifaria": [
@@ -16841,6 +16925,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-71",
       "Artículo 71. Concursos."
+    ],
+    [
+      "BOE-A-2025-2145",
+      "title2",
+      "art-51",
+      "Artículo 51. Especialidades para la declaración y aprob"
+    ],
+    [
+      "BOE-A-2025-2145",
+      "title2",
+      "art-64",
+      "Artículo 64. Efectos de la declaración de interés auton"
     ]
   ],
   "tasadora": [
@@ -17163,6 +17259,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-31",
       "Artículo 31. Incompatibilidades específicas."
+    ],
+    [
+      "BOE-A-2011-10542",
+      "title3",
+      "art-15",
+      "Artículo 15. Normas de gestión."
     ]
   ],
   "tarifa": [
@@ -18343,6 +18445,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-46",
       "Artículo 46. Objetivos de la formación y el aprendizaje"
+    ],
+    [
+      "BOE-A-2018-6001",
+      "title4",
+      "art-175",
+      "Artículo 175. Causas específicas de resolución del cont"
     ]
   ],
   "tasador": [
@@ -19411,6 +19519,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-88",
       "Artículo 88. Prevención y lucha contra la contaminación"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos y deberes agrarios de los propieta"
     ]
   ],
   "tarjetas": [
@@ -21769,6 +21883,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-68",
       "Artículo 68. Efectos del proceso de mejora de la estruc"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-69",
+      "Artículo 69. Concepto y clases de aprovechamientos fore"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-73",
+      "Artículo 73. Instrumentos de gestión forestal sostenibl"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-74",
+      "Artículo 74. Requisitos para aprovechamientos forestale"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-84",
+      "Artículo 84. Los gestores, la recogida, el tratamiento,"
     ]
   ],
   "tampones": [
@@ -26239,6 +26377,54 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-2",
       "Artículo 2. Objeto."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title2",
+      "art-20",
+      "Artículo 20. Personal investigador en formación."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title3",
+      "art-40",
+      "Artículo 40. Dedicación del profesorado universitario."
+    ],
+    [
+      "BOE-A-2026-6643",
+      "title9",
+      "art-116",
+      "Artículo 116. Requisitos generales."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-44",
+      "Artículo 44. Relevo generacional."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title5",
+      "art-49",
+      "Artículo 49. Promoción de la cultura."
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-61",
+      "Artículo 61. Atracción de inversiones y desarrollo de n"
+    ],
+    [
+      "BOE-A-2024-11191",
+      "title6",
+      "art-76",
+      "Artículo 76. Fomento del empleo y apoyo a la emprendedu"
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title9",
+      "art-53",
+      "Artículo 53. Fomento de la competitividad del comercio."
     ]
   ],
   "tamanos": [
@@ -27711,6 +27897,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-37",
       "Artículo 37. Créditos ampliables."
+    ],
+    [
+      "BOE-A-2007-3825",
+      "title2",
+      "art-56",
+      "Artículo 56. Créditos ampliables."
     ]
   ],
   "tapones": [
@@ -29963,6 +30155,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto y régimen jurídico de vivienda de "
+    ],
+    [
+      "BOE-A-2022-758",
+      "title5",
+      "art-45",
+      "Artículo 45. Devengo."
     ]
   ],
   "tasan": [
@@ -30593,6 +30791,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-35",
       "Artículo 35. Obligaciones formales de los operadores qu"
+    ],
+    [
+      "BOE-A-1986-14184",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "tarifarios": [
@@ -31191,6 +31395,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title10",
       "art-89",
       "Artículo 89. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-7",
+      "Artículo 7. Régimen general de protección."
     ]
   ],
   "tarifados": [
@@ -33383,6 +33593,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-23",
       "Artículo 23. Consejo de Archivos de la Comunidad de Mad"
+    ],
+    [
+      "BOE-A-2017-11320",
+      "title2",
+      "art-16",
+      "Artículo 16. Venta de productos y prestación de servici"
     ]
   ],
   "tarado": [
@@ -35713,6 +35929,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones y siglas."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-91",
+      "Artículo 91. Catálogo gallego de especies amenazadas."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-105",
+      "Artículo 105. Conservación ex situ de material biológic"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-106",
+      "Artículo 106. Acceso y utilización de los recursos gené"
     ]
   ],
   "tariamente": [
@@ -35947,6 +36187,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title31",
       "art-31-8",
       "Artículo 31.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title6",
+      "art-48",
+      "Artículo 48. Hecho imponible."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title6",
+      "art-50",
+      "Artículo 50. Cuota tributaria."
     ]
   ],
   "taludes": [
@@ -36099,6 +36351,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-23",
       "Artículo 23. Cierres."
+    ],
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-187",
+      "Artículo 187. Cuota tributaria."
     ]
   ],
   "tangil": [
@@ -36239,6 +36497,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-40",
       "Artículo 40. Examen técnico."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "tando": [
@@ -36643,6 +36913,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-6",
       "Artículo 6. Relaciones entre los Cuerpos de Policía de "
+    ],
+    [
+      "BOE-A-2005-13891",
+      "title2",
+      "art-17",
+      "Artículo 17. Activación de los Planes de protección civ"
+    ],
+    [
+      "BOE-A-2007-15545",
+      "title1",
+      "art-21",
+      "Artículo 21. Comisión Técnica de Atención y Gestión de "
     ]
   ],
   "tarifadas": [
@@ -36987,6 +37269,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-19",
       "Artículo 19. Zona de protección."
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-74",
+      "Artículo 74. Requisitos para aprovechamientos forestale"
+    ],
+    [
+      "BOE-A-2019-3911",
+      "title4",
+      "art-75",
+      "Artículo 75. Aprovechamientos forestales de carácter tr"
+    ],
+    [
+      "BOE-A-2025-2145",
+      "title1",
+      "art-8",
+      "Artículo 8. Tasas."
     ]
   ],
   "tablero": [
@@ -37249,6 +37549,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-89",
+      "Artículo 89. Régimen de protección general. Prohibicion"
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-103",
+      "Artículo 103. Taxidermia."
+    ],
+    [
+      "BOE-A-2003-21941",
+      "title2",
+      "art-15",
+      "Artículo 15. Naturalización de ejemplares de fauna silv"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title13",
+      "art-231",
+      "Artículo 231. Cuota tributaria."
     ]
   ],
   "taquigrafia": [
@@ -37733,6 +38057,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-108",
       "Artículo 108. Los bienes inmuebles del patrimonio etnol"
+    ],
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "tallada": [
@@ -37949,6 +38279,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-20",
       "Artículo 20. Exclusiones en el transporte internacional"
+    ],
+    [
+      "BOE-A-2022-758",
+      "title5",
+      "art-44",
+      "Artículo 44. Cuota tributaria."
     ]
   ],
   "taponara": [
@@ -39009,6 +39345,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-49",
       "Artículo 49. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2019-750",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley Foral 10/2010, de 10"
     ]
   ],
   "tamiento": [
@@ -39593,6 +39935,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-2019-13519",
+      "title3",
+      "art-103",
+      "Artículo 103. Taxidermia."
     ]
   ],
   "tar": [
@@ -39721,6 +40069,22 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-141",
       "Artículo 141. Transmisión de los terrenos."
+    ]
+  ],
+  "taraje": [
+    [
+      "BOE-A-1989-20636",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ]
+  ],
+  "tanganillo": [
+    [
+      "BOE-A-2003-21941",
+      "title5",
+      "art-76",
+      "Artículo 76. Leves."
     ]
   ]
 };
