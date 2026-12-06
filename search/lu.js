@@ -2651,6 +2651,60 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-280",
       "Artículo 280. Reparcelación urbanística: objetos."
+    ],
+    [
+      "BOE-A-2018-99",
+      "title3",
+      "art-26",
+      "Artículo 26. Participación de las cooperativas, las emp"
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title6",
+      "art-67",
+      "Artículo 67. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2026-15680",
+      "title5",
+      "art-22",
+      "Artículo 22. Financiación de las entidades representati"
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title4",
+      "art-40",
+      "Artículo 40. Criterios para el otorgamiento de ayudas."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title7",
+      "art-89-quater",
+      "Artículo 89 quáter. Efectos de los conciertos."
+    ],
+    [
+      "BOE-A-2025-22026",
+      "title2",
+      "art-7",
+      "Artículo 7. En suelo urbano y urbanizable."
+    ],
+    [
+      "BOE-A-2025-22026",
+      "title2",
+      "art-10",
+      "Artículo 10. Requisitos de los proyectos residenciales "
+    ],
+    [
+      "BOE-A-2025-22026",
+      "title2",
+      "art-14",
+      "Artículo 14. Requisitos de los proyectos residenciales "
+    ],
+    [
+      "BOE-A-2025-22026",
+      "title4",
+      "art-20",
+      "Articulo 20. Reservas de edificabilidad de uso residenc"
     ]
   ],
   "lugares": [
@@ -5891,6 +5945,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "lugano": [
@@ -6393,6 +6453,66 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-54",
       "Artículo 54. Deberes de las personas propietarias en ac"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-5",
+      "Artículo 5. Deducción autonómica por donaciones a deter"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-5-quater",
+      "Artículo 5 quater. Deducción autonómica por donaciones "
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-41",
+      "Artículo 41. Reducciones por adquisición de bienes y de"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-42",
+      "Artículo 42. Reducciones por adquisición de participaci"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-43",
+      "Artículo 43. Reducciones por adquisición de bienes y de"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-46",
+      "Artículo 46. Reducción por adquisición de bienes integr"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-47",
+      "Artículo 47. Reducción por adquisición de bienes integr"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-47-bis",
+      "Artículo 47 bis. Reducción por adquisiciones de terreno"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-49",
+      "Artículo 49. Concepto."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "lubricantes": [
@@ -7963,6 +8083,84 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-43",
       "Artículo 43. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-5-quater",
+      "Artículo 5 quater. Deducción autonómica por donaciones "
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-5-2",
+      "Artículo 5 sexties. Deducción por donaciones para palia"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-40",
+      "Artículo 40. Régimen general."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-51",
+      "Artículo 51. Tarifa."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-53",
+      "Artículo 53. Cuota bonificada."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-53-ter",
+      "Artículo 53 ter. Cuota líquida."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-54",
+      "Artículo 54. Deducciones autonómicas en las adquisicion"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-55",
+      "Artículo 55. Cuota a ingresar."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-56",
+      "Artículo 56. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title3",
+      "art-89",
+      "Artículo 89. Obligación de presentar otros documentos e"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title2",
+      "art-9",
+      "Artículo 9. Consejo Valenciano de Turismo."
+    ],
+    [
+      "BOE-A-2026-15680",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-16",
+      "Artículo 16. Acceso a la educación pública."
     ]
   ],
   "luminica": [
@@ -8025,6 +8223,90 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title7",
       "art-164",
       "Artículo 164. El procedimiento de comunicación previa."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-73",
+      "Artículo 73. Contenido y revisión de la autorización."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-84",
+      "Artículo 84. Contenido y revisión de la autorización."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-92",
+      "Artículo 92. Procedimiento de licencia ambiental."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-93",
+      "Artículo 93. Contenido de la licencia ambiental."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-121",
+      "Artículo 121. Objeto."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-122",
+      "Artículo 122. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-123",
+      "Artículo 123. Finalidad."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-124",
+      "Artículo 124. Competencias."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-125",
+      "Artículo 125. Zonificación lumínica."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-127",
+      "Artículo 127. Ordenación territorial y urbanística."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-128",
+      "Artículo 128. Memoria técnica de prevención de la conta"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title9",
+      "art-170",
+      "Artículo 170. Tipificación y sanción de infracciones gr"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title9",
+      "art-171",
+      "Artículo 171. Tipificación y sanción de infracciones le"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-40",
+      "Artículo 40. Alumbrado público."
     ]
   ],
   "lucrativamente": [
@@ -8509,6 +8791,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title4",
       "art-51",
       "Artículo 51. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title9",
+      "art-103",
+      "Artículo 103. Infracciones graves."
     ]
   ],
   "lucernarios": [
@@ -8797,6 +9085,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-60",
       "Artículo 60. Empobrecimiento infantil."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones básicas."
     ]
   ],
   "ludicas": [
@@ -8901,6 +9195,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title14",
       "art-144",
       "Artículo 144. Gestión de caudales y volúmenes hidráulic"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-26",
+      "Artículo 26. Clasificación de las empresas turísticas."
     ]
   ],
   "lujo": [
@@ -9199,6 +9499,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-9",
       "Artículo 9. Concepto."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-61",
+      "Artículo 61. Centros turísticos de recreo, deportivos, "
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-92",
+      "Artículo 92. Tratamiento de la bolsa de plazas, fondos "
     ]
   ],
   "lusitania": [
@@ -9413,6 +9725,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title12",
       "art-114",
       "Artículo 114. Artes de pesca prohibidas."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-109",
+      "Artículo 109. Ámbito de aplicación."
     ]
   ],
   "luna": [
@@ -9699,6 +10017,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title4",
       "art-52",
       "Artículo 52. Formalización de la comunicación."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-109",
+      "Artículo 109. Ámbito de aplicación."
     ]
   ],
   "luto": [
@@ -9873,6 +10197,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-169",
       "Artículo 169. Modificación de la Ley 6/2001 (ordenación"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-124",
+      "Artículo 124. Competencias."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-139",
+      "Artículo 139. Reglamento de circulación."
     ]
   ],
   "luminosamente": [
@@ -10685,6 +11027,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title12",
       "art-116",
       "Artículo 116. Cebos y señuelos prohibidos."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-124",
+      "Artículo 124. Competencias."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-127",
+      "Artículo 127. Ordenación territorial y urbanística."
     ]
   ],
   "luchan": [
@@ -10733,6 +11087,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title9",
       "art-165",
       "Artículo 165. Muerte o extinción de las personas respon"
+    ],
+    [
+      "BOE-A-2020-11724",
+      "title7",
+      "art-40",
+      "Artículo 40. Sujetos responsables de las infracciones."
     ]
   ],
   "luga": [

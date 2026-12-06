@@ -12835,6 +12835,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-107",
       "Artículo 107. Sanciones administrativas."
+    ],
+    [
+      "BOE-A-2020-11724",
+      "title7",
+      "art-33",
+      "Artículo 33. Obligaciones del promotor. Fianzas y segur"
     ]
   ],
   "mientras": [
@@ -15627,6 +15633,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-10",
       "Artículo 10. Contenido de los planes de integración."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title3",
+      "art-15",
+      "Artículo 15. Criterios de zonificación del riesgo de de"
     ]
   ],
   "migratoria": [
@@ -15863,6 +15875,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-20",
       "Artículo 20. Competencias del departamento que tiene as"
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title3",
+      "art-15",
+      "Artículo 15. Criterios de zonificación del riesgo de de"
     ]
   ],
   "migratorios": [
@@ -16105,6 +16123,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title10",
       "art-89",
       "Artículo 89. Especies de interés preferente."
+    ],
+    [
+      "BOE-A-2018-99",
+      "title2",
+      "art-7",
+      "Artículo 7. Prioridades de la cooperación internacional"
     ]
   ],
   "micromodulos": [
@@ -23095,6 +23119,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-96",
       "Artículo 96. Contenido."
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title2",
+      "art-24",
+      "Artículo 24. Modificación temporal de trazado de la vía"
+    ],
+    [
+      "BOE-A-2014-655",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "minerales": [
@@ -25977,6 +26013,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de la Ley de Patrimonio Cultural de "
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "mixtos": [
@@ -28227,6 +28269,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-57",
       "Artículo 57. Constitución de los grupos políticos insul"
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title6",
+      "art-82",
+      "Artículo 82. Entes instrumentales del área metropolitan"
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title6",
+      "art-87",
+      "Artículo 87. La coordinación autonómica de las áreas me"
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title7",
+      "art-111",
+      "Artículo 111. Objeto y contenido."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-37",
+      "Artículo 37. Regeneración urbana."
     ]
   ],
   "minoraran": [
@@ -28831,6 +28897,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-561-34",
       "Artículo 561-34. El usufructo de participaciones en fon"
+    ],
+    [
+      "BOE-A-1995-4814",
+      "title2",
+      "art-5",
+      "Artículo 5. Programas formativos."
     ]
   ],
   "mitigacion": [
@@ -31501,6 +31573,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title10",
       "art-367",
       "Artículo 367. En actuaciones constructivas o transforma"
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title3",
+      "art-8-bis",
+      "Artículo 8 bis. Régimen de protección preventiva."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title4",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "minusvalia": [
@@ -32247,6 +32331,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Texto Refundido de las dis"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-6",
+      "Artículo 6. Deducción autonómica para los declarantes c"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-22",
+      "Artículo 22. Reducción por discapacidad."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-53-bis",
+      "Artículo 53 bis. Bonificación autonómica por las donaci"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-36",
+      "Artículo 36. Compatibilidad de distintos tipos o grupos"
     ]
   ],
   "minorias": [
@@ -32549,6 +32657,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-86",
       "Artículo 86. Régimen general de funcionamiento."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title3",
+      "art-19",
+      "Artículo 19. Obligaciones."
+    ],
+    [
+      "BOE-A-1995-4814",
+      "title2",
+      "art-5",
+      "Artículo 5. Programas formativos."
     ]
   ],
   "microfilmes": [
@@ -32849,6 +32969,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title20",
       "art-20-4",
       "Artículo 20.1-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title10",
+      "art-50",
+      "Artículo 50. Infracciones leves."
     ]
   ],
   "minoraciones": [
@@ -35685,6 +35811,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-41",
       "Artículo 41. L'Acadèmia Valenciana de la Llengua."
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title1",
+      "art-8",
+      "Artículo 8. Fondo Documental y Catálogo de Vías Pecuari"
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title2",
+      "art-21",
+      "Artículo 21. Procedimiento para el cambio de denominaci"
     ]
   ],
   "mic": [
@@ -35711,6 +35849,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title9",
       "art-77",
       "Artículo 77. Evaluación y seguimiento."
+    ],
+    [
+      "BOE-A-2007-6118",
+      "title3",
+      "art-25",
+      "Artículo 25. El pleno."
     ]
   ],
   "misiones": [
@@ -36891,6 +37035,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-23",
       "Artículo 23. Cuantía de la prestación económica."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-39",
+      "Artículo 39. Cuota a ingresar."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-55",
+      "Artículo 55. Cuota a ingresar."
     ]
   ],
   "migracion": [
@@ -37367,6 +37523,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title14",
       "art-144",
       "Artículo 144. Gestión de caudales y volúmenes hidráulic"
+    ],
+    [
+      "BOE-A-2005-12100",
+      "title2",
+      "art-12",
+      "Artículo 12. El órgano de la Generalitat competente en "
+    ],
+    [
+      "BOE-A-2005-12100",
+      "title4",
+      "art-55",
+      "Artículo 55. Nuevas tecnologías."
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
     ]
   ],
   "minoria": [
@@ -39579,6 +39753,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title26",
       "art-26-16",
       "Artículo 26.3-5 Cuota líquida."
+    ],
+    [
+      "BOE-A-2012-9062",
+      "title3",
+      "art-11",
+      "Artículo 11. Medidas de impulso a la financiación de lo"
+    ],
+    [
+      "BOE-A-2012-9062",
+      "title4",
+      "art-15",
+      "Artículo 15. Jóvenes emprendedores."
     ]
   ],
   "miento": [
@@ -40569,6 +40755,42 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-73",
       "Artículo 73. Fomento de la inscripción en el registro d"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title5",
+      "art-144",
+      "Artículo 144. Inscripción de huella de carbono en el Si"
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title3",
+      "art-33",
+      "Artículo 33. Fondo de Prevención y Gestión de Residuos."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title3",
+      "art-19",
+      "Artículo 19. La infraestructura verde de la Huerta de V"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-95",
+      "Artículo 95. Objetivos."
+    ],
+    [
+      "BOE-A-2020-11724",
+      "title5",
+      "art-24",
+      "Artículo 24. Condicionantes ambientales."
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title5",
+      "art-39",
+      "Artículo 39. Evaluación de repercusiones."
     ]
   ],
   "minimamente": [
@@ -40777,6 +40999,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-62",
       "Artículo 62. Adición de un capítulo XVII al título XII "
+    ],
+    [
+      "BOE-A-2012-9062",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "minimizacion": [
@@ -41295,6 +41523,60 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title8",
       "art-118",
       "Artículo 118."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-123",
+      "Artículo 123. Finalidad."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title5",
+      "art-145",
+      "Artículo 145. Distintivo de calidad ambiental de la Adm"
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title3",
+      "art-22",
+      "Artículo 22. Medidas de prevención, reutilización y dis"
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title5",
+      "art-40",
+      "Artículo 40. Obligaciones de los productores de residuo"
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title5",
+      "art-42",
+      "Artículo 42. Estudios de minimización de la producción "
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-30",
+      "Artículo 30. Registro Valenciano de Iniciativas de Camb"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title5",
+      "art-78",
+      "Artículo 78. Recursos hídricos."
+    ],
+    [
+      "BOE-A-2025-720",
+      "title4",
+      "art-67",
+      "Artículo 67. Uso de algoritmos y de inteligencia artifi"
     ]
   ],
   "microrredes": [
@@ -42073,6 +42355,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por servicios prestados en materia de"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title2",
+      "art-22",
+      "Artículo 22. Ámbito de aplicación de la evaluación ambi"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title2",
+      "art-45",
+      "Artículo 45. Evaluación ambiental de los instrumentos d"
+    ],
+    [
+      "BOE-A-2020-11724",
+      "title4",
+      "art-12",
+      "Artículo 12. Ámbito de aplicación de la evaluación ambi"
     ]
   ],
   "minoritarios": [
@@ -42771,6 +43071,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-100",
       "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title4",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "minorados": [
@@ -44751,6 +45057,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "mililitro": [
@@ -46251,6 +46569,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto, finalidad y objetivos."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-40",
+      "Artículo 40. Alumbrado público."
     ]
   ],
   "minuto": [
@@ -46795,6 +47119,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-20",
       "Artículo 20. Perspectiva climática en los instrumentos "
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title3",
+      "art-21",
+      "Artículo 21. Protección del medio ambiente."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-37",
+      "Artículo 37. Regeneración urbana."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title4",
+      "art-182",
+      "Artículo 182. Objetivos."
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title10",
+      "art-55",
+      "Artículo 55. Gradación de las sanciones."
     ]
   ],
   "minimizados": [
@@ -46895,6 +47243,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-30",
       "Artículo 30. Deportes."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title5",
+      "art-30",
+      "Artículo 30. Características y delimitación de los encl"
     ]
   ],
   "mida": [
@@ -47295,6 +47649,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-28",
       "Artículo 28. Estructuras paritarias sectoriales."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title6",
+      "art-48",
+      "Artículo 48. Sistema de inteligencia turística y transf"
+    ],
+    [
+      "BOE-A-2012-9062",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines."
+    ],
+    [
+      "BOE-A-2012-9062",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-720",
+      "title3",
+      "art-30",
+      "Artículo 30. Modificación de la Ley 2/2012, de 4 de abr"
     ]
   ],
   "minoritarias": [
@@ -47667,6 +48045,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title12",
       "art-125",
       "Artículo 125. Medidas específicas para los eventos depo"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-111",
+      "Artículo 111. La Red de Vigilancia y Control de la Cali"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title7",
+      "art-57",
+      "Artículo 57. Sostenibilidad e integración paisajística."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-44",
+      "Artículo 44. Preferencia de las energías renovables."
     ]
   ],
   "mimeticas": [
@@ -48317,6 +48713,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title11",
       "art-93",
       "Artículo 93. Clasificación de las masas de agua por su "
+    ],
+    [
+      "BOE-A-2026-15680",
+      "title2",
+      "art-5",
+      "Artículo 5. Actividades del tercer sector social."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-16",
+      "Artículo 16. Acceso a la educación pública."
     ]
   ],
   "mitos": [
@@ -48831,6 +49239,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-75",
       "Artículo 75. Concepto."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title6",
+      "art-54",
+      "Artículo 54. Valorización en antiguas canteras sin plan"
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title2",
+      "art-24",
+      "Artículo 24. Modificación temporal de trazado de la vía"
+    ],
+    [
+      "BOE-A-2025-720",
+      "title3",
+      "art-52",
+      "Artículo 52. Modificación de la Ley 10/2014, de 1 de oc"
     ]
   ],
   "mino": [
@@ -49283,6 +49709,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-46",
       "Artículo 46. Del codesarrollo."
+    ],
+    [
+      "BOE-A-2018-99",
+      "title2",
+      "art-5",
+      "Artículo 5. Los instrumentos de la cooperación internac"
     ]
   ],
   "midan": [
@@ -49391,6 +49823,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-4",
       "Artículo 4. Características de los productos terminados"
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "minoradas": [
@@ -50697,6 +51135,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-176",
       "Artículo 176. Protección de espacios naturales y declar"
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title5",
+      "art-37",
+      "Artículo 37. Zonas de especial protección para las aves"
     ]
   ],
   "minos": [
@@ -51523,6 +51967,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Órgano competente para la declaración de la"
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title2",
+      "art-10",
+      "Artículo 10. Participación ciudadana y colaboración con"
     ]
   ],
   "mintur": [
@@ -52641,6 +53091,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-55",
       "Artículo 55. Difusión del conocimiento y sensibilizació"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-37",
+      "Artículo 37. Regeneración urbana."
     ]
   ],
   "microelectronica": [
@@ -52937,6 +53393,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-27",
       "Artículo 27. Composición del Consejo Canario de Cultura"
+    ],
+    [
+      "BOE-A-2007-6118",
+      "title1",
+      "art-2",
+      "Artículo 2. El Sistema Universitario Valenciano."
     ]
   ],
   "milagros": [
@@ -53945,6 +54407,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "articulo-segundo-modificacion-del-plan-general-de-contabilid",
       "Artículo segundo. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-100",
+      "Artículo 100. Implantación y renovación del plan de cir"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title4",
+      "art-181",
+      "Artículo 181. Principios."
     ]
   ],
   "mitma": [
@@ -54237,6 +54711,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-15",
       "Artículo 15. Alcance de la contribución financiera de l"
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title3",
+      "art-24",
+      "Artículo 24. Regulación relativa a otros productos."
     ]
   ],
   "mitigando": [
@@ -54685,6 +55171,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-6",
       "Artículo 6. Participación de los profesionales sanitari"
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title5",
+      "art-39",
+      "Artículo 39. Evaluación de repercusiones."
     ]
   ],
   "mitigados": [
@@ -55153,6 +55645,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-18",
       "Artículo 18. Perspectiva climática en los instrumentos "
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title3",
+      "art-24",
+      "Artículo 24. Perspectiva climática en los instrumentos "
     ]
   ],
   "microbiota": [
@@ -55905,6 +56403,70 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-52",
       "Artículo 52. Colecciones."
+    ]
+  ],
+  "milenaria": [
+    [
+      "BOE-A-2018-5394",
+      "title2",
+      "art-8",
+      "Artículo 8. El Tribunal de las Aguas de la Vega de Valè"
+    ]
+  ],
+  "mimetica": [
+    [
+      "BOE-A-2018-5394",
+      "title3",
+      "art-20",
+      "Artículo 20. El paisaje de la Huerta de València."
+    ]
+  ],
+  "mini": [
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-41",
+      "Artículo 41. Definición."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-42",
+      "Artículo 42. Competencias, autorización y requisitos de"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-78",
+      "Artículo 78. Regla general."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-87",
+      "Artículo 87. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-88",
+      "Artículo 88. Infracciones graves."
+    ]
+  ],
+  "microfisuras": [
+    [
+      "BOE-A-2014-655",
+      "title5",
+      "art-58",
+      "Artículo 58. Revisiones de las actividades itinerantes."
+    ]
+  ],
+  "minimizada": [
+    [
+      "BOE-A-1997-18197",
+      "title3",
+      "art-19",
+      "Artículo 19. Clases de usos."
     ]
   ]
 };

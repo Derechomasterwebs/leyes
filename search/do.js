@@ -109,6 +109,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-79",
       "Artículo 79. Competencias del Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-2012-9062",
+      "title3",
+      "art-11",
+      "Artículo 11. Medidas de impulso a la financiación de lo"
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title6",
+      "art-70",
+      "Artículo 70. Financiación de los servicios sociales com"
     ]
   ],
   "doce": [
@@ -6167,6 +6179,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-566-4",
       "Artículo 566-4. Contenido general del derecho de servid"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title3",
+      "art-20",
+      "Artículo 20. El paisaje de la Huerta de València."
+    ],
+    [
+      "BOE-A-1995-4814",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad y objetivos."
     ]
   ],
   "documentos": [
@@ -8363,6 +8387,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-12-bis",
       "Artículo 12 bis. Bonificaciones en la cuota."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-46",
+      "Artículo 46. Reducción por adquisición de bienes integr"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-47",
+      "Artículo 47. Reducción por adquisición de bienes integr"
+    ],
+    [
+      "BOE-A-2005-12100",
+      "title3",
+      "art-31",
+      "Artículo 31. El Arxiu Històric de la Comunitat Valencia"
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title5",
+      "art-38",
+      "Artículo 38. Régimen aplicable a las donaciones que se "
     ]
   ],
   "donaciones": [
@@ -12867,6 +12915,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-43",
       "Artículo 43. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title3",
+      "art-15",
+      "Artículo 15. Criterios de zonificación del riesgo de de"
     ]
   ],
   "domicilio": [
@@ -14617,6 +14671,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-15",
       "Artículo 15. Nombramiento de personal estatutario de ca"
+    ],
+    [
+      "BOE-A-2018-16342",
+      "title3",
+      "art-17",
+      "Artículo 17. Descripción del sistema."
     ]
   ],
   "dotaran": [
@@ -15135,6 +15195,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-20",
       "Artículo 20. Personal."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title4",
+      "art-183",
+      "Artículo 183. Fomento de la movilidad no motorizada."
     ]
   ],
   "doctorado": [
@@ -17253,6 +17319,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-29",
       "Artículo 29. Contratos para personas investigadoras dis"
+    ],
+    [
+      "BOE-A-2007-6118",
+      "title2",
+      "art-8",
+      "Artículo 8. Normas generales."
     ]
   ],
   "doctora": [
@@ -23079,6 +23151,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-32",
       "Artículo 32. Personal inspector."
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title4",
+      "art-48",
+      "Artículo 48. Efectos de la autorización."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-46",
+      "Artículo 46. Competencias, autorización y requisitos."
     ]
   ],
   "domingos": [
@@ -24027,6 +24111,36 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-113",
       "Artículo 113."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad y objetivos."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title3",
+      "art-31",
+      "Artículo 31. Centros de reciclaje municipales."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title5",
+      "art-51",
+      "Artículo 51. Movimiento de residuos en las Illes Balear"
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title2",
+      "art-34",
+      "Artículo 34. Servicios mínimos obligatorios."
     ]
   ],
   "dotados": [
@@ -25759,6 +25873,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-100",
       "Artículo 100. Determinaciones sobre uso turístico."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-34",
+      "Artículo 34. Requisitos de carácter general."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-50",
+      "Artículo 50. Requisitos para la comercialización."
     ]
   ],
   "dota": [
@@ -26175,6 +26301,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-84",
       "Artículo 84. Principios de la gestión económico-financi"
+    ],
+    [
+      "BOE-A-2025-720",
+      "title3",
+      "art-39",
+      "Artículo 39. Modificaciones de la Ley 3/2007, de 27 de "
+    ],
+    [
+      "BOE-A-2025-720",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificaciones de la Ley 6/1997, de 8 de j"
     ]
   ],
   "dotada": [
@@ -26909,6 +27047,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-34",
       "Artículo 34. Cambio de uso de terciario a residencial."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title2",
+      "art-6",
+      "Artículo 6. Creación y adscripción."
     ]
   ],
   "dolor": [
@@ -28685,6 +28829,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificación de la Ley 9/2006, de 11 de dic"
+    ],
+    [
+      "BOE-A-2006-680",
+      "title1",
+      "art-2",
+      "Artículo 2. Abogacía General de la Generalitat."
     ]
   ],
   "documentales": [
@@ -29673,6 +29823,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
       "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligación de inscripción, organización y "
     ]
   ],
   "dotarse": [
@@ -30185,6 +30341,48 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-40",
       "Artículo 40. Abandono de energías de origen fósil por p"
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title1",
+      "art-6",
+      "Artículo 6. Clases de carreteras."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title2",
+      "art-7",
+      "Artículo 7. Objetivos generales de la creación o supres"
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title2",
+      "art-31",
+      "Artículo 31. Comisiones municipales."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title8",
+      "art-141",
+      "Artículo 141. Otras formas de participación ciudadana."
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title3",
+      "art-24",
+      "Artículo 24. Creación y gestión del programa de concert"
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title4",
+      "art-30",
+      "Artículo 30. Dotación de los fondos."
+    ],
+    [
+      "BOE-A-2015-9726",
+      "title3",
+      "art-15",
+      "Artículo 15. La relación de la Administración de la Gen"
     ]
   ],
   "documentar": [
@@ -30931,6 +31129,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-59",
       "Artículo 59. Medidas cautelares en la ejecución de obra"
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title9",
+      "art-75",
+      "Artículo 75. Actas de inspección."
     ]
   ],
   "domiciliado": [
@@ -31509,6 +31713,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-55",
       "Artículo 55. Bonificaciones de la cuota para usos domés"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-74-bis",
+      "Artículo 74 bis. Autorizaciones."
     ]
   ],
   "domiciliados": [
@@ -32123,6 +32333,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-14",
       "Artículo 14. Modificación de la Ley 13/2007, de 17 de m"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-59-bis",
+      "Artículo 59 bis. Garantía de los viajes vinculados."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-28",
+      "Artículo 28. Transporte regular en condiciones especial"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-74-ter",
+      "Artículo 74 ter. Condiciones de prestación del servicio"
     ]
   ],
   "dolencia": [
@@ -32577,6 +32805,42 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-38-quater",
       "Artículo 38 quater. Declaración de inhabitabilidad."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title3",
+      "art-28",
+      "Artículo 28. Sistemas de responsabilidad ampliada del p"
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title3",
+      "art-31",
+      "Artículo 31. Centros de reciclaje municipales."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-19",
+      "Artículo 19. Acceso a los servicios sociales públicos."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title2",
+      "art-21",
+      "Artículo 21. Prestaciones técnicas."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title2",
+      "art-23",
+      "Artículo 23. Prestaciones tecnológicas."
     ]
   ],
   "domiciliada": [
@@ -33299,6 +33563,78 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-37",
       "Artículo 37. Deducciones autonómicas para adquisiciones"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-7",
+      "Artículo 7. Deducción autonómica en concepto de inversi"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-11",
+      "Artículo 11. Tipo de gravamen reducido aplicable a la t"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-28",
+      "Artículo 28. Reducción en las adquisiciones de dinero p"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-28-bis",
+      "Artículo 28 bis. Reducción en las adquisiciones de bien"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-28-ter",
+      "Artículo 28 ter. Reducciones en las adquisiciones de bi"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-45",
+      "Artículo 45. Reducción en las donaciones dinerarias de "
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-45-bis",
+      "Artículo 45 bis. Reducción en las donaciones dinerarias"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-45-ter",
+      "Artículo 45 ter. Reducción en las donaciones dinerarias"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-49",
+      "Artículo 49. Condiciones generales de prestación del se"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-69",
+      "Artículo 69. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-74-ter",
+      "Artículo 74 ter. Condiciones de prestación del servicio"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-74-quater",
+      "Artículo 74 quater. Especificaciones técnicas de los ve"
     ]
   ],
   "documentaran": [
@@ -33883,6 +34219,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-62",
       "Artículo 62. Desmontado y desplazamiento de estructuras"
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title5",
+      "art-51",
+      "Artículo 51. Movimiento de residuos en las Illes Balear"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-100",
+      "Artículo 100. Implantación y renovación del plan de cir"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-146",
+      "Artículo 146. Defensa de las infraestructuras ferroviar"
     ]
   ],
   "doloso": [
@@ -37621,6 +37975,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title9",
       "art-349",
       "Artículo 349. Requisitos y normativa aplicable."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title5",
+      "art-49-bis",
+      "Artículo 49 bis."
     ]
   ],
   "documentada": [
@@ -38229,6 +38589,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-26",
       "Artículo 26. Junta de Expurgo de Documentos Judiciales "
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title3",
+      "art-79",
+      "Artículo 79. Obligaciones de los notarios."
+    ],
+    [
+      "BOE-A-2026-15680",
+      "title5",
+      "art-21",
+      "Artículo 21. Condiciones del personal de las entidades "
     ]
   ],
   "dolosa": [
@@ -39969,6 +40341,48 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-38",
       "Artículo 38. Criterios generales de intervención."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-16",
+      "Artículo 16. Tipo de gravamen reducido aplicable a las "
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-18",
+      "Artículo 18. Tipo de gravamen reducido aplicable a las "
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-19-bis",
+      "Artículo 19 bis. Tipo de gravamen reducido aplicable en"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-19-ter",
+      "Artículo 19 ter. Bonificación autonómica por escrituras"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-19-quater",
+      "Artículo 19 quater. Bonificación autonómica en escritur"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-19-quinquies",
+      "Artículo 19 quinquies. Bonificación autonómica en escri"
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title6",
+      "art-60",
+      "Artículo 60. Procedimiento de inspección de la segurida"
     ]
   ],
   "dominante": [
@@ -43001,6 +43415,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-215",
       "Artículo 215. Contenido de la memoria de gestión."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title2",
+      "art-12",
+      "Artículo 12. Competencias de los municipios."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title3",
+      "art-30",
+      "Artículo 30. Compostaje doméstico y comunitario."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-19",
+      "Artículo 19. Acceso a los servicios sociales públicos."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title2",
+      "art-20",
+      "Artículo 20. Obligaciones de los titulares de las activ"
     ]
   ],
   "doctrinal": [
@@ -43077,6 +43515,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title10",
       "art-310",
       "Artículo 310. Medidas para garantizar la calidad de la "
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title2",
+      "art-13",
+      "Artículo 13. Clasificación y sus efectos."
     ]
   ],
   "dotado": [
@@ -47691,6 +48135,48 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Texto Refundido de las dis"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-43",
+      "Artículo 43. Reducciones por adquisición de bienes y de"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-44",
+      "Artículo 44. Regla de mantenimiento de la adquisición."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-45",
+      "Artículo 45. Reducción en las donaciones dinerarias de "
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-45-bis",
+      "Artículo 45 bis. Reducción en las donaciones dinerarias"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-45-ter",
+      "Artículo 45 ter. Reducción en las donaciones dinerarias"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-48",
+      "Artículo 48. Reducción por adquisición de vivienda habi"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-50",
+      "Artículo 50. Reducción en las donaciones dinerarias a f"
     ]
   ],
   "donativo": [
@@ -47917,6 +48403,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-12-bis",
       "Artículo 12 bis. Bonificaciones en la cuota."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-45",
+      "Artículo 45. Reducción en las donaciones dinerarias de "
     ]
   ],
   "donataria": [
@@ -48003,6 +48495,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-10-bis",
       "Artículo 10 bis. Reducciones en transmisiones inter viv"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-5",
+      "Artículo 5. Deducción autonómica por donaciones a deter"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-5-quater",
+      "Artículo 5 quater. Deducción autonómica por donaciones "
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-45-ter",
+      "Artículo 45 ter. Reducción en las donaciones dinerarias"
     ]
   ],
   "doblemente": [
@@ -48433,6 +48943,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-86",
       "Artículo 86. Régimen de cobros y pagos."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-108",
+      "Artículo 108. Bonificaciones."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-110",
+      "Artículo 110. Padrón."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-111",
+      "Artículo 111. Pago y domiciliación."
     ]
   ],
   "dolencias": [
@@ -48713,6 +49241,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-59",
       "Artículo 59. Investigación de la propiedad."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title5",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title5",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-27",
+      "Artículo 27. Registros de empresas, actividades y estab"
     ]
   ],
   "documentes": [
@@ -49049,6 +49595,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-47",
       "Artículo 47. Criterios generales de intervención."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-54",
+      "Artículo 54. Deducciones autonómicas en las adquisicion"
     ]
   ],
   "dolosas": [
@@ -49099,6 +49651,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title11",
       "art-371",
       "Artículo 371. Concepto de infracción."
+    ],
+    [
+      "BOE-A-2018-16342",
+      "title4",
+      "art-41",
+      "Artículo 41. De las infracciones y su clasificación."
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title10",
+      "art-49",
+      "Artículo 49. Infracciones y régimen de responsabilidad."
     ]
   ],
   "documentandose": [
@@ -49309,6 +49873,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-109",
       "Artículo 109. Definición de museo."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title8",
+      "art-92-ter",
+      "Artículo 92 ter. Actas, informes y certificaciones."
     ]
   ],
   "domiciliarias": [
@@ -50891,6 +51461,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-7",
       "Artículo 7. Comunidades de ayuda mutua."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-129",
+      "Artículo 129. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-130",
+      "Artículo 130. Competencias."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "donantes": [
@@ -51577,6 +52165,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-99",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2018-99",
+      "title2",
+      "art-6",
+      "Artículo 6. Modalidades de la cooperación internacional"
     ]
   ],
   "dote": [
@@ -52161,6 +52761,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-14",
       "Artículo 14. Ordenación de los recursos humanos en los "
+    ],
+    [
+      "BOE-A-1997-18197",
+      "title3",
+      "art-20",
+      "Artículo 20. Tipos de actuaciones."
     ]
   ],
   "dor": [
@@ -52617,6 +53223,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-300",
       "Artículo 300. Enajenación de los bienes."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title3",
+      "art-22",
+      "Artículo 22. Usos y actividades permitidas en la Huerta"
+    ],
+    [
+      "BOE-A-2025-22026",
+      "title2",
+      "art-12",
+      "Artículo 12. Requisito previo a la presentación de proy"
+    ],
+    [
+      "BOE-A-2025-22026",
+      "title4",
+      "art-20",
+      "Articulo 20. Reservas de edificabilidad de uso residenc"
     ]
   ],
   "doctoradas": [
@@ -53139,6 +53763,36 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-315",
       "Artículo 315. Modalidades de las actuaciones de dotació"
+    ],
+    [
+      "BOE-A-2024-15001",
+      "title1",
+      "articulo-segundo-regimen-especial-de-cambio-de-uso-en-los-su",
+      "Artículo segundo. Régimen especial de cambio de uso en "
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title5",
+      "art-35",
+      "Artículo 35. Estándares urbanísticos."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-55",
+      "Artículo 55. Aprovechamiento de los grandes aparcamient"
+    ],
+    [
+      "BOE-A-2025-22026",
+      "title2",
+      "art-7",
+      "Artículo 7. En suelo urbano y urbanizable."
+    ],
+    [
+      "BOE-A-2025-22026",
+      "title2",
+      "art-10",
+      "Artículo 10. Requisitos de los proyectos residenciales "
     ]
   ],
   "dorado": [
@@ -53405,6 +54059,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación del artículo 2 del texto refu"
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title3",
+      "art-23",
+      "Artículo 23. Regulación relativa a los productos de un "
     ]
   ],
   "docup": [
@@ -55475,6 +56135,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-71",
       "Artículo 71. Asentamientos en suelo rústico."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-130",
+      "Artículo 130. Zona de dominio público."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title4",
+      "art-32",
+      "Artículo 32."
     ]
   ],
   "dorso": [
@@ -56405,6 +57083,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-47-bis",
       "Artículo 47 bis. Pago y domiciliación."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-111",
+      "Artículo 111. Pago y domiciliación."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-61",
+      "Artículo 61. Régimen jurídico."
     ]
   ],
   "domicilie": [
@@ -56529,6 +57219,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento General sobre i"
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title1",
+      "art-7",
+      "Artículo 7. Derechos de las personas destinatarias de l"
     ]
   ],
   "dobladas": [
@@ -56555,6 +57251,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-621-8",
       "Artículo 621-8. Arras."
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title3",
+      "art-17",
+      "Artículo 17. Actividad de las empresas distribuidoras."
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title3",
+      "art-18",
+      "Artículo 18. Garantía de acceso lingüístico."
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title4",
+      "art-38",
+      "Artículo 38. Criterios para el otorgamiento de las ayud"
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title6",
+      "art-50",
+      "Artículo 50. Infracciones."
     ]
   ],
   "domesticidad": [
@@ -56595,6 +57315,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-14",
       "Artículo 14. Normas generales."
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title2",
+      "art-8",
+      "Artículo 8. Colaboración entre la Generalidad y los gob"
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title3",
+      "art-18",
+      "Artículo 18. Garantía de acceso lingüístico."
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title4",
+      "art-32",
+      "Artículo 32. Creación y objetivo del Fondo para el fome"
     ]
   ],
   "domoticos": [
@@ -56907,6 +57645,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title9",
       "art-98",
       "Artículo 98. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title9",
+      "art-129",
+      "Artículo 129. Infracciones muy graves."
     ]
   ],
   "dossier": [
@@ -57063,6 +57807,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos básicos de los centros docentes "
+    ],
+    [
+      "BOE-A-2007-6118",
+      "title2",
+      "art-9",
+      "Artículo 9. Convenios de adscripción."
+    ],
+    [
+      "BOE-A-2007-6118",
+      "title5",
+      "art-38",
+      "Artículo 38. Planes de estudios."
     ]
   ],
   "download": [
@@ -59121,6 +59877,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title9",
       "art-98",
       "Artículo 98. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-88",
+      "Artículo 88. Disposición general."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title9",
+      "art-129",
+      "Artículo 129. Infracciones muy graves."
     ]
   ],
   "dosificadores": [

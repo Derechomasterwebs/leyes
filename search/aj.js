@@ -4025,6 +4025,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title9",
       "art-328",
       "Artículo 328. Cédula urbanística."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title3",
+      "art-41",
+      "Artículo 41. Las unidades de trabajo social."
     ]
   ],
   "ajena": [
@@ -11085,6 +11091,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title4",
       "art-33",
       "Artículo 33. Procedimiento de elaboración."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title8",
+      "art-91",
+      "Artículo 91. Infracciones leves."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title7",
+      "art-110",
+      "Artículo 110. Deber de colaboración con la inspección d"
     ]
   ],
   "ajustandose": [
@@ -15801,6 +15819,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title7",
       "art-74",
       "Artículo 74. Bienes del patrimonio etnográfico."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-23",
+      "Artículo 23. Reducción por adquisición de la vivienda h"
     ]
   ],
   "ajustaren": [
@@ -16093,6 +16117,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title4",
       "art-33",
       "Artículo 33. Procedimiento de elaboración."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title9",
+      "art-77",
+      "Artículo 77. Infracciones."
     ]
   ],
   "ajustarla": [
@@ -16347,6 +16377,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title4",
+      "art-41",
+      "Artículo 41. Usos autorizables en la zona de servidumbr"
+    ],
+    [
+      "BOE-A-2014-655",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "ajos": [
@@ -16537,6 +16579,20 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-19",
       "Artículo 19. Normas generales."
+    ]
+  ],
+  "ajenidad": [
+    [
+      "BOE-A-2007-8713",
+      "title3",
+      "art-17",
+      "Artículo 17. Personal laboral fijo."
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title3",
+      "art-18",
+      "Artículo 18. Personal laboral temporal."
     ]
   ]
 };

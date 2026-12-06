@@ -27757,6 +27757,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title9",
       "art-109",
       "Artículo 109. Responsables subsidiarios."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title9",
+      "art-129",
+      "Artículo 129. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-8272",
+      "title4",
+      "art-30",
+      "Artículo 30. Tipificación de infracciones."
     ]
   ],
   "elegiran": [
@@ -29911,6 +29923,48 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-75",
       "Artículo 75. Fines de la contabilidad pública."
+    ],
+    [
+      "BOE-A-2006-1775",
+      "title4",
+      "art-20",
+      "Artículo 20. Elaboración."
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title2",
+      "art-17",
+      "Artículo 17. Estudio informativo."
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title2",
+      "art-19",
+      "Artículo 19. Redacción de los estudios y proyectos."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-2015-9726",
+      "title3",
+      "art-22",
+      "Artículo 22. Proceso de elaboración y evaluación del Pl"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-72",
+      "Artículo 72. Competencias."
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title4",
+      "art-23",
+      "Artículo 23. Declaración de los espacios naturales prot"
     ]
   ],
   "electoral": [
@@ -34271,6 +34325,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-63",
       "Artículo 63."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title2",
+      "art-25",
+      "Artículo 25. Derechos y deberes de los vecinos y vecina"
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title5",
+      "art-66",
+      "Artículo 66. Elección de los miembros de los órganos de"
     ]
   ],
   "elige": [
@@ -34411,6 +34477,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-80",
       "Artículo 80. Proyecto de reparcelación."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title5",
+      "art-66",
+      "Artículo 66. Elección de los miembros de los órganos de"
     ]
   ],
   "electos": [
@@ -36679,6 +36751,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-127",
       "Artículo 127. Régimen presupuestario, de contabilidad, "
+    ],
+    [
+      "BOE-A-2007-6118",
+      "title3",
+      "art-30",
+      "Artículo 30. El Plan Universitario Valenciano."
+    ],
+    [
+      "BOE-A-2019-967",
+      "title3",
+      "art-19",
+      "Artículo 19. Publicidad del informe."
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title5",
+      "art-39",
+      "Artículo 39. Reconocimiento extrajudicial de créditos."
     ]
   ],
   "eluda": [
@@ -37281,6 +37371,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-140",
       "Artículo 140. Modificación de la Ley 21/2005 en relació"
+    ],
+    [
+      "BOE-A-2006-1775",
+      "title4",
+      "art-19",
+      "Artículo 19. Contenido."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-110",
+      "Artículo 110. Padrón."
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title4",
+      "art-31",
+      "Artículo 31. Procedimiento de elaboración de las relaci"
     ]
   ],
   "elevada": [
@@ -38947,6 +39055,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-211",
       "Artículo 211. Requisitos para el ejercicio del sistema "
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title2",
+      "art-14",
+      "Artículo 14. El Consejo Rector."
     ]
   ],
   "els": [
@@ -41913,6 +42027,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-49",
       "Artículo 49. Elección."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title2",
+      "art-25",
+      "Artículo 25. Derechos y deberes de los vecinos y vecina"
     ]
   ],
   "elevaran": [
@@ -44021,6 +44141,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-49",
       "Artículo 49. Elección."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title4",
+      "art-27",
+      "Artículo 27. Declaración de suelo agrario infrautilizad"
     ]
   ],
   "electivos": [
@@ -44661,6 +44787,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-116",
       "Artículo 116. Revisión del plan de protección."
+    ],
+    [
+      "BOE-A-2020-11724",
+      "title5",
+      "art-22",
+      "Artículo 22. Particularidades en la tramitación del órg"
     ]
   ],
   "eliminadas": [
@@ -44965,6 +45097,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title14",
       "art-14-12",
       "Artículo 14.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-15",
+      "Artículo 15. Deberes de los usuarios del transporte púb"
     ]
   ],
   "electrica": [
@@ -47977,6 +48115,42 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-55",
       "Artículo 55. Duración, cese y vacantes."
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title2",
+      "art-20",
+      "Artículo 20. Procedimiento de aprobación de los estudio"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones básicas."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title2",
+      "art-14",
+      "Artículo 14. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title5",
+      "art-66-ter",
+      "Artículo 66 ter. Sesión de constitución de la junta vec"
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title2",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title2",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "elevados": [
@@ -48693,6 +48867,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-24",
       "Artículo 24. Las Comisiones Delegadas del Gobierno."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-130",
+      "Artículo 130. Competencias."
+    ],
+    [
+      "BOE-A-2007-6118",
+      "title3",
+      "art-32",
+      "Artículo 32. El marco plurianual de financiación de las"
     ]
   ],
   "elevando": [
@@ -49007,6 +49193,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y criterios de actuación adminis"
     ]
   ],
   "electas": [
@@ -49491,6 +49683,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-55",
       "Artículo 55. Junta de Portavoces."
+    ],
+    [
+      "BOE-A-1984-3460",
+      "title1",
+      "art-4",
+      "Art. 4."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title5",
+      "art-66-bis",
+      "Artículo 66 bis. Elección de la presidencia de la entid"
     ]
   ],
   "eliminatorias": [
@@ -49789,6 +49993,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por servicios prestados en materia de"
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones legales y clasificación de lín"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-121",
+      "Artículo 121. Aprobación del proyecto."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-158",
+      "Artículo 158. Definiciones."
     ]
   ],
   "electrico": [
@@ -51811,6 +52033,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-81",
       "Artículo 81. Calidad nutricional de los menús infantile"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title1",
+      "art-5",
+      "Artículo 5. Deberes de los poderes públicos."
     ]
   ],
   "elevaciones": [
@@ -52309,6 +52537,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-9",
       "Artículo 9. Documentación administrativa."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title1",
+      "art-5",
+      "Artículo 5. Determinaciones generales."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos de las políticas de servicios soc"
     ]
   ],
   "elegibilidad": [
@@ -54189,6 +54429,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-33",
       "Artículo 33. Definición."
+    ],
+    [
+      "BOE-A-1999-8272",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito."
     ]
   ],
   "electroliticos": [
@@ -54307,6 +54553,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-6",
       "Artículo 6. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-37-bis",
+      "Artículo 37 bis. Modernización e innovación en la higie"
     ]
   ],
   "electrotecnico": [
@@ -54995,6 +55247,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-9",
       "Artículo 9. La dirección."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title1",
+      "art-11",
+      "Artículo 11. Consejo Asesor de Medio Ambiente de Andalu"
     ]
   ],
   "electrificado": [
@@ -55367,6 +55625,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-71",
       "Artículo 71. Inalienabilidad, imprescriptibilidad e ine"
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title3",
+      "art-32",
+      "Artículo 32. Tratamiento finalista de los residuos."
     ]
   ],
   "eliminado": [
@@ -55591,6 +55855,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-56",
       "Artículo 56. Procedimiento básico de valoración y de el"
+    ],
+    [
+      "BOE-A-2005-12100",
+      "title4",
+      "art-46",
+      "Artículo 46. Calendario de conservación."
     ]
   ],
   "elor": [
@@ -56409,6 +56679,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-88",
       "Artículo 88. Reactivación de la sociedad."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title8",
+      "art-152",
+      "Artículo 152. Prescripción de las infracciones."
     ]
   ],
   "electrodomesticos": [
@@ -56851,6 +57127,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-28",
       "Artículo 28. Mejora de la reducción en las donaciones d"
+    ],
+    [
+      "BOE-A-1984-3460",
+      "title2",
+      "art-23",
+      "Art. 23."
     ]
   ],
   "electromagneticas": [
@@ -58889,6 +59171,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2007-6118",
+      "title1",
+      "art-2",
+      "Artículo 2. El Sistema Universitario Valenciano."
     ]
   ],
   "elx": [
@@ -59351,6 +59639,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-26",
       "Artículo 26. Electorado."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title8",
+      "art-134",
+      "Artículo 134. Grupos municipales."
     ]
   ],
   "elimina": [
@@ -59533,6 +59827,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-62",
       "Artículo 62. Disponibilidad de existencias."
+    ],
+    [
+      "BOE-A-2022-12940",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-foral-10-2010-de-10-",
+      "Artículo primero. Modificación de la Ley Foral 10/2010,"
     ]
   ],
   "eligio": [
@@ -59591,6 +59891,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-42",
       "Artículo 42. Distancias y emplazamientos."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-53",
+      "Artículo 53. Generación en puntos de consumo aislados."
     ]
   ],
   "eliminarlos": [
@@ -60493,6 +60799,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-32",
       "Artículo 32. Deducciones autonómicas a aplicar sobre la"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-6-2",
+      "Artículo 6 sexties. Deducción por gastos derivados de l"
     ]
   ],
   "elasticidad": [
@@ -60787,6 +61099,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-21",
       "Artículo 21. Apertura y convocatoria del proceso electo"
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title5",
+      "art-66",
+      "Artículo 66. Elección de los miembros de los órganos de"
     ]
   ],
   "elaboraren": [
@@ -60941,6 +61259,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-38",
       "Artículo 38. Prescripción de las infracciones."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title9",
+      "art-190",
+      "Artículo 190. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title7",
+      "art-121",
+      "Artículo 121. Prescripción de las infracciones."
     ]
   ],
   "eligiese": [
@@ -61017,6 +61347,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title5",
+      "art-43",
+      "Artículo 43."
     ]
   ],
   "eliminatoria": [
@@ -61621,6 +61957,32 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-75",
       "Artículo 75. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-37-bis",
+      "Artículo 37 bis. Modernización e innovación en la higie"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title7",
+      "art-119",
+      "Artículo 119. Infracciones graves."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title7",
+      "art-120",
+      "Artículo 120. Infracciones muy graves."
+    ]
+  ],
+  "elevable": [
+    [
+      "BOE-A-2012-10610",
+      "title7",
+      "art-123",
+      "Artículo 123. Sanciones."
     ]
   ]
 };

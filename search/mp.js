@@ -324,5 +324,13 @@ window.BOE_SEARCH_SHARDS["mp"] = {
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
+  ],
+  "mpulso": [
+    [
+      "BOE-A-2020-14467",
+      "title5",
+      "art-34",
+      "Artículo 34. Supresión del ingreso por anticipado en el"
+    ]
   ]
 };

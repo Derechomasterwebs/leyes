@@ -1699,6 +1699,42 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title13",
       "art-79",
       "Artículo 79. Servicios accesorios incluidos en el régim"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title2",
+      "art-10",
+      "Artículo 10. El patrimonio hidráulico y el agua."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title3",
+      "art-21",
+      "Artículo 21. Protección del medio ambiente."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones legales y clasificación de lín"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title5",
+      "art-78",
+      "Artículo 78. Recursos hídricos."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title3",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title4",
+      "art-32",
+      "Artículo 32."
     ]
   ],
   "dragados": [
@@ -2325,6 +2361,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title5",
       "art-66",
       "Artículo 66. Infracciones."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-37",
+      "Artículo 37. Regeneración urbana."
     ]
   ],
   "drogodependencias": [
@@ -2759,6 +2801,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title6",
       "art-18",
       "Artículo 18. Modificación de la Ley 9/1998, de 22 de ju"
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-18",
+      "Artículo 18. Acceso a la sanidad pública."
     ]
   ],
   "drogodependientes": [
@@ -3265,6 +3313,18 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title3",
       "art-34",
       "Artículo 34. Protección del menor."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title1",
+      "art-6",
+      "Artículo 6. Situaciones con necesidad de atención prior"
+    ],
+    [
+      "BOE-A-2014-655",
+      "title2",
+      "art-24",
+      "Artículo 24. Protección de los menores."
     ]
   ],
   "drogadiccion": [
@@ -3531,6 +3591,44 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ]
+  ],
+  "driat": [
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-23",
+      "Artículo 23. Declaración responsable de inicio de activ"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-28",
+      "Artículo 28. Actividad clandestina, oferta ilegal, intr"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-50",
+      "Artículo 50. Requisitos para la comercialización."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-52",
+      "Artículo 52. Capacidad, equipamiento mínimo y presentac"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-85",
+      "Artículo 85. Bajas de los establecimientos de alojamien"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-91",
+      "Artículo 91. Gestión de las plazas dadas de baja defini"
     ]
   ]
 };

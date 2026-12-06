@@ -775,6 +775,18 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title7",
       "art-102",
       "Artículo 102. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title1",
+      "art-18",
+      "Artículo 18. Ecoinnovación, investigación y desarrollo "
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title4",
+      "art-15",
+      "Artículo 15. Monumentos naturales."
     ]
   ],
   "yacentes": [

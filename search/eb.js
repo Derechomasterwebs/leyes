@@ -836,5 +836,19 @@ window.BOE_SEARCH_SHARDS["eb"] = {
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
+  ],
+  "ebdh": [
+    [
+      "BOE-A-2018-99",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2018-99",
+      "title2",
+      "art-4",
+      "Artículo 4. Planificación de la cooperación internacion"
+    ]
   ]
 };

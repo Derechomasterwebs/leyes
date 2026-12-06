@@ -97,6 +97,24 @@ window.BOE_SEARCH_SHARDS["l3"] = {
       "title3",
       "art-32",
       "Artículo 32. Deducciones autonómicas a aplicar sobre la"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-103",
+      "Artículo 103. Hecho imponible."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-106",
+      "Artículo 106. Base imponible."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-107",
+      "Artículo 107. Cuota tributaria."
     ]
   ],
   "l352": [

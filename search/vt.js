@@ -57,6 +57,18 @@ window.BOE_SEARCH_SHARDS["vt"] = {
       "title3",
       "art-48",
       "Artículo 48. Transición al vehículo eléctrico o cero em"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-74-quater",
+      "Artículo 74 quater. Especificaciones técnicas de los ve"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-74-quinquies",
+      "Artículo 74 quinquies. Requisitos de las personas condu"
     ]
   ]
 };

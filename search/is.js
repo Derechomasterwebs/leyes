@@ -4069,6 +4069,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title2",
       "art-36",
       "Artículo 36. Obras e instalaciones permitidas."
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title4",
+      "art-41",
+      "Artículo 41. Usos autorizables en la zona de servidumbr"
     ]
   ],
   "isfg": [
@@ -4537,6 +4543,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-7170",
+      "title1",
+      "art-2",
+      "Artículo 2. Legitimación."
     ]
   ],
   "isosceles": [

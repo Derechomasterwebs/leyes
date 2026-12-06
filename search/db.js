@@ -42,5 +42,13 @@ window.BOE_SEARCH_SHARDS["db"] = {
       "art-24",
       "Artículo 24. Modificación de los derechos de cobro y ob"
     ]
+  ],
+  "dba": [
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-131",
+      "Artículo 131. Áreas y zonas acústicas."
+    ]
   ]
 };

@@ -5095,6 +5095,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-7",
       "Artículo 7. Nombramiento y toma de posesión."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-116",
+      "Artículo 116. Actuaciones inspectoras."
+    ],
+    [
+      "BOE-A-1999-8272",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
     ]
   ],
   "bolsa": [
@@ -5841,6 +5853,72 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-19",
       "Artículo 19. Refuerzo del Tribunal Administrativo de Co"
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title3",
+      "art-22",
+      "Artículo 22. Medidas de prevención, reutilización y dis"
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title3",
+      "art-29",
+      "Artículo 29. Recogida de residuos, preparación para la "
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title3",
+      "art-88",
+      "Artículo 88. Obligación de presentar otros documentos e"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-51",
+      "Artículo 51. Participación local en instalaciones de ge"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title1",
+      "art-5",
+      "Artículo 5. Ordenación de la oferta turística."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-91",
+      "Artículo 91. Gestión de las plazas dadas de baja defini"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-92",
+      "Artículo 92. Tratamiento de la bolsa de plazas, fondos "
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title7",
+      "art-82-bis",
+      "Artículo 82 bis. Nombramiento provisional por mejora de"
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title7",
+      "art-88",
+      "Artículo 88. Comisión de servicios de atribución tempor"
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title2",
+      "art-11",
+      "Artículo 11. Medidas extraordinarias en materia de sele"
     ]
   ],
   "bolsas": [
@@ -9399,6 +9477,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-120",
       "Artículo 120. Objeto y finalidad social."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title6",
+      "art-50",
+      "Artículo 50."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-38",
+      "Artículo 38. Impulso a la gestión forestal sostenible y"
     ]
   ],
   "botanica": [
@@ -9931,6 +10027,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-43",
       "Artículo 43. Sistemas complementarios de recogida selec"
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title3",
+      "art-25",
+      "Artículo 25. Medidas de prevención de envases."
     ]
   ],
   "borja": [
@@ -9977,6 +10079,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2015-9726",
+      "title2",
+      "art-9",
+      "Artículo 9. Deberes de los voluntarios."
     ]
   ],
   "borradores": [
@@ -10165,6 +10273,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-3",
       "Artículo 3. Conceptos y definiciones generales."
+    ],
+    [
+      "BOE-A-2006-680",
+      "title1",
+      "art-4",
+      "Artículo 4. Asistencia jurídica externa."
     ]
   ],
   "borrara": [
@@ -10775,6 +10889,36 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-30",
       "Artículo 30. Especialidad de los planes generales de or"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title2",
+      "art-29",
+      "Artículo 29. Trámites y plazos de la evaluación ambient"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title2",
+      "art-30",
+      "Artículo 30. Solicitud de inicio de la evaluación ambie"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title2",
+      "art-31",
+      "Artículo 31. Consultas a las Administraciones públicas "
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title2",
+      "art-41",
+      "Artículo 41. Solicitud de inicio de la evaluación ambie"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title2",
+      "art-42",
+      "Artículo 42. Consultas a las Administraciones públicas "
     ]
   ],
   "bonificara": [
@@ -11861,6 +12005,30 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-136",
       "Artículo 136. Modificación de la tasa por ocupación pri"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-35",
+      "Artículo 35. Cuota bonificada."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-37",
+      "Artículo 37. Cuota líquida."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-53",
+      "Artículo 53. Cuota bonificada."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-53-ter",
+      "Artículo 53 ter. Cuota líquida."
     ]
   ],
   "bombones": [
@@ -12167,6 +12335,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Texto Refundido de las dis"
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title7",
+      "art-65",
+      "Artículo 65."
     ]
   ],
   "bomberos": [
@@ -13473,6 +13647,48 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-1991-13213",
+      "title4",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-1991-13213",
+      "title4",
+      "art-30-bis",
+      "Artículo 30 bis."
+    ],
+    [
+      "BOE-A-1991-13213",
+      "title4",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-1991-13213",
+      "title6",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-130",
+      "Artículo 130. Zona de dominio público."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title4",
+      "art-34",
+      "Artículo 34."
     ]
   ],
   "bombas": [
@@ -13901,6 +14117,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "articulo-segundo-impuesto-sobre-los-gases-fluorados-de-efect",
       "Artículo segundo. Impuesto sobre los Gases Fluorados de"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-42",
+      "Artículo 42. Sustitución de instalaciones y aparatos."
     ]
   ],
   "boquillas": [
@@ -17349,6 +17571,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Texto Refundido de las dis"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-62",
+      "Artículo 62. Base imponible."
     ]
   ],
   "bocadillos": [
@@ -17603,6 +17831,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title3",
+      "art-24",
+      "Artículo 24. Condiciones generales para las infraestruc"
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones legales y clasificación de lín"
     ]
   ],
   "bordillo": [
@@ -17703,6 +17943,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title9",
       "art-332",
       "Artículo 332. Actuaciones sujetas a comunicación previa"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-158",
+      "Artículo 158. Definiciones."
     ]
   ],
   "bonificarse": [
@@ -17751,6 +17997,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-93",
       "Artículo 93. Efectos en estudios de impacto y normas de"
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "bosque": [
@@ -17867,6 +18119,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title9",
       "art-99",
       "Artículo 99. Modificación del índice de protección."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title8",
+      "art-68",
+      "Artículo 68."
     ]
   ],
   "bombeadas": [
@@ -19679,6 +19943,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-76",
       "Artículo 76. Coeficientes de homogeneización de usos y "
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title5",
+      "art-49",
+      "Artículo 49. Garantías financieras."
     ]
   ],
   "bombon": [
@@ -20665,6 +20935,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-20",
       "Artículo 20. El suelo urbanizable."
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento urbanístico extraordinario pa"
     ]
   ],
   "boracion": [
@@ -20783,6 +21059,30 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-51",
       "Artículo 51. Procedimiento de elaboración de normas con"
+    ]
+  ],
+  "bogies": [
+    [
+      "BOE-A-2018-5396",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones legales y clasificación de lín"
+    ]
+  ],
+  "boib": [
+    [
+      "BOE-A-2020-14467",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento urbanístico extraordinario pa"
+    ]
+  ],
+  "bob": [
+    [
+      "BOE-A-2020-14467",
+      "title5",
+      "art-33",
+      "Artículo 33. Beneficios fiscales aplicables a tasas por"
     ]
   ]
 };

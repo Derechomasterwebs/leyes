@@ -487,6 +487,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-114",
       "Artículo 114."
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title2",
+      "art-28",
+      "Artículo 28. Cruces de las vías pecuarias por una obra "
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title8",
+      "art-81",
+      "Artículo 81. Inspección en materia turística."
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title2",
+      "art-23",
+      "Artículo 23. Cruce de las vías pecuarias por realizació"
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title3",
+      "art-21",
+      "Artículo 21. Control del número de espectadores y decla"
     ]
   ],
   "razon": [
@@ -6653,6 +6677,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-49",
       "Artículo 49. Razas en peligro de extinción."
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title5",
+      "art-77",
+      "Artículo 77. Biodiversidad y sector forestal."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-37",
+      "Artículo 37. Apoyo a la cadena de valor agroalimentaria"
+    ],
+    [
+      "BOE-A-1999-8272",
+      "title4",
+      "art-30",
+      "Artículo 30. Tipificación de infracciones."
     ]
   ],
   "raza": [
@@ -9653,6 +9701,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-30",
       "Artículo 30."
+    ],
+    [
+      "BOE-A-2018-16342",
+      "title3",
+      "art-24",
+      "Artículo 24. Adscripción del sistema y obligaciones."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "ratificara": [
@@ -9805,6 +9865,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-87",
       "Artículo 87. Reglas específicas de funcionamiento."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title9",
+      "art-111",
+      "Artículo 111. Actuaciones en caso de riesgo inminente y"
     ]
   ],
   "razonables": [
@@ -11399,6 +11465,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-83",
       "Artículo 83. Aprovechamientos en montes no gestionados "
+    ],
+    [
+      "BOE-A-2006-680",
+      "title1",
+      "art-3",
+      "Artículo 3. Cuerpo de Abogados de la Generalitat."
     ]
   ],
   "razonable": [
@@ -13091,6 +13163,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-71",
       "Artículo 71. Multas y su graduación."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title5",
+      "art-50",
+      "Artículo 50. Creación de la Comissió d’Investigació d’A"
+    ],
+    [
+      "BOE-A-1997-18197",
+      "title5",
+      "art-37",
+      "Artículo 37. Autorización de actividades declaradas de "
     ]
   ],
   "racionalizacion": [
@@ -15617,6 +15701,42 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-81",
       "Artículo 81. Patrimonio Bibliográfico."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title8",
+      "art-153",
+      "Artículo 153. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-12100",
+      "title2",
+      "art-7",
+      "Artículo 7. Estructura del Sistema Archivístico Valenci"
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title2",
+      "art-12",
+      "Artículo 12. Competencias de la Escuela Balear de Admin"
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title5",
+      "art-54",
+      "Artículo 54. Competencias de la Escuela Balear de Admin"
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title5",
+      "art-55",
+      "Artículo 55. Homogeneización de los procedimientos sele"
     ]
   ],
   "ratificados": [
@@ -16447,6 +16567,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-9",
       "Artículo 9. Personas con acceso al sistema público de s"
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title5",
+      "art-60",
+      "Artículo 60. Potestades."
     ]
   ],
   "razonablemente": [
@@ -18697,6 +18823,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-60",
       "Artículo 60. Conflicto de intereses."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title9",
+      "art-112",
+      "Artículo 112. Inicio del procedimiento."
     ]
   ],
   "ratificar": [
@@ -21995,6 +22127,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-82",
       "Artículo 82. Patrimonio Audiovisual de Navarra."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title3",
+      "art-78",
+      "Artículo 78. Obligaciones de los registradores de la pr"
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "racismo": [
@@ -22633,6 +22777,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-8",
       "Artículo 8. El Consell Valencià de l’Esport."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title2",
+      "art-23",
+      "Artículo 23. Obligaciones de los espectadores, de los a"
     ]
   ],
   "racional": [
@@ -26005,6 +26155,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-130",
       "Artículo 130. Objeto y normas aplicables."
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title4",
+      "art-30",
+      "Artículo 30. Contenido de las relaciones de puestos de "
     ]
   ],
   "razonadamente": [
@@ -26475,6 +26631,54 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-16",
       "Artículo 16. Modificaciones de la actividad y/o las ins"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-63",
+      "Artículo 63. Modificación de una instalación sometida a"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-74",
+      "Artículo 74. Modificación de una actuación sometida a a"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-85",
+      "Artículo 85. Modificación de una actuación sometida a a"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-94",
+      "Artículo 94. Modificación de una actuación sometida a l"
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title2",
+      "art-20",
+      "Artículo 20. Procedimiento de aprobación de los estudio"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title7",
+      "art-61",
+      "Artículo 61. Dispensas."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title5",
+      "art-31",
+      "Artículo 31. Determinaciones de la ordenación de los en"
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title3",
+      "art-40",
+      "Artículo 40."
     ]
   ],
   "ratio": [
@@ -27245,6 +27449,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-25",
       "Artículo 25. Servicios sociales de atención primaria y "
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-135",
+      "Artículo 135. Base imponible."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title1",
+      "art-5",
+      "Artículo 5. Ordenación de la oferta turística."
+    ],
+    [
+      "BOE-A-2025-22026",
+      "title2",
+      "art-7",
+      "Artículo 7. En suelo urbano y urbanizable."
+    ],
+    [
+      "BOE-A-2025-22026",
+      "title2",
+      "art-10",
+      "Artículo 10. Requisitos de los proyectos residenciales "
     ]
   ],
   "ratios": [
@@ -27553,6 +27781,42 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-76",
       "Artículo 76. Mapa de servicios sociales."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-16",
+      "Artículo 16. Acceso a la educación pública."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title2",
+      "art-24",
+      "Artículo 24. La cartera de servicios sociales."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title5",
+      "art-61",
+      "Artículo 61. Disposición general."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title6",
+      "art-70",
+      "Artículo 70. Financiación de los servicios sociales com"
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title9",
+      "art-128",
+      "Artículo 128. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title9",
+      "art-107",
+      "Artículo 107. Gradación de las sanciones."
     ]
   ],
   "rangos": [
@@ -28475,6 +28739,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title13",
       "art-13-7",
       "Artículo 13.1-7 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title4",
+      "art-55",
+      "Artículo 55. Organización y funcionamiento del Consejo "
+    ],
+    [
+      "BOE-A-2014-655",
+      "title8",
+      "art-87",
+      "Artículo 87. Actas."
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento urbanístico extraordinario pa"
     ]
   ],
   "racionalizar": [
@@ -28789,6 +29071,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-84",
       "Artículo 84."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title6",
+      "art-97",
+      "Artículo 97. Gestión energética del sector público."
+    ],
+    [
+      "BOE-A-2020-11724",
+      "title2",
+      "art-2",
+      "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2025-720",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidades."
     ]
   ],
   "ramos": [
@@ -30139,6 +30439,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title9",
       "art-332",
       "Artículo 332. Actuaciones sujetas a comunicación previa"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title3",
+      "art-24",
+      "Artículo 24. Condiciones generales para las infraestruc"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title5",
+      "art-31",
+      "Artículo 31. Determinaciones de la ordenación de los en"
+    ],
+    [
+      "BOE-A-2025-22026",
+      "title2",
+      "art-12",
+      "Artículo 12. Requisito previo a la presentación de proy"
     ]
   ],
   "razonamiento": [
@@ -32549,6 +32867,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-80",
       "Artículo 80. Planificación."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-114",
+      "Artículo 114. Obligaciones de las personas titulares de"
     ]
   ],
   "racionales": [
@@ -33355,6 +33679,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-22-bis",
       "Artículo 22 bis. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title3",
+      "art-22",
+      "Artículo 22. Medidas de prevención, reutilización y dis"
+    ],
+    [
+      "BOE-A-2006-680",
+      "title3",
+      "art-11",
+      "Artículo 11. Defensa y asistencia letrada de autoridade"
     ]
   ],
   "razonar": [
@@ -33973,6 +34309,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-99",
       "Artículo 99."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title2",
+      "art-5",
+      "Artículo 5. Compromisos de actuación."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-11",
+      "Artículo 11. Objetivos."
     ]
   ],
   "radica": [
@@ -38039,6 +38393,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-45",
       "Artículo 45. Armamento."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title11",
+      "art-189",
+      "Artículo 189. Permutas."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "ratificando": [
@@ -38475,6 +38841,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title9",
       "art-41",
       "Artículo 41. Impuesto de la Comunidad Autónoma de Canar"
+    ],
+    [
+      "BOE-A-2023-13761",
+      "title2",
+      "art-31",
+      "Artículo 31. Pago de la prestación económica."
+    ],
+    [
+      "BOE-A-1999-8272",
+      "title4",
+      "art-38",
+      "Artículo 38. Otras sanciones."
     ]
   ],
   "ratificarla": [
@@ -38955,6 +39333,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2008-19526",
+      "title3",
+      "art-38",
+      "Artículo 38. Decretos ley."
     ]
   ],
   "razonandolo": [
@@ -42055,6 +42439,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-124",
+      "Artículo 124. Competencias."
     ]
   ],
   "rastreo": [
@@ -42281,6 +42677,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones legales y clasificación de lín"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-128",
+      "Artículo 128. Derechos."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-158",
+      "Artículo 158. Definiciones."
     ]
   ],
   "railes": [
@@ -42459,6 +42873,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-77",
       "Artículo 77. Limitaciones de uso."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-132",
+      "Artículo 132. Normas especiales."
     ]
   ],
   "rampas": [
@@ -44103,6 +44523,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-29",
       "Artículo 29. Criterios para el establecimiento de la Re"
+    ],
+    [
+      "BOE-A-2005-12100",
+      "title3",
+      "art-35",
+      "Artículo 35. Organización y funciones de los archivos d"
     ]
   ],
   "radioavisos": [
@@ -45807,6 +46233,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-14",
       "Artículo 14. Acuerdos de la Comisión de Vivienda y Asis"
+    ],
+    [
+      "BOE-A-2025-720",
+      "title3",
+      "art-45",
+      "Artículo 45. Reserva de puestos de trabajo del personal"
     ]
   ],
   "raspadura": [
@@ -48617,6 +49049,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1995-4814",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad y objetivos."
     ]
   ],
   "ratificandola": [
@@ -50445,6 +50883,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-176",
       "Artículo 176. Protección de espacios naturales y declar"
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title4",
+      "art-14",
+      "Artículo 14. Reservas naturales."
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title4",
+      "art-15",
+      "Artículo 15. Monumentos naturales."
     ]
   ],
   "radicase": [
@@ -53145,6 +53595,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-122",
       "Artículo 122. Nombramiento provisional por mejora de em"
+    ],
+    [
+      "BOE-A-2018-16342",
+      "title3",
+      "art-30",
+      "Artículo 30. Inicio y desarrollo de las actuaciones de "
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-75",
+      "Artículo 75. Ordenación territorial de los recursos tur"
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title7",
+      "art-82-bis",
+      "Artículo 82 bis. Nombramiento provisional por mejora de"
     ]
   ],
   "raro": [
@@ -53857,6 +54325,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-19",
       "Artículo 19. Nombramiento del alumnado."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title9",
+      "art-123",
+      "Artículo 123. Concurrencia con el orden jurisdiccional "
     ]
   ],
   "radiantes": [

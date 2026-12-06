@@ -55,6 +55,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-68",
       "Artículo 68. Modificación de la Ley 6/1998, de 18 de ju"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title4",
+      "art-24",
+      "Artículo 24. Los recursos turísticos."
     ]
   ],
   "ferroviarias": [
@@ -3941,6 +3947,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title5",
+      "art-83",
+      "Artículo 83. Transición justa."
     ]
   ],
   "fermentacion": [
@@ -4279,6 +4291,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-3-8",
       "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-68",
+      "Artículo 68. Agricultura, ganadería, pesca y gestión fo"
     ]
   ],
   "febrero": [
@@ -7557,6 +7575,36 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-69",
+      "Artículo 69. Turismo."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title5",
+      "art-75",
+      "Artículo 75. Atención de emergencias, protección civil "
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title5",
+      "art-76",
+      "Artículo 76. Red de espacios climáticos."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title5",
+      "art-77",
+      "Artículo 77. Biodiversidad y sector forestal."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-145",
+      "Artículo 145. Fondo para la Transición Ecológica."
     ]
   ],
   "fechadas": [
@@ -13335,6 +13383,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2017-7170",
+      "title3",
+      "art-10",
+      "Artículo 10. Autenticación."
     ]
   ],
   "ferial": [
@@ -15651,6 +15705,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-177",
       "Artículo 177. Indicadores de riesgo."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title3",
+      "art-22",
+      "Artículo 22. Medidas de prevención, reutilización y dis"
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-31",
+      "Artículo 31. Medidas en materia de subvenciones y contr"
     ]
   ],
   "fedatario": [
@@ -16945,6 +17011,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title11",
       "art-54",
       "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title3",
+      "art-21",
+      "Artículo 21. Protección del medio ambiente."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-68",
+      "Artículo 68. Agricultura, ganadería, pesca y gestión fo"
     ]
   ],
   "fermentada": [
@@ -17255,6 +17333,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-37",
       "Artículo 37."
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title10",
+      "art-50",
+      "Artículo 50. Infracciones leves."
     ]
   ],
   "feder": [
@@ -18817,6 +18901,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-123",
       "Artículo 123. Medidas para promover el deporte femenino"
+    ],
+    [
+      "BOE-A-2018-99",
+      "title3",
+      "art-26",
+      "Artículo 26. Participación de las cooperativas, las emp"
+    ],
+    [
+      "BOE-A-2018-99",
+      "title3",
+      "art-27",
+      "Artículo 27. Participación de las organizaciones sindic"
     ]
   ],
   "federativa": [
@@ -19759,6 +19855,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title12",
       "art-125",
       "Artículo 125. Medidas específicas para los eventos depo"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title7",
+      "art-71",
+      "Artículo 71. Empresas de turismo activo y ecoturismo."
     ]
   ],
   "federatario": [
@@ -20159,6 +20261,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-11",
       "Artículo 11. Funciones."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-34",
+      "Artículo 34. Creación y mantenimiento del empleo."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-38",
+      "Artículo 38. Impulso a la gestión forestal sostenible y"
     ]
   ],
   "fehacientes": [
@@ -20389,6 +20503,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title9",
       "art-347",
       "Artículo 347. Eficacia temporal de las licencias."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title6",
+      "art-50",
+      "Artículo 50."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title6",
+      "art-52",
+      "Artículo 52."
     ]
   ],
   "festivo": [
@@ -20879,6 +21005,30 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-41",
       "Artículo 41. Distancias de seguridad y restricciones po"
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title2",
+      "art-28",
+      "Artículo 28. Cruces de las vías pecuarias por una obra "
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title2",
+      "art-16",
+      "Artículo 16. Señalización de vías pecuarias."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-133",
+      "Artículo 133. Límite de edificación."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-143",
+      "Artículo 143. Deberes de los usuarios."
     ]
   ],
   "ferrea": [
@@ -21013,6 +21163,36 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title10",
       "art-64",
       "Artículo 64. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-29",
+      "Artículo 29. Mantenimiento y conservación."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title6",
+      "art-65",
+      "Artículo 65. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-130",
+      "Artículo 130. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-149",
+      "Artículo 149. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-150",
+      "Artículo 150. Infracciones graves."
     ]
   ],
   "fecales": [
@@ -24179,6 +24359,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-9",
       "Artículo 9. De las policías locales ejerciendo funcione"
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-22",
+      "Artículo 22. Medidas para las personas mayores."
     ]
   ],
   "fein": [
@@ -24405,6 +24591,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-90",
       "Artículo 90. Planes de obras, estrategias o planes dire"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-68",
+      "Artículo 68. Agricultura, ganadería, pesca y gestión fo"
     ]
   ],
   "ferreteria": [
@@ -24755,6 +24947,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-4",
       "Artículo 4. Deducciones autonómicas."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title6",
+      "art-51",
+      "Artículo 51."
     ]
   ],
   "fechara": [
@@ -25281,6 +25479,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-98",
       "Artículo 98. Deber de protección y conservación."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title4",
+      "art-24",
+      "Artículo 24. Los recursos turísticos."
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title4",
+      "art-42",
+      "Artículo 42. Criterios para el otorgamiento de recursos"
     ]
   ],
   "fechando": [
@@ -25615,6 +25825,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-32",
       "Artículo 32. Obligaciones de los destinatarios."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title4",
+      "art-24",
+      "Artículo 24. Los recursos turísticos."
     ]
   ],
   "festividad": [
@@ -28053,6 +28269,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-143",
       "Artículo 143. Carácter, función y composición de la Com"
+    ],
+    [
+      "BOE-A-2023-13761",
+      "title2",
+      "art-37",
+      "Artículo 37. La Comisión técnica de la renta social gar"
     ]
   ],
   "feminizados": [
@@ -28147,6 +28369,192 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-112",
       "Artículo 112. Modificación del Decreto 272/2019, de 27 "
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones legales y clasificación de lín"
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title2",
+      "art-6",
+      "Artículo 6. Creación y adscripción."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title2",
+      "art-7",
+      "Artículo 7. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title2",
+      "art-9",
+      "Artículo 9. Régimen económico."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title2",
+      "art-10",
+      "Artículo 10. Patrimonio."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title2",
+      "art-13",
+      "Artículo 13. Órganos."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title2",
+      "art-14",
+      "Artículo 14. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-19",
+      "Artículo 19. Régimen de autorización y puesta en servic"
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-20",
+      "Artículo 20. Seguridad en líneas o tramos de línea de c"
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-22",
+      "Artículo 22. Control periódico."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-25",
+      "Artículo 25. Infraestructuras a cielo abierto."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-26",
+      "Artículo 26. Infraestructuras en túnel."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-27",
+      "Artículo 27. Prohibición del establecimiento de nuevos "
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-28",
+      "Artículo 28. Normas de seguridad aplicables a los pasos"
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-30",
+      "Artículo 30. Competencias administrativas."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-36",
+      "Artículo 36. Control periódico."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-38",
+      "Artículo 38. Control periódico."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-40",
+      "Artículo 40. Reglamento de circulación ferroviaria."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-41",
+      "Artículo 41. Normas específicas de explotación tranviar"
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-43",
+      "Artículo 43. Condiciones y requisitos."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-44",
+      "Artículo 44. Controles de alcoholemia y sustancias psic"
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title4",
+      "art-47",
+      "Artículo 47. Solicitud del certificado de seguridad."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title5",
+      "art-51",
+      "Artículo 51. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title5",
+      "art-53",
+      "Artículo 53. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title6",
+      "art-56",
+      "Artículo 56. Competencia y funciones."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title6",
+      "art-58",
+      "Artículo 58. Planes de inspección."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title6",
+      "art-59",
+      "Artículo 59. Inspectores de la seguridad ferroviaria."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title6",
+      "art-61",
+      "Artículo 61. Responsabilidad y concurrencia de sancione"
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title6",
+      "art-64",
+      "Artículo 64. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title6",
+      "art-65",
+      "Artículo 65. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title6",
+      "art-69",
+      "Artículo 69. Medidas provisionales."
     ]
   ],
   "fempex": [
@@ -28295,6 +28703,46 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones a efectos de esta ley."
+    ]
+  ],
+  "ferroviaris": [
+    [
+      "BOE-A-2018-5396",
+      "title5",
+      "art-50",
+      "Artículo 50. Creación de la Comissió d’Investigació d’A"
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title5",
+      "art-51",
+      "Artículo 51. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title5",
+      "art-52",
+      "Artículo 52. Procedimiento de notificación de incidente"
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title5",
+      "art-53",
+      "Artículo 53. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title5",
+      "art-54",
+      "Artículo 54. Publicidad y transparencia."
+    ]
+  ],
+  "fedatarias": [
+    [
+      "BOE-A-2017-7170",
+      "title3",
+      "art-10",
+      "Artículo 10. Autenticación."
     ]
   ]
 };

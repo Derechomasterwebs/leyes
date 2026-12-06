@@ -715,6 +715,12 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title2",
       "art-21",
       "Artículo 21. Suelos contaminados."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title5",
+      "art-41",
+      "Artículo 41. Inscripción como productor."
     ]
   ],
   "cnig": [
@@ -3179,6 +3185,26 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title2",
       "art-20",
       "Artículo 20. Normas para la valoración de autopistas, c"
+    ]
+  ],
+  "cnic": [
+    [
+      "BOE-A-2010-11729",
+      "title2",
+      "art-14",
+      "Artículo 14. Principios generales del procedimiento par"
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title2",
+      "art-18",
+      "Artículo 18. Consell Tècnic de Delimitació Territorial."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title2",
+      "art-47",
+      "Artículo 47. Supresión voluntaria de municipios."
     ]
   ]
 };

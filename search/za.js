@@ -449,6 +449,18 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title9",
       "art-332",
       "Artículo 332. Actuaciones sujetas a comunicación previa"
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title4",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title5",
+      "art-43",
+      "Artículo 43."
     ]
   ],
   "zanja": [
@@ -703,6 +715,12 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title4",
       "art-87",
       "Art. 87. Emergencias."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-102",
+      "Artículo 102. Medidas ambientales y de eficiencia en el"
     ]
   ],
   "zarza": [
@@ -1071,6 +1089,20 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title3",
       "art-61",
       "Artículo 61. Tasa sobre el dominio público de las vías "
+    ]
+  ],
+  "zau": [
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title8",
+      "art-72",
+      "Artículo 72. Tipificación de las infracciones."
     ]
   ]
 };

@@ -7,6 +7,18 @@ window.BOE_SEARCH_SHARDS["fv"] = {
       "title4",
       "art-45",
       "Artículo 45. Autorización."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title2",
+      "art-9",
+      "Artículo 9. Colaboración y cooperación interadministrat"
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-36",
+      "Artículo 36. Apoyo al comercio de proximidad."
     ]
   ]
 };

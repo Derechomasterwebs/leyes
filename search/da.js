@@ -6937,6 +6937,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-70",
       "Artículo 70. Zonas de Actuación Urgente."
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title4",
+      "art-48",
+      "Artículo 48. Efectos de la autorización."
     ]
   ],
   "dato": [
@@ -11231,6 +11237,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title7",
       "art-93",
       "Artículo 93. Operaciones de crédito por plazo inferior "
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title5",
+      "art-68",
+      "Artículo 68. Conversión en vías urbanas."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title5",
+      "art-29",
+      "Artículo 29. Estatuto del municipio turístico."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title6",
+      "art-80",
+      "Artículo 80. La Presidencia."
     ]
   ],
   "dada": [
@@ -12513,6 +12537,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-177",
       "Artículo 177. Colaboración con el ministerio fiscal."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title8",
+      "art-128",
+      "Artículo 128. Derecho de información."
+    ],
+    [
+      "BOE-A-2008-19526",
+      "title3",
+      "art-23",
+      "Artículo 23. Los departamentos."
     ]
   ],
   "danoso": [
@@ -13493,6 +13529,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-2",
       "Artículo 2. Medidas consideradas equivalentes."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title8",
+      "art-158",
+      "Artículo 158. Planificación de la inspección ambiental "
     ]
   ],
   "dandoles": [
@@ -13657,6 +13699,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "articulo-septimo-la-gestion-de-la-deuda-externa-y-la-coopera",
       "Artículo séptimo. La gestión de la deuda externa y la c"
+    ],
+    [
+      "BOE-A-2006-680",
+      "title1",
+      "art-2",
+      "Artículo 2. Abogacía General de la Generalitat."
     ]
   ],
   "dandosele": [
@@ -14973,6 +15021,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-33",
       "Artículo 33. Transmisión de bienes."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title7",
+      "art-118",
+      "Artículo 118. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-140",
+      "Artículo 140. Pasos a nivel."
     ]
   ],
   "dacion": [
@@ -15483,6 +15543,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-57",
       "Artículo 57. Adjudicación y gestión del patrimonio públ"
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title4",
+      "art-52",
+      "Artículo 52. Medidas provisionales y cautelares."
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title5",
+      "art-49",
+      "Artículo 49. Medidas de carácter provisional y medidas "
     ]
   ],
   "dane": [
@@ -15991,6 +16063,30 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-60",
       "Artículo 60. Actuaciones ilícitas en el Patrimonio Arqu"
+    ],
+    [
+      "BOE-A-1991-13213",
+      "title6",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title6",
+      "art-52-bis",
+      "Artículo 52 bis. Exención de autorización para la valor"
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-15",
+      "Artículo 15. Deberes de los usuarios del transporte púb"
     ]
   ],
   "danando": [
@@ -17205,6 +17301,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-80",
       "Artículo 80."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-92",
+      "Artículo 92. Procedimiento de licencia ambiental."
     ]
   ],
   "danen": [
@@ -17383,6 +17485,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-6",
       "Artículo 6. Registros radioeléctricos."
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title10",
+      "art-56-bis",
+      "Artículo 56 bis. Restauración del medio natural."
     ]
   ],
   "danado": [
@@ -17755,6 +17863,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-29",
       "Artículo 29. Comarcas forestales."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "dades": [
@@ -17909,6 +18023,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-6",
       "Artículo 6. Excepciones."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title2",
+      "art-25",
+      "Artículo 25. Supuestos excluidos de evaluación ambienta"
+    ],
+    [
+      "BOE-A-2020-11724",
+      "title4",
+      "art-14",
+      "Artículo 14. Supuestos excluidos de la evaluación ambie"
     ]
   ],
   "data": [
@@ -18969,6 +19095,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-88",
       "Artículo 88. Servicios de marca."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title1",
+      "art-14",
+      "Artículo 14. La Red de Información Ambiental de Andaluc"
     ]
   ],
   "dadiva": [
@@ -19837,6 +19969,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-37",
       "Artículo 37. Aprovechamientos maderables y leñosos."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-30",
+      "Artículo 30."
     ]
   ],
   "daciones": [
@@ -20159,6 +20297,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-58",
       "Artículo 58. Gestión y recaudación de tasas por máquina"
+    ],
+    [
+      "BOE-A-1999-8272",
+      "title4",
+      "art-30",
+      "Artículo 30. Tipificación de infracciones."
     ]
   ],
   "damnificada": [

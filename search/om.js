@@ -2949,6 +2949,24 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title9",
       "art-106",
       "Artículo 106. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title9",
+      "art-174",
+      "Artículo 174. Tipificación y sanción de infracciones le"
+    ],
+    [
+      "BOE-A-1984-3460",
+      "title2",
+      "art-43",
+      "Art. 43."
+    ],
+    [
+      "BOE-A-2019-967",
+      "title5",
+      "art-26",
+      "Artículo 26. Infracciones de los grupos de interés."
     ]
   ],
   "omitido": [
@@ -3767,6 +3785,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title2",
       "art-25",
       "Artículo 25. Límites al derecho de acceso a la informac"
+    ],
+    [
+      "BOE-A-2018-16342",
+      "title3",
+      "art-33",
+      "Artículo 33. Informes de resultados."
     ]
   ],
   "omita": [
@@ -4301,6 +4325,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title5",
       "art-59-bis",
       "Artículo 59 bis. Derechos generales y ámbito de aplicac"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title5",
+      "art-79",
+      "Artículo 79. Derecho humano de acceso al agua potable y"
     ]
   ],
   "omitira": [
@@ -4663,6 +4693,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title3",
       "art-58",
       "Artículo 58. Requisitos y efectos de la declaración de "
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title2",
+      "art-13",
+      "Artículo 13. Clasificación."
     ]
   ],
   "omnivoros": [
@@ -4719,6 +4755,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title4",
       "art-21",
       "Artículo 21. Registros."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title8",
+      "art-131",
+      "Artículo 131. Declaraciones de actividades y de bienes."
     ]
   ],
   "omitiese": [
@@ -4927,6 +4969,22 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title1",
       "art-24",
       "Artículo 24. Procedimientos y servicios."
+    ]
+  ],
+  "omt": [
+    [
+      "BOE-A-2018-8950",
+      "title2",
+      "art-9",
+      "Artículo 9. Consejo Valenciano de Turismo."
+    ]
+  ],
+  "omisivo": [
+    [
+      "BOE-A-2012-10610",
+      "title7",
+      "art-120",
+      "Artículo 120. Infracciones muy graves."
     ]
   ]
 };

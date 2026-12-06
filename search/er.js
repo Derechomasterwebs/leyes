@@ -3229,6 +3229,96 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-37",
       "Artículo 37. Deberes de las personas propietarias de su"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title1",
+      "art-15",
+      "Artículo 15. Informe sobre el estado del medio ambiente"
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title3",
+      "art-33",
+      "Artículo 33. Del uso y aprovechamiento especial recreat"
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title1",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title1",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title6",
+      "art-50",
+      "Artículo 50."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title6",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title8",
+      "art-72",
+      "Artículo 72. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title8",
+      "art-73",
+      "Artículo 73. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-68",
+      "Artículo 68. Agricultura, ganadería, pesca y gestión fo"
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-38",
+      "Artículo 38. Impulso a la gestión forestal sostenible y"
+    ],
+    [
+      "BOE-A-2025-22026",
+      "title2",
+      "art-13",
+      "Artículo 13. Requisitos para la delimitación de las áre"
     ]
   ],
   "erradicar": [
@@ -3753,6 +3843,24 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-38",
       "Artículo 38. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2018-99",
+      "title2",
+      "art-5",
+      "Artículo 5. Los instrumentos de la cooperación internac"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad de la ley."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title7",
+      "art-114",
+      "Artículo 114. Coordinación interadministrativa."
     ]
   ],
   "eran": [
@@ -4409,6 +4517,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title5",
       "art-67",
       "Artículo 67. Información sobre la cuantía de la reducci"
+    ],
+    [
+      "BOE-A-1999-8272",
+      "title3",
+      "art-26",
+      "Artículo 26. Adopción de medidas cautelares."
     ]
   ],
   "erronea": [
@@ -4651,6 +4765,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-967",
+      "title2",
+      "art-16",
+      "Artículo 16. Procedimientos de alerta."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title9",
+      "art-103",
+      "Artículo 103. Infracciones graves."
     ]
   ],
   "eruptivos": [
@@ -5171,6 +5297,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 1/2011, de 21 de ene"
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title9",
+      "art-123",
+      "Artículo 123. Régimen de la Seguridad Social."
     ]
   ],
   "erasmus": [
@@ -7251,6 +7383,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "erradique": [
@@ -7337,6 +7475,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-30",
       "Artículo 30. Régimen urbanístico."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title2",
+      "art-11",
+      "Artículo 11. El patrimonio arquitectónico."
     ]
   ],
   "erts89": [
@@ -7543,6 +7687,20 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-10",
       "Artículo 10. Modificación de la Ley 6/2009, de 6 de may"
+    ]
+  ],
+  "eroticos": [
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-60",
+      "Artículo 60. Concepto y clasificación de las actividade"
+    ],
+    [
+      "BOE-A-2014-655",
+      "title2",
+      "art-24",
+      "Artículo 24. Protección de los menores."
     ]
   ]
 };

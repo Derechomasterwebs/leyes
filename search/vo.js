@@ -12497,6 +12497,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title11",
       "art-408",
       "Artículo 408. Inicio del cómputo de prescripción de inf"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title8",
+      "art-96",
+      "Artículo 96. Prescripción."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title6",
+      "art-66",
+      "Artículo 66. Sanciones."
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title5",
+      "art-53",
+      "Artículo 53. Prescripción de las sanciones."
     ]
   ],
   "votado": [
@@ -13601,6 +13619,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-1984-3460",
+      "title3",
+      "art-49",
+      "Art. 49."
     ]
   ],
   "voluntariado": [
@@ -15491,6 +15515,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-7",
       "Artículo 7. Banco de Datos de la Naturaleza."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-139",
+      "Artículo 139. Reglamento de circulación."
     ]
   ],
   "vocacion": [
@@ -15859,6 +15889,42 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title8",
       "art-102",
       "Artículo 102. Inspección."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title1",
+      "art-10",
+      "Artículo 10. Planificación estratégica en materia de me"
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title3",
+      "art-29",
+      "Artículo 29. Plan de uso y gestión."
+    ],
+    [
+      "BOE-A-2026-15680",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores de las entidades del te"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-93",
+      "Artículo 93. Definiciones."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-20",
+      "Artículo 20. Clasificación de los transportes regulares"
+    ],
+    [
+      "BOE-A-2008-10206",
+      "title1",
+      "art-3",
+      "Artículo 3. Presentación y selección de ofertas de suel"
     ]
   ],
   "volcanicas": [
@@ -16469,6 +16535,30 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-5",
       "Artículo 5. Voluntariedad."
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title3",
+      "art-17",
+      "Artículo 17. Personal laboral fijo."
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title3",
+      "art-18",
+      "Artículo 18. Personal laboral temporal."
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title7",
+      "art-74",
+      "Artículo 74. Sistemas de provisión de puestos de trabaj"
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title7",
+      "art-91",
+      "Artículo 91. Cambio de adscripción del puesto de trabaj"
     ]
   ],
   "volado": [
@@ -17159,6 +17249,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-11",
       "Artículo 11. Recuperación de suelo urbanizable residenc"
+    ],
+    [
+      "BOE-A-2025-720",
+      "title6",
+      "art-111",
+      "Artículo 111. Prescripción de las sanciones."
     ]
   ],
   "voluntarios": [
@@ -18803,6 +18899,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-104",
       "Artículo 104. Período de prueba para nuevas personas so"
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title8",
+      "art-127",
+      "Artículo 127. Otros derechos y deberes."
     ]
   ],
   "votarse": [
@@ -20931,6 +21033,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-3-8",
       "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-95",
+      "Artículo 95. Objetivos."
     ]
   ],
   "vocaciones": [
@@ -21929,6 +22037,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-40",
       "Artículo 40. Mesas de contratación en los procedimiento"
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title5",
+      "art-66",
+      "Artículo 66. Elección de los miembros de los órganos de"
     ]
   ],
   "voluminosos": [
@@ -21979,6 +22093,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-42",
       "Artículo 42. Recogida separada de residuos para su valo"
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad y objetivos."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title3",
+      "art-29",
+      "Artículo 29. Recogida de residuos, preparación para la "
     ]
   ],
   "volviendose": [
@@ -22309,6 +22435,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title29",
       "art-29-23",
       "Artículo 29.3-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-110",
+      "Artículo 110. Competencias."
     ]
   ],
   "voltio": [
@@ -22567,6 +22699,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-11",
       "Artículo 11. Derechos específicos de las personas usuar"
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title1",
+      "art-9",
+      "Artículo 9. Derechos específicos de las personas usuari"
     ]
   ],
   "volviesen": [
@@ -23469,6 +23607,36 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title10",
       "art-362",
       "Artículo 362. Régimen jurídico de la situación de fuera"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title5",
+      "art-27",
+      "Artículo 27. Planes de ordenación de los recursos turís"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title1",
+      "art-5",
+      "Artículo 5. Ordenación de la oferta turística."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-78",
+      "Artículo 78. Reconversión y cambio de uso a residencial"
+    ],
+    [
+      "BOE-A-1997-18197",
+      "title4",
+      "art-28",
+      "Artículo 28. Condiciones de la edificación."
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen excepcional de declaración responsa"
     ]
   ],
   "voladizos": [
@@ -24089,6 +24257,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-43",
       "Artículo 43. Procedimiento de votación."
+    ],
+    [
+      "BOE-A-2008-19526",
+      "title4",
+      "art-43",
+      "Artículo 43. Moción de censura."
     ]
   ],
   "volando": [
@@ -24457,6 +24631,22 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title8",
       "art-36",
       "Artículo 36. Publicidad."
+    ]
+  ],
+  "volverian": [
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-91",
+      "Artículo 91. Gestión de las plazas dadas de baja defini"
+    ]
+  ],
+  "volverlas": [
+    [
+      "BOE-A-2014-655",
+      "title4",
+      "art-43",
+      "Artículo 43. Declaración responsable de inicio y ejerci"
     ]
   ]
 };

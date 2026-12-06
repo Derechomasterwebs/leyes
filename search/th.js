@@ -192,5 +192,13 @@ window.BOE_SEARCH_SHARDS["th"] = {
       "art-29-12",
       "Artículo 29.1-12 Cuota íntegra por otros conceptos."
     ]
+  ],
+  "think": [
+    [
+      "BOE-A-2018-8950",
+      "title2",
+      "art-13",
+      "Artículo 13. Estructura de Turisme Comunitat Valenciana"
+    ]
   ]
 };

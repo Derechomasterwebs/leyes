@@ -2573,6 +2573,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title2",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title4",
+      "art-32",
+      "Artículo 32. Clasificación de los puestos de trabajo de"
     ]
   ],
   "jerarquicamente": [
@@ -3367,6 +3373,102 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-76",
       "Artículo 76. Instrucciones y órdenes de servicio."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title2",
+      "art-31",
+      "Artículo 31. Consultas a las Administraciones públicas "
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title2",
+      "art-36",
+      "Artículo 36. Análisis técnico del expediente."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title2",
+      "art-40",
+      "Artículo 40. Modificación de la declaración ambiental e"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title2",
+      "art-42",
+      "Artículo 42. Consultas a las Administraciones públicas "
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title2",
+      "art-49",
+      "Artículo 49. Modificación de las condiciones de la decl"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-60",
+      "Artículo 60. Consultas previas."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-61",
+      "Artículo 61. Procedimiento."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-70",
+      "Artículo 70. Consultas previas."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-71",
+      "Artículo 71. Procedimiento."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-82",
+      "Artículo 82. Procedimiento."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title2",
+      "art-10",
+      "Artículo 10. El patrimonio hidráulico y el agua."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title6",
+      "art-59",
+      "Artículo 59. Inspectores de la seguridad ferroviaria."
+    ],
+    [
+      "BOE-A-2018-16342",
+      "title2",
+      "art-5",
+      "Artículo 5. Estructura de la Inspección General de Serv"
+    ],
+    [
+      "BOE-A-2020-11724",
+      "title4",
+      "art-12",
+      "Artículo 12. Ámbito de aplicación de la evaluación ambi"
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios informadores."
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title2",
+      "art-7",
+      "Artículo 7. Alteración de las competencias."
     ]
   ],
   "jerarquico": [
@@ -6465,6 +6567,30 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title4",
       "art-86",
       "Artículo 86. Evaluación ambiental estratégica."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title6",
+      "art-59",
+      "Artículo 59. Inspectores de la seguridad ferroviaria."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-97",
+      "Artículo 97. Integración de la circularidad en el aloja"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-100",
+      "Artículo 100. Implantación y renovación del plan de cir"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title7",
+      "art-109",
+      "Artículo 109. Los servicios de la inspección de turismo"
     ]
   ],
   "jefa": [
@@ -7291,6 +7417,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title5",
       "art-74",
       "Artículo 74. Altos estudios profesionales."
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title3",
+      "art-22",
+      "Artículo 22. Movilidad temporal del personal estatutari"
     ]
   ],
   "jerez": [
@@ -7817,6 +7949,22 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title7",
       "art-81",
       "Artículo 81. Aceptación de herencias, legados y donacio"
+    ]
+  ],
+  "jerarquizandolas": [
+    [
+      "BOE-A-2007-8581",
+      "title2",
+      "art-17",
+      "Artículo 17. Estudio informativo."
+    ]
+  ],
+  "jerarquizando": [
+    [
+      "BOE-A-1991-13213",
+      "title2",
+      "art-21",
+      "Artículo 21."
     ]
   ]
 };

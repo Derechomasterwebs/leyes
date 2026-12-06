@@ -33,6 +33,24 @@ window.BOE_SEARCH_SHARDS["xa"] = {
       "title7",
       "art-33",
       "Artículo 33. Infracciones."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-21",
+      "Artículo 21. Medidas para la juventud."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-25",
+      "Artículo 25. Acceso a la vivienda."
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title8",
+      "art-41-bis",
+      "Artículo 41 bis. Xarxa d'Àrees de Lleure a la Natura."
     ]
   ],
   "xantocromia": [
@@ -41,6 +59,14 @@ window.BOE_SEARCH_SHARDS["xa"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "xaloc": [
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-25",
+      "Artículo 25. Acceso a la vivienda."
     ]
   ]
 };

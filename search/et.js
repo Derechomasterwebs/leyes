@@ -5751,6 +5751,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-46",
       "Artículo 46. Funciones del Comité de Ética."
+    ],
+    [
+      "BOE-A-2019-967",
+      "title2",
+      "art-12",
+      "Artículo 12. Código común de conducta."
+    ],
+    [
+      "BOE-A-2019-967",
+      "title5",
+      "art-26",
+      "Artículo 26. Infracciones de los grupos de interés."
     ]
   ],
   "etnologico": [
@@ -6029,6 +6041,36 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title5",
       "art-84",
       "Artículo 84. Concepto de museo y de colección museográf"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title2",
+      "art-6",
+      "Artículo 6. Elementos de la Huerta de València."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title2",
+      "art-12",
+      "Artículo 12. El patrimonio etnológico."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title3",
+      "art-22",
+      "Artículo 22. Usos y actividades permitidas en la Huerta"
+    ],
+    [
+      "BOE-A-1997-18197",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación."
+    ],
+    [
+      "BOE-A-1997-18197",
+      "title3",
+      "art-26",
+      "Articulo 26. Actividades declaradas de interés general."
     ]
   ],
   "eticos": [
@@ -8723,6 +8765,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones básicas."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title2",
+      "art-5",
+      "Artículo 5. Compromisos de actuación."
     ]
   ],
   "etnicas": [
@@ -8935,6 +8989,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title3",
+      "art-19",
+      "Artículo 19. Obligaciones."
+    ],
+    [
+      "BOE-A-1995-4814",
+      "title2",
+      "art-5",
+      "Artículo 5. Programas formativos."
     ]
   ],
   "etilico": [
@@ -9455,6 +9521,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-39",
       "Artículo 39. Otras medidas de protección en determinada"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title7",
+      "art-71",
+      "Artículo 71. Empresas de turismo activo y ecoturismo."
     ]
   ],
   "etias": [
@@ -10661,6 +10733,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title5",
       "art-109",
       "Artículo 109. Prevención y detección de la obesidad."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title5",
+      "art-143",
+      "Artículo 143. Etiquetado Ecológico Europeo (Ecolabel)."
+    ],
+    [
+      "BOE-A-1999-8272",
+      "title4",
+      "art-31",
+      "Artículo 31. Responsabilidad de las infracciones."
     ]
   ],
   "etnica": [
@@ -10973,6 +11057,24 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-12",
       "Artículo 12. Unidad de producción."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-92",
+      "Artículo 92. Procedimiento de licencia ambiental."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title5",
+      "art-66",
+      "Artículo 66. Elección de los miembros de los órganos de"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title5",
+      "art-72",
+      "Artículo 72. Ordenación del territorio y urbanismo."
     ]
   ],
   "etanol": [
@@ -11455,6 +11557,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-5",
       "Artículo 5. Cláusula general antidiscriminatoria."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title1",
+      "art-6",
+      "Artículo 6. Situaciones con necesidad de atención prior"
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title1",
+      "art-7",
+      "Artículo 7. Derechos de las personas destinatarias de l"
     ]
   ],
   "etnicos": [
@@ -11773,6 +11887,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-3",
       "Artículo 3. Sistema de Referencia Geodésico."
+    ],
+    [
+      "BOE-A-2017-10493",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "ett": [
@@ -12501,6 +12621,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-11",
       "Artículo 11. Exenciones a los requisitos de etiquetado "
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title3",
+      "art-23",
+      "Artículo 23. Regulación relativa a los productos de un "
     ]
   ],
   "etu": [
@@ -13427,6 +13553,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title5",
       "art-69",
       "Artículo 69. Protección de los bienes etnológicos inmat"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title4",
+      "art-24",
+      "Artículo 24. Los recursos turísticos."
+    ],
+    [
+      "BOE-A-2017-10493",
+      "title2",
+      "art-5",
+      "Artículo 5. Protección de las actividades salineras, ag"
     ]
   ],
   "etaria": [

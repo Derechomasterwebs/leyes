@@ -1209,6 +1209,12 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title5",
       "art-14",
       "Artículo 14. Información a recoger en el Registro Gener"
+    ],
+    [
+      "BOE-A-2018-99",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "odorizacion": [

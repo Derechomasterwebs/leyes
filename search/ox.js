@@ -429,6 +429,12 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title4",
       "art-54",
       "Artículo 54. Transporte marítimo y puertos."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-115",
+      "Artículo 115. Objeto, finalidad y definiciones."
     ]
   ],
   "oxido": [
@@ -1095,6 +1101,12 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title7",
       "art-29",
       "Artículo 29. Prohibiciones."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title3",
+      "art-22",
+      "Artículo 22. Medidas de prevención, reutilización y dis"
     ]
   ],
   "oxidativos": [

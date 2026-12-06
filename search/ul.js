@@ -5961,6 +5961,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title3",
       "art-62",
       "Artículo 62. Estudios de planeamiento de infraestructur"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title3",
+      "art-76",
+      "Artículo 76. Acuerdos previos de valoración."
     ]
   ],
   "ultimacion": [

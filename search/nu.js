@@ -4595,6 +4595,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-6",
       "Artículo 6. Censo."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones básicas."
     ]
   ],
   "numeracion": [
@@ -15777,6 +15783,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-28",
       "Artículo 28. Definición."
+    ],
+    [
+      "BOE-A-2017-7170",
+      "title3",
+      "art-9",
+      "Artículo 9. Pliegos."
     ]
   ],
   "numismatico": [
@@ -15877,6 +15889,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-7",
       "Artículo 7. Indicaciones facultativas para la categoría"
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "nutricion": [
@@ -17359,6 +17377,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-53",
       "Artículo 53. Tasa por prestación de servicios relaciona"
+    ],
+    [
+      "BOE-A-2014-655",
+      "title2",
+      "art-27",
+      "Artículo 27. Entradas."
     ]
   ],
   "numericas": [
@@ -18337,6 +18361,42 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-67",
       "Artículo 67. Licencias federativas."
+    ],
+    [
+      "BOE-A-2018-99",
+      "title3",
+      "art-24",
+      "Artículo 24. El voluntariado."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title6",
+      "art-86",
+      "Artículo 86. Educación para el cambio climático."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-37",
+      "Artículo 37. Apoyo a la cadena de valor agroalimentaria"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad de la ley."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-97",
+      "Artículo 97. Integración de la circularidad en el aloja"
+    ],
+    [
+      "BOE-A-2022-13846",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "nucleares": [
@@ -19475,6 +19535,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title9",
       "art-98",
       "Artículo 98. Dimensiones del índice de protección."
+    ],
+    [
+      "BOE-A-2025-720",
+      "title3",
+      "art-46",
+      "Artículo 46. Formas de provisión de los puestos singula"
     ]
   ],
   "num": [
@@ -19825,6 +19891,30 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-64",
       "Artículo 64. Principios generales."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-103",
+      "Artículo 103. Hecho imponible."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-101",
+      "Artículo 101. Certificado de empresa con estrategia de "
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title7",
+      "art-119",
+      "Artículo 119. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-127",
+      "Artículo 127. Vigencia y extinción."
     ]
   ],
   "nutren": [
@@ -20509,6 +20599,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-25",
       "Artículo 25. Reducción en las donaciones de empresas in"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-23",
+      "Artículo 23. Reducción por adquisición de la vivienda h"
     ]
   ],
   "nudo": [
@@ -20931,6 +21027,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title11",
       "art-58",
       "Artículo 58. Tipos de gravamen aplicables a las operaci"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-23",
+      "Artículo 23. Reducción por adquisición de la vivienda h"
     ]
   ],
   "numeral": [
@@ -22075,6 +22177,36 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-127",
       "Artículo 127. Plan del Patrimonio Cultural de Cantabria"
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title6",
+      "art-86",
+      "Artículo 86. Educación para el cambio climático."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad de la ley."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-97",
+      "Artículo 97. Integración de la circularidad en el aloja"
+    ],
+    [
+      "BOE-A-2022-13846",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "nube": [
@@ -22657,6 +22789,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title6",
       "art-55",
       "Artículo 55. Conservación y mejora del hábitat cinegéti"
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title9",
+      "art-128",
+      "Artículo 128. Infracciones graves."
     ]
   ],
   "numera": [
@@ -23173,6 +23311,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-51",
       "Artículo 51. Registro."
+    ],
+    [
+      "BOE-A-2022-13846",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificaciones de la Ley 8/2012, de 19 de j"
     ]
   ],
   "numerarios": [
@@ -24389,6 +24533,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title9",
       "art-140",
       "Artículo 140. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title9",
+      "art-129",
+      "Artículo 129. Infracciones muy graves."
     ]
   ],
   "nutriran": [
@@ -24711,6 +24861,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-18",
       "Artículo 18. Afectación del impuesto."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-102",
+      "Artículo 102. Objeto y naturaleza."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-115",
+      "Artículo 115. Objeto, finalidad y definiciones."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-131",
+      "Artículo 131. Objeto, naturaleza y ámbito de aplicación"
     ]
   ],
   "nules": [
@@ -24977,6 +25145,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-49",
       "Artículo 49. Actuaciones preventivas en el ámbito sanit"
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "nucleicos": [
@@ -25095,6 +25269,14 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "numeroso": [
+    [
+      "BOE-A-2006-680",
+      "title3",
+      "art-12",
+      "Artículo 12. Colaboración por razones interés general e"
     ]
   ]
 };

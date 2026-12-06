@@ -368,5 +368,13 @@ window.BOE_SEARCH_SHARDS["cm"] = {
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
     ]
+  ],
+  "cmaib": [
+    [
+      "BOE-A-2025-720",
+      "title3",
+      "art-35",
+      "Artículo 35. Supresión de la Comisión de Medio Ambiente"
+    ]
   ]
 };

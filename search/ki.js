@@ -2671,6 +2671,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title5",
       "art-32",
       "Artículo 32. Estimación objetiva del consumo de agua en"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-106",
+      "Artículo 106. Base imponible."
     ]
   ],
   "kilometro": [
@@ -3237,6 +3243,36 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title11",
       "art-59",
       "Artículo 59. Tipos de gravamen aplicables a las entrega"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-106",
+      "Artículo 106. Base imponible."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-107",
+      "Artículo 107. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title3",
+      "art-15",
+      "Artículo 15. Criterios de zonificación del riesgo de de"
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-35",
+      "Artículo 35. Promoción del turismo sostenible."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-100",
+      "Artículo 100. Implantación y renovación del plan de cir"
     ]
   ],
   "kilotoneladas": [
@@ -3251,6 +3287,24 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación y prohibiciones."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-120",
+      "Artículo 120. Base imponible."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-123",
+      "Artículo 123. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-127",
+      "Artículo 127. Declaración-liquidación y cuota diferenci"
     ]
   ],
   "kiev": [
@@ -3485,6 +3539,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title29",
       "art-29-12",
       "Artículo 29.1-12 Cuota íntegra por otros conceptos."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-169",
+      "Artículo 169. Definición."
     ]
   ],
   "kit": [
@@ -3661,6 +3721,22 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ]
+  ],
+  "kilometricos": [
+    [
+      "BOE-A-2007-8581",
+      "title5",
+      "art-69",
+      "Artículo 69. Inventario de Travesías."
+    ]
+  ],
+  "kilotonelada": [
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-122",
+      "Artículo 122. Determinación de la base liquidable."
     ]
   ]
 };

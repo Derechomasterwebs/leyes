@@ -505,6 +505,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de la Ley 11/2006, de 11 de di"
+    ],
+    [
+      "BOE-A-2006-680",
+      "title3",
+      "art-11",
+      "Artículo 11. Defensa y asistencia letrada de autoridade"
     ]
   ],
   "totalidad": [
@@ -6273,6 +6279,30 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-25",
       "Artículo 25. Universidad."
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines."
+    ],
+    [
+      "BOE-A-2018-99",
+      "title2",
+      "art-16",
+      "Artículo 16. Colaboración de la Generalitat con otras i"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title4",
+      "art-25",
+      "Artículo 25. Mecanismos de intermediación."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-27",
+      "Artículo 27. Promoción de la cultura y el deporte."
     ]
   ],
   "torax": [
@@ -8661,6 +8691,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-52",
       "Artículo 52."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title8",
+      "art-125",
+      "Artículo 125. Aspectos generales."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-114",
+      "Artículo 114. Medidas cautelares."
     ]
   ],
   "tomo": [
@@ -17957,6 +17999,48 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-46",
       "Artículo 46. Deberes de comunicación."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-28",
+      "Artículo 28. Reducción en las adquisiciones de dinero p"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-28-bis",
+      "Artículo 28 bis. Reducción en las adquisiciones de bien"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-28-ter",
+      "Artículo 28 ter. Reducciones en las adquisiciones de bi"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-45",
+      "Artículo 45. Reducción en las donaciones dinerarias de "
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-45-bis",
+      "Artículo 45 bis. Reducción en las donaciones dinerarias"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-45-ter",
+      "Artículo 45 ter. Reducción en las donaciones dinerarias"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title3",
+      "art-14",
+      "Artículo 14. Programa de concienciación social y capaci"
     ]
   ],
   "tomen": [
@@ -19121,6 +19205,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-16",
       "Artículo 16. Contenido."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title2",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "toneladas": [
@@ -20947,6 +21037,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title9",
       "art-40",
       "Artículo 40. Impuesto de la Comunidad Autónoma de Canar"
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title4",
+      "art-42",
+      "Artículo 42. Usos autorizables entre la calzada y la lí"
     ]
   ],
   "toxico": [
@@ -21179,6 +21275,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-6",
       "Artículo 6. Indemnización de daños en producciones agrí"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title5",
+      "art-78",
+      "Artículo 78. Recursos hídricos."
     ]
   ],
   "tonelada": [
@@ -21709,6 +21811,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 5/1986, de 28 de jul"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-120",
+      "Artículo 120. Base imponible."
     ]
   ],
   "toponimia": [
@@ -25077,6 +25185,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-49",
       "Artículo 49. Sometimiento a la acción inspectora."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-92",
+      "Artículo 92. Procedimiento de licencia ambiental."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title8",
+      "art-156",
+      "Artículo 156. Deber de sometimiento a la actividad insp"
+    ],
+    [
+      "BOE-A-1999-8272",
+      "title4",
+      "art-30",
+      "Artículo 30. Tipificación de infracciones."
     ]
   ],
   "tolerancias": [
@@ -25559,6 +25685,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-53",
       "Artículo 53. De las actuaciones e intervenciones sobre "
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-130",
+      "Artículo 130. Zona de dominio público."
+    ],
+    [
+      "BOE-A-1997-18197",
+      "title4",
+      "art-29",
+      "Artículo 29. Condiciones de posición e implantación."
     ]
   ],
   "tocante": [
@@ -26905,6 +27043,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-26",
       "Artículo 26. Gestión."
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title3",
+      "art-31",
+      "Artículo 31. De los usos comunes compatibles."
     ]
   ],
   "toleren": [
@@ -26979,6 +27123,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title8",
       "art-92",
       "Artículo 92. Responsabilidad disciplinaria."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title9",
+      "art-105",
+      "Artículo 105. Responsables."
     ]
   ],
   "tomate": [
@@ -27943,6 +28093,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title29",
       "art-29-23",
       "Artículo 29.3-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title6",
+      "art-66",
+      "Artículo 66. Actividades taurinas."
     ]
   ],
   "totalizadas": [
@@ -28865,6 +29021,36 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Texto Refundido de las dis"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-61",
+      "Artículo 61. Exención autonómica de los juegos de carác"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-62",
+      "Artículo 62. Base imponible."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-63",
+      "Artículo 63. Devengo."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-68",
+      "Artículo 68. Tipo de gravamen aplicable a rifas, tómbol"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title3",
+      "art-96",
+      "Artículo 96. Gestión y recaudación."
     ]
   ],
   "torremolinos": [
@@ -29643,6 +29829,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-28",
       "Artículo 28. Infracciones."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-129",
+      "Artículo 129. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-130",
+      "Artículo 130. Competencias."
     ]
   ],
   "totalitarismo": [
@@ -29849,6 +30047,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "torrenciales": [
@@ -29899,6 +30103,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-11",
       "Artículo 11. Reducción del número mínimo de jornadas re"
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "toxicocinetica": [
@@ -30661,6 +30871,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-9",
       "Artículo 9. Criterios específicos para la implantación "
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title3",
+      "art-30",
+      "Artículo 30. Compostaje doméstico y comunitario."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title1",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "torrente": [
@@ -30711,6 +30933,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title11",
       "art-54",
       "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title3",
+      "art-23",
+      "Artículo 23. Regulación relativa a los productos de un "
     ]
   ],
   "toallas": [
@@ -30731,6 +30959,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title11",
       "art-54",
       "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-100",
+      "Artículo 100. Implantación y renovación del plan de cir"
     ]
   ],
   "torner": [
@@ -31299,6 +31533,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-2005-12100",
+      "title4",
+      "art-55",
+      "Artículo 55. Nuevas tecnologías."
     ]
   ],
   "tomarla": [
@@ -31799,6 +32039,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-13",
       "Artículo 13. Habilitación a la imposición de nuevas obl"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-151",
+      "Artículo 151. Infracciones leves."
     ]
   ],
   "torniquetes": [
@@ -32261,6 +32507,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-119",
       "Artículo 119. Tarifas."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-90",
+      "Artículo 90. Infracciones graves."
     ]
   ],
   "top": [
@@ -32435,6 +32687,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-14",
       "Artículo 14. Modificación de la Ley 13/2007, de 17 de m"
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title3",
+      "art-43",
+      "Artículo 43. Prohibiciones especiales."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-14",
+      "Artículo 14. Tipos de gravamen específicos en las trans"
     ]
   ],
   "tonal": [
@@ -32545,6 +32809,44 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-53",
       "Artículo 53. De las actuaciones e intervenciones sobre "
+    ]
+  ],
+  "toneres": [
+    [
+      "BOE-A-2019-5577",
+      "title3",
+      "art-24",
+      "Artículo 24. Regulación relativa a otros productos."
+    ]
+  ],
+  "tolerante": [
+    [
+      "BOE-A-2018-8950",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones básicas."
+    ]
+  ],
+  "tourist": [
+    [
+      "BOE-A-2018-8950",
+      "title6",
+      "art-42",
+      "Artículo 42. La red Tourist Info."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-35",
+      "Artículo 35. Promoción del turismo sostenible."
+    ]
+  ],
+  "tolera": [
+    [
+      "BOE-A-2007-8713",
+      "title10",
+      "art-135",
+      "Artículo 135. Responsabilidad disciplinaria."
     ]
   ]
 };

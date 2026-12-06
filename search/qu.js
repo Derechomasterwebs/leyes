@@ -8767,6 +8767,42 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title8",
       "art-158-undecies",
       "Artículo 158 undecies. Suspensión de la autorización de"
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title7",
+      "art-62",
+      "Artículo 62. Recuperación voluntaria."
+    ],
+    [
+      "BOE-A-2023-13761",
+      "title5",
+      "art-97",
+      "Artículo 97. Acceso a la prestación."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title2",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title4",
+      "art-43",
+      "Artículo 43. Declaración responsable de inicio y ejerci"
+    ],
+    [
+      "BOE-A-2014-655",
+      "title4",
+      "art-44",
+      "Artículo 44. Modificación de las instalaciones."
     ]
   ],
   "quality": [
@@ -14403,6 +14439,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-41",
       "Artículo 41. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title2",
+      "art-14",
+      "Artículo 14. El Consejo Rector."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "queja": [
@@ -16475,6 +16523,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-121",
       "Artículo 121. Bases y tipos de gravamen."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title3",
+      "art-11",
+      "Artículo 11. Naturaleza y contenido."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title3",
+      "art-13",
+      "Artículo 13. Programa de mitigación de emisiones de gas"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title3",
+      "art-15",
+      "Artículo 15. Presupuestos de carbono."
     ]
   ],
   "quintos": [
@@ -22827,6 +22893,42 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-26",
       "Artículo 26. Baja voluntaria."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-88",
+      "Artículo 88. Disposición general."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-104",
+      "Artículo 104. Régimen del procedimiento para la implant"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-21",
+      "Artículo 21. Requisitos previos."
+    ],
+    [
+      "BOE-A-2025-720",
+      "title3",
+      "art-16",
+      "Artículo 16. Actividades y usos del suelo en la zona de"
+    ],
+    [
+      "BOE-A-2014-655",
+      "title8",
+      "art-87",
+      "Artículo 87. Actas."
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title7",
+      "art-88",
+      "Artículo 88. Comisión de servicios de atribución tempor"
     ]
   ],
   "quisiera": [
@@ -24045,6 +24147,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title8",
       "art-132",
       "Artículo 132. Reglas para la imposición de la sanción d"
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title6",
+      "art-65",
+      "Artículo 65. Infracciones muy graves."
     ]
   ],
   "quebrantado": [
@@ -24195,6 +24303,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2006-680",
+      "title3",
+      "art-11",
+      "Artículo 11. Defensa y asistencia letrada de autoridade"
     ]
   ],
   "quedaren": [
@@ -27347,6 +27461,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title14",
       "art-14-10",
       "Artículo 14.2-3 Devengo y exigibilidad."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title3",
+      "art-85",
+      "Artículo 85. Obligaciones formales de las empresas de s"
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title6",
+      "art-68",
+      "Artículo 68. Garantía de la promoción interna."
     ]
   ],
   "quirurgicos": [
@@ -28915,6 +29041,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title8",
+      "art-75",
+      "Artículo 75. Reparación del daño e indemnizaciones."
     ]
   ],
   "quieren": [
@@ -29253,6 +29385,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-10",
       "Artículo 10. Criterios de ordenación sostenible."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title5",
+      "art-35",
+      "Artículo 35. Estándares urbanísticos."
     ]
   ],
   "quirurgico": [
@@ -29865,6 +30003,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-2006-680",
+      "title3",
+      "art-11",
+      "Artículo 11. Defensa y asistencia letrada de autoridade"
     ]
   ],
   "quinquenales": [
@@ -29915,6 +30059,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-15",
       "Artículo 15. Plan Integrado de Energía y Clima de Canar"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title3",
+      "art-16",
+      "Artículo 16. Objetivos de reducción de emisiones de gas"
     ]
   ],
   "quinquenio": [
@@ -30815,6 +30965,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-78",
       "Artículo 78. Cálculo del valor liquidativo y régimen de"
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title5",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "qua": [
@@ -33061,6 +33217,22 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-50",
       "Artículo 50. Otras medidas de protección."
+    ]
+  ],
+  "quilometros": [
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-3-bis",
+      "Artículo 3 bis. Deducción autonómica por el arrendamien"
+    ]
+  ],
+  "qualitur": [
+    [
+      "BOE-A-2018-8950",
+      "title6",
+      "art-49",
+      "Artículo 49. Acciones de impulso a la calidad del secto"
     ]
   ]
 };

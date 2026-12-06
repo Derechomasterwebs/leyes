@@ -9321,6 +9321,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title15",
       "art-165",
       "Artículo 165. Explotaciones de acuicultura."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "muladares": [
@@ -11779,6 +11791,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-11",
       "Artículo 11. Derechos específicos de las personas usuar"
+    ],
+    [
+      "BOE-A-2014-655",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title1",
+      "art-11",
+      "Artículo 11. Modificaciones de las actividades."
     ]
   ],
   "multilingues": [
@@ -12149,6 +12173,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-19",
       "Artículo 19. Campañas de prevención de infecciones de t"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-100",
+      "Artículo 100. Implantación y renovación del plan de cir"
     ]
   ],
   "multidisciplinares": [
@@ -12409,6 +12439,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-17",
       "Artículo 17. Unidades de referencia para la identidad d"
+    ],
+    [
+      "BOE-A-2014-655",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title1",
+      "art-11",
+      "Artículo 11. Modificaciones de las actividades."
     ]
   ],
   "mundial": [
@@ -13907,6 +13955,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title4",
+      "art-24",
+      "Artículo 24. Los recursos turísticos."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-60",
+      "Artículo 60. Concepto y clasificación de las actividade"
+    ],
+    [
+      "BOE-A-2014-655",
+      "title2",
+      "art-24",
+      "Artículo 24. Protección de los menores."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title5",
+      "art-51",
+      "Artículo 51. Instalación de las actividades itinerantes"
+    ],
+    [
+      "BOE-A-2014-655",
+      "title9",
+      "art-103",
+      "Artículo 103. Infracciones graves."
     ]
   ],
   "mutuo": [
@@ -22159,6 +22237,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-41-bis",
       "Artículo 41 bis. Transporte a la demanda."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-24",
+      "Artículo 24. Acceso al transporte público."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-11",
+      "Artículo 11. Objetivos."
     ]
   ],
   "museos": [
@@ -23543,6 +23633,54 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title11",
       "art-385",
       "Artículo 385. Atentados a bienes histórico-culturales"
+    ],
+    [
+      "BOE-A-1991-13213",
+      "title4",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-1991-13213",
+      "title4",
+      "art-30-bis",
+      "Artículo 30 bis."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-130",
+      "Artículo 130. Zona de dominio público."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title3",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title4",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title5",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title5",
+      "art-43",
+      "Artículo 43."
     ]
   ],
   "multilaterales": [
@@ -26021,6 +26159,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-38",
       "Artículo 38. Atención integrada de carácter social y sa"
+    ],
+    [
+      "BOE-A-2025-720",
+      "title1",
+      "art-2",
+      "Artículo 2. Deber general de promoción de la simplifica"
     ]
   ],
   "mutua": [
@@ -29249,6 +29393,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-12",
       "Artículo 12. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-34",
+      "Artículo 34. Cuota íntegra corregida."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-52",
+      "Artículo 52. Cuota íntegra corregida."
     ]
   ],
   "mutual": [
@@ -31117,6 +31273,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-39",
       "Artículo 39. Limitaciones a la capacidad de disponer."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title3",
+      "art-15",
+      "Artículo 15. Criterios de zonificación del riesgo de de"
     ]
   ],
   "multiplo": [
@@ -33703,6 +33865,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Aplicación de las mejoras voluntarias del s"
+    ],
+    [
+      "BOE-A-2023-13761",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen de compatibilidades."
     ]
   ],
   "multisectoriales": [
@@ -35005,6 +35173,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-71",
       "Artículo 71. Derecho a participar en la vida cultural."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-62",
+      "Artículo 62. Especialización."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title2",
+      "art-25",
+      "Artículo 25. Horario general de las actividades permane"
     ]
   ],
   "municipalizacion": [
@@ -40205,6 +40391,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-10",
       "Artículo 10. Oferta por exclusión."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-52",
+      "Artículo 52. Capacidad, equipamiento mínimo y presentac"
     ]
   ],
   "mutagenicas": [
@@ -41605,6 +41797,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-7",
       "Artículo 7. Deducciones autonómicas."
+    ],
+    [
+      "BOE-A-1999-8272",
+      "title4",
+      "art-30",
+      "Artículo 30. Tipificación de infracciones."
     ]
   ],
   "multiplicados": [
@@ -45629,6 +45827,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-41-bis",
       "Artículo 41 bis. Transporte a la demanda."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title3",
+      "art-24",
+      "Artículo 24. Condiciones generales para las infraestruc"
     ]
   ],
   "multiviaje": [
@@ -46519,6 +46723,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-106",
       "Artículo 106. Procedimiento de desamparo."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-42",
+      "Artículo 42. Instrumentos de planeamiento en los munici"
     ]
   ],
   "multicultural": [
@@ -46545,6 +46755,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Valores."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-16",
+      "Artículo 16. Acceso a la educación pública."
     ]
   ],
   "multisectorial": [
@@ -46853,6 +47069,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-132",
       "Artículo 132. Plan de vigilancia."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title9",
+      "art-75",
+      "Artículo 75. Actas de inspección."
     ]
   ],
   "mudas": [
@@ -47399,6 +47621,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-245",
       "Artículo 245. Bienes de dominio público."
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title2",
+      "art-21",
+      "Artículo 21. Tratamiento urbanístico de las vías pecuar"
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificaciones de trazado por la realizaci"
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title11",
+      "art-182",
+      "Artículo 182. Cesión de bienes a otras administraciones"
     ]
   ],
   "mutilado": [
@@ -47937,6 +48177,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-1",
       "Artículo 1. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-1995-4814",
+      "title3",
+      "art-18",
+      "Artículo 18. Personal docente."
     ]
   ],
   "mutagenos": [
@@ -48785,6 +49031,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-1991-13213",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "multicriterio": [
@@ -48811,6 +49063,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title2",
+      "art-17",
+      "Artículo 17. Estudio informativo."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-121",
+      "Artículo 121. Aprobación del proyecto."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title4",
+      "art-195",
+      "Artículo 195. Concepto y características."
     ]
   ],
   "murieron": [
@@ -49303,6 +49573,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-151",
+      "Artículo 151. Infracciones leves."
     ]
   ],
   "multiespecificas": [
@@ -49569,6 +49845,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-24",
       "Artículo 24. Niveles de atención del sistema público de"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
     ]
   ],
   "multiprofesional": [
@@ -49613,6 +49895,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-79",
       "Artículo 79."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title5",
+      "art-61",
+      "Artículo 61. Disposición general."
+    ],
+    [
+      "BOE-A-2025-720",
+      "title3",
+      "art-46",
+      "Artículo 46. Formas de provisión de los puestos singula"
     ]
   ],
   "muestreado": [
@@ -50033,6 +50327,42 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-59-bis",
       "Artículo 59 bis. Derechos generales y ámbito de aplicac"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-14-2",
+      "Artículo 14 sexties. Bonificación autonómica por transm"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-19-ter",
+      "Artículo 19 ter. Bonificación autonómica por escrituras"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-23",
+      "Artículo 23. Reducción por adquisición de la vivienda h"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-27",
+      "Artículo 27. Regla de mantenimiento de la adquisición."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-32",
+      "Artículo 32. Reducción por adquisición de determinados "
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-47-bis",
+      "Artículo 47 bis. Reducción por adquisiciones de terreno"
     ]
   ],
   "multidisciplinaria": [
@@ -50093,6 +50423,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-7",
       "Artículo 7. Unidades de Tecnologías de la Información y"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title4",
+      "art-182",
+      "Artículo 182. Objetivos."
     ]
   ],
   "murallas": [
@@ -50627,6 +50963,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-18",
       "Artículo 18. Delimitación y funciones del parque agrari"
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-38",
+      "Artículo 38. Impulso a la gestión forestal sostenible y"
     ]
   ],
   "multirriesgo": [
@@ -50747,6 +51089,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-9",
       "Artículo 9. Obligaciones de las administraciones públic"
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title10",
+      "art-50",
+      "Artículo 50. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title10",
+      "art-51",
+      "Artículo 51. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "multisocio": [
@@ -50887,6 +51247,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title34",
       "art-557",
       "Artículo 557."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title2",
+      "art-10",
+      "Artículo 10. El patrimonio hidráulico y el agua."
     ]
   ],
   "mudo": [
@@ -50917,6 +51283,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-44",
       "Artículo 44. Recursos residenciales."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-36",
+      "Artículo 36. Apoyo al comercio de proximidad."
     ]
   ],
   "munidades": [
@@ -51259,6 +51631,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición, función y destino de las vías p"
+    ],
+    [
+      "BOE-A-1997-18197",
+      "title3",
+      "art-26",
+      "Articulo 26. Actividades declaradas de interés general."
     ]
   ],
   "multiuso": [
@@ -51371,6 +51755,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-20",
       "Artículo 20. Cubetos de retención."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-133",
+      "Artículo 133. Límite de edificación."
     ]
   ],
   "multipliquen": [
@@ -51499,6 +51889,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-22",
       "Artículo 22. Comunicaciones sobre el desplazamiento de "
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-16",
+      "Artículo 16. Acceso a la educación pública."
     ]
   ],
   "multicasco": [
@@ -51685,6 +52081,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-16",
       "Artículo 16. Beneficios generales en materia de viviend"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-34",
+      "Artículo 34. Cuota íntegra corregida."
     ]
   ],
   "mungia": [
@@ -51903,6 +52305,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-9",
       "Art. 9. Funciones."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title2",
+      "art-13",
+      "Artículo 13. Servicios sociales comentarios básicos."
     ]
   ],
   "multicausal": [

@@ -2327,6 +2327,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title5",
+      "art-33",
+      "Artículo 33. Beneficios fiscales aplicables a tasas por"
     ]
   ],
   "nacional": [
@@ -12517,6 +12523,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-58-septies",
       "Artículo 58 septies. Condicionantes del ejercicio de la"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title6",
+      "art-43",
+      "Artículo 43. El portal turístico de la Comunitat Valenc"
     ]
   ],
   "navegabilidad": [
@@ -18731,6 +18743,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-5",
       "Artículo 5. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2008-19526",
+      "title3",
+      "art-34",
+      "Artículo 34. Consejo Técnico del Gobierno."
     ]
   ],
   "nauticos": [
@@ -19069,6 +19087,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title11",
       "art-60",
       "Artículo 60. Tipo de gravamen aplicable a las entregas,"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-54",
+      "Artículo 54. Clasificación."
+    ],
+    [
+      "BOE-A-2025-720",
+      "title3",
+      "art-19",
+      "Artículo 19. Autorización o declaración responsable par"
     ]
   ],
   "naciones": [
@@ -21441,6 +21471,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-65",
       "Artículo 65. Patrimonio Etnológico."
+    ],
+    [
+      "BOE-A-2006-1775",
+      "title6",
+      "art-23",
+      "Artículo 23. Naturaleza y funciones."
     ]
   ],
   "nacionalidades": [
@@ -22491,6 +22527,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-30",
       "Artículo 30. Protección de la imagen de Canarias."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title8",
+      "art-117",
+      "Artículo 117. Debate y votación."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title8",
+      "art-134",
+      "Artículo 134. Grupos municipales."
     ]
   ],
   "nace": [
@@ -24559,6 +24607,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-15",
       "Artículo 15. Derecho a la identidad y al nombre."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title3",
+      "art-15",
+      "Artículo 15. Criterios de zonificación del riesgo de de"
     ]
   ],
   "naturalmente": [
@@ -26715,6 +26769,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-65",
       "Artículo 65. Deberes y limitaciones de las personas pro"
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title6",
+      "art-52",
+      "Artículo 52. Consideraciones generales."
     ]
   ],
   "nazantini": [
@@ -28303,6 +28363,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "narracion": [
@@ -29239,6 +29305,28 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-44",
       "Artículo 44. Fomento de la actividad asociativa."
+    ]
+  ],
+  "nanoplasticos": [
+    [
+      "BOE-A-2019-5577",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title3",
+      "art-24",
+      "Artículo 24. Regulación relativa a otros productos."
+    ]
+  ],
+  "namiento": [
+    [
+      "BOE-A-2007-8713",
+      "title9",
+      "art-126",
+      "Artículo 126. Responsabilidad patrimonial."
     ]
   ]
 };

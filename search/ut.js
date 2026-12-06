@@ -5641,6 +5641,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title4",
       "art-72",
       "Artículo 72. Tarjeta de información personalizada."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-132",
+      "Artículo 132. Normas especiales."
     ]
   ],
   "utiles": [
@@ -12471,6 +12477,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-9-bis",
       "Artículo 9 bis. Régimen especial del gasóleo industrial"
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title3",
+      "art-49",
+      "Artículo 49. Sistema informativo de servicios sociales."
     ]
   ],
   "utilizadas": [
@@ -15611,6 +15623,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title6",
       "art-267",
       "Artículo 267. Recepción de las obras de urbanización."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title11",
+      "art-188",
+      "Artículo 188. Enajenación de bienes patrimoniales a tít"
     ]
   ],
   "utensilios": [
@@ -15973,6 +15991,30 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title7",
       "art-104",
       "Artículo 104. Tipos de sanciones."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title3",
+      "art-23",
+      "Artículo 23. Regulación relativa a los productos de un "
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title9",
+      "art-128",
+      "Artículo 128. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title9",
+      "art-103",
+      "Artículo 103. Infracciones graves."
     ]
   ],
   "utilizo": [
@@ -16421,6 +16463,30 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title8",
       "art-49",
       "Artículo 49."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title5",
+      "art-51",
+      "Artículo 51. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-19",
+      "Artículo 19. Reglamento de viajeros."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-150",
+      "Artículo 150. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-151",
+      "Artículo 151. Infracciones leves."
     ]
   ],
   "utiliza": [
@@ -18329,6 +18395,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-53",
       "Artículo 53. De las actuaciones e intervenciones sobre "
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "uti": [
@@ -19131,6 +19203,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-7",
       "Artículo 7. Requisitos para el ejercicio de la activida"
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title5",
+      "art-43",
+      "Artículo 43. Obligaciones de los gestores de residuos."
     ]
   ],
   "ute06": [
@@ -19239,6 +19317,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2025-720",
+      "title3",
+      "art-12",
+      "Artículo 12. Racionalización en la gestión del Registro"
     ]
   ],
   "uts": [

@@ -1049,6 +1049,54 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title8",
       "art-88-bis",
       "Artículo 88 bis."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad de la ley."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias de los consejos insulares."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-27",
+      "Artículo 27. Registros de empresas, actividades y estab"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-69",
+      "Artículo 69. Mallorca, Menorca, Ibiza/Eivissa y Forment"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-74",
+      "Artículo 74. Declaraciones de interés turístico."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-91",
+      "Artículo 91. Gestión de las plazas dadas de baja defini"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title4",
+      "art-186",
+      "Artículo 186. Concepto y naturaleza."
+    ],
+    [
+      "BOE-A-1997-18197",
+      "title4",
+      "art-28",
+      "Artículo 28. Condiciones de la edificación."
     ]
   ],
   "ibc": [
@@ -2319,6 +2367,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-135",
+      "Artículo 135. Obras y actividades."
     ]
   ],
   "ibargoiti": [
@@ -2413,6 +2467,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title9",
       "art-81",
       "Artículo 81. Administraciones competentes."
+    ],
+    [
+      "BOE-A-2008-10206",
+      "title1",
+      "art-2",
+      "Artículo 2. Normas subsidiarias y complementarias de pl"
     ]
   ],
   "ibritumomab": [
@@ -2429,6 +2489,14 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "ibestat": [
+    [
+      "BOE-A-2019-5577",
+      "title3",
+      "art-27",
+      "Artículo 27. Sistemas de responsabilidad ampliada del p"
     ]
   ]
 };

@@ -6955,6 +6955,24 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title6",
       "art-122",
       "Artículo 122. Coordinación de la actividad de los cabil"
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title3",
+      "art-34",
+      "Artículo 34. Concesiones demaniales para ocupación del "
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title2",
+      "art-44",
+      "Artículo 44. Atribuciones del alcalde o alcaldesa, la A"
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title2",
+      "art-10",
+      "Artículo 10. Prestación económica extraordinaria de com"
     ]
   ],
   "otorgue": [
@@ -8827,6 +8845,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title7",
       "art-60",
       "Artículo 60. Informe urbanístico."
+    ],
+    [
+      "BOE-A-1997-18197",
+      "title5",
+      "art-37",
+      "Artículo 37. Autorización de actividades declaradas de "
     ]
   ],
   "otorgara": [
@@ -10349,6 +10373,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title7",
       "art-96",
       "Artículo 96. Medidas de restablecimiento de la legalida"
+    ],
+    [
+      "BOE-A-2025-720",
+      "title6",
+      "art-88",
+      "Artículo 88. Obligaciones de los entes habilitados."
     ]
   ],
   "otorgaron": [
@@ -10989,6 +11019,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-82-ter",
       "Artículo 82 ter. Habilitación legal."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-28",
+      "Artículo 28. Transporte regular en condiciones especial"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-70",
+      "Artículo 70. Títulos."
     ]
   ],
   "otorgandole": [
@@ -14693,6 +14735,24 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-94",
       "Artículo 94. Aprobación definitiva."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-95",
+      "Artículo 95. Vigencia de la licencia ambiental."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-101",
+      "Artículo 101. Certificado de empresa con estrategia de "
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title7",
+      "art-119",
+      "Artículo 119. Infracciones graves."
     ]
   ],
   "otorgandose": [
@@ -15075,6 +15135,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title7",
       "art-147",
       "Artículo 147. El procedimiento general de otorgamiento "
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title5",
+      "art-43",
+      "Artículo 43. Obligaciones de los gestores de residuos."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-61",
+      "Artículo 61. Régimen jurídico."
     ]
   ],
   "otorgare": [
@@ -15201,6 +15273,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-51",
       "Artículo 51. Suspensión de aprobaciones y otorgamientos"
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title2",
+      "art-19",
+      "Artículo 19. Modificaciones de trazado por razones de i"
     ]
   ],
   "otorgandoles": [
@@ -15251,6 +15329,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-200",
       "Artículo 200. Normas de procedimiento del realojo."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-51",
+      "Artículo 51. Prestación efectiva del servicio de auto-t"
     ]
   ],
   "otorgaba": [

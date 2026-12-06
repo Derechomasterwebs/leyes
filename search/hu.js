@@ -4359,6 +4359,30 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-178",
       "Artículo 178. Zonificación de los planes de ordenación "
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones básicas."
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title4",
+      "art-12",
+      "Artículo 12. Parques naturales."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title2",
+      "art-25",
+      "Artículo 25. Horario general de las actividades permane"
+    ],
+    [
+      "BOE-A-2014-655",
+      "title9",
+      "art-108",
+      "Artículo 108. Circunstancias agravantes, atenuantes y m"
     ]
   ],
   "hundimiento": [
@@ -9801,6 +9825,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2005-12100",
+      "title3",
+      "art-21",
+      "Artículo 21. Obligación de tener un depósito para archi"
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-38",
+      "Artículo 38. Impulso a la gestión forestal sostenible y"
+    ],
+    [
+      "BOE-A-1999-8272",
+      "title4",
+      "art-30",
+      "Artículo 30. Tipificación de infracciones."
     ]
   ],
   "huida": [
@@ -10509,6 +10551,36 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-94",
       "Artículo 94. Deducción de retribuciones."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title11",
+      "art-194",
+      "Artículo 194. Continuidad de la prestación."
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias del Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title9",
+      "art-115",
+      "Artículo 115. Derechos."
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title9",
+      "art-124",
+      "Artículo 124. Deberes del personal funcionario al servi"
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title10",
+      "art-137",
+      "Artículo 137. Faltas muy graves."
     ]
   ],
   "huespedes": [
@@ -10753,6 +10825,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-23",
       "Artículo 23. Plan de actuaciones contra el tabaquismo."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-18",
+      "Artículo 18. Condiciones y requisitos generales de segu"
     ]
   ],
   "humos": [
@@ -10965,6 +11043,42 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-39",
       "Artículo 39. Procedimiento para la emisión de la autori"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title7",
+      "art-57",
+      "Artículo 57. Sostenibilidad e integración paisajística."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-26",
+      "Artículo 26. Infraestructuras en túnel."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title5",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title6",
+      "art-67",
+      "Artículo 67. Solicitud de autorización de la actividad "
+    ],
+    [
+      "BOE-A-2014-655",
+      "title6",
+      "art-70",
+      "Artículo 70. Actividades no permanentes inocuas."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title6",
+      "art-71",
+      "Artículo 71. Actividades no permanentes de recorrido."
     ]
   ],
   "humanitaria": [
@@ -11639,6 +11753,60 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title8",
       "art-98",
       "Artículo 98. Políticas y actuaciones de fomento para pr"
+    ],
+    [
+      "BOE-A-2018-99",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-99",
+      "title2",
+      "art-5",
+      "Artículo 5. Los instrumentos de la cooperación internac"
+    ],
+    [
+      "BOE-A-2018-99",
+      "title2",
+      "art-7",
+      "Artículo 7. Prioridades de la cooperación internacional"
+    ],
+    [
+      "BOE-A-2018-99",
+      "title2",
+      "art-14",
+      "Artículo 14. Comité Permanente de Acción Humanitaria de"
+    ],
+    [
+      "BOE-A-2018-99",
+      "title3",
+      "art-17",
+      "Artículo 17. Recursos humanos."
+    ],
+    [
+      "BOE-A-2018-99",
+      "title3",
+      "art-23",
+      "Artículo 23. Personal cooperante profesional."
+    ],
+    [
+      "BOE-A-2018-99",
+      "title3",
+      "art-24",
+      "Artículo 24. El voluntariado."
+    ],
+    [
+      "BOE-A-2008-19526",
+      "title3",
+      "art-26",
+      "Artículo 26. Atribuciones."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title7",
+      "art-83-bis",
+      "Artículo 83 bis. Autorización excepcional para servicio"
     ]
   ],
   "huelgas": [
@@ -11827,6 +11995,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title8",
       "art-97",
       "Artículo 97. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title10",
+      "art-137",
+      "Artículo 137. Faltas muy graves."
     ]
   ],
   "humanitarias": [
@@ -12219,6 +12393,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-52",
       "Artículo 52. Expedición de las órdenes de pago de subve"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-24",
+      "Artículo 24. Reducción por seguros sobre la vida."
     ]
   ],
   "huevos": [
@@ -13439,6 +13619,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones a efectos de esta ley."
+    ],
+    [
+      "BOE-A-2018-99",
+      "title2",
+      "art-16",
+      "Artículo 16. Colaboración de la Generalitat con otras i"
     ]
   ],
   "humanidad": [
@@ -13705,6 +13891,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-12",
       "Artículo 12. Declaración de interés social a instancia "
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title4",
+      "art-24",
+      "Artículo 24. Los recursos turísticos."
     ]
   ],
   "humillen": [
@@ -14221,6 +14413,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-39",
       "Artículo 39."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-29",
+      "Artículo 29. Compensación de emisiones difusas."
     ]
   ],
   "huerfanos": [
@@ -15085,6 +15289,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos del Sistema Universitario de Cata"
+    ],
+    [
+      "BOE-A-2007-6118",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios informadores y objetivos del Sis"
     ]
   ],
   "humanistica": [
@@ -15509,6 +15719,36 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-39",
       "Artículo 39."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title3",
+      "art-23",
+      "Artículo 23. Regulación relativa a los productos de un "
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title5",
+      "art-77",
+      "Artículo 77. Biodiversidad y sector forestal."
+    ],
+    [
+      "BOE-A-2017-10493",
+      "title2",
+      "art-3",
+      "Artículo 3. Normas de protección del ámbito terrestre d"
+    ],
+    [
+      "BOE-A-2017-10493",
+      "title2",
+      "art-5",
+      "Artículo 5. Protección de las actividades salineras, ag"
     ]
   ],
   "huerfano": [
@@ -16493,6 +16733,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title11",
       "art-54",
       "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
+    ],
+    [
+      "BOE-A-1997-18197",
+      "title4",
+      "art-28",
+      "Artículo 28. Condiciones de la edificación."
     ]
   ],
   "hungria": [
@@ -17377,6 +17623,102 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-73",
       "Artículo 73. Fomento de la inscripción en el registro d"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title5",
+      "art-144",
+      "Artículo 144. Inscripción de huella de carbono en el Si"
+    ],
+    [
+      "BOE-A-2018-99",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title3",
+      "art-21",
+      "Artículo 21. Inventario de emisiones de gases de efecto"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-26",
+      "Artículo 26. Principios de actuación."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-27",
+      "Artículo 27. Emisiones no difusas."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-30",
+      "Artículo 30. Registro Valenciano de Iniciativas de Camb"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-32",
+      "Artículo 32. Medidas de fomento."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title5",
+      "art-80",
+      "Artículo 80. Huella hídrica. Registro de Huella Hídrica"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title6",
+      "art-90",
+      "Artículo 90. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title6",
+      "art-96",
+      "Artículo 96. Organización de acontecimientos y actos pú"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-121",
+      "Artículo 121. Determinación de la base imponible."
+    ],
+    [
+      "BOE-A-2019-967",
+      "title3",
+      "art-18",
+      "Artículo 18. Informe de huella de los grupos de interés"
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-38",
+      "Artículo 38. Impulso a la gestión forestal sostenible y"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-95",
+      "Artículo 95. Objetivos."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-100",
+      "Artículo 100. Implantación y renovación del plan de cir"
     ]
   ],
   "hurtados": [
@@ -17705,6 +18047,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-87",
       "Artículo 87. Terrenos excluidos."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "hunda": [
@@ -18567,6 +18915,210 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title7",
       "art-118",
       "Artículo 118. Modificación de la Ley 5/2018, de 6 de ma"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos de la ley."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title1",
+      "art-4",
+      "Artículo 4. Función social y pública de la Huerta de Va"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title1",
+      "art-5",
+      "Artículo 5. Deberes de los poderes públicos."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title2",
+      "art-6",
+      "Artículo 6. Elementos de la Huerta de València."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title2",
+      "art-7",
+      "Artículo 7. El agricultor o agricultora profesional."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title2",
+      "art-8",
+      "Artículo 8. El Tribunal de las Aguas de la Vega de Valè"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title2",
+      "art-9",
+      "Artículo 9. El suelo de alta capacidad agrológica."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title2",
+      "art-10",
+      "Artículo 10. El patrimonio hidráulico y el agua."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title2",
+      "art-11",
+      "Artículo 11. El patrimonio arquitectónico."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title2",
+      "art-12",
+      "Artículo 12. El patrimonio etnológico."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title2",
+      "art-13",
+      "Artículo 13. El patrimonio natural."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title2",
+      "art-14",
+      "Artículo 14. La red de caminos y sendas históricas."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title2",
+      "art-15",
+      "Artículo 15. La estructura y parcelario de la Huerta de"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title2",
+      "art-16",
+      "Artículo 16. La actividad agraria."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title2",
+      "art-17",
+      "Artículo 17. El catálogo de protección de los bienes cu"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title3",
+      "art-18",
+      "Artículo 18. El Plan de acción territorial de ordenació"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title3",
+      "art-19",
+      "Artículo 19. La infraestructura verde de la Huerta de V"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title3",
+      "art-20",
+      "Artículo 20. El paisaje de la Huerta de València."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title3",
+      "art-21",
+      "Artículo 21. Protección del medio ambiente."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title3",
+      "art-22",
+      "Artículo 22. Usos y actividades permitidas en la Huerta"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title3",
+      "art-23",
+      "Artículo 23. El uso público sostenible y actividades co"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title3",
+      "art-24",
+      "Artículo 24. Condiciones generales para las infraestruc"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title4",
+      "art-28",
+      "Artículo 28. Declaración de incumplimiento de la funció"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title5",
+      "art-29",
+      "Artículo 29. La clasificación y zonificación del suelo "
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title5",
+      "art-30",
+      "Artículo 30. Características y delimitación de los encl"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title5",
+      "art-31",
+      "Artículo 31. Determinaciones de la ordenación de los en"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title5",
+      "art-32",
+      "Artículo 32. Obligación de restaurar los enclaves de re"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title5",
+      "art-33",
+      "Artículo 33. Características y delimitación de los sect"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title5",
+      "art-34",
+      "Artículo 34. Delimitación de área de reparto y cálculo "
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title5",
+      "art-35",
+      "Artículo 35. Estándares urbanísticos."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title5",
+      "art-36",
+      "Artículo 36. Aprobación de los planes."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title5",
+      "art-37",
+      "Artículo 37. Régimen de gestión urbanística del suelo y"
     ]
   ],
   "huso": [
@@ -19077,6 +19629,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-7",
       "Artículo 7. Régimen de usos en las zonas de recuperació"
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "huercanos": [
@@ -19411,6 +19969,14 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ]
+  ],
+  "humoristicos": [
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-60",
+      "Artículo 60. Concepto y clasificación de las actividade"
     ]
   ]
 };

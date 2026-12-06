@@ -1241,6 +1241,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title5",
       "art-17",
       "Artículo 17. Áreas funcionales."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title2",
+      "art-10",
+      "Artículo 10. El patrimonio hidráulico y el agua."
     ]
   ],
   "brecha": [
@@ -1645,6 +1651,36 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-46",
       "Artículo 46. Colaboración en la simplificación administ"
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-19",
+      "Artículo 19. Acceso a los servicios sociales públicos."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-20",
+      "Artículo 20. Acceso a los servicios de justicia próxima"
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-23",
+      "Artículo 23. Medidas para la igualdad de género."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-28",
+      "Artículo 28. Acceso a las tecnologías de la información"
     ]
   ],
   "breve": [
@@ -2811,6 +2847,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title2",
       "art-5",
       "Artículo 5. Disponibilidad de fondos públicos."
+    ],
+    [
+      "BOE-A-2012-9062",
+      "title5",
+      "art-21",
+      "Artículo 21. Agrupaciones de interés estratégico para e"
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title8",
+      "art-99",
+      "Artículo 99. Servicios especiales."
     ]
   ],
   "brevedad": [
@@ -5027,6 +5075,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-13",
       "Artículo 13. Modificación del apartado 1 del artículo 3"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-62",
+      "Artículo 62. Base imponible."
     ]
   ],
   "bruta": [
@@ -8653,6 +8707,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-10",
       "Artículo 10. Base imponible."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-135",
+      "Artículo 135. Base imponible."
     ]
   ],
   "braquiterapia": [
@@ -9103,6 +9163,14 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title4",
       "art-40",
       "Artículo 40. Medidas de seguridad."
+    ]
+  ],
+  "bra": [
+    [
+      "BOE-A-2014-8279",
+      "title1",
+      "art-5",
+      "Artículo 5. Denominaciones."
     ]
   ]
 };

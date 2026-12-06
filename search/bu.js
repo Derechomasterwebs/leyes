@@ -3663,6 +3663,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-17",
       "Artículo 17. Funciones de los servicios sociales básico"
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title2",
+      "art-14",
+      "Artículo 14. Funciones de los servicios comunitarios bá"
     ]
   ],
   "buenas": [
@@ -7381,6 +7387,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title11",
       "art-54",
       "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title5",
+      "art-33",
+      "Artículo 33. Beneficios fiscales aplicables a tasas por"
     ]
   ],
   "bursatil": [
@@ -7757,6 +7769,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-8",
       "Artículo 8. Personas trans menores de edad."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title3",
+      "art-15",
+      "Artículo 15. Criterios de zonificación del riesgo de de"
     ]
   ],
   "buscador": [
@@ -8969,6 +8987,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-53",
       "Artículo 53. Derecho a un medio ambiente saludable."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title3",
+      "art-29",
+      "Artículo 29. Recogida de residuos, preparación para la "
     ]
   ],
   "butlleti": [
@@ -9223,6 +9247,210 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title7",
       "art-85",
       "Artículo 85. Consorcios."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title2",
+      "art-15",
+      "Artículo 15. Naturaleza jurídica, tipo, ámbito y vigenc"
+    ],
+    [
+      "BOE-A-2017-7170",
+      "title3",
+      "art-5",
+      "Artículo 5. Inicio."
+    ],
+    [
+      "BOE-A-2017-7170",
+      "title3",
+      "art-6",
+      "Artículo 6. Admisión a trámite."
+    ],
+    [
+      "BOE-A-2017-7170",
+      "title4",
+      "art-14",
+      "Artículo 14. Publicación de la iniciativa."
+    ],
+    [
+      "BOE-A-2017-7170",
+      "title4",
+      "art-17",
+      "Artículo 17. Subsistencia de iniciativas."
+    ],
+    [
+      "BOE-A-2017-7170",
+      "title5",
+      "art-19",
+      "Artículo 19. Compensación de gastos."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-75",
+      "Artículo 75. Ordenación territorial de los recursos tur"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-88",
+      "Artículo 88. Disposición general."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title6",
+      "art-74",
+      "Artículo 74. Participación de las personas usuarias en "
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title9",
+      "art-132",
+      "Artículo 132. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2020-11724",
+      "title3",
+      "art-10",
+      "Artículo 10. Criterios técnicos o interpretativos."
+    ],
+    [
+      "BOE-A-2020-11724",
+      "title5",
+      "art-17",
+      "Artículo 17. Trámites, documentación y plazos de la eva"
+    ],
+    [
+      "BOE-A-2020-11724",
+      "title5",
+      "art-21",
+      "Artículo 21. Trámites y documentación de la evaluación "
+    ],
+    [
+      "BOE-A-2020-11724",
+      "title5",
+      "art-21-bis",
+      "Artículo 21 bis. Particularidades relativas a la vigenc"
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title2",
+      "art-6-ter",
+      "Artículo 6 ter. Procedimiento de elaboración."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title3",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-2025-720",
+      "title3",
+      "art-16",
+      "Artículo 16. Actividades y usos del suelo en la zona de"
+    ],
+    [
+      "BOE-A-2025-720",
+      "title3",
+      "art-18",
+      "Artículo 18. Autorizaciones en el dominio público marít"
+    ],
+    [
+      "BOE-A-2025-720",
+      "title3",
+      "art-46",
+      "Artículo 46. Formas de provisión de los puestos singula"
+    ],
+    [
+      "BOE-A-2025-720",
+      "title3",
+      "art-55",
+      "Artículo 55. Reordenación normativa del Parque Balear d"
+    ],
+    [
+      "BOE-A-2025-720",
+      "title4",
+      "art-66",
+      "Artículo 66. Actuación administrativa automatizada."
+    ],
+    [
+      "BOE-A-2025-720",
+      "title6",
+      "art-81",
+      "Artículo 81. Ámbito de aplicación del régimen de Certif"
+    ],
+    [
+      "BOE-A-2025-720",
+      "title6",
+      "art-95",
+      "Artículo 95. Incumplimiento de las obligaciones de las "
+    ],
+    [
+      "BOE-A-2025-22026",
+      "title2",
+      "art-11",
+      "Artículo 11. Municipios que pueden acogerse."
+    ],
+    [
+      "BOE-A-2025-22026",
+      "title3",
+      "art-16",
+      "Artículo 16. Procedimiento de aprobación de los proyect"
+    ],
+    [
+      "BOE-A-1997-18197",
+      "title5",
+      "art-36",
+      "Artículo 36. Autorización de actividades relacionadas c"
+    ],
+    [
+      "BOE-A-1997-18197",
+      "title5",
+      "art-37",
+      "Artículo 37. Autorización de actividades declaradas de "
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title3",
+      "art-20",
+      "Artículo 20. Personal eventual."
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title4",
+      "art-29",
+      "Artículo 29. Relaciones de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title4",
+      "art-34",
+      "Artículo 34. Órdenes de funciones de los puestos de tra"
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title5",
+      "art-49",
+      "Artículo 49. Convocatorias de selección."
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento urbanístico extraordinario pa"
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title4",
+      "art-30",
+      "Artículo 30. Incremento o redistribución del crédito de"
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title5",
+      "art-36",
+      "Artículo 36. Aplicación de los recursos disponibles del"
     ]
   ],
   "busquedas": [
@@ -10265,6 +10493,30 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-3",
       "Artículo 3. Actuaciones prioritarias."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title2",
+      "art-5",
+      "Artículo 5. Compromisos de actuación."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-37",
+      "Artículo 37. Apoyo a la cadena de valor agroalimentaria"
+    ],
+    [
+      "BOE-A-2023-13761",
+      "title4",
+      "art-88",
+      "Artículo 88. Personas beneficiarias y requisitos."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-11",
+      "Artículo 11. Objetivos."
     ]
   ],
   "buscaran": [
@@ -11513,6 +11765,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-148",
       "Artículo 148. Propuesta de adopción."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title5",
+      "art-62",
+      "Artículo 62. Cobertura de necesidades."
     ]
   ],
   "buzon": [
@@ -11611,6 +11869,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title6",
+      "art-43",
+      "Artículo 43. El portal turístico de la Comunitat Valenc"
     ]
   ],
   "buscadores": [
@@ -11649,6 +11913,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-10",
       "Artículo 10. Listados de establecimientos de piensos."
+    ],
+    [
+      "BOE-A-2018-16342",
+      "title3",
+      "art-17",
+      "Artículo 17. Descripción del sistema."
     ]
   ],
   "bullying": [
@@ -12473,6 +12743,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-56",
       "Artículo 56. Suministro simultáneo de oxígeno normobári"
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title3",
+      "art-15",
+      "Artículo 15. Fabricación de equipos de protección indiv"
     ]
   ],
   "buscadas": [
@@ -12507,6 +12783,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-18",
       "Artículo 18. Empleo de recipientes reutilizables aptos "
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-102",
+      "Artículo 102. Medidas ambientales y de eficiencia en el"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title7",
+      "art-118",
+      "Artículo 118. Infracciones leves."
     ]
   ],
   "buceadoras": [
@@ -13041,6 +13329,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title7",
       "art-26",
       "Artículo 26. Sistema de indicadores."
+    ],
+    [
+      "BOE-A-2015-9726",
+      "title3",
+      "art-14",
+      "Artículo 14. Principios rectores."
     ]
   ],
   "bulimia": [
@@ -13179,6 +13473,50 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-54",
       "Artículo 54. Transporte marítimo y puertos."
+    ]
+  ],
+  "bufet": [
+    [
+      "BOE-A-2019-5577",
+      "title3",
+      "art-26",
+      "Artículo 26. Sobre el despilfarro alimenticio."
+    ]
+  ],
+  "bungalos": [
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-41",
+      "Artículo 41. Concepto."
+    ]
+  ],
+  "bufes": [
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-100",
+      "Artículo 100. Implantación y renovación del plan de cir"
+    ]
+  ],
+  "bullicio": [
+    [
+      "BOE-A-2014-655",
+      "title6",
+      "art-67",
+      "Artículo 67. Solicitud de autorización de la actividad "
+    ],
+    [
+      "BOE-A-2014-655",
+      "title6",
+      "art-70",
+      "Artículo 70. Actividades no permanentes inocuas."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title6",
+      "art-71",
+      "Artículo 71. Actividades no permanentes de recorrido."
     ]
   ]
 };

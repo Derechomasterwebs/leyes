@@ -4823,6 +4823,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title9",
       "art-51",
       "Artículo 51. Daños al dominio público viario."
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title4",
+      "art-47",
+      "Artículo 47. Tramitación."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title4",
+      "art-36",
+      "Artículo 36. Normas en materia de publicidad."
     ]
   ],
   "bancarios": [
@@ -5497,6 +5509,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-86",
       "Artículo 86. Régimen de cobros y pagos."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-29",
+      "Artículo 29. Acceso a servicios bancarios."
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title2",
+      "art-10",
+      "Artículo 10. Prestación económica extraordinaria de com"
     ]
   ],
   "baja": [
@@ -7827,6 +7851,30 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-39",
       "Artículo 39."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-52",
+      "Artículo 52. Capacidad, equipamiento mínimo y presentac"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-88",
+      "Artículo 88. Disposición general."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-102",
+      "Artículo 102. Medidas ambientales y de eficiencia en el"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title7",
+      "art-119",
+      "Artículo 119. Infracciones graves."
     ]
   ],
   "balizadas": [
@@ -19103,6 +19151,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-44",
+      "Artículo 44. Preferencia de las energías renovables."
     ]
   ],
   "bajas": [
@@ -20793,6 +20847,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-114",
       "Artículo 114. Convocatorias de concurso."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title7",
+      "art-152",
+      "Artículo 152. Obligaciones y garantías financieras."
     ]
   ],
   "bay": [
@@ -22157,6 +22217,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-15",
       "Artículo 15. Modificación de la Ley 7/1995, de 6 de abr"
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "bancaria": [
@@ -23517,6 +23589,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-86",
       "Artículo 86. Régimen de cobros y pagos."
+    ],
+    [
+      "BOE-A-2012-9062",
+      "title3",
+      "art-11",
+      "Artículo 11. Medidas de impulso a la financiación de lo"
     ]
   ],
   "barras": [
@@ -25389,6 +25467,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-54",
       "Artículo 54. Transporte marítimo y puertos."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title3",
+      "art-29",
+      "Artículo 29. Recogida de residuos, preparación para la "
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title7",
+      "art-65",
+      "Artículo 65. Viviendas de uso turístico."
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title5",
+      "art-33",
+      "Artículo 33. Beneficios fiscales aplicables a tasas por"
     ]
   ],
   "basa": [
@@ -26261,6 +26357,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-5-bis",
       "Artículo 5 bis. Programa de optimización e integración "
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title9",
+      "art-77",
+      "Artículo 77. Objeto del Fondo Estratégico Municipal de "
     ]
   ],
   "bastaran": [
@@ -30287,6 +30389,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-23",
       "Artículo 23. Principio de coherencia."
+    ],
+    [
+      "BOE-A-2007-6118",
+      "title3",
+      "art-30",
+      "Artículo 30. El Plan Universitario Valenciano."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-53",
+      "Artículo 53. Régimen jurídico."
     ]
   ],
   "bastantes": [
@@ -32715,6 +32829,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "banda": [
@@ -34637,6 +34763,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-123",
       "Artículo 123. Declaración de urgente ocupación de deter"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title7",
+      "art-55",
+      "Artículo 55. Empresas y establecimientos turísticos."
     ]
   ],
   "bachiller": [
@@ -37599,6 +37731,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-38-quinquies",
       "Artículo 38 quinquies. Expropiación en áreas de regener"
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title3",
+      "art-40",
+      "Artículo 40. Las unidades territoriales."
     ]
   ],
   "barrio": [
@@ -37739,6 +37877,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-55",
       "Artículo 55. Derecho a conocer el entorno."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title8",
+      "art-81",
+      "Artículo 81. Inspección en materia turística."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title6",
+      "art-65",
+      "Artículo 65. Actividades no permanentes organizadas o p"
     ]
   ],
   "balear": [
@@ -38047,6 +38197,168 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-41",
       "Artículo 41. Derecho de información."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad y objetivos."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title3",
+      "art-27",
+      "Artículo 27. Sistemas de responsabilidad ampliada del p"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-3",
+      "Artículo 3. Deducción autonómica por determinadas inver"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-4-ter",
+      "Artículo 4 ter. Deducción autonómica para cursar estudi"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-4-quater",
+      "Artículo 4 quater. Deducciones para el arrendador de bi"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-4-quinquies",
+      "Artículo 4 quinquies. Deducción autonómica por arrendam"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-12",
+      "Artículo 12. Tipo de gravamen reducido aplicable a la t"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad de la ley."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-75",
+      "Artículo 75. Ordenación territorial de los recursos tur"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-102",
+      "Artículo 102. Medidas ambientales y de eficiencia en el"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-102-bis",
+      "Artículo 102 bis. Compromiso de consumo de productos de"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title7",
+      "art-118",
+      "Artículo 118. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias del Gobierno de las Illes Bale"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-71-bis",
+      "Artículo 71 bis. Áreas territoriales de prestación conj"
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title3",
+      "art-48",
+      "Artículo 48. Colaboración entre las administraciones pú"
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title3",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-2025-720",
+      "title3",
+      "art-55",
+      "Artículo 55. Reordenación normativa del Parque Balear d"
+    ],
+    [
+      "BOE-A-2025-720",
+      "title5",
+      "art-75",
+      "Artículo 75. Registro de Funcionarios Habilitados de la"
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title2",
+      "art-4",
+      "Artículo 4. Órganos competentes."
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title2",
+      "art-8",
+      "Artículo 8. El Consejo Balear de la Función Pública."
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title2",
+      "art-11",
+      "Artículo 11. La Escuela Balear de Administración Públic"
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title2",
+      "art-12",
+      "Artículo 12. Competencias de la Escuela Balear de Admin"
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title4",
+      "art-35",
+      "Artículo 35. Naturaleza directiva de determinados puest"
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title5",
+      "art-54",
+      "Artículo 54. Competencias de la Escuela Balear de Admin"
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title5",
+      "art-55",
+      "Artículo 55. Homogeneización de los procedimientos sele"
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title6",
+      "art-72",
+      "Artículo 72. Competencias de la Escuela Balear de Admin"
+    ],
+    [
+      "BOE-A-2008-8768",
+      "title3",
+      "art-16",
+      "Artículo 16. Formación del personal."
     ]
   ],
   "bandos": [
@@ -38947,6 +39259,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title2",
+      "art-10",
+      "Artículo 10. Comisión Interdepartamental de Turismo."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title7",
+      "art-71",
+      "Artículo 71. Empresas de turismo activo y ecoturismo."
     ]
   ],
   "baile": [
@@ -39069,6 +39393,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-15",
       "Artículo 15. Modificación de la Ley 7/1995, de 6 de abr"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-60",
+      "Artículo 60. Concepto y clasificación de las actividade"
+    ],
+    [
+      "BOE-A-2014-655",
+      "title2",
+      "art-24",
+      "Artículo 24. Protección de los menores."
     ]
   ],
   "bajos": [
@@ -39783,6 +40119,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-15",
       "Artículo 15. Modificación de la Ley 7/1995, de 6 de abr"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title4",
+      "art-24",
+      "Artículo 24. Los recursos turísticos."
     ]
   ],
   "barracas": [
@@ -39815,6 +40157,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-100",
       "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title2",
+      "art-11",
+      "Artículo 11. El patrimonio arquitectónico."
     ]
   ],
   "batida": [
@@ -40855,6 +41203,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-73",
+      "Artículo 73. Condiciones generales de prestación del se"
     ]
   ],
   "bajados": [
@@ -41475,6 +41829,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-50",
       "Artículo 50. Conservación y administración."
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title10",
+      "art-50",
+      "Artículo 50. Infracciones leves."
     ]
   ],
   "basilea": [
@@ -41539,6 +41899,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-282",
       "Artículo 282. Limitación de la responsabilidad por pérd"
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title3",
+      "art-23",
+      "Artículo 23. Regulación relativa a los productos de un "
     ]
   ],
   "balas": [
@@ -41743,6 +42109,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-25",
       "Artículo 25. Derechos y deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-143",
+      "Artículo 143. Deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-150",
+      "Artículo 150. Infracciones graves."
     ]
   ],
   "basando": [
@@ -42127,6 +42505,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-37",
+      "Artículo 37. Apoyo a la cadena de valor agroalimentaria"
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title3",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "basar": [
@@ -42243,6 +42633,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-37",
       "Artículo 37. Promoción de la salud."
+    ],
+    [
+      "BOE-A-2018-99",
+      "title2",
+      "art-6",
+      "Artículo 6. Modalidades de la cooperación internacional"
     ]
   ],
   "bar": [
@@ -42629,6 +43025,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-68",
       "Artículo 68. Modificación de la Ley 6/1998, de 18 de ju"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-54",
+      "Artículo 54. Clasificación."
     ]
   ],
   "ballenera": [
@@ -43723,6 +44125,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-17",
       "Artículo 17. Derecho a la calidad de los servicios."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-68",
+      "Artículo 68. Agricultura, ganadería, pesca y gestión fo"
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title5",
+      "art-40",
+      "Artículo 40."
     ]
   ],
   "bastare": [
@@ -43813,6 +44227,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-27-bis",
       "Artículo 27 bis. Montes de socios."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "basten": [
@@ -44791,6 +45211,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-26",
       "Artículo 26. Selecciones andaluzas."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title2",
+      "art-22",
+      "Artículo 22. Escudo y bandera."
     ]
   ],
   "balancin": [
@@ -45625,6 +46051,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-30",
       "Artículo 30. Medidas de eficiencia en la tramitación."
+    ],
+    [
+      "BOE-A-2006-680",
+      "title2",
+      "art-5",
+      "Artículo 5. Asesoramiento en derecho."
     ]
   ],
   "batiduras": [
@@ -47653,6 +48085,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-20",
       "Artículo 20. Otorgamiento de licencias previas de funci"
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title3",
+      "art-15",
+      "Artículo 15. Fabricación de equipos de protección indiv"
     ]
   ],
   "bacilos": [
@@ -48317,6 +48755,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-54",
+      "Artículo 54. Clasificación."
     ]
   ],
   "banderines": [
@@ -48699,6 +49143,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title9",
       "art-332",
       "Artículo 332. Actuaciones sujetas a comunicación previa"
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1997-18197",
+      "title4",
+      "art-29",
+      "Artículo 29. Condiciones de posición e implantación."
     ]
   ],
   "barbara": [
@@ -49009,6 +49465,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-39",
       "Artículo 39."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title3",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "balizaje": [
@@ -50639,6 +51101,44 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Texto Refundido de las dis"
+    ]
+  ],
+  "bastoncillos": [
+    [
+      "BOE-A-2019-5577",
+      "title3",
+      "art-23",
+      "Artículo 23. Regulación relativa a los productos de un "
+    ]
+  ],
+  "baldios": [
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-28",
+      "Artículo 28."
+    ]
+  ],
+  "batle": [
+    [
+      "BOE-A-2010-11729",
+      "title2",
+      "art-26",
+      "Artículo 26. Gobierno y administración municipal."
+    ]
+  ],
+  "baneras": [
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-102",
+      "Artículo 102. Medidas ambientales y de eficiencia en el"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title7",
+      "art-119",
+      "Artículo 119. Infracciones graves."
     ]
   ]
 };

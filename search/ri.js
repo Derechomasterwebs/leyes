@@ -875,6 +875,198 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-38",
       "Artículo 38. Espai de la Memòria i Llibertat."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones legales y clasificación de lín"
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title2",
+      "art-6",
+      "Artículo 6. Creación y adscripción."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title2",
+      "art-7",
+      "Artículo 7. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title2",
+      "art-9",
+      "Artículo 9. Régimen económico."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title2",
+      "art-10",
+      "Artículo 10. Patrimonio."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title2",
+      "art-13",
+      "Artículo 13. Órganos."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title2",
+      "art-14",
+      "Artículo 14. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-19",
+      "Artículo 19. Régimen de autorización y puesta en servic"
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-20",
+      "Artículo 20. Seguridad en líneas o tramos de línea de c"
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-22",
+      "Artículo 22. Control periódico."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-25",
+      "Artículo 25. Infraestructuras a cielo abierto."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-26",
+      "Artículo 26. Infraestructuras en túnel."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-27",
+      "Artículo 27. Prohibición del establecimiento de nuevos "
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-28",
+      "Artículo 28. Normas de seguridad aplicables a los pasos"
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-30",
+      "Artículo 30. Competencias administrativas."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-36",
+      "Artículo 36. Control periódico."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-38",
+      "Artículo 38. Control periódico."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-40",
+      "Artículo 40. Reglamento de circulación ferroviaria."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-41",
+      "Artículo 41. Normas específicas de explotación tranviar"
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-43",
+      "Artículo 43. Condiciones y requisitos."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-44",
+      "Artículo 44. Controles de alcoholemia y sustancias psic"
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title4",
+      "art-47",
+      "Artículo 47. Solicitud del certificado de seguridad."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title5",
+      "art-51",
+      "Artículo 51. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title5",
+      "art-53",
+      "Artículo 53. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title6",
+      "art-56",
+      "Artículo 56. Competencia y funciones."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title6",
+      "art-58",
+      "Artículo 58. Planes de inspección."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title6",
+      "art-59",
+      "Artículo 59. Inspectores de la seguridad ferroviaria."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title6",
+      "art-61",
+      "Artículo 61. Responsabilidad y concurrencia de sancione"
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title6",
+      "art-64",
+      "Artículo 64. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title6",
+      "art-65",
+      "Artículo 65. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title6",
+      "art-69",
+      "Artículo 69. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2025-720",
+      "title3",
+      "art-12",
+      "Artículo 12. Racionalización en la gestión del Registro"
     ]
   ],
   "rios": [
@@ -3325,6 +3517,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title10",
       "art-361",
       "Artículo 361. Plazos para su ejercicio."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title5",
+      "art-37",
+      "Artículo 37. Régimen de gestión urbanística del suelo y"
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title9",
+      "art-78",
+      "Artículo 78. Naturaleza jurídica y finalidad del Fondo "
     ]
   ],
   "rinones": [
@@ -4663,6 +4867,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2006-1775",
+      "title3",
+      "art-15",
+      "Artículo 15. Sistema de autoevaluación."
     ]
   ],
   "ritmo": [
@@ -7677,6 +7887,36 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title7",
       "art-97",
       "Artículo 97. Requisitos de las operaciones de endeudami"
+    ],
+    [
+      "BOE-A-2006-1775",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title8",
+      "art-139",
+      "Artículo 139. Participación en sesiones."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-61",
+      "Artículo 61. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-69",
+      "Artículo 69. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2025-720",
+      "title6",
+      "art-87",
+      "Artículo 87. Ámbito de aplicación del régimen de habili"
     ]
   ],
   "riego": [
@@ -9195,6 +9435,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-235",
       "Artículo 235. Incorporación a la gestión y liberación d"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-56",
+      "Artículo 56. Ámbito de aplicación."
     ]
   ],
   "rite": [
@@ -9865,6 +10111,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title7",
       "art-91",
       "Artículo 91. Riegos de apoyo a cultivos por razones soc"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title2",
+      "art-8",
+      "Artículo 8. El Tribunal de las Aguas de la Vega de Valè"
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title4",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "rigiendo": [
@@ -9975,6 +10233,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-24",
       "Artículo 24. Censo de símbolos, leyendas y menciones fr"
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title5",
+      "art-66",
+      "Artículo 66. Elección de los miembros de los órganos de"
     ]
   ],
   "rigurosa": [
@@ -10885,6 +11149,30 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-127",
       "Artículo 127. Plan del Patrimonio Cultural de Cantabria"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title3",
+      "art-17",
+      "Artículo 17. Obligaciones."
+    ],
+    [
+      "BOE-A-2012-9062",
+      "title5",
+      "art-16",
+      "Artículo 16. Fomento del emprendimiento en el ámbito de"
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-39",
+      "Artículo 39. Fomento de las energías renovables."
+    ],
+    [
+      "BOE-A-1999-8272",
+      "title4",
+      "art-30",
+      "Artículo 30. Tipificación de infracciones."
     ]
   ],
   "riadas": [
@@ -10917,6 +11205,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-34",
       "Artículo 34. Gestión de montes catalogados de utilidad "
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "rivales": [
@@ -11179,6 +11473,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-40",
       "Artículo 40. Contenido de la autorización de comprobaci"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-73",
+      "Artículo 73. Contenido y revisión de la autorización."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-84",
+      "Artículo 84. Contenido y revisión de la autorización."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-116",
+      "Artículo 116. Resolución del procedimiento y contenido "
     ]
   ],
   "riberas": [
@@ -11331,6 +11643,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title14",
       "art-142",
       "Artículo 142. Conservación y mejora del hábitat."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-126",
+      "Artículo 126. Restricciones de uso."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title1",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "rio": [
@@ -12215,6 +12539,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title15",
       "art-166",
       "Artículo 166. Autorizaciones de explotaciones de acuicu"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title2",
+      "art-10",
+      "Artículo 10. El patrimonio hidráulico y el agua."
     ]
   ],
   "riberenos": [
@@ -12465,6 +12795,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title5",
+      "art-145",
+      "Artículo 145. Distintivo de calidad ambiental de la Adm"
     ]
   ],
   "rieles": [
@@ -13195,6 +13531,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-116",
       "Artículo 116. Transmisión de derechos."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-55",
+      "Artículo 55. Impulso y tramitación de urgencia."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title5",
+      "art-142",
+      "Artículo 142. Sistema comunitario de gestión y auditorí"
     ]
   ],
   "ritmos": [
@@ -13983,6 +14331,48 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Texto Refundido de las dis"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-61",
+      "Artículo 61. Exención autonómica de los juegos de carác"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-62",
+      "Artículo 62. Base imponible."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-63",
+      "Artículo 63. Devengo."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-68",
+      "Artículo 68. Tipo de gravamen aplicable a rifas, tómbol"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title3",
+      "art-96",
+      "Artículo 96. Gestión y recaudación."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-143",
+      "Artículo 143. Deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-151",
+      "Artículo 151. Infracciones leves."
     ]
   ],
   "rinda": [
@@ -15913,6 +16303,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-76",
       "Artículo 76. Modificación del capítulo II del título XV"
+    ],
+    [
+      "BOE-A-2005-12100",
+      "title3",
+      "art-31-bis",
+      "Artículo 31 bis. El Arxiu de la Generalitat."
     ]
   ],
   "rigida": [
@@ -17267,6 +17663,20 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "ric": [
+    [
+      "BOE-A-2005-12100",
+      "title2",
+      "art-7",
+      "Artículo 7. Estructura del Sistema Archivístico Valenci"
+    ],
+    [
+      "BOE-A-2005-12100",
+      "title3",
+      "art-31",
+      "Artículo 31. El Arxiu Històric de la Comunitat Valencia"
     ]
   ]
 };

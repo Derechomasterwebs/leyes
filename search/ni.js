@@ -4933,6 +4933,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title4",
       "art-74",
       "Artículo 74. Ejecución forzosa de las medidas corrector"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title8",
+      "art-86",
+      "Artículo 86. Disposiciones generales."
     ]
   ],
   "ninos": [
@@ -8521,6 +8527,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title6",
       "art-75",
       "Artículo 75. Gestión de importes de canon DMA justifica"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-63",
+      "Artículo 63. Contratación."
     ]
   ],
   "nietos": [
@@ -11257,6 +11269,24 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title4",
       "art-53",
       "Artículo 53. Solicitud."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title5",
+      "art-38",
+      "Artículo 38. Contenido y finalidad."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title5",
+      "art-41",
+      "Artículo 41. Inscripción como productor."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title5",
+      "art-47",
+      "Artículo 47. Autorización para actividades no permanent"
     ]
   ],
   "nitidez": [
@@ -12123,6 +12153,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title4",
       "art-54",
       "Artículo 54. Transporte marítimo y puertos."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-115",
+      "Artículo 115. Objeto, finalidad y definiciones."
     ]
   ],
   "niif": [
@@ -13181,6 +13217,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title11",
       "art-209",
       "Artículo 209. Modificación de la 18/2001 (Orientación a"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-68",
+      "Artículo 68. Agricultura, ganadería, pesca y gestión fo"
     ]
   ],
   "nid": [
@@ -13497,6 +13539,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 49/2002, de 23 de di"
+    ],
+    [
+      "BOE-A-2017-10493",
+      "title2",
+      "art-5",
+      "Artículo 5. Protección de las actividades salineras, ag"
     ]
   ],
   "nigran": [

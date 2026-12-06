@@ -5563,6 +5563,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-41",
       "Artículo 41. Derechos de las personas propietarias de s"
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-124",
+      "Artículo 124. Deducciones."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-126",
+      "Artículo 126. Periodo impositivo y devengo."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title4",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "ocasion": [
@@ -9925,6 +9949,48 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-20",
       "Artículo 20. Servicios del sistema público de servicios"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title6",
+      "art-46",
+      "Artículo 46. Profesionalización del sector turístico."
+    ],
+    [
+      "BOE-A-1995-4814",
+      "title2",
+      "art-4",
+      "Artículo 4. Actuaciones por áreas."
+    ],
+    [
+      "BOE-A-1995-4814",
+      "title2",
+      "art-5",
+      "Artículo 5. Programas formativos."
+    ],
+    [
+      "BOE-A-2026-15680",
+      "title2",
+      "art-5",
+      "Artículo 5. Actividades del tercer sector social."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title5",
+      "art-83",
+      "Artículo 83. Transición justa."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title6",
+      "art-87",
+      "Artículo 87. Capacitación profesional."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-34",
+      "Artículo 34. Creación y mantenimiento del empleo."
     ]
   ],
   "ocupaciones": [
@@ -14527,6 +14593,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-177",
       "Artículo 177. Mesa de Contratación."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title5",
+      "art-51",
+      "Artículo 51. Objeto y finalidad."
     ]
   ],
   "ocupe": [
@@ -17379,6 +17451,36 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-5",
       "Artículo 5. Especificaciones relativas a las previsione"
+    ],
+    [
+      "BOE-A-2007-6118",
+      "title3",
+      "art-26",
+      "Artículo 26. Nombramiento y cese de los miembros del pl"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-39",
+      "Artículo 39. Clasificación y categorías."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-130",
+      "Artículo 130. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title9",
+      "art-105",
+      "Artículo 105. Responsables."
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title4",
+      "art-34",
+      "Artículo 34. Órdenes de funciones de los puestos de tra"
     ]
   ],
   "ocurra": [
@@ -17639,6 +17741,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-58",
       "Artículo 58. Revisión del plan general y de los planes "
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-174",
+      "Artículo 174. Itinerario y requisitos."
     ]
   ],
   "octavo": [
@@ -22259,6 +22367,114 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-11",
       "Artículo 11. Sanciones."
+    ],
+    [
+      "BOE-A-2007-6118",
+      "title3",
+      "art-24",
+      "Artículo 24. La Secretaría."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title6",
+      "art-47",
+      "Artículo 47. Acciones de I+D+I."
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title2",
+      "art-14",
+      "Artículo 14. Acto de deslinde."
+    ],
+    [
+      "BOE-A-2006-680",
+      "title1",
+      "art-3-bis",
+      "Artículo 3 bis. Personas letradas habilitadas."
+    ],
+    [
+      "BOE-A-2018-16342",
+      "title4",
+      "art-39",
+      "Artículo 39. Competencia sancionadora."
+    ],
+    [
+      "BOE-A-2025-720",
+      "title5",
+      "art-72",
+      "Artículo 72. Oficinas de asistencia en materia de regis"
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title3",
+      "art-14",
+      "Artículo 14. Personal funcionario de carrera."
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title3",
+      "art-16",
+      "Artículo 16. Causas de cese del personal funcionario in"
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title3",
+      "art-17",
+      "Artículo 17. Personal laboral fijo."
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title3",
+      "art-20",
+      "Artículo 20. Personal eventual."
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title6",
+      "art-66",
+      "Artículo 66. Consolidación del grado personal por la oc"
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title6",
+      "art-67",
+      "Artículo 67. Adquisición del grado personal por la supe"
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title7",
+      "art-82",
+      "Artículo 82. Comisión de servicios ordinaria voluntaria"
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title7",
+      "art-88",
+      "Artículo 88. Comisión de servicios de atribución tempor"
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title7",
+      "art-88-bis",
+      "Artículo 88 bis. Efectos de las comisiones de servicios"
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title7",
+      "art-91",
+      "Artículo 91. Cambio de adscripción del puesto de trabaj"
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title8",
+      "art-98",
+      "Artículo 98. Situación de servicio activo."
+    ],
+    [
+      "BOE-A-2008-8768",
+      "title3",
+      "art-14",
+      "Artículo 14. Personal de la Agencia Tributaria."
     ]
   ],
   "ocupando": [
@@ -25045,6 +25261,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-140",
       "Artículo 140. Modificación de la Ley 21/2005 en relació"
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title4",
+      "art-33",
+      "Artículo 33. Criterios para el otorgamiento de subvenci"
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title4",
+      "art-36",
+      "Artículo 36. Criterios para el otorgamiento de ayudas."
     ]
   ],
   "ocupacionales": [
@@ -25263,6 +25491,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-20",
       "Artículo 20. Servicios del sistema público de servicios"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title7",
+      "art-52",
+      "Artículo 52. Actividades y servicios turísticos."
     ]
   ],
   "occitano": [
@@ -25307,6 +25541,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title14",
       "art-224",
       "Artículo 224. Modificación de la Ley 1/1998 (Política l"
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title3",
+      "art-24",
+      "Artículo 24. Creación y gestión del programa de concert"
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title3",
+      "art-25",
+      "Artículo 25. Programación del programa de concertación "
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title5",
+      "art-45",
+      "Artículo 45. Difusión de la cultura cinematográfica en "
     ]
   ],
   "ocupante": [
@@ -25657,6 +25909,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-57",
       "Artículo 57. Adjudicación y gestión del patrimonio públ"
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title2",
+      "art-19",
+      "Artículo 19. Restablecimiento."
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title7",
+      "art-82-bis",
+      "Artículo 82 bis. Nombramiento provisional por mejora de"
     ]
   ],
   "ocde": [
@@ -26577,6 +26841,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-100",
       "Artículo 100. Modalidades y ejercicio de la función int"
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title4",
+      "art-50",
+      "Artículo 50. Garantías."
     ]
   ],
   "ocasionalmente": [
@@ -26927,6 +27197,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-58",
       "Artículo 58."
+    ],
+    [
+      "BOE-A-2018-16342",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios de actuación."
     ]
   ],
   "octiesdecies": [
@@ -27641,6 +27917,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-49",
       "Artículo 49. Tipología de los bienes inmuebles que form"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title8",
+      "art-159",
+      "Artículo 159. La actuación inspectora autonómica. Visit"
+    ],
+    [
+      "BOE-A-2014-655",
+      "title9",
+      "art-103",
+      "Artículo 103. Infracciones graves."
     ]
   ],
   "ocasionan": [
@@ -29347,6 +29635,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title8",
       "art-89",
       "Artículo 89. Conservación del patrimonio cultural."
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title2",
+      "art-11",
+      "Artículo 11. Medidas extraordinarias en materia de sele"
     ]
   ],
   "ocasionada": [
@@ -29841,6 +30135,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-8",
       "Artículo 8. Instalación y ampliación de la superficie d"
+    ],
+    [
+      "BOE-A-2025-720",
+      "title3",
+      "art-15",
+      "Artículo 15. Modificación de la Ley 2/2020, de 15 de oc"
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title2",
+      "art-10",
+      "Artículo 10. Prestación económica extraordinaria de com"
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title2",
+      "art-12",
+      "Artículo 12. Personal inspector de la comunidad autónom"
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title2",
+      "art-13",
+      "Artículo 13. Medidas relativas al disfrute de vacacione"
     ]
   ],
   "ocultando": [
@@ -29981,6 +30299,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-63",
       "Artículo 63. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title9",
+      "art-129",
+      "Artículo 129. Infracciones muy graves."
     ]
   ],
   "ocultado": [
@@ -30969,6 +31293,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-23",
       "Artículo 23. Programas y contenidos educativos."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title7",
+      "art-152",
+      "Artículo 152. Obligaciones y garantías financieras."
     ]
   ],
   "ocupaba": [
@@ -31139,6 +31469,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-22",
       "Artículo 22. Traspaso de poderes."
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title7",
+      "art-81",
+      "Artículo 81. Efectos de la adjudicación mediante los si"
     ]
   ],
   "ocurrido": [
@@ -31669,6 +32005,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-35",
       "Artículo 35. Constitución y funcionamiento de la asambl"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title9",
+      "art-163",
+      "Artículo 163. Tipificación y sanción de infracciones gr"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title9",
+      "art-165",
+      "Artículo 165. Tipificación y sanción de infracciones gr"
     ]
   ],
   "octanaje": [
@@ -32129,6 +32477,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title8",
       "art-102",
       "Artículo 102. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-81",
+      "Artículo 81. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-90",
+      "Artículo 90. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-8272",
+      "title4",
+      "art-30",
+      "Artículo 30. Tipificación de infracciones."
     ]
   ],
   "ocasionara": [
@@ -32725,6 +33091,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-8",
       "Artículo 8. Instalación y ampliación de la superficie d"
+    ],
+    [
+      "BOE-A-1997-18197",
+      "title4",
+      "art-28",
+      "Artículo 28. Condiciones de la edificación."
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title7",
+      "art-82",
+      "Artículo 82. Comisión de servicios ordinaria voluntaria"
     ]
   ],
   "ocvv": [
@@ -34487,6 +34865,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-28",
       "Artículo 28. Adjudicación y pago."
+    ],
+    [
+      "BOE-A-2015-9726",
+      "title2",
+      "art-11",
+      "Artículo 11. Deberes de las entidades."
     ]
   ],
   "occidente": [
@@ -34705,6 +35089,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-44-bis",
       "Artículo 44 bis. Acciones para actuar frente a ocupacio"
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title7",
+      "art-87",
+      "Artículo 87. Comisión de servicios forzosa."
     ]
   ],
   "ocuparla": [
@@ -35599,6 +35989,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-51",
       "Artículo 51. Infracciones graves."
+    ],
+    [
+      "BOE-A-2012-9062",
+      "title2",
+      "art-5",
+      "Artículo 5. Apertura de establecimientos comerciales y "
     ]
   ],
   "ocuparia": [
@@ -35757,6 +36153,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title9",
       "art-42",
       "Artículo 42. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2015-9726",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos de los voluntarios."
     ]
   ],
   "ocupables": [
@@ -36063,6 +36465,14 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-61",
       "Artículo 61. Usos, actividades y construcciones complem"
+    ]
+  ],
+  "ocasionasen": [
+    [
+      "BOE-A-2007-8581",
+      "title4",
+      "art-50",
+      "Artículo 50. Garantías."
     ]
   ]
 };

@@ -439,6 +439,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2005-12100",
+      "title3",
+      "art-31-bis",
+      "Artículo 31 bis. El Arxiu de la Generalitat."
+    ],
+    [
+      "BOE-A-2026-15680",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "rol": [
@@ -1819,6 +1831,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-3",
       "Artículo 3. Montes o terrenos forestales."
+    ],
+    [
+      "BOE-A-2023-13761",
+      "title2",
+      "art-37",
+      "Artículo 37. La Comisión técnica de la renta social gar"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-94",
+      "Artículo 94. Principios de la circularidad."
     ]
   ],
   "roles": [
@@ -3369,6 +3393,30 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title11",
       "art-54",
       "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title3",
+      "art-22",
+      "Artículo 22. Medidas de prevención, reutilización y dis"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-51",
+      "Artículo 51. Servicios turísticos."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title9",
+      "art-128",
+      "Artículo 128. Infracciones graves."
     ]
   ],
   "ropas": [
@@ -3545,6 +3593,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title8",
       "art-295",
       "Artículo 295. Medidas de vigilancia y seguridad."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title2",
+      "art-23",
+      "Artículo 23. Obligaciones de los espectadores, de los a"
     ]
   ],
   "ronda": [
@@ -3601,6 +3655,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-1984-3460",
+      "title1",
+      "art-2",
+      "Art. 2."
     ]
   ],
   "rompa": [
@@ -3669,6 +3729,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-66",
       "Artículo 66. Infracciones."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title9",
+      "art-110",
+      "Artículo 110. Procedimiento de clausura de actividades."
     ]
   ],
   "rollet": [
@@ -3951,6 +4017,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-80",
       "Artículo 80. Fondos de sostenibilidad."
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title3",
+      "art-23",
+      "Artículo 23. Turnos de trabajo."
     ]
   ],
   "rotulacion": [
@@ -4085,6 +4157,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-43",
       "Artículo 43. Criterios generales de intervención sobre "
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title4",
+      "art-36",
+      "Artículo 36. Normas en materia de publicidad."
+    ],
+    [
+      "BOE-A-1999-8272",
+      "title4",
+      "art-30",
+      "Artículo 30. Tipificación de infracciones."
     ]
   ],
   "roca": [
@@ -4545,6 +4629,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title8",
       "art-186",
       "Artículo 186. Reglas para determinar la cuantía de las "
+    ],
+    [
+      "BOE-A-2014-655",
+      "title9",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
     ]
   ],
   "rodaje": [
@@ -4715,6 +4805,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "rogado": [
@@ -4771,6 +4867,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-49",
       "Artículo 49. Competencias."
+    ],
+    [
+      "BOE-A-2025-720",
+      "title6",
+      "art-106",
+      "Artículo 106. Clases de sanciones."
     ]
   ],
   "rollos": [
@@ -5431,6 +5533,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-39",
       "Artículo 39. Otras medidas de protección en determinada"
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title4",
+      "art-44",
+      "Artículo 44. Excepciones."
     ]
   ],
   "rodadura": [
@@ -5553,6 +5661,30 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-44",
       "Artículo 44. Circulación."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones legales y clasificación de lín"
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-18",
+      "Artículo 18. Condiciones y requisitos generales de segu"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-41",
+      "Artículo 41. Definición."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-117",
+      "Artículo 117. Definición."
     ]
   ],
   "rodante": [
@@ -5969,6 +6101,126 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-109",
       "Artículo 109. Medidas urgentes y provisionales."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones legales y clasificación de lín"
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios fundamentales de seguridad ferro"
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-17",
+      "Artículo 17. Composición."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-18",
+      "Artículo 18. Condiciones y requisitos generales de segu"
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-23",
+      "Artículo 23. Accesibilidad."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-32",
+      "Artículo 32. Requisitos de carácter general."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-34",
+      "Artículo 34. Requisitos de carácter general."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-35",
+      "Articulo 35. Régimen de autorización y puesta en servic"
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-36",
+      "Artículo 36. Control periódico."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title4",
+      "art-46",
+      "Artículo 46. Contenido del certificado de seguridad."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title4",
+      "art-48",
+      "Artículo 48. Vigencia del certificado de seguridad."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title4",
+      "art-49",
+      "Artículo 49. De la revocación del certificado de seguri"
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title5",
+      "art-51",
+      "Artículo 51. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title6",
+      "art-56",
+      "Artículo 56. Competencia y funciones."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title6",
+      "art-64",
+      "Artículo 64. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title6",
+      "art-66",
+      "Artículo 66. Sanciones."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title6",
+      "art-69",
+      "Artículo 69. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-139",
+      "Artículo 139. Reglamento de circulación."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-150",
+      "Artículo 150. Infracciones graves."
     ]
   ],
   "rodado": [
@@ -6373,6 +6625,36 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-46",
       "Artículo 46. Suelo urbano: definición."
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title5",
+      "art-67",
+      "Artículo 67. Titularidad y gestión."
+    ],
+    [
+      "BOE-A-1991-13213",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones legales y clasificación de lín"
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-29",
+      "Artículo 29. Mantenimiento y conservación."
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title5",
+      "art-33",
+      "Artículo 33. Beneficios fiscales aplicables a tasas por"
     ]
   ],
   "rotulo": [
@@ -6651,6 +6933,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title7",
       "art-104",
       "Artículo 104. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title3",
+      "art-23",
+      "Artículo 23. Salas X."
     ]
   ],
   "rotaciones": [
@@ -7243,6 +7531,24 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title12",
       "art-114",
       "Artículo 114. Artes de pesca prohibidas."
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title3",
+      "art-43",
+      "Artículo 43. Prohibiciones especiales."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title3",
+      "art-35",
+      "Artículo 35. Prohibiciones."
     ]
   ],
   "roj": [
@@ -7891,6 +8197,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-10",
       "Artículo 10. Criterios de ordenación sostenible."
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title3",
+      "art-31",
+      "Artículo 31. De los usos comunes compatibles."
     ]
   ],
   "rodean": [
@@ -8065,6 +8377,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-9",
       "Artículo 9. Delimitación del concepto de hijo o menor a"
+    ],
+    [
+      "BOE-A-2014-655",
+      "title9",
+      "art-111",
+      "Artículo 111. Las medidas cautelares."
     ]
   ],
   "ropciv": [
@@ -8319,6 +8637,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-42",
       "Artículo 42. Robotización de los procedimientos adminis"
+    ],
+    [
+      "BOE-A-2025-720",
+      "title4",
+      "art-65",
+      "Artículo 65. Automatización de la actividad administrat"
     ]
   ],
   "roac": [
@@ -8479,6 +8803,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-28",
       "Artículo 28. Organización de eventos, actos públicos y "
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title10",
+      "art-50",
+      "Artículo 50. Infracciones leves."
     ]
   ],
   "roque": [
@@ -8661,6 +8991,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-19",
       "Artículo 19. Requisitos de los centros de cría y de los"
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title3",
+      "art-30",
+      "Artículo 30. Compostaje doméstico y comunitario."
     ]
   ],
   "rodenticida": [
@@ -8729,6 +9065,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-7",
       "Artículo 7. Banda de frecuencias de 2,6 GHz."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title3",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "rompeolas": [
@@ -8889,6 +9231,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title10",
       "art-358",
       "Artículo 358. Clasificación."
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title10",
+      "art-50",
+      "Artículo 50. Infracciones leves."
     ]
   ],
   "romfea": [
@@ -8953,6 +9301,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-25",
       "Artículo 25. Obligaciones."
+    ],
+    [
+      "BOE-A-1999-8272",
+      "title2",
+      "art-4",
+      "Artículo 4. Derechos."
     ]
   ],
   "rough": [
@@ -9023,6 +9377,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title18",
       "art-30-4",
       "Artículo 30. Normas generales sobre las autorizaciones "
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-34",
+      "Artículo 34."
     ]
   ],
   "roig": [
@@ -9965,6 +10325,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-instruccion-tecnica-comple",
       "Artículo sexto. Modificación de la instrucción técnica "
+    ],
+    [
+      "BOE-A-2014-655",
+      "title5",
+      "art-58",
+      "Artículo 58. Revisiones de las actividades itinerantes."
     ]
   ],
   "roble": [
@@ -10269,6 +10635,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-74",
       "Artículo 74. Normas generales para la ocupación de las "
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones legales y clasificación de lín"
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title3",
+      "art-25",
+      "Artículo 25. Programación del programa de concertación "
     ]
   ],
   "rosas": [
@@ -10505,6 +10883,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-37",
       "Artículo 37. Inclusión de terrenos en las Zonas Colecti"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-127",
+      "Artículo 127. Ordenación territorial y urbanística."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title5",
+      "art-33",
+      "Artículo 33. Características y delimitación de los sect"
     ]
   ],
   "roscas": [
@@ -10745,6 +11135,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-4",
       "Artículo 4. Producción de patata de siembra."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title5",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "rotores": [
@@ -11253,6 +11649,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-40",
       "Artículo 40. Transformaciones con fines agrícolas."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-34",
+      "Artículo 34."
     ]
   ],
   "romafobia": [
@@ -11377,6 +11779,22 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-30",
       "Artículo 30. Medidas de eficiencia en la tramitación."
+    ]
+  ],
+  "rotonda": [
+    [
+      "BOE-A-2007-8581",
+      "title1",
+      "art-6",
+      "Artículo 6. Clases de carreteras."
+    ]
+  ],
+  "rolls": [
+    [
+      "BOE-A-2018-5394",
+      "title2",
+      "art-10",
+      "Artículo 10. El patrimonio hidráulico y el agua."
     ]
   ]
 };

@@ -12215,6 +12215,30 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-46",
       "Artículo 46. Suelo urbano: definición."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-37",
+      "Artículo 37. Regeneración urbana."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-55",
+      "Artículo 55. Aprovechamiento de los grandes aparcamient"
+    ],
+    [
+      "BOE-A-2020-11724",
+      "title5",
+      "art-18",
+      "Artículo 18. Particularidades de la evaluación ambienta"
+    ],
+    [
+      "BOE-A-2008-10206",
+      "title1",
+      "art-2",
+      "Artículo 2. Normas subsidiarias y complementarias de pl"
     ]
   ],
   "url": [
@@ -12825,6 +12849,42 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title8",
       "art-118",
       "Artículo 118."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-25",
+      "Artículo 25. Infraestructuras a cielo abierto."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title6",
+      "art-62",
+      "Artículo 62."
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title3",
+      "art-27",
+      "Artículo 27. De los usos comunes compatibles."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title2",
+      "art-9",
+      "Artículo 9. Creación de un municipio por segregación de"
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title5",
+      "art-61",
+      "Artículo 61. Condiciones que se han de cumplir para la "
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-140",
+      "Artículo 140. Pasos a nivel."
     ]
   ],
   "urbanas": [
@@ -14355,6 +14415,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title4",
       "art-29",
       "Artículo 29. Atención a las urgencias y emergencias soc"
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-18",
+      "Artículo 18. Acceso a la sanidad pública."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title1",
+      "art-6",
+      "Artículo 6. Situaciones con necesidad de atención prior"
     ]
   ],
   "urbanizado": [
@@ -14873,6 +14945,48 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title4",
       "art-163",
       "Artículo 163. Causas de modificación sustancial."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title5",
+      "art-33",
+      "Artículo 33. Características y delimitación de los sect"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title5",
+      "art-37",
+      "Artículo 37. Régimen de gestión urbanística del suelo y"
+    ],
+    [
+      "BOE-A-2008-10206",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-10206",
+      "title1",
+      "art-2",
+      "Artículo 2. Normas subsidiarias y complementarias de pl"
+    ],
+    [
+      "BOE-A-2008-10206",
+      "title1",
+      "art-3",
+      "Artículo 3. Presentación y selección de ofertas de suel"
+    ],
+    [
+      "BOE-A-2025-720",
+      "title3",
+      "art-55",
+      "Artículo 55. Reordenación normativa del Parque Balear d"
+    ],
+    [
+      "BOE-A-2025-22026",
+      "title2",
+      "art-3",
+      "Artículo 3. Concepto y finalidad."
     ]
   ],
   "urbanizables": [
@@ -15205,6 +15319,72 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title5",
       "art-178",
       "Artículo 178. Zonificación de los planes de ordenación "
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title5",
+      "art-37",
+      "Artículo 37. Régimen de gestión urbanística del suelo y"
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title5",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title5",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-2008-10206",
+      "title1",
+      "art-3",
+      "Artículo 3. Presentación y selección de ofertas de suel"
+    ],
+    [
+      "BOE-A-2025-22026",
+      "title2",
+      "art-4",
+      "Artículo 4. Determinaciones básicas."
+    ],
+    [
+      "BOE-A-2025-22026",
+      "title2",
+      "art-10",
+      "Artículo 10. Requisitos de los proyectos residenciales "
+    ],
+    [
+      "BOE-A-2025-22026",
+      "title2",
+      "art-11",
+      "Artículo 11. Municipios que pueden acogerse."
+    ],
+    [
+      "BOE-A-2025-22026",
+      "title2",
+      "art-12",
+      "Artículo 12. Requisito previo a la presentación de proy"
+    ],
+    [
+      "BOE-A-2025-22026",
+      "title2",
+      "art-14",
+      "Artículo 14. Requisitos de los proyectos residenciales "
+    ],
+    [
+      "BOE-A-2025-22026",
+      "title3",
+      "art-16",
+      "Artículo 16. Procedimiento de aprobación de los proyect"
     ]
   ],
   "urbanisticamente": [
@@ -15285,6 +15465,30 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title6",
       "art-279",
       "Artículo 279. Reparcelación urbanística: concepto."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-10",
+      "Artículo 10. Tipos de gravamen generales en operaciones"
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones legales y clasificación de lín"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-56",
+      "Artículo 56. Parámetros urbanísticos."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-103",
+      "Artículo 103. Instalaciones o construcciones indispensa"
     ]
   ],
   "urbanizadas": [
@@ -15383,6 +15587,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-50",
       "Artículo 50. Deberes de las personas propietarias de su"
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento urbanístico extraordinario pa"
     ]
   ],
   "urbanizada": [
@@ -15693,6 +15903,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-11",
       "Artículo 11. Recuperación de suelo urbanizable residenc"
+    ],
+    [
+      "BOE-A-2008-10206",
+      "title1",
+      "art-3",
+      "Artículo 3. Presentación y selección de ofertas de suel"
     ]
   ],
   "urbanizador": [
@@ -16031,6 +16247,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title6",
       "art-299",
       "Artículo 299. Destino de los bienes."
+    ],
+    [
+      "BOE-A-2025-22026",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido de los proyectos residenciales es"
     ]
   ],
   "urbanizarse": [

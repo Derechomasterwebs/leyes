@@ -331,6 +331,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-43",
       "Artículo 43. Suspensión, modificación y revocación de l"
+    ],
+    [
+      "BOE-A-1991-13213",
+      "title6",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title4",
+      "art-51",
+      "Artículo 51. Reparación de daños e indemnización."
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title5",
+      "art-50",
+      "Artículo 50. Reparación de daños."
     ]
   ],
   "iran": [
@@ -3367,6 +3385,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-156",
       "Artículo 156. Régimen de la potestad sancionadora y esp"
+    ],
+    [
+      "BOE-A-2014-655",
+      "title9",
+      "art-93",
+      "Artículo 93. Principios generales."
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title10",
+      "art-132",
+      "Artículo 132. Principios de irretroactividad y de propo"
     ]
   ],
   "irregulares": [
@@ -3717,6 +3747,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-57",
       "Artículo 57. Adjudicación y gestión del patrimonio públ"
+    ],
+    [
+      "BOE-A-2018-16342",
+      "title3",
+      "art-17",
+      "Artículo 17. Descripción del sistema."
+    ],
+    [
+      "BOE-A-2018-16342",
+      "title3",
+      "art-20",
+      "Artículo 20. El sistema lógico e informático de procesa"
     ]
   ],
   "irregularidades": [
@@ -5639,6 +5681,30 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 1/2011, de 21 de ene"
+    ],
+    [
+      "BOE-A-2018-16342",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios de actuación."
+    ],
+    [
+      "BOE-A-2018-16342",
+      "title3",
+      "art-21",
+      "Artículo 21. Evaluación de riesgos."
+    ],
+    [
+      "BOE-A-2017-7170",
+      "title3",
+      "art-7",
+      "Artículo 7. Recursos."
+    ],
+    [
+      "BOE-A-1999-8272",
+      "title3",
+      "art-27",
+      "Artículo 27. Tipos de medidas cautelares."
     ]
   ],
   "irrevocable": [
@@ -7401,6 +7467,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title9",
+      "art-186",
+      "Artículo 186. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title10",
+      "art-55",
+      "Artículo 55. Gradación de las sanciones."
     ]
   ],
   "irrogarian": [
@@ -7447,6 +7525,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-112-3",
       "Artículo 112-3. Irrenunciabilidad de los derechos."
+    ],
+    [
+      "BOE-A-1999-8272",
+      "title2",
+      "art-5",
+      "Artículo 5. Irrenunciabilidad de los derechos."
     ]
   ],
   "irreducibles": [
@@ -8563,6 +8647,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-3",
       "Artículo 3. Desarrollo sostenible."
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title10",
+      "art-52",
+      "Artículo 52. Infracciones muy graves."
     ]
   ],
   "irrecuperable": [

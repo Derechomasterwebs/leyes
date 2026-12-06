@@ -5875,6 +5875,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-91",
       "Artículo 91. Retribuciones del personal funcionario en "
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "equidad": [
@@ -7119,6 +7125,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-49",
       "Artículo 49."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title2",
+      "art-37",
+      "Artículo 37. Declaración ambiental estratégica."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title2",
+      "art-43",
+      "Artículo 43. Informe ambiental estratégico."
+    ],
+    [
+      "BOE-A-2020-11724",
+      "title4",
+      "art-15",
+      "Artículo 15. Nulidad de los planes, los programas y los"
     ]
   ],
   "eqar": [
@@ -8565,6 +8589,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-194",
       "Artículo 194. Colaborador con el medio físico."
+    ],
+    [
+      "BOE-A-2026-15680",
+      "title5",
+      "art-21",
+      "Artículo 21. Condiciones del personal de las entidades "
     ]
   ],
   "equivalentes": [
@@ -10497,6 +10527,42 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title8",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-9",
+      "Artículo 9. Concepto."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-14",
+      "Artículo 14. Derechos de los usuarios del transporte pú"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-59",
+      "Artículo 59. Derechos y obligaciones de los usuarios."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-62",
+      "Artículo 62. Condiciones generales de prestación."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-96",
+      "Artículo 96. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-142",
+      "Artículo 142. Derechos de los usuarios."
     ]
   ],
   "equipamiento": [
@@ -11953,6 +12019,42 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-31",
       "Artículo 31. Contenido del Presupuesto."
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title1",
+      "art-7",
+      "Artículo 7. Criterios generales de actuación."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title2",
+      "art-21",
+      "Artículo 21. Comisión de Residuos de las Illes Balears."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title2",
+      "art-16",
+      "Artículo 16. Segregación de parte del término municipal"
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title12",
+      "art-198",
+      "Artículo 198. Principios de actuación."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
     ]
   ],
   "equilibrio": [
@@ -14145,6 +14247,36 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-8",
       "Artículo 8. Función social del derecho de propiedad."
+    ],
+    [
+      "BOE-A-2018-99",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title6",
+      "art-38",
+      "Artículo 38. Acciones para el impulso de la competitivi"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title5",
+      "art-83",
+      "Artículo 83. Transición justa."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos de las políticas de servicios soc"
     ]
   ],
   "equiparada": [
@@ -15327,6 +15459,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-40",
       "Artículo 40. Modificación de la Ley 6/1997, de 4 de jul"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title9",
+      "art-196",
+      "Artículo 196. Prestación ambiental sustitutoria."
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias del Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title5",
+      "art-55",
+      "Artículo 55. Homogeneización de los procedimientos sele"
     ]
   ],
   "equiparable": [
@@ -17419,6 +17569,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title3",
+      "art-31",
+      "Artículo 31. De los usos comunes compatibles."
     ]
   ],
   "equipare": [
@@ -17909,6 +18065,36 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-14",
       "Artículo 14. Modificación de la Ley 13/2007, de 17 de m"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-103",
+      "Artículo 103. Hecho imponible."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-62",
+      "Artículo 62. Condiciones generales de prestación."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-68",
+      "Artículo 68. Definiciones."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-73",
+      "Artículo 73. Condiciones generales de prestación del se"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-138",
+      "Artículo 138. Cumplimiento de las normas."
     ]
   ],
   "equipan": [
@@ -18231,6 +18417,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-57",
       "Artículo 57. Derechos en la atención sanitaria."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-49",
+      "Artículo 49. Condiciones generales de prestación del se"
     ]
   ],
   "equipar": [
@@ -18739,6 +18931,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-24",
       "Artículo 24. Condiciones de la oferta."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title6",
+      "art-86",
+      "Artículo 86. Educación para el cambio climático."
     ]
   ],
   "equivaldria": [
@@ -19749,6 +19947,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-6",
       "Artículo 6. Otras medidas de protección en materia soci"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title5",
+      "art-37",
+      "Artículo 37. Régimen de gestión urbanística del suelo y"
     ]
   ],
   "equipadas": [
@@ -21419,6 +21623,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-3",
       "Artículo 3. Principios de la actuación de la Agencia."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-50",
+      "Artículo 50. Régimen tarifario."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-68",
+      "Artículo 68. Definiciones."
     ]
   ],
   "equipaciones": [
@@ -21433,6 +21649,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title10",
       "art-89",
       "Artículo 89. Uso del distintivo"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title6",
+      "art-92",
+      "Artículo 92. Abandono de energías no renovables por par"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-77",
+      "Artículo 77. Zonas turísticas saturadas o de reconversi"
     ]
   ],
   "equinos": [
@@ -21933,6 +22161,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-8",
       "Artículo 8. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-135",
+      "Artículo 135. Base imponible."
     ]
   ],
   "equinococus": [
@@ -22209,6 +22443,14 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title7",
       "art-76",
       "Artículo 76. Infracciones graves."
+    ]
+  ],
+  "equilibrarse": [
+    [
+      "BOE-A-2018-8950",
+      "title7",
+      "art-61",
+      "Artículo 61. Dispensas."
     ]
   ]
 };

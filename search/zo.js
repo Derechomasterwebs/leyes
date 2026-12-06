@@ -2481,6 +2481,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title8",
       "art-125",
       "Artículo 125. Institut Valencià de Formació, Investigac"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title6",
+      "art-38",
+      "Artículo 38. Acciones para el impulso de la competitivi"
     ]
   ],
   "zonificacion": [
@@ -3005,6 +3011,108 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title5",
       "art-178",
       "Artículo 178. Zonificación de los planes de ordenación "
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-124",
+      "Artículo 124. Competencias."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-125",
+      "Artículo 125. Zonificación lumínica."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-131",
+      "Artículo 131. Áreas y zonas acústicas."
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title1",
+      "art-9",
+      "Artículo 9. Vías de interés natural y cultural."
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title3",
+      "art-29",
+      "Artículo 29. Plan de uso y gestión."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title5",
+      "art-26",
+      "Artículo 26. Planificación y estrategia turística."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title5",
+      "art-29",
+      "Artículo 29. La clasificación y zonificación del suelo "
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title3",
+      "art-14",
+      "Artículo 14. Definición de municipio en riesgo de despo"
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title3",
+      "art-15",
+      "Artículo 15. Criterios de zonificación del riesgo de de"
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-42",
+      "Artículo 42. Instrumentos de planeamiento en los munici"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-75",
+      "Artículo 75. Ordenación territorial de los recursos tur"
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores de los servicios social"
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title3",
+      "art-41",
+      "Artículo 41. Las unidades de trabajo social."
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title2",
+      "art-6-quater",
+      "Artículo 6 quater. Procedimiento de modificación."
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title4",
+      "art-22",
+      "Artículo 22. Zonificación de los espacios naturales pro"
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title4",
+      "art-27",
+      "Artículo 27. Derecho de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title4",
+      "art-30",
+      "Artículo 30. Contenido."
     ]
   ],
   "zonificaran": [
@@ -3291,6 +3399,18 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title6",
       "art-97",
       "Artículo 97."
+    ],
+    [
+      "BOE-A-1991-13213",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-22",
+      "Artículo 22. Medidas para las personas mayores."
     ]
   ],
   "zoonosis": [
@@ -4919,6 +5039,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title2",
       "art-51",
       "Artículo 51. Atención farmacéutica veterinaria."
+    ],
+    [
+      "BOE-A-1999-8272",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "zoosanitario": [
@@ -5931,6 +6057,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title3",
       "art-9",
       "Artículo 9. Delimitación de las zonas rurales que integ"
+    ],
+    [
+      "BOE-A-1991-13213",
+      "title2",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "zooplancton": [
@@ -5983,6 +6115,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title4",
       "art-50",
       "Artículo 50. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-42",
+      "Artículo 42. Instrumentos de planeamiento en los munici"
     ]
   ],
   "zoosafaris": [

@@ -1,7 +1,7 @@
 // Tablón cronológico de cambios normativos consolidados.
 window.BOE_TABLON_CAMBIOS = {
-  "generado": "2026-12-06T04:03:06.421506+00:00",
-  "total": 94,
+  "generado": "2026-12-06T04:33:11.138663+00:00",
+  "total": 95,
   "entradas": [
     {
       "fecha": "2026-12-03",
@@ -8966,6 +8966,156 @@ window.BOE_TABLON_CAMBIOS = {
         }
       ],
       "indiceScript": "leyes/BOE-A-2026-15683/indice.js"
+    },
+    {
+      "fecha": "2026-07-18",
+      "idBoe": "BOE-A-2026-15680",
+      "titulo": "Ley 6/2026, de 28 de mayo, del tercer sector social.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "estado": "Nueva",
+      "proximaVigencia": "",
+      "articulosAfectados": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-15680 (vigencia 2026-05-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2026-15680 (vigencia 2026-05-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de actuación.",
+          "nota": "Ref. BOE-A-2026-15680 (vigencia 2026-05-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios rectores de las entidades del tercer sector social.",
+          "nota": "Ref. BOE-A-2026-15680 (vigencia 2026-05-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Actividades del tercer sector social.",
+          "nota": "Ref. BOE-A-2026-15680 (vigencia 2026-05-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Obligaciones de las entidades del tercer sector social en la cooperación y la colaboración con las Administraciones públicas.",
+          "nota": "Ref. BOE-A-2026-15680 (vigencia 2026-05-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Redes de colaboración del tercer sector social.",
+          "nota": "Ref. BOE-A-2026-15680 (vigencia 2026-05-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Instrumentos de colaboración.",
+          "nota": "Ref. BOE-A-2026-15680 (vigencia 2026-05-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Derecho de participación.",
+          "nota": "Ref. BOE-A-2026-15680 (vigencia 2026-05-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Instrumentos de participación, interlocución y diálogo civil.",
+          "nota": "Ref. BOE-A-2026-15680 (vigencia 2026-05-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Consejo de Diálogo Civil de Cataluña.",
+          "nota": "Ref. BOE-A-2026-15680 (vigencia 2026-05-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Composición y funciones del Consejo de Diálogo Civil de Cataluña.",
+          "nota": "Ref. BOE-A-2026-15680 (vigencia 2026-05-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Participación y representación en órganos colegiados consultivos.",
+          "nota": "Ref. BOE-A-2026-15680 (vigencia 2026-05-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Plan de impulso y promoción de las entidades del tercer sector social.",
+          "nota": "Ref. BOE-A-2026-15680 (vigencia 2026-05-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Apoyo y colaboración entre agentes públicos y privados.",
+          "nota": "Ref. BOE-A-2026-15680 (vigencia 2026-05-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Reconocimiento del tercer sector social.",
+          "nota": "Ref. BOE-A-2026-15680 (vigencia 2026-05-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Censo público de entidades del tercer sector social.",
+          "nota": "Ref. BOE-A-2026-15680 (vigencia 2026-05-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Promoción pública de la colaboración entre el sector mercantil y el tercer sector social.",
+          "nota": "Ref. BOE-A-2026-15680 (vigencia 2026-05-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Evaluación de políticas públicas.",
+          "nota": "Ref. BOE-A-2026-15680 (vigencia 2026-05-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Informes de evaluación.",
+          "nota": "Ref. BOE-A-2026-15680 (vigencia 2026-05-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Condiciones del personal de las entidades del tercer sector social.",
+          "nota": "Ref. BOE-A-2026-15680 (vigencia 2026-05-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Financiación de las entidades representativas del tercer sector social.",
+          "nota": "Ref. BOE-A-2026-15680 (vigencia 2026-05-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Mecanismos de transparencia y rendición de cuentas.",
+          "nota": "Ref. BOE-A-2026-15680 (vigencia 2026-05-30)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-15680/indice.js"
     },
     {
       "fecha": "2026-07-17",

@@ -1553,6 +1553,12 @@ window.BOE_SEARCH_SHARDS["lg"] = {
       "title5",
       "art-94",
       "Artículo 94. Medidas alternativas de resolución de conf"
+    ],
+    [
+      "BOE-A-2026-15680",
+      "title2",
+      "art-5",
+      "Artículo 5. Actividades del tercer sector social."
     ]
   ],
   "lgtbifobico": [

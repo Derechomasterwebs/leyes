@@ -7363,6 +7363,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-94",
       "Artículo 94. Facultades de la inspección de transportes"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-146",
+      "Artículo 146. Defensa de las infraestructuras ferroviar"
     ]
   ],
   "ateniendose": [
@@ -7725,6 +7731,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title11",
       "art-398",
       "Artículo 398. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title9",
+      "art-78",
+      "Artículo 78. Sanciones."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title9",
+      "art-81",
+      "Artículo 81. Concurrencia de sanciones y publicidad."
     ]
   ],
   "atribuciones": [
@@ -8851,6 +8869,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title11",
       "art-398",
       "Artículo 398. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title10",
+      "art-55",
+      "Artículo 55. Gradación de las sanciones."
     ]
   ],
   "atender": [
@@ -11973,6 +11997,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-6",
       "Artículo 6. Participación ciudadana."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-24",
+      "Artículo 24. Acceso al transporte público."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title2",
+      "art-17",
+      "Artículo 17. Los servicios sociales especializados."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title2",
+      "art-23",
+      "Artículo 23. Prestaciones tecnológicas."
     ]
   ],
   "atiendan": [
@@ -12521,6 +12563,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-18",
       "Artículo 18. Formación de los profesionales sanitarios."
+    ],
+    [
+      "BOE-A-2007-6118",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios informadores y objetivos del Sis"
+    ],
+    [
+      "BOE-A-2023-13761",
+      "title2",
+      "art-34",
+      "Artículo 34. Suspensión de la prestación económica."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title5",
+      "art-40",
+      "Artículo 40."
     ]
   ],
   "atribucion": [
@@ -16927,6 +16987,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title2",
+      "art-25",
+      "Artículo 25. Derechos y deberes de los vecinos y vecina"
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title5",
+      "art-66",
+      "Artículo 66. Elección de los miembros de los órganos de"
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title7",
+      "art-88",
+      "Artículo 88. Comisión de servicios de atribución tempor"
     ]
   ],
   "atribuyen": [
@@ -18413,6 +18491,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-25",
       "Artículo 25. Atribución de competencias por ley."
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title3",
+      "art-39",
+      "Artículo 39. Concesiones de uso de terrenos de vías pec"
     ]
   ],
   "atendera": [
@@ -21005,6 +21089,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-21",
       "Artículo 21. Prestaciones económicas del sistema públic"
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title2",
+      "art-10",
+      "Artículo 10. Prestación económica extraordinaria de com"
     ]
   ],
   "atribuirle": [
@@ -21127,6 +21217,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-119",
       "Artículo 119. Régimen jurídico y ejercicio de potestade"
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title7",
+      "art-93",
+      "Artículo 93. Efectos de la remoción."
     ]
   ],
   "atendidas": [
@@ -22555,6 +22651,30 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-10",
       "Artículo 10. Asesoramiento técnico y entidades colabora"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title1",
+      "art-8",
+      "Artículo 8. Entidades colaboradoras."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-110",
+      "Artículo 110. Competencias."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-124",
+      "Artículo 124. Competencias."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-130",
+      "Artículo 130. Competencias."
     ]
   ],
   "atestigua": [
@@ -24865,6 +24985,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-51",
       "Artículo 51. Organización y funcionamiento del consejo "
+    ],
+    [
+      "BOE-A-1991-13213",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "atribuibles": [
@@ -25649,6 +25775,36 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-134",
       "Artículo 134. Sanciones."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title9",
+      "art-186",
+      "Artículo 186. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title7",
+      "art-79",
+      "Artículo 79. Circunstancias de graduación."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title8",
+      "art-95",
+      "Artículo 95. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title9",
+      "art-107",
+      "Artículo 107. Gradación de las sanciones."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title9",
+      "art-108",
+      "Artículo 108. Circunstancias agravantes, atenuantes y m"
     ]
   ],
   "atribuible": [
@@ -26377,6 +26533,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title4",
+      "art-26",
+      "Artículo 26. Suelo agrario infrautilizado."
     ]
   ],
   "atribuyera": [
@@ -27059,6 +27221,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-38",
       "Artículo 38. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title6",
+      "art-70",
+      "Artículo 70. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title9",
+      "art-158",
+      "Artículo 158. Impugnación por las entidades locales."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title5",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "atraido": [
@@ -27579,6 +27759,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-87",
       "Artículo 87. Operaciones de Tesorería."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title2",
+      "art-5",
+      "Artículo 5. Comisión Interdepartamental del Consell con"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos y definiciones."
     ]
   ],
   "atribuyendola": [
@@ -28453,6 +28645,42 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-56",
       "Artículo 56."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-106",
+      "Artículo 106. Medidas de mejora de la calidad ambiental"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-110",
+      "Artículo 110. Competencias."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title9",
+      "art-161",
+      "Artículo 161. Infracciones."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title4",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title6",
+      "art-50",
+      "Artículo 50."
     ]
   ],
   "athos": [
@@ -28973,6 +29201,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-21",
       "Artículo 21. Redes de drenaje."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "ateniendo": [
@@ -29871,6 +30105,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-89",
       "Artículo 89."
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificaciones de trazado por la realizaci"
     ]
   ],
   "atribuyese": [
@@ -31051,6 +31291,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title11",
       "art-331-2",
       "Artículo 331-2. Infracciones por alteración, adulteraci"
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title2",
+      "art-33",
+      "Artículo 33. Competencias de los municipios."
     ]
   ],
   "atribuyendole": [
@@ -31625,6 +31871,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-40",
       "Artículo 40. Entornos."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos de las políticas de servicios soc"
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title10",
+      "art-51",
+      "Artículo 51. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title2",
+      "art-19",
+      "Artículo 19. Derecho de admisión."
     ]
   ],
   "atendran": [
@@ -32167,6 +32431,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-3",
       "Artículo 3. Desarrollo sostenible."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-25",
+      "Artículo 25. Modalidad del contrato y adjudicación."
     ]
   ],
   "atenuando": [
@@ -32603,6 +32873,78 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title4",
+      "art-44",
+      "Artículo 44. Excepciones."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title5",
+      "art-28",
+      "Artículo 28. Los municipios y su carácter turístico."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-131",
+      "Artículo 131. Objeto, naturaleza y ámbito de aplicación"
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-28",
+      "Artículo 28. Acceso a las tecnologías de la información"
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-31",
+      "Artículo 31. Medidas en materia de subvenciones y contr"
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-34",
+      "Artículo 34. Creación y mantenimiento del empleo."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-41",
+      "Artículo 41. Innovación y tecnología."
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title4",
+      "art-40",
+      "Artículo 40. Criterios para el otorgamiento de ayudas."
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title4",
+      "art-42",
+      "Artículo 42. Criterios para el otorgamiento de recursos"
+    ],
+    [
+      "BOE-A-2025-720",
+      "title3",
+      "art-55",
+      "Artículo 55. Reordenación normativa del Parque Balear d"
+    ],
+    [
+      "BOE-A-2014-655",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title3",
+      "art-32",
+      "Artículo 32. Registros de actividades de las Illes Bale"
     ]
   ],
   "atlas": [
@@ -35357,6 +35699,42 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-15",
       "Artículo 15. Modificación de la Ley 7/1995, de 6 de abr"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-60",
+      "Artículo 60. Concepto y clasificación de las actividade"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-61",
+      "Artículo 61. Centros turísticos de recreo, deportivos, "
+    ],
+    [
+      "BOE-A-2014-655",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title1",
+      "art-6",
+      "Artículo 6. Competencias de intervención sobre las acti"
+    ],
+    [
+      "BOE-A-2014-655",
+      "title5",
+      "art-51",
+      "Artículo 51. Instalación de las actividades itinerantes"
+    ],
+    [
+      "BOE-A-2014-655",
+      "title5",
+      "art-58",
+      "Artículo 58. Revisiones de las actividades itinerantes."
     ]
   ],
   "atarjeas": [
@@ -35529,6 +35907,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-39",
       "Artículo 39. Temporalidad de los créditos."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title3",
+      "art-33",
+      "Artículo 33. Fondo de Prevención y Gestión de Residuos."
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title6",
+      "art-50",
+      "Artículo 50. Infracciones."
     ]
   ],
   "atipicas": [
@@ -35947,6 +36337,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-125",
       "Artículo 125. Impugnación de disposiciones y actos de l"
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title9",
+      "art-156",
+      "Artículo 156. Requerimiento de legalidad."
     ]
   ],
   "atendiera": [
@@ -36021,6 +36417,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-80",
       "Artículo 80. Proyecto de reparcelación."
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title4",
+      "art-42-bis",
+      "Artículo 42 bis. Extinción del uso o afección."
     ]
   ],
   "atrasadas": [
@@ -36433,6 +36835,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-39",
       "Artículo 39. Procedimiento para la emisión de la autori"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-109",
+      "Artículo 109. Ámbito de aplicación."
     ]
   ],
   "atenderlo": [
@@ -36665,6 +37073,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-35",
       "Artículo 35. Estándares relativos a la urbanización tur"
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-21",
+      "Artículo 21. Medidas para la juventud."
     ]
   ],
   "atraer": [
@@ -36943,6 +37357,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title12",
       "art-117",
       "Artículo 117. Cebado de las aguas y uso de atrayentes."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title6",
+      "art-41",
+      "Artículo 41. Líneas básicas de actuación."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-42",
+      "Artículo 42. Instrumentos de planeamiento en los munici"
     ]
   ],
   "atenuacion": [
@@ -37227,6 +37659,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-10",
       "Artículo 10. Daños producidos por las piezas de caza."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title5",
+      "art-72",
+      "Artículo 72. Ordenación del territorio y urbanismo."
     ]
   ],
   "atenderlas": [
@@ -37343,6 +37781,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-12",
       "Artículo 12. Planes de movilidad de nuevas áreas genera"
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title8",
+      "art-75",
+      "Artículo 75. Reparación del daño e indemnizaciones."
     ]
   ],
   "atraiga": [
@@ -37601,6 +38045,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-14",
       "Artículo 14. Categorías de los bienes inmuebles."
+    ],
+    [
+      "BOE-A-2006-1775",
+      "title7",
+      "art-26",
+      "Artículo 26. Garantías de fiabilidad y seguridad."
     ]
   ],
   "atendiendose": [
@@ -40765,6 +41215,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-7",
       "Artículo 7. Cese, revocación y suspensión de la autoriz"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title8",
+      "art-83",
+      "Artículo 83. Ejercicio de la actuación inspectora."
+    ],
+    [
+      "BOE-A-2018-16342",
+      "title3",
+      "art-30",
+      "Artículo 30. Inicio y desarrollo de las actuaciones de "
     ]
   ],
   "atenderla": [
@@ -40821,6 +41283,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-63",
       "Artículo 63. Fuentes de financiación."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title1",
+      "art-4",
+      "Artículo 4. Lengua oficial de las entidades locales."
     ]
   ],
   "atipicos": [
@@ -41425,6 +41893,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title11",
       "art-385",
       "Artículo 385. Atentados a bienes histórico-culturales"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title8",
+      "art-82",
+      "Artículo 82. El personal de la inspección."
     ]
   ],
   "atractivos": [
@@ -41499,6 +41973,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-82",
       "Artículo 82. Criterios de ordenación."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones básicas."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title5",
+      "art-33",
+      "Artículo 33. Los productos turísticos y marcas turístic"
     ]
   ],
   "atestados": [
@@ -42039,6 +42525,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-3",
       "Artículo 3. Conceptos y definiciones generales."
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title3",
+      "art-27",
+      "Artículo 27. De los usos comunes compatibles."
     ]
   ],
   "atravesadas": [
@@ -42071,6 +42563,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "atravesada": [
@@ -42211,6 +42709,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title19",
       "art-187",
       "Artículo 187. Infracciones."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title4",
+      "art-193",
+      "Artículo 193. Instrumentos de evaluación y mejora."
     ]
   ],
   "atenderle": [
@@ -42389,6 +42893,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title11",
+      "art-185",
+      "Artículo 185. Utilización de los bienes patrimoniales."
+    ],
+    [
+      "BOE-A-1997-18197",
+      "title3",
+      "art-17",
+      "Artículo 17. Prestación compensatoria por usos y aprove"
     ]
   ],
   "atado": [
@@ -42869,6 +43385,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-13",
       "Artículo 13. Montes catalogados de utilidad pública."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "aterramientos": [
@@ -42945,6 +43467,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-69",
       "Artículo 69. Atribuciones del Consejo de Gobierno Insul"
+    ],
+    [
+      "BOE-A-2008-19526",
+      "title2",
+      "art-12",
+      "Artículo 12. Atribuciones en ejercicio de la dirección "
     ]
   ],
   "atacable": [
@@ -43771,6 +44299,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-106",
       "Artículo 106. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title9",
+      "art-108",
+      "Artículo 108. Circunstancias agravantes, atenuantes y m"
     ]
   ],
   "atunes": [
@@ -45201,6 +45735,46 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title11",
       "art-59",
       "Artículo 59. Tipos de gravamen aplicables a las entrega"
+    ]
+  ],
+  "atribuyeren": [
+    [
+      "BOE-A-1984-3460",
+      "title2",
+      "art-28",
+      "Art. 28."
+    ]
+  ],
+  "atribuirlo": [
+    [
+      "BOE-A-1984-3460",
+      "title4",
+      "art-63",
+      "Art. 63."
+    ]
+  ],
+  "atribuyendoseles": [
+    [
+      "BOE-A-2010-11729",
+      "title11",
+      "art-183",
+      "Artículo 183. Adscripción y aportación de bienes a orga"
+    ]
+  ],
+  "atraigan": [
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-33",
+      "Artículo 33. Reactivación y diversificación de la activ"
+    ]
+  ],
+  "ateneistas": [
+    [
+      "BOE-A-2015-9726",
+      "title1",
+      "art-5",
+      "Artículo 5. Actividades de interés general."
     ]
   ]
 };

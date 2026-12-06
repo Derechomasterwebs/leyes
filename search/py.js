@@ -667,6 +667,24 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title1",
       "art-59",
       "Artículo 59. Modificación del capítulo XII del título X"
+    ],
+    [
+      "BOE-A-2012-9062",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-9062",
+      "title3",
+      "art-11",
+      "Artículo 11. Medidas de impulso a la financiación de lo"
+    ],
+    [
+      "BOE-A-2012-9062",
+      "title4",
+      "art-15",
+      "Artículo 15. Jóvenes emprendedores."
     ]
   ],
   "pymes": [
@@ -1269,6 +1287,18 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title4",
       "art-41",
       "Artículo 41. Criterios de adjudicación."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-28",
+      "Artículo 28. Acceso a las tecnologías de la información"
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-33",
+      "Artículo 33. Reactivación y diversificación de la activ"
     ]
   ],
   "pygmaeus": [

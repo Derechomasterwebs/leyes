@@ -235,6 +235,18 @@ window.BOE_SEARCH_SHARDS["aa"] = {
       "title9",
       "art-166",
       "Artículo 166. Competencias municipales y supramunicipal"
+    ],
+    [
+      "BOE-A-2017-10493",
+      "title2",
+      "art-3",
+      "Artículo 3. Normas de protección del ámbito terrestre d"
+    ],
+    [
+      "BOE-A-2025-720",
+      "title3",
+      "art-33",
+      "Artículo 33. Régimen extraordinario y temporal de aparc"
     ]
   ],
   "aam": [

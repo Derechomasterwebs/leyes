@@ -4737,6 +4737,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-91",
       "Artículo 91. Documentación arqueológica."
+    ],
+    [
+      "BOE-A-2017-10493",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "avalados": [
@@ -6049,6 +6055,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-18",
       "Artículo 18. Formación."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-20",
+      "Artículo 20. Acceso a los servicios de justicia próxima"
     ]
   ],
   "avalista": [
@@ -7993,6 +8005,30 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title31",
       "art-31-8",
       "Artículo 31.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-36",
+      "Artículo 36. Control periódico."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-38",
+      "Artículo 38. Control periódico."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-52",
+      "Artículo 52. Licencias de auto-taxi."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title5",
+      "art-58",
+      "Artículo 58. Revisiones de las actividades itinerantes."
     ]
   ],
   "aviones": [
@@ -10023,6 +10059,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title7",
       "art-61",
       "Artículo 61. El Puesto de Mando Avanzado (PMA)."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-91",
+      "Artículo 91. Gestión de las plazas dadas de baja defini"
     ]
   ],
   "avanzar": [
@@ -10475,6 +10517,78 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-66",
       "Artículo 66. Enseñanza universitaria."
+    ],
+    [
+      "BOE-A-2026-15680",
+      "title5",
+      "art-21",
+      "Artículo 21. Condiciones del personal de las entidades "
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title2",
+      "art-33",
+      "Artículo 33. Competencias de los municipios."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title3",
+      "art-16",
+      "Artículo 16. Objetivos de reducción de emisiones de gas"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-68",
+      "Artículo 68. Agricultura, ganadería, pesca y gestión fo"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title5",
+      "art-81",
+      "Artículo 81. Zonas costeras."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title5",
+      "art-82",
+      "Artículo 82. Infraestructuras críticas."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title6",
+      "art-88",
+      "Artículo 88. Impulso y promoción de programas de invest"
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-16",
+      "Artículo 16. Acceso a la educación pública."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title3",
+      "art-20",
+      "Artículo 20. Sobrecontratación."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title3",
+      "art-49",
+      "Artículo 49. Sistema informativo de servicios sociales."
+    ],
+    [
+      "BOE-A-2022-13846",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "averiguacion": [
@@ -11149,6 +11263,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title10",
       "art-177",
       "Artículo 177. Normas generales del procedimiento discip"
+    ],
+    [
+      "BOE-A-1999-8272",
+      "title4",
+      "art-30",
+      "Artículo 30. Tipificación de infracciones."
     ]
   ],
   "avenidas": [
@@ -11523,6 +11643,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title8",
       "art-118",
       "Artículo 118."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title3",
+      "art-24",
+      "Artículo 24. Condiciones generales para las infraestruc"
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title1",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "avance": [
@@ -12847,6 +12979,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title7",
       "art-97",
       "Artículo 97. Obras de infraestructura para la promoción"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-58",
+      "Artículo 58. Biocombustibles."
     ]
   ],
   "avisar": [
@@ -14995,6 +15133,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-48",
       "Artículo 48. Finalidad y objetivos de la inspección."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-91",
+      "Artículo 91. Infracciones leves."
     ]
   ],
   "avisado": [
@@ -15051,6 +15195,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-41",
       "Artículo 41. Entrada y registro en oficina de procurado"
+    ],
+    [
+      "BOE-A-2020-11724",
+      "title7",
+      "art-36",
+      "Artículo 36. Medios de ejecución forzosa."
     ]
   ],
   "averia": [
@@ -17487,6 +17637,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-9",
       "Artículo 9. Habilidades y competencias."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-68",
+      "Artículo 68. Agricultura, ganadería, pesca y gestión fo"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-73",
+      "Artículo 73. Formación e innovación en turismo."
+    ],
+    [
+      "BOE-A-2025-720",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidades."
     ]
   ],
   "avituallarse": [
@@ -18109,6 +18277,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-8",
       "Artículo 8. Abandono."
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title4",
+      "art-48",
+      "Artículo 48. Efectos de la autorización."
     ]
   ],
   "averiada": [
@@ -19117,6 +19291,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-15",
       "Artículo 15. Modificación de la Ley 7/1995, de 6 de abr"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title7",
+      "art-71",
+      "Artículo 71. Empresas de turismo activo y ecoturismo."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-61",
+      "Artículo 61. Centros turísticos de recreo, deportivos, "
     ]
   ],
   "avalan": [
@@ -19245,6 +19431,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title10",
       "art-65",
       "Artículo 65. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-143",
+      "Artículo 143. Deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-151",
+      "Artículo 151. Infracciones leves."
     ]
   ],
   "aviares": [
@@ -19917,6 +20115,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-6",
       "Artículo 6.1-1 Hecho imponible."
+    ],
+    [
+      "BOE-A-2012-9062",
+      "title5",
+      "art-19",
+      "Artículo 19. Evaluación por parte de la Agència Valenci"
     ]
   ],
   "avsre": [
@@ -20057,6 +20261,84 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-31",
       "Artículo 31."
+    ]
+  ],
+  "avaluacio": [
+    [
+      "BOE-A-2007-6118",
+      "title2",
+      "art-7",
+      "Artículo 7. Creación, modificación y supresión de centr"
+    ],
+    [
+      "BOE-A-2007-6118",
+      "title2",
+      "art-8",
+      "Artículo 8. Normas generales."
+    ],
+    [
+      "BOE-A-2007-6118",
+      "title2",
+      "art-12",
+      "Artículo 12. Creación y supresión de institutos univers"
+    ],
+    [
+      "BOE-A-2007-6118",
+      "title2",
+      "art-15",
+      "Artículo 15. Centros que impartan enseñanzas conducente"
+    ],
+    [
+      "BOE-A-2007-6118",
+      "title3",
+      "art-21",
+      "Artículo 21. Funcionamiento."
+    ],
+    [
+      "BOE-A-2007-6118",
+      "title3",
+      "art-25",
+      "Artículo 25. El pleno."
+    ],
+    [
+      "BOE-A-2007-6118",
+      "title4",
+      "art-35",
+      "Artículo 35. La calidad."
+    ],
+    [
+      "BOE-A-2012-9062",
+      "title5",
+      "art-19",
+      "Artículo 19. Evaluación por parte de la Agència Valenci"
+    ]
+  ],
+  "avsf": [
+    [
+      "BOE-A-2018-5396",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones legales y clasificación de lín"
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title4",
+      "art-48",
+      "Artículo 48. Vigencia del certificado de seguridad."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title4",
+      "art-49",
+      "Artículo 49. De la revocación del certificado de seguri"
+    ]
+  ],
+  "avaluaran": [
+    [
+      "BOE-A-2018-5396",
+      "title5",
+      "art-55",
+      "Artículo 55. Asistencia integral a las personas afectad"
     ]
   ]
 };

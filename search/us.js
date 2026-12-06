@@ -5359,6 +5359,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-47",
       "Artículo 47. Ejercicio de la inspección ambiental."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "usados": [
@@ -7555,6 +7561,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-34",
       "Artículo 34. Dispositivos auxiliares."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title2",
+      "art-23",
+      "Artículo 23. Obligaciones de los espectadores, de los a"
     ]
   ],
   "usando": [
@@ -8799,6 +8811,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-26",
       "Artículo 26. Medios prohibidos de caza y de control de "
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-142",
+      "Artículo 142. Derechos de los usuarios."
     ]
   ],
   "usaran": [
@@ -10233,6 +10251,24 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title13",
       "art-13-4",
       "Artículo 13.1-4 Contribuyentes."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-35",
+      "Artículo 35. Establecimientos de alojamiento turístico "
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title7",
+      "art-119",
+      "Artículo 119. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-145",
+      "Artículo 145. Actuaciones de control del personal ferro"
     ]
   ],
   "usufructuario": [
@@ -10919,6 +10955,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title11",
       "art-58",
       "Artículo 58. Tipos de gravamen aplicables a las operaci"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-23",
+      "Artículo 23. Reducción por adquisición de la vivienda h"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title3",
+      "art-90",
+      "Artículo 90. Plazos de presentación."
     ]
   ],
   "usufructos": [
@@ -11151,6 +11199,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-104",
       "Artículo 104. Modificación de la tasa por la prestación"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-93",
+      "Artículo 93. Definiciones."
     ]
   ],
   "usado": [
@@ -11567,6 +11621,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-18",
       "Artículo 18. Plan nacional para la erradicación del ami"
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad y objetivos."
     ]
   ],
   "usual": [
@@ -12097,6 +12157,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-82",
       "Artículo 82. Criterios de ordenación."
+    ],
+    [
+      "BOE-A-1999-8272",
+      "title3",
+      "art-26",
+      "Artículo 26. Adopción de medidas cautelares."
     ]
   ],
   "usa": [
@@ -12665,6 +12731,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-38",
       "Artículo 38. Estimación directa de la base imponible."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-31",
+      "Artículo 31. Obligaciones generales."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-25",
+      "Artículo 25. Acceso a la vivienda."
     ]
   ],
   "usb": [
@@ -13289,6 +13367,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-4",
       "Artículo 4. Deducciones autonómicas."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-23",
+      "Artículo 23. Reducción por adquisición de la vivienda h"
     ]
   ],
   "usarlo": [
@@ -13633,6 +13717,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title7",
       "art-566-2",
       "Artículo 566-2. Constitución."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title11",
+      "art-180",
+      "Artículo 180. Alteración automática."
     ]
   ],
   "usuj": [
@@ -14145,6 +14235,14 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-39",
       "Artículo 39. Salud mental."
+    ]
+  ],
+  "usurpadores": [
+    [
+      "BOE-A-1998-20648",
+      "title2",
+      "art-11",
+      "Artículo 11. Recuperación de oficio."
     ]
   ]
 };

@@ -2875,6 +2875,120 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title14",
       "art-142",
       "Artículo 142. Conservación y mejora del hábitat."
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title1",
+      "art-6",
+      "Artículo 6. Clases de carreteras."
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title1",
+      "art-8",
+      "Artículo 8. Partes de la carretera: explanación, calzad"
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title4",
+      "art-34",
+      "Artículo 34. Delimitación de la zona de dominio público"
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title4",
+      "art-35",
+      "Artículo 35. Delimitación de la zona de servidumbre."
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title4",
+      "art-43",
+      "Artículo 43. Prohibición."
+    ],
+    [
+      "BOE-A-1991-13213",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1991-13213",
+      "title4",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-1991-13213",
+      "title4",
+      "art-30-bis",
+      "Artículo 30 bis."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title6",
+      "art-57",
+      "Artículo 57."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title5",
+      "art-61",
+      "Artículo 61. Condiciones que se han de cumplir para la "
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title2",
+      "art-7",
+      "Artículo 7. Planificación estratégica."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-42",
+      "Artículo 42. Instrumentos de planeamiento en los munici"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-130",
+      "Artículo 130. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-131",
+      "Artículo 131. Zona de protección."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-164",
+      "Artículo 164. Dominio público y zonas de protección."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-176",
+      "Artículo 176. Limitaciones a la propiedad: dominio públ"
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title4",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title2",
+      "art-13",
+      "Artículo 13. Medidas relativas al disfrute de vacacione"
     ]
   ],
   "fresco": [
@@ -4293,6 +4407,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title11",
       "art-50",
       "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-102-bis",
+      "Artículo 102 bis. Compromiso de consumo de productos de"
     ]
   ],
   "frontera": [
@@ -6915,6 +7035,48 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-28",
       "Artículo 28. Organización de eventos, actos públicos y "
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-109",
+      "Artículo 109. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad y objetivos."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title1",
+      "art-9",
+      "Artículo 9. Pago por generación."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title2",
+      "art-12",
+      "Artículo 12. Competencias de los municipios."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title3",
+      "art-29",
+      "Artículo 29. Recogida de residuos, preparación para la "
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-100",
+      "Artículo 100. Implantación y renovación del plan de cir"
     ]
   ],
   "fraccionada": [
@@ -7139,6 +7301,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title8",
       "art-104",
       "Artículo 104. Infracciones en el suministro de informac"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-67",
+      "Artículo 67. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-79",
+      "Artículo 79. Objeto y ámbito de aplicación."
     ]
   ],
   "fraccionaria": [
@@ -7533,6 +7707,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 1/2011, de 21 de ene"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "fraudulentos": [
@@ -7811,6 +7991,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-3",
       "Artículo 3. Líneas generales de actuación."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title8",
+      "art-84",
+      "Artículo 84. Facultades administrativas."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title9",
+      "art-111",
+      "Artículo 111. Las medidas cautelares."
+    ],
+    [
+      "BOE-A-1999-8272",
+      "title4",
+      "art-30",
+      "Artículo 30. Tipificación de infracciones."
     ]
   ],
   "francas": [
@@ -8803,6 +9001,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title20",
       "art-20-4",
       "Artículo 20.1-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-1999-8272",
+      "title3",
+      "art-21",
+      "Artículo 21. Del personal inspector."
+    ],
+    [
+      "BOE-A-1999-8272",
+      "title3",
+      "art-22",
+      "Artículo 22. Valor probatorio de los hechos."
+    ],
+    [
+      "BOE-A-1999-8272",
+      "title3",
+      "art-25",
+      "Artículo 25. Formación y recursos de la inspección."
     ]
   ],
   "frecuencia": [
@@ -9965,6 +10181,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title15",
       "art-162",
       "Artículo 162. Aprovechamiento de los recursos pesqueros"
+    ],
+    [
+      "BOE-A-2005-12100",
+      "title3",
+      "art-18",
+      "Artículo 18. Estructura de los archivos públicos."
     ]
   ],
   "fraccionadas": [
@@ -11037,6 +11259,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-18",
       "Artículo 18. Tasas del artículo 30 de la Ley 24/1998, d"
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title6",
+      "art-71",
+      "Artículo 71. Con otras Administraciones Territoriales l"
     ]
   ],
   "franceses": [
@@ -13817,6 +14045,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-171",
       "Artículo 171. Criterios para la restauración."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title3",
+      "art-24",
+      "Artículo 24. Condiciones generales para las infraestruc"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-145",
+      "Artículo 145. Fondo para la Transición Ecológica."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title4",
+      "art-50",
+      "Artículo 50. Principios generales."
     ]
   ],
   "frutas": [
@@ -15367,6 +15613,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del texto refundido de la legi"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title5",
+      "art-33",
+      "Artículo 33. Los productos turísticos y marcas turístic"
     ]
   ],
   "fronteras": [
@@ -17537,6 +17789,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title9",
       "art-109",
       "Artículo 109. Responsables subsidiarios."
+    ],
+    [
+      "BOE-A-2023-13761",
+      "title2",
+      "art-35",
+      "Artículo 35. Extinción de la renta social."
+    ],
+    [
+      "BOE-A-1999-8272",
+      "title4",
+      "art-38",
+      "Artículo 38. Otras sanciones."
     ]
   ],
   "fraccionados": [
@@ -19169,6 +19433,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-39",
       "Artículo 39. Derecho de voto."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-128",
+      "Artículo 128. Pagos fraccionados por anticipado."
     ]
   ],
   "franjas": [
@@ -19657,6 +19927,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title4",
+      "art-34",
+      "Artículo 34. Delimitación de la zona de dominio público"
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title4",
+      "art-35",
+      "Artículo 35. Delimitación de la zona de servidumbre."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-49",
+      "Artículo 49. Condiciones generales de prestación del se"
     ]
   ],
   "frustrar": [
@@ -21153,6 +21441,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title9",
       "art-42",
       "Artículo 42. Disposiciones comunes a los impuestos crea"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-18",
+      "Artículo 18. Tipo de gravamen reducido aplicable a las "
     ]
   ],
   "fraudulento": [
@@ -21323,6 +21617,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title9",
       "art-42",
       "Artículo 42. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title9",
+      "art-175",
+      "Artículo 175. Tipificación y sanción de infracción grav"
     ]
   ],
   "fracaso": [
@@ -22031,6 +22331,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-4",
       "Artículo 4. Características técnicas de los vehículos."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones legales y clasificación de lín"
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-18",
+      "Artículo 18. Condiciones y requisitos generales de segu"
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-34",
+      "Artículo 34. Requisitos de carácter general."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-139",
+      "Artículo 139. Reglamento de circulación."
     ]
   ],
   "frontales": [
@@ -22319,6 +22643,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-58",
       "Artículo 58. Pesca y acuicultura."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-31",
+      "Artículo 31. Medidas en materia de subvenciones y contr"
     ]
   ],
   "frutales": [
@@ -23001,6 +23337,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-3",
       "Artículo 3. Conceptos y definiciones generales."
+    ],
+    [
+      "BOE-A-2026-15680",
+      "title2",
+      "art-5",
+      "Artículo 5. Actividades del tercer sector social."
     ]
   ],
   "fracturacion": [
@@ -24599,6 +24941,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-98",
       "Artículo 98. Deber de protección y conservación."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title8",
+      "art-68",
+      "Artículo 68."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-42",
+      "Artículo 42. Instrumentos de planeamiento en los munici"
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title4",
+      "art-10",
+      "Artículo 10. Concepto."
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title4",
+      "art-14",
+      "Artículo 14. Reservas naturales."
     ]
   ],
   "franquicias": [
@@ -24733,6 +25099,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-17",
       "Artículo 17. Facultades y beneficios."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title7",
+      "art-59",
+      "Artículo 59. Seguros y garantías."
     ]
   ],
   "fruncirse": [
@@ -25327,6 +25699,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-45",
       "Artículo 45. La compensación de la desigualdad."
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title3",
+      "art-27",
+      "Artículo 27. De los usos comunes compatibles."
     ]
   ],
   "fraccionandose": [
@@ -26223,6 +26601,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-108",
       "Artículo 108. Zonificación."
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title4",
+      "art-22",
+      "Artículo 22. Zonificación de los espacios naturales pro"
     ]
   ],
   "fragmentarios": [
@@ -27057,6 +27441,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title10",
       "art-156",
       "Artículo 156. Paradas."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-74-bis",
+      "Artículo 74 bis. Autorizaciones."
     ]
   ],
   "freno": [
@@ -27119,6 +27509,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-4",
       "Artículo 4. Características técnicas de los vehículos."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-57",
+      "Artículo 57. Gestión de la demanda."
     ]
   ],
   "franquearlas": [
@@ -28145,6 +28541,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-2-4",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title2",
+      "art-8",
+      "Artículo 8. El Tribunal de las Aguas de la Vega de Valè"
     ]
   ],
   "frutadas": [
@@ -28213,6 +28615,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-35",
       "Artículo 35. Film no envase y embalajes no reutilizable"
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title3",
+      "art-23",
+      "Artículo 23. Regulación relativa a los productos de un "
     ]
   ],
   "fragmentables": [
@@ -28671,6 +29079,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-109",
       "Artículo 109. El personal inspector."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title8",
+      "art-86",
+      "Artículo 86. Facultades y deberes del personal inspecto"
     ]
   ],
   "fracasadas": [
@@ -28755,6 +29169,28 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title14",
       "art-144",
       "Artículo 144. Gestión de caudales y volúmenes hidráulic"
+    ]
+  ],
+  "frondosidades": [
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-126",
+      "Artículo 126. Restricciones de uso."
+    ]
+  ],
+  "frecuentacion": [
+    [
+      "BOE-A-2010-11729",
+      "title6",
+      "art-85",
+      "Artículo 85. Recursos económicos de las áreas metropoli"
+    ],
+    [
+      "BOE-A-2017-10493",
+      "title2",
+      "art-6",
+      "Artículo 6. Restauración ambiental de las zonas degrada"
     ]
   ]
 };

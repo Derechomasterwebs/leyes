@@ -2151,6 +2151,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title2",
       "art-11",
       "Artículo 11. La Oficina Canaria de Acción Climática."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-30",
+      "Artículo 30. Registro Valenciano de Iniciativas de Camb"
     ]
   ],
   "azudes": [
@@ -2267,6 +2273,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title11",
       "art-101",
       "Artículo 101. Aguas no pescables por razón de sitio."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title2",
+      "art-10",
+      "Artículo 10. El patrimonio hidráulico y el agua."
     ]
   ],
   "azucarado": [
@@ -2715,6 +2727,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title3",
       "art-3-8",
       "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-115",
+      "Artículo 115. Objeto, finalidad y definiciones."
     ]
   ],
   "azulejos": [
@@ -3003,6 +3021,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title1",
       "art-4",
       "Artículo 4. Tipos de vías pecuarias."
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title1",
+      "art-5",
+      "Artículo 5. Denominaciones."
     ]
   ],
   "azucarera": [

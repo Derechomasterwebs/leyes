@@ -409,6 +409,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title1",
       "art-65",
       "Artículo 65. Aportaciones al capital de las nuevas pers"
+    ],
+    [
+      "BOE-A-2023-13761",
+      "title2",
+      "art-23",
+      "Artículo 23. Importe de la renta social garantizada."
     ]
   ],
   "iprem": [
@@ -1041,6 +1047,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title4",
       "art-31",
       "Artículo 31. Viviendas asequibles incentivadas."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title9",
+      "art-137",
+      "Artículo 137. Sanciones por infracciones de las persona"
     ]
   ],
   "ipeem": [
@@ -1455,6 +1467,18 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title21",
       "art-10-11",
       "Artículo 10. Definición del régimen de caudales ecológi"
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad y objetivos."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title3",
+      "art-27",
+      "Artículo 27. Sistemas de responsabilidad ampliada del p"
     ]
   ],
   "iptv": [

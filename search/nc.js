@@ -107,6 +107,426 @@ window.BOE_SEARCH_SHARDS["nc"] = {
       "title4",
       "art-53-ter",
       "Artículo 53 ter. Cesión de los derechos de adquisición "
+    ],
+    [
+      "BOE-A-2007-6118",
+      "title2",
+      "art-7",
+      "Artículo 7. Creación, modificación y supresión de centr"
+    ],
+    [
+      "BOE-A-2007-6118",
+      "title2",
+      "art-8",
+      "Artículo 8. Normas generales."
+    ],
+    [
+      "BOE-A-2007-6118",
+      "title2",
+      "art-12",
+      "Artículo 12. Creación y supresión de institutos univers"
+    ],
+    [
+      "BOE-A-2007-6118",
+      "title2",
+      "art-15",
+      "Artículo 15. Centros que impartan enseñanzas conducente"
+    ],
+    [
+      "BOE-A-2007-6118",
+      "title3",
+      "art-21",
+      "Artículo 21. Funcionamiento."
+    ],
+    [
+      "BOE-A-2007-6118",
+      "title4",
+      "art-35",
+      "Artículo 35. La calidad."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title2",
+      "art-12",
+      "Artículo 12. Turisme Comunitat Valenciana."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos de la ley."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title1",
+      "art-4",
+      "Artículo 4. Función social y pública de la Huerta de Va"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title1",
+      "art-5",
+      "Artículo 5. Deberes de los poderes públicos."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title2",
+      "art-6",
+      "Artículo 6. Elementos de la Huerta de València."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title2",
+      "art-7",
+      "Artículo 7. El agricultor o agricultora profesional."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title2",
+      "art-8",
+      "Artículo 8. El Tribunal de las Aguas de la Vega de Valè"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title2",
+      "art-9",
+      "Artículo 9. El suelo de alta capacidad agrológica."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title2",
+      "art-10",
+      "Artículo 10. El patrimonio hidráulico y el agua."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title2",
+      "art-11",
+      "Artículo 11. El patrimonio arquitectónico."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title2",
+      "art-13",
+      "Artículo 13. El patrimonio natural."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title2",
+      "art-14",
+      "Artículo 14. La red de caminos y sendas históricas."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title2",
+      "art-15",
+      "Artículo 15. La estructura y parcelario de la Huerta de"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title2",
+      "art-16",
+      "Artículo 16. La actividad agraria."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title2",
+      "art-17",
+      "Artículo 17. El catálogo de protección de los bienes cu"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title3",
+      "art-18",
+      "Artículo 18. El Plan de acción territorial de ordenació"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title3",
+      "art-19",
+      "Artículo 19. La infraestructura verde de la Huerta de V"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title3",
+      "art-20",
+      "Artículo 20. El paisaje de la Huerta de València."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title3",
+      "art-21",
+      "Artículo 21. Protección del medio ambiente."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title3",
+      "art-22",
+      "Artículo 22. Usos y actividades permitidas en la Huerta"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title3",
+      "art-23",
+      "Artículo 23. El uso público sostenible y actividades co"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title3",
+      "art-24",
+      "Artículo 24. Condiciones generales para las infraestruc"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title5",
+      "art-29",
+      "Artículo 29. La clasificación y zonificación del suelo "
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title5",
+      "art-30",
+      "Artículo 30. Características y delimitación de los encl"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title5",
+      "art-31",
+      "Artículo 31. Determinaciones de la ordenación de los en"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title5",
+      "art-32",
+      "Artículo 32. Obligación de restaurar los enclaves de re"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title5",
+      "art-33",
+      "Artículo 33. Características y delimitación de los sect"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title5",
+      "art-35",
+      "Artículo 35. Estándares urbanísticos."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones legales y clasificación de lín"
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title2",
+      "art-6",
+      "Artículo 6. Creación y adscripción."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title2",
+      "art-7",
+      "Artículo 7. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title2",
+      "art-9",
+      "Artículo 9. Régimen económico."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title2",
+      "art-10",
+      "Artículo 10. Patrimonio."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title2",
+      "art-13",
+      "Artículo 13. Órganos."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title2",
+      "art-14",
+      "Artículo 14. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-19",
+      "Artículo 19. Régimen de autorización y puesta en servic"
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-20",
+      "Artículo 20. Seguridad en líneas o tramos de línea de c"
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-22",
+      "Artículo 22. Control periódico."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-25",
+      "Artículo 25. Infraestructuras a cielo abierto."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-26",
+      "Artículo 26. Infraestructuras en túnel."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-27",
+      "Artículo 27. Prohibición del establecimiento de nuevos "
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-28",
+      "Artículo 28. Normas de seguridad aplicables a los pasos"
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-30",
+      "Artículo 30. Competencias administrativas."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-36",
+      "Artículo 36. Control periódico."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-38",
+      "Artículo 38. Control periódico."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-39",
+      "Artículo 39. Requisitos de carácter general."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-40",
+      "Artículo 40. Reglamento de circulación ferroviaria."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-41",
+      "Artículo 41. Normas específicas de explotación tranviar"
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-43",
+      "Artículo 43. Condiciones y requisitos."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-44",
+      "Artículo 44. Controles de alcoholemia y sustancias psic"
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title4",
+      "art-47",
+      "Artículo 47. Solicitud del certificado de seguridad."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title4",
+      "art-48",
+      "Artículo 48. Vigencia del certificado de seguridad."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title5",
+      "art-51",
+      "Artículo 51. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title5",
+      "art-53",
+      "Artículo 53. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title6",
+      "art-56",
+      "Artículo 56. Competencia y funciones."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title6",
+      "art-58",
+      "Artículo 58. Planes de inspección."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title6",
+      "art-59",
+      "Artículo 59. Inspectores de la seguridad ferroviaria."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title6",
+      "art-61",
+      "Artículo 61. Responsabilidad y concurrencia de sancione"
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title6",
+      "art-64",
+      "Artículo 64. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title6",
+      "art-65",
+      "Artículo 65. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title6",
+      "art-69",
+      "Artículo 69. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2012-9062",
+      "title5",
+      "art-19",
+      "Artículo 19. Evaluación por parte de la Agència Valenci"
     ]
   ],
   "nca": [

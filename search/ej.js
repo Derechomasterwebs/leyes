@@ -4595,6 +4595,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-39",
       "Artículo 39. Potestad sancionadora."
+    ],
+    [
+      "BOE-A-1999-8272",
+      "title4",
+      "art-29",
+      "Artículo 29. Atribución de la potestad sancionadora."
     ]
   ],
   "ejecucion": [
@@ -9383,6 +9389,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-52",
       "Artículo 52. Prescripción."
+    ],
+    [
+      "BOE-A-2025-720",
+      "title6",
+      "art-111",
+      "Artículo 111. Prescripción de las sanciones."
     ]
   ],
   "ejercitar": [
@@ -11321,6 +11333,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-95",
       "Artículo 95. Evaluación y planificación."
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title6",
+      "art-41",
+      "Artículo 41. Declaración de una infraestructura estraté"
     ]
   ],
   "ejecuta": [
@@ -13661,6 +13679,30 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title10",
       "art-361",
       "Artículo 361. Plazos para su ejercicio."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title3",
+      "art-80",
+      "Artículo 80. Tasación pericial contradictoria."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title9",
+      "art-154",
+      "Artículo 154. Deber de información."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-106",
+      "Artículo 106. Ejecutividad de las resoluciones."
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento urbanístico extraordinario pa"
     ]
   ],
   "ejes": [
@@ -14197,6 +14239,72 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-90",
       "Artículo 90. Planes de obras, estrategias o planes dire"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-130",
+      "Artículo 130. Competencias."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-132",
+      "Artículo 132. Mapas de ruido."
+    ],
+    [
+      "BOE-A-2018-99",
+      "title2",
+      "art-16",
+      "Artículo 16. Colaboración de la Generalitat con otras i"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title3",
+      "art-20",
+      "Artículo 20. El paisaje de la Huerta de València."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones legales y clasificación de lín"
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-70",
+      "Artículo 70. Planificación turística."
+    ],
+    [
+      "BOE-A-2015-9726",
+      "title3",
+      "art-21",
+      "Artículo 21. Plan nacional del asociacionismo y el volu"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-158",
+      "Artículo 158. Definiciones."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title5",
+      "art-58",
+      "Artículo 58. Revisiones de las actividades itinerantes."
     ]
   ],
   "eje": [
@@ -14799,6 +14907,48 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-58",
       "Artículo 58. Determinaciones de ordenación de directa a"
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title4",
+      "art-33",
+      "Artículo 33. Establecimiento de las zonas de protección"
+    ],
+    [
+      "BOE-A-1991-13213",
+      "title4",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-1991-13213",
+      "title4",
+      "art-30-bis",
+      "Artículo 30 bis."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title6",
+      "art-46",
+      "Artículo 46. Profesionalización del sector turístico."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-16",
+      "Artículo 16. Acceso a la educación pública."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y criterios de actuación adminis"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-130",
+      "Artículo 130. Zona de dominio público."
     ]
   ],
   "ejecutiva": [
@@ -18353,6 +18503,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-44",
       "Artículo 44. Modalidades."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title6",
+      "art-55",
+      "Artículo 55."
     ]
   ],
   "ejercido": [
@@ -24105,6 +24261,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-301",
       "Artículo 301. Régimen de los derechos de tanteo y retra"
+    ],
+    [
+      "BOE-A-2025-720",
+      "title3",
+      "art-46",
+      "Artículo 46. Formas de provisión de los puestos singula"
     ]
   ],
   "ejercerla": [
@@ -24359,6 +24521,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-20",
       "Artículo 20. Principios de competencia."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-28",
+      "Artículo 28. Actividad clandestina, oferta ilegal, intr"
+    ],
+    [
+      "BOE-A-2008-19526",
+      "title2",
+      "art-6",
+      "Artículo 6. Suplencia y sustitución."
     ]
   ],
   "ejecutarse": [
@@ -27931,6 +28105,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title13",
       "art-100",
       "Artículo 100. Contenido del régimen especial del grupo "
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title6",
+      "art-59",
+      "Artículo 59. Inspectores de la seguridad ferroviaria."
     ]
   ],
   "ejemplo": [
@@ -30127,6 +30307,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-52",
       "Artículo 52. Ejercicio del derecho de retracto."
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title3",
+      "art-29",
+      "Artículo 29. Plan de uso y gestión."
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title2",
+      "art-9",
+      "Artículo 9. Conservación y defensa de las vías pecuaria"
     ]
   ],
   "ejecutoriedad": [
@@ -30587,6 +30779,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-295",
       "Artículo 295. Proyectos de urbanización y de ejecución "
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title3",
+      "art-50",
+      "Artículo 50. Competencias de la provincia."
     ]
   ],
   "ejercerse": [
@@ -35055,6 +35259,48 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-58",
       "Artículo 58. Requisitos y efectos de la declaración de "
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title1",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title2",
+      "art-14",
+      "Artículo 14. Acto de deslinde."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-52",
+      "Artículo 52. Establecimiento del derecho de superficie."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-92",
+      "Artículo 92. Tratamiento de la bolsa de plazas, fondos "
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title9",
+      "art-131",
+      "Artículo 131. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title4",
+      "art-47",
+      "Artículo 47. Instalación de infraestructuras comunes."
     ]
   ],
   "ejecutarla": [
@@ -35249,6 +35495,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-103",
       "Artículo 103. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title9",
+      "art-110",
+      "Artículo 110. Procedimiento de clausura de actividades."
     ]
   ],
   "ejecutando": [
@@ -35455,6 +35707,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-65",
       "Artículo 65. Órganos de gobierno y representación."
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title5",
+      "art-37",
+      "Artículo 37. De las funciones de policía."
     ]
   ],
   "ejecutase": [
@@ -36371,6 +36629,42 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-43",
       "Artículo 43."
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title4",
+      "art-48",
+      "Artículo 48. Efectos de la autorización."
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title4",
+      "art-58",
+      "Artículo 58. Autorizaciones."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title4",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-61",
+      "Artículo 61. Movilidad sostenible en las áreas generado"
+    ],
+    [
+      "BOE-A-2008-10206",
+      "title1",
+      "art-5",
+      "Artículo 5. Ejecución de las normas."
+    ],
+    [
+      "BOE-A-2025-22026",
+      "title4",
+      "art-18",
+      "Artículo 18. Determinaciones relativas a los futuros pr"
     ]
   ],
   "ejecutarlas": [
@@ -36523,6 +36817,42 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-10-bis",
       "Artículo 10 bis. Actuaciones administrativas inmediatas"
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-31",
+      "Artículo 31."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title5",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-137",
+      "Artículo 137. Incoación del expediente."
     ]
   ],
   "ejecute": [
@@ -40115,6 +40445,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-115",
       "Artículo 115. Libre designación."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title9",
+      "art-112",
+      "Artículo 112. Inicio del procedimiento."
     ]
   ],
   "ejecutables": [
@@ -40809,6 +41145,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-19-ter",
       "Artículo 19 ter. Procedimiento de derivación de la resp"
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title2",
+      "art-9",
+      "Artículo 9. Conservación y defensa de las vías pecuaria"
     ]
   ],
   "ejemplaridad": [
@@ -40991,6 +41333,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title6",
+      "art-97",
+      "Artículo 97. Gestión energética del sector público."
+    ],
+    [
+      "BOE-A-1999-8272",
+      "title4",
+      "art-38",
+      "Artículo 38. Otras sanciones."
     ]
   ],
   "ejercientes": [
@@ -41743,6 +42097,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-19",
       "Artículo 19. Designación y publicación."
+    ],
+    [
+      "BOE-A-2025-720",
+      "title6",
+      "art-80",
+      "Artículo 80. Las entidades colaboradoras de certificaci"
     ]
   ],
   "ejerciente": [
@@ -42431,6 +42791,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-14",
       "Artículo 14. Competencias administrativas."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title3",
+      "art-18",
+      "Artículo 18. Derechos de las empresas turísticas."
     ]
   ],
   "ejercitasen": [
@@ -44697,6 +45063,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-32",
       "Artículo 32. Obligaciones de los destinatarios."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title2",
+      "art-21",
+      "Artículo 21. Artistas o ejecutantes."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title2",
+      "art-23",
+      "Artículo 23. Obligaciones de los espectadores, de los a"
     ]
   ],
   "ejecutorio": [
@@ -45035,6 +45419,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-47",
       "Artículo 47. Formalización de la encomienda."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-44",
+      "Artículo 44. Regla de mantenimiento de la adquisición."
     ]
   ],
   "ejecutor": [
@@ -45441,6 +45831,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-44",
       "Artículo 44. Prueba de la autenticación y ejecución de "
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "ejercitarla": [
@@ -48111,6 +48507,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-73",
       "Artículo 73. Actuaciones de urgencia."
+    ],
+    [
+      "BOE-A-2008-19526",
+      "title3",
+      "art-26",
+      "Artículo 26. Atribuciones."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title2",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "ejercitan": [
@@ -48273,6 +48681,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title4",
+      "art-53",
+      "Artículo 53. Personas responsables."
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title5",
+      "art-43",
+      "Artículo 43. Personas responsables."
     ]
   ],
   "ejerciese": [

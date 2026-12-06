@@ -6815,6 +6815,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-72",
       "Artículo 72. Tipos y cuotas tributarios."
+    ],
+    [
+      "BOE-A-1997-18197",
+      "title3",
+      "art-17",
+      "Artículo 17. Prestación compensatoria por usos y aprove"
     ]
   ],
   "benefico": [
@@ -7087,6 +7093,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title6",
       "art-300",
       "Artículo 300. Enajenación de los bienes."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title3",
+      "art-35",
+      "Artículo 35. Competencias del Gobierno de las Illes Bal"
     ]
   ],
   "becas": [
@@ -8825,6 +8837,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-54",
       "Artículo 54. Deberes de las personas propietarias en ac"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title3",
+      "art-23",
+      "Artículo 23. El uso público sostenible y actividades co"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title7",
+      "art-123",
+      "Artículo 123. Sanciones."
     ]
   ],
   "bebidas": [
@@ -11467,6 +11491,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 1/2011, de 21 de ene"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title9",
+      "art-186",
+      "Artículo 186. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2020-11724",
+      "title7",
+      "art-40",
+      "Artículo 40. Sujetos responsables de las infracciones."
     ]
   ],
   "beneficencia": [
@@ -11999,6 +12035,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title11",
       "art-54",
       "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad y objetivos."
     ]
   ],
   "belico": [
@@ -12649,6 +12691,24 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-39",
       "Artículo 39. Archivos que integran la Red de Archivos d"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-3-bis",
+      "Artículo 3 bis. Deducción autonómica por el arrendamien"
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title4",
+      "art-31",
+      "Artículo 31. Requisitos para poderse beneficiar de los "
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title4",
+      "art-30",
+      "Artículo 30. Incremento o redistribución del crédito de"
     ]
   ],
   "benefician": [
@@ -13299,6 +13359,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title7",
       "art-116",
       "Artículo 116."
+    ],
+    [
+      "BOE-A-1991-13213",
+      "title3",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "beneficiadas": [
@@ -14805,6 +14871,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-72",
       "Artículo 72. Tipos y cuotas tributarios."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-68",
+      "Artículo 68. Tipo de gravamen aplicable a rifas, tómbol"
     ]
   ],
   "belicismo": [
@@ -15075,6 +15147,24 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title6",
       "art-51",
       "Artículo 51. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title9",
+      "art-78",
+      "Artículo 78. Sanciones."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title7",
+      "art-124",
+      "Artículo 124. Gradación de las sanciones."
+    ],
+    [
+      "BOE-A-1999-8272",
+      "title4",
+      "art-37",
+      "Artículo 37. Principios de proporcionalidad y efectivid"
     ]
   ],
   "beneficiosas": [
@@ -15287,6 +15377,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title6",
+      "art-47",
+      "Artículo 47. Acciones de I+D+I."
+    ],
+    [
+      "BOE-A-1999-8272",
+      "title2",
+      "art-17",
+      "Artículo 17. Valor de la oferta, la promoción y la publ"
     ]
   ],
   "belleza": [
@@ -15445,6 +15547,30 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-176",
       "Artículo 176. Protección de espacios naturales y declar"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-39",
+      "Artículo 39. Clasificación y categorías."
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad y principios inspiradores."
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title4",
+      "art-12",
+      "Artículo 12. Parques naturales."
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title4",
+      "art-15",
+      "Artículo 15. Monumentos naturales."
     ]
   ],
   "becario": [
@@ -16501,6 +16627,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-51",
       "Artículo 51. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title9",
+      "art-103",
+      "Artículo 103. Infracciones graves."
     ]
   ],
   "beneficiencia": [
@@ -16735,6 +16867,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "beaufort": [
@@ -17545,6 +17683,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title3",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "belicos": [
@@ -18321,6 +18465,14 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title14",
       "art-147",
       "Artículo 147. Mejora de la conectividad del hábitat."
+    ]
+  ],
+  "bestiar": [
+    [
+      "BOE-A-2014-8279",
+      "title1",
+      "art-5",
+      "Artículo 5. Denominaciones."
     ]
   ]
 };

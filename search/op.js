@@ -3327,6 +3327,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-37",
+      "Artículo 37. Apoyo a la cadena de valor agroalimentaria"
     ]
   ],
   "optimizacion": [
@@ -11819,6 +11825,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-64",
       "Artículo 64. Participación local en proyectos de genera"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-73",
+      "Artículo 73. Condiciones generales de prestación del se"
     ]
   ],
   "operadores": [
@@ -18343,6 +18355,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-175",
       "Artículo 175. Contratación centralizada."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title5",
+      "art-61",
+      "Artículo 61. Condiciones que se han de cumplir para la "
     ]
   ],
   "optara": [
@@ -18621,6 +18639,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-16",
       "Artículo 16. Venta de viviendas terminadas."
+    ],
+    [
+      "BOE-A-2005-12100",
+      "title4",
+      "art-55",
+      "Artículo 55. Nuevas tecnologías."
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title7",
+      "art-87",
+      "Artículo 87. Comisión de servicios forzosa."
     ]
   ],
   "optar": [
@@ -22013,6 +22043,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-100",
       "Artículo 100. Adjudicación del haber social."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-13",
+      "Artículo 13. Tipo de gravamen reducido aplicable a la t"
     ]
   ],
   "opte": [
@@ -27269,6 +27305,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-67",
       "Artículo 67. Órganos técnicos de selección."
+    ],
+    [
+      "BOE-A-1984-3460",
+      "title2",
+      "art-17",
+      "Art. 17."
     ]
   ],
   "operaran": [
@@ -31091,6 +31133,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-5",
       "Artículo 5. Medios."
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title1",
+      "art-7",
+      "Artículo 7. Criterios generales de actuación."
     ]
   ],
   "optarse": [
@@ -31237,6 +31285,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-38",
       "Artículo 38. Solvencias de los licitadores."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title2",
+      "art-31",
+      "Artículo 31. Comisiones municipales."
     ]
   ],
   "opera": [
@@ -32247,6 +32301,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title12",
       "art-119",
       "Artículo 119. Modalidades y técnicas de pesca."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title4",
+      "art-58",
+      "Artículo 58. Los consejos de servicios sociales municip"
     ]
   ],
   "oponer": [
@@ -32573,6 +32633,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-90",
       "Artículo 90. Derecho de oposición de las personas acree"
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title5",
+      "art-51",
+      "Artículo 51. Movimiento de residuos en las Illes Balear"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-75",
+      "Artículo 75. Ordenación territorial de los recursos tur"
     ]
   ],
   "oportunamente": [
@@ -34987,6 +35059,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-15",
       "Artículo 15. Contenido de los estatutos sociales."
+    ],
+    [
+      "BOE-A-1984-3460",
+      "title2",
+      "art-40",
+      "Art. 40."
     ]
   ],
   "oponga": [
@@ -38275,6 +38353,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-11",
       "Artículo 11. Órganos asesores."
+    ],
+    [
+      "BOE-A-2005-12100",
+      "title2",
+      "art-10",
+      "Artículo 10. El Consejo Asesor de Archivos."
     ]
   ],
   "optimicen": [
@@ -38361,6 +38445,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-26",
       "Artículo 26. Mapa de servicios sociales de la Comunitat"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-115",
+      "Artículo 115. Objeto, finalidad y definiciones."
     ]
   ],
   "operadoras": [
@@ -38621,6 +38711,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Texto Refundido de las dis"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title3",
+      "art-20",
+      "Artículo 20. Overbooking o sobreventa."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-43",
+      "Artículo 43. Condiciones y requisitos."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-44",
+      "Artículo 44. Controles de alcoholemia y sustancias psic"
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-28",
+      "Artículo 28. Acceso a las tecnologías de la información"
     ]
   ],
   "operadora": [
@@ -39073,6 +39187,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-33",
       "Artículo 33. Utilización de medios de terceros y subcon"
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title5",
+      "art-49",
+      "Artículo 49. Garantías financieras."
     ]
   ],
   "optima": [
@@ -39519,6 +39639,78 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-3",
       "Artículo 3. Conceptos y definiciones generales."
+    ],
+    [
+      "BOE-A-2006-1775",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title6",
+      "art-70",
+      "Artículo 70. Con la Administración General del Estado."
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title6",
+      "art-71",
+      "Artículo 71. Con otras Administraciones Territoriales l"
+    ],
+    [
+      "BOE-A-1991-13213",
+      "title2",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title6",
+      "art-36",
+      "Artículo 36. Impulso del turismo."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title6",
+      "art-49",
+      "Artículo 49. Acciones de impulso a la calidad del secto"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-68",
+      "Artículo 68. Agricultura, ganadería, pesca y gestión fo"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-71",
+      "Artículo 71. Calidad turística y objetivos."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title3",
+      "art-49",
+      "Artículo 49. Sistema informativo de servicios sociales."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title2",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title2",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-2025-720",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidades."
     ]
   ],
   "oponible": [
@@ -43309,6 +43501,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-87",
       "Artículo 87. Concepto, régimen general y principios de "
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-4",
+      "Artículo 4. Deducción por gastos de adquisición de libr"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-4-bis",
+      "Artículo 4 bis. Deducción autonómica por gastos de apre"
     ]
   ],
   "opuestos": [
@@ -43627,6 +43831,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-28",
       "Artículo 28. Iniciativa privada sobre suelo público."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title8",
+      "art-94",
+      "Artículo 94. Establecimiento de los criterios de calida"
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title8",
+      "art-95",
+      "Artículo 95. Plan de calidad."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title2",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "opiaceos": [
@@ -44025,6 +44247,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-5",
       "Artículo 5. Deberes de los ciudadanos, entidades e inst"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-174",
+      "Artículo 174. Itinerario y requisitos."
     ]
   ],
   "opticas": [

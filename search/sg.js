@@ -1179,6 +1179,12 @@ window.BOE_SEARCH_SHARDS["sg"] = {
       "title1",
       "art-1",
       "Artículo 1. Concesión directa de subvenciones a Socieda"
+    ],
+    [
+      "BOE-A-2012-9062",
+      "title3",
+      "art-11",
+      "Artículo 11. Medidas de impulso a la financiación de lo"
     ]
   ],
   "sgipyme": [
@@ -1221,6 +1227,12 @@ window.BOE_SEARCH_SHARDS["sg"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones legales y clasificación de lín"
     ]
   ],
   "sgp": [

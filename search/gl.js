@@ -361,6 +361,18 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title4",
       "art-42",
       "Artículo 42. Generaciones de crédito."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-133",
+      "Artículo 133. Planes de acción."
     ]
   ],
   "globales": [
@@ -2341,6 +2353,30 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title2",
       "art-10",
       "Artículo 10. Derechos de las personas usuarias de los s"
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores de los servicios social"
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title2",
+      "art-19",
+      "Artículo 19. Relación entre los niveles de atención."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title2",
+      "art-28",
+      "Artículo 28. Criterios de intervención."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title5",
+      "art-64",
+      "Artículo 64. Profesional de referencia."
     ]
   ],
   "glp": [

@@ -12459,6 +12459,24 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title5",
       "art-141",
       "Artículo 141. Reglas de la reparcelación."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title3",
+      "art-90",
+      "Artículo 90. Plazos de presentación."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title3",
+      "art-20",
+      "Artículo 20. Expropiaciones."
     ]
   ],
   "efectuara": [
@@ -23505,6 +23523,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-25",
       "Artículo 25. Elementos contrarios a la Memoria Históric"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title7",
+      "art-53",
+      "Artículo 53. Ejercicio de la actividad y prestación de "
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title11",
+      "art-189",
+      "Artículo 189. Permutas."
     ]
   ],
   "eficazmente": [
@@ -27527,6 +27557,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-16",
       "Artículo 16. Obligaciones de los organismos independien"
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "eficiencias": [
@@ -27637,6 +27673,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-8",
       "Artículo 8. Requisitos."
+    ],
+    [
+      "BOE-A-2006-1775",
+      "title3",
+      "art-15",
+      "Artículo 15. Sistema de autoevaluación."
     ]
   ],
   "efec": [

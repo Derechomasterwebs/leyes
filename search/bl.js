@@ -2477,6 +2477,24 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "art-115",
       "Artículo 115. Auditoría de cuentas."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title7",
+      "art-64",
+      "Artículo 64. Modalidades de alojamiento turístico."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-41",
+      "Artículo 41. Concepto."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-58",
+      "Artículo 58. Las agencias de viajes."
     ]
   ],
   "bloqueada": [
@@ -3473,6 +3491,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title4",
       "art-16",
       "Artículo 16. Atención sanitaria de menores."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-139",
+      "Artículo 139. Reglamento de circulación."
     ]
   ],
   "bloque": [
@@ -5125,6 +5149,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title2",
       "art-37",
       "Artículo 37. Reglas de inscripción, bloqueo y cancelaci"
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones legales y clasificación de lín"
     ]
   ],
   "blanquear": [

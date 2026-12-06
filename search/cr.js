@@ -10183,6 +10183,48 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-48",
       "Artículo 48. Solar."
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title2",
+      "art-28",
+      "Artículo 28. Cruces de las vías pecuarias por una obra "
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones legales y clasificación de lín"
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-29",
+      "Artículo 29. Mantenimiento y conservación."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title6",
+      "art-64",
+      "Artículo 64. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title2",
+      "art-23",
+      "Artículo 23. Cruce de las vías pecuarias por realizació"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-132",
+      "Artículo 132. Normas especiales."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-140",
+      "Artículo 140. Pasos a nivel."
     ]
   ],
   "cruces": [
@@ -12589,6 +12631,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-77",
       "Artículo 77. Competencias de la Intervención General co"
+    ],
+    [
+      "BOE-A-2015-9726",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de la acción voluntaria."
     ]
   ],
   "criticos": [
@@ -13197,6 +13245,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-61",
       "Artículo 61. Control de calidad."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-39",
+      "Artículo 39. Requisitos de carácter general."
     ]
   ],
   "creadas": [
@@ -16433,6 +16487,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-17",
       "Artículo 17. Unidades de referencia para la identidad d"
+    ],
+    [
+      "BOE-A-2005-12100",
+      "title3",
+      "art-30",
+      "Artículo 30. Archivos intermedios y/o generales."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title1",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-24",
+      "Artículo 24. Tráfico y exclusividad de tráfico."
     ]
   ],
   "crearse": [
@@ -19019,6 +19097,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-122",
       "Artículo 122. Tutela de las sociedades mercantiles auto"
+    ],
+    [
+      "BOE-A-2017-10493",
+      "title3",
+      "art-13",
+      "Artículo 13. Dirección."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-23",
+      "Artículo 23. Establecimiento de servicios."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2025-720",
+      "title3",
+      "art-46",
+      "Artículo 46. Formas de provisión de los puestos singula"
     ]
   ],
   "creados": [
@@ -21901,6 +22003,36 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-98",
       "Artículo 98. Deber de protección y conservación."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones básicas."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title2",
+      "art-5",
+      "Artículo 5. Compromisos de actuación."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title3",
+      "art-14",
+      "Artículo 14. Hospitalidad y equilibrio entre turistas y"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title3",
+      "art-19",
+      "Artículo 19. Obligaciones."
+    ],
+    [
+      "BOE-A-2015-9726",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos de los voluntarios."
     ]
   ],
   "creatividad": [
@@ -22455,6 +22587,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-60",
       "Artículo 60. Incorporaciones de crédito."
+    ],
+    [
+      "BOE-A-2012-9062",
+      "title5",
+      "art-16",
+      "Artículo 16. Fomento del emprendimiento en el ámbito de"
     ]
   ],
   "crimen": [
@@ -23715,6 +23853,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-123",
       "Artículo 123. Infracciones."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title9",
+      "art-80",
+      "Artículo 80. Dotación Presupuestaria del Fondo Estratég"
     ]
   ],
   "criticas": [
@@ -24509,6 +24653,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-6",
       "Artículo 6. Excepciones."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title2",
+      "art-25",
+      "Artículo 25. Supuestos excluidos de evaluación ambienta"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title5",
+      "art-82",
+      "Artículo 82. Infraestructuras críticas."
+    ],
+    [
+      "BOE-A-2020-11724",
+      "title4",
+      "art-14",
+      "Artículo 14. Supuestos excluidos de la evaluación ambie"
     ]
   ],
   "criados": [
@@ -26325,6 +26487,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title8",
       "art-106",
       "Artículo 106. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2019-967",
+      "title2",
+      "art-10",
+      "Artículo 10. Efectos de la inscripción."
     ]
   ],
   "crmf": [
@@ -26505,6 +26673,36 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-58",
       "Artículo 58."
+    ],
+    [
+      "BOE-A-1991-13213",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title2",
+      "art-28",
+      "Artículo 28. Cruces de las vías pecuarias por una obra "
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title2",
+      "art-23",
+      "Artículo 23. Cruce de las vías pecuarias por realizació"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-143",
+      "Artículo 143. Deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-150",
+      "Artículo 150. Infracciones graves."
     ]
   ],
   "criminales": [
@@ -26947,6 +27145,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-40",
       "Artículo 40. Dominio público y zonas de protección."
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title2",
+      "art-16",
+      "Artículo 16. Señalización de vías pecuarias."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-165",
+      "Artículo 165. Obras o instalaciones en zonas de dominio"
     ]
   ],
   "cronicidad": [
@@ -27703,6 +27913,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title26",
       "art-26-5",
       "Artículo 26.1-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title5",
+      "art-66-ter",
+      "Artículo 66 ter. Sesión de constitución de la junta vec"
     ]
   ],
   "creaciones": [
@@ -28335,6 +28551,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-48",
       "Artículo 48. Actuaciones y documentación de los expedie"
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title5",
+      "art-40",
+      "Artículo 40. Obligaciones de los productores de residuo"
     ]
   ],
   "creciente": [
@@ -28771,6 +28993,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Texto Refundido de las dis"
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title1",
+      "art-6",
+      "Artículo 6. Clases de carreteras."
+    ],
+    [
+      "BOE-A-1991-13213",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "creadores": [
@@ -29531,6 +29765,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-65",
       "Artículo 65. Función interventora."
+    ],
+    [
+      "BOE-A-1995-4814",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad y objetivos."
     ]
   ],
   "crecidas": [
@@ -29865,6 +30105,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title8",
       "art-70",
       "Artículo 70. Funciones de los Agentes de la Autoridad p"
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title4",
+      "art-47",
+      "Artículo 47. Tramitación."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title8",
+      "art-68",
+      "Artículo 68."
     ]
   ],
   "crediticio": [
@@ -31827,6 +32079,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-48",
       "Artículo 48. Infracciones."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title4",
+      "art-183",
+      "Artículo 183. Fomento de la movilidad no motorizada."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title6",
+      "art-70",
+      "Artículo 70. Financiación de los servicios sociales com"
     ]
   ],
   "creativa": [
@@ -31943,6 +32207,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-77",
       "Artículo 77. Memoria histórica y democrática y visibili"
+    ],
+    [
+      "BOE-A-1995-4814",
+      "title2",
+      "art-5",
+      "Artículo 5. Programas formativos."
     ]
   ],
   "criticamente": [
@@ -32011,6 +32281,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-7",
       "Artículo 7. Objetivos."
+    ],
+    [
+      "BOE-A-1995-4814",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
     ]
   ],
   "crediticios": [
@@ -32073,6 +32349,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-40",
       "Artículo 40. Compromisos de gasto de carácter plurianua"
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title4",
+      "art-28",
+      "Artículo 28. Marco de financiación."
     ]
   ],
   "cronicas": [
@@ -32201,6 +32483,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-51",
       "Artículo 51. Coordinación, colaboración y cooperación e"
+    ],
+    [
+      "BOE-A-2026-15680",
+      "title2",
+      "art-5",
+      "Artículo 5. Actividades del tercer sector social."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title1",
+      "art-6",
+      "Artículo 6. Situaciones con necesidad de atención prior"
     ]
   ],
   "crece": [
@@ -32459,6 +32753,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-50",
       "Artículo 50. Programas de selección e hibridación."
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title4",
+      "art-39-bis",
+      "Artículo 39 bis. Usos autorizables en la explanación y "
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title4",
+      "art-40",
+      "Artículo 40. Usos autorizables en la zona de dominio pú"
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title4",
+      "art-42",
+      "Artículo 42. Usos autorizables entre la calzada y la lí"
     ]
   ],
   "crianza": [
@@ -35091,6 +35403,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-143",
       "Artículo 143. Iniciativa."
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title2",
+      "art-13",
+      "Artículo 13. Documentación."
     ]
   ],
   "creador": [
@@ -35527,6 +35845,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-24",
       "Artículo 24. Manifestaciones culturales."
+    ],
+    [
+      "BOE-A-1995-4814",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad y objetivos."
     ]
   ],
   "cristalizacion": [
@@ -37365,6 +37689,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title13",
       "art-13-7",
       "Artículo 13.1-7 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title3",
+      "art-31",
+      "Artículo 31. Limitaciones a la circulación."
     ]
   ],
   "cremoso": [
@@ -37393,6 +37723,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-7",
       "Artículo 7. Indicaciones facultativas para la categoría"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-102",
+      "Artículo 102. Medidas ambientales y de eficiencia en el"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-132",
+      "Artículo 132. Normas especiales."
     ]
   ],
   "cremacion": [
@@ -38177,6 +38519,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-40",
       "Artículo 40. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-143",
+      "Artículo 143. Deberes de los usuarios."
     ]
   ],
   "cruzandola": [
@@ -39501,6 +39849,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title1",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "criptologica": [
@@ -39663,6 +40017,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-5",
       "Artículo 5. Clasificación técnica."
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title1",
+      "art-6",
+      "Artículo 6. Clases de carreteras."
     ]
   ],
   "crearlas": [
@@ -39671,6 +40031,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-32",
       "Artículo 32. Áreas de servicio."
+    ],
+    [
+      "BOE-A-1984-3460",
+      "title2",
+      "art-17",
+      "Art. 17."
     ]
   ],
   "cronificada": [
@@ -39917,6 +40283,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-65",
       "Artículo 65. Deberes y limitaciones de las personas pro"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title3",
+      "art-20",
+      "Artículo 20. El paisaje de la Huerta de València."
     ]
   ],
   "cronicidades": [

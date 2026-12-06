@@ -22161,6 +22161,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-58",
       "Artículo 58. Determinaciones de ordenación de directa a"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title7",
+      "art-62",
+      "Artículo 62. De los servicios de particulares y de los "
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title3",
+      "art-13",
+      "Artículo 13. Publicidad de la calificación de las obras"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title3",
+      "art-15",
+      "Artículo 15. Derechos de los usuarios de los servicios "
     ]
   ],
   "publicara": [
@@ -24185,6 +24203,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-30",
       "Artículo 30. Notificación y publicidad."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title2",
+      "art-15",
+      "Artículo 15. Naturaleza jurídica, tipo, ámbito y vigenc"
     ]
   ],
   "publicacion": [
@@ -28967,6 +28991,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title11",
       "art-56",
       "Artículo 56. Tipo de gravamen incrementado del 15 por c"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title1",
+      "art-13",
+      "Artículo 13. Garantías en materia de información ambien"
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title4",
+      "art-36",
+      "Artículo 36. Normas en materia de publicidad."
+    ],
+    [
+      "BOE-A-1999-8272",
+      "title2",
+      "art-16",
+      "Artículo 16. Control de la actividad publicitaria."
     ]
   ],
   "pura": [
@@ -31809,6 +31851,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-37",
       "Artículo 37. Procedimiento de tramitación de los decret"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title8",
+      "art-158",
+      "Artículo 158. Planificación de la inspección ambiental "
     ]
   ],
   "publicaciones": [
@@ -32895,6 +32943,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-41",
       "Artículo 41. Propiedad intelectual y publicación."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "publicados": [
@@ -35315,6 +35369,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidades de la Ley de Patrimonio Cultura"
+    ],
+    [
+      "BOE-A-2018-99",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-99",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2018-99",
+      "title2",
+      "art-7",
+      "Artículo 7. Prioridades de la cooperación internacional"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title3",
+      "art-19",
+      "Artículo 19. Obligaciones."
     ]
   ],
   "pueblo": [
@@ -36327,6 +36405,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-33",
       "Artículo 33. Armas y municiones."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-57",
+      "Artículo 57. Gestión de la demanda."
     ]
   ],
   "pubica": [
@@ -37171,6 +37255,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-73",
       "Artículo 73. Custodia de los documentos de titularidad "
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title3",
+      "art-20",
+      "Artículo 20. Overbooking o sobreventa."
     ]
   ],
   "publicarlas": [
@@ -37525,6 +37615,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-23-ter",
       "Artículo 23 ter. Procedimiento de autorización para la "
+    ],
+    [
+      "BOE-A-2019-967",
+      "title5",
+      "art-27",
+      "Artículo 27. Infracciones de los cargos públicos."
     ]
   ],
   "publicitado": [
@@ -37587,6 +37683,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-67",
       "Artículo 67. Información sobre la cuantía de la reducci"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title3",
+      "art-19",
+      "Artículo 19. Obligaciones."
     ]
   ],
   "puja": [
@@ -39167,6 +39269,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title8",
       "art-91",
       "Artículo 91. Concurrencia de infracciones y delitos."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title2",
+      "art-40",
+      "Artículo 40. Modificación de la declaración ambiental e"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-156",
+      "Artículo 156. Procedimiento sancionador."
     ]
   ],
   "publicandolos": [
@@ -39887,6 +40001,48 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-98",
       "Artículo 98. Deber de protección y conservación."
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title1",
+      "art-8",
+      "Artículo 8. Partes de la carretera: explanación, calzad"
+    ],
+    [
+      "BOE-A-1991-13213",
+      "title4",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-1991-13213",
+      "title4",
+      "art-30-bis",
+      "Artículo 30 bis."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones legales y clasificación de lín"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-130",
+      "Artículo 130. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-165",
+      "Artículo 165. Obras o instalaciones en zonas de dominio"
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "publicitarios": [
@@ -40681,6 +40837,42 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-53",
       "Artículo 53. De las actuaciones e intervenciones sobre "
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-126",
+      "Artículo 126. Restricciones de uso."
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title4",
+      "art-43",
+      "Artículo 43. Prohibición."
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title4",
+      "art-45",
+      "Artículo 45. Autorización, revocación y retirada de ele"
+    ],
+    [
+      "BOE-A-1991-13213",
+      "title4",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title4",
+      "art-36",
+      "Artículo 36. Normas en materia de publicidad."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title5",
+      "art-40",
+      "Artículo 40."
     ]
   ],
   "publicitario": [
@@ -41199,6 +41391,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title9",
       "art-43",
       "Artículo 43. Responsables."
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title4",
+      "art-26",
+      "Artículo 26. Régimen jurídico."
     ]
   ],
   "puros": [
@@ -42183,6 +42381,36 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones legales y clasificación de lín"
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-34",
+      "Artículo 34. Requisitos de carácter general."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title6",
+      "art-63",
+      "Artículo 63. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-143",
+      "Artículo 143. Deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-151",
+      "Artículo 151. Infracciones leves."
     ]
   ],
   "puntuales": [
@@ -42857,6 +43085,90 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title3",
+      "art-35",
+      "Artículo 35. Principios generales."
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title3",
+      "art-39",
+      "Artículo 39. Concesiones de uso de terrenos de vías pec"
+    ],
+    [
+      "BOE-A-2026-15680",
+      "title3",
+      "art-9",
+      "Artículo 9. Derecho de participación."
+    ],
+    [
+      "BOE-A-2026-15680",
+      "title4",
+      "art-18",
+      "Artículo 18. Promoción pública de la colaboración entre"
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title3",
+      "art-29",
+      "Artículo 29. Del uso y aprovechamiento especial recreat"
+    ],
+    [
+      "BOE-A-2018-16342",
+      "title3",
+      "art-34",
+      "Artículo 34. Efectos de los informes definitivos de res"
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title2",
+      "art-8",
+      "Artículo 8. Colaboración entre la Generalidad y los gob"
+    ],
+    [
+      "BOE-A-2023-13761",
+      "title1",
+      "art-5",
+      "Artículo 5. Carácter de las prestaciones."
+    ],
+    [
+      "BOE-A-2023-13761",
+      "title1",
+      "art-6",
+      "Artículo 6. Periodicidad de las prestaciones."
+    ],
+    [
+      "BOE-A-2023-13761",
+      "title4",
+      "art-82",
+      "Artículo 82. Concepto, naturaleza y tipos de ayudas de "
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-18",
+      "Artículo 18. Deberes de la persona o entidad prestatari"
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title2",
+      "art-6-quater",
+      "Artículo 6 quater. Procedimiento de modificación."
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title9",
+      "art-121",
+      "Artículo 121. Estructura de las retribuciones."
     ]
   ],
   "punible": [
@@ -44603,6 +44915,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-28",
       "Artículo 28. Igualdad y no discriminación en el acceso "
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title3",
+      "art-31",
+      "Artículo 31. De los usos comunes compatibles."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "publiquen": [
@@ -45157,6 +45481,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-13",
       "Artículo 13. Planes de transformación y planificación s"
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title9",
+      "art-158",
+      "Artículo 158. Impugnación por las entidades locales."
+    ],
+    [
+      "BOE-A-2025-720",
+      "title3",
+      "art-17",
+      "Artículo 17. Zonas inundables y áreas de prevención de "
     ]
   ],
   "pudo": [
@@ -45447,6 +45783,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-27",
       "Artículo 27. Prescripción de las obligaciones."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title9",
+      "art-190",
+      "Artículo 190. Prescripción de infracciones y sanciones."
     ]
   ],
   "puso": [
@@ -45631,6 +45973,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-58",
       "Artículo 58. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title8",
+      "art-89",
+      "Artículo 89. Responsabilidad."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title8",
+      "art-91",
+      "Artículo 91. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-94",
+      "Artículo 94. Infracciones muy graves."
     ]
   ],
   "puerta": [
@@ -46137,6 +46497,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title8",
       "art-127",
       "Artículo 127. Sanciones."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title3",
+      "art-29",
+      "Artículo 29. Recogida de residuos, preparación para la "
+    ],
+    [
+      "BOE-A-2023-13761",
+      "title4",
+      "art-86",
+      "Artículo 86. Acceso a las ayudas básicas."
     ]
   ],
   "publicitadas": [
@@ -47083,6 +47455,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-73",
+      "Artículo 73. Formación e innovación en turismo."
+    ],
+    [
+      "BOE-A-2020-11724",
+      "title5",
+      "art-21",
+      "Artículo 21. Trámites y documentación de la evaluación "
     ]
   ],
   "publiciten": [
@@ -47151,6 +47535,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-72",
       "Artículo 72. Tarjeta de información personalizada."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-41",
+      "Artículo 41. Concepto."
     ]
   ],
   "publicitar": [
@@ -47309,6 +47699,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-5",
       "Artículo 5. Compromiso institucional de la Generalitat "
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title7",
+      "art-62",
+      "Artículo 62. De los servicios de particulares y de los "
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title8",
+      "art-91",
+      "Artículo 91. Infracciones leves."
     ]
   ],
   "publicandolas": [
@@ -49583,6 +49985,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-22-ter",
       "Artículo 22 ter. Procedimiento para la autorización de "
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-62",
+      "Artículo 62. Contenido y revisión de la autorización."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-63",
+      "Artículo 63. Modificación de una instalación sometida a"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-94",
+      "Artículo 94. Modificación de una actuación sometida a l"
     ]
   ],
   "puntualizar": [
@@ -50279,6 +50699,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title9",
       "art-149",
       "Artículo 149. Infracciones leves."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-68",
+      "Artículo 68. Agricultura, ganadería, pesca y gestión fo"
     ]
   ],
   "publicitarlos": [
@@ -51897,6 +52323,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-27",
       "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-102",
+      "Artículo 102. Medidas ambientales y de eficiencia en el"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title7",
+      "art-119",
+      "Artículo 119. Infracciones graves."
     ]
   ],
   "punzon": [
@@ -52557,6 +52995,36 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title9",
       "art-333",
       "Artículo 333. Actuaciones exentas."
+    ]
+  ],
+  "publiques": [
+    [
+      "BOE-A-2019-5577",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios de autosuficiencia y proximidad."
+    ]
+  ],
+  "pudiendoles": [
+    [
+      "BOE-A-1984-3460",
+      "title1",
+      "art-12",
+      "Art. 12."
+    ]
+  ],
+  "publicitan": [
+    [
+      "BOE-A-2012-10610",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos y definiciones."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-43",
+      "Artículo 43. Concepto."
     ]
   ]
 };

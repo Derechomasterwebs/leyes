@@ -777,6 +777,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-50",
       "Artículo 50. De los entornos. Definición."
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title3",
+      "art-37",
+      "Artículo 37. De las ocupaciones temporales por obras pú"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-69",
+      "Artículo 69. Turismo."
     ]
   ],
   "epidemiologica": [
@@ -3665,6 +3677,24 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title4",
       "art-47",
       "Artículo 47. Criterios generales de intervención."
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title3",
+      "art-33",
+      "Artículo 33. Del uso y aprovechamiento especial recreat"
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title4",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-2025-720",
+      "title3",
+      "art-33",
+      "Artículo 33. Régimen extraordinario y temporal de aparc"
     ]
   ],
   "epidemiologicas": [
@@ -6285,6 +6315,14 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "episodica": [
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-31",
+      "Artículo 31."
     ]
   ]
 };

@@ -25,6 +25,12 @@ window.BOE_SEARCH_SHARDS["xu"] = {
       "title12",
       "art-80",
       "Artículo 80. Subvención para financiar prestaciones bás"
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title1",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "xunta": [

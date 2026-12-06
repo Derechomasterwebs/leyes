@@ -14,5 +14,13 @@ window.BOE_SEARCH_SHARDS["zr"] = {
       "art-37",
       "Artículo 37. Zonas geográficas de UAS generales prohibi"
     ]
+  ],
+  "zrp": [
+    [
+      "BOE-A-2018-5394",
+      "title5",
+      "art-29",
+      "Artículo 29. La clasificación y zonificación del suelo "
+    ]
   ]
 };

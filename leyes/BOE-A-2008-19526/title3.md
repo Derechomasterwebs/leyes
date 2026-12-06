@@ -1,0 +1,520 @@
+<!-- ART:art-13 -->
+# Artículo 13. Composición.
+
+El Gobierno se compone del presidente o presidenta de la Generalidad, del consejero primero o consejera primera o el vicepresidente o vicepresidenta, en su caso, y de los consejeros.
+
+<!-- ART:art-14 -->
+# Artículo 14. El consejero primero o consejera primera del Gobierno.
+
+1. El presidente o presidenta de la Generalidad puede nombrar a un consejero primero o consejera primera del Gobierno. En tal caso, debe dar cuenta al Parlamento del nombramiento, así como, en su caso, del cese.
+
+2. El consejero primero o consejera primera es miembro del Gobierno y no es titular de ningún departamento.
+
+3. Corresponden al consejero primero o consejera primera las siguientes atribuciones propias:
+
+a) Desarrollar las directrices generales de la acción de gobierno.
+
+b) Convocar y presidir el Consejo Técnico del Gobierno.
+
+c) Coordinar y supervisar la actividad de las delegaciones territoriales del Gobierno.
+
+d) Suplir y sustituir al presidente o presidenta de la Generalidad, en los términos que determina el artículo 6.
+
+e) Recibir información de la Secretaría del Gobierno acerca de los proyectos de decreto elaborados por los departamentos antes de que sean incorporados al orden del día del Consejo Técnico.
+
+f) Cumplir las funciones de carácter administrativo y ejecutivo que le asignan las leyes.
+
+4. El presidente o presidenta de la Generalidad puede delegar en el consejero primero o consejera primera, íntegra o parcialmente, las atribuciones a que se refieren las letras j), k), l) y m) del artículo 12.1. En cualquier caso, el presidente o presidenta de la Generalidad únicamente puede delegar las atribuciones a que se refiere la letra j) si no es titular de ningún departamento.
+
+5. En caso de ausencia, enfermedad o impedimento del consejero primero o consejera primera, ejerce su suplencia el consejero o consejera que el presidente o presidenta de la Generalidad determine por decreto o, en defecto de designación, el consejero o consejera que ocupe el primer lugar en el orden de prelación protocolaria.
+
+6. Las disposiciones legales relativas a los consejeros se aplican también al consejero primero o consejera primera, en todo cuanto no contradiga la regulación específica de este cargo.
+
+<!-- ART:art-15 -->
+# Artículo 15. El vicepresidente o vicepresidenta del Gobierno.
+
+1. El presidente o presidenta de la Generalidad, si no ha nombrado a un consejero primero o consejera primera, puede designar a un vicepresidente o vicepresidenta del Gobierno. En este supuesto, debe dar cuenta al Parlamento del nombramiento, así como, en su caso, del cese.
+
+2. El vicepresidente o vicepresidenta es miembro del Gobierno y es titular del departamento que determine el presidente o presidenta de la Generalidad.
+
+3. Corresponden al vicepresidente o vicepresidenta, además de las funciones propias de dirección del departamento del que sea titular, las atribuciones que las letras b), c), d), e) y f) del artículo 14.3 asignan al consejero primero o consejera primera.
+
+4. En caso de ausencia, enfermedad o impedimento del vicepresidente o vicepresidenta, ejerce su suplencia el consejero o consejera que el presidente o presidenta de la Generalidad determine por decreto o, en defecto de designación, el consejero o consejera que ocupe el primer lugar en el orden de prelación protocolaria.
+
+5. Las disposiciones legales relativas a los consejeros se aplican también al vicepresidente o vicepresidenta, en todo cuanto no contradiga la regulación específica de este cargo.
+
+<!-- ART:art-16 -->
+# Artículo 16. Los consejeros.
+
+Corresponden a los consejeros, en tanto que integrantes del Gobierno, las siguientes atribuciones:
+
+a) Desarrollar la acción de gobierno en el ámbito de las funciones que se les asignan, conforme a las directrices del presidente o presidenta de la Generalidad y del Gobierno.
+
+b) Proponer al Gobierno anteproyectos de ley, proyectos de decreto legislativo, proyectos de decreto ley o proyectos de decreto relativos a sus funciones o a su ámbito de competencias.
+
+c) Proponer al Gobierno el programa de actuación relativo a sus funciones o a su ámbito de competencias.
+
+d) Proponer al Gobierno el nombramiento y el cese de los altos cargos del departamento, y acordar el nombramiento y el cese de los demás cargos del departamento.
+
+e) Ejercer la potestad disciplinaria, en el marco establecido en el ordenamiento vigente.
+
+f) Formular propuestas al Gobierno sobre asuntos que requieren su aprobación relativos a sus funciones o a su ámbito de competencias.
+
+g) Cualesquiera otras que sean propias del cargo o que se les atribuyan por norma.
+
+<!-- ART:art-17 -->
+# Artículo 17. Nombramiento y cese de los miembros del Gobierno.
+
+1. Corresponde al presidente o presidenta de la Generalidad acordar el nombramiento y el cese de los miembros del Gobierno. El correspondiente decreto debe publicarse en el «Diari Oficial de la Generalitat de Catalunya».
+
+2. El nombramiento de los miembros del Gobierno surte efecto a partir de la toma de posesión. El Gobierno queda constituido tras haber tomado posesión del cargo todos sus miembros.
+
+3. El cese de un consejero o consejera surte efecto a partir de la fecha de publicación, salvo que el decreto determine otra cosa.
+
+<!-- ART:art-18 -->
+# Artículo 18. Gobierno en funciones.
+
+1. El Gobierno cesa cuando cesa en el cargo el presidente o presidenta de la Generalidad, pero se mantiene en funciones hasta la toma de posesión del nuevo Gobierno.
+
+2. El Gobierno en funciones debe facilitar el desarrollo normal del proceso de formación del nuevo Gobierno y del traspaso de poderes, y debe ajustar su actuación a lo establecido en el artículo 27.
+
+<!-- ART:art-19 -->
+# Artículo 19. Derechos honoríficos y protocolarios.
+
+1. Los consejeros reciben el tratamiento de honorable señor u honorable señora y tienen los derechos honoríficos y protocolarios propios del cargo.
+
+2. Corresponde al presidente o presidenta de la Generalidad determinar, por decreto, el orden de prelación protocolaria entre los consejeros.
+
+3. A efectos de precedencias y protocolo, el consejero primero o consejera primera, o el vicepresidente o vicepresidenta, si han sido nombrados, tienen una posición preeminente con respecto a los otros consejeros.
+
+<!-- ART:art-20 -->
+# Artículo 20. Encargo de despacho.
+
+En caso de ausencia, enfermedad o impedimento de un consejero o consejera, o en caso de hallarse el cargo vacante, el presidente o presidenta de la Generalidad puede encargar el despacho ordinario de los asuntos y las funciones correspondientes a otro consejero o consejera.
+
+<!-- ART:art-21 -->
+# Artículo 21. Causas de cese.
+
+Los consejeros cesan por las siguientes causas:
+
+a) Al cesar el presidente o presidenta de la Generalidad.
+
+b) Por dimisión, que requiere la aceptación del presidente o presidenta de la Generalidad.
+
+c) Por revocación del nombramiento.
+
+d) Por defunción.
+
+e) Por sentencia judicial firme que comporte la inhabilitación para el ejercicio de cargos públicos.
+
+f) Por sentencia judicial firme que declare su incapacidad para el ejercicio del cargo.
+
+<!-- ART:art-22 -->
+# Artículo 22. Incompatibilidades.
+
+1. La condición de consejero o consejera es incompatible con cualquier función pública que no se derive del ejercicio del cargo, a excepción de la condición de diputado o diputada al Parlamento.
+
+2. Amén de lo dispuesto en el apartado 1, se aplica a los consejeros la legislación vigente en materia de incompatibilidades de los altos cargos al servicio de la Generalidad, en los términos que ésta determina.
+
+<!-- ART:art-23 -->
+# Artículo 23. Los departamentos.
+
+1. El Gobierno se organiza en departamentos, que integran la Administración de la Generalidad. Sin perjuicio de lo que disponen los artículos 12.1.n) y 15.2, la dirección superior de cada departamento corresponde a un consejero o consejera.
+
+2. El presidente o presidenta de la Generalidad determina por decreto el número, la denominación y el ámbito de competencias de los departamentos en que se organiza el Gobierno. La Presidencia de la Generalidad constituye en todo caso un departamento.
+
+3. El presidente o presidenta de la Generalidad debe comparecer ante el Parlamento para darle cuenta de la estructura y la composición que adopta el Gobierno al constituirse, así como de las posteriores modificaciones.
+
+4. La estructura orgánica de cada departamento se establece por decreto del Gobierno, con sujeción a lo que determina la normativa reguladora de la organización de la Administración de la Generalidad. En cualquier caso, cada departamento dispone de una secretaría general.
+
+<!-- ART:art-24 -->
+# Artículo 24. Los comisionados.
+
+1. El Gobierno puede nombrar comisionados, debiendo asignarles un ámbito de actuación específico y debiendo adscribirlos al departamento correspondiente, que puede ser el de la Presidencia si el ámbito de actuación asignado afecta a las competencias de más de un departamento.
+
+2. Los comisionados actúan bajo la dirección superior del titular o la titular del departamento al que están adscritos y dependen del secretario o secretaria general en cuanto a las funciones del mismo que no se les hayan atribuido. Los comisionados adscritos al Departamento de la Presidencia actúan, si no ha sido nombrado un consejero o consejera de la Presidencia, bajo la dirección superior del secretario o secretaria general.
+
+3. Los comisionados adscritos al Departamento de la Presidencia o al departamento del que sea titular el vicepresidente o vicepresidenta pueden recibir la denominación de viceconsejeros.
+
+4. Los comisionados asisten a las reuniones del Gobierno cuando son específicamente convocados para informar sobre el cumplimiento de las funciones que tienen encomendadas.
+
+5. Los comisionados tienen la consideración de altos cargos.
+
+<!-- ART:art-25 -->
+# Artículo 25. Los delegados territoriales del Gobierno.
+
+1. Los delegados territoriales del Gobierno representan al Gobierno y son la máxima autoridad de la Generalidad en la respectiva delegación territorial, ostentando, a efectos de protocolo, rango de secretario o secretaria general.
+
+2. Corresponde al Gobierno acordar, por decreto, el nombramiento y el cese de los delegados territoriales.
+
+3. Corresponden a los delegados territoriales del Gobierno las funciones de representación, información, coordinación y régimen interior que se establezcan por reglamento.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2010-09-26 — en vigor desde 2008-12-02 | redacción BOE-A-2008-19526)
+
+# Artículo 25. Los delegados territoriales del Gobierno.
+
+1. Los delegados territoriales del Gobierno representan al Gobierno y son la máxima autoridad de la Generalidad en la respectiva delegación territorial, ostentando, a efectos de protocolo, rango de secretario o secretaria general.
+
+2. Corresponde al Gobierno acordar, por decreto, el nombramiento y el cese de los delegados territoriales.
+
+3. Corresponden a los delegados territoriales del Gobierno las funciones de representación, información, coordinación y régimen interior que se establezcan por reglamento.
+
+4. Las delegaciones territoriales del Gobierno deben determinarse por decreto.
+
+<!-- ART:art-26 -->
+# Artículo 26. Atribuciones.
+
+Corresponden al Gobierno las siguientes atribuciones:
+
+a) Dirigir la acción política y la Administración de la Generalidad, en el marco de las directrices generales de la acción de gobierno establecidas por el presidente o presidenta de la Generalidad.
+
+b) Aprobar proyectos de ley y presentarlos al Parlamento, y, en su caso, acordar su retirada.
+
+c) Elaborar y aprobar el proyecto de ley de presupuestos de la Generalidad, y ejecutarlos, tras su aprobación por el Parlamento.
+
+d) Dictar decretos legislativos y decretos ley.
+
+e) Ejercer la potestad reglamentaria en todos aquellos casos en que no esté atribuida específicamente al presidente o presidenta de la Generalidad o a los consejeros.
+
+f) Dar o denegar la conformidad a la tramitación de las proposiciones de ley que pueden implicar un aumento de créditos o una disminución de los ingresos presupuestarios.
+
+g) Adoptar las medidas precisas para la ejecución de los tratados y los convenios internacionales y para el cumplimiento de los actos normativos que se deriven de los mismos, en cuanto afecte a las materias competencia de la Generalidad.
+
+h) Acordar el nombramiento y el cese, a propuesta del presidente o presidenta de la Generalidad o del consejero o consejera competente, de los altos cargos de la Administración de la Generalidad de rango igual, asimilado o superior al de director o directora general, salvo que, de conformidad con lo dispuesto en el artículo 12.1.d), esta atribución corresponda al presidente o presidenta de la Generalidad, y acordar asimismo los demás nombramientos y ceses que las leyes le atribuyen.
+
+i) Participar en los procesos para designar magistrados del Tribunal Constitucional y miembros del Consejo General del Poder Judicial, así como designar o participar en los procesos para designar miembros de los organismos económicos y sociales del Estado a que se refiere el artículo 182 del Estatuto, en los términos establecidos en las leyes y en el Reglamento del Parlamento.
+
+j) Proponer al presidente o presidenta de la Generalidad el nombramiento de los miembros del Consejo de Garantías Estatutarias que determinan el Estatuto y la ley correspondiente.
+
+k) Aprobar la suscripción por el Gobierno o por la Administración de la Generalidad de los convenios de colaboración y los acuerdos de cooperación que establecen los artículos 175.1 y 178.1 del Estatuto de autonomía, así como de los acuerdos de colaboración suscritos con entes públicos de otros estados u organismos internacionales, y autorizar con carácter previo la suscripción de estos convenios y acuerdos cuando formen parte de ellos organismos o entidades públicas dependientes o vinculados a la Administración de la Generalidad, salvo que el objeto de colaboración sea en el ámbito de la acción humanitaria internacional y por motivos de urgencia.
+
+l) Ejercer las competencias que en materia de demarcación, planta y capitalidad judiciales le atribuyen el Estatuto y las leyes.
+
+m) Formular al Gobierno del Estado las observaciones y las propuestas que estime oportunas con relación a las iniciativas de revisión de los tratados de la Unión Europea y los subsiguientes procesos de suscripción y ratificación, con relación a las iniciativas y las propuestas presentadas por el Gobierno del Estado ante la Unión Europea y con relación a los actos de suscripción de los tratados y los convenios internacionales que afecten de forma directa y singular a las competencias de la Generalidad, así como nombrar, a propuesta del departamento competente, a las personas que deban representar a la Generalidad en las delegaciones negociadoras del Estado ante la Unión Europea y en la representación permanente del Estado ante la Unión Europa.
+
+n) Instar al Gobierno del Estado a iniciar acciones ante el Tribunal de Justicia de la Unión Europea, así como adoptar acuerdos con relación al acceso de la Generalidad al Tribunal, en los términos que establezca la normativa europea.
+
+o) Crear, modificar, dividir o extinguir entidades y organismos públicos o privados que dependan de la Generalidad o que estén vinculados a ella, y aprobar sus estatutos, si los citados acuerdos no requieren una ley del Parlamento.
+
+p) Ejercer la iniciativa para la reforma del Estatuto.
+
+q) Interponer recursos de inconstitucionalidad, promover conflictos de competencia ante el Tribunal Constitucional y personarse en otros procesos ante el Tribunal.
+
+r) Otorgar honores y distinciones, de acuerdo con la normativa específica.
+
+s) Cualquier otra que le atribuyan el Estatuto y las leyes.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2015-03-14 — en vigor desde 2010-08-06 | redacción BOE-A-2010-13313 | Se modifica el apartado k) por la disposición final 3.2 de la Ley 26/2010, de 3 de agosto. Ref. BOE-A-2010-13313.)
+
+# Artículo 26. Atribuciones.
+
+Corresponden al Gobierno las siguientes atribuciones:
+
+a) Dirigir la acción política y la Administración de la Generalidad, en el marco de las directrices generales de la acción de gobierno establecidas por el presidente o presidenta de la Generalidad.
+
+b) Aprobar proyectos de ley y presentarlos al Parlamento, y, en su caso, acordar su retirada.
+
+c) Elaborar y aprobar el proyecto de ley de presupuestos de la Generalidad, y ejecutarlos, tras su aprobación por el Parlamento.
+
+d) Dictar decretos legislativos y decretos ley.
+
+e) Ejercer la potestad reglamentaria en todos aquellos casos en que no esté atribuida específicamente al presidente o presidenta de la Generalidad o a los consejeros.
+
+f) Dar o denegar la conformidad a la tramitación de las proposiciones de ley que pueden implicar un aumento de créditos o una disminución de los ingresos presupuestarios.
+
+g) Adoptar las medidas precisas para la ejecución de los tratados y los convenios internacionales y para el cumplimiento de los actos normativos que se deriven de los mismos, en cuanto afecte a las materias competencia de la Generalidad.
+
+h) Acordar el nombramiento y el cese, a propuesta del presidente o presidenta de la Generalidad o del consejero o consejera competente, de los altos cargos de la Administración de la Generalidad de rango igual, asimilado o superior al de director o directora general, salvo que, de conformidad con lo dispuesto en el artículo 12.1.d), esta atribución corresponda al presidente o presidenta de la Generalidad, y acordar asimismo los demás nombramientos y ceses que las leyes le atribuyen.
+
+i) Participar en los procesos para designar magistrados del Tribunal Constitucional y miembros del Consejo General del Poder Judicial, así como designar o participar en los procesos para designar miembros de los organismos económicos y sociales del Estado a que se refiere el artículo 182 del Estatuto, en los términos establecidos en las leyes y en el Reglamento del Parlamento.
+
+j) Proponer al presidente o presidenta de la Generalidad el nombramiento de los miembros del Consejo de Garantías Estatutarias que determinan el Estatuto y la ley correspondiente.
+
+k) Aprobar la suscripción por el Gobierno o por la Administración de la Generalidad de los convenios de colaboración y los acuerdos de cooperación que establecen los artículos 175.1 y 178.1 del Estatuto de autonomía, así como de los acuerdos de colaboración suscritos con entes públicos de otros estados u organismos internacionales, y autorizar con carácter previo la suscripción de dichos convenios y acuerdos cuando organismos o entidades públicas dependientes o vinculados a la Administración de la Generalidad formen parte de ellos.
+
+l) Ejercer las competencias que en materia de demarcación, planta y capitalidad judiciales le atribuyen el Estatuto y las leyes.
+
+m) Formular al Gobierno del Estado las observaciones y las propuestas que estime oportunas con relación a las iniciativas de revisión de los tratados de la Unión Europea y los subsiguientes procesos de suscripción y ratificación, con relación a las iniciativas y las propuestas presentadas por el Gobierno del Estado ante la Unión Europea y con relación a los actos de suscripción de los tratados y los convenios internacionales que afecten de forma directa y singular a las competencias de la Generalidad, así como nombrar, a propuesta del departamento competente, a las personas que deban representar a la Generalidad en las delegaciones negociadoras del Estado ante la Unión Europea y en la representación permanente del Estado ante la Unión Europa.
+
+n) Instar al Gobierno del Estado a iniciar acciones ante el Tribunal de Justicia de la Unión Europea, así como adoptar acuerdos con relación al acceso de la Generalidad al Tribunal, en los términos que establezca la normativa europea.
+
+o) Crear, modificar, dividir o extinguir entidades y organismos públicos o privados que dependan de la Generalidad o que estén vinculados a ella, y aprobar sus estatutos, si los citados acuerdos no requieren una ley del Parlamento.
+
+p) Ejercer la iniciativa para la reforma del Estatuto.
+
+q) Interponer recursos de inconstitucionalidad, promover conflictos de competencia ante el Tribunal Constitucional y personarse en otros procesos ante el Tribunal.
+
+r) Otorgar honores y distinciones, de acuerdo con la normativa específica.
+
+s) Cualquier otra que le atribuyan el Estatuto y las leyes.
+
+---
+
+### Anterior (vigente hasta el 2010-08-06 — en vigor desde 2008-12-02 | redacción BOE-A-2008-19526)
+
+# Artículo 26. Atribuciones.
+
+Corresponden al Gobierno las siguientes atribuciones:
+
+a) Dirigir la acción política y la Administración de la Generalidad, en el marco de las directrices generales de la acción de gobierno establecidas por el presidente o presidenta de la Generalidad.
+
+b) Aprobar proyectos de ley y presentarlos al Parlamento, y, en su caso, acordar su retirada.
+
+c) Elaborar y aprobar el proyecto de ley de presupuestos de la Generalidad, y ejecutarlos, tras su aprobación por el Parlamento.
+
+d) Dictar decretos legislativos y decretos ley.
+
+e) Ejercer la potestad reglamentaria en todos aquellos casos en que no esté atribuida específicamente al presidente o presidenta de la Generalidad o a los consejeros.
+
+f) Dar o denegar la conformidad a la tramitación de las proposiciones de ley que pueden implicar un aumento de créditos o una disminución de los ingresos presupuestarios.
+
+g) Adoptar las medidas precisas para la ejecución de los tratados y los convenios internacionales y para el cumplimiento de los actos normativos que se deriven de los mismos, en cuanto afecte a las materias competencia de la Generalidad.
+
+h) Acordar el nombramiento y el cese, a propuesta del presidente o presidenta de la Generalidad o del consejero o consejera competente, de los altos cargos de la Administración de la Generalidad de rango igual, asimilado o superior al de director o directora general, salvo que, de conformidad con lo dispuesto en el artículo 12.1.d), esta atribución corresponda al presidente o presidenta de la Generalidad, y acordar asimismo los demás nombramientos y ceses que las leyes le atribuyen.
+
+i) Participar en los procesos para designar magistrados del Tribunal Constitucional y miembros del Consejo General del Poder Judicial, así como designar o participar en los procesos para designar miembros de los organismos económicos y sociales del Estado a que se refiere el artículo 182 del Estatuto, en los términos establecidos en las leyes y en el Reglamento del Parlamento.
+
+j) Proponer al presidente o presidenta de la Generalidad el nombramiento de los miembros del Consejo de Garantías Estatutarias que determinan el Estatuto y la ley correspondiente.
+
+k) Aprobar la suscripción de los convenios de colaboración y los acuerdos de cooperación con el Estado y con otras comunidades autónomas a que se refieren los artículos 175.1 y 178.1 del Estatuto, y autorizar la suscripción de los convenios que afectan a competencias de más de un departamento, que implican gastos plurianuales o de cuantía indeterminada o que implican un gasto o tienen asignado un presupuesto que, con independencia del origen de los fondos, supera los límites de gasto que puede contraer el órgano de contratación sin autorización del Gobierno.
+
+l) Ejercer las competencias que en materia de demarcación, planta y capitalidad judiciales le atribuyen el Estatuto y las leyes.
+
+m) Formular al Gobierno del Estado las observaciones y las propuestas que estime oportunas con relación a las iniciativas de revisión de los tratados de la Unión Europea y los subsiguientes procesos de suscripción y ratificación, con relación a las iniciativas y las propuestas presentadas por el Gobierno del Estado ante la Unión Europea y con relación a los actos de suscripción de los tratados y los convenios internacionales que afecten de forma directa y singular a las competencias de la Generalidad, así como nombrar, a propuesta del departamento competente, a las personas que deban representar a la Generalidad en las delegaciones negociadoras del Estado ante la Unión Europea y en la representación permanente del Estado ante la Unión Europa.
+
+n) Instar al Gobierno del Estado a iniciar acciones ante el Tribunal de Justicia de la Unión Europea, así como adoptar acuerdos con relación al acceso de la Generalidad al Tribunal, en los términos que establezca la normativa europea.
+
+o) Crear, modificar, dividir o extinguir entidades y organismos públicos o privados que dependan de la Generalidad o que estén vinculados a ella, y aprobar sus estatutos, si los citados acuerdos no requieren una ley del Parlamento.
+
+p) Ejercer la iniciativa para la reforma del Estatuto.
+
+q) Interponer recursos de inconstitucionalidad, promover conflictos de competencia ante el Tribunal Constitucional y personarse en otros procesos ante el Tribunal.
+
+r) Otorgar honores y distinciones, de acuerdo con la normativa específica.
+
+s) Cualquier otra que le atribuyan el Estatuto y las leyes.
+
+<!-- ART:art-27 -->
+# Artículo 27. Atribuciones del Gobierno en funciones.
+
+1. El Gobierno, cuando se halla en funciones, debe limitar su actuación al despacho ordinario de los asuntos públicos, incluido el ejercicio de la potestad reglamentaria, debiendo abstenerse, salvo que lo justifiquen razones de urgencia o de interés general debidamente acreditadas, de adoptar cualesquiera otras medidas.
+
+2. El Gobierno, cuando se halla en funciones, no puede aprobar el proyecto de ley de presupuestos de la Generalidad, ni presentar proyectos de ley al Parlamento, ni dictar decretos legislativos.
+
+3. El Gobierno, cuando se halla en funciones, puede dictar decretos ley, conforme al procedimiento y en los supuestos que se determinan en el Estatuto y en las leyes.
+
+<!-- ART:art-28 -->
+# Artículo 28. Reuniones.
+
+1. El Gobierno se reúne convocado por el presidente o presidenta de la Generalidad. La convocatoria debe acompañarse del orden del día de la reunión.
+
+2. Para que las deliberaciones y decisiones del Gobierno sean válidas, es preciso que estén presentes el presidente o presidenta de la Generalidad, o quien lo supla, y por lo menos la mitad de los consejeros.
+
+<!-- ART:art-29 -->
+# Artículo 29. Adopción de decisiones.
+
+1. Las decisiones del Gobierno se adoptan por mayoría simple. En caso de empate, el voto del presidente o presidenta de la Generalidad es dirimente.
+
+2. Las decisiones del Gobierno deben constar en un acta, que debe extender el secretario o secretaria del Gobierno.
+
+<!-- ART:art-30 -->
+# Artículo 30. Deber de secreto.
+
+1. Las deliberaciones del Gobierno, así como las opiniones y los votos que se emiten, tienen carácter secreto. Las personas que asisten a las reuniones del Gobierno deben mantener el secreto incluso después de haber cesado.
+
+2. Los miembros del Gobierno no pueden divulgar, antes de que se hagan oficialmente públicos, los documentos que conocen por razón del cargo.
+
+<!-- ART:art-31 -->
+# Artículo 31. Comisiones de gobierno.
+
+1. El Gobierno puede crear en su seno comisiones de gobierno, de carácter temporal o permanente, que tendrán las funciones que específicamente les atribuya o les delegue.
+
+2. El decreto de creación de cada comisión de gobierno debe determinar la presidencia, la composición y el régimen general de funcionamiento de la misma.
+
+<!-- ART:art-32 -->
+# Artículo 32. Forma de las decisiones.
+
+1. Las decisiones del Gobierno adoptan las siguientes formas:
+
+a) Decreto legislativo, las normas con rango de ley aprobadas por el Gobierno en virtud del artículo 63 del Estatuto.
+
+b) Decreto ley, las disposiciones legislativas provisionales aprobadas por el Gobierno en virtud del artículo 64 del Estatuto.
+
+c) Decreto, las disposiciones generales aprobadas por el Gobierno en ejercicio de la potestad reglamentaria, las concesiones de honores y distinciones, los nombramientos y los ceses de los altos cargos y las demás disposiciones que deban adoptar esta forma jurídica en virtud de una norma legal.
+
+d) Acuerdo, las decisiones del Gobierno distintas a la aprobación de decretos legislativos, de decretos ley o de decretos.
+
+2. Los decretos legislativos, decretos ley y decretos que dicta el Gobierno son firmados por el presidente o presidenta de la Generalidad y por los consejeros competentes para formular la propuesta.
+
+3. Los acuerdos que adopta el Gobierno son diligenciados por el secretario o secretaria del Gobierno.
+
+<!-- ART:art-33 -->
+# Artículo 33. Secretaría del Gobierno.
+
+1. Corresponde al presidente o presidenta de la Generalidad acordar el nombramiento y el cese del secretario o secretaria del Gobierno, que tiene la consideración de alto cargo.
+
+2. La Secretaría del Gobierno presta asistencia jurídica y apoyo técnico al Gobierno y al Consejo Técnico, prepara las reuniones de dichos órganos y cumple las demás funciones que le atribuya el presidente o presidenta de la Generalidad.
+
+<!-- ART:art-34 -->
+# Artículo 34. Consejo Técnico del Gobierno.
+
+1. El Consejo Técnico del Gobierno es un órgano colegiado de apoyo al Gobierno.
+
+2. La presidencia, la composición, las atribuciones y el funcionamiento del Consejo Técnico del Gobierno deben regularse por decreto, respetando lo dispuesto en los artículos 14.3.b) y e) y 15.3. En cualquier caso, los secretarios generales de cada departamento son miembros natos del Consejo Técnico.
+
+<!-- ART:art-35 -->
+# Artículo 35. Medios telemáticos.
+
+1. El Gobierno y los órganos de asistencia y apoyo al Gobierno pueden utilizar, para el cumplimiento de sus funciones, redes de comunicaciones o cualquier otro medio telemático, siempre y cuando se hayan establecido mecanismos que permitan garantizar la identidad de las personas que emiten y reciben las comunicaciones y permitan garantizar la autenticidad de los mensajes, las informaciones y las manifestaciones transmitidos, tanto verbalmente como por escrito.
+
+2. La comunicación de las decisiones y los acuerdos del Gobierno y el envío de información y documentación al Gobierno pueden realizarse por medios telemáticos, sujetándose a las condiciones que se fijen por reglamento.
+
+3. El Gobierno y los demás órganos colegiados comprendidos en el ámbito de la presente ley pueden constituirse, convocar y celebrar sesiones, adoptar acuerdos y remitir actas tanto de forma presencial como a distancia, salvo que su reglamento interno recoja expresa y excepcionalmente lo contrario.
+
+4. a 6. (Anulados).
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2019-04-25 — en vigor desde 2018-09-28 | redacción BOE-A-2018-13119 | Téngase en cuenta que se suspende la vigencia y aplicación de los apartados 3 a 6, desde el 9 de mayo de 2018, en la redacción dada por la Ley 2/2018, de 8 de mayo, por providencia del TC de 9 de mayo de 2018, que admite a trámite el Recurso de inconstitucionalidad 2533/2018. Ref. BOE-A-2018-6216 y que se mantiene la suspensión de los apartados 3 a 6 por Auto del TC de 18 de septiembre de 2018. Ref. BOE-A-2018-13119)
+
+# Artículo 35. Medios telemáticos.
+
+1. El Gobierno y los órganos de asistencia y apoyo al Gobierno pueden utilizar, para el cumplimiento de sus funciones, redes de comunicaciones o cualquier otro medio telemático, siempre y cuando se hayan establecido mecanismos que permitan garantizar la identidad de las personas que emiten y reciben las comunicaciones y permitan garantizar la autenticidad de los mensajes, las informaciones y las manifestaciones transmitidos, tanto verbalmente como por escrito.
+
+2. La comunicación de las decisiones y los acuerdos del Gobierno y el envío de información y documentación al Gobierno pueden realizarse por medios telemáticos, sujetándose a las condiciones que se fijen por reglamento.
+
+3. El Gobierno y los demás órganos colegiados comprendidos en el ámbito de la presente ley pueden constituirse, convocar y celebrar sesiones, adoptar acuerdos y remitir actas tanto de forma presencial como a distancia, salvo que su reglamento interno recoja expresa y excepcionalmente lo contrario.
+
+4. En las sesiones que los órganos colegiados celebren a distancia, sus miembros pueden encontrarse en distintos lugares, siempre y cuando se asegure por medios electrónicos, considerándose también tales los telefónicos y audiovisuales, la identidad de los miembros, y de las personas que les suplan, el contenido de sus manifestaciones y el momento en que estas se producen, así como la interactividad e intercomunicación entre ellos en tiempo real y la disponibilidad de los medios durante la sesión. Entre otros, se consideran incluidos entre los medios electrónicos válidos el correo electrónico, las audioconferencias y las videoconferencias.
+
+5. Lo determinado en el apartado 4 es de aplicación en todo caso a las deliberaciones y decisiones del Gobierno con preferencia a lo establecido en el artículo 28.2, computándose a efectos del cómputo del quórum tanto la asistencia presencial como la participación a distancia.
+
+6. Cuando los miembros del Gobierno emplean medios telemáticos para despachar los asuntos y ejercer las funciones que les corresponden, se entiende que no se da el supuesto de ausencia a que se refieren los artículos 6.1, 12.1.k, 14.5, 15.4 y 20.
+
+---
+
+### Anterior (vigente hasta el 2018-05-10 — en vigor desde 2008-12-02 | redacción BOE-A-2008-19526)
+
+# Artículo 35. Medios telemáticos.
+
+1. El Gobierno y los órganos de asistencia y apoyo al Gobierno pueden utilizar, para el cumplimiento de sus funciones, redes de comunicaciones o cualquier otro medio telemático, siempre y cuando se hayan establecido mecanismos que permitan garantizar la identidad de las personas que emiten y reciben las comunicaciones y permitan garantizar la autenticidad de los mensajes, las informaciones y las manifestaciones transmitidos, tanto verbalmente como por escrito.
+
+2. La comunicación de las decisiones y los acuerdos del Gobierno y el envío de información y documentación al Gobierno pueden realizarse por medios telemáticos, sujetándose a las condiciones que se fijen por reglamento.
+
+<!-- ART:art-36 -->
+# Artículo 36. Iniciativa legislativa del Gobierno.
+
+1. El Gobierno ejerce la iniciativa legislativa mediante la presentación de proyectos de ley al Parlamento.
+
+2. La tramitación de un proyecto de ley requiere el acuerdo previo del Gobierno sobre la oportunidad de la iniciativa y se inicia a propuesta del departamento o los departamentos interesados, a los cuales corresponde elaborar el correspondiente anteproyecto de ley.
+
+3. Los anteproyectos de ley deben contener una exposición de motivos y deben acompañarse de la siguiente documentación:
+
+a) Una memoria general, con los oportunos estudios, informes y dictámenes sobre la necesidad de la iniciativa, que debe contener, como mínimo, la adecuación de la norma a los fines que se persiguen; el marco normativo en el que se inserta; la relación de las disposiciones afectadas por el anteproyecto de ley y la tabla de vigencias y derogaciones resultantes; la competencia de la Generalidad sobre la materia, y la relación motivada de las personas y entidades a las cuales debe otorgarse el trámite de audiencia o la procedencia de someter el expediente a información pública.
+
+b) Una memoria de evaluación del impacto de las medidas propuestas que debe tener el contenido que se establezca por reglamento. Dicha memoria incluye, como mínimo, un informe de impacto presupuestario, con la evaluación de la repercusión del anteproyecto de ley en los recursos personales y materiales y en los presupuestos de la Generalidad, así como las fuentes y los procedimientos de financiación, si procede; un informe de impacto económico y social, con la evaluación de los costes y los beneficios que implica la iniciativa legislativa para sus destinatarios y para la realidad social y económica; un informe de impacto normativo, con la evaluación de la incidencia de las medidas propuestas por la norma en términos de opciones de regulación, de simplificación administrativa y de reducción de cargas administrativas para los ciudadanos y las empresas, y, finalmente, un informe de impacto de género.
+
+c) Una memoria en la que consten las consultas formuladas, las alegaciones presentadas, las razones que han llevado a su estimación o desestimación y la incidencia de las consultas y las alegaciones en la redacción final del anteproyecto de ley.
+
+d) Un informe emitido por los servicios jurídicos de los departamentos concernidos y los demás informes que sean preceptivos de acuerdo con la normativa vigente.
+
+4. El departamento encargado de la elaboración de un anteproyecto de ley puede someterlo a información pública o a audiencia de las entidades que tengan encomendada por ley la defensa de intereses que podrían verse afectados por la entrada en vigor de la ley. El plazo de información o de audiencia no puede ser inferior a quince días.
+
+5. Corresponde al titular o la titular del departamento que ha elaborado un anteproyecto de ley someterlo a la consideración del Gobierno, que puede decidir realizar nuevos trámites antes de aprobarlo como proyecto de ley.
+
+6. Tras la aprobación de un proyecto de ley, el Gobierno debe enviarlo al Parlamento, acompañado de toda la documentación anexa.
+
+7. Si la tramitación parlamentaria de un proyecto de ley caduca por finalización de la legislatura, el Gobierno, previo informe del secretario o secretaria general del departamento concernido y de los servicios jurídicos de la Generalidad, puede aprobar como proyecto de ley el mismo texto que ya había presentado y puede acordar presentarlo de nuevo al Parlamento, sin necesidad de más trámites.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2011-02-05 — en vigor desde 2008-12-02 | redacción BOE-A-2008-19526)
+
+# Artículo 36. Iniciativa legislativa del Gobierno.
+
+1. El Gobierno ejerce la iniciativa legislativa mediante la presentación de proyectos de ley al Parlamento.
+
+2. La tramitación de un proyecto de ley requiere el acuerdo previo del Gobierno sobre la oportunidad de la iniciativa y se inicia a propuesta del departamento o los departamentos interesados, a los cuales corresponde elaborar el correspondiente anteproyecto de ley.
+
+3. Los anteproyectos de ley deben contener una exposición de motivos y deben acompañarse de la siguiente documentación:
+
+a) Una memoria general, con los oportunos estudios, informes y dictámenes sobre la necesidad de la iniciativa, sobre la adecuación de la norma a los fines que se persiguen y sobre el marco normativo en el que se inserta, con una lista de las disposiciones afectadas y una tabla de vigencias en la que se consignen expresamente las disposiciones que deben quedar total o parcialmente derogadas.
+
+b) Una memoria económica sobre la estimación del coste y el impacto económico derivados de la aplicación de la norma.
+
+c) Un informe de impacto de género que evalúe la incorporación de la perspectiva de igualdad de género a la norma.
+
+d) Una memoria en la que consten las consultas formuladas, las alegaciones presentadas, las razones que han llevado a su estimación o desestimación y la incidencia de las consultas y las alegaciones en la redacción final del anteproyecto de ley.
+
+e) Un informe emitido por los servicios jurídicos de los departamentos concernidos y los demás informes que sean preceptivos de acuerdo con la normativa vigente.
+
+4. El departamento encargado de la elaboración de un anteproyecto de ley puede someterlo a información pública o a audiencia de las entidades que tengan encomendada por ley la defensa de intereses que podrían verse afectados por la entrada en vigor de la ley. El plazo de información o de audiencia no puede ser inferior a quince días.
+
+5. Corresponde al titular o la titular del departamento que ha elaborado un anteproyecto de ley someterlo a la consideración del Gobierno, que puede decidir realizar nuevos trámites antes de aprobarlo como proyecto de ley.
+
+6. Tras la aprobación de un proyecto de ley, el Gobierno debe enviarlo al Parlamento, acompañado de toda la documentación anexa.
+
+7. Si la tramitación parlamentaria de un proyecto de ley caduca por finalización de la legislatura, el Gobierno, previo informe del secretario o secretaria general del departamento concernido y de los servicios jurídicos de la Generalidad, puede aprobar como proyecto de ley el mismo texto que ya había presentado y puede acordar presentarlo de nuevo al Parlamento, sin necesidad de más trámites.
+
+<!-- ART:art-37 -->
+# Artículo 37. Decretos legislativos.
+
+1. El Gobierno, cuando el Parlamento le delega la potestad legislativa, dicta disposiciones normativas con rango de ley, bajo forma de decreto legislativo.
+
+2. La elaboración de un proyecto de decreto legislativo corresponde a los departamentos competentes por razón de la materia y debe cumplir, por lo menos, los trámites determinados en el artículo 36.3. El proyecto debe ser objeto de un informe de los servicios jurídicos de la Generalidad.
+
+3. Los proyectos de decreto legislativo deben someterse al dictamen de la Comisión Jurídica Asesora, conforme a la ley reguladora de dicho órgano consultivo.
+
+4. Corresponde al titular o la titular del departamento que ha elaborado un proyecto de decreto legislativo someterlo a la consideración del Gobierno, que puede decidir realizar nuevos trámites antes de su aprobación como decreto legislativo.
+
+5. Habiendo echo uso de la delegación legislativa, el Gobierno debe dirigir al Parlamento la correspondiente comunicación, junto con el texto resultante de la delegación, a fin de que el Parlamento inicie, en su caso, el procedimiento de control de la legislación delegada.
+
+6. La delegación legislativa efectuada por el Parlamento caduca cuando el Gobierno se halla en funciones.
+
+<!-- ART:art-38 -->
+# Artículo 38. Decretos ley.
+
+1. El Gobierno, en caso de necesidad extraordinaria y urgente, puede dictar disposiciones legislativas provisionales, bajo forma de decreto ley, en los términos del artículo 64 del Estatuto.
+
+2. La tramitación de un decreto ley se inicia a propuesta del departamento o los departamentos competentes por razón de la materia, a los que corresponde elaborar el correspondiente proyecto. El inicio de la tramitación debe comunicarse al secretario o secretaria del Gobierno.
+
+3. Los proyectos de decreto ley deben incluir una exposición de motivos en la que se razone expresamente la necesidad extraordinaria y urgente de la iniciativa y deben acompañarse de un informe que justifique dicha necesidad y certifique que las medidas propuestas son congruentes y guardan relación directa con la situación que debe afrontarse, pudiendo acompañarse asimismo de otras memorias, estudios, informes y dictámenes sobre la adecuación de las medidas propuestas a los fines que se persiguen. Los proyectos de decreto ley deben ser objeto de un informe de los servicios jurídicos de la Generalidad.
+
+4. Corresponde a los consejeros de los departamentos que han elaborado un proyecto de decreto ley someterlo a la aprobación del Gobierno.
+
+5. Tras la publicación de un decreto ley en el «Diari Oficial de la Generalitat de Catalunya», el Gobierno debe comunicarlo de inmediato al Parlamento, para que acuerde su convalidación o derogación.
+
+<!-- ART:art-39 -->
+# Artículo 39. Ejercicio de la potestad reglamentaria.
+
+1. Corresponde al Gobierno la titularidad de la potestad reglamentaria en el ejercicio de las competencias de la Generalidad.
+
+2. El presidente o presidenta de la Generalidad puede dictar disposiciones reglamentarias en aquellos supuestos en que una norma con rango de ley se lo autorice expresamente.
+
+3. Los consejeros pueden dictar disposiciones reglamentarias en materia de organización del departamento del que son titulares, en los términos que determina la legislación sobre organización de la Administración de la Generalidad, y pueden asimismo dictarlas con relación a otras materias, en supuestos específicos, si una norma con rango de ley o un decreto del Gobierno se lo autoriza expresamente.
+
+4. Las circulares e instrucciones emitidas por los órganos de la Administración de la Generalidad no se consideran en ningún caso disposiciones dictadas en ejercicio de la potestad reglamentaria.
+
+<!-- ART:art-40 -->
+# Artículo 40. Forma de las disposiciones reglamentarias.
+
+1. Las disposiciones reglamentarias dictadas por el Gobierno o por el presidente o presidenta de la Generalidad adoptan forma de decreto. Las disposiciones reglamentarias dictadas por los consejeros adoptan forma de orden.
+
+2. Los decretos son firmados por el presidente o presidenta de la Generalidad y también, si emanan del Gobierno, por los consejeros que hayan formulado la propuesta. Las órdenes son firmadas por los consejeros competentes en razón de la materia o por los titulares de los departamentos concernidos.
+
+<!-- ART:art-41 -->
+# Artículo 41. Jerarquía de los reglamentos.
+
+Los reglamentos aprobados por decreto tienen mayor rango jurídico que los reglamentos aprobados por orden.

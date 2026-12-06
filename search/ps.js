@@ -811,6 +811,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title8",
       "art-24",
       "Artículo 24. Modificación de la Ley 6/1997, de 4 de jul"
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title10",
+      "art-137",
+      "Artículo 137. Faltas muy graves."
     ]
   ],
   "psicologicos": [
@@ -3949,6 +3955,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-30",
       "Artículo 30. Apoyo y protección en situación de especia"
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title10",
+      "art-137",
+      "Artículo 137. Faltas muy graves."
     ]
   ],
   "psiquico": [
@@ -4759,6 +4771,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-13",
       "Artículo 13. Derechos de las personas profesionales del"
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title5",
+      "art-63",
+      "Artículo 63. Medidas de apoyo y protección a los profes"
     ]
   ],
   "psiquicas": [
@@ -5163,6 +5181,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-39",
       "Artículo 39. Competencias de la Generalitat."
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title5",
+      "art-48",
+      "Artículo 48. Acceso al empleo público de las personas c"
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title5",
+      "art-50",
+      "Artículo 50. Requisitos de acceso a la función pública."
     ]
   ],
   "psiquicos": [
@@ -5549,6 +5579,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title9",
       "art-157",
       "Artículo 157. Excedencia voluntaria por razón de violen"
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title9",
+      "art-129",
+      "Artículo 129. Infracciones muy graves."
     ]
   ],
   "psicotecnicas": [
@@ -7999,6 +8035,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-38",
       "Artículo 38. Atención integrada de carácter social y sa"
+    ],
+    [
+      "BOE-A-2026-15680",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de actuación."
     ]
   ],
   "psicofisico": [
@@ -8133,6 +8175,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title10",
       "art-199",
       "Artículo 199. Modificación de la Ley 4/2006 (Ferroviari"
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title6",
+      "art-64",
+      "Artículo 64. Infracciones graves."
     ]
   ],
   "psicoactivas": [
@@ -8267,6 +8315,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-49",
       "Artículo 49. Actuaciones preventivas en el ámbito sanit"
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-44",
+      "Artículo 44. Controles de alcoholemia y sustancias psic"
     ]
   ],
   "psicotropicos": [
@@ -8401,6 +8455,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-3",
       "Artículo 3. Requisitos del personal."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title6",
+      "art-65",
+      "Artículo 65. Infracciones muy graves."
     ]
   ],
   "psicologicas": [
@@ -8709,6 +8769,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-5",
       "Artículo 5. Derechos."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-27",
+      "Artículo 27. Promoción de la cultura y el deporte."
     ]
   ],
   "psicopedagogia": [
@@ -9923,6 +9989,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-9",
       "Artículo 9. Efectos de las distintas situaciones proces"
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title2",
+      "art-8",
+      "Artículo 8. Fines y funciones."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-43",
+      "Artículo 43. Condiciones y requisitos."
     ]
   ],
   "psicologo": [
@@ -10597,6 +10675,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title9",
       "art-184",
       "Artículo 184. Modificación de la Ley 7/2007 (Agencia Tr"
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title3",
+      "art-49-ter",
+      "Artículo 49 ter. Tratamiento de datos personales en la "
     ]
   ],
   "pseudonimitzacion": [

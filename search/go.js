@@ -3651,6 +3651,36 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title7",
       "art-104",
       "Artículo 104. Tipos de sanciones."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title1",
+      "art-5",
+      "Artículo 5. Protección de datos, secreto industrial y c"
+    ],
+    [
+      "BOE-A-2018-99",
+      "title3",
+      "art-22",
+      "Artículo 22. Las organizaciones no gubernamentales para"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title2",
+      "art-4",
+      "Artículo 4. Objetivos de la política turística."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title2",
+      "art-5",
+      "Artículo 5. Compromisos de actuación."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "gobiernos": [
@@ -4457,6 +4487,36 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title9",
       "art-141",
       "Artículo 141. Servicios especiales."
+    ],
+    [
+      "BOE-A-2018-99",
+      "title2",
+      "art-6",
+      "Artículo 6. Modalidades de la cooperación internacional"
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-33",
+      "Artículo 33. Reactivación y diversificación de la activ"
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title2",
+      "art-8",
+      "Artículo 8. Colaboración entre la Generalidad y los gob"
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title7",
+      "art-83",
+      "Artículo 83. Comisiones de servicios por cooperación in"
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title8",
+      "art-99",
+      "Artículo 99. Servicios especiales."
     ]
   ],
   "goce": [
@@ -7651,6 +7711,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-7",
       "Artículo 7. Régimen económico."
+    ],
+    [
+      "BOE-A-2006-680",
+      "title1",
+      "art-2",
+      "Artículo 2. Abogacía General de la Generalitat."
     ]
   ],
   "gocen": [
@@ -11689,6 +11755,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title6",
       "art-89",
       "Artículo 89."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title2",
+      "art-14",
+      "Artículo 14. El Consejo Rector."
     ]
   ],
   "goa": [
@@ -12125,6 +12197,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-3",
       "Artículo 3. Criterios para el desarrollo."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones básicas."
     ]
   ],
   "gotas": [
@@ -12879,6 +12957,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title11",
       "art-54",
       "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-102",
+      "Artículo 102. Medidas ambientales y de eficiencia en el"
     ]
   ]
 };

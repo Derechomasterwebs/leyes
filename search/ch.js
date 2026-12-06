@@ -385,6 +385,18 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title6",
       "art-86",
       "Artículo 86. Régimen de cobros y pagos."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-6-bis",
+      "Artículo 6 bis. Deducción por gastos relativos a los de"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-6-quinquies",
+      "Artículo 6 quinquies. Deducción por determinados gastos"
     ]
   ],
   "cheques": [
@@ -1293,6 +1305,30 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-115",
+      "Artículo 115. Objeto, finalidad y definiciones."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-116",
+      "Artículo 116. Hecho imponible."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-120",
+      "Artículo 120. Base imponible."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-122",
+      "Artículo 122. Determinación de la base liquidable."
     ]
   ],
   "chambel": [
@@ -2909,6 +2945,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title33",
       "art-11-9",
       "Artículo 11. Dotaciones y demanda de abastecimiento."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-41",
+      "Artículo 41. Concepto."
     ]
   ],
   "chirivel": [
@@ -3141,6 +3183,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title7",
       "art-74",
       "Artículo 74. Bienes del patrimonio etnográfico."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title2",
+      "art-12",
+      "Artículo 12. El patrimonio etnológico."
     ]
   ],
   "chequeos": [
@@ -3423,6 +3471,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos específicos para los productos d"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title5",
+      "art-33",
+      "Artículo 33. Los productos turísticos y marcas turístic"
     ]
   ],
   "chimpance": [
@@ -4251,6 +4305,36 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title6",
       "art-50",
       "Artículo 50. Otras medidas de protección."
+    ]
+  ],
+  "chelva": [
+    [
+      "BOE-A-1994-1915",
+      "title1",
+      "art-18",
+      "Artículo 18."
+    ]
+  ],
+  "champu": [
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-102",
+      "Artículo 102. Medidas ambientales y de eficiencia en el"
+    ]
+  ],
+  "chofer": [
+    [
+      "BOE-A-2007-8713",
+      "title7",
+      "art-79",
+      "Artículo 79. La libre designación."
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title7",
+      "art-82",
+      "Artículo 82. Comisión de servicios ordinaria voluntaria"
     ]
   ]
 };

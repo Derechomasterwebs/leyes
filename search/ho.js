@@ -517,6 +517,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-29",
       "Artículo 29. Aprovechamiento urbanístico medio."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title3",
+      "art-47",
+      "Artículo 47. La Conferencia Sectorial de Servicios Soci"
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title5",
+      "art-62",
+      "Artículo 62. Cobertura de necesidades."
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title5",
+      "art-55",
+      "Artículo 55. Homogeneización de los procedimientos sele"
     ]
   ],
   "horizonte": [
@@ -1227,6 +1245,42 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-34",
       "Artículo 34. Actuación en materia energética."
+    ],
+    [
+      "BOE-A-1991-13213",
+      "title2",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-2007-6118",
+      "title3",
+      "art-34",
+      "Artículo 34. La programación de inversiones en infraest"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title3",
+      "art-21",
+      "Artículo 21. Inventario de emisiones de gases de efecto"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title5",
+      "art-83",
+      "Artículo 83. Transición justa."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias del Consell."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title2",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "homologaciones": [
@@ -1535,6 +1589,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-19",
       "Artículo 19. Declaración responsable."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title6",
+      "art-64",
+      "Artículo 64. Infracciones graves."
     ]
   ],
   "homologacion": [
@@ -7255,6 +7315,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-163",
       "Artículo 163. Causas de modificación sustancial."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-39",
+      "Artículo 39. Clasificación y categorías."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-41",
+      "Artículo 41. Concepto."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-20",
+      "Artículo 20. Clasificación de los transportes regulares"
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title4",
+      "art-23",
+      "Artículo 23. Cuerpos, escalas y especialidades funciona"
     ]
   ],
   "homogeneidad": [
@@ -8801,6 +8885,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-55",
       "Artículo 55. Concepto."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones legales y clasificación de lín"
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title5",
+      "art-44",
+      "Artículo 44. Principios informadores."
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title9",
+      "art-118",
+      "Artículo 118. Licencias."
     ]
   ],
   "homologado": [
@@ -16833,6 +16935,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-36",
       "Artículo 36. Derecho al disfrute del más alto nivel pos"
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title9",
+      "art-119",
+      "Artículo 119. Reducción de jornada."
     ]
   ],
   "hospitalaria": [
@@ -18495,6 +18603,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-175",
       "Artículo 175. Contratación centralizada."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-33",
+      "Artículo 33. Principio de unidad de explotación."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title2",
+      "art-16",
+      "Artículo 16. Funciones de los servicios comunitarios es"
     ]
   ],
   "homogenea": [
@@ -19627,6 +19753,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-96",
       "Artículo 96. Contenido."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title2",
+      "art-10",
+      "Artículo 10. Comisión Interdepartamental de Turismo."
     ]
   ],
   "hoteles": [
@@ -19947,6 +20079,84 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-68",
       "Artículo 68. Modificación de la Ley 6/1998, de 18 de ju"
+    ],
+    [
+      "BOE-A-1991-13213",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title6",
+      "art-52",
+      "Artículo 52. Consideraciones generales."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title1",
+      "art-5",
+      "Artículo 5. Ordenación de la oferta turística."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-36",
+      "Artículo 36. Compatibilidad de distintos tipos o grupos"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-37-bis",
+      "Artículo 37 bis. Modernización e innovación en la higie"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-39",
+      "Artículo 39. Clasificación y categorías."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-40",
+      "Artículo 40. Especialización."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-44",
+      "Artículo 44. Clasificación y categorías."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-88",
+      "Artículo 88. Disposición general."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-89",
+      "Artículo 89. Excepción a la disposición general."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-96",
+      "Artículo 96. Aplicación de la estrategia."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-102",
+      "Artículo 102. Medidas ambientales y de eficiencia en el"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-74-ter",
+      "Artículo 74 ter. Condiciones de prestación del servicio"
     ]
   ],
   "hostales": [
@@ -20719,6 +20929,36 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-28",
       "Artículo 28. Organización de eventos, actos públicos y "
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title3",
+      "art-26",
+      "Artículo 26. Sobre el despilfarro alimenticio."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-131",
+      "Artículo 131. Objeto, naturaleza y ámbito de aplicación"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-132",
+      "Artículo 132. Hecho imponible."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-73",
+      "Artículo 73. Formación e innovación en turismo."
     ]
   ],
   "homofobia": [
@@ -21383,6 +21623,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-29",
       "Artículo 29. Medidas para la inserción social de las pe"
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title3",
+      "art-26",
+      "Artículo 26. Sobre el despilfarro alimenticio."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-19",
+      "Artículo 19. Acceso a los servicios sociales públicos."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-28",
+      "Artículo 28. Acceso a las tecnologías de la información"
     ]
   ],
   "honorabilidad": [
@@ -22989,6 +23253,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-36",
       "Artículo 36. Derecho al disfrute del más alto nivel pos"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title2",
+      "art-5",
+      "Artículo 5. Compromisos de actuación."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title3",
+      "art-19",
+      "Artículo 19. Obligaciones."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title8",
+      "art-92",
+      "Artículo 92. Infracciones graves."
     ]
   ],
   "honorables": [
@@ -27199,6 +27481,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title11",
       "art-50",
       "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title7",
+      "art-65",
+      "Artículo 65. Viviendas de uso turístico."
     ]
   ],
   "horticolas": [
@@ -28771,6 +29059,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-12",
       "Artículo 12. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2024-15001",
+      "title1",
+      "articulo-segundo-regimen-especial-de-cambio-de-uso-en-los-su",
+      "Artículo segundo. Régimen especial de cambio de uso en "
     ]
   ],
   "homologables": [
@@ -29867,6 +30161,36 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-33",
       "Artículo 33. Derechos."
+    ],
+    [
+      "BOE-A-1984-3460",
+      "title1",
+      "art-9",
+      "Art. 9."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title8",
+      "art-125",
+      "Artículo 125. Aspectos generales."
+    ],
+    [
+      "BOE-A-2008-19526",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos honoríficos y protocolarios."
+    ],
+    [
+      "BOE-A-2008-19526",
+      "title3",
+      "art-26",
+      "Artículo 26. Atribuciones."
+    ],
+    [
+      "BOE-A-2008-19526",
+      "title3",
+      "art-32",
+      "Artículo 32. Forma de las decisiones."
     ]
   ],
   "horarias": [
@@ -30523,6 +30847,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-31",
       "Artículo 31. Promoción y protección de los derechos en "
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-49",
+      "Artículo 49. Condiciones generales de prestación del se"
     ]
   ],
   "honorifica": [
@@ -30833,6 +31163,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-97",
       "Artículo 97. Deberes del personal empleado público."
+    ],
+    [
+      "BOE-A-2018-16342",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios de actuación."
     ]
   ],
   "horizontales": [
@@ -31279,6 +31615,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-36",
       "Artículo 36. Modelos de pliegos de cláusulas administra"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title6",
+      "art-146",
+      "Artículo 146. Tipos de incentivos."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title6",
+      "art-148",
+      "Artículo 148. Incentivos para medidas horizontales de a"
     ]
   ],
   "honorario": [
@@ -32763,6 +33111,36 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-35",
       "Artículo 35. Servicios sociales y asistencia social."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title1",
+      "art-5",
+      "Artículo 5. Ordenación de la oferta turística."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-31",
+      "Artículo 31. Clasificación de las empresas turísticas d"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-46",
+      "Artículo 46. Hospederías."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-88",
+      "Artículo 88. Disposición general."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-89",
+      "Artículo 89. Excepción a la disposición general."
     ]
   ],
   "hornos": [
@@ -33307,6 +33685,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-103",
       "Artículo 103. Régimen de incompatibilidades."
+    ],
+    [
+      "BOE-A-2008-19526",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos honoríficos y protocolarios."
+    ],
+    [
+      "BOE-A-2008-19526",
+      "title3",
+      "art-19",
+      "Artículo 19. Derechos honoríficos y protocolarios."
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title9",
+      "art-130",
+      "Artículo 130. Régimen de incompatibilidades."
     ]
   ],
   "homologo": [
@@ -33577,6 +33973,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-11",
       "Artículo 11. La Oficina Canaria de Acción Climática."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones de la conselleria competente en m"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title3",
+      "art-20",
+      "Artículo 20. Escenarios climáticos de la Comunitat Vale"
     ]
   ],
   "how": [
@@ -33919,6 +34327,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-21",
       "Artículo 21. Reconocimiento de las cualificaciones prof"
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title4",
+      "art-45",
+      "Artículo 45. Certificación."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-141",
+      "Artículo 141. El personal."
     ]
   ],
   "homologarse": [
@@ -34121,6 +34541,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-133",
+      "Artículo 133. Límite de edificación."
     ]
   ],
   "hormigon": [
@@ -35465,6 +35891,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title3",
+      "art-20",
+      "Artículo 20. El paisaje de la Huerta de València."
     ]
   ],
   "honesta": [
@@ -36079,6 +36511,42 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title11",
       "art-50",
       "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title3",
+      "art-31",
+      "Artículo 31. De los usos comunes compatibles."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title7",
+      "art-64",
+      "Artículo 64. Modalidades de alojamiento turístico."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-32",
+      "Artículo 32. Principio de uso exclusivo."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-38",
+      "Artículo 38. Concepto."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-39",
+      "Artículo 39. Clasificación y categorías."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-88",
+      "Artículo 88. Disposición general."
     ]
   ],
   "homogeneizados": [
@@ -37587,6 +38055,36 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones legales."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-31",
+      "Artículo 31. Clasificación de las empresas turísticas d"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-39",
+      "Artículo 39. Clasificación y categorías."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-96",
+      "Artículo 96. Aplicación de la estrategia."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-102",
+      "Artículo 102. Medidas ambientales y de eficiencia en el"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-102-bis",
+      "Artículo 102 bis. Compromiso de consumo de productos de"
     ]
   ],
   "hormigonado": [
@@ -37665,6 +38163,78 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title11",
       "art-125",
       "Artículo 125. Modificación de la Ley 15/2018, de 7 de j"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones básicas."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title2",
+      "art-5",
+      "Artículo 5. Compromisos de actuación."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title3",
+      "art-14",
+      "Artículo 14. Hospitalidad y equilibrio entre turistas y"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title5",
+      "art-29",
+      "Artículo 29. Estatuto del municipio turístico."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title6",
+      "art-38",
+      "Artículo 38. Acciones para el impulso de la competitivi"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title6",
+      "art-42",
+      "Artículo 42. La red Tourist Info."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title6",
+      "art-46",
+      "Artículo 46. Profesionalización del sector turístico."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title6",
+      "art-49",
+      "Artículo 49. Acciones de impulso a la calidad del secto"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title8",
+      "art-92",
+      "Artículo 92. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-69",
+      "Artículo 69. Turismo."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-35",
+      "Artículo 35. Promoción del turismo sostenible."
     ]
   ],
   "hondas": [
@@ -38043,6 +38613,48 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-31",
       "Artículo 31. Obligaciones de los consumidores."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad y objetivos."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title2",
+      "art-17",
+      "Artículo 17. Contenido de los planes directores sectori"
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title3",
+      "art-23",
+      "Artículo 23. Regulación relativa a los productos de un "
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title3",
+      "art-25",
+      "Artículo 25. Medidas de prevención de envases."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title3",
+      "art-28",
+      "Artículo 28. Sistemas de responsabilidad ampliada del p"
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title3",
+      "art-29",
+      "Artículo 29. Recogida de residuos, preparación para la "
     ]
   ],
   "hosp": [
@@ -38881,6 +39493,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-12",
       "Artículo 12. Modificación del artículo 47 del texto ref"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title7",
+      "art-55",
+      "Artículo 55. Empresas y establecimientos turísticos."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-39",
+      "Artículo 39. Clasificación y categorías."
     ]
   ],
   "horticultor": [
@@ -39169,6 +39793,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-1984-3460",
+      "title1",
+      "art-9",
+      "Art. 9."
+    ],
+    [
+      "BOE-A-1984-3460",
+      "title2",
+      "art-30",
+      "Art. 30."
+    ],
+    [
+      "BOE-A-2008-19526",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos honoríficos y protocolarios."
+    ],
+    [
+      "BOE-A-2008-19526",
+      "title3",
+      "art-19",
+      "Artículo 19. Derechos honoríficos y protocolarios."
     ]
   ],
   "hoteleria": [
@@ -39365,6 +40013,14 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-58",
       "Artículo 58. Derechos en situación de vulnerabilidad."
+    ]
+  ],
+  "holandes": [
+    [
+      "BOE-A-2018-8950",
+      "title5",
+      "art-33",
+      "Artículo 33. Los productos turísticos y marcas turístic"
     ]
   ]
 };

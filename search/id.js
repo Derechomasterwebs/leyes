@@ -14637,6 +14637,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-28",
       "Artículo 28. Educación e integración."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title2",
+      "art-13",
+      "Artículo 13. Estructura de Turisme Comunitat Valenciana"
+    ],
+    [
+      "BOE-A-2019-967",
+      "title1",
+      "art-3",
+      "Artículo 3. Consideración de grupo de interés."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title2",
+      "art-24",
+      "Artículo 24. Protección de los menores."
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title10",
+      "art-137",
+      "Artículo 137. Faltas muy graves."
     ]
   ],
   "identificarse": [
@@ -18083,6 +18107,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-10",
       "Artículo 10. Animales sujetos a identificación."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-104",
+      "Artículo 104. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-1999-8272",
+      "title4",
+      "art-38",
+      "Artículo 38. Otras sanciones."
     ]
   ],
   "identificativa": [
@@ -18697,6 +18733,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-52",
       "Artículo 52. Salidas de documentos."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title5",
+      "art-44",
+      "Artículo 44. Autorizaciones para instalaciones de gesti"
+    ],
+    [
+      "BOE-A-2019-967",
+      "title2",
+      "art-10",
+      "Artículo 10. Efectos de la inscripción."
     ]
   ],
   "idoneo": [
@@ -19449,6 +19497,36 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title2",
+      "art-23",
+      "Artículo 23. Modificaciones del trazado."
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title2",
+      "art-26",
+      "Artículo 26. Modificaciones del trazado como consecuenc"
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title2",
+      "art-27",
+      "Artículo 27. Modificaciones del trazado por la realizac"
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title2",
+      "art-21",
+      "Artículo 21. Tratamiento urbanístico de las vías pecuar"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-129",
+      "Artículo 129. Obligaciones."
     ]
   ],
   "ideologicas": [
@@ -20901,6 +20979,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title7",
       "art-74",
       "Artículo 74. Plan estratégico de servicios sociales."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title2",
+      "art-21",
+      "Artículo 21. Prestaciones técnicas."
     ]
   ],
   "identifique": [
@@ -24479,6 +24569,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-42",
       "Artículo 42. La Tarjeta de Información Social."
+    ],
+    [
+      "BOE-A-2015-9726",
+      "title2",
+      "art-11",
+      "Artículo 11. Deberes de las entidades."
     ]
   ],
   "identificables": [
@@ -24937,6 +25033,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-50",
       "Artículo 50. Programas presupuestarios."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones básicas."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos y definiciones."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-42",
+      "Artículo 42. Categorías."
     ]
   ],
   "ida": [
@@ -25395,6 +25509,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title29",
       "art-29-12",
       "Artículo 29.1-12 Cuota íntegra por otros conceptos."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-63",
+      "Artículo 63. Contratación."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-74-bis",
+      "Artículo 74 bis. Autorizaciones."
     ]
   ],
   "idoneamente": [
@@ -27023,6 +27149,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-967",
+      "title2",
+      "art-12",
+      "Artículo 12. Código común de conducta."
     ]
   ],
   "idiomaticos": [
@@ -27573,6 +27705,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-77",
       "Artículo 77. Autorizaciones."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-134",
+      "Artículo 134. Expropiación de bienes."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "ideales": [
@@ -27611,6 +27755,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-57",
       "Artículo 57. Real Patronato sobre Discapacidad."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "identifican": [
@@ -28015,6 +28165,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones básicas."
     ]
   ],
   "identification": [
@@ -28707,6 +28863,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title6",
       "art-51",
       "Artículo 51. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title1",
+      "art-7",
+      "Artículo 7. Derechos de las personas destinatarias de l"
     ]
   ],
   "identificarlas": [
@@ -28905,6 +29067,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-17",
       "Artículo 17. Identificación y registro."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title3",
+      "art-23",
+      "Artículo 23. Regulación relativa a los productos de un "
     ]
   ],
   "ideacion": [
@@ -29163,6 +29331,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-32",
       "Artículo 32. Motivos generales para la denegación del r"
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title10",
+      "art-134",
+      "Artículo 134. Principio de responsabilidad y de non bis"
     ]
   ],
   "ido": [

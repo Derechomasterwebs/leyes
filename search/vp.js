@@ -74,5 +74,19 @@ window.BOE_SEARCH_SHARDS["vp"] = {
       "art-138",
       "Artículo 138. Base imponible."
     ]
+  ],
+  "vpl": [
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-14-septies",
+      "Artículo 14 septies. Bonificación autonómica en la adqu"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-19-quinquies",
+      "Artículo 19 quinquies. Bonificación autonómica en escri"
+    ]
   ]
 };

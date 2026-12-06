@@ -4071,6 +4071,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title8",
       "art-28",
       "Artículo 28. Modificación de la Ley 2/1987, de 30 de ma"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title3",
+      "art-16",
+      "Artículo 16. Derechos."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title7",
+      "art-62",
+      "Artículo 62. De los servicios de particulares y de los "
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title7",
+      "art-71",
+      "Artículo 71. Empresas de turismo activo y ecoturismo."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title7",
+      "art-73",
+      "Artículo 73. Empresas turísticas de servicios complemen"
     ]
   ],
   "ofrecer": [
@@ -6779,6 +6803,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-231",
       "Artículo 231. Oferta de compra previa o de incorporació"
+    ],
+    [
+      "BOE-A-2006-680",
+      "title2",
+      "art-5",
+      "Artículo 5. Asesoramiento en derecho."
+    ],
+    [
+      "BOE-A-2019-967",
+      "title5",
+      "art-26",
+      "Artículo 26. Infracciones de los grupos de interés."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-63",
+      "Artículo 63. Contratación."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-94",
+      "Artículo 94. Infracciones muy graves."
     ]
   ],
   "oficiales": [
@@ -11157,6 +11205,60 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-19",
       "Artículo 19. Guías de recomendaciones."
+    ],
+    [
+      "BOE-A-2006-1775",
+      "title6",
+      "art-23",
+      "Artículo 23. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title3",
+      "art-16",
+      "Artículo 16. Derechos."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title3",
+      "art-19",
+      "Artículo 19. Obligaciones."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title11",
+      "art-197",
+      "Artículo 197. Requisitos para la prestación de servicio"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-39",
+      "Artículo 39. Clasificación y categorías."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-42",
+      "Artículo 42. Categorías."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-47",
+      "Artículo 47. Concepto."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-53",
+      "Artículo 53. Concepto."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-59",
+      "Artículo 59. Mediadores turísticos y centrales de reser"
     ]
   ],
   "oficina": [
@@ -13415,6 +13517,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-7",
       "Artículo 7. Características."
+    ],
+    [
+      "BOE-A-2023-13761",
+      "title2",
+      "art-16",
+      "Artículo 16. Definición y naturaleza de la renta social"
+    ],
+    [
+      "BOE-A-2023-13761",
+      "title2",
+      "art-44",
+      "Artículo 44. Naturaleza."
     ]
   ],
   "ofertadas": [
@@ -14149,6 +14263,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-17",
       "Artículo 17. Unidades de referencia para la identidad d"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title3",
+      "art-16",
+      "Artículo 16. Derechos."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-18",
+      "Artículo 18. Acceso a la sanidad pública."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title2",
+      "art-20",
+      "Artículo 20. Obligaciones de los titulares de las activ"
     ]
   ],
   "ofertada": [
@@ -14397,6 +14529,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-15",
       "Artículo 15. Atención sanitaria a las personas trans."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-28",
+      "Artículo 28. Acceso a las tecnologías de la información"
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title3",
+      "art-19",
+      "Artículo 19. Actividad de las empresas exhibidoras."
     ]
   ],
   "ofertar": [
@@ -17581,6 +17725,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-39",
       "Artículo 39. Medidas para la accesibilidad."
+    ],
+    [
+      "BOE-A-2026-15680",
+      "title5",
+      "art-20",
+      "Artículo 20. Informes de evaluación."
+    ],
+    [
+      "BOE-A-2015-9726",
+      "title2",
+      "art-9",
+      "Artículo 9. Deberes de los voluntarios."
     ]
   ],
   "ofrecen": [
@@ -20501,6 +20657,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-24",
       "Artículo 24. Procedimientos y servicios."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-32",
+      "Artículo 32. Medidas de fiscalidad diferenciada y acces"
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title7",
+      "art-85",
+      "Artículo 85. Traslado por causa de violencia."
     ]
   ],
   "ofreciera": [
@@ -21413,6 +21581,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-6",
       "Artículo 6. Reserva de denominaciones."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1999-8272",
+      "title4",
+      "art-30",
+      "Artículo 30. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title5",
+      "art-48",
+      "Artículo 48. Acceso al empleo público de las personas c"
     ]
   ],
   "oficinales": [
@@ -21933,6 +22119,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-31",
       "Artículo 31. Definiciones."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-65",
+      "Artículo 65. Definiciones."
     ]
   ],
   "ofendida": [
@@ -23331,6 +23523,36 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-5",
       "Artículo 5. Deberes de la Administración Autonómica de "
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-16",
+      "Artículo 16. Acceso a la educación pública."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-22",
+      "Artículo 22. Medidas para las personas mayores."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-33",
+      "Artículo 33. Reactivación y diversificación de la activ"
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-37",
+      "Artículo 37. Apoyo a la cadena de valor agroalimentaria"
+    ],
+    [
+      "BOE-A-2025-720",
+      "title3",
+      "art-46",
+      "Artículo 46. Formas de provisión de los puestos singula"
     ]
   ],
   "ofimaticos": [
@@ -24471,6 +24693,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-22",
       "Artículo 22. Prestaciones tecnológicas del sistema públ"
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title3",
+      "art-15",
+      "Artículo 15. Derechos de los usuarios de los servicios "
     ]
   ],
   "ofrecerla": [
@@ -24825,6 +25059,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-34",
       "Artículo 34. Principios generales."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-19",
+      "Artículo 19. Acceso a los servicios sociales públicos."
+    ],
+    [
+      "BOE-A-2015-9726",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2015-9726",
+      "title4",
+      "art-26",
+      "Artículo 26. Medidas de apoyo y fomento del asociacioni"
     ]
   ],
   "ofenda": [

@@ -12597,6 +12597,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-57",
       "Artículo 57. Concurrencia de sanciones."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title8",
+      "art-86",
+      "Artículo 86. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2005-12100",
+      "title5",
+      "art-64",
+      "Artículo 64. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2006-680",
+      "title3",
+      "art-11",
+      "Artículo 11. Defensa y asistencia letrada de autoridade"
     ]
   ],
   "tiempos": [
@@ -14125,6 +14143,48 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title11",
       "art-394",
       "Artículo 394. Concurrencia de tipos."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title9",
+      "art-164",
+      "Artículo 164. Tipificación y sanción de infracciones le"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title9",
+      "art-166",
+      "Artículo 166. Tipificación y sanción de infracciones le"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title9",
+      "art-169",
+      "Artículo 169. Tipificación y sanción de infracciones le"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title7",
+      "art-118",
+      "Artículo 118. Infracciones leves."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title9",
+      "art-134",
+      "Artículo 134. Infracciones leves."
+    ],
+    [
+      "BOE-A-2020-11724",
+      "title7",
+      "art-41",
+      "Artículo 41. Infracciones en materia de evaluación de i"
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title10",
+      "art-49",
+      "Artículo 49. Infracciones y régimen de responsabilidad."
     ]
   ],
   "titulados": [
@@ -16201,6 +16261,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-15",
       "Artículo 15. Contenido de los estatutos sociales."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title9",
+      "art-160",
+      "Artículo 160. Objeto."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title9",
+      "art-162",
+      "Artículo 162. Tipificación y sanción de infracciones mu"
     ]
   ],
   "tipicidad": [
@@ -16371,6 +16443,30 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-156",
       "Artículo 156. Régimen de la potestad sancionadora y esp"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-55",
+      "Artículo 55. Especialización."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-62",
+      "Artículo 62. Especialización."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title9",
+      "art-93",
+      "Artículo 93. Principios generales."
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title10",
+      "art-131",
+      "Artículo 131. Principios de legalidad y de tipicidad."
     ]
   ],
   "tipificar": [
@@ -16517,6 +16613,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-126",
       "Artículo 126. Objeto y finalidad social."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title9",
+      "art-77",
+      "Artículo 77. Infracciones."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title7",
+      "art-124",
+      "Artículo 124. Gradación de las sanciones."
+    ],
+    [
+      "BOE-A-2025-720",
+      "title6",
+      "art-96",
+      "Artículo 96. Objeto del régimen sancionador."
     ]
   ],
   "tir": [
@@ -17495,6 +17609,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title8",
       "art-35",
       "Artículo 35. Prohibiciones en cuanto a determinadas act"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos y definiciones."
     ]
   ],
   "tiendan": [
@@ -17899,6 +18019,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-16",
       "Artículo 16. Modificación de la Ley 4/2003, de 28 de fe"
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title3",
+      "art-29",
+      "Artículo 29. Recogida de residuos, preparación para la "
+    ],
+    [
+      "BOE-A-2012-9062",
+      "title5",
+      "art-17",
+      "Artículo 17. Fomento de la cultura corporativa de empre"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-37",
+      "Artículo 37. Establecimiento de paradas."
     ]
   ],
   "ticu": [
@@ -18797,6 +18935,42 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-29",
       "Artículo 29. Resolución del procedimiento."
+    ],
+    [
+      "BOE-A-2024-15001",
+      "title1",
+      "articulo-cuarto-habilitacion-de-alojamiento-temporal-en-parc",
+      "Artículo cuarto. Habilitación de alojamiento temporal e"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-29",
+      "Artículo 29. Compensación de emisiones difusas."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title5",
+      "art-78",
+      "Artículo 78. Recursos hídricos."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-50",
+      "Artículo 50. Requisitos para la comercialización."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-75",
+      "Artículo 75. Ordenación territorial de los recursos tur"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-85",
+      "Artículo 85. Bajas de los establecimientos de alojamien"
     ]
   ],
   "tipologia": [
@@ -19779,6 +19953,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title7",
+      "art-61",
+      "Artículo 61. Dispensas."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-172",
+      "Artículo 172. Adjudicación del servicio."
     ]
   ],
   "titulizaciones": [
@@ -20507,6 +20693,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-6",
       "Artículo 6. Derechos frente a la Administración de la G"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title3",
+      "art-14",
+      "Artículo 14. Programa de concienciación social y capaci"
     ]
   ],
   "tipifique": [
@@ -20527,6 +20719,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-51",
       "Artículo 51. Infracciones en materia de reutilización d"
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios fundamentales de seguridad ferro"
     ]
   ],
   "titulizar": [
@@ -26071,6 +26269,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-141",
       "Artículo 141. Otras medidas de promoción."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-1999-8272",
+      "title4",
+      "art-30",
+      "Artículo 30. Tipificación de infracciones."
     ]
   ],
   "tipologicas": [
@@ -26169,6 +26385,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-152",
       "Artículo 152. Catálogos de impactos."
+    ],
+    [
+      "BOE-A-1997-18197",
+      "title1",
+      "art-5",
+      "Artículo 5. Concreción de la ordenación."
+    ],
+    [
+      "BOE-A-1997-18197",
+      "title4",
+      "art-28",
+      "Artículo 28. Condiciones de la edificación."
     ]
   ],
   "tipifican": [
@@ -26429,6 +26657,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title11",
       "art-374",
       "Artículo 374. Aplicación del régimen especial."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title9",
+      "art-125",
+      "Artículo 125. Sujetos responsables de la infracción."
+    ],
+    [
+      "BOE-A-1999-8272",
+      "title4",
+      "art-32",
+      "Artículo 32. Calificación de las infracciones."
     ]
   ],
   "titularidades": [
@@ -26959,6 +27199,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-61",
       "Artículo 61. Contenido de las bases de reestructuración"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title8",
+      "art-82",
+      "Artículo 82. El personal de la inspección."
     ]
   ],
   "tireostatico": [
@@ -27189,6 +27435,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title11",
       "art-385",
       "Artículo 385. Atentados a bienes histórico-culturales"
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title11",
+      "art-185",
+      "Artículo 185. Utilización de los bienes patrimoniales."
     ]
   ],
   "tipifi": [
@@ -28547,6 +28799,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-22",
       "Artículo 22. Evaluación y seguimiento de las políticas "
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-77",
+      "Artículo 77. Zonas turísticas saturadas o de reconversi"
     ]
   ],
   "tiva": [
@@ -28585,6 +28843,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-48",
       "Artículo 48. Infracciones graves."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title1",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "ticas": [
@@ -29377,6 +29641,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title9",
       "art-138",
       "Artículo 138. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-153",
+      "Artículo 153. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title9",
+      "art-125",
+      "Artículo 125. Sujetos responsables de la infracción."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title9",
+      "art-127",
+      "Artículo 127. Infracciones leves."
     ]
   ],
   "tirfaa": [
@@ -29525,6 +29807,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-58-septies",
       "Artículo 58 septies. Condicionantes del ejercicio de la"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-143",
+      "Artículo 143. Deberes de los usuarios."
     ]
   ],
   "tipo1": [

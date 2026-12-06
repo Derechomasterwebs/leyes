@@ -169,6 +169,12 @@ window.BOE_SEARCH_SHARDS["mt"] = {
       "title2",
       "art-24",
       "Artículo 24. Adaptación de las instalaciones a la econo"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "mtds": [

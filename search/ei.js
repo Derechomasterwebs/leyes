@@ -641,6 +641,60 @@ window.BOE_SEARCH_SHARDS["ei"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title2",
+      "art-21",
+      "Artículo 21. Comisión de Residuos de las Illes Balears."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-59",
+      "Artículo 59. Pactos sucesorios aplicables en las islas "
+    ],
+    [
+      "BOE-A-2023-13761",
+      "title2",
+      "art-37",
+      "Artículo 37. La Comisión técnica de la renta social gar"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-64",
+      "Artículo 64. Oficinas de turismo."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-69",
+      "Artículo 69. Mallorca, Menorca, Ibiza/Eivissa y Forment"
+    ],
+    [
+      "BOE-A-2008-10206",
+      "title1",
+      "art-2",
+      "Artículo 2. Normas subsidiarias y complementarias de pl"
+    ],
+    [
+      "BOE-A-2025-720",
+      "title3",
+      "art-59",
+      "Artículo 59. Declaración de utilidad pública del derrib"
+    ],
+    [
+      "BOE-A-2025-22026",
+      "title2",
+      "art-10",
+      "Artículo 10. Requisitos de los proyectos residenciales "
+    ],
+    [
+      "BOE-A-2025-22026",
+      "title2",
+      "art-14",
+      "Artículo 14. Requisitos de los proyectos residenciales "
     ]
   ],
   "einecs": [

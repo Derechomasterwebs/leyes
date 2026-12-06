@@ -3253,6 +3253,30 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-25",
       "Artículo 25. Atribución de competencias por ley."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title9",
+      "art-187",
+      "Artículo 187. Concurrencia de sanciones."
+    ],
+    [
+      "BOE-A-2007-6118",
+      "title5",
+      "art-37",
+      "Artículo 37. Autorización y supresión de enseñanzas."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-35",
+      "Artículo 35. Prohibición de coincidencia."
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title5",
+      "art-39",
+      "Artículo 39. Reconocimiento extrajudicial de créditos."
     ]
   ],
   "duplicidades": [
@@ -3729,6 +3753,42 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-34",
       "Artículo 34. Delegación de competencias autonómicas."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title2",
+      "art-46",
+      "Artículo 46. Seguimiento de las declaraciones ambiental"
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title12",
+      "art-199",
+      "Artículo 199. Tutela financiera."
+    ],
+    [
+      "BOE-A-2018-16342",
+      "title2",
+      "art-13",
+      "Artículo 13. Inhibición a favor de la Intervención Gene"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-40",
+      "Artículo 40. Régimen de prestación del servicio."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title3",
+      "art-49",
+      "Artículo 49. Sistema informativo de servicios sociales."
+    ],
+    [
+      "BOE-A-2020-11724",
+      "title3",
+      "art-7",
+      "Artículo 7. Consulta preceptiva al órgano ambiental de "
     ]
   ],
   "duplo": [
@@ -7389,6 +7449,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title1",
+      "art-8",
+      "Artículo 8. Fondo Documental y Catálogo de Vías Pecuari"
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title2",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "duren": [
@@ -7571,6 +7643,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-38-ter",
       "Artículo 38 ter. La expropiación o la ocupación tempora"
+    ],
+    [
+      "BOE-A-2014-655",
+      "title9",
+      "art-96",
+      "Artículo 96. Delitos e infracciones administrativas."
     ]
   ],
   "dueno": [
@@ -11681,6 +11759,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-22",
       "Artículo 22. Protocolo de atención educativa a la ident"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-102",
+      "Artículo 102. Medidas ambientales y de eficiencia en el"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title7",
+      "art-119",
+      "Artículo 119. Infracciones graves."
     ]
   ],
   "duenos": [
@@ -12711,6 +12801,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-4-2",
+      "Artículo 4 sexties. Deducción autonómica para compensar"
     ]
   ],
   "durar": [
@@ -13045,6 +13141,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title6",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "durabilidad": [
@@ -13391,6 +13493,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-56",
       "Artículo 56. Residuos textiles."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title3",
+      "art-22",
+      "Artículo 22. Medidas de prevención, reutilización y dis"
     ]
   ],
   "duales": [
@@ -13861,6 +13969,36 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-1991-13213",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1991-13213",
+      "title2",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title2",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title3",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title4",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "duros": [
@@ -14765,6 +14903,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title11",
       "art-50",
       "Artículo 50. Condicionamientos específicos para los ámb"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-102",
+      "Artículo 102. Medidas ambientales y de eficiencia en el"
     ]
   ],
   "dudara": [
@@ -15147,6 +15291,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines de la ley."
+    ],
+    [
+      "BOE-A-2017-10493",
+      "title2",
+      "art-3",
+      "Artículo 3. Normas de protección del ámbito terrestre d"
     ]
   ],
   "durare": [
@@ -15287,6 +15437,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title3",
+      "art-22",
+      "Artículo 22. Usos y actividades permitidas en la Huerta"
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "dup": [
@@ -15467,6 +15629,14 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title12",
       "art-114",
       "Artículo 114. Artes de pesca prohibidas."
+    ]
+  ],
+  "durables": [
+    [
+      "BOE-A-2012-10610",
+      "title3",
+      "art-19",
+      "Artículo 19. Deberes de las empresas turísticas."
     ]
   ]
 };

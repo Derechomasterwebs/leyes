@@ -679,6 +679,18 @@ window.BOE_SEARCH_SHARDS["uc"] = {
       "title9",
       "art-107",
       "Artículo 107. Modificación del Decreto ley 10/2024, de "
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-5-2",
+      "Artículo 5 sexties. Deducción por donaciones para palia"
+    ],
+    [
+      "BOE-A-2025-720",
+      "title3",
+      "art-40",
+      "Artículo 40. Modificaciones del Decreto-ley 4/2022, de "
     ]
   ],
   "ucranianas": [

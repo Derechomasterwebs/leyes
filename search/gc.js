@@ -37,6 +37,12 @@ window.BOE_SEARCH_SHARDS["gc"] = {
       "title2",
       "art-1-2",
       "Artículo 1. Vehículos subvencionables."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-107",
+      "Artículo 107. Cuota tributaria."
     ]
   ],
   "gcdsi": [

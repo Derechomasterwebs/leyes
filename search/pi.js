@@ -1749,6 +1749,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title18",
       "art-184",
       "Artículo 184. Infracciones."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title9",
+      "art-115",
+      "Artículo 115. Prueba."
     ]
   ],
   "piensos": [
@@ -3411,6 +3417,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-74",
       "Artículo 74. Transferencia de documentos por traspaso d"
+    ],
+    [
+      "BOE-A-2014-655",
+      "title3",
+      "art-32",
+      "Artículo 32. Registros de actividades de las Illes Bale"
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title7",
+      "art-82-bis",
+      "Artículo 82 bis. Nombramiento provisional por mejora de"
     ]
   ],
   "pierdan": [
@@ -4059,6 +4077,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title15",
       "art-168",
       "Artículo 168. Comercialización y transporte de los recu"
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title10",
+      "art-50",
+      "Artículo 50. Infracciones leves."
     ]
   ],
   "pisos": [
@@ -5243,6 +5267,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-29",
       "Artículo 29. Vicepresidencia de la mancomunidad."
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title5",
+      "art-57",
+      "Artículo 57. Causas de pérdida de la condición de perso"
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title8",
+      "art-100",
+      "Artículo 100. Servicio en otras administraciones públic"
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen excepcional de declaración responsa"
     ]
   ],
   "pignoracion": [
@@ -5693,6 +5735,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title11",
       "art-50",
       "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-49",
+      "Artículo 49. Condiciones generales de prestación del se"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-73",
+      "Artículo 73. Condiciones generales de prestación del se"
     ]
   ],
   "pinturas": [
@@ -7321,6 +7375,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-22",
       "Artículo 22. Funciones de los colegios profesionales."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title8",
+      "art-117",
+      "Artículo 117. Debate y votación."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title8",
+      "art-118",
+      "Artículo 118. Preguntas."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title1",
+      "art-13",
+      "Artículo 13. Caducidad del título habilitante."
     ]
   ],
   "pidieren": [
@@ -7575,6 +7647,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-78",
       "Artículo 78. El Plan personalizado de intervención soci"
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title2",
+      "art-10",
+      "Artículo 10. Prestación económica extraordinaria de com"
     ]
   ],
   "pirineos": [
@@ -8739,6 +8817,36 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-15",
       "Artículo 15. Modificación de la Ley 7/1995, de 6 de abr"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-14-2",
+      "Artículo 14 sexties. Bonificación autonómica por transm"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-19-ter",
+      "Artículo 19 ter. Bonificación autonómica por escrituras"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-32",
+      "Artículo 32. Reducción por adquisición de determinados "
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-47-bis",
+      "Artículo 47 bis. Reducción por adquisiciones de terreno"
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title4",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "pivat": [
@@ -10857,6 +10965,42 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title11",
       "art-60",
       "Artículo 60. Tipo de gravamen aplicable a las entregas,"
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title1",
+      "art-8",
+      "Artículo 8. Partes de la carretera: explanación, calzad"
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title3",
+      "art-31",
+      "Artículo 31. De los usos comunes compatibles."
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title3",
+      "art-27",
+      "Artículo 27. De los usos comunes compatibles."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-103",
+      "Artículo 103. Hecho imponible."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title4",
+      "art-180",
+      "Artículo 180. Concepto."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title4",
+      "art-183",
+      "Artículo 183. Fomento de la movilidad no motorizada."
     ]
   ],
   "pilas": [
@@ -11273,6 +11417,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title12",
       "art-116",
       "Artículo 116. Cebos y señuelos prohibidos."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title3",
+      "art-19",
+      "Artículo 19. Deberes de las empresas turísticas."
     ]
   ],
   "pidan": [
@@ -12923,6 +13079,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-29",
       "Artículo 29. Proyectos de aeropuertos y aeródromos de t"
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title6",
+      "art-59-bis",
+      "Artículo 59 bis."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-60",
+      "Artículo 60. Concepto y clasificación de las actividade"
     ]
   ],
   "pipa": [
@@ -13549,6 +13717,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title20",
       "art-20-4",
       "Artículo 20.1-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title4",
+      "art-24",
+      "Artículo 24. Los recursos turísticos."
     ]
   ],
   "pistas": [
@@ -13875,6 +14049,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title11",
       "art-392",
       "Artículo 392. Actos en espacios naturales protegidos o "
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title6",
+      "art-59-bis",
+      "Artículo 59 bis."
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title10",
+      "art-50",
+      "Artículo 50. Infracciones leves."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "pignorado": [
@@ -15265,6 +15457,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-102",
+      "Artículo 102. Medidas ambientales y de eficiencia en el"
     ]
   ],
   "picadas": [
@@ -16877,6 +17075,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title8",
       "art-8-5",
       "Artículo 8.1-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-88",
+      "Artículo 88. Disposición general."
     ]
   ],
   "pigmentos": [
@@ -16975,6 +17179,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "pirotecnica": [
@@ -18795,6 +19005,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title9",
       "art-39",
       "Artículo 39. Principios de buena regulación."
+    ],
+    [
+      "BOE-A-2023-13761",
+      "title1",
+      "art-14",
+      "Artículo 14. Reintegro de las prestaciones."
     ]
   ],
   "piadosas": [
@@ -19683,6 +19899,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 5/1986, de 28 de jul"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title3",
+      "art-11",
+      "Artículo 11. Naturaleza y contenido."
     ]
   ],
   "pizarras": [
@@ -20705,6 +20927,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "pireno": [
@@ -20977,6 +21205,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title13",
       "art-13-7",
       "Artículo 13.1-7 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title4",
+      "art-51",
+      "Artículo 51. Supuestos autorizables."
     ]
   ],
   "pielagos": [
@@ -21529,6 +21763,74 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title9",
       "art-333",
       "Artículo 333. Actuaciones exentas."
+    ]
+  ],
+  "piat": [
+    [
+      "BOE-A-2018-8950",
+      "title5",
+      "art-27",
+      "Artículo 27. Planes de ordenación de los recursos turís"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title1",
+      "art-5",
+      "Artículo 5. Ordenación de la oferta turística."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-50",
+      "Artículo 50. Requisitos para la comercialización."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-75",
+      "Artículo 75. Ordenación territorial de los recursos tur"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-89",
+      "Artículo 89. Excepción a la disposición general."
+    ]
+  ],
+  "pistrvc": [
+    [
+      "BOE-A-2014-7536",
+      "title4",
+      "art-185",
+      "Artículo 185. Instrumentos de planificación."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title4",
+      "art-186",
+      "Artículo 186. Concepto y naturaleza."
+    ]
+  ],
+  "pinbal": [
+    [
+      "BOE-A-2025-720",
+      "title2",
+      "art-8",
+      "Artículo 8. Consulta a sistemas electrónicos habilitado"
+    ],
+    [
+      "BOE-A-2025-720",
+      "title4",
+      "art-68",
+      "Artículo 68. Plataforma de Interoperabilidad de las Ill"
+    ]
+  ],
+  "pimeb": [
+    [
+      "BOE-A-2020-14467",
+      "title5",
+      "art-34",
+      "Artículo 34. Supresión del ingreso por anticipado en el"
     ]
   ]
 };

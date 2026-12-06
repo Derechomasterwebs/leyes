@@ -529,6 +529,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title9",
       "art-230",
       "Artículo 230. Abandono de buques, embarcaciones, vehícu"
+    ],
+    [
+      "BOE-A-2017-10493",
+      "title2",
+      "art-4",
+      "Artículo 4. Normas de protección del ámbito marino del "
     ]
   ],
   "fondeados": [
@@ -14531,6 +14537,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-34",
       "Artículo 34. Publicidad del informe ambiental estratégi"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title8",
+      "art-92",
+      "Artículo 92. Infracciones graves."
     ]
   ],
   "formativas": [
@@ -17797,6 +17809,66 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-9",
       "Artículo 9. Funciones del Gobierno de Canarias."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title3",
+      "art-26",
+      "Artículo 26. Sobre el despilfarro alimenticio."
+    ],
+    [
+      "BOE-A-2018-99",
+      "title2",
+      "art-6",
+      "Artículo 6. Modalidades de la cooperación internacional"
+    ],
+    [
+      "BOE-A-2026-15680",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2026-15680",
+      "title3",
+      "art-12",
+      "Artículo 12. Composición y funciones del Consejo de Diá"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title6",
+      "art-86",
+      "Artículo 86. Educación para el cambio climático."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title2",
+      "art-10",
+      "Artículo 10. Participación ciudadana y colaboración con"
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title4",
+      "art-32",
+      "Artículo 32. Creación y objetivo del Fondo para el fome"
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title4",
+      "art-35",
+      "Artículo 35. Creación y objetivo del Fondo para el fome"
+    ],
+    [
+      "BOE-A-2015-9726",
+      "title3",
+      "art-23",
+      "Artículo 23. Contenido del Plan nacional del asociacion"
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title4",
+      "art-50",
+      "Artículo 50. Principios generales."
     ]
   ],
   "fondo": [
@@ -27275,6 +27347,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-81",
       "Artículo 81. Patrimonio Bibliográfico."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title3",
+      "art-19",
+      "Artículo 19. Obligaciones."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title7",
+      "art-119",
+      "Artículo 119. Infracciones graves."
     ]
   ],
   "formados": [
@@ -27895,6 +27979,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-48",
       "Artículo 48. Definición."
+    ],
+    [
+      "BOE-A-2005-12100",
+      "title3",
+      "art-39",
+      "Artículo 39. Concepto."
     ]
   ],
   "foro": [
@@ -48917,6 +49007,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-113",
       "Artículo 113. Modificación de la tasa por los servicios"
+    ],
+    [
+      "BOE-A-2006-1775",
+      "title8",
+      "art-29",
+      "Artículo 29. Presentación y tramitación de las quejas y"
     ]
   ],
   "fomente": [
@@ -49237,6 +49333,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title3",
+      "art-36",
+      "Artículo 36. Competencias de la consejería que tiene as"
+    ],
+    [
+      "BOE-A-2008-10206",
+      "title1",
+      "art-2",
+      "Artículo 2. Normas subsidiarias y complementarias de pl"
     ]
   ],
   "formalizados": [
@@ -50109,6 +50217,30 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-52",
       "Artículo 52. Acta de inspección y publicidad."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title9",
+      "art-73",
+      "Artículo 73. Personal inspector."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title8",
+      "art-68",
+      "Artículo 68."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-116",
+      "Artículo 116. Actuaciones inspectoras."
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title5",
+      "art-39",
+      "Artículo 39. Reconocimiento extrajudicial de créditos."
     ]
   ],
   "foral": [
@@ -53833,6 +53965,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-7",
       "Artículo 7. Acción de la Administración Autonómica."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title5",
+      "art-51",
+      "Artículo 51. Objeto y finalidad."
     ]
   ],
   "foros": [
@@ -58381,6 +58519,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-64",
       "Artículo 64. Atribuciones del presidente o presidenta d"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-16",
+      "Artículo 16. Tipo de gravamen reducido aplicable a las "
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title8",
+      "art-81",
+      "Artículo 81. Inspección en materia turística."
     ]
   ],
   "formalizaran": [
@@ -59121,6 +59271,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title8",
       "art-92",
       "Artículo 92. Actas de inspección."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-7",
+      "Artículo 7. Deducción autonómica en concepto de inversi"
     ]
   ],
   "formulasen": [
@@ -59929,6 +60085,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-47",
       "Artículo 47. Ejercicio de la inspección ambiental."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title8",
+      "art-68",
+      "Artículo 68."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title4",
+      "art-50",
+      "Artículo 50. Revisiones técnicas periódicas de activida"
     ]
   ],
   "formularse": [
@@ -60911,6 +61079,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-118",
       "Artículo 118. Prevención y detección de la desescolariz"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
     ]
   ],
   "fortuitas": [
@@ -65747,6 +65921,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-49",
       "Artículo 49. Comercio."
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title10",
+      "art-50",
+      "Artículo 50. Infracciones leves."
     ]
   ],
   "formulase": [
@@ -67571,6 +67751,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-108",
       "Artículo 108."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-55",
+      "Artículo 55. Extinción."
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title7",
+      "art-91",
+      "Artículo 91. Cambio de adscripción del puesto de trabaj"
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title7",
+      "art-96-bis",
+      "Artículo 96 bis. Medidas de movilidad interadministrati"
     ]
   ],
   "formalizando": [
@@ -67917,6 +68115,120 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title2",
+      "art-21",
+      "Artículo 21. Comisión de Residuos de las Illes Balears."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title5",
+      "art-50",
+      "Artículo 50. Traslado de residuos."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-7-ter",
+      "Artículo 7 ter. Deducción por ocupación de puestos de t"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-59",
+      "Artículo 59. Pactos sucesorios aplicables en las islas "
+    ],
+    [
+      "BOE-A-2023-13761",
+      "title2",
+      "art-37",
+      "Artículo 37. La Comisión técnica de la renta social gar"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad de la ley."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias de los consejos insulares."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-27",
+      "Artículo 27. Registros de empresas, actividades y estab"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-64",
+      "Artículo 64. Oficinas de turismo."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-69",
+      "Artículo 69. Mallorca, Menorca, Ibiza/Eivissa y Forment"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-74",
+      "Artículo 74. Declaraciones de interés turístico."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-75",
+      "Artículo 75. Ordenación territorial de los recursos tur"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-91",
+      "Artículo 91. Gestión de las plazas dadas de baja defini"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title1",
+      "art-8",
+      "Artículo 8. Competencias de Formentera."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title4",
+      "art-186",
+      "Artículo 186. Concepto y naturaleza."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title3",
+      "art-40",
+      "Artículo 40. Las unidades territoriales."
+    ],
+    [
+      "BOE-A-2008-10206",
+      "title1",
+      "art-2",
+      "Artículo 2. Normas subsidiarias y complementarias de pl"
+    ],
+    [
+      "BOE-A-2025-720",
+      "title3",
+      "art-27",
+      "Artículo 27. Singularidad de Formentera en el Plan Dire"
+    ],
+    [
+      "BOE-A-1997-18197",
+      "title4",
+      "art-28",
+      "Artículo 28. Condiciones de la edificación."
     ]
   ],
   "fomentando": [
@@ -68953,6 +69265,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-78",
       "Artículo 78. Régimen del derecho a la protección del pe"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title2",
+      "art-40",
+      "Artículo 40. Modificación de la declaración ambiental e"
     ]
   ],
   "fotocopia": [
@@ -70085,6 +70403,72 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-82",
       "Artículo 82. Criterios de ordenación."
+    ],
+    [
+      "BOE-A-2018-99",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2018-99",
+      "title2",
+      "art-7",
+      "Artículo 7. Prioridades de la cooperación internacional"
+    ],
+    [
+      "BOE-A-2018-99",
+      "title3",
+      "art-26",
+      "Artículo 26. Participación de las cooperativas, las emp"
+    ],
+    [
+      "BOE-A-2018-99",
+      "title3",
+      "art-27",
+      "Artículo 27. Participación de las organizaciones sindic"
+    ],
+    [
+      "BOE-A-2026-15680",
+      "title4",
+      "art-15",
+      "Artículo 15. Apoyo y colaboración entre agentes público"
+    ],
+    [
+      "BOE-A-2026-15680",
+      "title4",
+      "art-16",
+      "Artículo 16. Reconocimiento del tercer sector social."
+    ],
+    [
+      "BOE-A-2026-15680",
+      "title5",
+      "art-20",
+      "Artículo 20. Informes de evaluación."
+    ],
+    [
+      "BOE-A-2026-15680",
+      "title5",
+      "art-22",
+      "Artículo 22. Financiación de las entidades representati"
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title4",
+      "art-36",
+      "Artículo 36. Criterios para el otorgamiento de ayudas."
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title4",
+      "art-41",
+      "Artículo 41. Creación y objetivo del Fondo para el fome"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-95",
+      "Artículo 95. Objetivos."
     ]
   ],
   "fortalezas": [
@@ -71205,6 +71589,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-110",
       "Artículo 110."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-111",
+      "Artículo 111. La Red de Vigilancia y Control de la Cali"
     ]
   ],
   "fotovoltaicas": [
@@ -71423,6 +71813,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title9",
       "art-332",
       "Artículo 332. Actuaciones sujetas a comunicación previa"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-44",
+      "Artículo 44. Preferencia de las energías renovables."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-55",
+      "Artículo 55. Aprovechamiento de los grandes aparcamient"
+    ],
+    [
+      "BOE-A-2014-655",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "fotovoltaico": [
@@ -71733,6 +72141,30 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-72",
       "Artículo 72. Instalaciones de energías renovables."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-3",
+      "Artículo 3. Deducción autonómica por determinadas inver"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title3",
+      "art-19",
+      "Artículo 19. Planificación de las instalaciones de ener"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-44",
+      "Artículo 44. Preferencia de las energías renovables."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-55",
+      "Artículo 55. Aprovechamiento de los grandes aparcamient"
     ]
   ],
   "fortuita": [
@@ -72103,6 +72535,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title7",
       "art-240",
       "Artículo 240. Formalización del acogimiento residencial"
+    ],
+    [
+      "BOE-A-2015-9726",
+      "title1",
+      "art-7",
+      "Artículo 7. Hoja de compromiso."
     ]
   ],
   "forestalmente": [
@@ -72709,6 +73147,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-62",
       "Artículo 62. Comité de nombramientos."
+    ],
+    [
+      "BOE-A-2020-11724",
+      "title7",
+      "art-39",
+      "Artículo 39. La potestad sancionadora."
     ]
   ],
   "formarlo": [
@@ -73183,6 +73627,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-48",
       "Artículo 48. Solar."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title3",
+      "art-21",
+      "Artículo 21. Protección del medio ambiente."
     ]
   ],
   "fomentandose": [
@@ -73203,6 +73653,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title8",
       "art-64",
       "Artículo 64. Procesos de participación."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-37",
+      "Artículo 37."
     ]
   ],
   "forrajes": [
@@ -73487,6 +73943,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-53",
       "Artículo 53. Infraestructuras de carga de vehículos con"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-59",
+      "Artículo 59. Limitación de combustibles menos respetuos"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-64",
+      "Artículo 64. Infraestructuras de recarga de vehículos e"
     ]
   ],
   "fosiles": [
@@ -73885,6 +74353,60 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-54",
       "Artículo 54. Transporte marítimo y puertos."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-41",
+      "Artículo 41. Instalaciones de distribución de energía t"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-42",
+      "Artículo 42. Sustitución de instalaciones y aparatos."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-44",
+      "Artículo 44. Preferencia de las energías renovables."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-53",
+      "Artículo 53. Generación en puntos de consumo aislados."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-59",
+      "Artículo 59. Limitación de combustibles menos respetuos"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title6",
+      "art-92",
+      "Artículo 92. Abandono de energías no renovables por par"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title6",
+      "art-95",
+      "Artículo 95. Vehículos de las administraciones públicas"
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-39",
+      "Artículo 39. Fomento de las energías renovables."
     ]
   ],
   "formador": [
@@ -74719,6 +75241,30 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-39",
       "Artículo 39. Procedimiento para la emisión de la autori"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-73",
+      "Artículo 73. Contenido y revisión de la autorización."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-84",
+      "Artículo 84. Contenido y revisión de la autorización."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-116",
+      "Artículo 116. Resolución del procedimiento y contenido "
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title7",
+      "art-61",
+      "Artículo 61. Inicio del procedimiento de declaración de"
     ]
   ],
   "foco": [
@@ -75135,6 +75681,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-125",
       "Artículo 125. Prevención y tratamiento."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-117",
+      "Artículo 117. Revisión de la autorización."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title3",
+      "art-29",
+      "Artículo 29. Recogida de residuos, preparación para la "
     ]
   ],
   "fortaleciendo": [
@@ -75293,6 +75851,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title7",
       "art-55",
       "Artículo 55. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-8272",
+      "title2",
+      "art-11",
+      "Artículo 11. De las denominaciones de calidad."
+    ],
+    [
+      "BOE-A-1999-8272",
+      "title2",
+      "art-12",
+      "Artículo 12. De los nombres de sistemas de producción y"
     ]
   ],
   "forzosamente": [
@@ -75379,6 +75949,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title8",
       "art-319",
       "Artículo 319. Supuestos expropiatorios."
+    ],
+    [
+      "BOE-A-2020-11724",
+      "title7",
+      "art-36",
+      "Artículo 36. Medios de ejecución forzosa."
     ]
   ],
   "foliado": [
@@ -77359,6 +77935,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-6",
       "Artículo 6. Registros radioeléctricos."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title8",
+      "art-122",
+      "Artículo 122. Libro de actas."
     ]
   ],
   "fondeara": [
@@ -77399,6 +77981,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-23-bis",
       "Artículo 23 bis."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-18",
+      "Artículo 18. Condiciones y requisitos generales de segu"
     ]
   ],
   "fondeadero": [
@@ -78287,6 +78875,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-25",
       "Artículo 25. Organización Territorial."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title5",
+      "art-66",
+      "Artículo 66. Elección de los miembros de los órganos de"
     ]
   ],
   "forzar": [
@@ -78373,6 +78967,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-28",
       "Artículo 28. Igualdad y no discriminación en el acceso "
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-143",
+      "Artículo 143. Deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-151",
+      "Artículo 151. Infracciones leves."
     ]
   ],
   "forrajeros": [
@@ -78817,6 +79423,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-28",
       "Artículo 28. Personal de radiocomunicaciones y servicio"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-114",
+      "Artículo 114. Medidas cautelares."
     ]
   ],
   "fosfatasa": [
@@ -78915,6 +79527,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-92",
       "Artículo 92. Publicidad dirigida a personas menores."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title3",
+      "art-12",
+      "Artículo 12. Programa de adaptación al cambio climático"
     ]
   ],
   "forjaron": [
@@ -79661,6 +80279,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-4",
       "Artículo 4. Deducciones autonómicas."
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title5",
+      "art-39",
+      "Artículo 39. Reconocimiento extrajudicial de créditos."
     ]
   ],
   "fondeos": [
@@ -79915,6 +80539,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-69",
       "Artículo 69. Consorcios y Convenios de reforestación y/"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-29",
+      "Artículo 29. Compensación de emisiones difusas."
     ]
   ],
   "forppa": [
@@ -80475,6 +81105,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-64",
       "Artículo 64. Órganos de contratación."
+    ],
+    [
+      "BOE-A-2015-9726",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "fogasa": [
@@ -81173,6 +81809,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-13",
       "Artículo 13. Principios de actuación."
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title1",
+      "art-5",
+      "Artículo 5. Acciones de fomento."
     ]
   ],
   "forestas": [
@@ -81447,6 +82089,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-97",
       "Artículo 97. Definición."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title2",
+      "art-12",
+      "Artículo 12. El patrimonio etnológico."
     ]
   ],
   "fobico": [
@@ -81621,6 +82269,38 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-97",
       "Artículo 97. Definición."
+    ]
+  ],
+  "fotocopiadora": [
+    [
+      "BOE-A-2019-5577",
+      "title3",
+      "art-24",
+      "Artículo 24. Regulación relativa a otros productos."
+    ]
+  ],
+  "formamos": [
+    [
+      "BOE-A-2023-4378",
+      "title6",
+      "art-86",
+      "Artículo 86. Educación para el cambio climático."
+    ]
+  ],
+  "folcloricos": [
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-60",
+      "Artículo 60. Concepto y clasificación de las actividade"
+    ]
+  ],
+  "fogaiba": [
+    [
+      "BOE-A-2025-720",
+      "title3",
+      "art-12",
+      "Artículo 12. Racionalización en la gestión del Registro"
     ]
   ]
 };

@@ -391,6 +391,12 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title9",
       "art-192",
       "Artículo 192. Autorización autonómica de las ECUs."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title8",
+      "art-92-bis",
+      "Artículo 92 bis. Obligaciones de las entidades colabora"
     ]
   ],
   "iet": [

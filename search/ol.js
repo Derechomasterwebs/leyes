@@ -1461,6 +1461,78 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title5",
       "art-15",
       "Artículo 15. Modificación de la Ley 7/1995, de 6 de abr"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-101",
+      "Artículo 101. Obligaciones de las personas titulares o "
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-109",
+      "Artículo 109. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-116",
+      "Artículo 116. Resolución del procedimiento y contenido "
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title1",
+      "art-5",
+      "Artículo 5. Determinaciones generales."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title3",
+      "art-30",
+      "Artículo 30. Compostaje doméstico y comunitario."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title6",
+      "art-52-bis",
+      "Artículo 52 bis. Exención de autorización para la valor"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title7",
+      "art-57",
+      "Artículo 57. Sostenibilidad e integración paisajística."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title5",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title6",
+      "art-67",
+      "Artículo 67. Solicitud de autorización de la actividad "
+    ],
+    [
+      "BOE-A-2014-655",
+      "title6",
+      "art-70",
+      "Artículo 70. Actividades no permanentes inocuas."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title6",
+      "art-71",
+      "Artículo 71. Actividades no permanentes de recorrido."
     ]
   ],
   "olvido": [
@@ -1499,6 +1571,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title3",
+      "art-49-ter",
+      "Artículo 49 ter. Tratamiento de datos personales en la "
     ]
   ],
   "olas": [
@@ -1615,6 +1693,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title4",
       "art-61",
       "Artículo 61. Salud y servicios sociales."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title5",
+      "art-74",
+      "Artículo 74. Salud pública."
     ]
   ],
   "oleoducto": [
@@ -1891,6 +1975,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title2",
       "art-6",
       "Artículo 6. Carácter multidimensional de la interoperab"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title2",
+      "art-10",
+      "Artículo 10. El patrimonio hidráulico y el agua."
     ]
   ],
   "olivenza": [
@@ -2763,6 +2853,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-8272",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "olavide": [

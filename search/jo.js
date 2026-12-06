@@ -4093,6 +4093,12 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title2",
       "art-12",
       "Artículo 12. Domicilio y ámbito territorial de actuació"
+    ],
+    [
+      "BOE-A-2025-720",
+      "title3",
+      "art-59",
+      "Artículo 59. Declaración de utilidad pública del derrib"
     ]
   ],
   "joiosa": [
@@ -4203,6 +4209,12 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2017-10493",
+      "title2",
+      "art-5",
+      "Artículo 5. Protección de las actividades salineras, ag"
     ]
   ],
   "jodar": [
@@ -4271,6 +4283,18 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title2",
       "art-12",
       "Artículo 12. Derechos de las personas destinatarias de "
+    ],
+    [
+      "BOE-A-2012-9062",
+      "title4",
+      "art-15",
+      "Artículo 15. Jóvenes emprendedores."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-21",
+      "Artículo 21. Medidas para la juventud."
     ]
   ],
   "jocs": [
@@ -4297,6 +4321,14 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title5",
       "art-71",
       "Artículo 71. Concepto."
+    ]
+  ],
+  "joventut": [
+    [
+      "BOE-A-2012-9062",
+      "title4",
+      "art-15",
+      "Artículo 15. Jóvenes emprendedores."
     ]
   ]
 };

@@ -5755,6 +5755,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-90",
       "Artículo 90."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title2",
+      "art-13",
+      "Artículo 13. Declaración de servicio público."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title11",
+      "art-196",
+      "Artículo 196. La iniciativa económica de las entidades "
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title11",
+      "art-197",
+      "Artículo 197. Requisitos para la prestación de servicio"
     ]
   ],
   "movimientos": [
@@ -9243,6 +9261,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-25",
       "Artículo 25. Servicios a prestar por las OGR."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title8",
+      "art-75",
+      "Artículo 75. Reparación del daño e indemnizaciones."
+    ],
+    [
+      "BOE-A-2026-15680",
+      "title4",
+      "art-18",
+      "Artículo 18. Promoción pública de la colaboración entre"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-98",
+      "Artículo 98. Movilización de recursos de las administra"
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-25",
+      "Artículo 25. Acceso a la vivienda."
     ]
   ],
   "modificara": [
@@ -10067,6 +10109,36 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-144",
       "Artículo 144. Elaboración y aprobación."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title2",
+      "art-35",
+      "Artículo 35. Propuesta final de plan o programa."
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title4",
+      "art-42",
+      "Artículo 42. Usos autorizables entre la calzada y la lí"
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title8",
+      "art-41-ter",
+      "Artículo 41 ter. Plan Especial de la Red de Áreas de Oc"
+    ],
+    [
+      "BOE-A-2014-655",
+      "title4",
+      "art-35",
+      "Artículo 35. Ejercicio de actividades permanentes."
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title7",
+      "art-91",
+      "Artículo 91. Cambio de adscripción del puesto de trabaj"
     ]
   ],
   "motor": [
@@ -11511,6 +11583,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-77",
       "Artículo 77. Obligaciones de los titulares de documento"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-146",
+      "Artículo 146. Defensa de las infraestructuras ferroviar"
     ]
   ],
   "motivo": [
@@ -21715,6 +21793,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-24",
       "Artículo 24. Adaptación de las instalaciones a la econo"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title3",
+      "art-12",
+      "Artículo 12. Programa de adaptación al cambio climático"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-145",
+      "Artículo 145. Fondo para la Transición Ecológica."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-103",
+      "Artículo 103. Instalaciones o construcciones indispensa"
     ]
   ],
   "modulos": [
@@ -36337,6 +36433,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-117",
       "Artículo 117."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title4",
+      "art-49",
+      "Artículo 49. De la revocación del certificado de seguri"
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificaciones de trazado por la realizaci"
+    ],
+    [
+      "BOE-A-2019-967",
+      "title4",
+      "art-23",
+      "Artículo 23. Carácter no vinculante del resultado del p"
     ]
   ],
   "modifican": [
@@ -37727,6 +37841,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-14",
       "Artículo 14. Modificación de la Ley 13/2007, de 17 de m"
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title6",
+      "art-63",
+      "Artículo 63. Infracciones leves."
+    ],
+    [
+      "BOE-A-2018-16342",
+      "title3",
+      "art-30",
+      "Artículo 30. Inicio y desarrollo de las actuaciones de "
+    ],
+    [
+      "BOE-A-2025-720",
+      "title6",
+      "art-107",
+      "Artículo 107. Cuantía de las sanciones pecuniarias."
     ]
   ],
   "montante": [
@@ -40037,6 +40169,36 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-161",
       "Artículo 161. Actuaciones en el supuesto de emergencia "
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title3",
+      "art-33",
+      "Artículo 33. Del uso y aprovechamiento especial recreat"
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title3",
+      "art-36",
+      "Artículo 36. Autorizaciones especiales de tránsito."
+    ],
+    [
+      "BOE-A-2023-13761",
+      "title4",
+      "art-90",
+      "Artículo 90. Tramitación."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title7",
+      "art-128-bis",
+      "Artículo 128 bis. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title2",
+      "art-10",
+      "Artículo 10. Prestación económica extraordinaria de com"
     ]
   ],
   "motivarlo": [
@@ -42643,6 +42805,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-56",
       "Artículo 56. Grupos políticos insulares."
+    ],
+    [
+      "BOE-A-1984-3460",
+      "title3",
+      "art-45",
+      "Art. 45."
+    ],
+    [
+      "BOE-A-1984-3460",
+      "title3",
+      "art-49",
+      "Art. 49."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title8",
+      "art-114",
+      "Artículo 114. Competencias de control."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title8",
+      "art-124",
+      "Artículo 124. Lenguas."
     ]
   ],
   "monumental": [
@@ -43739,6 +43925,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-5-bis",
       "Artículo 5 bis."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title7",
+      "art-66",
+      "Artículo 66."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-28",
+      "Artículo 28. Acceso a las tecnologías de la información"
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-38",
+      "Artículo 38. Impulso a la gestión forestal sostenible y"
     ]
   ],
   "montes": [
@@ -48149,6 +48353,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-58",
       "Artículo 58. Partenariado, patrocinio y mecenazgo en el"
+    ],
+    [
+      "BOE-A-2018-99",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "modifiquen": [
@@ -50791,6 +51001,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-152-ter",
       "Artículo 152 ter. Procedimiento de control financiero."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-92",
+      "Artículo 92. Procedimiento de licencia ambiental."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title3",
+      "art-91",
+      "Artículo 91. Plazo de resolución y notificación en los "
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title5",
+      "art-30",
+      "Artículo 30. Apoyo al desarrollo competitivo y sostenib"
+    ],
+    [
+      "BOE-A-2006-680",
+      "title2",
+      "art-6",
+      "Artículo 6. Carácter de los informes."
     ]
   ],
   "motivara": [
@@ -51291,6 +51525,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-74",
       "Artículo 74. Transferencia de documentos por traspaso d"
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title4",
+      "art-52",
+      "Artículo 52. Medidas provisionales y cautelares."
+    ],
+    [
+      "BOE-A-2023-13761",
+      "title2",
+      "art-39",
+      "Artículo 39. Infracciones graves."
+    ],
+    [
+      "BOE-A-2025-22026",
+      "title2",
+      "art-11",
+      "Artículo 11. Municipios que pueden acogerse."
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title5",
+      "art-39",
+      "Artículo 39. Reconocimiento extrajudicial de créditos."
     ]
   ],
   "movilizarlo": [
@@ -51361,6 +51619,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title11",
       "art-82",
       "Artículo 82. Repercusión de los costes."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title8",
+      "art-75",
+      "Artículo 75. Reparación del daño e indemnizaciones."
     ]
   ],
   "movilizado": [
@@ -54607,6 +54871,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title8",
       "art-320",
       "Artículo 320. Ocupación: requisitos en caso de urgencia"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-71-bis",
+      "Artículo 71 bis. Áreas territoriales de prestación conj"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-75",
+      "Artículo 75. Inspección."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title9",
+      "art-112",
+      "Artículo 112. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title3",
+      "art-22",
+      "Artículo 22. Movilidad temporal del personal estatutari"
     ]
   ],
   "motivando": [
@@ -54885,6 +55173,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-1991-13213",
+      "title2",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "monte": [
@@ -57361,6 +57655,48 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-39",
       "Artículo 39. Otras medidas de protección en determinada"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-126",
+      "Artículo 126. Restricciones de uso."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title11",
+      "art-190",
+      "Artículo 190. Enajenación de bienes históricos o artíst"
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title2",
+      "art-6-bis",
+      "Artículo 6 bis. Instrumentos de planeamiento de los esp"
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title4",
+      "art-11",
+      "Artículo 11. Categorías."
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title4",
+      "art-15",
+      "Artículo 15. Monumentos naturales."
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title4",
+      "art-28",
+      "Artículo 28. Instrumentos de planificación."
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title4",
+      "art-32",
+      "Artículo 32. Planes específicos de protección."
     ]
   ],
   "mobiliario": [
@@ -59147,6 +59483,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-112",
       "Artículo 112."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title2",
+      "art-9",
+      "Artículo 9. Régimen económico."
     ]
   ],
   "motorizados": [
@@ -59395,6 +59737,66 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title11",
       "art-395",
       "Artículo 395. Personas responsables."
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title3",
+      "art-31",
+      "Artículo 31. De los usos comunes compatibles."
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title3",
+      "art-36",
+      "Artículo 36. Autorizaciones especiales de tránsito."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title3",
+      "art-23",
+      "Artículo 23. El uso público sostenible y actividades co"
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title3",
+      "art-27",
+      "Artículo 27. De los usos comunes compatibles."
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title3",
+      "art-30",
+      "Artículo 30. Circulación de vehículos a motor no agríco"
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title3",
+      "art-35",
+      "Artículo 35. Prohibiciones."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-74-bis",
+      "Artículo 74 bis. Autorizaciones."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title4",
+      "art-180",
+      "Artículo 180. Concepto."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title4",
+      "art-185",
+      "Artículo 185. Instrumentos de planificación."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title2",
+      "art-7-bis",
+      "Artículo 7 bis."
     ]
   ],
   "moldes": [
@@ -60219,6 +60621,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-6",
       "Artículo 6. Precio máximo de referencia."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title6",
+      "art-95",
+      "Artículo 95. Vehículos de las administraciones públicas"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-103",
+      "Artículo 103. Hecho imponible."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "modificase": [
@@ -60341,6 +60761,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title2",
+      "art-23",
+      "Artículo 23. Modificaciones del trazado."
     ]
   ],
   "monopolisticas": [
@@ -61873,6 +62299,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-13",
       "Artículo 13. Formación necesaria para el ejercicio de l"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-61",
+      "Artículo 61. Centros turísticos de recreo, deportivos, "
     ]
   ],
   "monitoras": [
@@ -62815,6 +63247,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-86",
       "Artículo 86. Evaluación ambiental estratégica."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-35",
+      "Artículo 35. Promoción del turismo sostenible."
     ]
   ],
   "mojones": [
@@ -62955,6 +63393,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title10",
       "art-101",
       "Artículo 101. Conductas constitutivas de infracción."
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title2",
+      "art-16",
+      "Artículo 16. Amojonamiento."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title2",
+      "art-12",
+      "Artículo 12. El patrimonio etnológico."
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title2",
+      "art-15",
+      "Artículo 15. Amojonamiento."
     ]
   ],
   "morado": [
@@ -63421,6 +63877,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-30",
       "Artículo 30. Modulación de la docencia de las personas "
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-57",
+      "Artículo 57. Gestión de la demanda."
     ]
   ],
   "motivaba": [
@@ -65609,6 +66071,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-61",
       "Artículo 61. Principios de actuación para la promoción "
+    ],
+    [
+      "BOE-A-2006-1775",
+      "title2",
+      "art-9",
+      "Artículo 9. Momentos para la evaluación."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title6",
+      "art-64",
+      "Artículo 64. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-60",
+      "Artículo 60. Promoción de la movilidad sostenible."
     ]
   ],
   "modernizar": [
@@ -65713,6 +66193,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title4",
+      "art-37",
+      "Artículo 37. Creación y objetivo del Fondo para el fome"
+    ],
+    [
+      "BOE-A-2025-720",
+      "title1",
+      "art-2",
+      "Artículo 2. Deber general de promoción de la simplifica"
     ]
   ],
   "moratorias": [
@@ -66757,6 +67249,48 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-29",
       "Artículo 29. Protección de la infancia, la adolescencia"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-3-bis",
+      "Artículo 3 bis. Deducción autonómica por el arrendamien"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-4",
+      "Artículo 4. Deducción por gastos de adquisición de libr"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-6-bis",
+      "Artículo 6 bis. Deducción por gastos relativos a los de"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-6-ter",
+      "Artículo 6 ter. Deducción por nacimiento."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-6-quater",
+      "Artículo 6 quater. Deducción por adopción."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-10",
+      "Artículo 10. Tipos de gravamen generales en operaciones"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-17",
+      "Artículo 17. Tipos de gravamen reducidos en determinada"
     ]
   ],
   "morbilidad": [
@@ -67529,6 +68063,48 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title11",
       "art-58",
       "Artículo 58. Tipos de gravamen aplicables a las operaci"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-3-bis",
+      "Artículo 3 bis. Deducción autonómica por el arrendamien"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-4",
+      "Artículo 4. Deducción por gastos de adquisición de libr"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-6-bis",
+      "Artículo 6 bis. Deducción por gastos relativos a los de"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-10",
+      "Artículo 10. Tipos de gravamen generales en operaciones"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-17",
+      "Artículo 17. Tipos de gravamen reducidos en determinada"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-48",
+      "Artículo 48. Reducción por adquisición de vivienda habi"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-50",
+      "Artículo 50. Reducción en las donaciones dinerarias a f"
     ]
   ],
   "montacargas": [
@@ -68689,6 +69265,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title11",
       "art-60",
       "Artículo 60. Tipo de gravamen aplicable a las entregas,"
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title5",
+      "art-33",
+      "Artículo 33. Beneficios fiscales aplicables a tasas por"
     ]
   ],
   "moto": [
@@ -69453,6 +70035,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-153",
       "Artículo 153. Ordenanzas municipales de urbanización y "
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-24",
+      "Artículo 24. Tráfico y exclusividad de tráfico."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title2",
+      "art-31",
+      "Artículo 31. Criterios para la planificación."
     ]
   ],
   "mostrasen": [
@@ -70237,6 +70831,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-62",
       "Artículo 62. Usos, actividades y construcciones de inte"
+    ],
+    [
+      "BOE-A-2014-655",
+      "title1",
+      "art-11",
+      "Artículo 11. Modificaciones de las actividades."
     ]
   ],
   "molestias": [
@@ -70821,6 +71421,96 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-37",
       "Artículo 37. Concepto y objeto."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title1",
+      "art-5",
+      "Artículo 5. Determinaciones generales."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title6",
+      "art-52-bis",
+      "Artículo 52 bis. Exención de autorización para la valor"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title7",
+      "art-119",
+      "Artículo 119. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-62",
+      "Artículo 62. Condiciones generales de prestación."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-96",
+      "Artículo 96. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title2",
+      "art-19",
+      "Artículo 19. Derecho de admisión."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title2",
+      "art-25",
+      "Artículo 25. Horario general de las actividades permane"
+    ],
+    [
+      "BOE-A-2014-655",
+      "title4",
+      "art-50",
+      "Artículo 50. Revisiones técnicas periódicas de activida"
+    ],
+    [
+      "BOE-A-2014-655",
+      "title6",
+      "art-67",
+      "Artículo 67. Solicitud de autorización de la actividad "
+    ],
+    [
+      "BOE-A-2014-655",
+      "title6",
+      "art-70",
+      "Artículo 70. Actividades no permanentes inocuas."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title6",
+      "art-71",
+      "Artículo 71. Actividades no permanentes de recorrido."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title8",
+      "art-83",
+      "Artículo 83. Atribuciones en la vigilancia, el control "
+    ],
+    [
+      "BOE-A-2014-655",
+      "title9",
+      "art-108",
+      "Artículo 108. Circunstancias agravantes, atenuantes y m"
+    ],
+    [
+      "BOE-A-2014-655",
+      "title9",
+      "art-109",
+      "Artículo 109. Clausura de actividades."
     ]
   ],
   "mostrar": [
@@ -71561,6 +72251,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title8",
       "art-105",
       "Artículo 105. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-9726",
+      "title3",
+      "art-15",
+      "Artículo 15. La relación de la Administración de la Gen"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-15",
+      "Artículo 15. Deberes de los usuarios del transporte púb"
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title9",
+      "art-134",
+      "Artículo 134. Infracciones leves."
     ]
   ],
   "monodosis": [
@@ -71599,6 +72307,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-41",
       "Artículo 41. Preparación para la reutilización, recicla"
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title3",
+      "art-23",
+      "Artículo 23. Regulación relativa a los productos de un "
     ]
   ],
   "monoxido": [
@@ -72075,6 +72789,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title8",
       "art-50",
       "Artículo 50. Deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-143",
+      "Artículo 143. Deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title4",
+      "art-43",
+      "Artículo 43. Declaración responsable de inicio y ejerci"
     ]
   ],
   "modificarlo": [
@@ -72173,6 +72899,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-116",
       "Artículo 116. Revisión del plan de protección."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "modal": [
@@ -73287,6 +74019,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-53",
       "Artículo 53. De las actuaciones e intervenciones sobre "
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-20",
+      "Artículo 20. Acceso a los servicios de justicia próxima"
     ]
   ],
   "modulados": [
@@ -73563,6 +74301,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-68",
       "Artículo 68. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-34",
+      "Artículo 34. Cuota íntegra corregida."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-52",
+      "Artículo 52. Cuota íntegra corregida."
     ]
   ],
   "modulaciones": [
@@ -75265,6 +76015,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-5",
       "Artículo 5. Instalación y puesta en servicio."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "motosharing": [
@@ -75311,6 +76067,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-47",
       "Artículo 47. Medidas en relación con el transporte y la"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-60",
+      "Artículo 60. Promoción de la movilidad sostenible."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title4",
+      "art-183",
+      "Artículo 183. Fomento de la movilidad no motorizada."
     ]
   ],
   "modificandolas": [
@@ -76543,6 +77311,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-178",
       "Artículo 178. Zonificación de los planes de ordenación "
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-42",
+      "Artículo 42. Instrumentos de planeamiento en los munici"
+    ],
+    [
+      "BOE-A-1997-18197",
+      "title4",
+      "art-28",
+      "Artículo 28. Condiciones de la edificación."
     ]
   ],
   "modificarlas": [
@@ -76665,6 +77445,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title9",
       "art-132",
       "Artículo 132. Medidas de urgencia."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-61",
+      "Artículo 61. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title5",
+      "art-38",
+      "Artículo 38. Medidas de conservación en la red «Natura "
     ]
   ],
   "motorizadas": [
@@ -76721,6 +77513,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-63",
       "Artículo 63. Modificación de la Ley 48/1960, de 21 de j"
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title3",
+      "art-29",
+      "Artículo 29. Del uso y aprovechamiento especial recreat"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-61",
+      "Artículo 61. Movilidad sostenible en las áreas generado"
     ]
   ],
   "modificare": [
@@ -77877,6 +78687,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-15",
       "Artículo 15. Del depósito, traslado y destino de restos"
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title5",
+      "art-52",
+      "Artículo 52. Procedimiento de notificación de incidente"
     ]
   ],
   "monomarentales": [
@@ -78709,6 +79525,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-108",
       "Artículo 108. Zonificación."
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title4",
+      "art-14",
+      "Artículo 14. Reservas naturales."
     ]
   ],
   "motociclismo": [
@@ -79241,6 +80063,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-176",
       "Artículo 176. Protección de espacios naturales y declar"
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title4",
+      "art-14",
+      "Artículo 14. Reservas naturales."
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title3",
+      "art-17",
+      "Artículo 17. Personal laboral fijo."
     ]
   ],
   "monitorizada": [
@@ -79319,6 +80153,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title11",
       "art-74",
       "Artículo 74. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title3",
+      "art-25",
+      "Artículo 25. Financiación de las actuaciones."
+    ],
+    [
+      "BOE-A-1991-13213",
+      "title3",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-2026-15680",
+      "title4",
+      "art-18",
+      "Artículo 18. Promoción pública de la colaboración entre"
     ]
   ],
   "momentaneas": [
@@ -79423,6 +80275,42 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title10",
       "art-194",
       "Artículo 194. Modificación de la Ley 12/2006 (Medioambi"
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title3",
+      "art-32",
+      "Artículo 32. De los usos comunes complementarios."
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title3",
+      "art-43",
+      "Artículo 43. Prohibiciones especiales."
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title3",
+      "art-28",
+      "Artículo 28. De los usos comunes complementarios."
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title3",
+      "art-29",
+      "Artículo 29. Del uso y aprovechamiento especial recreat"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title4",
+      "art-182",
+      "Artículo 182. Objetivos."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title2",
+      "art-7-bis",
+      "Artículo 7 bis."
     ]
   ],
   "monitorizado": [
@@ -79689,6 +80577,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-10493",
+      "title2",
+      "art-5",
+      "Artículo 5. Protección de las actividades salineras, ag"
     ]
   ],
   "montado": [
@@ -80977,6 +81871,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-53",
       "Artículo 53. De las actuaciones e intervenciones sobre "
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title5",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-1997-18197",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación."
     ]
   ],
   "molinos": [
@@ -81027,6 +81933,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-74",
       "Artículo 74. Bienes del patrimonio etnográfico."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title2",
+      "art-10",
+      "Artículo 10. El patrimonio hidráulico y el agua."
     ]
   ],
   "modelaciones": [
@@ -81171,6 +82083,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title2",
+      "art-6",
+      "Artículo 6. Elementos de la Huerta de València."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title2",
+      "art-8",
+      "Artículo 8. El Tribunal de las Aguas de la Vega de Valè"
     ]
   ],
   "motilla": [
@@ -82063,6 +82987,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title3",
+      "art-43",
+      "Artículo 43. Prohibiciones especiales."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-68",
+      "Artículo 68. Definiciones."
     ]
   ],
   "motocultor": [
@@ -82793,6 +83729,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title5",
+      "art-77",
+      "Artículo 77. Biodiversidad y sector forestal."
     ]
   ],
   "morcajo": [
@@ -83375,6 +84317,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title9",
       "art-106",
       "Artículo 106. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-116",
+      "Artículo 116. Resolución del procedimiento y contenido "
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-143",
+      "Artículo 143. Deberes de los usuarios."
     ]
   ],
   "moverlos": [
@@ -83681,6 +84635,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-110",
       "Artículo 110. Actividades y ocupaciones sujetas a autor"
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title3",
+      "art-39",
+      "Artículo 39. Concesiones de uso de terrenos de vías pec"
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title3",
+      "art-29",
+      "Artículo 29. Del uso y aprovechamiento especial recreat"
     ]
   ],
   "mortero": [
@@ -83697,6 +84663,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-6",
       "Artículo 6. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-58",
+      "Artículo 58. Biocombustibles."
     ]
   ],
   "montaran": [
@@ -84425,6 +85397,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-12",
       "Artículo 12. Material náutico."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-53",
+      "Artículo 53. Concepto."
     ]
   ],
   "motorizacion": [
@@ -85105,6 +86083,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title2",
+      "art-23",
+      "Artículo 23. Modificaciones del trazado."
     ]
   ],
   "monoposicion": [
@@ -85267,6 +86251,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-6",
       "Artículo 6. Tramitación simplificada de actuaciones de "
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-78",
+      "Artículo 78. Reconversión y cambio de uso a residencial"
     ]
   ],
   "monetizara": [
@@ -85333,6 +86323,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-143",
+      "Artículo 143. Deberes de los usuarios."
     ]
   ],
   "morsas": [
@@ -85737,6 +86733,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-42",
       "Artículo 42. Publicidad y letreros informativos e indic"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "montejicar": [
@@ -86069,6 +87071,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-97",
       "Artículo 97. Definición."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-37",
+      "Artículo 37. Apoyo a la cadena de valor agroalimentaria"
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-38",
+      "Artículo 38. Impulso a la gestión forestal sostenible y"
     ]
   ],
   "molt": [
@@ -86123,6 +87137,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-10",
       "Artículo 10. Fomento de la construcción de viviendas su"
+    ],
+    [
+      "BOE-A-2024-15001",
+      "title1",
+      "articulo-tercero-incremento-de-edificabilidad-y-densidad-en-",
+      "Artículo tercero. Incremento de edificabilidad y densid"
     ]
   ],
   "mom": [
@@ -86131,6 +87151,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-43-bis",
       "Artículo 43 bis. Base imponible."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-106",
+      "Artículo 106. Base imponible."
     ]
   ],
   "momentaneos": [
@@ -86145,6 +87171,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-49",
       "Artículo 49. Contenido de la licencia ambiental."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-93",
+      "Artículo 93. Contenido de la licencia ambiental."
     ]
   ],
   "moi": [
@@ -86585,6 +87617,42 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-32",
       "Artículo 32. Beneficios de las viviendas asequibles inc"
+    ],
+    [
+      "BOE-A-2024-15001",
+      "title1",
+      "articulo-segundo-regimen-especial-de-cambio-de-uso-en-los-su",
+      "Artículo segundo. Régimen especial de cambio de uso en "
+    ],
+    [
+      "BOE-A-2024-15001",
+      "title1",
+      "articulo-tercero-incremento-de-edificabilidad-y-densidad-en-",
+      "Artículo tercero. Incremento de edificabilidad y densid"
+    ]
+  ],
+  "monasterios": [
+    [
+      "BOE-A-2018-5394",
+      "title2",
+      "art-11",
+      "Artículo 11. El patrimonio arquitectónico."
+    ]
+  ],
+  "mobilidad": [
+    [
+      "BOE-A-2008-10206",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento de tramitación y aprobación d"
+    ]
+  ],
+  "movilidades": [
+    [
+      "BOE-A-2020-14467",
+      "title3",
+      "art-22",
+      "Artículo 22. Movilidad temporal del personal estatutari"
     ]
   ]
 };

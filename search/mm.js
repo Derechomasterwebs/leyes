@@ -155,6 +155,12 @@ window.BOE_SEARCH_SHARDS["mm"] = {
       "title6",
       "art-43-bis",
       "Artículo 43 bis. Base imponible."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-106",
+      "Artículo 106. Base imponible."
     ]
   ]
 };

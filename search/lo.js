@@ -6367,6 +6367,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title8",
       "art-36",
       "Artículo 36. Publicidad."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title5",
+      "art-34",
+      "Artículo 34. La marca «Comunitat Valenciana»."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-69",
+      "Artículo 69. Mallorca, Menorca, Ibiza/Eivissa y Forment"
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title4",
+      "art-36",
+      "Artículo 36. Normas en materia de publicidad."
     ]
   ],
   "lotes": [
@@ -7849,6 +7867,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-24",
       "Artículo 24. Señalización."
+    ],
+    [
+      "BOE-A-1991-13213",
+      "title4",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title5",
+      "art-80",
+      "Artículo 80. Huella hídrica. Registro de Huella Hídrica"
     ]
   ],
   "localizara": [
@@ -8069,6 +8099,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-48",
       "Artículo 48. Derecho de información de las personas int"
+    ],
+    [
+      "BOE-A-2018-99",
+      "title2",
+      "art-8",
+      "Artículo 8. Transparencia, rendición de cuentas y evalu"
     ]
   ],
   "logicos": [
@@ -8257,6 +8293,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-15",
       "Artículo 15. Modificación de la Ley 7/1995, de 6 de abr"
+    ],
+    [
+      "BOE-A-2005-12100",
+      "title4",
+      "art-52",
+      "Artículo 52. Tecnologías de la información y la comunic"
     ]
   ],
   "logico": [
@@ -8361,6 +8403,30 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-39",
       "Artículo 39. Secreto de las comunicaciones."
+    ],
+    [
+      "BOE-A-2018-16342",
+      "title3",
+      "art-17",
+      "Artículo 17. Descripción del sistema."
+    ],
+    [
+      "BOE-A-2018-16342",
+      "title3",
+      "art-20",
+      "Artículo 20. El sistema lógico e informático de procesa"
+    ],
+    [
+      "BOE-A-2018-16342",
+      "title3",
+      "art-25",
+      "Artículo 25. Compatibilidad, desarrollo, explotación y "
+    ],
+    [
+      "BOE-A-2018-16342",
+      "title3",
+      "art-31",
+      "Artículo 31. Tramitación de las alertas por parte de la"
     ]
   ],
   "logicas": [
@@ -11935,6 +12001,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-15",
       "Artículo 15. Régimen jurídico del personal."
+    ],
+    [
+      "BOE-A-1991-13213",
+      "title2",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "logra": [
@@ -11991,6 +12063,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-46",
       "Artículo 46. Funcionamiento del Pleno del Consejo Gener"
+    ],
+    [
+      "BOE-A-1984-3460",
+      "title1",
+      "art-2",
+      "Art. 2."
     ]
   ],
   "lograrse": [
@@ -12155,6 +12233,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objetivo y fines."
+    ],
+    [
+      "BOE-A-2025-22026",
+      "title2",
+      "art-14",
+      "Artículo 14. Requisitos de los proyectos residenciales "
+    ],
+    [
+      "BOE-A-2008-8768",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales de organización y actu"
     ]
   ],
   "logisticas": [
@@ -12481,6 +12571,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-85",
       "Artículo 85. Instalaciones ferroviarias privadas de mer"
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title6",
+      "art-55",
+      "Artículo 55."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-26",
+      "Artículo 26. Seguridad y respuesta ante las emergencias"
     ]
   ],
   "logren": [
@@ -13133,6 +13235,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-55",
       "Artículo 55. Tramitación del planeamiento."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title5",
+      "art-33",
+      "Artículo 33. Los productos turísticos y marcas turístic"
     ]
   ],
   "localidades": [
@@ -14259,6 +14367,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-89",
       "Artículo 89. Figuras de protección."
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title5",
+      "art-39",
+      "Artículo 39. Evaluación de repercusiones."
     ]
   ],
   "lograre": [
@@ -14485,6 +14599,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-46",
       "Artículo 46. Funcionamiento del Consejo Rector."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "longitudinal": [
@@ -14775,6 +14895,42 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title1",
+      "art-6",
+      "Artículo 6. Clases de carreteras."
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title1",
+      "art-8",
+      "Artículo 8. Partes de la carretera: explanación, calzad"
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title2",
+      "art-20",
+      "Artículo 20. Procedimiento de aprobación de los estudio"
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title2",
+      "art-13",
+      "Artículo 13. Clasificación y sus efectos."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-174",
+      "Artículo 174. Itinerario y requisitos."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "logros": [
@@ -16607,6 +16763,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title10",
       "art-353",
       "Artículo 353. Incoación."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title7",
+      "art-62",
+      "Artículo 62. Recuperación voluntaria."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title7",
+      "art-63",
+      "Artículo 63. Declaración de suelos contaminados."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title7",
+      "art-66",
+      "Artículo 66. Declaración de suelo degradado."
     ]
   ],
   "losas": [
@@ -16633,6 +16807,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-34",
       "Artículo 34. La línea límite de edificación."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-133",
+      "Artículo 133. Límite de edificación."
     ]
   ],
   "locomotora": [
@@ -16787,6 +16967,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title10",
       "art-65",
       "Artículo 65. Infracciones leves."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title6",
+      "art-63",
+      "Artículo 63. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-151",
+      "Artículo 151. Infracciones leves."
     ]
   ],
   "lodos": [
@@ -17029,6 +17221,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-16",
       "Artículo 16. Contenido del Plan Director de Depuración "
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title2",
+      "art-17",
+      "Artículo 17. Contenido de los planes directores sectori"
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title6",
+      "art-56",
+      "Artículo 56. Uso de los lodos en el sector agrario."
     ]
   ],
   "logran": [
@@ -17171,6 +17375,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-28",
       "Artículo 28. Competencias de la Generalitat."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-127",
+      "Artículo 127. Ordenación territorial y urbanística."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-42",
+      "Artículo 42. Instrumentos de planeamiento en los munici"
     ]
   ],
   "lo3": [
@@ -18137,6 +18353,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-10",
       "Artículo 10. Retribución anual de la actividad de distr"
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title9",
+      "art-121",
+      "Artículo 121. Estructura de las retribuciones."
     ]
   ],
   "localiza": [
@@ -19035,6 +19257,60 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title1",
+      "art-6",
+      "Artículo 6. Clases de carreteras."
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title1",
+      "art-8",
+      "Artículo 8. Partes de la carretera: explanación, calzad"
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title4",
+      "art-39",
+      "Artículo 39. Servicios públicos de interés general."
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title4",
+      "art-40",
+      "Artículo 40. Usos autorizables en la zona de dominio pú"
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title4",
+      "art-41",
+      "Artículo 41. Usos autorizables en la zona de servidumbr"
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-158",
+      "Artículo 158. Definiciones."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title4",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "locucion": [
@@ -19525,6 +19801,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-651",
       "Artículo 651-1. Devengo."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-62",
+      "Artículo 62. Base imponible."
     ]
   ],
   "locuciones": [
@@ -19659,6 +19941,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-4",
       "Artículo 4. Calidad de la prestación y evaluación del s"
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title9",
+      "art-121",
+      "Artículo 121. Estructura de las retribuciones."
     ]
   ],
   "lonas": [
@@ -20109,6 +20397,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title6",
+      "art-62",
+      "Artículo 62."
     ]
   ],
   "localizaron": [
@@ -21465,6 +21759,22 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-138",
       "Artículo 138. Estándares en suelo urbano no consolidado"
+    ]
+  ],
+  "lobbys": [
+    [
+      "BOE-A-2012-9062",
+      "title5",
+      "art-21",
+      "Artículo 21. Agrupaciones de interés estratégico para e"
+    ]
+  ],
+  "lobbistas": [
+    [
+      "BOE-A-2019-967",
+      "title2",
+      "art-13",
+      "Artículo 13. Códigos específicos de conducta."
     ]
   ]
 };

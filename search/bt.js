@@ -35,6 +35,12 @@ window.BOE_SEARCH_SHARDS["bt"] = {
       "title2",
       "art-24",
       "Artículo 24. Principios del sistema de selección."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-110",
+      "Artículo 110. Caducidad."
     ]
   ],
   "bto": [

@@ -2617,6 +2617,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title2",
       "art-9",
       "Artículo 9. Publicidad de la calificación de las pelícu"
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title3",
+      "art-13",
+      "Artículo 13. Publicidad de la calificación de las obras"
     ]
   ],
   "iconografica": [
@@ -2737,6 +2743,14 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title2",
       "art-24",
       "Artículo 24. Señalización."
+    ]
+  ],
+  "iconografico": [
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-67",
+      "Artículo 67. Señalización turística."
     ]
   ]
 };

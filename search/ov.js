@@ -1938,5 +1938,13 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "art-118",
       "Artículo 118. Distancias de pesca."
     ]
+  ],
+  "overbooking": [
+    [
+      "BOE-A-2018-8950",
+      "title3",
+      "art-20",
+      "Artículo 20. Overbooking o sobreventa."
+    ]
   ]
 };

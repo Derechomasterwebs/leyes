@@ -749,6 +749,18 @@ window.BOE_SEARCH_SHARDS["xv"] = {
       "title9",
       "art-44",
       "Artículo 44. Modificación del texto refundido de las di"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-105",
+      "Artículo 105. Exenciones."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-108",
+      "Artículo 108. Bonificaciones."
     ]
   ]
 };

@@ -217,6 +217,12 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title3",
       "art-72",
       "Artículo 72. Instalaciones de energías renovables."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title3",
+      "art-19",
+      "Artículo 19. Planificación de las instalaciones de ener"
     ]
   ],
   "eolicidad": [

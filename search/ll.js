@@ -8779,6 +8779,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-5",
       "Artículo 5. Deberes de la Administración Autonómica de "
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title5",
+      "art-145",
+      "Artículo 145. Distintivo de calidad ambiental de la Adm"
+    ],
+    [
+      "BOE-A-1984-3460",
+      "title4",
+      "art-69",
+      "Art. 69."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-122",
+      "Artículo 122. Modalidades de gestión."
     ]
   ],
   "llevan": [
@@ -10475,6 +10493,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-53",
       "Artículo 53. Atribuciones del Pleno."
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title2",
+      "art-11",
+      "Artículo 11. Medidas extraordinarias en materia de sele"
     ]
   ],
   "llegue": [
@@ -13687,6 +13711,42 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-20",
       "Artículo 20. Modificación de la Ley 1/2010, de 26 de fe"
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title9",
+      "art-150",
+      "Artículo 150. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title11",
+      "art-186",
+      "Artículo 186. Cesiones gratuitas."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-75",
+      "Artículo 75. Ordenación territorial de los recursos tur"
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title7",
+      "art-78",
+      "Artículo 78. Régimen de la autorización administrativa "
+    ],
+    [
+      "BOE-A-2014-655",
+      "title4",
+      "art-50",
+      "Artículo 50. Revisiones técnicas periódicas de activida"
+    ],
+    [
+      "BOE-A-2014-655",
+      "title6",
+      "art-64",
+      "Artículo 64. Documentación de la cual debe disponerse o"
     ]
   ],
   "llegasen": [
@@ -15969,6 +16029,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-16",
       "Artículo 16. Atención sanitaria de menores."
+    ],
+    [
+      "BOE-A-2017-7170",
+      "title5",
+      "art-21",
+      "Artículo 21. Previsión presupuestaria."
     ]
   ],
   "llevaron": [
@@ -16825,6 +16891,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title15",
       "art-166",
       "Artículo 166. Autorizaciones de explotaciones de acuicu"
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-16",
+      "Artículo 16. Acceso a la educación pública."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-21",
+      "Artículo 21. Medidas para la juventud."
     ]
   ],
   "llegaren": [
@@ -17209,6 +17287,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-41",
       "Artículo 41. L'Acadèmia Valenciana de la Llengua."
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title1",
+      "art-8",
+      "Artículo 8. Fondo Documental y Catálogo de Vías Pecuari"
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title2",
+      "art-21",
+      "Artículo 21. Procedimiento para el cambio de denominaci"
     ]
   ],
   "llevarlo": [
@@ -18233,6 +18323,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-69",
       "Artículo 69. Educación y capacitación frente al cambio "
+    ],
+    [
+      "BOE-A-2008-19526",
+      "title2",
+      "art-6",
+      "Artículo 6. Suplencia y sustitución."
     ]
   ],
   "llamamientos": [
@@ -19275,6 +19371,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-33",
       "Artículo 33. Sistema Canario Unificado de Información."
+    ],
+    [
+      "BOE-A-2019-967",
+      "title2",
+      "art-11",
+      "Artículo 11. Adscripción y rendición de cuentas."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title2",
+      "art-21",
+      "Artículo 21. Prestaciones técnicas."
+    ],
+    [
+      "BOE-A-2008-8768",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones de la Agencia Tributaria."
     ]
   ],
   "llamados": [
@@ -20675,6 +20789,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title10",
       "art-174",
       "Artículo 174. Relación entre las faltas y las sanciones"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-93",
+      "Artículo 93. Definiciones."
     ]
   ],
   "llamaran": [
@@ -21089,6 +21209,30 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-39",
       "Artículo 39."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-66",
+      "Artículo 66. Desarrollo de la prestación de servicios t"
+    ],
+    [
+      "BOE-A-2014-655",
+      "title8",
+      "art-85",
+      "Artículo 85. Inspección y control."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title8",
+      "art-88",
+      "Artículo 88. Control de las revisiones periódicas."
     ]
   ],
   "llevare": [
@@ -21357,6 +21501,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-27",
       "Artículo 27. Periodo impositivo y devengo del impuesto."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title11",
+      "art-189",
+      "Artículo 189. Permutas."
     ]
   ],
   "llevarlos": [
@@ -22321,6 +22471,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-14",
       "Artículo 14. Centros de concentración."
+    ],
+    [
+      "BOE-A-2012-9062",
+      "title2",
+      "art-7",
+      "Artículo 7. Adaptación de la normativa autonómica."
     ]
   ],
   "llenadores": [
@@ -23133,6 +23289,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-69",
       "Artículo 69. Procedimiento."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-35",
+      "Artículo 35. Establecimientos de alojamiento turístico "
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-42",
+      "Artículo 42. Categorías."
     ]
   ],
   "llevo": [
@@ -24139,6 +24307,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-20",
       "Artículo 20. Perspectiva climática en los instrumentos "
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "llego": [
@@ -24153,6 +24327,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-334",
       "Artículo 334."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-58",
+      "Artículo 58. Las agencias de viajes."
     ]
   ],
   "llenos": [
@@ -24321,6 +24501,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title5",
+      "art-43",
+      "Artículo 43."
     ]
   ],
   "llanta": [
@@ -24851,6 +25037,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title1",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "lluvia": [
@@ -25945,6 +26137,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-78",
       "Artículo 78. Funciones de los servicios de inspección."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title7",
+      "art-108",
+      "Artículo 108. Funciones de la inspección de turismo."
     ]
   ],
   "llegaron": [
@@ -26143,6 +26341,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2008-10206",
+      "title1",
+      "art-2",
+      "Artículo 2. Normas subsidiarias y complementarias de pl"
     ]
   ],
   "lloret": [
@@ -26341,6 +26545,14 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-38",
       "Artículo 38. Espai de la Memòria i Llibertat."
+    ]
+  ],
+  "lleure": [
+    [
+      "BOE-A-2005-11132",
+      "title8",
+      "art-41-bis",
+      "Artículo 41 bis. Xarxa d'Àrees de Lleure a la Natura."
     ]
   ]
 };

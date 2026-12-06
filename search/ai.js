@@ -2663,6 +2663,30 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title3",
       "art-69",
       "Artículo 69. Usos admisibles en los asentamientos."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title11",
+      "art-181",
+      "Artículo 181. Desafectación de bienes comunales."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-43",
+      "Artículo 43. Clasificación energética de instalaciones "
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-53",
+      "Artículo 53. Generación en puntos de consumo aislados."
+    ],
+    [
+      "BOE-A-1997-18197",
+      "title1",
+      "art-3",
+      "Artículo 3. Destino"
     ]
   ],
   "aisladamente": [
@@ -3115,6 +3139,18 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title3",
       "art-15",
       "Artículo 15. Dictámenes preceptivos."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1997-18197",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación."
     ]
   ],
   "aislada": [
@@ -4901,6 +4937,18 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title9",
       "art-332",
       "Artículo 332. Actuaciones sujetas a comunicación previa"
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title3",
+      "art-31",
+      "Artículo 31. De los usos comunes compatibles."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title2",
+      "art-9",
+      "Artículo 9. Creación de un municipio por segregación de"
     ]
   ],
   "aislando": [
@@ -5765,6 +5813,30 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title5",
       "art-57",
       "Artículo 57. Inventario Arqueológico de Navarra."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title3",
+      "art-29",
+      "Artículo 29. Recogida de residuos, preparación para la "
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-53",
+      "Artículo 53. Generación en puntos de consumo aislados."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-19",
+      "Artículo 19. Acceso a los servicios sociales públicos."
+    ],
+    [
+      "BOE-A-1997-18197",
+      "title4",
+      "art-29",
+      "Artículo 29. Condiciones de posición e implantación."
     ]
   ],
   "aires": [
@@ -6923,6 +6995,20 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title3",
       "art-50",
       "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ]
+  ],
+  "aireadores": [
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-102",
+      "Artículo 102. Medidas ambientales y de eficiencia en el"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title7",
+      "art-119",
+      "Artículo 119. Infracciones graves."
     ]
   ]
 };

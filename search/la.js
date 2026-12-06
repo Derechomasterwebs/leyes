@@ -8229,6 +8229,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-3",
       "Artículo 3. Condiciones de trabajo de los trabajadores "
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title7",
+      "art-80",
+      "Articulo 80. Métodos alternativos a la resolución de co"
     ]
   ],
   "lactancia": [
@@ -9711,6 +9717,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-35",
       "Artículo 35. Competencia municipal sobre horarios."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-135",
+      "Artículo 135. Base imponible."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title2",
+      "art-20",
+      "Artículo 20. Obligaciones de los titulares de las activ"
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title9",
+      "art-116",
+      "Artículo 116. Vacaciones."
     ]
   ],
   "laborable": [
@@ -11765,6 +11789,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-83",
       "Artículo 83. Definiciones."
+    ],
+    [
+      "BOE-A-2017-10493",
+      "title2",
+      "art-3",
+      "Artículo 3. Normas de protección del ámbito terrestre d"
     ]
   ],
   "laboratorio": [
@@ -13421,6 +13451,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title9",
       "art-332",
       "Artículo 332. Actuaciones sujetas a comunicación previa"
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "latas": [
@@ -13465,6 +13501,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-35",
       "Artículo 35. Film no envase y embalajes no reutilizable"
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title3",
+      "art-25",
+      "Artículo 25. Medidas de prevención de envases."
     ]
   ],
   "lanzarote": [
@@ -14961,6 +15003,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-6-2",
+      "Artículo 6 sexties. Deducción por gastos derivados de l"
     ]
   ],
   "laminados": [
@@ -15787,6 +15835,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-72",
       "Artículo 72. Competencia."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-4-2",
+      "Artículo 4 sexties. Deducción autonómica para compensar"
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title6",
+      "art-65",
+      "Artículo 65. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title5",
+      "art-40",
+      "Artículo 40."
     ]
   ],
   "largas": [
@@ -15939,6 +16005,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-33",
       "Artículo 33. Armas y municiones."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-21",
+      "Artículo 21. Medidas para la juventud."
     ]
   ],
   "lados": [
@@ -16319,6 +16391,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-41",
       "Artículo 41. Distancias de seguridad y restricciones po"
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title4",
+      "art-36",
+      "Artículo 36. Delimitación de la línea de edificación."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones legales y clasificación de lín"
     ]
   ],
   "lapso": [
@@ -16423,6 +16507,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-106",
       "Artículo 106. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title6",
+      "art-70",
+      "Artículo 70. Multas coercitivas."
     ]
   ],
   "laminada": [
@@ -16601,6 +16691,42 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title8",
       "art-100",
       "Artículo 100. Ejecución forzosa."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title9",
+      "art-194",
+      "Artículo 194. Multas coercitivas."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title8",
+      "art-76",
+      "Artículo 76. Ejecución forzosa."
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title5",
+      "art-50",
+      "Artículo 50. Reparación de daños."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title9",
+      "art-131",
+      "Artículo 131. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2020-11724",
+      "title7",
+      "art-38",
+      "Artículo 38. Multas coercitivas."
+    ],
+    [
+      "BOE-A-1999-8272",
+      "title4",
+      "art-34",
+      "Artículo 34. Multas coercitivas."
     ]
   ],
   "laboratoriales": [
@@ -16883,6 +17009,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-7",
       "Artículo 7. Acciones objeto de ayuda y cuantías."
+    ],
+    [
+      "BOE-A-2017-10493",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "lazo": [
@@ -17001,6 +17133,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-11",
       "Artículo 11. Definición de suelo agrario infrautilizado"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title4",
+      "art-26",
+      "Artículo 26. Suelo agrario infrautilizado."
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title3",
+      "art-35",
+      "Artículo 35. Prohibiciones."
     ]
   ],
   "laboreo": [
@@ -18839,6 +18983,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title3",
+      "art-25",
+      "Artículo 25. Programación del programa de concertación "
     ]
   ],
   "lacustres": [
@@ -19417,6 +19567,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-227",
       "Artículo 227. Competencia para autorizar construcciones"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title2",
+      "art-12",
+      "Artículo 12. El patrimonio etnológico."
     ]
   ],
   "lanzadera": [
@@ -20377,6 +20533,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-3",
       "Artículo 3. Ejercicio de la caza."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-150",
+      "Artículo 150. Infracciones graves."
     ]
   ],
   "laude": [
@@ -20637,6 +20799,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-26",
       "Artículo 26. Hecho imponible."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-73",
+      "Artículo 73. Formación e innovación en turismo."
     ]
   ],
   "labios": [
@@ -21081,6 +21249,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-102",
+      "Artículo 102. Medidas ambientales y de eficiencia en el"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title7",
+      "art-119",
+      "Artículo 119. Infracciones graves."
     ]
   ],
   "ladrillo": [
@@ -21485,6 +21665,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title11",
       "art-52",
       "Artículo 52. Tipo de gravamen cero."
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "lasanas": [
@@ -21657,6 +21843,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-14",
       "Artículo 14. Fomento de la inserción sociolaboral."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title5",
+      "art-62",
+      "Artículo 62. Cobertura de necesidades."
     ]
   ],
   "lavadero": [
@@ -21807,6 +21999,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-33",
       "Artículo 33. Suelo rústico: definición."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title1",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "lagar": [
@@ -21885,6 +22083,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-42",
       "Artículo 42. La promoción de la autonomía personal y la"
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-19",
+      "Artículo 19. Acceso a los servicios sociales públicos."
     ]
   ],
   "lavable": [
@@ -22691,6 +22895,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-6",
       "Artículo 6. Evaluación de los riesgos."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "law": [
@@ -22807,6 +23017,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2025-720",
+      "title3",
+      "art-59",
+      "Artículo 59. Declaración de utilidad pública del derrib"
     ]
   ],
   "lantejuela": [
@@ -23163,6 +23379,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-13",
       "Artículo 13. Obligaciones de las personas destinatarias"
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-34",
+      "Artículo 34. Creación y mantenimiento del empleo."
     ]
   ],
   "lasentidades": [

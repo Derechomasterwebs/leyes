@@ -44,5 +44,13 @@ window.BOE_SEARCH_SHARDS["pg"] = {
       "art-24",
       "Artículo 24. Modificación de los derechos de cobro y ob"
     ]
+  ],
+  "pgou": [
+    [
+      "BOE-A-2018-8950",
+      "title5",
+      "art-27",
+      "Artículo 27. Planes de ordenación de los recursos turís"
+    ]
   ]
 };

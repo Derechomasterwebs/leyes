@@ -4133,6 +4133,18 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title6",
       "art-27",
       "Artículo 27. Supuestos."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-132",
+      "Artículo 132. Hecho imponible."
+    ],
+    [
+      "BOE-A-2023-13761",
+      "title2",
+      "art-58",
+      "Artículo 58. Cuantía de la prestación."
     ]
   ],
   "igualitario": [
@@ -4875,6 +4887,24 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-7",
       "Artículo 7. Colaboración con la Iglesia Católica."
+    ],
+    [
+      "BOE-A-2005-12100",
+      "title1",
+      "art-5",
+      "Artículo 5. Colaboración con las confesiones religiosas"
+    ],
+    [
+      "BOE-A-2005-12100",
+      "title2",
+      "art-7",
+      "Artículo 7. Estructura del Sistema Archivístico Valenci"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-46",
+      "Artículo 46. Hospederías."
     ]
   ],
   "ignorancia": [
@@ -5209,6 +5239,24 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-45",
       "Artículo 45. Educación infantil de primer ciclo."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title3",
+      "art-19",
+      "Artículo 19. Obligaciones."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title6",
+      "art-49",
+      "Artículo 49. Acciones de impulso a la calidad del secto"
+    ],
+    [
+      "BOE-A-2026-15680",
+      "title2",
+      "art-5",
+      "Artículo 5. Actividades del tercer sector social."
     ]
   ],
   "igc": [

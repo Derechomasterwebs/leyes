@@ -7841,6 +7841,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-28",
       "Artículo 28. Personal de la Generalitat."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title2",
+      "art-20",
+      "Artículo 20. Objeto de la evaluación ambiental."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-131",
+      "Artículo 131. Áreas y zonas acústicas."
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificaciones de trazado por la realizaci"
+    ],
+    [
+      "BOE-A-2018-16342",
+      "title2",
+      "art-8",
+      "Artículo 8. Deberes del personal de inspección de servi"
     ]
   ],
   "evaluara": [
@@ -11493,6 +11517,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title11",
       "art-395",
       "Artículo 395. Personas responsables."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title8",
+      "art-68",
+      "Artículo 68."
     ]
   ],
   "evaluado": [
@@ -13583,6 +13613,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-80",
       "Artículo 80. Estabilidad laboral y calidad del empleo."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-15",
+      "Artículo 15. Tipo de gravamen general para los document"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
     ]
   ],
   "evidencia": [
@@ -15147,6 +15189,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-101",
       "Artículo 101. Intervención en la situación de riesgo."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title2",
+      "art-32",
+      "Artículo 32. Estudio ambiental estratégico."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title5",
+      "art-77",
+      "Artículo 77. Biodiversidad y sector forestal."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title3",
+      "art-14",
+      "Artículo 14. Definición de municipio en riesgo de despo"
+    ],
+    [
+      "BOE-A-2020-11724",
+      "title5",
+      "art-20-bis",
+      "Artículo 20 bis. Particularidades de la evaluación ambi"
     ]
   ],
   "evaluaciones": [
@@ -16849,6 +16915,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2007-6118",
+      "title5",
+      "art-37",
+      "Artículo 37. Autorización y supresión de enseñanzas."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title4",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "evaluada": [
@@ -17331,6 +17409,36 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-20",
       "Artículo 20. Modificación de la Ley 1/2010, de 26 de fe"
+    ],
+    [
+      "BOE-A-2006-1775",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2006-1775",
+      "title2",
+      "art-7",
+      "Artículo 7. Modalidades de evaluación."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title9",
+      "art-73",
+      "Artículo 73. Personal inspector."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-26",
+      "Artículo 26. Vigencia del contrato."
+    ],
+    [
+      "BOE-A-1997-18197",
+      "title3",
+      "art-19",
+      "Artículo 19. Clases de usos."
     ]
   ],
   "evita": [
@@ -17775,6 +17883,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-53",
       "Artículo 53. Principios del sistema de selección."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-32",
+      "Artículo 32. Medidas de fomento."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title5",
+      "art-74",
+      "Artículo 74. Salud pública."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title5",
+      "art-83",
+      "Artículo 83. Transición justa."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-41",
+      "Artículo 41. Definición."
     ]
   ],
   "evaluarse": [
@@ -18613,6 +18745,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificaciones sustanciales no relevantes d"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-48",
+      "Artículo 48. Zonas de desarrollo prioritario."
+    ],
+    [
+      "BOE-A-2020-11724",
+      "title3",
+      "art-7",
+      "Artículo 7. Consulta preceptiva al órgano ambiental de "
     ]
   ],
   "evaluadas": [
@@ -19059,6 +19203,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-209",
       "Artículo 209. Derechos de las personas menores de edad "
+    ],
+    [
+      "BOE-A-2006-680",
+      "title1",
+      "art-3",
+      "Artículo 3. Cuerpo de Abogados de la Generalitat."
+    ],
+    [
+      "BOE-A-2012-9062",
+      "title5",
+      "art-18",
+      "Artículo 18. Planes de estudios de enseñanzas oficiales"
+    ],
+    [
+      "BOE-A-2018-16342",
+      "title2",
+      "art-6",
+      "Artículo 6. Provisión y formación del personal de la In"
     ]
   ],
   "evaluables": [
@@ -19349,6 +19511,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-41",
       "Artículo 41. Criterios de adjudicación."
+    ],
+    [
+      "BOE-A-2018-99",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2015-9726",
+      "title3",
+      "art-23",
+      "Artículo 23. Contenido del Plan nacional del asociacion"
     ]
   ],
   "evacuados": [
@@ -21455,6 +21629,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-17",
       "Artículo 17. Responsabilidades."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title4",
+      "art-23",
+      "Artículo 23. Orientación turística del patrimonio natur"
+    ],
+    [
+      "BOE-A-2014-655",
+      "title9",
+      "art-105",
+      "Artículo 105. Responsables."
     ]
   ],
   "evacuaran": [
@@ -22517,6 +22703,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-34",
       "Artículo 34. Delegación de competencias autonómicas."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title2",
+      "art-12",
+      "Artículo 12. Competencias de los municipios."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title3",
+      "art-20",
+      "Artículo 20. El paisaje de la Huerta de València."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "evitarse": [
@@ -24541,6 +24745,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-61",
       "Artículo 61. Áreas Arqueológicas de Cautela."
+    ],
+    [
+      "BOE-A-2006-1775",
+      "title1",
+      "art-3",
+      "Artículo 3. Evaluación y calidad."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title5",
+      "art-49-bis",
+      "Artículo 49 bis. Entidades colaboradoras."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title2",
+      "art-8",
+      "Artículo 8. Fines y funciones."
     ]
   ],
   "evolucionar": [
@@ -24737,6 +24959,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title9",
       "art-347",
       "Artículo 347. Eficacia temporal de las licencias."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-92",
+      "Artículo 92. Procedimiento de licencia ambiental."
     ]
   ],
   "evasivas": [
@@ -25379,6 +25607,42 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-23",
       "Artículo 23. Disposiciones generales en materia presupu"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title7",
+      "art-149",
+      "Artículo 149. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title7",
+      "art-150",
+      "Artículo 150. Competencias."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title7",
+      "art-151",
+      "Artículo 151. Prevención, evitación y reparación de dañ"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title7",
+      "art-152",
+      "Artículo 152. Obligaciones y garantías financieras."
+    ],
+    [
+      "BOE-A-1984-3460",
+      "title4",
+      "art-62",
+      "Art. 62."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title8",
+      "art-76",
+      "Artículo 76. Ejecución forzosa."
     ]
   ],
   "evacuen": [
@@ -26367,6 +26631,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-58",
       "Artículo 58. Requisitos y efectos de la declaración de "
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title7",
+      "articulo-73-clases-de-infracciones",
+      "Artículo. 73 Clases de infracciones."
+    ],
+    [
+      "BOE-A-1991-13213",
+      "title6",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "evitan": [
@@ -26761,6 +27037,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-55",
       "Artículo 55. Principios generales de otras políticas se"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title3",
+      "art-17",
+      "Artículo 17. Tramitación y aprobación del Plan valencia"
     ]
   ],
   "evacue": [
@@ -26853,6 +27135,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-155",
       "Artículo 155. Actos promovidos por Administraciones Púb"
+    ],
+    [
+      "BOE-A-1984-3460",
+      "title2",
+      "art-43",
+      "Art. 43."
     ]
   ],
   "evitados": [
@@ -27331,6 +27619,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-84",
       "Artículo 84. Suspensión de obras."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title4",
+      "art-46",
+      "Artículo 46. Contenido del certificado de seguridad."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-61",
+      "Artículo 61. Movilidad sostenible en las áreas generado"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-69",
+      "Artículo 69. Turismo."
     ]
   ],
   "evaluadoras": [
@@ -27405,6 +27711,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title16",
       "art-16-4",
       "Artículo 16.1-4 Contribuyentes."
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title4",
+      "art-33",
+      "Artículo 33. Criterios para el otorgamiento de subvenci"
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title4",
+      "art-25",
+      "Artículo 25. Aprobación y contenido de las bases regula"
     ]
   ],
   "evocaciones": [
@@ -27969,6 +28287,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-53",
       "Artículo 53. De las actuaciones e intervenciones sobre "
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title7",
+      "art-90",
+      "Artículo 90. Subvenciones a entidades de iniciativa soc"
     ]
   ],
   "eventualidad": [
@@ -28189,6 +28513,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-118",
       "Artículo 118. Participación en la planificación, progra"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-95",
+      "Artículo 95. Vigencia de la licencia ambiental."
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title4",
+      "art-21",
+      "Artículo 21. Usos autorizables."
     ]
   ],
   "evaluativa": [
@@ -28325,6 +28661,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-19",
       "Artículo 19. Responsabilidades por la distribución, ven"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title2",
+      "art-46",
+      "Artículo 46. Seguimiento de las declaraciones ambiental"
     ]
   ],
   "evacuada": [
@@ -28767,6 +29109,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title10",
       "art-171",
       "Artículo 171. Faltas graves."
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title10",
+      "art-138",
+      "Artículo 138. Faltas graves."
     ]
   ],
   "evalua": [
@@ -29021,6 +29369,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-15",
       "Artículo 15. Acceso a las categorías de Inspector o Ins"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-123",
+      "Artículo 123. Contrato para la explotación indirecta de"
+    ],
+    [
+      "BOE-A-2020-11724",
+      "title5",
+      "art-17",
+      "Artículo 17. Trámites, documentación y plazos de la eva"
     ]
   ],
   "evisceracion": [
@@ -29221,6 +29581,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-57",
       "Artículo 57. Restricciones de uso de los nombres regist"
+    ],
+    [
+      "BOE-A-1999-8272",
+      "title4",
+      "art-30",
+      "Artículo 30. Tipificación de infracciones."
     ]
   ],
   "evitables": [
@@ -29761,6 +30127,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-34",
       "Artículo 34. Protocolos de acompañamiento y prevención "
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title2",
+      "art-14",
+      "Artículo 14. Funciones de los servicios comunitarios bá"
     ]
   ],
   "evacuadas": [
@@ -30985,6 +31357,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-125",
       "Artículo 125. Informes de control financiero."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title4",
+      "art-50",
+      "Artículo 50. Revisiones técnicas periódicas de activida"
     ]
   ],
   "evocar": [
@@ -31061,6 +31439,14 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-49",
       "Artículo 49. Tipología de los bienes inmuebles que form"
+    ]
+  ],
+  "evaluaron": [
+    [
+      "BOE-A-2020-11724",
+      "title5",
+      "art-17",
+      "Artículo 17. Trámites, documentación y plazos de la eva"
     ]
   ]
 };

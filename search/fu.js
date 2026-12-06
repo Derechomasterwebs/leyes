@@ -7011,6 +7011,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-45",
       "Artículo 45. Programas de inspección ambiental integrad"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-18",
+      "Artículo 18. Tipo de gravamen reducido aplicable a las "
+    ],
+    [
+      "BOE-A-2014-655",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2008-8768",
+      "title5",
+      "art-23",
+      "Artículo 23. Gestión económica y régimen de control y c"
     ]
   ],
   "futuro": [
@@ -23285,6 +23303,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-144",
       "Artículo 144. Elaboración y aprobación."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title3",
+      "art-22",
+      "Artículo 22. Usos y actividades permitidas en la Huerta"
     ]
   ],
   "fundamentada": [
@@ -23749,6 +23773,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-149",
       "Artículo 149. Constitución e inscripción."
+    ],
+    [
+      "BOE-A-2019-967",
+      "title2",
+      "art-17",
+      "Artículo 17. Procedimiento de investigación y tramitaci"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-23",
+      "Artículo 23. Establecimiento de servicios."
+    ],
+    [
+      "BOE-A-2020-11724",
+      "title5",
+      "art-19",
+      "Artículo 19. Particularidades de la evaluación ambienta"
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title7",
+      "art-74",
+      "Artículo 74. Sistemas de provisión de puestos de trabaj"
     ]
   ],
   "fundamento": [
@@ -28019,6 +28067,42 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-51",
       "Artículo 51."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-18",
+      "Artículo 18. Condiciones y requisitos generales de segu"
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title2",
+      "art-41",
+      "Artículo 41. Municipios que funcionan en régimen de con"
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title2",
+      "art-42",
+      "Artículo 42. Procedimiento."
+    ],
+    [
+      "BOE-A-2018-16342",
+      "title3",
+      "art-20",
+      "Artículo 20. El sistema lógico e informático de procesa"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-102",
+      "Artículo 102. Medidas ambientales y de eficiencia en el"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title7",
+      "art-120",
+      "Artículo 120. Infracciones muy graves."
     ]
   ],
   "fundacion": [
@@ -29145,6 +29229,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-80",
       "Artículo 80. Investigación e innovación."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-72",
+      "Artículo 72. Supuesto de finalización del procedimiento"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-83",
+      "Artículo 83. Supuesto de finalización del procedimiento"
+    ],
+    [
+      "BOE-A-2006-680",
+      "title3",
+      "art-12",
+      "Artículo 12. Colaboración por razones interés general e"
     ]
   ],
   "futura": [
@@ -33301,6 +33403,36 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-63",
       "Artículo 63. Capital social."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title2",
+      "art-38",
+      "Artículo 38. Clases de regímenes especiales."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title6",
+      "art-95",
+      "Artículo 95. Vehículos de las administraciones públicas"
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title3",
+      "art-23",
+      "Artículo 23. Salas X."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title9",
+      "art-128",
+      "Artículo 128. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title9",
+      "art-129",
+      "Artículo 129. Infracciones muy graves."
     ]
   ],
   "fumando": [
@@ -34045,6 +34177,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-32",
       "Artículo 32. Obligaciones de los destinatarios."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-91",
+      "Artículo 91. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-143",
+      "Artículo 143. Deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-148",
+      "Artículo 148. Clasificación de las infracciones."
     ]
   ],
   "funiculares": [
@@ -35125,6 +35275,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-12",
       "Artículo 12. El Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title1",
+      "art-2",
+      "Artículo 2. El sistema de servicios sociales."
     ]
   ],
   "fuesen": [
@@ -36371,6 +36527,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title11",
       "art-50",
       "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-61",
+      "Artículo 61. Centros turísticos de recreo, deportivos, "
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title4",
+      "art-18",
+      "Artículo 18. Usos y aprovechamientos."
+    ],
+    [
+      "BOE-A-2008-8768",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales de organización y actu"
     ]
   ],
   "funciona": [
@@ -36625,6 +36799,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title2",
+      "art-10",
+      "Artículo 10. Definición."
     ]
   ],
   "fundacional": [
@@ -38841,6 +39021,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-43",
       "Artículo 43. Exenciones."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-105",
+      "Artículo 105. Exenciones."
     ]
   ],
   "fundamentar": [
@@ -39509,6 +39695,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-124",
       "Artículo 124. Facultades de los equipos de control."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title4",
+      "art-41",
+      "Artículo 41. Actividades en edificios existentes."
     ]
   ],
   "funde": [
@@ -41033,6 +41225,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-159",
       "Artículo 159. La responsabilidad de las técnicas y técn"
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title2",
+      "art-22",
+      "Artículo 22. Enajenación, cesión y permuta."
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title2",
+      "art-18",
+      "Artículo 18. Enajenación de los terrenos de vías pecuar"
     ]
   ],
   "fundacionales": [
@@ -43683,6 +43887,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-111",
       "Artículo 111. Participación económica de las personas u"
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title5",
+      "art-61",
+      "Artículo 61. Condiciones que se han de cumplir para la "
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title3",
+      "art-49",
+      "Artículo 49. Sistema informativo de servicios sociales."
+    ],
+    [
+      "BOE-A-2025-22026",
+      "title2",
+      "art-11",
+      "Artículo 11. Municipios que pueden acogerse."
     ]
   ],
   "funerales": [
@@ -45655,6 +45877,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-33",
       "Artículo 33. Plan presupuestario a medio plazo."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title12",
+      "art-198",
+      "Artículo 198. Principios de actuación."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores de los servicios social"
     ]
   ],
   "fundamenten": [
@@ -46005,6 +46239,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2017-10493",
+      "title2",
+      "art-6",
+      "Artículo 6. Restauración ambiental de las zonas degrada"
     ]
   ],
   "fundamentadas": [
@@ -46253,6 +46493,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-55",
       "Artículo 55. Tramitación del planeamiento."
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title4",
+      "art-21",
+      "Artículo 21. Usos autorizables."
     ]
   ],
   "fundamentarlo": [
@@ -47183,6 +47429,48 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-88",
       "Artículo 88. Ejercicio de las funciones necesarias en c"
+    ],
+    [
+      "BOE-A-2006-680",
+      "title1",
+      "art-3",
+      "Artículo 3. Cuerpo de Abogados de la Generalitat."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title8",
+      "art-125",
+      "Artículo 125. Aspectos generales."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title10",
+      "art-159",
+      "Artículo 159. Personal de las entidades locales."
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title7",
+      "art-85",
+      "Artículo 85. Traslado por causa de violencia."
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title8",
+      "art-103",
+      "Artículo 103. Excedencia voluntaria por prestación de s"
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title8",
+      "art-104",
+      "Artículo 104. Excedencia voluntaria por agrupación fami"
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title9",
+      "art-123",
+      "Artículo 123. Régimen de la Seguridad Social."
     ]
   ],
   "funcionarial": [
@@ -48013,6 +48301,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-19",
       "Artículo 19. Refuerzo del Tribunal Administrativo de Co"
+    ],
+    [
+      "BOE-A-2018-99",
+      "title3",
+      "art-23",
+      "Artículo 23. Personal cooperante profesional."
+    ],
+    [
+      "BOE-A-2019-967",
+      "title5",
+      "art-32",
+      "Artículo 32. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title5",
+      "art-61",
+      "Artículo 61. Rehabilitación de la condición de personal"
     ]
   ],
   "fundarse": [
@@ -48793,6 +49099,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-54",
       "Artículo 54. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2018-99",
+      "title2",
+      "art-4",
+      "Artículo 4. Planificación de la cooperación internacion"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-89",
+      "Artículo 89. Excepción a la disposición general."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-93",
+      "Artículo 93. Definiciones."
     ]
   ],
   "fusionado": [
@@ -49333,6 +49657,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-8",
       "Artículo 8. Recursos, centros y servicios del sistema p"
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title2",
+      "art-26",
+      "Artículo 26. Gobierno y administración municipal."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title2",
+      "art-40",
+      "Artículo 40. Regulación de los regímenes especiales."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title6",
+      "art-92",
+      "Artículo 92. Abandono de energías no renovables por par"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-89",
+      "Artículo 89. Infracciones muy graves."
     ]
   ],
   "funerarias": [
@@ -49523,6 +49871,36 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias del Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title4",
+      "art-23",
+      "Artículo 23. Cuerpos, escalas y especialidades funciona"
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title4",
+      "art-30",
+      "Artículo 30. Contenido de las relaciones de puestos de "
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title4",
+      "art-36",
+      "Artículo 36. Plantilla de personal."
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title5",
+      "art-45",
+      "Artículo 45. Sistemas de selección."
     ]
   ],
   "fundamentaron": [
@@ -50659,6 +51037,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-88",
       "Artículo 88."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title2",
+      "art-17",
+      "Artículo 17. Fomento de las fusiones e incorporaciones."
     ]
   ],
   "funcionariado": [
@@ -50965,6 +51349,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-57",
       "Artículo 57. Inversión de la carga de la prueba."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title7",
+      "art-61",
+      "Artículo 61. Inicio del procedimiento de declaración de"
     ]
   ],
   "funebres": [
@@ -51727,6 +52117,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-15",
       "Artículo 15. Convocatoria del procedimiento de otorgami"
+    ],
+    [
+      "BOE-A-2006-680",
+      "title2",
+      "art-6",
+      "Artículo 6. Carácter de los informes."
     ]
   ],
   "fundamentarlas": [
@@ -52409,6 +52805,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title11",
       "art-54",
       "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title2",
+      "art-33",
+      "Artículo 33. Competencias de los municipios."
     ]
   ],
   "fuertes": [
@@ -52597,6 +52999,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-60",
       "Artículo 60. Funciones."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "fugas": [
@@ -53253,6 +53661,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-22",
       "Artículo 22. Gestión económica y del consumo de agua de"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-93",
+      "Artículo 93. Contenido de la licencia ambiental."
     ]
   ],
   "fungible": [
@@ -53531,6 +53945,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-18",
       "Artículo 18. Patrimonio."
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title5",
+      "art-38",
+      "Artículo 38. Régimen aplicable a las donaciones que se "
     ]
   ],
   "fumadoras": [
@@ -53673,6 +54093,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-27",
       "Artículo 27. Vehículos del sector público."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title6",
+      "art-95",
+      "Artículo 95. Vehículos de las administraciones públicas"
     ]
   ],
   "fuerteventura": [
@@ -55497,6 +55923,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-135",
       "Artículo 135. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-102",
+      "Artículo 102. Medidas ambientales y de eficiencia en el"
     ]
   ],
   "fueleu": [
@@ -56553,6 +56985,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-27",
       "Artículo 27. Vehículos del sector público."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title6",
+      "art-95",
+      "Artículo 95. Vehículos de las administraciones públicas"
     ]
   ],
   "fumat": [
@@ -56631,6 +57069,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-38",
+      "Artículo 38. Control periódico."
     ]
   ],
   "fumigantes": [
@@ -56851,6 +57295,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-109",
       "Artículo 109. Infracciones graves."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title6",
+      "art-55",
+      "Artículo 55."
     ]
   ],
   "fundan": [
@@ -57217,6 +57667,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-81",
       "Artículo 81. Objetivo y desarrollo."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-93",
+      "Artículo 93. Definiciones."
     ]
   ],
   "fumigenos": [
@@ -57635,6 +58091,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-62",
       "Artículo 62. Desmontado y desplazamiento de estructuras"
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title2",
+      "art-27",
+      "Artículo 27. Modificaciones del trazado por la realizac"
     ]
   ],
   "fuet": [
@@ -58029,6 +58491,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-44",
       "Artículo 44. Actualización y revisión de tarifas, prima"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title7",
+      "art-120",
+      "Artículo 120. Infracciones muy graves."
     ]
   ],
   "fulgurantes": [
@@ -58209,6 +58677,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-13",
       "Artículo 13. Composición del Consell Assessor de la Fun"
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title9",
+      "art-126",
+      "Artículo 126. Responsabilidad patrimonial."
     ]
   ],
   "furfural": [
@@ -58241,6 +58715,14 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ]
+  ],
+  "fugitivas": [
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-124",
+      "Artículo 124. Deducciones."
     ]
   ]
 };

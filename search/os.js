@@ -4395,6 +4395,36 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-25",
       "Artículo 25. Consorcios Insulares de Vivienda."
+    ],
+    [
+      "BOE-A-1984-3460",
+      "title2",
+      "art-15",
+      "Art. 15."
+    ],
+    [
+      "BOE-A-1984-3460",
+      "title4",
+      "art-69",
+      "Art. 69."
+    ],
+    [
+      "BOE-A-2006-680",
+      "title3",
+      "art-8",
+      "Artículo 8. Actuación de la Abogacía General de la Gene"
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title5",
+      "art-67",
+      "Artículo 67. Atribuciones de los órganos de gobierno."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title6",
+      "art-74",
+      "Artículo 74. Caracteres esenciales."
     ]
   ],
   "ostentada": [
@@ -6327,6 +6357,24 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-21",
       "Artículo 21. Comisión de Valoraciones de Canarias."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title8",
+      "art-159",
+      "Artículo 159. La actuación inspectora autonómica. Visit"
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title8",
+      "art-68",
+      "Artículo 68."
+    ],
+    [
+      "BOE-A-2006-680",
+      "title3",
+      "art-7",
+      "Artículo 7. Representación y defensa en juicio."
     ]
   ],
   "ostentando": [
@@ -6929,6 +6977,24 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title6",
       "art-77",
       "Artículo 77."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title1",
+      "art-12",
+      "Artículo 12. Composición y régimen de funcionamiento de"
+    ],
+    [
+      "BOE-A-1984-3460",
+      "title4",
+      "art-69",
+      "Art. 69."
+    ],
+    [
+      "BOE-A-2008-19526",
+      "title3",
+      "art-25",
+      "Artículo 25. Los delegados territoriales del Gobierno."
     ]
   ],
   "ostentaria": [
@@ -7897,6 +7963,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title6",
       "art-218",
       "Artículo 218. Actividades que impiden o perturban el us"
+    ],
+    [
+      "BOE-A-2020-11724",
+      "title7",
+      "art-38",
+      "Artículo 38. Multas coercitivas."
     ]
   ],
   "ostentare": [
@@ -8215,6 +8287,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios informadores."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-123",
+      "Artículo 123. Finalidad."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-124",
+      "Artículo 124. Competencias."
     ]
   ],
   "osuna": [
@@ -8307,6 +8391,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-421-6",
       "Artículo 421-6. Interpretación de las disposiciones tes"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-124",
+      "Artículo 124. Competencias."
     ]
   ],
   "ostomia": [
@@ -8697,6 +8787,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title6",
       "art-54",
       "Artículo 54. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-124",
+      "Artículo 124. Competencias."
     ]
   ],
   "ostracismo": [

@@ -93,6 +93,12 @@ window.BOE_SEARCH_SHARDS["ye"] = {
       "title11",
       "art-54",
       "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title3",
+      "art-29",
+      "Artículo 29. Recogida de residuos, preparación para la "
     ]
   ],
   "yendo": [
@@ -321,6 +327,18 @@ window.BOE_SEARCH_SHARDS["ye"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title3",
+      "art-43",
+      "Artículo 43."
     ]
   ],
   "yemeda": [

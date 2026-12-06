@@ -81,6 +81,12 @@ window.BOE_SEARCH_SHARDS["pm"] = {
       "title5",
       "art-28",
       "Artículo 28. Información al público."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-74-bis",
+      "Artículo 74 bis. Autorizaciones."
     ]
   ],
   "pmh": [
@@ -363,6 +369,12 @@ window.BOE_SEARCH_SHARDS["pm"] = {
       "title1",
       "art-6",
       "Artículo 6. Requisitos generales y contenido de los pro"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title4",
+      "art-189",
+      "Artículo 189. Concepto."
     ]
   ],
   "pmah": [

@@ -5767,6 +5767,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title5",
       "art-14",
       "Artículo 14. Modificación de la Ley 13/2007, de 17 de m"
+    ],
+    [
+      "BOE-A-2020-11724",
+      "title4",
+      "art-12",
+      "Artículo 12. Ámbito de aplicación de la evaluación ambi"
     ]
   ],
   "aeroportuarias": [

@@ -457,6 +457,48 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-49",
       "Artículo 49. Tipología de los bienes inmuebles que form"
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-26",
+      "Artículo 26. Infraestructuras en túnel."
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición, función y destino de las vías p"
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-24",
+      "Artículo 24. Acceso al transporte público."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-74",
+      "Artículo 74. Declaraciones de interés turístico."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-35",
+      "Artículo 35. Prohibición de coincidencia."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-143",
+      "Artículo 143. Deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-150",
+      "Artículo 150. Infracciones graves."
     ]
   ],
   "rural": [
@@ -2015,6 +2057,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-49",
       "Artículo 49. Tipología de los bienes inmuebles que form"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-59",
+      "Artículo 59. Derechos y obligaciones de los usuarios."
     ]
   ],
   "ruct": [
@@ -2523,6 +2571,30 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-89",
       "Artículo 89. Medios de control y fiscalización de los ó"
+    ],
+    [
+      "BOE-A-1984-3460",
+      "title3",
+      "art-45",
+      "Art. 45."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title5",
+      "art-68",
+      "Artículo 68. Derecho de la Presidencia a asistir a los "
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title8",
+      "art-114",
+      "Artículo 114. Competencias de control."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title8",
+      "art-118",
+      "Artículo 118. Preguntas."
     ]
   ],
   "rubrica": [
@@ -3227,6 +3299,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de la Ley 11/2006, de 11 de di"
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title5",
+      "art-39",
+      "Artículo 39. Reconocimiento extrajudicial de créditos."
     ]
   ],
   "rurales": [
@@ -5543,6 +5621,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-31",
       "Artículo 31. Prohibición de derribo y expedientes de ru"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title5",
+      "art-30",
+      "Artículo 30. Características y delimitación de los encl"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title5",
+      "art-33",
+      "Artículo 33. Características y delimitación de los sect"
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title5",
+      "art-40",
+      "Artículo 40."
     ]
   ],
   "ruptura": [
@@ -6031,6 +6127,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 1/2011, de 21 de ene"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title3",
+      "art-19",
+      "Artículo 19. Obligaciones."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title8",
+      "art-92",
+      "Artículo 92. Infracciones graves."
     ]
   ],
   "ruinosas": [
@@ -6075,6 +6183,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title11",
       "art-50",
       "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title5",
+      "art-31",
+      "Artículo 31. Determinaciones de la ordenación de los en"
     ]
   ],
   "rustica": [
@@ -6791,6 +6905,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title11",
       "art-50",
       "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-91",
+      "Artículo 91. Gestión de las plazas dadas de baja defini"
+    ],
+    [
+      "BOE-A-1997-18197",
+      "title4",
+      "art-29",
+      "Artículo 29. Condiciones de posición e implantación."
     ]
   ],
   "rusticos": [
@@ -7477,6 +7603,48 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-163",
       "Artículo 163. Causas de modificación sustancial."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-14-2",
+      "Artículo 14 sexties. Bonificación autonómica por transm"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-19-ter",
+      "Artículo 19 ter. Bonificación autonómica por escrituras"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-32",
+      "Artículo 32. Reducción por adquisición de determinados "
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title1",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title3",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title3",
+      "art-43",
+      "Artículo 43."
+    ],
+    [
+      "BOE-A-2025-22026",
+      "title2",
+      "art-4",
+      "Artículo 4. Determinaciones básicas."
     ]
   ],
   "ruedas": [
@@ -8223,6 +8391,60 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-14",
       "Artículo 14. Modificación de la Ley 13/2007, de 17 de m"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-103",
+      "Artículo 103. Hecho imponible."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-45",
+      "Artículo 45. Condiciones generales."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-46",
+      "Artículo 46. Competencias, autorización y requisitos."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-49",
+      "Artículo 49. Condiciones generales de prestación del se"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-57",
+      "Artículo 57. Vehículos y características."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-78",
+      "Artículo 78. Regla general."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-85",
+      "Artículo 85. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-90",
+      "Artículo 90. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-143",
+      "Artículo 143. Deberes de los usuarios."
     ]
   ],
   "rubi": [
@@ -9959,6 +10181,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-104",
       "Artículo 104. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2025-720",
+      "title3",
+      "art-59",
+      "Artículo 59. Declaración de utilidad pública del derrib"
     ]
   ],
   "rubricas": [
@@ -10677,6 +10905,66 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-40",
       "Artículo 40. Contenido de la autorización de comprobaci"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-92",
+      "Artículo 92. Procedimiento de licencia ambiental."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-101",
+      "Artículo 101. Obligaciones de las personas titulares o "
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-109",
+      "Artículo 109. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-130",
+      "Artículo 130. Competencias."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-135",
+      "Artículo 135. Estudios acústicos."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title1",
+      "art-5",
+      "Artículo 5. Determinaciones generales."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-70",
+      "Artículo 70. Planificación turística."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title5",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title2",
+      "art-25",
+      "Artículo 25. Horario general de las actividades permane"
+    ],
+    [
+      "BOE-A-2014-655",
+      "title9",
+      "art-108",
+      "Artículo 108. Circunstancias agravantes, atenuantes y m"
     ]
   ],
   "rumania": [
@@ -11925,6 +12213,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-18",
+      "Artículo 18. Condiciones y requisitos generales de segu"
     ]
   ],
   "rutinaria": [
@@ -12071,6 +12365,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-6",
       "Artículo 6. Ordenación de los niveles Intermedio y Avan"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-5-2",
+      "Artículo 5 sexties. Deducción por donaciones para palia"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title5",
+      "art-33",
+      "Artículo 33. Los productos turísticos y marcas turístic"
     ]
   ],
   "ruiperez": [
@@ -12527,6 +12833,22 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-13",
       "Artículo 13. Modificación de la Ley 14/2003, de 8 de ab"
+    ]
+  ],
+  "rupturas": [
+    [
+      "BOE-A-2006-1775",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
+    ]
+  ],
+  "ruidosas": [
+    [
+      "BOE-A-2018-8950",
+      "title7",
+      "art-57",
+      "Artículo 57. Sostenibilidad e integración paisajística."
     ]
   ]
 };

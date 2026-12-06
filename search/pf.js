@@ -234,5 +234,13 @@ window.BOE_SEARCH_SHARDS["pf"] = {
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
     ]
+  ],
+  "pfd": [
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-21",
+      "Artículo 21."
+    ]
   ]
 };

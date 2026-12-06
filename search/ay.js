@@ -3597,6 +3597,18 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones a efectos de esta ley."
+    ],
+    [
+      "BOE-A-2005-12100",
+      "title4",
+      "art-63",
+      "Artículo 63. Consulta de los documentos privados."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title9",
+      "art-77",
+      "Artículo 77. Objeto del Fondo Estratégico Municipal de "
     ]
   ],
   "ayuntamiento": [
@@ -5355,6 +5367,24 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-10",
       "Artículo 10. Contenido."
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title5",
+      "art-45",
+      "Artículo 45. Difusión de la cultura cinematográfica en "
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title5",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-2025-720",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidades."
     ]
   ],
   "ayude": [
@@ -5717,6 +5747,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title1",
       "art-27",
       "Artículo 27. Asistencia a través del personal funcionar"
+    ],
+    [
+      "BOE-A-2019-967",
+      "title4",
+      "art-21",
+      "Artículo 21. Principios del proceso de participación."
     ]
   ],
   "ayudantia": [

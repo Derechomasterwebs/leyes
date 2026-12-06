@@ -11215,6 +11215,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title9",
       "art-105",
       "Artículo 105. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title6",
+      "art-65",
+      "Artículo 65. Infracciones muy graves."
     ]
   ],
   "negarse": [
@@ -16005,6 +16011,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-12",
       "Artículo 12. Competencias."
+    ],
+    [
+      "BOE-A-2008-19526",
+      "title3",
+      "art-26",
+      "Artículo 26. Atribuciones."
     ]
   ],
   "negociacion": [
@@ -18663,6 +18675,42 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title9",
       "art-326",
       "Artículo 326. De la inspección urbanística."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title5",
+      "art-76",
+      "Artículo 76. Red de espacios climáticos."
+    ],
+    [
+      "BOE-A-2018-16342",
+      "title2",
+      "art-7",
+      "Artículo 7. Atribuciones del personal de inspección de "
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title5",
+      "art-64",
+      "Artículo 64. Profesional de referencia."
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title7",
+      "art-85",
+      "Artículo 85. Traslado por causa de violencia."
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title8",
+      "art-106",
+      "Artículo 106. Excedencia voluntaria para las víctimas d"
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title8",
+      "art-107",
+      "Artículo 107. Excedencia voluntaria por motivos de salu"
     ]
   ],
   "negociar": [
@@ -23891,6 +23939,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-92",
       "Artículo 92. Competencias en materia de convenios."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-31",
+      "Artículo 31."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title1",
+      "art-10",
+      "Artículo 10. Seguros."
+    ],
+    [
+      "BOE-A-1997-18197",
+      "title4",
+      "art-30",
+      "Artículo 30. Dotación de servicios."
     ]
   ],
   "negociadores": [
@@ -24457,6 +24529,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-39",
       "Artículo 39. Competencias de la Generalitat."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-30",
+      "Artículo 30. Concepto."
     ]
   ],
   "negociara": [
@@ -31463,6 +31541,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-73",
       "Artículo 73."
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title4",
+      "art-19",
+      "Artículo 19. Usos permitidos."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title4",
+      "art-43",
+      "Artículo 43. Declaración responsable de inicio y ejerci"
     ]
   ],
   "negar": [
@@ -31777,6 +31873,48 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-17",
       "Artículo 17. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-49",
+      "Artículo 49. Condiciones generales de prestación del se"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-81",
+      "Artículo 81. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-89",
+      "Artículo 89. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-90",
+      "Artículo 90. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-149",
+      "Artículo 149. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-150",
+      "Artículo 150. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title9",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
     ]
   ],
   "negociable": [
@@ -32051,6 +32189,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-65",
       "Artículo 65. Sistemas selectivos."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title9",
+      "art-150",
+      "Artículo 150. Encomienda de gestión."
     ]
   ],
   "neutralizacion": [
@@ -32755,6 +32899,48 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-8",
       "Artículo 8. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title2",
+      "art-32",
+      "Artículo 32. Estudio ambiental estratégico."
+    ],
+    [
+      "BOE-A-2006-1775",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2007-6118",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios informadores y objetivos del Sis"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title5",
+      "art-28",
+      "Artículo 28. Los municipios y su carácter turístico."
+    ],
+    [
+      "BOE-A-2015-9726",
+      "title2",
+      "art-11",
+      "Artículo 11. Deberes de las entidades."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title2",
+      "art-19",
+      "Artículo 19. Relación entre los niveles de atención."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title4",
+      "art-43",
+      "Artículo 43. Declaración responsable de inicio y ejerci"
     ]
   ],
   "negros": [
@@ -33231,6 +33417,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title26",
       "art-26-10",
       "Artículo 26.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title5",
+      "art-48",
+      "Artículo 48. Régimen de comunicación previa."
     ]
   ],
   "negociantes": [
@@ -33623,6 +33815,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidades."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title5",
+      "art-72",
+      "Artículo 72. Ordenación del territorio y urbanismo."
     ]
   ],
   "nervio": [
@@ -35185,6 +35395,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-22",
       "Artículo 22. Concepto y objeto."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title3",
+      "art-10",
+      "Artículo 10. Estrategia valenciana de cambio climático "
     ]
   ],
   "neutrales": [
@@ -35345,6 +35561,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-16",
       "Artículo 16. Obligaciones y garantías básicas."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title4",
+      "art-43",
+      "Artículo 43. Declaración responsable de inicio y ejerci"
     ]
   ],
   "necesitare": [
@@ -35667,6 +35889,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title26",
       "art-26-10",
       "Artículo 26.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-74-bis",
+      "Artículo 74 bis. Autorizaciones."
     ]
   ],
   "network": [
@@ -36245,6 +36473,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-44",
       "Artículo 44. Actas de Inspección."
+    ],
+    [
+      "BOE-A-1984-3460",
+      "title3",
+      "art-52",
+      "Art. 52."
     ]
   ],
   "negandose": [

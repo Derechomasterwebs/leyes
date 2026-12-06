@@ -498,5 +498,13 @@ window.BOE_SEARCH_SHARDS["rt"] = {
       "art-13",
       "Artículo 13. Cálculo del término de retribución por otr"
     ]
+  ],
+  "rtvv": [
+    [
+      "BOE-A-2023-4378",
+      "title3",
+      "art-14",
+      "Artículo 14. Programa de concienciación social y capaci"
+    ]
   ]
 };

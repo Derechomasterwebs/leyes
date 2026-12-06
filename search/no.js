@@ -8251,6 +8251,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-23",
       "Artículo 23. Plan de Transporte Público de la Comunitat"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-46",
+      "Artículo 46. Adecuación de las redes eléctricas."
     ]
   ],
   "nombrara": [
@@ -14231,6 +14237,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-56",
       "Artículo 56. Créditos extraordinarios y suplementos de "
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title3",
+      "art-48",
+      "Artículo 48. Convenios con otras comunidades."
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title4",
+      "art-36",
+      "Artículo 36. Colaboración entre administraciones."
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title4",
+      "art-25",
+      "Artículo 25. Aprobación y contenido de las bases regula"
     ]
   ],
   "notificado": [
@@ -25003,6 +25027,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-159",
       "Artículo 159. Diligencias previas."
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title2",
+      "art-12",
+      "Artículo 12. Investigación."
     ]
   ],
   "notaria": [
@@ -25371,6 +25401,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-14",
       "Artículo 14. Escritura de constitución."
+    ],
+    [
+      "BOE-A-2017-7170",
+      "title3",
+      "art-10",
+      "Artículo 10. Autenticación."
     ]
   ],
   "notificar": [
@@ -27375,6 +27411,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-103",
       "Artículo 103. Objeto y normas generales."
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title3",
+      "art-23",
+      "Artículo 23. Turnos de trabajo."
     ]
   ],
   "noventa": [
@@ -28735,6 +28777,60 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-20",
       "Artículo 20. Servicios del sistema público de servicios"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-73",
+      "Artículo 73. Contenido y revisión de la autorización."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-84",
+      "Artículo 84. Contenido y revisión de la autorización."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-93",
+      "Artículo 93. Contenido de la licencia ambiental."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-123",
+      "Artículo 123. Finalidad."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-40",
+      "Artículo 40. Alumbrado público."
+    ],
+    [
+      "BOE-A-2017-10493",
+      "title2",
+      "art-7",
+      "Artículo 7. Protección del cielo nocturno y de la calid"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-28",
+      "Artículo 28. Transporte regular en condiciones especial"
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title2",
+      "art-21",
+      "Artículo 21. Prestaciones técnicas."
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title3",
+      "art-23",
+      "Artículo 23. Turnos de trabajo."
     ]
   ],
   "noche": [
@@ -29139,6 +29235,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-20",
       "Artículo 20. Servicios del sistema público de servicios"
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title3",
+      "art-23",
+      "Artículo 23. Turnos de trabajo."
     ]
   ],
   "normalmente": [
@@ -36899,6 +37001,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-12",
       "Artículo 12. Composición."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title3",
+      "art-44",
+      "Artículo 44. El Consejo de Coordinación de Bienestar So"
     ]
   ],
   "nominativas": [
@@ -37711,6 +37819,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-45",
       "Artículo 45. Limitaciones de las transferencias de créd"
+    ],
+    [
+      "BOE-A-2026-15680",
+      "title5",
+      "art-22",
+      "Artículo 22. Financiación de las entidades representati"
     ]
   ],
   "nomenclatura": [
@@ -38175,6 +38289,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title11",
       "art-54",
       "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
+    ],
+    [
+      "BOE-A-1991-13213",
+      "title3",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "normativos": [
@@ -44493,6 +44613,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-68",
       "Artículo 68. Modificación de la Ley 6/1998, de 18 de ju"
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title6",
+      "art-52",
+      "Artículo 52."
     ]
   ],
   "normalizados": [
@@ -45823,6 +45949,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-47",
       "Artículo 47. Infracciones leves."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title8",
+      "art-91",
+      "Artículo 91. Infracciones leves."
     ]
   ],
   "nominados": [
@@ -49045,6 +49177,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-26",
       "Artículo 26. Hecho imponible."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-50",
+      "Artículo 50. Requisitos para la comercialización."
     ]
   ],
   "notas": [
@@ -50225,6 +50363,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title10",
       "art-168",
       "Artículo 168. Concesión directa."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-6-bis",
+      "Artículo 6 bis. Deducción por gastos relativos a los de"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-6-quinquies",
+      "Artículo 6 quinquies. Deducción por determinados gastos"
     ]
   ],
   "noniesdecies": [
@@ -51489,6 +51639,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-15",
       "Artículo 15. De la actuación de las administraciones lo"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title6",
+      "art-148",
+      "Artículo 148. Incentivos para medidas horizontales de a"
     ]
   ],
   "notorias": [
@@ -52275,6 +52431,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-15",
       "Artículo 15. Cese."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-78",
+      "Artículo 78. Reconversión y cambio de uso a residencial"
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title4",
+      "art-15",
+      "Artículo 15. Monumentos naturales."
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title10",
+      "art-137",
+      "Artículo 137. Faltas muy graves."
     ]
   ],
   "nombrarse": [
@@ -53407,6 +53581,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-75",
       "Artículo 75. Direcciones insulares."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title5",
+      "art-50",
+      "Artículo 50. Creación de la Comissió d’Investigació d’A"
     ]
   ],
   "noticias": [
@@ -54053,6 +54233,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-30",
       "Artículo 30. Gabinetes de los miembros del Gobierno."
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title3",
+      "art-20",
+      "Artículo 20. Personal eventual."
     ]
   ],
   "nombrada": [
@@ -55165,6 +55351,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-125",
       "Artículo 125. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title5",
+      "art-72",
+      "Artículo 72. Procedimiento para la modificación y supre"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title7",
+      "art-119",
+      "Artículo 119. Infracciones graves."
     ]
   ],
   "normalizadoras": [
@@ -56859,6 +57057,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-144",
       "Artículo 144. Elaboración y aprobación."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title2",
+      "art-36",
+      "Artículo 36. Análisis técnico del expediente."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-61",
+      "Artículo 61. Procedimiento."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-71",
+      "Artículo 71. Procedimiento."
     ]
   ],
   "notificarla": [
@@ -57955,6 +58171,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title9",
       "art-106",
       "Artículo 106. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "notifica": [
@@ -58299,6 +58521,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-29",
       "Artículo 29. Prescripción."
+    ],
+    [
+      "BOE-A-2025-22026",
+      "title3",
+      "art-16",
+      "Artículo 16. Procedimiento de aprobación de los proyect"
     ]
   ],
   "notificante": [
@@ -59313,6 +59541,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-48",
       "Artículo 48. Modos de acceso."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title1",
+      "art-11",
+      "Artículo 11. Modificaciones de las actividades."
     ]
   ],
   "notoriedad": [
@@ -60359,6 +60599,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-4",
       "Artículo 4. Ausencia al trabajo por enfermedad o accide"
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title4",
+      "art-42",
+      "Artículo 42. Comunicación de datos."
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title2",
+      "art-10",
+      "Artículo 10. Prestación económica extraordinaria de com"
     ]
   ],
   "notifico": [
@@ -61303,6 +61555,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-6",
       "Artículo 6. Procedimiento de concesión de autorizacione"
+    ],
+    [
+      "BOE-A-2012-9062",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "novedoso": [
@@ -62037,6 +62295,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-138",
       "Artículo 138. Estándares en suelo urbano no consolidado"
+    ],
+    [
+      "BOE-A-2014-655",
+      "title8",
+      "art-83",
+      "Artículo 83. Atribuciones en la vigilancia, el control "
     ]
   ],
   "novedad": [
@@ -62525,6 +62789,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-6",
       "Artículo 6. Objetivos del sistema público de servicios "
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos de las políticas de servicios soc"
     ]
   ],
   "notificarselo": [
@@ -62821,6 +63091,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-11",
       "Artículo 11. Derechos específicos de las personas usuar"
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title2",
+      "art-21",
+      "Artículo 21. Prestaciones técnicas."
     ]
   ],
   "novatorios": [
@@ -63643,6 +63919,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-107",
       "Artículo 107. Régimen de prestación de trabajo y sucesi"
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title2",
+      "art-20",
+      "Artículo 20. Procedimiento de aprobación de los estudio"
     ]
   ],
   "novedosa": [
@@ -63681,6 +63963,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "notada": [
@@ -63923,6 +64211,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-40",
       "Artículo 40. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title1",
+      "art-14",
+      "Artículo 14. La Red de Información Ambiental de Andaluc"
     ]
   ],
   "noia": [
@@ -64485,6 +64779,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-41",
       "Artículo 41. Subsanación."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones básicas."
+    ],
+    [
+      "BOE-A-1995-4814",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad y objetivos."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title6",
+      "art-86",
+      "Artículo 86. Educación para el cambio climático."
     ]
   ],
   "notificadores": [
@@ -65143,6 +65455,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-7170",
+      "title1",
+      "art-2",
+      "Artículo 2. Legitimación."
     ]
   ],
   "norteamerica": [
@@ -65535,6 +65853,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-32",
       "Artículo 32. Motivos generales para la denegación del r"
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title10",
+      "art-134",
+      "Artículo 134. Principio de responsabilidad y de non bis"
     ]
   ],
   "notificandolas": [
@@ -65587,6 +65911,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de actuación."
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title3",
+      "art-20",
+      "Artículo 20. Personal eventual."
     ]
   ],
   "noa": [

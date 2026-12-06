@@ -15263,6 +15263,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-49",
       "Artículo 49. Tipología de los bienes inmuebles que form"
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title4",
+      "art-50",
+      "Artículo 50. De las funciones de policía, vigilancia e "
     ]
   ],
   "hacerlo": [
@@ -17909,6 +17915,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-96",
       "Artículo 96. Concepto."
+    ],
+    [
+      "BOE-A-2008-19526",
+      "title3",
+      "art-27",
+      "Artículo 27. Atribuciones del Gobierno en funciones."
+    ],
+    [
+      "BOE-A-2008-19526",
+      "title3",
+      "art-37",
+      "Artículo 37. Decretos legislativos."
+    ],
+    [
+      "BOE-A-1999-8272",
+      "title4",
+      "art-38",
+      "Artículo 38. Otras sanciones."
     ]
   ],
   "haciendo": [
@@ -24315,6 +24339,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-85",
       "Artículo 85. Actas."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title1",
+      "art-5",
+      "Artículo 5. Protección de datos, secreto industrial y c"
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title6",
+      "art-59-bis",
+      "Artículo 59 bis."
     ]
   ],
   "habilitadas": [
@@ -27179,6 +27215,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title8",
       "art-81",
       "Artículo 81. Definición de viviendas deshabitadas."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title3",
+      "art-30",
+      "Artículo 30. Compostaje doméstico y comunitario."
     ]
   ],
   "habilitantes": [
@@ -31867,6 +31909,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-32",
       "Artículo 32. Cuerpos generales y cuerpos especiales de "
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias de los consejos insulares."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-61",
+      "Artículo 61. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-74-bis",
+      "Artículo 74 bis. Autorizaciones."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title4",
+      "art-37",
+      "Artículo 37. Actividades que requieren la ejecución de "
     ]
   ],
   "habilita": [
@@ -33307,6 +33373,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-14",
       "Artículo 14. Escritura de constitución."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title8",
+      "art-88",
+      "Artículo 88. Personas responsables."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-106",
+      "Artículo 106. Comprobaciones y cumplimiento del procedi"
     ]
   ],
   "habil": [
@@ -35099,6 +35177,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title10",
       "art-369",
       "Artículo 369. Revisión de licencias y actos autorizator"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title7",
+      "art-66",
+      "Artículo 66. Principio de unidad de explotación."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-33",
+      "Artículo 33. Principio de unidad de explotación."
     ]
   ],
   "hacersele": [
@@ -38627,6 +38717,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-21",
       "Artículo 21. Prestaciones económicas del sistema públic"
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-2015-9726",
+      "title4",
+      "art-26",
+      "Artículo 26. Medidas de apoyo y fomento del asociacioni"
     ]
   ],
   "habidas": [
@@ -43677,6 +43779,48 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-7",
       "Artículo 7. Comunidades de ayuda mutua."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title7",
+      "art-65",
+      "Artículo 65. Viviendas de uso turístico."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title8",
+      "art-93",
+      "Artículo 93. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-37-bis",
+      "Artículo 37 bis. Modernización e innovación en la higie"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-45",
+      "Artículo 45. Albergues y refugios."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-50",
+      "Artículo 50. Requisitos para la comercialización."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-88",
+      "Artículo 88. Disposición general."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-100",
+      "Artículo 100. Implantación y renovación del plan de cir"
     ]
   ],
   "haciendas": [
@@ -45337,6 +45481,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title9",
       "art-342",
       "Artículo 342. Procedimiento para el otorgamiento de lic"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title8",
+      "art-92",
+      "Artículo 92. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-8272",
+      "title4",
+      "art-30",
+      "Artículo 30. Tipificación de infracciones."
     ]
   ],
   "hallarse": [
@@ -48819,6 +48975,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-70",
       "Artículo 70. Gobierno en funciones."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title3",
+      "art-91",
+      "Artículo 91. Plazo de resolución y notificación en los "
+    ],
+    [
+      "BOE-A-2023-13761",
+      "title2",
+      "art-33",
+      "Artículo 33. Modificación de la prestación económica."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title1",
+      "art-8",
+      "Artículo 8. Concurrencia de autorizaciones, acuerdos y/"
     ]
   ],
   "hacerlas": [
@@ -49043,6 +49217,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-199",
       "Artículo 199. Actuaciones en caso de obstáculos a la ej"
+    ],
+    [
+      "BOE-A-1995-4814",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad y objetivos."
+    ],
+    [
+      "BOE-A-2006-680",
+      "title3",
+      "art-12",
+      "Artículo 12. Colaboración por razones interés general e"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-99",
+      "Artículo 99. Contenido esencial y formato del plan de c"
     ]
   ],
   "habersela": [
@@ -50213,6 +50405,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title11",
       "art-50",
       "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title5",
+      "art-39",
+      "Artículo 39. Evaluación de repercusiones."
     ]
   ],
   "habrian": [
@@ -50641,6 +50839,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-66",
       "Artículo 66."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-62",
+      "Artículo 62. Contenido y revisión de la autorización."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-73",
+      "Artículo 73. Contenido y revisión de la autorización."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-84",
+      "Artículo 84. Contenido y revisión de la autorización."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-117",
+      "Artículo 117. Revisión de la autorización."
     ]
   ],
   "habida": [
@@ -52025,6 +52247,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-97",
       "Artículo 97. Definición."
+    ],
+    [
+      "BOE-A-2005-12100",
+      "title4",
+      "art-63",
+      "Artículo 63. Consulta de los documentos privados."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-158",
+      "Artículo 158. Definiciones."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title2",
+      "art-22",
+      "Artículo 22. Prestaciones económicas."
     ]
   ],
   "hayanse": [
@@ -52789,6 +53029,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-34",
       "Artículo 34. Destino."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-97",
+      "Artículo 97. Cuantificación y graduación."
     ]
   ],
   "habiendolos": [
@@ -54597,6 +54843,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-185",
       "Artículo 185. Áreas de influencia socioeconómica."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad y objetivos."
+    ],
+    [
+      "BOE-A-2025-22026",
+      "title2",
+      "art-7",
+      "Artículo 7. En suelo urbano y urbanizable."
+    ],
+    [
+      "BOE-A-2025-22026",
+      "title2",
+      "art-10",
+      "Artículo 10. Requisitos de los proyectos residenciales "
     ]
   ],
   "hallada": [
@@ -54835,6 +55099,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-40",
       "Artículo 40. Procedimiento especial sumario de retenció"
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title1",
+      "art-7",
+      "Artículo 7. Fondo documental."
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title2",
+      "art-23",
+      "Artículo 23. Modificaciones del trazado."
     ]
   ],
   "habla": [
@@ -55071,6 +55347,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-98",
       "Artículo 98. Deber de protección y conservación."
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title2",
+      "art-8",
+      "Artículo 8. Colaboración entre la Generalidad y los gob"
     ]
   ],
   "hallaran": [
@@ -55609,6 +55891,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-194",
       "Artículo 194. Colaborador con el medio físico."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-35",
+      "Artículo 35. Promoción del turismo sostenible."
     ]
   ],
   "habilitando": [
@@ -55737,6 +56031,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title9",
       "art-339",
       "Artículo 339. Objeto y normativa aplicable."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title2",
+      "art-5",
+      "Artículo 5. Compromisos de actuación."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title7",
+      "art-54",
+      "Artículo 54. Actividad clandestina y oferta ilegal."
+    ],
+    [
+      "BOE-A-2012-9062",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines."
     ]
   ],
   "habilitaran": [
@@ -56375,6 +56687,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-9",
       "Artículo 9. Documentación administrativa."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title3",
+      "art-21",
+      "Artículo 21. Protección del medio ambiente."
+    ],
+    [
+      "BOE-A-2023-13761",
+      "title4",
+      "art-89",
+      "Artículo 89. Reserva presupuestaria."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-50",
+      "Artículo 50. Régimen tarifario."
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title5",
+      "art-36",
+      "Artículo 36. Aplicación de los recursos disponibles del"
     ]
   ],
   "habilitaba": [
@@ -57263,6 +57599,42 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-20",
       "Artículo 20. Servicios del sistema público de servicios"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones básicas."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title2",
+      "art-5",
+      "Artículo 5. Compromisos de actuación."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title3",
+      "art-14",
+      "Artículo 14. Hospitalidad y equilibrio entre turistas y"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title5",
+      "art-28",
+      "Artículo 28. Los municipios y su carácter turístico."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title1",
+      "art-5",
+      "Artículo 5. Deberes de los poderes públicos."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "habeas": [
@@ -58637,6 +59009,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-12",
       "Artículo 12. Medidas propuestas para garantizar la prot"
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-20",
+      "Artículo 20. Acceso a los servicios de justicia próxima"
     ]
   ],
   "habiten": [
@@ -58825,6 +59203,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-52",
       "Artículo 52. Devolución del canon de saneamiento."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-126",
+      "Artículo 126. Restricciones de uso."
     ]
   ],
   "hacerla": [
@@ -59391,6 +59775,36 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title4",
+      "art-51",
+      "Artículo 51. Reparación de daños e indemnización."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title7",
+      "art-70",
+      "Artículo 70. Agencias de viajes."
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title5",
+      "art-50",
+      "Artículo 50. Reparación de daños."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title2",
+      "art-12",
+      "Artículo 12. Supresión de un municipio por fusión o inc"
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title2",
+      "art-16",
+      "Artículo 16. Segregación de parte del término municipal"
     ]
   ],
   "hablantes": [
@@ -60519,6 +60933,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-90",
       "Artículo 90. Reincidencia."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-88",
+      "Artículo 88. Disposición general."
+    ],
+    [
+      "BOE-A-2008-19526",
+      "title3",
+      "art-36",
+      "Artículo 36. Iniciativa legislativa del Gobierno."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title5",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title2",
+      "art-10",
+      "Artículo 10. Prestación económica extraordinaria de com"
     ]
   ],
   "habitacional": [
@@ -60947,6 +61385,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-61",
       "Artículo 61. Usos, actividades y construcciones complem"
+    ],
+    [
+      "BOE-A-2026-15680",
+      "title2",
+      "art-5",
+      "Artículo 5. Actividades del tercer sector social."
+    ],
+    [
+      "BOE-A-2025-22026",
+      "title2",
+      "art-11",
+      "Artículo 11. Municipios que pueden acogerse."
     ]
   ],
   "habilitare": [
@@ -63945,6 +64395,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-176",
       "Artículo 176. Protección de espacios naturales y declar"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title2",
+      "art-14",
+      "Artículo 14. La red de caminos y sendas históricas."
     ]
   ],
   "habitarlas": [
@@ -64649,6 +65105,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-30",
       "Artículo 30. Medidas de educación ambiental."
+    ],
+    [
+      "BOE-A-2018-99",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "habitable": [
@@ -65501,6 +65963,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-63",
       "Artículo 63. Concepto."
+    ],
+    [
+      "BOE-A-2025-720",
+      "title3",
+      "art-53",
+      "Artículo 53. Supresión de la cédula de habitabilidad de"
     ]
   ],
   "haces": [
@@ -66591,6 +67059,14 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ]
+  ],
+  "hamacas": [
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-54",
+      "Artículo 54. Clasificación."
     ]
   ]
 };

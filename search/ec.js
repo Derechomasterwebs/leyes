@@ -3645,6 +3645,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title9",
       "art-77",
       "Artículo 77. Evaluación y seguimiento."
+    ],
+    [
+      "BOE-A-2007-6118",
+      "title3",
+      "art-25",
+      "Artículo 25. El pleno."
     ]
   ],
   "economicas": [
@@ -8207,6 +8213,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-60",
       "Artículo 60. Recursos hídricos."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title3",
+      "art-33",
+      "Artículo 33. Fondo de Prevención y Gestión de Residuos."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title2",
+      "art-7",
+      "Artículo 7. Planificación estratégica."
     ]
   ],
   "eco": [
@@ -8419,6 +8437,48 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-134",
       "Artículo 134. Nuevos modelos económicos emergentes."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-14",
+      "Artículo 14. Tipos de gravamen específicos en las trans"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-32-bis",
+      "Artículo 32 bis. Reducción por la adquisición de determ"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title5",
+      "art-73",
+      "Artículo 73. Agricultura, ganadería, pesca y acuicultur"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-51",
+      "Artículo 51. Prestación efectiva del servicio de auto-t"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-57",
+      "Artículo 57. Vehículos y características."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-74-quater",
+      "Artículo 74 quater. Especificaciones técnicas de los ve"
+    ],
+    [
+      "BOE-A-2025-22026",
+      "title2",
+      "art-12",
+      "Artículo 12. Requisito previo a la presentación de proy"
     ]
   ],
   "ecologicas": [
@@ -8841,6 +8901,48 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-116",
       "Artículo 116. Espacios incluidos en la Red Natura 2000."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title3",
+      "art-22",
+      "Artículo 22. Medidas de prevención, reutilización y dis"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title2",
+      "art-9",
+      "Artículo 9. El suelo de alta capacidad agrológica."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title1",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-31",
+      "Artículo 31. Medidas en materia de subvenciones y contr"
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title5",
+      "art-38",
+      "Artículo 38. Medidas de conservación en la red «Natura "
     ]
   ],
   "ecologicos": [
@@ -11521,6 +11623,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-53",
       "Artículo 53. Responsabilidad de las personas consumidor"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-95",
+      "Artículo 95. Objetivos."
     ]
   ],
   "eci": [
@@ -11879,6 +11987,24 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title7",
+      "art-65",
+      "Artículo 65."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title3",
+      "art-12",
+      "Artículo 12. Programa de adaptación al cambio climático"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-145",
+      "Artículo 145. Fondo para la Transición Ecológica."
     ]
   ],
   "ecoinnovacion": [
@@ -11893,6 +12019,24 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title6",
       "art-74",
       "Artículo 74. Compra y contratación pública verde."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title1",
+      "art-18",
+      "Artículo 18. Ecoinnovación, investigación y desarrollo "
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title6",
+      "art-148",
+      "Artículo 148. Incentivos para medidas horizontales de a"
     ]
   ],
   "ecoeficiente": [
@@ -11963,6 +12107,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-6",
       "Artículo 6. Enfoque ecosistémico."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-37",
+      "Artículo 37. Regeneración urbana."
     ]
   ],
   "ecu": [
@@ -13033,6 +13183,60 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title9",
+      "art-186",
+      "Artículo 186. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title2",
+      "art-6",
+      "Artículo 6. Elementos de la Huerta de València."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title5",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title8",
+      "art-75",
+      "Artículo 75. Reparación del daño e indemnizaciones."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-41",
+      "Artículo 41. Innovación y tecnología."
+    ],
+    [
+      "BOE-A-2017-10493",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-95",
+      "Artículo 95. Objetivos."
     ]
   ],
   "ecr": [
@@ -13701,6 +13905,30 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-12",
       "Artículo 12. Patrimonio natural, ecoturismo y turismo r"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title7",
+      "art-52",
+      "Artículo 52. Actividades y servicios turísticos."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title7",
+      "art-55",
+      "Artículo 55. Empresas y establecimientos turísticos."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title7",
+      "art-71",
+      "Artículo 71. Empresas de turismo activo y ecoturismo."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-35",
+      "Artículo 35. Promoción del turismo sostenible."
     ]
   ],
   "ecirpfm": [
@@ -14763,6 +14991,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-66",
       "Artículo 66. Bases imponibles, tipos de gravamen y cuot"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-7",
+      "Artículo 7. Deducción autonómica en concepto de inversi"
+    ],
+    [
+      "BOE-A-2025-720",
+      "title6",
+      "art-80",
+      "Artículo 80. Las entidades colaboradoras de certificaci"
     ]
   ],
   "ecoturisticas": [
@@ -16019,6 +16259,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del texto refundido de la legi"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title5",
+      "art-140",
+      "Artículo 140. Convenios."
     ]
   ],
   "ecoarqueologicas": [
@@ -16147,6 +16393,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-34",
       "Artículo 34. Contratación pública sostenible para la re"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title5",
+      "art-141",
+      "Artículo 141. Tipología."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title5",
+      "art-143",
+      "Artículo 143. Etiquetado Ecológico Europeo (Ecolabel)."
     ]
   ],
   "ecomuseos": [
@@ -16197,6 +16455,102 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title10",
       "art-91",
       "Artículo 91. Autorización e inscripción en el Registro."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title1",
+      "art-8",
+      "Artículo 8. Concurrencia de autorizaciones, acuerdos y/"
+    ],
+    [
+      "BOE-A-2014-655",
+      "title4",
+      "art-50",
+      "Artículo 50. Revisiones técnicas periódicas de activida"
+    ],
+    [
+      "BOE-A-2014-655",
+      "title5",
+      "art-54",
+      "Artículo 54. Declaración responsable para inscribir la "
+    ],
+    [
+      "BOE-A-2014-655",
+      "title5",
+      "art-58",
+      "Artículo 58. Revisiones de las actividades itinerantes."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title8",
+      "art-88",
+      "Artículo 88. Control de las revisiones periódicas."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title8",
+      "art-91",
+      "Artículo 91. Régimen jurídico de las ECAC"
+    ],
+    [
+      "BOE-A-2014-655",
+      "title8",
+      "art-92",
+      "Artículo 92. Sistema de habilitación."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title8",
+      "art-92-bis",
+      "Artículo 92 bis. Obligaciones de las entidades colabora"
+    ],
+    [
+      "BOE-A-2014-655",
+      "title8",
+      "art-92-ter",
+      "Artículo 92 ter. Actas, informes y certificaciones."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title8",
+      "art-92-quater",
+      "Artículo 92 quater. Supervisión administrativa."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title8",
+      "art-92-sexies",
+      "Artículo 92 sexies. Suspensión y pérdida de la habilita"
+    ],
+    [
+      "BOE-A-2014-655",
+      "title9",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title9",
+      "art-105",
+      "Artículo 105. Responsables."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title9",
+      "art-106",
+      "Artículo 106. Sanciones."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title9",
+      "art-111",
+      "Artículo 111. Las medidas cautelares."
     ]
   ],
   "ecologista": [
@@ -16295,6 +16649,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title5",
       "art-176",
       "Artículo 176. Protección de espacios naturales y declar"
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title4",
+      "art-13",
+      "Artículo 13. Parajes naturales."
     ]
   ],
   "ecn42": [
@@ -16439,6 +16799,54 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ]
+  ],
+  "ecmr": [
+    [
+      "BOE-A-2019-5577",
+      "title5",
+      "art-49-bis",
+      "Artículo 49 bis. Entidades colaboradoras."
+    ]
+  ],
+  "ecosociales": [
+    [
+      "BOE-A-1994-1915",
+      "title7",
+      "art-65",
+      "Artículo 65."
+    ]
+  ],
+  "ecodependientes": [
+    [
+      "BOE-A-2023-4378",
+      "title6",
+      "art-86",
+      "Artículo 86. Educación para el cambio climático."
+    ]
+  ],
+  "ecoblanqueamiento": [
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-147",
+      "Artículo 147. Promoción de técnicas y tecnologías para "
+    ]
+  ],
+  "ecoinnovadores": [
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-95",
+      "Artículo 95. Objetivos."
+    ]
+  ],
+  "echo": [
+    [
+      "BOE-A-2008-19526",
+      "title3",
+      "art-37",
+      "Artículo 37. Decretos legislativos."
     ]
   ]
 };

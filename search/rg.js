@@ -55,6 +55,12 @@ window.BOE_SEARCH_SHARDS["rg"] = {
       "title4",
       "art-16",
       "Artículo 16. Protección de datos de carácter personal."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title3",
+      "art-49-bis",
+      "Artículo 49 bis. Historia Social Única."
     ]
   ],
   "rgfp": [

@@ -23639,6 +23639,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-68",
       "Artículo 68. Modificación de la Ley 6/1998, de 18 de ju"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-67",
+      "Artículo 67. Cuotas fijas aplicables a las máquinas."
     ]
   ],
   "jugadores": [
@@ -24079,6 +24085,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Texto Refundido de las dis"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-62",
+      "Artículo 62. Base imponible."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-63",
+      "Artículo 63. Devengo."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-67",
+      "Artículo 67. Cuotas fijas aplicables a las máquinas."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title3",
+      "art-98",
+      "Artículo 98. Información adicional a incluir en las guí"
     ]
   ],
   "jugada": [
@@ -29791,6 +29821,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title8",
       "art-123",
       "Artículo 123."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title9",
+      "art-173",
+      "Artículo 173. Tipificación y sanción de infracciones gr"
+    ],
+    [
+      "BOE-A-2025-720",
+      "title6",
+      "art-84",
+      "Artículo 84. Obligaciones."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title8",
+      "art-92-sexies",
+      "Artículo 92 sexies. Suspensión y pérdida de la habilita"
     ]
   ],
   "justificado": [
@@ -34907,6 +34955,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-16",
       "Artículo 16. Cesión temporal de uso a terceros de vivie"
+    ],
+    [
+      "BOE-A-2018-99",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-99",
+      "title2",
+      "art-7",
+      "Artículo 7. Prioridades de la cooperación internacional"
+    ],
+    [
+      "BOE-A-1995-4814",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad y objetivos."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title6",
+      "art-86",
+      "Artículo 86. Educación para el cambio climático."
     ]
   ],
   "justificando": [
@@ -37253,6 +37325,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-41",
       "Artículo 41. Colaboración entre administraciones."
+    ],
+    [
+      "BOE-A-2006-680",
+      "title3",
+      "art-11",
+      "Artículo 11. Defensa y asistencia letrada de autoridade"
     ]
   ],
   "jueces": [
@@ -39893,6 +39971,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-100",
       "Artículo 100. Funciones de la Inspección de Archivos."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title8",
+      "art-84",
+      "Artículo 84. Funciones de la inspección turística."
     ]
   ],
   "juvenil": [
@@ -42365,6 +42449,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-75",
       "Artículo 75. Adquisición y pérdida de la condición de p"
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title5",
+      "art-56",
+      "Artículo 56. Adquisición de la condición de personal fu"
     ]
   ],
   "juventud": [
@@ -43563,6 +43653,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-18",
       "Artículo 18. Del Pleno y de la Comisión."
+    ],
+    [
+      "BOE-A-2006-680",
+      "title1",
+      "art-2",
+      "Artículo 2. Abogacía General de la Generalitat."
+    ],
+    [
+      "BOE-A-2006-680",
+      "title1",
+      "art-4",
+      "Artículo 4. Asistencia jurídica externa."
     ]
   ],
   "jurisdiccionalmente": [
@@ -44401,6 +44503,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-109",
       "Artículo 109."
+    ],
+    [
+      "BOE-A-1991-13213",
+      "title5",
+      "art-44",
+      "Artículo 44."
     ]
   ],
   "judicialmente": [
@@ -46067,6 +46175,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title8",
       "art-91",
       "Artículo 91. Incoación del procedimiento."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title2",
+      "art-45",
+      "Artículo 45. Evaluación ambiental de los instrumentos d"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-6-2",
+      "Artículo 6 sexties. Deducción por gastos derivados de l"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title6",
+      "art-90",
+      "Artículo 90. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title6",
+      "art-95",
+      "Artículo 95. Vehículos de las administraciones públicas"
     ]
   ],
   "justificandose": [
@@ -46165,6 +46297,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-64",
       "Artículo 64. Suelo rústico de protección ambiental."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title2",
+      "art-25",
+      "Artículo 25. Supuestos excluidos de evaluación ambienta"
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title2",
+      "art-12",
+      "Artículo 12. Competencias de los municipios."
+    ],
+    [
+      "BOE-A-2020-11724",
+      "title4",
+      "art-14",
+      "Artículo 14. Supuestos excluidos de la evaluación ambie"
     ]
   ],
   "justificarlo": [
@@ -46287,6 +46437,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-17",
       "Artículo 17. Derecho de las personas menores de edad a "
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-92",
+      "Artículo 92. Procedimiento de licencia ambiental."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title5",
+      "art-48",
+      "Artículo 48. Régimen de comunicación previa."
     ]
   ],
   "jurada": [
@@ -46667,6 +46829,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-213",
       "Artículo 213. Documentación."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title7",
+      "art-83-bis",
+      "Artículo 83 bis. Autorización excepcional para servicio"
     ]
   ],
   "justificante": [
@@ -49149,6 +49317,36 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-82",
       "Artículo 82."
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title4",
+      "art-55",
+      "Artículo 55. Autorización."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title5",
+      "art-52",
+      "Artículo 52. Procedimiento de notificación de incidente"
+    ],
+    [
+      "BOE-A-2015-9726",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9726",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos de las entidades."
+    ],
+    [
+      "BOE-A-2020-11724",
+      "title7",
+      "art-33",
+      "Artículo 33. Obligaciones del promotor. Fianzas y segur"
     ]
   ],
   "jurado": [
@@ -49811,6 +50009,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title16",
       "art-171",
       "Artículo 171. Vigilancia privada de la actividad pesque"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title2",
+      "art-8",
+      "Artículo 8. El Tribunal de las Aguas de la Vega de Valè"
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title8",
+      "art-68",
+      "Artículo 68."
     ]
   ],
   "justifica": [
@@ -51537,6 +51747,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-60",
       "Artículo 60. Trámite de audiencia."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title5",
+      "art-54",
+      "Artículo 54. Publicidad y transparencia."
+    ],
+    [
+      "BOE-A-2012-9062",
+      "title5",
+      "art-17",
+      "Artículo 17. Fomento de la cultura corporativa de empre"
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title7",
+      "art-88",
+      "Artículo 88. Comisión de servicios de atribución tempor"
     ]
   ],
   "justificase": [
@@ -52029,6 +52257,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-2",
       "Artículo 2. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2006-680",
+      "title3",
+      "art-7",
+      "Artículo 7. Representación y defensa en juicio."
     ]
   ],
   "juveniles": [
@@ -52739,6 +52973,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-35",
       "Artículo 35. Protección de las personas jóvenes trans."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title6",
+      "art-56",
+      "Artículo 56."
     ]
   ],
   "juridic": [
@@ -52759,6 +52999,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-9",
       "Artículo 9. Límites a que están sujetos los derechos de"
+    ],
+    [
+      "BOE-A-2006-680",
+      "title2",
+      "art-5",
+      "Artículo 5. Asesoramiento en derecho."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title2",
+      "art-6",
+      "Artículo 6. Deslinde de términos municipales."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title2",
+      "art-14",
+      "Artículo 14. Principios generales del procedimiento par"
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title2",
+      "art-47",
+      "Artículo 47. Supresión voluntaria de municipios."
     ]
   ],
   "justifico": [
@@ -55297,6 +55561,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-84",
       "Artículo 84. Deberes."
+    ],
+    [
+      "BOE-A-1984-3460",
+      "title1",
+      "art-5",
+      "Art. 5."
+    ],
+    [
+      "BOE-A-2017-7170",
+      "title3",
+      "art-10",
+      "Artículo 10. Autenticación."
     ]
   ],
   "justificarla": [
@@ -55767,6 +56043,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-444",
       "Artículo 444. Hecho imponible."
+    ],
+    [
+      "BOE-A-1995-4814",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
     ]
   ],
   "jurisprudencial": [
@@ -56275,6 +56557,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-68",
       "Artículo 68. Inventario Etnológico de Navarra."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-7",
+      "Artículo 7. Deducción autonómica en concepto de inversi"
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title6",
+      "art-65",
+      "Artículo 65. Adquisición inicial por nuevo ingreso."
     ]
   ],
   "juzguen": [
@@ -56643,6 +56937,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-14",
       "Artículo 14. Escritura de constitución."
+    ],
+    [
+      "BOE-A-2006-1775",
+      "title2",
+      "art-11",
+      "Artículo 11. Publicidad."
     ]
   ],
   "jurados": [
@@ -57041,6 +57341,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title16",
       "art-171",
       "Artículo 171. Vigilancia privada de la actividad pesque"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title2",
+      "art-12",
+      "Artículo 12. El patrimonio etnológico."
     ]
   ],
   "juan": [

@@ -3061,6 +3061,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2025-720",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidades."
     ]
   ],
   "flexibilidad": [
@@ -4739,6 +4745,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title9",
       "art-332",
       "Artículo 332. Actuaciones sujetas a comunicación previa"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-46",
+      "Artículo 46. Adecuación de las redes eléctricas."
     ]
   ],
   "flora": [
@@ -5949,6 +5961,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-60",
       "Artículo 60. Inspección farmacéutica."
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title10",
+      "art-47",
+      "Artículo 47. Medidas provisionales."
     ]
   ],
   "fluvial": [
@@ -6659,6 +6677,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title19",
       "art-187",
       "Artículo 187. Infracciones."
+    ],
+    [
+      "BOE-A-2025-720",
+      "title3",
+      "art-13",
+      "Artículo 13. Modificaciones de la Ley 6/2006, de 12 de "
     ]
   ],
   "flujo": [
@@ -8013,6 +8037,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title14",
       "art-147",
       "Artículo 147. Mejora de la conectividad del hábitat."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title3",
+      "art-21",
+      "Artículo 21. Protección del medio ambiente."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title3",
+      "art-12",
+      "Artículo 12. Programa de adaptación al cambio climático"
     ]
   ],
   "fletamento": [
@@ -11975,6 +12011,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2008-10206",
+      "title1",
+      "art-3",
+      "Artículo 3. Presentación y selección de ofertas de suel"
     ]
   ],
   "flexibilizada": [
@@ -12233,6 +12275,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-52",
       "Artículo 52. Plazos para la transición energética de pa"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-63",
+      "Artículo 63. Renovación flotas de vehículos."
     ]
   ],
   "flojamente": [
@@ -14121,6 +14169,14 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "floristicas": [
+    [
+      "BOE-A-2017-10493",
+      "title2",
+      "art-5",
+      "Artículo 5. Protección de las actividades salineras, ag"
     ]
   ]
 };

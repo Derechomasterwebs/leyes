@@ -16677,6 +16677,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-57",
       "Artículo 57. Requisitos técnicos del medio electrónico "
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title3",
+      "art-49-ter",
+      "Artículo 49 ter. Tratamiento de datos personales en la "
     ]
   ],
   "ciclos": [
@@ -22931,6 +22937,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-11",
       "Artículo 11. Concepto."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title7",
+      "art-71",
+      "Artículo 71. Empresas de turismo activo y ecoturismo."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-61",
+      "Artículo 61. Centros turísticos de recreo, deportivos, "
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title5",
+      "art-43",
+      "Artículo 43."
     ]
   ],
   "citara": [
@@ -24465,6 +24495,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-8",
       "Artículo 8. Competencias del consejero competente en ma"
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title3",
+      "art-33",
+      "Artículo 33. Del uso y aprovechamiento especial recreat"
+    ],
+    [
+      "BOE-A-2025-22026",
+      "title2",
+      "art-12",
+      "Artículo 12. Requisito previo a la presentación de proy"
     ]
   ],
   "circunscrita": [
@@ -24587,6 +24629,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-163",
       "Artículo 163. Causas de modificación sustancial."
+    ],
+    [
+      "BOE-A-1984-3460",
+      "title2",
+      "art-37",
+      "Art. 37."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-70",
+      "Artículo 70. Títulos."
     ]
   ],
   "ciclica": [
@@ -28969,6 +29023,36 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title8",
       "art-35",
       "Artículo 35. Prohibiciones en cuanto a determinadas act"
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title3",
+      "art-18",
+      "Artículo 18. Garantía de acceso lingüístico."
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title3",
+      "art-24",
+      "Artículo 24. Creación y gestión del programa de concert"
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title4",
+      "art-30",
+      "Artículo 30. Dotación de los fondos."
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title5",
+      "art-45",
+      "Artículo 45. Difusión de la cultura cinematográfica en "
     ]
   ],
   "cigarritos": [
@@ -29995,6 +30079,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-79",
       "Artículo 79. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title4",
+      "art-53",
+      "Artículo 53. Concepto y división comarcal."
     ]
   ],
   "circunscripcion": [
@@ -31037,6 +31127,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-94",
       "Artículo 94. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title4",
+      "art-51",
+      "Artículo 51. Los canales de participación."
     ]
   ],
   "civica": [
@@ -31279,6 +31375,36 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title11",
       "art-50",
       "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2026-15680",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de actuación."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores de los servicios social"
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title2",
+      "art-26",
+      "Artículo 26. La cartera básica de servicios sociales."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title4",
+      "art-51",
+      "Artículo 51. Los canales de participación."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title9",
+      "art-127",
+      "Artículo 127. Infracciones leves."
     ]
   ],
   "cinegeticos": [
@@ -31983,6 +32109,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-61",
       "Artículo 61. Usos, actividades y construcciones complem"
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title4",
+      "art-22",
+      "Artículo 22. Zonificación de los espacios naturales pro"
     ]
   ],
   "cinematografica": [
@@ -32399,6 +32543,186 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-36",
       "Artículo 36. Fomento de la cinematografía y el audiovis"
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title1",
+      "art-4",
+      "Artículo 4. Órganos competentes."
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title2",
+      "art-5",
+      "Artículo 5. Coordinación de las políticas públicas."
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title2",
+      "art-6",
+      "Artículo 6. Acuerdo-marco para el fomento de la industr"
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title2",
+      "art-7",
+      "Artículo 7. Colaboración entre la Generalidad y la Admi"
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title2",
+      "art-8",
+      "Artículo 8. Colaboración entre la Generalidad y los gob"
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligación de inscripción, organización y "
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title3",
+      "art-11",
+      "Artículo 11. Comunicaciones electrónicas."
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title3",
+      "art-16",
+      "Artículo 16. Actividad de las empresas productoras."
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title3",
+      "art-17",
+      "Artículo 17. Actividad de las empresas distribuidoras."
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title3",
+      "art-18",
+      "Artículo 18. Garantía de acceso lingüístico."
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title3",
+      "art-19",
+      "Artículo 19. Actividad de las empresas exhibidoras."
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title3",
+      "art-20",
+      "Artículo 20. Funcionamiento y control de las salas de e"
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title3",
+      "art-21",
+      "Artículo 21. Control del número de espectadores y decla"
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title3",
+      "art-22",
+      "Artículo 22. Proyecciones cinematográficas realizadas p"
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title3",
+      "art-23",
+      "Artículo 23. Salas X."
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title3",
+      "art-24",
+      "Artículo 24. Creación y gestión del programa de concert"
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title4",
+      "art-26",
+      "Artículo 26. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title4",
+      "art-27",
+      "Artículo 27. Órgano competente."
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title4",
+      "art-28",
+      "Artículo 28. Marco de financiación."
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title4",
+      "art-32",
+      "Artículo 32. Creación y objetivo del Fondo para el fome"
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title4",
+      "art-33",
+      "Artículo 33. Criterios para el otorgamiento de subvenci"
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title4",
+      "art-37",
+      "Artículo 37. Creación y objetivo del Fondo para el fome"
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title4",
+      "art-40",
+      "Artículo 40. Criterios para el otorgamiento de ayudas."
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title4",
+      "art-41",
+      "Artículo 41. Creación y objetivo del Fondo para el fome"
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title4",
+      "art-42",
+      "Artículo 42. Criterios para el otorgamiento de recursos"
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title5",
+      "art-43",
+      "Artículo 43. Conservación, promoción y difusión del pat"
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title5",
+      "art-45",
+      "Artículo 45. Difusión de la cultura cinematográfica en "
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title6",
+      "art-52",
+      "Artículo 52. Graduación de las sanciones."
     ]
   ],
   "circo": [
@@ -35113,6 +35437,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title9",
       "art-332",
       "Artículo 332. Actuaciones sujetas a comunicación previa"
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title4",
+      "art-51",
+      "Artículo 51. Supuestos autorizables."
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title3",
+      "art-39",
+      "Artículo 39. Concesiones de uso de terrenos de vías pec"
     ]
   ],
   "citacion": [
@@ -36131,6 +36467,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-13",
       "Artículo 13. Transmisiones patrimoniales onerosas."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-106",
+      "Artículo 106. Base imponible."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-49",
+      "Artículo 49. Condiciones generales de prestación del se"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-73",
+      "Artículo 73. Condiciones generales de prestación del se"
     ]
   ],
   "citan": [
@@ -37761,6 +38115,102 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-82",
       "Artículo 82. Patrimonio Audiovisual de Navarra."
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title2",
+      "art-8",
+      "Artículo 8. Colaboración entre la Generalidad y los gob"
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligación de inscripción, organización y "
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title3",
+      "art-12",
+      "Artículo 12. Calificación de las obras cinematográficas"
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title3",
+      "art-13",
+      "Artículo 13. Publicidad de la calificación de las obras"
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title3",
+      "art-14",
+      "Artículo 14. Certificado de nacionalidad española."
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title3",
+      "art-15",
+      "Artículo 15. Coproducción internacional de obras cinema"
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title3",
+      "art-16",
+      "Artículo 16. Actividad de las empresas productoras."
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title3",
+      "art-17",
+      "Artículo 17. Actividad de las empresas distribuidoras."
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title3",
+      "art-18",
+      "Artículo 18. Garantía de acceso lingüístico."
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title3",
+      "art-19",
+      "Artículo 19. Actividad de las empresas exhibidoras."
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title3",
+      "art-20",
+      "Artículo 20. Funcionamiento y control de las salas de e"
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title3",
+      "art-21",
+      "Artículo 21. Control del número de espectadores y decla"
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title3",
+      "art-22",
+      "Artículo 22. Proyecciones cinematográficas realizadas p"
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title3",
+      "art-23",
+      "Artículo 23. Salas X."
     ]
   ],
   "ciegos": [
@@ -37961,6 +38411,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title11",
       "art-59",
       "Artículo 59. Tipos de gravamen aplicables a las entrega"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title3",
+      "art-21",
+      "Artículo 21. Protección del medio ambiente."
     ]
   ],
   "circuitos": [
@@ -38539,6 +38995,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-17",
       "Artículo 17. Unidades de referencia para la identidad d"
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title3",
+      "art-35",
+      "Artículo 35. Prohibiciones."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-33",
+      "Artículo 33. Reactivación y diversificación de la activ"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-58",
+      "Artículo 58. Las agencias de viajes."
     ]
   ],
   "cigarrillos": [
@@ -40075,6 +40555,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title11",
       "art-52",
       "Artículo 52. Tipo de gravamen cero."
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title3",
+      "art-35",
+      "Artículo 35. Prohibiciones."
     ]
   ],
   "cientificas": [
@@ -41741,6 +42227,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-47",
       "Artículo 47. Fases de la gestión económica y financiera"
+    ],
+    [
+      "BOE-A-2006-1775",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-1991-13213",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title4",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-1999-8272",
+      "title2",
+      "art-14",
+      "Artículo 14. Información sobre los medios de producción"
     ]
   ],
   "circos": [
@@ -42495,6 +43005,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-13",
       "Artículo 13. Transmisiones patrimoniales onerosas."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-14",
+      "Artículo 14. Tipos de gravamen específicos en las trans"
     ]
   ],
   "cinegeticas": [
@@ -43791,6 +44307,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title8",
       "art-86",
       "Artículo 86. Alcance y contenido de las comunicaciones "
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title5",
+      "art-40",
+      "Artículo 40. Obligaciones de los productores de residuo"
     ]
   ],
   "cios": [
@@ -45531,6 +46053,60 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-55",
       "Artículo 55. Principios generales de otras políticas se"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-73",
+      "Artículo 73. Contenido y revisión de la autorización."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-84",
+      "Artículo 84. Contenido y revisión de la autorización."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-93",
+      "Artículo 93. Contenido de la licencia ambiental."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-123",
+      "Artículo 123. Finalidad."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-124",
+      "Artículo 124. Competencias."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-17",
+      "Artículo 17. Composición."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-25",
+      "Artículo 25. Infraestructuras a cielo abierto."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-2017-10493",
+      "title2",
+      "art-7",
+      "Artículo 7. Protección del cielo nocturno y de la calid"
     ]
   ],
   "cifrada": [
@@ -45943,6 +46519,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-65",
       "Artículo 65. Deberes y limitaciones de las personas pro"
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title2",
+      "art-33",
+      "Artículo 33. Competencias de los municipios."
     ]
   ],
   "cinematografia": [
@@ -46557,6 +47139,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Personas y entidades beneficiarias del mece"
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title2",
+      "art-7",
+      "Artículo 7. Colaboración entre la Generalidad y la Admi"
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligación de inscripción, organización y "
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title3",
+      "art-16",
+      "Artículo 16. Actividad de las empresas productoras."
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title4",
+      "art-30",
+      "Artículo 30. Dotación de los fondos."
     ]
   ],
   "circunscriban": [
@@ -46741,6 +47347,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-12",
       "Artículo 12. Planes de movilidad de nuevas áreas genera"
+    ],
+    [
+      "BOE-A-1991-13213",
+      "title1",
+      "art-4-bis",
+      "Artículo 4 bis."
+    ],
+    [
+      "BOE-A-1991-13213",
+      "title4",
+      "art-30-bis",
+      "Artículo 30 bis."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-61",
+      "Artículo 61. Movilidad sostenible en las áreas generado"
     ]
   ],
   "ciberneticos": [
@@ -47129,6 +47753,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title8",
       "art-36",
       "Artículo 36. Publicidad."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title1",
+      "art-7",
+      "Artículo 7. Competencias de los ayuntamientos."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "circunscribiran": [
@@ -48009,6 +48645,42 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-14",
       "Artículo 14. Modificación de la Ley 13/2007, de 17 de m"
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title3",
+      "art-42",
+      "Artículo 42. Limitaciones de la velocidad en el tránsit"
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-41",
+      "Artículo 41. Normas específicas de explotación tranviar"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-133",
+      "Artículo 133. Límite de edificación."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-159",
+      "Artículo 159. Naturaleza y competencias."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-161",
+      "Artículo 161. Normas generales para establecer nuevas l"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-162",
+      "Artículo 162. Normas generales para establecer nuevas l"
     ]
   ],
   "circenses": [
@@ -48267,6 +48939,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title11",
       "art-52",
       "Artículo 52. Tipo de gravamen cero."
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title2",
+      "art-6",
+      "Artículo 6. Acuerdo-marco para el fomento de la industr"
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title3",
+      "art-12",
+      "Artículo 12. Calificación de las obras cinematográficas"
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title4",
+      "art-31",
+      "Artículo 31. Requisitos para poderse beneficiar de los "
     ]
   ],
   "cisternas": [
@@ -48983,6 +49679,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-546-7",
       "Artículo 546-7. Distancias de piscinas, excavaciones y "
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-102",
+      "Artículo 102. Medidas ambientales y de eficiencia en el"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title7",
+      "art-119",
+      "Artículo 119. Infracciones graves."
     ]
   ],
   "cisterna": [
@@ -49749,6 +50457,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-67",
       "Artículo 67. Franqueo de pago diferido."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-130",
+      "Artículo 130. Zona de dominio público."
     ]
   ],
   "cigarrillo": [
@@ -50271,6 +50985,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-105",
       "Artículo 105. Discrepancias."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title9",
+      "art-111",
+      "Artículo 111. Las medidas cautelares."
     ]
   ],
   "cite": [
@@ -50375,6 +51095,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2023-13761",
+      "title2",
+      "art-22",
+      "Artículo 22. Obligaciones de las personas destinatarias"
+    ],
+    [
+      "BOE-A-2023-13761",
+      "title2",
+      "art-34",
+      "Artículo 34. Suspensión de la prestación económica."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title1",
+      "art-8",
+      "Artículo 8. Deberes de las personas usuarias de los ser"
     ]
   ],
   "cinendose": [
@@ -50395,6 +51133,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-63",
       "Artículo 63. Régimen general de los debates."
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title5",
+      "art-67",
+      "Artículo 67. Titularidad y gestión."
     ]
   ],
   "citarse": [
@@ -50523,6 +51267,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-28",
       "Artículo 28. Límites, ejercicio y condiciones para reut"
+    ],
+    [
+      "BOE-A-2014-655",
+      "title9",
+      "art-110",
+      "Artículo 110. Procedimiento de clausura de actividades."
     ]
   ],
   "citando": [
@@ -50833,6 +51583,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-23",
       "Artículo 23. Autorizaciones autonómicas."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-39",
+      "Artículo 39. Definición."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-117",
+      "Artículo 117. Definición."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-158",
+      "Artículo 158. Definiciones."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-174",
+      "Artículo 174. Itinerario y requisitos."
     ]
   ],
   "cimentaciones": [
@@ -50967,6 +51741,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title1",
+      "art-8",
+      "Artículo 8. Partes de la carretera: explanación, calzad"
     ]
   ],
   "cictiap": [
@@ -51463,6 +52243,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-91",
       "Artículo 91. Medidas de protección contra el ciberacoso"
+    ],
+    [
+      "BOE-A-2025-720",
+      "title5",
+      "art-75",
+      "Artículo 75. Registro de Funcionarios Habilitados de la"
     ]
   ],
   "circulada": [
@@ -51905,6 +52691,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones a efectos de esta ley."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-35",
+      "Articulo 35. Régimen de autorización y puesta en servic"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-42",
+      "Artículo 42. Competencias, autorización y requisitos de"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-159",
+      "Artículo 159. Naturaleza y competencias."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-161",
+      "Artículo 161. Normas generales para establecer nuevas l"
     ]
   ],
   "circunscriba": [
@@ -52121,6 +52931,96 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-14",
       "Artículo 14. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad de la ley."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-73",
+      "Artículo 73. Formación e innovación en turismo."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-93",
+      "Artículo 93. Definiciones."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-94",
+      "Artículo 94. Principios de la circularidad."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-96",
+      "Artículo 96. Aplicación de la estrategia."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-97",
+      "Artículo 97. Integración de la circularidad en el aloja"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-98",
+      "Artículo 98. Áreas prioritarias."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-99",
+      "Artículo 99. Contenido esencial y formato del plan de c"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-100",
+      "Artículo 100. Implantación y renovación del plan de cir"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-101",
+      "Artículo 101. Certificado de empresa con estrategia de "
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-102-bis",
+      "Artículo 102 bis. Compromiso de consumo de productos de"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-103",
+      "Artículo 103. Instalaciones o construcciones indispensa"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-104",
+      "Artículo 104. Régimen del procedimiento para la implant"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title7",
+      "art-119",
+      "Artículo 119. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-13846",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "citi": [
@@ -53365,6 +54265,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-41",
       "Artículo 41. La delegación legislativa."
+    ],
+    [
+      "BOE-A-1984-3460",
+      "title3",
+      "art-55",
+      "Art. 55."
     ]
   ],
   "cierres": [
@@ -53697,6 +54603,36 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title11",
       "art-385",
       "Artículo 385. Atentados a bienes histórico-culturales"
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title4",
+      "art-51",
+      "Artículo 51. Supuestos autorizables."
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title4",
+      "art-52",
+      "Artículo 52. Cierres preexistentes afectados por obras "
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-37",
+      "Artículo 37. Regeneración urbana."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title4",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title5",
+      "art-43",
+      "Artículo 43."
     ]
   ],
   "ciemat": [
@@ -54689,6 +55625,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-87",
       "Artículo 87. Foro de participación."
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title4",
+      "art-24",
+      "Artículo 24. Ámbito de aplicación."
     ]
   ],
   "ciclistas": [
@@ -55003,6 +55945,90 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-57",
       "Artículo 57. Políticas de movilidad urbana e interurban"
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title1",
+      "art-6",
+      "Artículo 6. Clases de carreteras."
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title1",
+      "art-9",
+      "Artículo 9. Zonas funcionales y de servicio de las carr"
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title3",
+      "art-29",
+      "Artículo 29. Concepto y contenido."
+    ],
+    [
+      "BOE-A-1991-13213",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1991-13213",
+      "title1",
+      "art-4-bis",
+      "Artículo 4 bis."
+    ],
+    [
+      "BOE-A-1991-13213",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1991-13213",
+      "title4",
+      "art-30-bis",
+      "Artículo 30 bis."
+    ],
+    [
+      "BOE-A-1991-13213",
+      "title4",
+      "art-37-bis",
+      "Artículo 37 bis."
+    ],
+    [
+      "BOE-A-1991-13213",
+      "title4",
+      "art-40-bis-2",
+      "Artículo 40 bis bis."
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title3",
+      "art-29",
+      "Artículo 29. Del uso y aprovechamiento especial recreat"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title4",
+      "art-190",
+      "Artículo 190. Contenido."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title2",
+      "art-7-bis",
+      "Artículo 7 bis."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "circunstanciales": [
@@ -55065,6 +56091,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-81",
       "Artículo 81. Plan Anual de Aprovechamientos."
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title3",
+      "art-15",
+      "Artículo 15. Personal funcionario interino."
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title3",
+      "art-16",
+      "Artículo 16. Causas de cese del personal funcionario in"
     ]
   ],
   "cinegetico": [
@@ -55733,6 +56771,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-59",
       "Artículo 59. Usos, actividades y construcciones ordinar"
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-1997-18197",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación."
     ]
   ],
   "citandoles": [
@@ -55863,6 +56913,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-44",
       "Artículo 44. Entornos de protección."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title6",
+      "art-57",
+      "Artículo 57."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "cinematograficos": [
@@ -56045,6 +57107,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-82",
       "Artículo 82. Patrimonio Audiovisual de Navarra."
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title4",
+      "art-32",
+      "Artículo 32. Creación y objetivo del Fondo para el fome"
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title5",
+      "art-44",
+      "Artículo 44. Obras cinematográficas y audiovisuales de "
     ]
   ],
   "circunscritos": [
@@ -56567,6 +57641,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title10",
       "art-66",
       "Artículo 66. Sanciones."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones legales y clasificación de lín"
     ]
   ],
   "citarle": [
@@ -58459,6 +59539,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title20",
       "art-190",
       "Artículo 190. Fondo de mejoras."
+    ],
+    [
+      "BOE-A-2017-10493",
+      "title2",
+      "art-3",
+      "Artículo 3. Normas de protección del ámbito terrestre d"
+    ],
+    [
+      "BOE-A-1997-18197",
+      "title3",
+      "art-17",
+      "Artículo 17. Prestación compensatoria por usos y aprove"
+    ],
+    [
+      "BOE-A-1997-18197",
+      "title3",
+      "art-21",
+      "Artículo 21. Actividades relacionadas con el destino o "
     ]
   ],
   "ciclismo": [
@@ -58579,6 +59677,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title9",
       "art-41",
       "Artículo 41. Infracciones."
+    ],
+    [
+      "BOE-A-1991-13213",
+      "title6",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "ciclologistica": [
@@ -58669,6 +59773,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title8",
       "art-98",
       "Artículo 98. Limitación de accesos."
+    ],
+    [
+      "BOE-A-1991-13213",
+      "title2",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-1991-13213",
+      "title2",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-1991-13213",
+      "title5",
+      "art-43",
+      "Artículo 43."
     ]
   ],
   "cierva": [
@@ -58973,6 +60095,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-57",
       "Artículo 57. Registro de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title1",
+      "art-8",
+      "Artículo 8. Partes de la carretera: explanación, calzad"
     ]
   ],
   "cito": [
@@ -59307,6 +60435,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title9",
       "art-28",
       "Artículo 28. Determinaciones en relación con la realiza"
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title4",
+      "art-40",
+      "Artículo 40. Usos autorizables en la zona de dominio pú"
     ]
   ],
   "ciclables": [
@@ -60217,6 +61351,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title13",
       "art-13-7",
       "Artículo 13.1-7 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title4",
+      "art-51",
+      "Artículo 51. Supuestos autorizables."
     ]
   ],
   "ciberdefensa": [
@@ -61311,6 +62451,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-18",
       "Artículo 18. Documentación."
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title2",
+      "art-13",
+      "Artículo 13. Medidas relativas al disfrute de vacacione"
     ]
   ],
   "cinematografo": [
@@ -61669,6 +62815,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-5",
       "Artículo 5. Medios."
+    ],
+    [
+      "BOE-A-2015-9726",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de la acción voluntaria."
     ]
   ],
   "ciberamenaza": [
@@ -61919,6 +63071,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-114",
       "Artículo 114. Tarifa."
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title3",
+      "art-32",
+      "Artículo 32. De los usos comunes complementarios."
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title3",
+      "art-28",
+      "Artículo 28. De los usos comunes complementarios."
     ]
   ],
   "ciervo": [
@@ -62189,6 +63353,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2008-10206",
+      "title1",
+      "art-2",
+      "Artículo 2. Normas subsidiarias y complementarias de pl"
     ]
   ],
   "ciempozuelos": [
@@ -63057,6 +64227,66 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title11",
       "art-56",
       "Artículo 56. Tipo de gravamen incrementado del 15 por c"
+    ]
+  ],
+  "ciclopeatonal": [
+    [
+      "BOE-A-2007-8581",
+      "title1",
+      "art-9",
+      "Artículo 9. Zonas funcionales y de servicio de las carr"
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title3",
+      "art-29",
+      "Artículo 29. Concepto y contenido."
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title4",
+      "art-40",
+      "Artículo 40. Usos autorizables en la zona de dominio pú"
+    ]
+  ],
+  "cief": [
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-29",
+      "Artículo 29."
+    ]
+  ],
+  "citec": [
+    [
+      "BOE-A-2012-9062",
+      "title4",
+      "art-14",
+      "Artículo 14. Seguimiento de las acciones de simplificac"
+    ]
+  ],
+  "cineclub": [
+    [
+      "BOE-A-2010-12709",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "cineclubs": [
+    [
+      "BOE-A-2010-12709",
+      "title4",
+      "art-40",
+      "Artículo 40. Criterios para el otorgamiento de ayudas."
+    ]
+  ],
+  "circunscriben": [
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-29",
+      "Artículo 29. Transporte a la demanda."
     ]
   ]
 };

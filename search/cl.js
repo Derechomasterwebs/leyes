@@ -577,6 +577,36 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-14",
       "Artículo 14. Clasificación."
+    ],
+    [
+      "BOE-A-1991-13213",
+      "title2",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title3",
+      "art-19",
+      "Artículo 19. Obligaciones."
+    ],
+    [
+      "BOE-A-2018-16342",
+      "title3",
+      "art-31",
+      "Artículo 31. Tramitación de las alertas por parte de la"
+    ],
+    [
+      "BOE-A-2025-22026",
+      "title2",
+      "art-12",
+      "Artículo 12. Requisito previo a la presentación de proy"
+    ],
+    [
+      "BOE-A-2014-655",
+      "title1",
+      "art-5",
+      "Artículo 5. Clasificación de actividades."
     ]
   ],
   "clasificacion": [
@@ -2677,6 +2707,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-39",
       "Artículo 39. Suelo urbanizable: definición y criterios "
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title5",
+      "art-145",
+      "Artículo 145. Distintivo de calidad ambiental de la Adm"
+    ],
+    [
+      "BOE-A-2025-22026",
+      "title2",
+      "art-13",
+      "Artículo 13. Requisitos para la delimitación de las áre"
     ]
   ],
   "clausulas": [
@@ -3701,6 +3743,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-5",
       "Artículo 5. Agentes del sistema de investigación, desar"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title5",
+      "art-81",
+      "Artículo 81. Zonas costeras."
     ]
   ],
   "clase": [
@@ -17633,6 +17681,84 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-83",
       "Artículo 83. Sanciones."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title3",
+      "art-14",
+      "Artículo 14. Programa de concienciación social y capaci"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title3",
+      "art-22",
+      "Artículo 22. Perspectiva climática."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title3",
+      "art-23",
+      "Artículo 23. Perspectiva climática en los presupuestos."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title3",
+      "art-24",
+      "Artículo 24. Perspectiva climática en los instrumentos "
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-26",
+      "Artículo 26. Principios de actuación."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-37",
+      "Artículo 37. Regeneración urbana."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-50",
+      "Artículo 50. Tramitación de instalaciones de generación"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-55",
+      "Artículo 55. Aprovechamiento de los grandes aparcamient"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title5",
+      "art-72",
+      "Artículo 72. Ordenación del territorio y urbanismo."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title5",
+      "art-83",
+      "Artículo 83. Transición justa."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-26",
+      "Artículo 26. Seguridad y respuesta ante las emergencias"
+    ],
+    [
+      "BOE-A-2020-11724",
+      "title5",
+      "art-17",
+      "Artículo 17. Trámites, documentación y plazos de la eva"
     ]
   ],
   "claramente": [
@@ -18957,6 +19083,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-86",
       "Artículo 86. Régimen de cobros y pagos."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title4",
+      "art-21",
+      "Artículo 21. El territorio como activo turístico."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title5",
+      "art-58",
+      "Artículo 58. Revisiones de las actividades itinerantes."
     ]
   ],
   "clave": [
@@ -20325,6 +20463,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-14",
       "Artículo 14. Viviendas en proyecto o en construcción."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title2",
+      "art-8",
+      "Artículo 8. El Tribunal de las Aguas de la Vega de Valè"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-74-sexies",
+      "Artículo 74 sexies. Condiciones a cumplir por las empre"
     ]
   ],
   "clasificaciones": [
@@ -21113,6 +21263,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-21",
       "Artículo 21. Suelos contaminados."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-31",
+      "Artículo 31. Clasificación de las empresas turísticas d"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title7",
+      "art-119",
+      "Artículo 119. Infracciones graves."
+    ],
+    [
+      "BOE-A-2025-720",
+      "title3",
+      "art-12",
+      "Artículo 12. Racionalización en la gestión del Registro"
     ]
   ],
   "clemencia": [
@@ -23385,6 +23553,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-33",
       "Artículo 33. Suelo rústico: definición."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-125",
+      "Artículo 125. Zonificación lumínica."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title10",
+      "art-169",
+      "Artículo 169. Agrupaciones para el sostenimiento en com"
     ]
   ],
   "claros": [
@@ -24011,6 +24191,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-46",
       "Artículo 46. Principios de buena regulación aplicables "
+    ],
+    [
+      "BOE-A-2006-1775",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title7",
+      "art-64-bis",
+      "Artículo 64 bis. Sometimiento a otras normativas."
+    ],
+    [
+      "BOE-A-1999-8272",
+      "title3",
+      "art-26",
+      "Artículo 26. Adopción de medidas cautelares."
     ]
   ],
   "claro": [
@@ -26225,6 +26423,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title11",
       "art-50",
       "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-3",
+      "Artículo 3. Deducción autonómica por determinadas inver"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title5",
+      "art-72",
+      "Artículo 72. Ordenación del territorio y urbanismo."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-88",
+      "Artículo 88. Disposición general."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-100",
+      "Artículo 100. Implantación y renovación del plan de cir"
     ]
   ],
   "clinicas": [
@@ -29901,6 +30123,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-10",
       "Artículo 10. Catálogo."
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title1",
+      "art-6",
+      "Artículo 6. Red de Vías Pecuarias de la Comunitat Valen"
     ]
   ],
   "climaticas": [
@@ -30497,6 +30725,48 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-81",
       "Artículo 81. Principios de la ordenación."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title2",
+      "art-6",
+      "Artículo 6. Consejo Asesor y de Participación de Medio "
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title3",
+      "art-12",
+      "Artículo 12. Programa de adaptación al cambio climático"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-46",
+      "Artículo 46. Adecuación de las redes eléctricas."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title5",
+      "art-73",
+      "Artículo 73. Agricultura, ganadería, pesca y acuicultur"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title5",
+      "art-74",
+      "Artículo 74. Salud pública."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title5",
+      "art-77",
+      "Artículo 77. Biodiversidad y sector forestal."
+    ],
+    [
+      "BOE-A-2023-13761",
+      "title4",
+      "art-93",
+      "Artículo 93. Situaciones de intervención social inmedia"
     ]
   ],
   "climaticamente": [
@@ -31519,6 +31789,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title3",
+      "art-13",
+      "Artículo 13. Clases de personal."
     ]
   ],
   "clasifiquen": [
@@ -31743,6 +32019,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de la Ley 11/2006, de 11 de di"
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title1",
+      "art-6",
+      "Artículo 6. Red de Vías Pecuarias de la Comunitat Valen"
+    ],
+    [
+      "BOE-A-2025-22026",
+      "title2",
+      "art-13",
+      "Artículo 13. Requisitos para la delimitación de las áre"
     ]
   ],
   "clasifique": [
@@ -31949,6 +32237,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-34",
       "Artículo 34. Suelo rústico: categorías y subcategorías."
+    ],
+    [
+      "BOE-A-1991-13213",
+      "title4",
+      "art-31",
+      "Artículo 31."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title5",
+      "art-33",
+      "Artículo 33. Características y delimitación de los sect"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-131",
+      "Artículo 131. Zona de protección."
     ]
   ],
   "climaticos": [
@@ -32461,6 +32767,60 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-57",
       "Artículo 57. Agricultura y ganadería."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones de la conselleria competente en m"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title3",
+      "art-12",
+      "Artículo 12. Programa de adaptación al cambio climático"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title3",
+      "art-20",
+      "Artículo 20. Escenarios climáticos de la Comunitat Vale"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title5",
+      "art-72",
+      "Artículo 72. Ordenación del territorio y urbanismo."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title5",
+      "art-73",
+      "Artículo 73. Agricultura, ganadería, pesca y acuicultur"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title5",
+      "art-76",
+      "Artículo 76. Red de espacios climáticos."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title5",
+      "art-81",
+      "Artículo 81. Zonas costeras."
     ]
   ],
   "cloro": [
@@ -33061,6 +33421,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-53",
       "Artículo 53. De las actuaciones e intervenciones sobre "
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "clarificar": [
@@ -33575,6 +33941,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-98",
       "Artículo 98. Contenido de las ordenanzas."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "clon": [
@@ -33817,6 +34189,54 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-10",
       "Artículo 10. Procedimiento para las actividades de loca"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title7",
+      "art-54",
+      "Artículo 54. Actividad clandestina y oferta ilegal."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title8",
+      "art-88",
+      "Artículo 88. Personas responsables."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad de la ley."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-28",
+      "Artículo 28. Actividad clandestina, oferta ilegal, intr"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title7",
+      "art-111",
+      "Artículo 111. Facultades de los inspectores de turismo."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title7",
+      "art-114",
+      "Artículo 114. Coordinación interadministrativa."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-75",
+      "Artículo 75. Inspección."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-76",
+      "Artículo 76. Responsabilidad administrativa."
     ]
   ],
   "clausurar": [
@@ -34007,6 +34427,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-11",
       "Artículo 11. Definición de suelo agrario infrautilizado"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title4",
+      "art-26",
+      "Artículo 26. Suelo agrario infrautilizado."
     ]
   ],
   "cl2020m": [
@@ -34185,6 +34611,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-48",
       "Artículo 48. Funciones de la inspección."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title7",
+      "art-108",
+      "Artículo 108. Funciones de la inspección de turismo."
     ]
   ],
   "clasificandolas": [
@@ -34933,6 +35365,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title14",
       "art-68",
       "Artículo 68. Funciones."
+    ],
+    [
+      "BOE-A-1999-8272",
+      "title4",
+      "art-30",
+      "Artículo 30. Tipificación de infracciones."
     ]
   ],
   "claren": [
@@ -35349,6 +35787,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-4",
       "Artículo 4. Aplicación de la CNAE-2025 en los registros"
+    ],
+    [
+      "BOE-A-2025-720",
+      "title3",
+      "art-12",
+      "Artículo 12. Racionalización en la gestión del Registro"
     ]
   ],
   "clorito": [
@@ -35945,6 +36389,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-36",
       "Artículo 36. Renovación de edificios del sector público"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-88",
+      "Artículo 88. Disposición general."
     ]
   ],
   "clasificarla": [

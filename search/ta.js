@@ -4343,6 +4343,48 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-14",
       "Artículo 14. Modificación de la Ley 13/2007, de 17 de m"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-11",
+      "Artículo 11. Objetivos."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-34",
+      "Artículo 34. Plan de explotación."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-48",
+      "Artículo 48. Competencias."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-50",
+      "Artículo 50. Régimen tarifario."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-71",
+      "Artículo 71. Regímenes especiales de recogida de viajer"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-71-bis",
+      "Artículo 71 bis. Áreas territoriales de prestación conj"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-95",
+      "Artículo 95. Infracciones graves."
     ]
   ],
   "tasa": [
@@ -6665,6 +6707,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-103",
       "Artículo 103. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title5",
+      "art-38",
+      "Artículo 38. Régimen aplicable a las donaciones que se "
     ]
   ],
   "tareas": [
@@ -8427,6 +8475,48 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-61",
       "Artículo 61. Usos, actividades y construcciones complem"
+    ],
+    [
+      "BOE-A-2007-6118",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios informadores y objetivos del Sis"
+    ],
+    [
+      "BOE-A-2026-15680",
+      "title2",
+      "art-5",
+      "Artículo 5. Actividades del tercer sector social."
+    ],
+    [
+      "BOE-A-2026-15680",
+      "title5",
+      "art-21",
+      "Artículo 21. Condiciones del personal de las entidades "
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title3",
+      "art-15",
+      "Artículo 15. Derechos de los usuarios de los servicios "
+    ],
+    [
+      "BOE-A-2015-9726",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos de los voluntarios."
+    ],
+    [
+      "BOE-A-2015-9726",
+      "title2",
+      "art-9",
+      "Artículo 9. Deberes de los voluntarios."
+    ],
+    [
+      "BOE-A-2015-9726",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos de las entidades."
     ]
   ],
   "taquillas": [
@@ -11203,6 +11293,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title2",
+      "art-14",
+      "Artículo 14. Acto de deslinde."
     ]
   ],
   "tasacion": [
@@ -13377,6 +13473,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-14",
       "Artículo 14. Modificación de la Ley 13/2007, de 17 de m"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-49",
+      "Artículo 49. Condiciones generales de prestación del se"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-51",
+      "Artículo 51. Prestación efectiva del servicio de auto-t"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-78",
+      "Artículo 78. Regla general."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-89",
+      "Artículo 89. Infracciones muy graves."
     ]
   ],
   "tabaquica": [
@@ -14361,6 +14481,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-21-bis",
       "Artículo 21 bis."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-50",
+      "Artículo 50. Régimen tarifario."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title4",
+      "art-182",
+      "Artículo 182. Objetivos."
     ]
   ],
   "tardar": [
@@ -16197,6 +16329,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-29",
       "Artículo 29. Procedimientos simplificado."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-147",
+      "Artículo 147. Promoción de técnicas y tecnologías para "
     ]
   ],
   "tasados": [
@@ -16325,6 +16463,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-16",
       "Artículo 16. Información sobre contratación pública."
+    ],
+    [
+      "BOE-A-2008-10206",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "tasadora": [
@@ -16635,6 +16779,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-1-10",
       "Artículo 1.3-1 Hecho imponible."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title3",
+      "art-81",
+      "Artículo 81. Remuneración de los peritos en el procedim"
     ]
   ],
   "tarifa": [
@@ -17797,6 +17947,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-76",
       "Artículo 76. Aprovechamientos."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "tasador": [
@@ -18215,6 +18371,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title29",
       "art-29-30",
       "Artículo 29.4-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-1999-8272",
+      "title4",
+      "art-30",
+      "Artículo 30. Tipificación de infracciones."
     ]
   ],
   "tanques": [
@@ -18829,6 +18991,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-101",
       "Artículo 101. Servicio de recepción de desechos."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title5",
+      "art-78",
+      "Artículo 78. Recursos hídricos."
     ]
   ],
   "tarjetas": [
@@ -21121,6 +21289,36 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title9",
       "art-344",
       "Artículo 344. Silencio administrativo negativo."
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title4",
+      "art-41",
+      "Artículo 41. Usos autorizables en la zona de servidumbr"
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title4",
+      "art-42",
+      "Artículo 42. Usos autorizables entre la calzada y la lí"
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title8",
+      "art-73",
+      "Artículo 73. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title10",
+      "art-50",
+      "Artículo 50. Infracciones leves."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title4",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "tampones": [
@@ -21971,6 +22169,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-4",
       "Artículo 4. Exclusiones de la ley."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title6",
+      "art-66",
+      "Artículo 66. Actividades taurinas."
     ]
   ],
   "tarjeta": [
@@ -23925,6 +24129,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-43-bis",
       "Artículo 43 bis. Base imponible."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-106",
+      "Artículo 106. Base imponible."
     ]
   ],
   "taric": [
@@ -25363,6 +25573,42 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-7",
       "Artículo 7. Principios rectores del sistema público de "
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title2",
+      "art-10",
+      "Artículo 10. Participación ciudadana y colaboración con"
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-31",
+      "Artículo 31. Medidas en materia de subvenciones y contr"
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-34",
+      "Artículo 34. Creación y mantenimiento del empleo."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-41",
+      "Artículo 41. Innovación y tecnología."
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title4",
+      "art-42",
+      "Artículo 42. Criterios para el otorgamiento de recursos"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-95",
+      "Artículo 95. Objetivos."
     ]
   ],
   "tamanos": [
@@ -27333,6 +27579,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-14",
       "Artículo 14. Modificación de la Ley 13/2007, de 17 de m"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-49",
+      "Artículo 49. Condiciones generales de prestación del se"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-73",
+      "Artículo 73. Condiciones generales de prestación del se"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-89",
+      "Artículo 89. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-104",
+      "Artículo 104. Retirada del taxímetro y depósito de la d"
     ]
   ],
   "taxi": [
@@ -27767,6 +28037,162 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-14",
       "Artículo 14. Modificación de la Ley 13/2007, de 17 de m"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-10",
+      "Artículo 10. Clasificación de los transportes públicos."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-47",
+      "Artículo 47. Objeto, ámbito de aplicación, régimen jurí"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-48",
+      "Artículo 48. Competencias."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-49",
+      "Artículo 49. Condiciones generales de prestación del se"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-51",
+      "Artículo 51. Prestación efectiva del servicio de auto-t"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-52",
+      "Artículo 52. Licencias de auto-taxi."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-53",
+      "Artículo 53. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-54",
+      "Artículo 54. Transmisión."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-55",
+      "Artículo 55. Extinción."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-56",
+      "Artículo 56. Permiso municipal o insular de taxista."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-57",
+      "Artículo 57. Vehículos y características."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-58",
+      "Artículo 58. Sustitución del vehículo."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-59",
+      "Artículo 59. Derechos y obligaciones de los usuarios."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-70",
+      "Artículo 70. Títulos."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-71-bis",
+      "Artículo 71 bis. Áreas territoriales de prestación conj"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-72",
+      "Artículo 72. Competencias."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-73",
+      "Artículo 73. Condiciones generales de prestación del se"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-74-ter",
+      "Artículo 74 ter. Condiciones de prestación del servicio"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-89",
+      "Artículo 89. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-91",
+      "Artículo 91. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-103",
+      "Artículo 103. Sanciones."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-104",
+      "Artículo 104. Retirada del taxímetro y depósito de la d"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-105",
+      "Artículo 105. Retirada del vehículo."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-106",
+      "Artículo 106. Ejecutividad de las resoluciones."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-107",
+      "Artículo 107. Adopción de medidas correctoras."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-111",
+      "Artículo 111. Revocación."
     ]
   ],
   "tardia": [
@@ -28055,6 +28481,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-57",
       "Artículo 57. Ampliaciones de crédito."
+    ],
+    [
+      "BOE-A-2008-10206",
+      "title1",
+      "art-2",
+      "Artículo 2. Normas subsidiarias y complementarias de pl"
     ]
   ],
   "tactico": [
@@ -28553,6 +28985,42 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-300",
       "Artículo 300. Enajenación de los bienes."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-19-quinquies",
+      "Artículo 19 quinquies. Bonificación autonómica en escri"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-50",
+      "Artículo 50. Requisitos para la comercialización."
+    ],
+    [
+      "BOE-A-2008-10206",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-10206",
+      "title1",
+      "art-2",
+      "Artículo 2. Normas subsidiarias y complementarias de pl"
+    ],
+    [
+      "BOE-A-2008-10206",
+      "title1",
+      "art-3",
+      "Artículo 3. Presentación y selección de ofertas de suel"
+    ],
+    [
+      "BOE-A-2008-10206",
+      "title1",
+      "art-5",
+      "Artículo 5. Ejecución de las normas."
     ]
   ],
   "tasan": [
@@ -29141,6 +29609,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-90",
       "Artículo 90. Declaración sobre la red."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title5",
+      "art-50",
+      "Artículo 50. Creación de la Comissió d’Investigació d’A"
     ]
   ],
   "tarifarios": [
@@ -29323,6 +29797,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-25",
       "Artículo 25. Contenido específico."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-50",
+      "Artículo 50. Régimen tarifario."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-129",
+      "Artículo 129. Obligaciones."
     ]
   ],
   "taurina": [
@@ -29409,6 +29895,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-6",
       "Artículo 6. Protección de los menores."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title6",
+      "art-66",
+      "Artículo 66. Actividades taurinas."
     ]
   ],
   "tapa": [
@@ -29581,6 +30073,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title1",
+      "art-8",
+      "Artículo 8. Partes de la carretera: explanación, calzad"
+    ],
+    [
+      "BOE-A-1991-13213",
+      "title4",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-1991-13213",
+      "title4",
+      "art-30-bis",
+      "Artículo 30 bis."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "talar": [
@@ -29643,6 +30159,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-132",
+      "Artículo 132. Normas especiales."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-150",
+      "Artículo 150. Infracciones graves."
     ]
   ],
   "tarifados": [
@@ -29669,6 +30197,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-90",
+      "Artículo 90. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-111",
+      "Artículo 111. Revocación."
     ]
   ],
   "tapon": [
@@ -30627,6 +31167,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-37",
       "Artículo 37. Comprobación de subvenciones."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones básicas."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title5",
+      "art-33",
+      "Artículo 33. Los productos turísticos y marcas turístic"
     ]
   ],
   "tacitos": [
@@ -31433,6 +31985,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-63",
       "Artículo 63. Base imponible."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-62",
+      "Artículo 62. Base imponible."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-70",
+      "Artículo 70. Tipo de gravamen aplicable a los concursos"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-71",
+      "Artículo 71. Tipo de gravamen aplicable a juegos practi"
     ]
   ],
   "tasarse": [
@@ -32711,6 +33281,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-14",
       "Artículo 14. Datos a consignar."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-90",
+      "Artículo 90. Infracciones graves."
     ]
   ],
   "tanque": [
@@ -34251,6 +34827,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title9",
       "art-332",
       "Artículo 332. Actuaciones sujetas a comunicación previa"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title3",
+      "art-24",
+      "Artículo 24. Condiciones generales para las infraestruc"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-130",
+      "Artículo 130. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-150",
+      "Artículo 150. Infracciones graves."
     ]
   ],
   "tangil": [
@@ -36169,6 +36763,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-71",
       "Artículo 71. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2014-655",
+      "title2",
+      "art-25",
+      "Artículo 25. Horario general de las actividades permane"
     ]
   ],
   "taquillaje": [
@@ -36183,6 +36783,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-16",
       "Artículo 16. Director técnico."
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title3",
+      "art-18",
+      "Artículo 18. Garantía de acceso lingüístico."
     ]
   ],
   "taurinas": [
@@ -36221,6 +36827,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title9",
       "art-92",
       "Artículo 92."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title6",
+      "art-66",
+      "Artículo 66. Actividades taurinas."
     ]
   ],
   "tasables": [
@@ -36521,6 +37133,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title17",
       "art-4-13",
       "Artículo 4. Requisitos esenciales."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-49",
+      "Artículo 49. Condiciones generales de prestación del se"
     ]
   ],
   "taradas": [
@@ -37029,6 +37647,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-612-13",
       "Artículo 612-13. Deducción por las ayudas recibidas por"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-3-2",
+      "Artículo 3 sexties. Deducción por las ayudas recibidas "
     ]
   ],
   "talarlos": [
@@ -37037,6 +37661,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title10",
       "art-64",
       "Artículo 64. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-150",
+      "Artículo 150. Infracciones graves."
     ]
   ],
   "tarda": [
@@ -37075,6 +37705,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-29",
       "Artículo 29. Fomento de la cooperación."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-56",
+      "Artículo 56. Permiso municipal o insular de taxista."
     ]
   ],
   "tados": [
@@ -37381,6 +38017,86 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-13",
       "Artículo 13. Modificación de la Ley 14/2003, de 8 de ab"
+    ]
+  ],
+  "tazas": [
+    [
+      "BOE-A-2019-5577",
+      "title3",
+      "art-23",
+      "Artículo 23. Regulación relativa a los productos de un "
+    ]
+  ],
+  "tank": [
+    [
+      "BOE-A-2018-8950",
+      "title2",
+      "art-13",
+      "Artículo 13. Estructura de Turisme Comunitat Valenciana"
+    ]
+  ],
+  "taxista": [
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-56",
+      "Artículo 56. Permiso municipal o insular de taxista."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-89",
+      "Artículo 89. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-91",
+      "Artículo 91. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-103",
+      "Artículo 103. Sanciones."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-104",
+      "Artículo 104. Retirada del taxímetro y depósito de la d"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-105",
+      "Artículo 105. Retirada del vehículo."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-106",
+      "Artículo 106. Ejecutividad de las resoluciones."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-110",
+      "Artículo 110. Caducidad."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-111",
+      "Artículo 111. Revocación."
+    ]
+  ],
+  "talarse": [
+    [
+      "BOE-A-2025-720",
+      "title3",
+      "art-33",
+      "Artículo 33. Régimen extraordinario y temporal de aparc"
     ]
   ]
 };

@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2008-10206 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2008-10206"] = {
+  "idBoe": "BOE-A-2008-10206",
+  "titulo": "Ley 5/2008, de 14 de mayo, de actuaciones urgentes destinadas a la obtención de suelo para viviendas de protección pública.",
+  "rango": "Ley",
+  "ambito": "Autonómico",
+  "fechaDisposicion": "20080514",
+  "fechaPublicacion": "20080614",
+  "fechaVigencia": "20080518",
+  "fechaActualizacionBoe": "20260720T062652Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es-ib/l/2008/05/14/5",
+  "actualizadoLocal": "2026-12-06",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Objeto.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-10206/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Normas subsidiarias y complementarias de planeamiento.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-10206/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Presentación y selección de ofertas de suelo.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-10206/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Procedimiento de tramitación y aprobación de las normas.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-10206/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Ejecución de las normas.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-10206/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Autorización para el desarrollo reglamentario.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-10206/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

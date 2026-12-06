@@ -1877,6 +1877,138 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title4",
       "art-44",
       "Artículo 44. Recursos residenciales."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-16",
+      "Artículo 16. Acceso a la educación pública."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-19",
+      "Artículo 19. Acceso a los servicios sociales públicos."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-27",
+      "Artículo 27. Promoción de la cultura y el deporte."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-36",
+      "Artículo 36. Apoyo al comercio de proximidad."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title1",
+      "art-5",
+      "Artículo 5. Clasificación de actividades."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title1",
+      "art-6",
+      "Artículo 6. Competencias de intervención sobre las acti"
+    ],
+    [
+      "BOE-A-2014-655",
+      "title1",
+      "art-13",
+      "Artículo 13. Caducidad del título habilitante."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title3",
+      "art-29",
+      "Artículo 29. Solicitudes de cooperación interadministra"
+    ],
+    [
+      "BOE-A-2014-655",
+      "title3",
+      "art-32",
+      "Artículo 32. Registros de actividades de las Illes Bale"
+    ],
+    [
+      "BOE-A-2014-655",
+      "title5",
+      "art-51",
+      "Artículo 51. Instalación de las actividades itinerantes"
+    ],
+    [
+      "BOE-A-2014-655",
+      "title5",
+      "art-52",
+      "Artículo 52. Obligaciones del titular."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title5",
+      "art-54",
+      "Artículo 54. Declaración responsable para inscribir la "
+    ],
+    [
+      "BOE-A-2014-655",
+      "title5",
+      "art-55",
+      "Artículo 55. Inscripción en el Registro Autonómico de A"
+    ],
+    [
+      "BOE-A-2014-655",
+      "title5",
+      "art-56",
+      "Artículo 56. Declaración responsable de instalación, in"
+    ],
+    [
+      "BOE-A-2014-655",
+      "title5",
+      "art-57",
+      "Artículo 57. Documentación de la cual debe disponerse o"
+    ],
+    [
+      "BOE-A-2014-655",
+      "title5",
+      "art-58",
+      "Artículo 58. Revisiones de las actividades itinerantes."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title8",
+      "art-88",
+      "Artículo 88. Control de las revisiones periódicas."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title8",
+      "art-90",
+      "Artículo 90. Facultades de la consejería competente en "
+    ],
+    [
+      "BOE-A-2014-655",
+      "title9",
+      "art-103",
+      "Artículo 103. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title9",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title9",
+      "art-112",
+      "Artículo 112. Las medidas provisionalísimas."
     ]
   ],
   "italia": [
@@ -2081,6 +2213,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-1834-2008-de-",
       "Artículo segundo. Modificación del Real Decreto 1834/20"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title5",
+      "art-33",
+      "Artículo 33. Los productos turísticos y marcas turístic"
     ]
   ],
   "itet": [
@@ -3297,6 +3435,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title8",
       "art-35",
       "Artículo 35. Prohibiciones en cuanto a determinadas act"
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-19",
+      "Artículo 19. Acceso a los servicios sociales públicos."
     ]
   ],
   "its": [
@@ -3385,6 +3529,60 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title2",
       "art-5",
       "Artículo 5. Régimen de autorización de la actividad de "
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title5",
+      "art-51",
+      "Artículo 51. Movimiento de residuos en las Illes Balear"
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-27",
+      "Artículo 27. Promoción de la cultura y el deporte."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title5",
+      "art-52",
+      "Artículo 52. Obligaciones del titular."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title5",
+      "art-54",
+      "Artículo 54. Declaración responsable para inscribir la "
+    ],
+    [
+      "BOE-A-2014-655",
+      "title5",
+      "art-56",
+      "Artículo 56. Declaración responsable de instalación, in"
+    ],
+    [
+      "BOE-A-2014-655",
+      "title5",
+      "art-57",
+      "Artículo 57. Documentación de la cual debe disponerse o"
+    ],
+    [
+      "BOE-A-2014-655",
+      "title9",
+      "art-103",
+      "Artículo 103. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title9",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
     ]
   ],
   "ites": [
@@ -3823,6 +4021,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title4",
       "art-70",
       "Artículo 70. Devengo y pago."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-44",
+      "Artículo 44. Requisitos de los vehículos."
     ]
   ],
   "items": [
@@ -4325,6 +4529,14 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title2",
       "art-14-bis",
       "Artículo 14 bis. Bonificaciones."
+    ]
+  ],
+  "iter": [
+    [
+      "BOE-A-2014-655",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ]
 };

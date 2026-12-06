@@ -374,5 +374,21 @@ window.BOE_SEARCH_SHARDS["ct"] = {
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
+  ],
+  "ctu": [
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-135",
+      "Artículo 135. Base imponible."
+    ]
+  ],
+  "ctaib": [
+    [
+      "BOE-A-2014-655",
+      "title3",
+      "art-34",
+      "Artículo 34. Comisión Técnica de Actividades de las Ill"
+    ]
   ]
 };

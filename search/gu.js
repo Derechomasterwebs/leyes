@@ -1545,6 +1545,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-145",
+      "Artículo 145. Actuaciones de control del personal ferro"
     ]
   ],
   "guias": [
@@ -4429,6 +4435,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-61",
       "Artículo 61. Colaboración de la Comunidad de Madrid."
+    ],
+    [
+      "BOE-A-2005-12100",
+      "title3",
+      "art-26",
+      "Artículo 26. Colaboración de la Generalitat."
     ]
   ],
   "guardadoras": [
@@ -4881,6 +4893,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-94",
       "Artículo 94. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title9",
+      "art-129",
+      "Artículo 129. Infracciones muy graves."
     ]
   ],
   "guardadores": [
@@ -5285,6 +5303,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title8",
       "art-102",
       "Artículo 102. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title10",
+      "art-49",
+      "Artículo 49. Infracciones y régimen de responsabilidad."
     ]
   ],
   "guardador": [
@@ -6023,6 +6047,48 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title6",
       "art-98",
       "Artículo 98. Principios de actuación."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-55",
+      "Artículo 55. Impulso y tramitación de urgencia."
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title4",
+      "art-54",
+      "Artículo 54. Criterios para la graduación de las sancio"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title8",
+      "art-83",
+      "Artículo 83. Ejercicio de la actuación inspectora."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title8",
+      "art-95",
+      "Artículo 95. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title5",
+      "art-47",
+      "Artículo 47. Criterios para la graduación de las sancio"
+    ],
+    [
+      "BOE-A-2018-16342",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios de actuación."
+    ],
+    [
+      "BOE-A-2018-16342",
+      "title2",
+      "art-8",
+      "Artículo 8. Deberes del personal de inspección de servi"
     ]
   ],
   "guardar": [
@@ -8779,6 +8845,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title6",
       "art-291",
       "Artículo 291. Celebración y perfeccionamiento de los co"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title3",
+      "art-16",
+      "Artículo 16. Derechos."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title6",
+      "art-90",
+      "Artículo 90. Disposiciones generales."
     ]
   ],
   "guie": [
@@ -11309,6 +11387,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-8",
       "Artículo 8. Derechos."
+    ],
+    [
+      "BOE-A-1984-3460",
+      "title1",
+      "art-9",
+      "Art. 9."
     ]
   ],
   "guarderia": [
@@ -11539,6 +11623,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title11",
       "art-50",
       "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2023-13761",
+      "title2",
+      "art-24",
+      "Artículo 24. Capacidad económica."
     ]
   ],
   "gubernamental": [
@@ -11637,6 +11727,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-55",
       "Artículo 55. Modificación de la Ley 11/1998, de 24 de a"
+    ],
+    [
+      "BOE-A-2018-99",
+      "title3",
+      "art-17",
+      "Artículo 17. Recursos humanos."
+    ],
+    [
+      "BOE-A-2019-967",
+      "title1",
+      "art-4",
+      "Artículo 4. La actividad de influencia."
     ]
   ],
   "guipuzcoa": [
@@ -13591,6 +13693,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-37",
       "Artículo 37. Gestor de expedientes común."
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title10",
+      "art-132",
+      "Artículo 132. Principios de irretroactividad y de propo"
     ]
   ],
   "guiara": [
@@ -14029,6 +14137,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-21",
       "Artículo 21. Plan Territorial."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "guardas": [
@@ -14547,6 +14661,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-4",
       "Artículo 4. Deducciones autonómicas."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-6-bis",
+      "Artículo 6 bis. Deducción por gastos relativos a los de"
     ]
   ],
   "guarismos": [
@@ -15657,6 +15777,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-62",
       "Artículo 62. Requisitos de acceso."
+    ],
+    [
+      "BOE-A-2008-19526",
+      "title3",
+      "art-38",
+      "Artículo 38. Decretos ley."
     ]
   ],
   "guiarse": [
@@ -16069,6 +16195,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-8-2",
       "Artículo 8. Equipos de protección individual."
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title3",
+      "art-15",
+      "Artículo 15. Fabricación de equipos de protección indiv"
     ]
   ],
   "guecho": [
@@ -16271,6 +16403,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones legales y clasificación de lín"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-117",
+      "Artículo 117. Definición."
     ]
   ],
   "guardiamarina": [
@@ -16479,6 +16623,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-63",
       "Artículo 63. Contenido del planeamiento de Conjuntos Hi"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "guardados": [
@@ -16645,6 +16795,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-27",
       "Artículo 27. Funciones de la Organización Interprofesio"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title6",
+      "art-46",
+      "Artículo 46. Profesionalización del sector turístico."
     ]
   ],
   "guerrilla": [
@@ -17067,6 +17223,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-28",
       "Artículo 28. Otros sistemas de asistencia."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-59",
+      "Artículo 59. Mediadores turísticos y centrales de reser"
     ]
   ],
   "guardada": [
@@ -17987,6 +18149,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-13",
       "Artículo 13. La ayuda humanitaria: General y de emergen"
+    ],
+    [
+      "BOE-A-2018-99",
+      "title2",
+      "art-5",
+      "Artículo 5. Los instrumentos de la cooperación internac"
     ]
   ],
   "guaguas": [

@@ -2845,6 +2845,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones de la coordinación."
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title3",
+      "art-39",
+      "Artículo 39. Concesiones de uso de terrenos de vías pec"
     ]
   ],
   "unicamente": [
@@ -5245,6 +5251,264 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-14",
       "Artículo 14. Plan insular de cooperación en obras y ser"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title2",
+      "art-20",
+      "Artículo 20. Objeto de la evaluación ambiental."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title2",
+      "art-24",
+      "Artículo 24. Competencias."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title2",
+      "art-47",
+      "Artículo 47. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title2",
+      "art-50",
+      "Artículo 50. Vigencia de la declaración de impacto ambi"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-52",
+      "Artículo 52. Instrumentos de prevención ambiental."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-53",
+      "Artículo 53. Concurrencia de los instrumentos de preven"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-55",
+      "Artículo 55. Impulso y tramitación de urgencia."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-67",
+      "Artículo 67. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-68",
+      "Artículo 68. Finalidad."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-69",
+      "Artículo 69. Competencias."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-70",
+      "Artículo 70. Consultas previas."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-71",
+      "Artículo 71. Procedimiento."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-72",
+      "Artículo 72. Supuesto de finalización del procedimiento"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-73",
+      "Artículo 73. Contenido y revisión de la autorización."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-74",
+      "Artículo 74. Modificación de una actuación sometida a a"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-75",
+      "Artículo 75. Procedimiento de modificación sustancial d"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-76",
+      "Artículo 76. Vigencia de la autorización ambiental unif"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-77",
+      "Artículo 77. Comprobación e inicio de la actividad."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-78",
+      "Artículo 78. Cese de la actividad."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-79",
+      "Artículo 79. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-80",
+      "Artículo 80. Finalidad."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-81",
+      "Artículo 81. Competencias."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-82",
+      "Artículo 82. Procedimiento."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-83",
+      "Artículo 83. Supuesto de finalización del procedimiento"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-84",
+      "Artículo 84. Contenido y revisión de la autorización."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-85",
+      "Artículo 85. Modificación de una actuación sometida a a"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-86",
+      "Artículo 86. Vigencia de la autorización ambiental unif"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-87",
+      "Artículo 87. Comprobación e inicio de la actividad."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title3",
+      "art-88",
+      "Artículo 88. Cese de la actividad."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-110",
+      "Artículo 110. Competencias."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-114",
+      "Artículo 114. Obligaciones de las personas titulares de"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-115",
+      "Artículo 115. Autorización de emisiones a la atmósfera."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-116",
+      "Artículo 116. Resolución del procedimiento y contenido "
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-124",
+      "Artículo 124. Competencias."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-130",
+      "Artículo 130. Competencias."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title6",
+      "art-148",
+      "Artículo 148. Incentivos para medidas horizontales de a"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title9",
+      "art-162",
+      "Artículo 162. Tipificación y sanción de infracciones mu"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title9",
+      "art-163",
+      "Artículo 163. Tipificación y sanción de infracciones gr"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title9",
+      "art-164",
+      "Artículo 164. Tipificación y sanción de infracciones le"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title9",
+      "art-165",
+      "Artículo 165. Tipificación y sanción de infracciones gr"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title9",
+      "art-166",
+      "Artículo 166. Tipificación y sanción de infracciones le"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title9",
+      "art-188",
+      "Artículo 188. Competencia para el ejercicio de la potes"
     ]
   ],
   "universal": [
@@ -15181,6 +15445,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-253",
       "Artículo 253. Declaración del incumplimiento y sustituc"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title3",
+      "art-19",
+      "Artículo 19. Obligaciones."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title8",
+      "art-92",
+      "Artículo 92. Infracciones graves."
     ]
   ],
   "unilaterales": [
@@ -15255,6 +15531,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-451-26",
       "Artículo 451-26. Renuncia a la legítima futura."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-18",
+      "Artículo 18. Tipo de gravamen reducido aplicable a las "
     ]
   ],
   "unitariamente": [
@@ -15601,6 +15883,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-83",
       "Artículo 83. La Junta de Compensación."
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title2",
+      "art-14",
+      "Artículo 14. Acto de deslinde."
     ]
   ],
   "uniendose": [
@@ -17903,6 +18191,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios específicos."
+    ],
+    [
+      "BOE-A-2018-99",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "unanimidad": [
@@ -18481,6 +18775,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-285",
       "Artículo 285. Criterios para la reparcelación."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title3",
+      "art-47",
+      "Artículo 47. La Conferencia Sectorial de Servicios Soci"
     ]
   ],
   "unidas": [
@@ -20605,6 +20905,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-55",
       "Artículo 55. Aportación económica de las personas usuar"
+    ],
+    [
+      "BOE-A-2006-1775",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores de los servicios social"
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title2",
+      "art-13",
+      "Artículo 13. Servicios sociales comentarios básicos."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title6",
+      "art-74",
+      "Artículo 74. Participación de las personas usuarias en "
     ]
   ],
   "unificacion": [
@@ -21183,6 +21507,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-92",
       "Artículo 92. Documentación, informatización y divulgaci"
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title4",
+      "art-57",
+      "Artículo 57. Proyectos promovidos por la Administración"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title6",
+      "art-46",
+      "Artículo 46. Profesionalización del sector turístico."
+    ],
+    [
+      "BOE-A-2015-9726",
+      "title4",
+      "art-26",
+      "Artículo 26. Medidas de apoyo y fomento del asociacioni"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-50",
+      "Artículo 50. Régimen tarifario."
     ]
   ],
   "unitario": [
@@ -25205,6 +25553,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-88",
       "Artículo 88. Obligaciones."
+    ],
+    [
+      "BOE-A-1991-13213",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title2",
+      "art-22",
+      "Artículo 22. Enajenación, cesión y permuta."
     ]
   ],
   "unipersonales": [
@@ -27619,6 +27979,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-17",
       "Artículo 17. Definición y finalidades del Sistema de Ar"
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title9",
+      "art-120",
+      "Artículo 120. Criterios del sistema retributivo."
     ]
   ],
   "univoca": [
@@ -27687,6 +28053,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-15",
       "Artículo 15. Gestión integral de los datos."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title3",
+      "art-49-bis",
+      "Artículo 49 bis. Historia Social Única."
     ]
   ],
   "undecimo": [
@@ -28471,6 +28843,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-16",
       "Artículo 16. División de viviendas existentes."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-55",
+      "Artículo 55. Aprovechamiento de los grandes aparcamient"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-48",
+      "Artículo 48. Enajenación de unidades de alojamiento y o"
     ]
   ],
   "unir": [
@@ -28653,6 +29037,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-4",
       "Artículo 4. Clasificación funcional."
+    ],
+    [
+      "BOE-A-1991-13213",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title2",
+      "art-13",
+      "Artículo 13. Clasificación y sus efectos."
     ]
   ],
   "undecies": [
@@ -29417,6 +29813,54 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-83",
       "Artículo 83. Funciones del Observatorio Canario de los "
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title3",
+      "art-35",
+      "Artículo 35. Competencias del Gobierno de las Illes Bal"
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title3",
+      "art-37",
+      "Artículo 37. Competencias de los consejos insulares."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title7",
+      "art-75",
+      "Artículo 75. Principios generales."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title7",
+      "art-82",
+      "Artículo 82. Mantenimiento, revocación y suspensión de "
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title7",
+      "art-83",
+      "Artículo 83. Autorizaciones específicas."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title7",
+      "art-84",
+      "Artículo 84. Registro Unificado de Servicios Sociales."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title7",
+      "art-86",
+      "Artículo 86. Requisitos mínimos para la acreditación."
+    ],
+    [
+      "BOE-A-2025-720",
+      "title6",
+      "art-76",
+      "Artículo 76. Impulso de las declaraciones responsables "
     ]
   ],
   "unit": [
@@ -30617,6 +31061,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-73",
       "Artículo 73. Régimen general."
+    ],
+    [
+      "BOE-A-2018-99",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2008-8768",
+      "title2",
+      "art-13",
+      "Artículo 13. Representación y defensa en juicio."
     ]
   ],
   "uniran": [
@@ -31859,6 +32315,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-41",
+      "Artículo 41. Definición."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title2",
+      "art-7-bis",
+      "Artículo 7 bis."
     ]
   ],
   "unicas": [
@@ -33015,6 +33483,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-33",
       "Artículo 33. Sistema Canario Unificado de Información."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title2",
+      "art-14-bis",
+      "Artículo 14 bis. Comisión interinsular de Coordinación "
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-19",
+      "Artículo 19. Reglamento de viajeros."
     ]
   ],
   "unira": [
@@ -34219,6 +34699,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-48",
       "Artículo 48. Traslados."
+    ],
+    [
+      "BOE-A-2017-7170",
+      "title3",
+      "art-9",
+      "Artículo 9. Pliegos."
     ]
   ],
   "unificadas": [
@@ -35255,6 +35741,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-153",
       "Artículo 153. Revisión de oficio de actos y disposicion"
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title6",
+      "art-80",
+      "Artículo 80. La Presidencia."
+    ],
+    [
+      "BOE-A-2012-9062",
+      "title1",
+      "art-3",
+      "Artículo 3. Excepciones."
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title4",
+      "art-25",
+      "Artículo 25. Aprobación y contenido de las bases regula"
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title5",
+      "art-39",
+      "Artículo 39. Reconocimiento extrajudicial de créditos."
     ]
   ],
   "unifican": [
@@ -35479,6 +35989,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-42-2007-de-13-de-dic",
       "Artículo segundo. Modificación de la Ley 42/2007, de 13"
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title9",
+      "art-42",
+      "Artículo 42. Compatibilidad de las diferentes categoría"
     ]
   ],
   "unificados": [
@@ -35577,6 +36093,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-109",
       "Artículo 109. Prevención y detección de la obesidad."
+    ],
+    [
+      "BOE-A-2012-9062",
+      "title2",
+      "art-6",
+      "Artículo 6. Información de los procedimientos administr"
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title4",
+      "art-37",
+      "Artículo 37."
     ]
   ],
   "unitarias": [
@@ -36245,6 +36773,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-542-18",
       "Artículo 542-18. Unión voluntaria."
+    ],
+    [
+      "BOE-A-2018-99",
+      "title3",
+      "art-23",
+      "Artículo 23. Personal cooperante profesional."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-158",
+      "Artículo 158. Definiciones."
     ]
   ],
   "unicliente": [
@@ -36497,6 +37037,72 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-69",
       "Artículo 69. Usos admisibles en los asentamientos."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-50",
+      "Artículo 50. Requisitos para la comercialización."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-102",
+      "Artículo 102. Medidas ambientales y de eficiencia en el"
+    ],
+    [
+      "BOE-A-2025-22026",
+      "title2",
+      "art-7",
+      "Artículo 7. En suelo urbano y urbanizable."
+    ],
+    [
+      "BOE-A-2025-22026",
+      "title2",
+      "art-10",
+      "Artículo 10. Requisitos de los proyectos residenciales "
+    ],
+    [
+      "BOE-A-2025-22026",
+      "title2",
+      "art-14",
+      "Artículo 14. Requisitos de los proyectos residenciales "
+    ],
+    [
+      "BOE-A-1997-18197",
+      "title1",
+      "art-3",
+      "Artículo 3. Destino"
+    ],
+    [
+      "BOE-A-1997-18197",
+      "title3",
+      "art-19",
+      "Artículo 19. Clases de usos."
+    ],
+    [
+      "BOE-A-1997-18197",
+      "title3",
+      "art-22",
+      "Artículo 22. Actividades vinculadas a la explotación y "
+    ],
+    [
+      "BOE-A-1997-18197",
+      "title3",
+      "art-25",
+      "Artículo 25. Actividades relacionadas con el uso de viv"
+    ],
+    [
+      "BOE-A-1997-18197",
+      "title3",
+      "art-26",
+      "Articulo 26. Actividades declaradas de interés general."
+    ],
+    [
+      "BOE-A-1997-18197",
+      "title5",
+      "art-36",
+      "Artículo 36. Autorización de actividades relacionadas c"
     ]
   ],
   "uniformados": [
@@ -36581,6 +37187,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-16",
+      "Artículo 16. Acceso a la educación pública."
     ]
   ],
   "uns": [

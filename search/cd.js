@@ -464,5 +464,13 @@ window.BOE_SEARCH_SHARDS["cd"] = {
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
     ]
+  ],
+  "cdt": [
+    [
+      "BOE-A-2018-8950",
+      "title6",
+      "art-46",
+      "Artículo 46. Profesionalización del sector turístico."
+    ]
   ]
 };

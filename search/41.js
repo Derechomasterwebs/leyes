@@ -334,5 +334,19 @@ window.BOE_SEARCH_SHARDS["41"] = {
       "art-15",
       "Artículo 15. Financiación de las subvenciones."
     ]
+  ],
+  "413g": [
+    [
+      "BOE-A-2020-14467",
+      "title5",
+      "art-36",
+      "Artículo 36. Aplicación de los recursos disponibles del"
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title5",
+      "art-38",
+      "Artículo 38. Régimen aplicable a las donaciones que se "
+    ]
   ]
 };

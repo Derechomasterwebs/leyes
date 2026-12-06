@@ -2689,6 +2689,84 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title6",
       "art-301",
       "Artículo 301. Régimen de los derechos de tanteo y retra"
+    ],
+    [
+      "BOE-A-1991-13213",
+      "title5",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-10",
+      "Artículo 10. Tipos de gravamen generales en operaciones"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-11",
+      "Artículo 11. Tipo de gravamen reducido aplicable a la t"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-12",
+      "Artículo 12. Tipo de gravamen reducido aplicable a la t"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-13",
+      "Artículo 13. Tipo de gravamen reducido aplicable a la t"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-14",
+      "Artículo 14. Tipos de gravamen específicos en las trans"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-14-bis",
+      "Artículo 14 bis. Tipo de gravamen aplicable a las trans"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-14-ter",
+      "Artículo 14 ter. Tipo de gravamen reducido aplicable en"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-14-quater",
+      "Artículo 14 quater. Bonificación autonómica para la adq"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-14-2",
+      "Artículo 14 sexties. Bonificación autonómica por transm"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-14-septies",
+      "Artículo 14 septies. Bonificación autonómica en la adqu"
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title3",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title4",
+      "art-27",
+      "Artículo 27. Derecho de tanteo y retracto."
     ]
   ],
   "onzas": [
@@ -3365,6 +3443,54 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title6",
       "art-129",
       "Artículo 129. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-11",
+      "Artículo 11. Tipo de gravamen reducido aplicable a la t"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-12",
+      "Artículo 12. Tipo de gravamen reducido aplicable a la t"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-13",
+      "Artículo 13. Tipo de gravamen reducido aplicable a la t"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-17",
+      "Artículo 17. Tipos de gravamen reducidos en determinada"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-17-bis",
+      "Artículo 17 bis. Tipo de gravamen incrementado para det"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos y definiciones."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-88",
+      "Artículo 88. Disposición general."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-91",
+      "Artículo 91. Gestión de las plazas dadas de baja defini"
     ]
   ],
   "onomastica": [
@@ -3471,6 +3597,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title5",
       "art-66",
       "Artículo 66. Medidas provisionales urgentes."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title6",
+      "art-69",
+      "Artículo 69. Medidas provisionales."
     ]
   ],
   "onda": [
@@ -3905,6 +4037,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title8",
       "art-127",
       "Artículo 127. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-34",
+      "Artículo 34. Creación y mantenimiento del empleo."
     ]
   ],
   "ondas": [
@@ -5283,6 +5421,14 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ]
+  ],
+  "onceava": [
+    [
+      "BOE-A-2017-10493",
+      "title2",
+      "art-3",
+      "Artículo 3. Normas de protección del ámbito terrestre d"
     ]
   ]
 };

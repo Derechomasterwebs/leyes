@@ -6321,6 +6321,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-24",
       "Artículo 24. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-122",
+      "Artículo 122. Ámbito de aplicación."
     ]
   ],
   "hemerotecas": [
@@ -9217,6 +9223,36 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-33",
       "Artículo 33. Sistema Canario Unificado de Información."
+    ],
+    [
+      "BOE-A-2018-99",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title5",
+      "art-80",
+      "Artículo 80. Huella hídrica. Registro de Huella Hídrica"
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-38",
+      "Artículo 38. Impulso a la gestión forestal sostenible y"
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad y principios inspiradores."
+    ],
+    [
+      "BOE-A-2025-720",
+      "title3",
+      "art-12",
+      "Artículo 12. Racionalización en la gestión del Registro"
     ]
   ],
   "herencia": [
@@ -10583,6 +10619,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title11",
       "art-54",
       "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-68",
+      "Artículo 68. Agricultura, ganadería, pesca y gestión fo"
     ]
   ],
   "heraldica": [
@@ -14227,6 +14269,30 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title7",
       "art-463-4",
       "Artículo 463-4. Administración de la herencia."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-14-quinquies",
+      "Artículo 14 quinquies. Deducción aplicable a los exceso"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-23",
+      "Artículo 23. Reducción por adquisición de la vivienda h"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-31",
+      "Artículo 31. Reducción por transmisión consecutiva de b"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-45-quater",
+      "Artículo 45 quater. Reducción por excesos de adjudicaci"
     ]
   ],
   "heredera": [
@@ -17163,6 +17229,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2007-6118",
+      "title1",
+      "art-2",
+      "Artículo 2. El Sistema Universitario Valenciano."
     ]
   ],
   "hembra": [
@@ -18171,6 +18243,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-121-17",
       "Artículo 121-17. Suspensión con respecto a la herencia "
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title6",
+      "art-66",
+      "Artículo 66. Fuentes de la financiación."
     ]
   ],
   "hermetica": [
@@ -18329,6 +18407,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-13",
       "Artículo 13. Condiciones para la autorización de los pr"
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title3",
+      "art-29",
+      "Artículo 29. Plan de uso y gestión."
     ]
   ],
   "heroes": [
@@ -19221,6 +19305,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title9",
       "art-26",
       "Artículo 26. Usufructo y otras instituciones."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-34",
+      "Artículo 34. Cuota íntegra corregida."
     ]
   ],
   "hermanamiento": [
@@ -20011,6 +20101,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title6",
       "art-43-bis",
       "Artículo 43 bis. Base imponible."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-106",
+      "Artículo 106. Base imponible."
     ]
   ],
   "hebilla": [
@@ -21111,6 +21207,22 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-23",
       "Artículo 23. Acciones de formación, participación y div"
+    ]
+  ],
+  "hernandez": [
+    [
+      "BOE-A-2007-6118",
+      "title1",
+      "art-2",
+      "Artículo 2. El Sistema Universitario Valenciano."
+    ]
+  ],
+  "herbatge": [
+    [
+      "BOE-A-2014-8279",
+      "title1",
+      "art-5",
+      "Artículo 5. Denominaciones."
     ]
   ]
 };

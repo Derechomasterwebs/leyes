@@ -1791,6 +1791,18 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title13",
       "art-97",
       "Artículo 97. Requisitos subjetivos del régimen especial"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-31",
+      "Artículo 31. Obligaciones generales."
     ]
   ],
   "ahorradores": [

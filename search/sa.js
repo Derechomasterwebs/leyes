@@ -13145,6 +13145,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-98",
       "Artículo 98. Deber de protección y conservación."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title6",
+      "art-65",
+      "Artículo 65. Infracciones muy graves."
     ]
   ],
   "salido": [
@@ -26649,6 +26655,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-98",
       "Artículo 98. Deber de protección y conservación."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-22",
+      "Artículo 22. Medidas para las personas mayores."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-33",
+      "Artículo 33. Reactivación y diversificación de la activ"
     ]
   ],
   "salariales": [
@@ -30071,6 +30089,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-84",
       "Artículo 84. Convocatorias y sesiones."
+    ],
+    [
+      "BOE-A-1984-3460",
+      "title5",
+      "art-78",
+      "Art. 78."
     ]
   ],
   "salario": [
@@ -36863,6 +36887,42 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-285",
       "Artículo 285. Criterios para la reparcelación."
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title3",
+      "art-33",
+      "Artículo 33. Del uso y aprovechamiento especial recreat"
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title3",
+      "art-36",
+      "Artículo 36. Autorizaciones especiales de tránsito."
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title3",
+      "art-37",
+      "Artículo 37. De las ocupaciones temporales por obras pú"
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title3",
+      "art-38",
+      "Artículo 38. De otras ocupaciones temporales."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-23",
+      "Artículo 23. Reducción por adquisición de la vivienda h"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-124",
+      "Artículo 124. Procedimiento de adjudicación."
     ]
   ],
   "sancionarse": [
@@ -37327,6 +37387,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-47",
       "Artículo 47. Concurrencia con el orden jurisdiccional p"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title9",
+      "art-187",
+      "Artículo 187. Concurrencia de sanciones."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title6",
+      "art-61",
+      "Artículo 61. Responsabilidad y concurrencia de sancione"
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title9",
+      "art-137",
+      "Artículo 137. Sanciones por infracciones de las persona"
+    ],
+    [
+      "BOE-A-2014-655",
+      "title9",
+      "art-96",
+      "Artículo 96. Delitos e infracciones administrativas."
     ]
   ],
   "satisfactoria": [
@@ -37839,6 +37923,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-34",
       "Artículo 34. Dispositivos auxiliares."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title7",
+      "art-62",
+      "Artículo 62. Recuperación voluntaria."
     ]
   ],
   "sancionaran": [
@@ -42031,6 +42121,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-29",
       "Artículo 29. Atención a las urgencias y emergencias soc"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title3",
+      "art-19",
+      "Artículo 19. Obligaciones."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title8",
+      "art-131",
+      "Artículo 131. Declaraciones de actividades y de bienes."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-150",
+      "Artículo 150. Infracciones graves."
     ]
   ],
   "satisfacerla": [
@@ -44403,6 +44517,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-38",
       "Artículo 38. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title2",
+      "art-13",
+      "Artículo 13. Estructura de Turisme Comunitat Valenciana"
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title8",
+      "art-131",
+      "Artículo 131. Declaraciones de actividades y de bienes."
     ]
   ],
   "satisfacerlas": [
@@ -44537,6 +44663,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-1-7",
       "Artículo 1.2-4 Principio de capacidad económica."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-11",
+      "Artículo 11. Objetivos."
     ]
   ],
   "satisfactoriamente": [
@@ -44887,6 +45019,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-20",
       "Artículo 20. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title7",
+      "art-62",
+      "Artículo 62. Recuperación voluntaria."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-18",
+      "Artículo 18. Condiciones y requisitos generales de segu"
+    ],
+    [
+      "BOE-A-2023-13761",
+      "title2",
+      "art-57",
+      "Artículo 57. Obligaciones de las personas beneficiarias"
     ]
   ],
   "satisface": [
@@ -45393,6 +45543,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-71-bis",
+      "Artículo 71 bis. Áreas territoriales de prestación conj"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title4",
+      "art-181",
+      "Artículo 181. Principios."
     ]
   ],
   "satisfagan": [
@@ -48161,6 +48323,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Texto Refundido de las dis"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-67",
+      "Artículo 67. Cuotas fijas aplicables a las máquinas."
     ]
   ],
   "sabia": [
@@ -49477,6 +49645,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-4-8",
       "Artículo 4.1-8 Determinación del precio básico (Pb) de "
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title3",
+      "art-81",
+      "Artículo 81. Remuneración de los peritos en el procedim"
     ]
   ],
   "sano": [
@@ -50159,6 +50333,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-7",
       "Artículo 7. Colaboración con la Iglesia Católica."
+    ],
+    [
+      "BOE-A-2005-12100",
+      "title1",
+      "art-5",
+      "Artículo 5. Colaboración con las confesiones religiosas"
     ]
   ],
   "salvoconductos": [
@@ -52455,6 +52635,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-89",
       "Artículo 89. Concurrencia de sanciones."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title9",
+      "art-197",
+      "Artículo 197. Reparación e indemnizaciones."
     ]
   ],
   "saliente": [
@@ -53065,6 +53251,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-27",
       "Artículo 27. Funcionamiento de los órganos de gobierno "
+    ],
+    [
+      "BOE-A-2019-5577",
+      "title8",
+      "art-70",
+      "Artículo 70. Transparencia, acceso a la información y p"
     ]
   ],
   "salvaguardia": [
@@ -54809,6 +55001,66 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title10",
       "art-361",
       "Artículo 361. Plazos para su ejercicio."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title8",
+      "art-82",
+      "Artículo 82. El personal de la inspección."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title2",
+      "art-33",
+      "Artículo 33. Competencias de los municipios."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title5",
+      "art-59",
+      "Artículo 59. Garantías para la prestación de otros serv"
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title11",
+      "art-195",
+      "Artículo 195. Recepción obligatoria."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title11",
+      "art-197",
+      "Artículo 197. Requisitos para la prestación de servicio"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-15",
+      "Artículo 15. Deberes de los usuarios del transporte púb"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-91",
+      "Artículo 91. Infracciones leves."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title9",
+      "art-128",
+      "Artículo 128. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "salvaguardarse": [
@@ -55173,6 +55425,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-109",
       "Artículo 109. Competencia."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-91",
+      "Artículo 91. Infracciones leves."
     ]
   ],
   "salvado": [
@@ -56429,6 +56687,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-12",
       "Artículo 12. Funciones de los cabildos insulares."
+    ],
+    [
+      "BOE-A-2018-99",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title1",
+      "art-5",
+      "Artículo 5. Deberes de los poderes públicos."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-19",
+      "Artículo 19. Acceso a los servicios sociales públicos."
     ]
   ],
   "satelite": [
@@ -56977,6 +57253,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección General del Instituto Geográfico"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-73",
+      "Artículo 73. Condiciones generales de prestación del se"
     ]
   ],
   "saludables": [
@@ -57597,6 +57879,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title4",
+      "art-18",
+      "Artículo 18. Acceso a la sanidad pública."
     ]
   ],
   "sancionen": [
@@ -57845,6 +58133,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title12",
       "art-337",
       "Artículo 337. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title4",
+      "art-25",
+      "Artículo 25. Mecanismos de intermediación."
     ]
   ],
   "satisfactorios": [
@@ -57969,6 +58263,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo tercero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title5",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "salvaguardarla": [
@@ -58383,6 +58683,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-61",
       "Artículo 61. Salud y servicios sociales."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title4",
+      "art-22",
+      "Artículo 22. La sostenibilidad de la actividad turístic"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title4",
+      "art-23",
+      "Artículo 23. Orientación turística del patrimonio natur"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-50",
+      "Artículo 50. Requisitos para la comercialización."
     ]
   ],
   "saca": [
@@ -58457,6 +58781,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title10",
       "art-101",
       "Artículo 101. Conductas constitutivas de infracción."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "santander": [
@@ -59721,6 +60051,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-51",
       "Artículo 51. Sanciones."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title9",
+      "art-133",
+      "Artículo 133. Graduación de las sanciones."
     ]
   ],
   "sabe": [
@@ -60317,6 +60653,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-61",
       "Artículo 61."
+    ],
+    [
+      "BOE-A-1999-8272",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "salvaguardas": [
@@ -60807,6 +61149,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-40",
       "Artículo 40. Declaración de áreas especiales."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-136",
+      "Artículo 136. Zonas acústicamente saturadas."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-77",
+      "Artículo 77. Zonas turísticas saturadas o de reconversi"
     ]
   ],
   "sandwich": [
@@ -61023,6 +61377,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-144",
       "Artículo 144. Sanciones."
+    ],
+    [
+      "BOE-A-2023-13761",
+      "title2",
+      "art-76",
+      "Artículo 76. Sanciones."
+    ],
+    [
+      "BOE-A-2025-720",
+      "title6",
+      "art-106",
+      "Artículo 106. Clases de sanciones."
+    ],
+    [
+      "BOE-A-2025-720",
+      "title6",
+      "art-107",
+      "Artículo 107. Cuantía de las sanciones pecuniarias."
     ]
   ],
   "sanos": [
@@ -62603,6 +62975,42 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-10",
       "Artículo 10. Planes municipales de movilidad."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-130",
+      "Artículo 130. Competencias."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-136",
+      "Artículo 136. Zonas acústicamente saturadas."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title5",
+      "art-27",
+      "Artículo 27. Planes de ordenación de los recursos turís"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title1",
+      "art-5",
+      "Artículo 5. Ordenación de la oferta turística."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-70",
+      "Artículo 70. Planificación turística."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-77",
+      "Artículo 77. Zonas turísticas saturadas o de reconversi"
     ]
   ],
   "sargento": [
@@ -64595,6 +65003,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y contenido."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-174",
+      "Artículo 174. Itinerario y requisitos."
     ]
   ],
   "sardinella": [
@@ -65573,6 +65987,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-12",
       "Artículo 12. Domicilio y ámbito territorial de actuació"
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title1",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-2017-10493",
+      "title2",
+      "art-5",
+      "Artículo 5. Protección de las actividades salineras, ag"
+    ],
+    [
+      "BOE-A-2025-720",
+      "title3",
+      "art-59",
+      "Artículo 59. Declaración de utilidad pública del derrib"
     ]
   ],
   "sahagun": [
@@ -66357,6 +66789,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title9",
       "art-42",
       "Artículo 42. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title3",
+      "art-43",
+      "Artículo 43. Prohibiciones especiales."
     ]
   ],
   "salmo": [
@@ -67165,6 +67603,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación y criterios de identif"
+    ],
+    [
+      "BOE-A-2017-10493",
+      "title2",
+      "art-3",
+      "Artículo 3. Normas de protección del ámbito terrestre d"
     ]
   ],
   "salmonidos": [
@@ -67701,6 +68145,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-88",
       "Artículo 88. Obras clasificadas de interés general."
+    ],
+    [
+      "BOE-A-2017-10493",
+      "title2",
+      "art-3",
+      "Artículo 3. Normas de protección del ámbito terrestre d"
     ]
   ],
   "salmueras": [
@@ -67851,6 +68301,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-531-13",
       "Artículo 531-13. Garantía de conformidad."
+    ],
+    [
+      "BOE-A-2023-13761",
+      "title2",
+      "art-74",
+      "Artículo 74. Infracciones graves"
     ]
   ],
   "sante": [
@@ -68181,6 +68637,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-39",
       "Artículo 39. Objetivos de ordenación."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title5",
+      "art-79",
+      "Artículo 79. Derecho humano de acceso al agua potable y"
     ]
   ],
   "sars": [
@@ -68309,6 +68771,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento urbanístico extraordinario pa"
     ]
   ],
   "salvarlos": [
@@ -69001,6 +69469,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-151",
+      "Artículo 151. Infracciones leves."
     ]
   ],
   "salon": [
@@ -70169,6 +70643,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-9",
       "Artículo 9. Requisitos de garantía."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title1",
+      "art-8",
+      "Artículo 8. Entidades colaboradoras."
     ]
   ],
   "sagep": [
@@ -71549,6 +72029,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2017-10493",
+      "title2",
+      "art-5",
+      "Artículo 5. Protección de las actividades salineras, ag"
+    ],
+    [
+      "BOE-A-2017-10493",
+      "title2",
+      "art-8",
+      "Artículo 8. Zona de influencia socioeconómica."
+    ],
+    [
+      "BOE-A-2017-10493",
+      "title3",
+      "art-15",
+      "Artículo 15. Colaboración y coordinación interadministr"
+    ],
+    [
+      "BOE-A-2017-10493",
+      "title4",
+      "art-16",
+      "Artículo 16. Acciones de fomento."
     ]
   ],
   "santorcaz": [
@@ -71903,6 +72407,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2017-10493",
+      "title2",
+      "art-5",
+      "Artículo 5. Protección de las actividades salineras, ag"
+    ],
+    [
+      "BOE-A-2017-10493",
+      "title3",
+      "art-14",
+      "Artículo 14. La Junta Asesora del parque."
     ]
   ],
   "salinero": [
@@ -71911,6 +72427,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-2017-10493",
+      "title2",
+      "art-5",
+      "Artículo 5. Protección de las actividades salineras, ag"
     ]
   ],
   "sardo": [
@@ -72079,6 +72601,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-41",
       "Artículo 41. Animales de producción y otros animales en"
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-46",
+      "Artículo 46. Hospederías."
     ]
   ],
   "sancionarian": [
@@ -72301,6 +72829,104 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-98",
       "Artículo 98. Deber de protección y conservación."
+    ]
+  ],
+  "sace": [
+    [
+      "BOE-A-2026-7558",
+      "title5",
+      "art-141",
+      "Artículo 141. Tipología."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title5",
+      "art-144",
+      "Artículo 144. Inscripción de huella de carbono en el Si"
+    ]
+  ],
+  "salobrar": [
+    [
+      "BOE-A-2017-10493",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-10493",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2017-10493",
+      "title2",
+      "art-3",
+      "Artículo 3. Normas de protección del ámbito terrestre d"
+    ],
+    [
+      "BOE-A-2017-10493",
+      "title2",
+      "art-4",
+      "Artículo 4. Normas de protección del ámbito marino del "
+    ],
+    [
+      "BOE-A-2017-10493",
+      "title2",
+      "art-5",
+      "Artículo 5. Protección de las actividades salineras, ag"
+    ],
+    [
+      "BOE-A-2017-10493",
+      "title3",
+      "art-9",
+      "Artículo 9. Plan de ordenación de los recursos naturale"
+    ],
+    [
+      "BOE-A-2017-10493",
+      "title3",
+      "art-12",
+      "Artículo 12. Órgano gestor."
+    ],
+    [
+      "BOE-A-2017-10493",
+      "title3",
+      "art-13",
+      "Artículo 13. Dirección."
+    ],
+    [
+      "BOE-A-2017-10493",
+      "title3",
+      "art-14",
+      "Artículo 14. La Junta Asesora del parque."
+    ],
+    [
+      "BOE-A-2017-10493",
+      "title5",
+      "art-19",
+      "Artículo 19. Régimen sancionador."
+    ]
+  ],
+  "salinera": [
+    [
+      "BOE-A-2017-10493",
+      "title2",
+      "art-3",
+      "Artículo 3. Normas de protección del ámbito terrestre d"
+    ],
+    [
+      "BOE-A-2017-10493",
+      "title2",
+      "art-5",
+      "Artículo 5. Protección de las actividades salineras, ag"
+    ]
+  ],
+  "sabanas": [
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-100",
+      "Artículo 100. Implantación y renovación del plan de cir"
     ]
   ]
 };

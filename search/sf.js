@@ -40,5 +40,27 @@ window.BOE_SEARCH_SHARDS["sf"] = {
       "art-15",
       "Artículo 15. Obligaciones anuales de información sobre "
     ]
+  ],
+  "sfo": [
+    [
+      "BOE-A-2018-5396",
+      "title4",
+      "art-46",
+      "Artículo 46. Contenido del certificado de seguridad."
+    ]
+  ],
+  "sfm": [
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-118",
+      "Artículo 118. Red Ferroviaria de Interés General de las"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-122",
+      "Artículo 122. Modalidades de gestión."
+    ]
   ]
 };

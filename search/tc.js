@@ -53,6 +53,12 @@ window.BOE_SEARCH_SHARDS["tc"] = {
       "title3",
       "art-44",
       "Artículo 44. Previsiones relativas a la actualización d"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-124",
+      "Artículo 124. Deducciones."
     ]
   ],
   "tcp": [

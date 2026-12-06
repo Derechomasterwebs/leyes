@@ -12483,6 +12483,42 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-120",
       "Artículo 120. Objeto y finalidad social."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title7",
+      "art-68",
+      "Artículo 68. Establecimientos en régimen de condominio."
+    ],
+    [
+      "BOE-A-2012-9062",
+      "title1",
+      "art-3",
+      "Artículo 3. Excepciones."
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title4",
+      "art-31",
+      "Artículo 31. Requisitos para poderse beneficiar de los "
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-35",
+      "Artículo 35. Establecimientos de alojamiento turístico "
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title4",
+      "art-37",
+      "Artículo 37."
     ]
   ],
   "afinidad": [
@@ -16071,6 +16107,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-426-33",
       "Artículo 426-33. Detracción de la cuarta trebeliánica o"
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-34",
+      "Artículo 34."
     ]
   ],
   "afiliadas": [
@@ -16783,6 +16825,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-85",
       "Artículo 85. Actas."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title2",
+      "art-25",
+      "Artículo 25. Supuestos excluidos de evaluación ambienta"
+    ],
+    [
+      "BOE-A-2017-7170",
+      "title4",
+      "art-16",
+      "Artículo 16. Tramitación."
+    ],
+    [
+      "BOE-A-2020-11724",
+      "title4",
+      "art-14",
+      "Artículo 14. Supuestos excluidos de la evaluación ambie"
     ]
   ],
   "afectarse": [
@@ -16929,6 +16989,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title11",
       "art-402",
       "Artículo 402. Destino del importe de las sanciones."
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title2",
+      "art-18",
+      "Artículo 18. Creación y ampliación de vías pecuarias."
     ]
   ],
   "afiliados": [
@@ -17633,6 +17699,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title10",
       "art-122",
       "Artículo 122. Ámbitos."
+    ],
+    [
+      "BOE-A-1998-20648",
+      "title3",
+      "art-33",
+      "Artículo 33. Del uso y aprovechamiento especial recreat"
     ]
   ],
   "afectarles": [
@@ -17833,6 +17905,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-104",
       "Artículo 104. Del Inventario General de Bienes Document"
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title3",
+      "art-18",
+      "Artículo 18. Derechos."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title3",
+      "art-19",
+      "Artículo 19. Obligaciones."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title5",
+      "art-49",
+      "Artículo 49."
     ]
   ],
   "afronta": [
@@ -18625,6 +18715,30 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-86",
       "Artículo 86."
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title3",
+      "art-27",
+      "Artículo 27. Recursos generados por la explotación de l"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-121",
+      "Artículo 121. Aprobación del proyecto."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title1",
+      "art-11",
+      "Artículo 11. Modificaciones de las actividades."
     ]
   ],
   "afectaran": [
@@ -19857,6 +19971,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-28",
       "Artículo 28. Deberes de los titulares de bienes inscrit"
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title2",
+      "art-20",
+      "Artículo 20. Las vías pecuarias y su integración en el "
     ]
   ],
   "afectarlo": [
@@ -20283,6 +20403,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-47",
       "Artículo 47. Ejercicio de la inspección ambiental."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "afectividad": [
@@ -21571,6 +21697,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-108",
       "Artículo 108. Zonificación."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-69",
+      "Artículo 69. Turismo."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title6",
+      "art-97",
+      "Artículo 97. Gestión energética del sector público."
+    ],
+    [
+      "BOE-A-2025-720",
+      "title3",
+      "art-33",
+      "Artículo 33. Régimen extraordinario y temporal de aparc"
     ]
   ],
   "afirmada": [
@@ -22519,6 +22663,42 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-122",
       "Artículo 122. Subvenciones a particulares, entidades lo"
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-133",
+      "Artículo 133. Planes de acción."
+    ],
+    [
+      "BOE-A-2018-99",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title5",
+      "art-77",
+      "Artículo 77. Zonas turísticas saturadas o de reconversi"
+    ],
+    [
+      "BOE-A-2008-10206",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title3",
+      "art-14",
+      "Artículo 14. Adquisición de equipos de protección indiv"
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title4",
+      "art-25",
+      "Artículo 25. Aprobación y contenido de las bases regula"
     ]
   ],
   "afirmativos": [
@@ -23441,6 +23621,54 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-8",
       "Artículo 8. Instalación y ampliación de la superficie d"
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title3",
+      "art-32",
+      "Artículo 32. Estaciones de aforo y pesaje."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title3",
+      "art-16",
+      "Artículo 16. Derechos."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title3",
+      "art-19",
+      "Artículo 19. Deberes de las empresas turísticas."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title2",
+      "art-18",
+      "Artículo 18. Placa exterior."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title2",
+      "art-19",
+      "Artículo 19. Derecho de admisión."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title2",
+      "art-20",
+      "Artículo 20. Obligaciones de los titulares de las activ"
+    ],
+    [
+      "BOE-A-2014-655",
+      "title6",
+      "art-67",
+      "Artículo 67. Solicitud de autorización de la actividad "
+    ],
+    [
+      "BOE-A-2014-655",
+      "title9",
+      "art-107",
+      "Artículo 107. Gradación de las sanciones."
     ]
   ],
   "aficiones": [
@@ -23969,6 +24197,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-25",
       "Artículo 25. Secciones y comisiones."
+    ],
+    [
+      "BOE-A-2008-19526",
+      "title3",
+      "art-38",
+      "Artículo 38. Decretos ley."
     ]
   ],
   "aforos": [
@@ -24193,6 +24427,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-100",
       "Artículo 100."
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title3",
+      "art-32",
+      "Artículo 32. Estaciones de aforo y pesaje."
+    ],
+    [
+      "BOE-A-1991-13213",
+      "title4",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title4",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "afecciones": [
@@ -25213,6 +25465,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-26",
       "Artículo 26. Diligencias propuestas por las partes."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title11",
+      "art-178",
+      "Artículo 178. Protección y defensa del patrimonio."
     ]
   ],
   "afirmadas": [
@@ -25259,6 +25517,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title32",
       "art-739",
       "Artículo 739."
+    ],
+    [
+      "BOE-A-2008-19526",
+      "title4",
+      "art-43",
+      "Artículo 43. Moción de censura."
     ]
   ],
   "afirme": [
@@ -25633,6 +25897,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-261",
       "Artículo 261. Presupuestos de la edificación."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-39",
+      "Artículo 39. Requisitos de carácter general."
     ]
   ],
   "afirma": [
@@ -26297,6 +26567,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-24",
       "Artículo 24. Las Comisiones Delegadas del Gobierno."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title9",
+      "art-186",
+      "Artículo 186. Graduación de las sanciones."
     ]
   ],
   "afianzar": [
@@ -26515,6 +26791,30 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de la Ley 11/2006, de 11 de di"
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title4",
+      "art-50",
+      "Artículo 50. Garantías."
+    ],
+    [
+      "BOE-A-1995-4814",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad y objetivos."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title3",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-58",
+      "Artículo 58. Las agencias de viajes."
     ]
   ],
   "afinidades": [
@@ -27217,6 +27517,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-16342",
+      "title2",
+      "art-8",
+      "Artículo 8. Deberes del personal de inspección de servi"
     ]
   ],
   "afianzando": [
@@ -27281,6 +27587,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-22",
       "Artículo 22. Modificación de la Ley 39/2006, de 14 de d"
+    ],
+    [
+      "BOE-A-2018-99",
+      "title2",
+      "art-15",
+      "Artículo 15. Consejo Territorial Sectorial para la Coop"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title3",
+      "art-139",
+      "Artículo 139. Reglamento de circulación."
     ]
   ],
   "africa": [
@@ -27611,6 +27929,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title1",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "aflorado": [
@@ -28295,6 +28619,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-86",
       "Artículo 86. Gastos de urbanización"
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title2",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "aforaran": [
@@ -28425,6 +28755,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-280",
       "Artículo 280."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-102",
+      "Artículo 102. Medidas ambientales y de eficiencia en el"
     ]
   ],
   "aforen": [
@@ -29009,6 +29345,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-553-59",
       "Artículo 553-58. Constancia registral."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title3",
+      "art-18",
+      "Artículo 18. Derechos de las empresas turísticas."
     ]
   ],
   "afd612": [
@@ -29550,6 +29892,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
     ],
     [
       "BOE-A-2007-19189",
+      "title2",
+      "art-22",
+      "Artículo 22. Prestaciones económicas."
+    ],
+    [
+      "BOE-A-2023-13761",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza de las prestaciones y ámbito de "
+    ],
+    [
+      "BOE-A-2009-11186",
       "title2",
       "art-22",
       "Artículo 22. Prestaciones económicas."

@@ -649,6 +649,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-13",
       "Artículo 13. Modificación de la Ley 14/2003, de 8 de ab"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-18",
+      "Artículo 18. Tipo de gravamen reducido aplicable a las "
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title3",
+      "art-84",
+      "Artículo 84. Escrituras de cancelación hipotecaria y an"
     ]
   ],
   "historico": [
@@ -7873,6 +7885,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-105",
       "Artículo 105. Jornada, descanso semanal, fiestas, vacac"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-6-ter",
+      "Artículo 6 ter. Deducción por nacimiento."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-6-quater",
+      "Artículo 6 quater. Deducción por adopción."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-10",
+      "Artículo 10. Tipos de gravamen generales en operaciones"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-17",
+      "Artículo 17. Tipos de gravamen reducidos en determinada"
     ]
   ],
   "historica": [
@@ -10195,6 +10231,36 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-10",
       "Artículo 10. Criterios de ordenación sostenible."
+    ],
+    [
+      "BOE-A-2018-8950",
+      "title7",
+      "art-52",
+      "Artículo 52. Actividades y servicios turísticos."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title2",
+      "art-6",
+      "Artículo 6. Elementos de la Huerta de València."
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title2",
+      "art-8",
+      "Artículo 8. El Tribunal de las Aguas de la Vega de Valè"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title2",
+      "art-14",
+      "Artículo 14. La red de caminos y sendas históricas."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title5",
+      "art-55",
+      "Artículo 55. Objetivos generales para la constitución d"
     ]
   ],
   "hidraulicos": [
@@ -11435,6 +11501,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-11",
       "Artículo 11. Definición de suelo agrario infrautilizado"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title4",
+      "art-26",
+      "Artículo 26. Suelo agrario infrautilizado."
     ]
   ],
   "higiene": [
@@ -18935,6 +19007,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-6-bis",
       "Artículo 6 bis."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "hipotecarios": [
@@ -26831,6 +26909,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-14-bis",
       "Artículo 14 bis. Bonificaciones."
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-18",
+      "Artículo 18. Tipo de gravamen reducido aplicable a las "
     ]
   ],
   "hilo": [
@@ -26953,6 +27037,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-102",
+      "Artículo 102. Medidas ambientales y de eficiencia en el"
     ]
   ],
   "historicamente": [
@@ -27865,6 +27955,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-45",
       "Artículo 45. Expropiación."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-26",
+      "Artículo 26. Vigencia del contrato."
     ]
   ],
   "hitos": [
@@ -28689,6 +28785,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-39",
       "Artículo 39."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title2",
+      "art-37",
+      "Artículo 37. Declaración ambiental estratégica."
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title2",
+      "art-15",
+      "Artículo 15. Amojonamiento."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-56",
+      "Artículo 56. Parámetros urbanísticos."
     ]
   ],
   "hidroelectricos": [
@@ -29723,6 +29837,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-10",
       "Artículo 10. Estructura."
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title2",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "hizo": [
@@ -30453,6 +30573,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-17",
       "Artículo 17. Requisitos generales de los núcleos zoológ"
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title9",
+      "art-129",
+      "Artículo 129. Infracciones muy graves."
     ]
   ],
   "hidrologico": [
@@ -32799,6 +32925,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-10",
       "Artículo 10. Asesoramiento técnico y entidades colabora"
+    ],
+    [
+      "BOE-A-2018-5394",
+      "title1",
+      "art-5",
+      "Artículo 5. Deberes de los poderes públicos."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title1",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title5",
+      "art-72",
+      "Artículo 72. Ordenación del territorio y urbanismo."
     ]
   ],
   "hidrogeologicas": [
@@ -35185,6 +35329,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title15",
       "art-167",
       "Artículo 167. Condiciones de funcionamiento de las expl"
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-107",
+      "Artículo 107. Adopción de medidas correctoras."
     ]
   ],
   "hibridada": [
@@ -35411,6 +35561,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title14",
       "art-138",
       "Artículo 138. Protección de los recursos genéticos pesq"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-45",
+      "Artículo 45. Integración en el sistema eléctrico de las"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-48",
+      "Artículo 48. Zonas de desarrollo prioritario."
     ]
   ],
   "hibridas": [
@@ -36201,6 +36363,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title11",
       "art-59",
       "Artículo 59. Tipos de gravamen aplicables a las entrega"
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-41",
+      "Artículo 41. Normas específicas de explotación tranviar"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-106",
+      "Artículo 106. Base imponible."
     ]
   ],
   "hibridaciones": [
@@ -37399,6 +37573,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-28",
       "Artículo 28. Verificación formal y admisión a trámite."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-58",
+      "Artículo 58. Biocombustibles."
     ]
   ],
   "historias": [
@@ -37709,6 +37889,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-63",
       "Artículo 63. Atención sanitaria a las personas intersex"
+    ],
+    [
+      "BOE-A-2015-9726",
+      "title3",
+      "art-14",
+      "Artículo 14. Principios rectores."
     ]
   ],
   "hito": [
@@ -38013,6 +38199,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios generales."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title5",
+      "art-73",
+      "Artículo 73. Agricultura, ganadería, pesca y acuicultur"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title5",
+      "art-80",
+      "Artículo 80. Huella hídrica. Registro de Huella Hídrica"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title6",
+      "art-90",
+      "Artículo 90. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-95",
+      "Artículo 95. Objetivos."
     ]
   ],
   "hidromorfologicas": [
@@ -41589,6 +41799,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title3",
+      "art-15",
+      "Artículo 15. Fabricación de equipos de protección indiv"
     ]
   ],
   "hidrocraqueo": [
@@ -42339,6 +42555,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-10",
       "Artículo 10. Base imponible."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title7",
+      "art-135",
+      "Artículo 135. Base imponible."
     ]
   ],
   "hiperbarico": [
@@ -43619,6 +43841,28 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-43",
       "Artículo 43. Integración en el sistema eléctrico de las"
+    ]
+  ],
+  "hist": [
+    [
+      "BOE-A-2005-12100",
+      "title2",
+      "art-7",
+      "Artículo 7. Estructura del Sistema Archivístico Valenci"
+    ],
+    [
+      "BOE-A-2005-12100",
+      "title3",
+      "art-31",
+      "Artículo 31. El Arxiu Històric de la Comunitat Valencia"
+    ]
+  ],
+  "hidratante": [
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-102",
+      "Artículo 102. Medidas ambientales y de eficiencia en el"
     ]
   ]
 };

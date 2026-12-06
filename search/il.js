@@ -637,6 +637,78 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title36",
       "art-35-12",
       "Artículo 35.1-6 [sic] Cuota íntegra."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-121",
+      "Artículo 121. Objeto."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-122",
+      "Artículo 122. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-123",
+      "Artículo 123. Finalidad."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-124",
+      "Artículo 124. Competencias."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-126",
+      "Artículo 126. Restricciones de uso."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-128",
+      "Artículo 128. Memoria técnica de prevención de la conta"
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-26",
+      "Artículo 26. Infraestructuras en túnel."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-29",
+      "Artículo 29. Mantenimiento y conservación."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-34",
+      "Artículo 34. Requisitos de carácter general."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title6",
+      "art-100",
+      "Artículo 100. Implantación y renovación del plan de cir"
+    ],
+    [
+      "BOE-A-1990-18519",
+      "title4",
+      "art-36",
+      "Artículo 36. Normas en materia de publicidad."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title2",
+      "art-25",
+      "Artículo 25. Horario general de las actividades permane"
     ]
   ],
   "ilicitas": [
@@ -1089,6 +1161,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-64",
       "Artículo 64. Premio por descubrimiento."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title7",
+      "art-114-bis",
+      "Artículo 114 bis. Colaboración interadministrativa en l"
     ]
   ],
   "ilegal": [
@@ -4609,6 +4687,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title10",
       "art-368",
       "Artículo 368. Medidas de ejecución forzosa y causa expr"
+    ],
+    [
+      "BOE-A-2014-6925",
+      "title2",
+      "art-4-2",
+      "Artículo 4 sexties. Deducción autonómica para compensar"
+    ],
+    [
+      "BOE-A-2014-8279",
+      "title5",
+      "art-41",
+      "Artículo 41. Decomisos."
     ]
   ],
   "ilicitos": [
@@ -5169,6 +5259,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title17",
       "art-176",
       "Artículo 176. Graduación de sanciones."
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title7",
+      "art-79",
+      "Artículo 79. Circunstancias de graduación."
     ]
   ],
   "ilustrisima": [
@@ -7787,6 +7883,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-41",
       "Artículo 41. Órdenes de suspensión y paralización."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-97",
+      "Artículo 97. Cuantificación y graduación."
+    ],
+    [
+      "BOE-A-2025-720",
+      "title6",
+      "art-107",
+      "Artículo 107. Cuantía de las sanciones pecuniarias."
     ]
   ],
   "ilustrada": [
@@ -8725,6 +8833,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-34",
       "Artículo 34. Dispositivos auxiliares."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title4",
+      "art-123",
+      "Artículo 123. Finalidad."
     ]
   ],
   "ilevadas": [

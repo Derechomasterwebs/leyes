@@ -281,6 +281,12 @@ window.BOE_SEARCH_SHARDS["ze"] = {
       "title11",
       "art-205",
       "Artículo 205. Modificación de la Ley 12/1985 (Espacios "
+    ],
+    [
+      "BOE-A-2005-11132",
+      "title5",
+      "art-36",
+      "Artículo 36. Zonas especiales de conservación."
     ]
   ],
   "zee": [

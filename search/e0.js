@@ -1,0 +1,12 @@
+// Fragmento de índice invertido (e0).
+window.BOE_SEARCH_SHARDS = window.BOE_SEARCH_SHARDS || {};
+window.BOE_SEARCH_SHARDS["e0"] = {
+  "e050": [
+    [
+      "BOE-A-2006-680",
+      "title1",
+      "art-3",
+      "Artículo 3. Cuerpo de Abogados de la Generalitat."
+    ]
+  ]
+};

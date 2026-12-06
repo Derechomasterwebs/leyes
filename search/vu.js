@@ -661,6 +661,36 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title7",
       "art-99",
       "Artículo 99. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2026-7558",
+      "title9",
+      "art-172",
+      "Artículo 172. Tipificación y sanción de infracciones mu"
+    ],
+    [
+      "BOE-A-2007-8581",
+      "title7",
+      "art-72",
+      "Artículo 72. Infracciones viarias."
+    ],
+    [
+      "BOE-A-2010-12709",
+      "title4",
+      "art-26",
+      "Artículo 26. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2014-655",
+      "title9",
+      "art-103",
+      "Artículo 103. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-8272",
+      "title3",
+      "art-26",
+      "Artículo 26. Adopción de medidas cautelares."
     ]
   ],
   "vulnerar": [
@@ -1185,6 +1215,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-48",
       "Artículo 48. Principios de jerarquía y competencia."
+    ],
+    [
+      "BOE-A-1984-3460",
+      "title2",
+      "art-41",
+      "Art. 41."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title9",
+      "art-127",
+      "Artículo 127. Infracciones leves."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title9",
+      "art-128",
+      "Artículo 128. Infracciones graves."
     ]
   ],
   "vulnerado": [
@@ -1843,6 +1891,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title14",
       "art-218",
       "Artículo 218. Modificación de la Ley 11/2009 (Espectácu"
+    ],
+    [
+      "BOE-A-2025-720",
+      "title3",
+      "art-59",
+      "Artículo 59. Declaración de utilidad pública del derrib"
     ]
   ],
   "vulnera": [
@@ -4751,6 +4805,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title6",
       "art-50",
       "Artículo 50. Otras medidas de protección."
+    ],
+    [
+      "BOE-A-2017-10493",
+      "title2",
+      "art-3",
+      "Artículo 3. Normas de protección del ámbito terrestre d"
     ]
   ],
   "vuelo": [
@@ -6413,6 +6473,36 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-27",
       "Artículo 27. Presidencia de la mancomunidad."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title8",
+      "art-75",
+      "Artículo 75. Reparación del daño e indemnizaciones."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title6",
+      "art-80",
+      "Artículo 80. La Presidencia."
+    ],
+    [
+      "BOE-A-2012-10610",
+      "title4",
+      "art-58",
+      "Artículo 58. Las agencias de viajes."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-63",
+      "Artículo 63. Contratación."
+    ],
+    [
+      "BOE-A-2014-7536",
+      "title2",
+      "art-74-bis",
+      "Artículo 74 bis. Autorizaciones."
     ]
   ],
   "vulnerabilidad": [
@@ -7467,6 +7557,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title8",
       "art-158-4",
       "Artículo 158 sexdecies. Prescripción de las infraccione"
+    ],
+    [
+      "BOE-A-2007-8713",
+      "title10",
+      "art-144",
+      "Artículo 144. Inscripción de la sanción."
+    ],
+    [
+      "BOE-A-2020-14467",
+      "title3",
+      "art-22",
+      "Artículo 22. Movilidad temporal del personal estatutari"
     ]
   ],
   "vulnerada": [
@@ -7517,6 +7619,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2010-11729",
+      "title9",
+      "art-156",
+      "Artículo 156. Requerimiento de legalidad."
     ]
   ],
   "vulneradas": [
@@ -7841,6 +7949,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title6",
       "art-102",
       "Artículo 102. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2009-11186",
+      "title1",
+      "art-7",
+      "Artículo 7. Derechos de las personas destinatarias de l"
     ]
   ],
   "vuelvan": [
@@ -8053,6 +8167,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title6",
       "art-51",
       "Artículo 51. Medidas de protección para determinadas es"
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title5",
+      "art-52",
+      "Artículo 52. Procedimiento de notificación de incidente"
     ]
   ],
   "vuelen": [
@@ -8753,6 +8873,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-30",
       "Artículo 30. Apoyo y protección en situación de especia"
+    ],
+    [
+      "BOE-A-2023-10641",
+      "title2",
+      "art-10",
+      "Artículo 10. Participación ciudadana y colaboración con"
     ]
   ],
   "vui": [
@@ -9151,6 +9277,42 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-61",
       "Artículo 61. Salud y servicios sociales."
+    ],
+    [
+      "BOE-A-2018-99",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-1994-1915",
+      "title2",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title3",
+      "art-12",
+      "Artículo 12. Programa de adaptación al cambio climático"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title3",
+      "art-18",
+      "Artículo 18. Planes de acción para el clima y la energí"
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title4",
+      "art-69",
+      "Artículo 69. Turismo."
+    ],
+    [
+      "BOE-A-2023-4378",
+      "title5",
+      "art-73",
+      "Artículo 73. Agricultura, ganadería, pesca y acuicultur"
     ]
   ],
   "vuelven": [
@@ -9189,6 +9351,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2023-13761",
+      "title2",
+      "art-55",
+      "Artículo 55. Requisitos de las personas beneficiarias."
     ]
   ],
   "vulneraren": [
@@ -9927,6 +10095,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-7",
       "Artículo 7. Estructuras de seguridad en caso de vuelco."
+    ],
+    [
+      "BOE-A-2018-5396",
+      "title3",
+      "art-34",
+      "Artículo 34. Requisitos de carácter general."
     ]
   ],
   "vueltos": [
