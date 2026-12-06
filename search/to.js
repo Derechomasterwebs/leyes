@@ -541,6 +541,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-21",
       "Artículo 21. Ajustes posteriores a la declaración y var"
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title4",
+      "art-28",
+      "Artículo 28. Endeudamiento."
     ]
   ],
   "totalidad": [
@@ -6549,6 +6555,42 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-20",
       "Artículo 20. Comisión para el Impulso Demográfico."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-57",
+      "Artículo 57. Definiciones."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-29",
+      "Artículo 29. Régimen específico de los núcleos rurales."
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title6",
+      "art-61",
+      "Artículo 61. Portal de transparencia y sistema multican"
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title6",
+      "art-66",
+      "Artículo 66. Seguimiento del grado de cumplimiento de l"
     ]
   ],
   "torax": [
@@ -14831,6 +14873,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title7",
       "art-81",
       "Artículo 81. Señalización de los Caminos de Santiago."
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title1",
+      "art-7",
+      "Artículo 7. Competencias de las entidades locales y de "
     ]
   ],
   "tomarse": [
@@ -22387,6 +22435,48 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-48",
+      "Artículo 48. Tipo de gravamen autonómico."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-67",
+      "Artículo 67. Cuota tributaria de la tasa por inspeccion"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-103",
+      "Artículo 103. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-113",
+      "Artículo 113. Tarifas."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-170",
+      "Artículo 170. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-228",
+      "Artículo 228. Tasa T-3. Mercancías."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-234",
+      "Artículo 234. T-9. Servicios diversos."
     ]
   ],
   "toponimia": [
@@ -22545,6 +22635,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-20",
       "Artículo 20. Publicidad."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-65",
+      "Artículo 65. Espacios Arqueológicos."
     ]
   ],
   "topografico": [
@@ -22775,6 +22871,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title7",
       "art-100",
       "Artículo 100. Actuaciones de puesta en marcha del políg"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-109-3",
+      "Artículo 109 quinto. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-126",
+      "Artículo 126. Tarifas."
     ]
   ],
   "topograficas": [
@@ -23019,6 +23127,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-83",
       "Artículo 83. Definiciones."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title6",
+      "art-96",
+      "Artículo 96. Cuota líquida."
     ]
   ],
   "tomandose": [
@@ -24185,6 +24299,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-27",
       "Artículo 27. Normas generales sobre asistencias."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-37",
+      "Artículo 37. Definición."
     ]
   ],
   "topes": [
@@ -26133,6 +26253,30 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-31",
       "Artículo 31. Disposiciones específicas en el ámbito del"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title3",
+      "art-17",
+      "Artículo 17. Sistema de autocontrol."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2022-951",
+      "title7",
+      "art-92",
+      "Artículo 92. Deber de sometimiento a la actuación inspe"
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title7",
+      "art-83",
+      "Artículo 83. El Consejo Vasco de Políticas Públicas Loc"
     ]
   ],
   "tolerancias": [
@@ -26297,6 +26441,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-79",
       "Artículo 79. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
     ]
   ],
   "totalizador": [
@@ -26705,6 +26855,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-45-ter",
       "Artículo 45 ter. Usos permitidos en la zona de servidum"
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-58",
+      "Artículo 58. Intervención en los entornos."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-47",
+      "Artículo 47. Tarifas."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-68",
+      "Artículo 68. Áreas naturales de acampada."
     ]
   ],
   "tocante": [
@@ -26725,6 +26893,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-11",
       "Artículo 11. Composición y funciones de las Comisiones "
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title7",
+      "art-111",
+      "Artículo 111. Funciones de la Intervención General como"
     ]
   ],
   "topografica": [
@@ -27357,6 +27531,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-95",
+      "Artículo 95. Tarifas."
     ]
   ],
   "tomarlos": [
@@ -28171,6 +28351,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-31",
       "Artículo 31. De los usos comunes compatibles."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-234",
+      "Artículo 234. T-9. Servicios diversos."
     ]
   ],
   "toleren": [
@@ -29281,6 +29467,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-53",
       "Artículo 53. Tasa por la expedición de documentos sanit"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-67",
+      "Artículo 67. Cuota tributaria de la tasa por inspeccion"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-113",
+      "Artículo 113. Cuota."
     ]
   ],
   "totalizadas": [
@@ -30311,6 +30509,150 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-40",
       "Artículo 40. Actividades sometidas a declaración respon"
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-10",
+      "Artículo 10. Juegos de competencia autonómica permitido"
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-14",
+      "Artículo 14. Régimen de intervención administrativa en "
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title3",
+      "art-27",
+      "Artículo 27. Juego de la tómbola."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title4",
+      "art-29",
+      "Artículo 29. Establecimientos de juego."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title4",
+      "art-32",
+      "Artículo 32. Salas de bingo."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title4",
+      "art-34",
+      "Artículo 34. Salones de juego."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title4",
+      "art-35",
+      "Artículo 35. Tiendas de apuestas."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title4",
+      "art-38",
+      "Artículo 38. Limitaciones a la instalación de terminale"
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title7",
+      "art-56",
+      "Artículo 56. Régimen fiscal."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-43",
+      "Artículo 43. Base imponible."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-44",
+      "Artículo 44. Exenciones."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-45",
+      "Artículo 45. Tipos de gravamen."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-46",
+      "Artículo 46. Devengo."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-47",
+      "Artículo 47. Pago."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-156-2",
+      "Artículo 156 cuarto. Tarifas."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title2",
+      "art-9",
+      "Artículo 9. Juegos autorizables."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-36",
+      "Artículo 36. Las rifas, tómbolas y combinaciones aleato"
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-54",
+      "Artículo 54. Registro General de Juego de la Comunitat "
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title5",
+      "art-59",
+      "Artículo 59. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title6",
+      "art-71",
+      "Artículo 71. Hecho imponible."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title6",
+      "art-72",
+      "Artículo 72. Exenciones."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title6",
+      "art-76",
+      "Artículo 76. Cuota íntegra."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-109",
+      "Artículo 109. Cuota."
     ]
   ],
   "torremolinos": [
@@ -31359,6 +31701,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-113",
       "Artículo 113. Norma Técnica de Planeamiento."
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title4",
+      "art-67",
+      "Artículo 67."
     ]
   ],
   "torrent": [
@@ -32165,6 +32513,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-13",
       "Artículo 13. Normas para la valoración de bienes inmueb"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "tontinas": [
@@ -32363,6 +32717,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-100",
       "Artículo 100. Implantación y renovación del plan de cir"
+    ],
+    [
+      "BOE-A-2020-8751",
+      "title4",
+      "art-22",
+      "Artículo 22. Finalidad."
     ]
   ],
   "torner": [
@@ -32621,6 +32981,30 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-3",
       "Artículo 3. Títulos habilitantes y operadores de juego."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title3",
+      "art-21",
+      "Artículo 21. Juegos de casinos."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title2",
+      "art-10",
+      "Artículo 10. Juegos prohibidos."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-30",
+      "Artículo 30. Los juegos de casinos."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-109",
+      "Artículo 109. Cuota."
     ]
   ],
   "toxicodependencia": [
@@ -33987,6 +34371,30 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-651",
       "Artículo 651-1. Devengo."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-14",
+      "Artículo 14. Régimen de intervención administrativa en "
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title3",
+      "art-27",
+      "Artículo 27. Juego de la tómbola."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-36",
+      "Artículo 36. Las rifas, tómbolas y combinaciones aleato"
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title6",
+      "art-73",
+      "Artículo 73. Devengo y exigibilidad."
     ]
   ],
   "toc": [
@@ -34439,6 +34847,22 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-6",
       "Artículo 6. Tipos de gravamen en la modalidad de Transm"
+    ]
+  ],
+  "tox": [
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-179",
+      "Artículo 179. Cuota."
+    ]
+  ],
+  "torretas": [
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-230",
+      "Artículo 230. Tasa T-5. Embarcaciones de listas sexta y"
     ]
   ]
 };

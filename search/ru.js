@@ -655,6 +655,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-75",
       "Artículo 75. Lugares destinados a la venta ambulante."
+    ],
+    [
+      "BOE-A-2020-8751",
+      "title4",
+      "art-24",
+      "Artículo 24. Entidades beneficiarias y requisitos."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title6",
+      "art-72",
+      "Artículo 72. Concepto y ámbito de aplicación."
     ]
   ],
   "rural": [
@@ -2315,6 +2327,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title7",
       "art-76",
       "Artículo 76. Delimitación de los Caminos de Santiago."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-228",
+      "Artículo 228. Tasa T-3. Mercancías."
     ]
   ],
   "ruct": [
@@ -2895,6 +2913,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title7",
       "art-138",
       "Artículo 138. Ruegos y preguntas."
+    ],
+    [
+      "BOE-A-2011-2544",
+      "title2",
+      "art-17",
+      "Artículo 17. Miembros."
     ]
   ],
   "rubrica": [
@@ -6143,6 +6167,66 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-57",
       "Artículo 57. Obras ruinosas."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-34",
+      "Artículo 34. Ruina."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-74",
+      "Artículo 74. Protección de elementos de interés etnográ"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-101",
+      "Artículo 101. Régimen jurídico de las edificaciones, co"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-201",
+      "Artículo 201. Situación legal de ruina."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-202",
+      "Artículo 202. Ruina física inminente."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-203",
+      "Artículo 203. Órdenes de ejecución."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title6",
+      "art-207",
+      "Artículo 207. Actos sujetos a licencia urbanística."
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title4",
+      "art-22",
+      "Artículo 22. Deber de conservación y rehabilitación edi"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title9",
+      "art-61",
+      "Artículo 61. Declaración de inhabitabilidad."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title9",
+      "art-72",
+      "Artículo 72. Expropiación forzosa de viviendas y anejos"
     ]
   ],
   "ruptura": [
@@ -6739,6 +6823,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-20",
       "Artículo 20. Redes de fajas de gestión de biomasa."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title7",
+      "art-51",
+      "Artículo 51. División de viviendas existentes."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title3",
+      "art-9",
+      "Artículo 9. Deber de preservación y respeto medioambien"
     ]
   ],
   "ruinosas": [
@@ -9483,6 +9579,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-38",
       "Artículo 38. Taxis adaptados."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-43",
+      "Artículo 43. Tarifas."
     ]
   ],
   "rubi": [
@@ -11379,6 +11481,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-32",
       "Artículo 32. Excepciones."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title4",
+      "art-120",
+      "Artículo 120. Delimitación de reservas."
     ]
   ],
   "ruinas": [
@@ -11453,6 +11561,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-75",
       "Artículo 75. Funciones de los centros de regeneración u"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-156-4",
+      "Artículo 156 sexto. Hecho imponible."
     ]
   ],
   "rubricas": [
@@ -11677,6 +11791,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-22",
       "Artículo 22. Situación de los fondos de las entidades p"
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title6",
+      "art-90",
+      "Artículo 90. Situación de los fondos de las entidades p"
     ]
   ],
   "ruidos": [
@@ -12285,6 +12405,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-42",
       "Artículo 42. Tramitación de la licencia municipal del a"
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title4",
+      "art-72",
+      "Artículo 72. Presentación de la declaración responsable"
     ]
   ],
   "rumania": [
@@ -12453,6 +12579,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title8",
       "art-95",
       "Artículo 95. Clases de actividades arqueológicas."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-63",
+      "Artículo 63. Autorización de intervenciones."
     ]
   ],
   "ruralidad": [
@@ -13037,6 +13169,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-8",
       "Artículo 8. Función de evaluación."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-14-septies",
+      "Artículo 14 septies. Deducción por gastos de formación "
     ]
   ],
   "rutinarios": [
@@ -13415,6 +13553,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-53",
       "Artículo 53. Tasa por la expedición de documentos sanit"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-67",
+      "Artículo 67. Cuota tributaria de la tasa por inspeccion"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-165",
+      "Artículo 165. Hecho imponible."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-170",
+      "Artículo 170. Cuota tributaria."
     ]
   ],
   "ruleta": [
@@ -13423,6 +13579,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title3",
+      "art-21",
+      "Artículo 21. Juegos de casinos."
     ]
   ],
   "rutina": [
@@ -14167,6 +14329,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-7",
       "Artículo 7. Monitor deportivo o monitora deportiva."
+    ],
+    [
+      "BOE-A-2020-8751",
+      "title5",
+      "art-30",
+      "Artículo 30. Finalidad."
     ]
   ],
   "runitaria": [
@@ -14283,6 +14451,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-5",
       "Artículo 5. Inspecciones de los vehículos."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "rupestres": [

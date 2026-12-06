@@ -405,6 +405,18 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title5",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2017-490",
+      "title2",
+      "art-7",
+      "Artículo 7. Ayudas de urgencia."
+    ],
+    [
+      "BOE-A-2021-10673",
+      "title3",
+      "art-15",
+      "Artículo 15. Distribución competencial y deber de coope"
     ]
   ],
   "zanjas": [
@@ -659,6 +671,12 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title6",
       "art-72",
       "Artículo 72. Canon por utilización de las instalaciones"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "zamora": [

@@ -175,6 +175,12 @@ window.BOE_SEARCH_SHARDS["mt"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "mtds": [

@@ -13021,6 +13021,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title8",
       "art-106",
       "Artículo 106. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-148",
+      "Artículo 148. Tarifas."
+    ],
+    [
+      "BOE-A-2020-8751",
+      "title4",
+      "art-28",
+      "Artículo 28. Financiación."
     ]
   ],
   "mientras": [
@@ -26125,6 +26137,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-59",
       "Artículo 59."
+    ],
+    [
+      "BOE-A-2003-13618",
+      "title5",
+      "art-45",
+      "Artículo 45. Delimitación de competencias."
     ]
   ],
   "mineros": [
@@ -27887,6 +27905,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-28",
       "Artículo 28. Contratación pública de innovación."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-43",
+      "Artículo 43. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23234",
+      "title3",
+      "art-29",
+      "Artículo 29. Gastos plurianuales."
     ]
   ],
   "mixta": [
@@ -29619,6 +29649,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title6",
+      "art-88",
+      "Artículo 88. Cuota íntegra."
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title2",
+      "art-5",
+      "Artículo 5. Suelo turístico."
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title4",
+      "art-23",
+      "Artículo 23. Deber de atenerse al uso turístico."
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title4",
+      "art-34",
+      "Artículo 34. Grupos políticos municipales."
     ]
   ],
   "minoraran": [
@@ -30113,6 +30167,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-86",
       "Artículo 86. Transferencias de crédito."
+    ],
+    [
+      "BOE-A-1998-23234",
+      "title3",
+      "art-34",
+      "Artículo 34. Transferencias de créditos."
     ]
   ],
   "minusvalias": [
@@ -33843,6 +33903,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-74",
       "Artículo 74. Reservas."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-23",
+      "Artículo 23. Bonificación para contribuyentes discapaci"
     ]
   ],
   "minorias": [
@@ -34241,6 +34307,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios específicos en materia de famili"
+    ],
+    [
+      "BOE-A-2003-11271",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos de la Educación y Formación Perma"
+    ],
+    [
+      "BOE-A-2003-11271",
+      "title2",
+      "art-4",
+      "Artículo 4. Líneas programáticas de actuación."
+    ],
+    [
+      "BOE-A-2003-11271",
+      "title4",
+      "art-12",
+      "Artículo 12. De las personas adultas."
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title4",
+      "art-25",
+      "Artículo 25. Principios generales."
     ]
   ],
   "microfilmes": [
@@ -34873,6 +34963,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-80-bis",
       "Artículo 80 bis. Colaboración entre administraciones."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-21",
+      "Artículo 21. Información relativa a convenios de colabo"
     ]
   ],
   "milesimas": [
@@ -35561,6 +35657,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title11",
       "art-37",
       "Artículo 37. Transmisión de elementos patrimoniales."
+    ],
+    [
+      "BOE-A-1998-23234",
+      "title3",
+      "art-34",
+      "Artículo 34. Transferencias de créditos."
     ]
   ],
   "mineralogia": [
@@ -37503,6 +37605,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-127",
       "Artículo 127. Remisión de información al Parlamento de "
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito subjetivo de aplicación."
     ]
   ],
   "mic": [
@@ -37535,6 +37643,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-25",
       "Artículo 25. El pleno."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito subjetivo de aplicación."
     ]
   ],
   "misiones": [
@@ -38775,6 +38889,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-1",
       "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-38",
+      "Artículo 38. Importe y pago de las ayudas."
     ]
   ],
   "migracion": [
@@ -39347,6 +39467,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios de actuación."
+    ],
+    [
+      "BOE-A-2015-8272",
+      "title3",
+      "art-22",
+      "Artículo 22. Obligación de informar."
     ]
   ],
   "minoria": [
@@ -40009,6 +40135,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios rectores que informan esta ley f"
+    ],
+    [
+      "BOE-A-2025-590",
+      "title1",
+      "art-2",
+      "Artículo 2. Factores de riesgo de exclusión cultural."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-76",
+      "Artículo 76. Auditoría de cuentas."
     ]
   ],
   "miras": [
@@ -41703,6 +41841,84 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-86",
       "Artículo 86. Sanciones."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-14-septies",
+      "Artículo 14 septies. Deducción por gastos de formación "
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-181",
+      "Artículo 181. Tarifa."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title1",
+      "art-3",
+      "Artículo 3. Programas de subvenciones."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-14",
+      "Artículo 14. Objeto."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-15",
+      "Artículo 15. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-16",
+      "Artículo 16. Requisitos específicos de las personas ben"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-18",
+      "Articulo 18. Financiación de las ayudas."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-20",
+      "Artículo 20. Documentación que debe acompañar a la soli"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-25",
+      "Artículo 25. Entidades beneficiarias."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-171",
+      "Artículo 171. Deducciones."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title11",
+      "art-217",
+      "Artículo 217. Cuota."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title11",
+      "art-224",
+      "Artículo 224. Bonificaciones."
     ]
   ],
   "miento": [
@@ -41879,6 +42095,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-196",
       "Artículo 196. Actos u obras promovidos por Administraci"
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title3",
+      "art-15",
+      "Artículo 15. Definición de competencia de las entidades"
     ]
   ],
   "mis": [
@@ -42899,6 +43121,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-1995-11843",
+      "title1",
+      "art-4-bis",
+      "Artículo 4 bis. Planes estratégicos."
     ]
   ],
   "microempresa": [
@@ -43117,6 +43345,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-61",
       "Artículo 61. Tasas del régimen de gestión de residuos d"
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-14-6",
+      "Artículo 14 octodecies. Deducción por inversión en la a"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-16",
+      "Artículo 16. Requisitos específicos de las personas ben"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-25",
+      "Artículo 25. Entidades beneficiarias."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-171",
+      "Artículo 171. Deducciones."
     ]
   ],
   "minimizacion": [
@@ -43893,6 +44145,48 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-45",
       "Artículo 45. Documentación de los proyectos de interés "
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title6",
+      "art-65",
+      "Artículo 65. Contratación pública de productos alimenti"
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-14-septies",
+      "Artículo 14 septies. Deducción por gastos de formación "
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title4",
+      "art-52",
+      "Artículo 52. Contenido específico para instalaciones de"
+    ],
+    [
+      "BOE-A-2022-951",
+      "title4",
+      "art-43",
+      "Artículo 43. Contenido de la autorización ambiental int"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title1",
+      "art-3",
+      "Artículo 3. Principio de desarrollo sostenible."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-202",
+      "Artículo 202. Ruina física inminente."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-203",
+      "Artículo 203. Órdenes de ejecución."
     ]
   ],
   "microrredes": [
@@ -44901,6 +45195,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-3",
       "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2025-590",
+      "title1",
+      "art-2",
+      "Artículo 2. Factores de riesgo de exclusión cultural."
     ]
   ],
   "minorando": [
@@ -45053,6 +45353,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-19",
       "Artículo 19. Derechos reales."
+    ],
+    [
+      "BOE-A-2020-2113",
+      "title3",
+      "art-37",
+      "Artículo 37. Retribuciones de los altos cargos."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title6",
+      "art-92",
+      "Artículo 92. Cuota íntegra."
     ]
   ],
   "milla": [
@@ -45553,6 +45865,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-20",
       "Artículo 20. Correspondencia entre la construcción y el"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title5",
+      "art-53",
+      "Artículo 53. Elementos cuantitativos de la tasa."
     ]
   ],
   "miradores": [
@@ -45833,6 +46151,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-5",
       "Artículo 5. Bienes y derechos exentos."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-19",
+      "Artículo 19. Reducción de la base imponible por la adqu"
     ]
   ],
   "microbuses": [
@@ -46113,6 +46437,36 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-12",
       "Artículo 12. Entidades colaboradoras."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title5",
+      "art-68",
+      "Artículo 68. Limitaciones."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-14-bis",
+      "Artículo 14 bis. Deducción por gastos de descendientes "
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-14-ter",
+      "Artículo 14 ter. Deducción por adquisición de libros de"
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title4",
+      "art-50",
+      "Artículo 50. Contenido mínimo de la autorización ambien"
+    ],
+    [
+      "BOE-A-2022-951",
+      "title4",
+      "art-43",
+      "Artículo 43. Contenido de la autorización ambiental int"
     ]
   ],
   "mililitros": [
@@ -47691,6 +48045,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-67",
       "Artículo 67. Municiones."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-78",
+      "Artículo 78. Cuota del canon de gestión de abastecimien"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
     ]
   ],
   "mililitro": [
@@ -48761,6 +49127,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-28",
       "Artículo 28. Base liquidable."
+    ],
+    [
+      "BOE-A-2020-2113",
+      "title4",
+      "art-59",
+      "Artículo 59. Financiación de enseñanzas regladas no obl"
     ]
   ],
   "miercoles": [
@@ -48799,6 +49171,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-99",
       "Artículo 99. Notificaciones."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-56",
+      "Artículo 56. Tarifas."
     ]
   ],
   "minuta": [
@@ -49939,6 +50317,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title10",
       "art-70",
       "Artículo 70. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title7",
+      "art-106",
+      "Artículo 106. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2022-951",
+      "title9",
+      "art-109",
+      "Artículo 109. Graduación de las sanciones."
     ]
   ],
   "minimizados": [
@@ -50093,6 +50483,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title11",
       "art-46",
       "Artículo 46. Entidad constitutiva de propiedad minorita"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-170",
+      "Artículo 170. Modificación de las condiciones de adjudi"
     ]
   ],
   "mida": [
@@ -50247,6 +50643,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-56",
       "Artículo 56. Prohibición de determinados productos de p"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "microbiologicos": [
@@ -50435,6 +50837,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-3-30",
       "Artículo 3.7-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-113",
+      "Artículo 113. Tarifas."
     ]
   ],
   "mitiguen": [
@@ -50571,6 +50979,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-42",
       "Artículo 42. Tasa por inspecciones y controles sanitari"
+    ],
+    [
+      "BOE-A-2002-7771",
+      "title2",
+      "art-12-ter",
+      "Artículo 12 ter. Objetivos y funciones de la Oficina de"
     ]
   ],
   "minoritarias": [
@@ -50699,6 +51113,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-26",
       "Artículo 26. Instrumentos de capital o cuasicapital."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-19",
+      "Artículo 19. Personas que pueden ser socios o socias."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title2",
+      "art-155",
+      "Artículo 155. Cooperativas mixtas."
     ]
   ],
   "minimizaran": [
@@ -51095,6 +51521,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-44",
       "Artículo 44. Criterios de intervención en los bienes."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-57",
+      "Artículo 57. Criterios de intervención."
     ]
   ],
   "mitades": [
@@ -51391,6 +51823,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-24",
       "Artículo 24. Órgano de gobierno."
+    ],
+    [
+      "BOE-A-2016-8345",
+      "title1",
+      "art-3",
+      "Artículo 3. Personas beneficiarias."
     ]
   ],
   "milimetro": [
@@ -51441,6 +51879,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-14",
       "Artículo 14. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-34",
+      "Artículo 34. Tarifas."
     ]
   ],
   "migrantes": [
@@ -53575,6 +54019,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title11",
       "art-45",
       "Artículo 45. Régimen de distribución imponible."
+    ],
+    [
+      "BOE-A-2020-2113",
+      "title1",
+      "art-13",
+      "Artículo 13. Normas específicas sobre transferencias de"
     ]
   ],
   "midad": [
@@ -54323,6 +54773,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title10",
       "art-33",
       "Artículo 33. Exclusión de minimis."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-20",
+      "Artículo 20. Documentación que debe acompañar a la soli"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-25",
+      "Artículo 25. Entidades beneficiarias."
     ]
   ],
   "mibgas": [
@@ -54783,6 +55245,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-25",
       "Artículo 25. Órgano autonómico de coordinación y partic"
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title3",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "minos": [
@@ -54921,6 +55389,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title8",
       "art-113",
       "Artículo 113. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title7",
+      "art-67",
+      "Artículo 67. Control oficial."
     ]
   ],
   "microorganismos": [
@@ -55253,6 +55727,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por la prestación de servicios de aná"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-179",
+      "Artículo 179. Cuota."
     ]
   ],
   "migas": [
@@ -56851,6 +57331,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-68",
       "Artículo 68. Dispositivos auxiliares prohibidos."
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title3",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "mitigarlo": [
@@ -57339,6 +57825,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-65",
       "Artículo 65. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-179",
+      "Artículo 179. Cuota."
     ]
   ],
   "minorandose": [
@@ -57541,6 +58033,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por la prestación de servicios de aná"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-179",
+      "Artículo 179. Cuota."
     ]
   ],
   "microbiologicamente": [
@@ -58703,6 +59201,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-23",
       "Artículo 23. Reutilización y apertura de datos."
+    ],
+    [
+      "BOE-A-2025-2146",
+      "title3",
+      "art-26",
+      "Artículo 26. Difusión."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-25",
+      "Artículo 25. Información sobre estudios, estadísticas y"
     ]
   ],
   "mitigation": [
@@ -58841,6 +59351,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-14",
       "Artículo 14. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "microrred": [
@@ -58971,6 +59487,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-26",
       "Artículo 26. Actuaciones y consideraciones para la impl"
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-22",
+      "Artículo 22. Obligaciones de las personas socias."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-43",
+      "Artículo 43. Elección de las personas administradoras."
     ]
   ],
   "minetur": [
@@ -59373,6 +59901,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2002-7771",
+      "title2",
+      "art-8",
+      "Artículo 8. El Consejo de Administración."
     ]
   ],
   "miguelturra": [
@@ -60035,6 +60569,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title13",
       "art-68",
       "Artículo 68. Régimen de objetos de arte, antigüedades y"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "minante": [
@@ -60871,6 +61411,66 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ]
+  ],
+  "minorativo": [
+    [
+      "BOE-A-2024-2778",
+      "title8",
+      "art-112",
+      "Artículo 112. Graduación de las sanciones."
+    ]
+  ],
+  "minusvaloracion": [
+    [
+      "BOE-A-2003-13618",
+      "title3",
+      "art-8",
+      "Artículo 8. Funciones del sistema de prevención."
+    ],
+    [
+      "BOE-A-2003-13618",
+      "title3",
+      "art-17",
+      "Artículo 17. Prevención en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-89",
+      "Artículo 89. Transformación de cooperativas."
+    ]
+  ],
+  "miseria": [
+    [
+      "BOE-A-2001-10676",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ]
+  ],
+  "miscibilidad": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
+    ]
+  ],
+  "minimizarla": [
+    [
+      "BOE-A-2022-951",
+      "title9",
+      "art-106",
+      "Artículo 106. Tipificación de infracciones."
+    ]
+  ],
+  "microscopicas": [
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-179",
+      "Artículo 179. Cuota."
     ]
   ]
 };

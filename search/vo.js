@@ -12003,6 +12003,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-85",
       "Artículo 85. Actas."
+    ],
+    [
+      "BOE-A-2011-2544",
+      "title2",
+      "art-20",
+      "Artículo 20. Actas."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title6",
+      "art-225",
+      "Artículo 225. Infracciones urbanísticas."
     ]
   ],
   "volviendo": [
@@ -12599,6 +12611,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title10",
       "art-82",
       "Artículo 82. Prescripción."
+    ],
+    [
+      "BOE-A-2015-8272",
+      "title8",
+      "art-63",
+      "Artículo 63. Prescripción de las sanciones."
     ]
   ],
   "votado": [
@@ -13847,6 +13865,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-132-quater",
       "Artículo 132 quáter. Votación electrónica."
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title4",
+      "art-33",
+      "Artículo 33. Estatuto de la oposición."
     ]
   ],
   "voluntariado": [
@@ -16423,6 +16447,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-19",
       "Artículo 19. Programas y actuaciones complementarias a "
+    ],
+    [
+      "BOE-A-2002-977",
+      "title3",
+      "art-22",
+      "Artículo 22. Régimen de los traslados de oficinas de fa"
     ]
   ],
   "volcanicas": [
@@ -17135,6 +17165,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-44",
       "Artículo 44. La mediación."
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title5",
+      "art-88",
+      "Artículo 88."
     ]
   ],
   "volado": [
@@ -17921,6 +17957,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title7",
       "art-84",
       "Artículo 84. Prescripción de las faltas."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-95",
+      "Artículo 95. Tramitación de los planes parciales."
     ]
   ],
   "voluntarios": [
@@ -19715,6 +19757,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-37",
+      "Artículo 37. Derecho de voto."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-46",
+      "Artículo 46. Duración y cese."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-51",
+      "Artículo 51. Acciones de responsabilidad contra las per"
     ]
   ],
   "votarse": [
@@ -20591,6 +20651,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-132-2",
       "Artículo 132 quinques. Escrutinio electrónico en las Me"
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title6",
+      "art-80",
+      "Artículo 80. Consultas populares."
     ]
   ],
   "volantes": [
@@ -23593,6 +23659,30 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-2",
       "Artículo 2. Conceptos básicos."
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title4",
+      "art-30",
+      "Artículo 30. Actividades sometidas a autorización ambie"
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title4",
+      "art-31",
+      "Artículo 31. Actividades sometidas a autorización ambie"
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title4",
+      "art-71",
+      "Artículo 71. Obligaciones de los titulares de actividad"
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title4",
+      "art-78",
+      "Artículo 78. Interconexión del Registro de Autorizacion"
     ]
   ],
   "voltio": [
@@ -24071,6 +24161,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-45",
       "Artículo 45. Régimen de intervenciones en el entorno de"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-30",
+      "Artículo 30. Reconstrucción de caseríos y su autorizaci"
     ]
   ],
   "vota": [
@@ -24411,6 +24513,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-44",
       "Artículo 44. Criterios de intervención en los bienes."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "volverse": [
@@ -24735,6 +24843,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-44",
       "Artículo 44. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title8",
+      "art-140",
+      "Artículo 140. Elementos cuantitativos de la tasa."
     ]
   ],
   "volcarlos": [
@@ -24993,6 +25107,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por la prestación de servicios de aná"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-28",
+      "Artículo 28. Usos y actividades."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-30",
+      "Artículo 30. Reconstrucción de caseríos y su autorizaci"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-179",
+      "Artículo 179. Cuota."
     ]
   ],
   "voladizos": [
@@ -26107,6 +26239,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-119",
       "Artículo 119. Documentación técnica para la solicitud d"
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-57",
+      "Artículo 57. Criterios de intervención."
     ]
   ],
   "volumetrias": [
@@ -26251,6 +26389,20 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-89",
       "Artículo 89. Publicidad en contratos de valor estimado "
+    ]
+  ],
+  "volitivas": [
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores de las actuaciones en m"
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores de la actividad de jueg"
     ]
   ]
 };

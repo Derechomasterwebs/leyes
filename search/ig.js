@@ -5019,6 +5019,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title7",
       "art-82",
       "Artículo 82. Plan territorial integrado de los Caminos "
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title1",
+      "art-5",
+      "Artículo 5. Colaboración de la Iglesia Católica."
     ]
   ],
   "ignorancia": [
@@ -5153,6 +5159,24 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title4",
       "art-89",
       "Artículo 89. Circunstancias atenuantes."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title8",
+      "art-122",
+      "Artículo 122. Sujetos responsables."
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title4",
+      "art-80",
+      "Artículo 80."
+    ],
+    [
+      "BOE-A-1998-23234",
+      "title6",
+      "art-66",
+      "Artículo 66. Responsabilidad ante la Hacienda."
     ]
   ],
   "igualitaria": [
@@ -6315,6 +6339,18 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-22",
       "Artículo 22. Procedimiento para la gestión de la biomas"
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title4",
+      "art-40",
+      "Artículo 40. Información pública."
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title4",
+      "art-60",
+      "Artículo 60. Solicitud de modificación sustancial."
     ]
   ],
   "ignorarse": [
@@ -6445,6 +6481,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-21",
       "Artículo 21. Mesa Local de Comercio."
+    ],
+    [
+      "BOE-A-2011-2544",
+      "title4",
+      "art-60",
+      "Artículo 60. Personal de alta dirección."
     ]
   ],
   "igualen": [
@@ -6619,6 +6661,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-5",
       "Artículo 5. Planificación para la igualdad de oportunid"
+    ],
+    [
+      "BOE-A-2025-590",
+      "title2",
+      "art-15",
+      "Artículo 15. Lengua gallega y accesibilidad."
     ]
   ],
   "igualitarias": [
@@ -7185,6 +7233,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-60",
       "Artículo 60. Tasa por determinaciones analíticas y por "
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title4",
+      "art-28",
+      "Artículo 28. Clasificación de las figuras de promoción "
     ]
   ],
   "igualase": [

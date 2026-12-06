@@ -883,6 +883,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-7",
       "Artículo 7. Contingentación específica del número máxim"
+    ],
+    [
+      "BOE-A-1985-2431",
+      "title3",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title3",
+      "art-160",
+      "Artículo 160. Sanciones cooperativas."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title3",
+      "art-161",
+      "Artículo 161. Descalificación de la cooperativa."
     ]
   ],
   "evaluacion": [
@@ -5531,6 +5549,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-82",
       "Artículo 82. Infracciones graves."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title4",
+      "art-31",
+      "Artículo 31. Protección."
     ]
   ],
   "eventualmente": [
@@ -15513,6 +15537,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-11",
       "Artículo 11. Estudios de impacto e integración paisajís"
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title2",
+      "art-6",
+      "Artículo 6. Estrategia Valenciana Integral de Prevenció"
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title6",
+      "art-73",
+      "Artículo 73. Evaluación de la participación ciudadana."
     ]
   ],
   "evaluaciones": [
@@ -17901,6 +17937,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-116",
       "Artículo 116. Actuaciones de ejecución."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-130",
+      "Artículo 130. Tarifas."
     ]
   ],
   "evita": [
@@ -19369,6 +19411,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-82",
       "Artículo 82. Procedimiento para la imposición de sancio"
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title7",
+      "art-112",
+      "Artículo 112. Funciones como centro gestor."
+    ],
+    [
+      "BOE-A-1998-23234",
+      "title7",
+      "art-67-octies",
+      "Artículo 67 octies. Tramitación urgente."
     ]
   ],
   "evaluadas": [
@@ -19899,6 +19953,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-21",
       "Artículo 21. Gestión."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-66",
+      "Artículo 66. Comisión de Valoración."
     ]
   ],
   "evaluables": [
@@ -20243,6 +20303,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-25",
       "Artículo 25. Situaciones excepcionales de necesidad."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "evacuados": [
@@ -20599,6 +20665,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-16",
       "Artículo 16. Efectos de la aprobación de los planes esp"
+    ],
+    [
+      "BOE-A-2011-2544",
+      "title3",
+      "art-44-bis",
+      "Artículo 44 bis. Procedimiento de tramitación urgente d"
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title4",
+      "art-41",
+      "Artículo 41. Informes."
     ]
   ],
   "evacuara": [
@@ -23935,6 +24013,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-12",
       "Artículo 12. Conservación de la historia clínica."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title3",
+      "art-158",
+      "Artículo 158. Inspección cooperativa."
     ]
   ],
   "evaluarle": [
@@ -25889,6 +25973,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-159",
       "Artículo 159. Recurso extraordinario de revisión."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-94-bis",
+      "Artículo 94 bis. Procedimiento abreviado para los proye"
     ]
   ],
   "evasivas": [
@@ -26627,6 +26717,48 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-23",
       "Artículo 23. Medidas."
+    ],
+    [
+      "BOE-A-2003-13618",
+      "title3",
+      "art-13",
+      "Artículo 13. Estudios e investigaciones."
+    ],
+    [
+      "BOE-A-2022-951",
+      "title8",
+      "art-97",
+      "Artículo 97. Actividades sin autorización, licencia o c"
+    ],
+    [
+      "BOE-A-2022-951",
+      "title8",
+      "art-99",
+      "Artículo 99. Suspensión de actividades."
+    ],
+    [
+      "BOE-A-2022-951",
+      "title8",
+      "art-100",
+      "Artículo 100. Procedimiento de restauración de la legal"
+    ],
+    [
+      "BOE-A-2022-951",
+      "title8",
+      "art-102",
+      "Artículo 102. Responsabilidad por daños medioambientale"
+    ],
+    [
+      "BOE-A-2022-951",
+      "title8",
+      "art-104",
+      "Artículo 104. Régimen competencial."
+    ],
+    [
+      "BOE-A-2022-951",
+      "title9",
+      "art-115",
+      "Artículo 115. Multas coercitivas y ejecución subsidiari"
     ]
   ],
   "evacuen": [
@@ -27525,6 +27657,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-44",
       "Artículo 44. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2010-14848",
+      "title4",
+      "art-12",
+      "Artículo 12. Cartera de servicios del Sistema Público d"
     ]
   ],
   "evaluarlos": [
@@ -28153,6 +28291,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-186",
       "Artículo 186. Principios de gestión."
+    ],
+    [
+      "BOE-A-1999-15799",
+      "title2",
+      "art-7",
+      "Artículo 7. Técnicas de fiscalización."
     ]
   ],
   "evacue": [
@@ -29131,6 +29275,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-17",
       "Artículo 17. Causas de revocación."
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title7",
+      "art-34",
+      "Artículo 34. Informes técnicos turísticos."
     ]
   ],
   "evitaran": [
@@ -29827,6 +29977,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-23",
       "Artículo 23. Consulta a las administraciones públicas e"
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-19",
+      "Artículo 19. Informe potestativo previo de cumplimiento"
     ]
   ],
   "evaluativa": [
@@ -29975,6 +30131,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-65",
       "Artículo 65. Régimen de autorización en los bienes inmu"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title3",
+      "art-17",
+      "Artículo 17. Sistema de autocontrol."
     ]
   ],
   "evacuada": [
@@ -30025,6 +30187,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-20",
       "Artículo 20. Información periódica."
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title3",
+      "art-18",
+      "Artículo 18. Atribución de competencias municipales pro"
     ]
   ],
   "evidenciar": [
@@ -30953,6 +31121,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por la prestación de servicios de aná"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "evocacion": [
@@ -30973,6 +31147,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-30",
       "Artículo 30. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones generales."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title4",
+      "art-31",
+      "Artículo 31. Protección."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title4",
+      "art-34",
+      "Artículo 34. Régimen jurídico y protección."
     ]
   ],
   "evitables": [
@@ -32633,6 +32825,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-12",
       "Artículo 12. Derechos relacionados con la prestación de"
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title4",
+      "art-52",
+      "Artículo 52."
     ]
   ],
   "evocando": [

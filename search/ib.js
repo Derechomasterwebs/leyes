@@ -2085,6 +2085,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y principios de la Ley."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title13",
+      "art-244",
+      "Artículo 244. Exenciones."
     ]
   ],
   "iberoamericanos": [

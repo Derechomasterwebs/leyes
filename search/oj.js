@@ -319,6 +319,12 @@ window.BOE_SEARCH_SHARDS["oj"] = {
       "title4",
       "art-72",
       "Artículo 72. Modalidades de caza."
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title6",
+      "art-43",
+      "Artículo 43."
     ]
   ],
   "ojeador": [

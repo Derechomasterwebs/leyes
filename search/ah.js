@@ -1905,6 +1905,18 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones generales."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-103",
+      "Artículo 103. Tarifas."
     ]
   ],
   "ahogo": [

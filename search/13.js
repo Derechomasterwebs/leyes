@@ -168,5 +168,13 @@ window.BOE_SEARCH_SHARDS["13"] = {
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
+  ],
+  "13008242a47000": [
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-18",
+      "Articulo 18. Financiación de las ayudas."
+    ]
   ]
 };

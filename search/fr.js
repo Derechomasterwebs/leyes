@@ -361,6 +361,48 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones generales."
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-26",
+      "Artículo 26. Hecho imponible."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-100",
+      "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-103",
+      "Artículo 103. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-104",
+      "Artículo 104. Exenciones."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-105",
+      "Artículo 105. Bonificaciones y recargos."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-229",
+      "Artículo 229. Tasa T-4. Pesca fresca."
     ]
   ],
   "frecuencias": [
@@ -3279,6 +3321,42 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title7",
+      "art-77",
+      "Artículo 77. Actuaciones que no requieren de la práctic"
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-40",
+      "Artículo 40. Bonificaciones y exenciones."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-179",
+      "Artículo 179. Cuota."
     ]
   ],
   "frondosas": [
@@ -4611,6 +4689,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-15",
       "Artículo 15. Pagos a las personas proveedoras."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title6",
+      "art-63",
+      "Artículo 63. Desarrollo y promoción de los productos al"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-105",
+      "Artículo 105. Bonificaciones y recargos."
     ]
   ],
   "frontera": [
@@ -8369,6 +8459,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-82",
       "Artículo 82. Infracciones graves."
+    ],
+    [
+      "BOE-A-1998-23234",
+      "title7",
+      "art-69-bis",
+      "Artículo 69 bis. Graduación de sanciones."
+    ],
+    [
+      "BOE-A-2002-977",
+      "title10",
+      "art-66",
+      "Artículo 66. Infracciones."
     ]
   ],
   "francas": [
@@ -9179,6 +9281,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-49",
       "Artículo 49. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-13",
+      "Artículo 13. Derechos y obligaciones de las empresas de"
     ]
   ],
   "fraudes": [
@@ -9445,6 +9559,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-13",
       "Artículo 13. Prohibiciones para la adquisición de la co"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title2",
+      "art-5",
+      "Artículo 5. Atribuciones de la consejería competente en"
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores de las actuaciones en m"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-39",
+      "Artículo 39. Tarifas."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores de la actividad de jueg"
     ]
   ],
   "frecuencia": [
@@ -10625,6 +10763,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-19",
       "Artículo 19. Medidas especiales de información y agilid"
+    ],
+    [
+      "BOE-A-2020-615",
+      "title2",
+      "art-110",
+      "Artículo 110. Especialidades de las cooperativas de ens"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-171",
+      "Artículo 171. Deducciones."
     ]
   ],
   "fraccionadas": [
@@ -10771,6 +10921,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-52-bis",
       "Artículo 52 bis. Aplazamiento y fraccionamiento del pag"
+    ],
+    [
+      "BOE-A-1995-11843",
+      "title1",
+      "art-11",
+      "Artículo 11. De los reintegros."
     ]
   ],
   "fraccionarse": [
@@ -11157,6 +11313,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title3",
+      "art-20",
+      "Artículo 20. Suspensión del procedimiento de apremio."
     ]
   ],
   "frecuentes": [
@@ -11525,6 +11687,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-56",
       "Artículo 56. Concepto."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-20",
+      "Artículo 20. Información sobre contratación pública."
     ]
   ],
   "francesa": [
@@ -11671,6 +11839,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-11",
       "Artículo 11. Adscripción a ramas de conocimiento de las"
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title3",
+      "art-21",
+      "Artículo 21. Juegos de casinos."
     ]
   ],
   "francia": [
@@ -12927,6 +13101,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-40",
+      "Artículo 40. Bonificaciones y exenciones."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "fronteriza": [
@@ -18659,6 +18845,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-93",
       "Artículo 93. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title8",
+      "art-106",
+      "Artículo 106. Responsabilidad por las infracciones."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title6",
+      "art-44",
+      "Artículo 44. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title5",
+      "art-59",
+      "Artículo 59. Infracciones muy graves."
     ]
   ],
   "fraccionados": [
@@ -20411,6 +20615,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-114",
       "Artículo 114. Plazos, forma y lugar de presentación."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title4",
+      "art-34",
+      "Artículo 34. Administración y cobro de los precios públ"
     ]
   ],
   "franjas": [
@@ -22339,6 +22549,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-114",
       "Artículo 114. Plazos, forma y lugar de presentación."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title7",
+      "art-70",
+      "Artículo 70. Representatividad de las muestras."
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-16",
+      "Artículo 16. Pago."
     ]
   ],
   "fraccionamientos": [
@@ -22629,6 +22851,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-62",
       "Artículo 62. Competencias en cuanto a la aplicación del"
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-64",
+      "Artículo 64. Competencias en cuanto a la aplicación del"
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-74",
+      "Artículo 74. Competencias en cuanto a la aplicación del"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title2",
+      "art-11",
+      "Artículo 11. Aplazamiento y fraccionamiento."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title3",
+      "art-22",
+      "Artículo 22. Recaudación."
     ]
   ],
   "fraudulento": [
@@ -22847,6 +23093,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-57",
       "Artículo 57. Infracciones leves."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-40",
+      "Artículo 40. Obligaciones de las empresas de juego."
     ]
   ],
   "fracaso": [
@@ -23493,6 +23745,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-39",
+      "Artículo 39. Tarifas."
     ]
   ],
   "frenado": [
@@ -23623,6 +23881,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-98",
       "Artículo 98. Cánones por la utilización de instalacione"
+    ],
+    [
+      "BOE-A-2020-8751",
+      "title4",
+      "art-22",
+      "Artículo 22. Finalidad."
     ]
   ],
   "frase": [
@@ -23927,6 +24191,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-65",
       "Artículo 65. Régimen de autorización en los bienes inmu"
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-72",
+      "Artículo 72. Contribución para la educación y promoción"
     ]
   ],
   "frutales": [
@@ -24085,6 +24355,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-69",
       "Artículo 69. Apoyo a los sectores agrícola, ganadero, p"
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title2",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "fructificaciones": [
@@ -24271,6 +24547,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-25",
       "Artículo 25. Limitaciones a la venta."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-34",
+      "Artículo 34. Requisitos y ubicación de las máquinas de "
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-35",
+      "Artículo 35. Juego de las apuestas."
     ]
   ],
   "fruto": [
@@ -24723,6 +25011,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-121",
       "Artículo 121. Orden de prelación."
+    ],
+    [
+      "BOE-A-2003-13618",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-39",
+      "Artículo 39. Procedimiento de mediación."
     ]
   ],
   "fracturacion": [
@@ -26135,6 +26435,36 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-42",
       "Artículo 42. Tasa por inspecciones y controles sanitari"
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-26",
+      "Artículo 26. Hecho imponible."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-61",
+      "Artículo 61. Objeto."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-62",
+      "Artículo 62. Hecho imponible."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-67",
+      "Artículo 67. Cuota tributaria de la tasa por inspeccion"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-165",
+      "Artículo 165. Hecho imponible."
     ]
   ],
   "frustracion": [
@@ -26453,6 +26783,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-11",
       "Artículo 11. Estudios de impacto e integración paisajís"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title2",
+      "art-4",
+      "Artículo 4. Otorgamiento de autorizaciones administrati"
     ]
   ],
   "franquicias": [
@@ -26975,6 +27317,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-132",
       "Artículo 132. Derechos de tanteo y retracto. Delimitaci"
+    ],
+    [
+      "BOE-A-2020-2113",
+      "title5",
+      "art-64",
+      "Artículo 64. Operaciones de crédito a largo plazo."
     ]
   ],
   "frasco": [
@@ -29501,6 +29849,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definición de olivo monumental."
+    ],
+    [
+      "BOE-A-2026-3013",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
     ]
   ],
   "frrin": [
@@ -29749,6 +30103,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del Texto Refundido de las Dis"
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-35",
+      "Artículo 35. Juego de las apuestas."
     ]
   ],
   "francobordo": [
@@ -29849,6 +30209,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-74",
       "Artículo 74. Gastos plurianuales."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title5",
+      "art-58",
+      "Artículo 58. Gastos plurianuales."
     ]
   ],
   "franquear": [
@@ -30183,6 +30549,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "fraganti": [
@@ -31329,6 +31701,52 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-13",
       "Artículo 13. Definición y funciones."
+    ]
+  ],
+  "fruterias": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-60",
+      "Artículo 60. Tarifas."
+    ]
+  ],
+  "fraguado": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
+    ]
+  ],
+  "friabilidad": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
+    ]
+  ],
+  "franklin": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
+    ]
+  ],
+  "fraas": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ]
 };

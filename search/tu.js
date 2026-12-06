@@ -6603,6 +6603,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-93",
       "Artículo 93. Diversificación de la actividad económica."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title2",
+      "art-135",
+      "Artículo 135. Cooperativas de fomento empresarial."
     ]
   ],
   "tutorizado": [
@@ -7839,6 +7845,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-26",
       "Artículo 26. Procedimiento para la imposición de medida"
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-36",
+      "Artículo 36. Funcionamiento."
     ]
   ],
   "tutor": [
@@ -16941,6 +16953,30 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-14",
       "Artículo 14. Requisitos relativos a la edad y a otras c"
+    ],
+    [
+      "BOE-A-2003-13618",
+      "title4",
+      "art-24",
+      "Artículo 24. Enumeración."
+    ],
+    [
+      "BOE-A-2003-13618",
+      "title4",
+      "art-30",
+      "Artículo 30. Funciones."
+    ],
+    [
+      "BOE-A-2003-13618",
+      "title4",
+      "art-31",
+      "Artículo 31. Personas usuarias."
+    ],
+    [
+      "BOE-A-2003-13618",
+      "title4",
+      "art-37",
+      "Artículo 37. Acceso a la vivienda."
     ]
   ],
   "turistico": [
@@ -20479,6 +20515,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-27",
       "Artículo 27. Contenido mínimo de la Cartera de Servicio"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title4",
+      "art-16",
+      "Artículo 16. Bienes y recursos integrantes."
     ]
   ],
   "tuteladas": [
@@ -22251,6 +22293,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "tutorias": [
@@ -22863,6 +22911,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-43",
       "Artículo 43. Tasa de actividades y servicios relativos "
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-43",
+      "Artículo 43. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-103",
+      "Artículo 103. Tarifas."
     ]
   ],
   "turba": [
@@ -24891,6 +24951,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-40",
       "Artículo 40. Otros residuos no peligrosos generados en "
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "tur": [
@@ -25775,6 +25847,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-24",
       "Artículo 24. Recargo municipal sobre el impuesto galleg"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-134",
+      "Artículo 134. Tarifas."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title6",
+      "art-72",
+      "Artículo 72. Concepto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title7",
+      "art-99",
+      "Artículo 99. Criterios para la graduación de las sancio"
     ]
   ],
   "tundido": [
@@ -26295,6 +26385,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-69",
       "Artículo 69. Otros instrumentos, medios y procedimiento"
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title3",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "turista": [
@@ -26381,6 +26477,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-51",
       "Artículo 51. Servicios turísticos."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title3",
+      "art-11",
+      "Artículo 11. Destino turístico."
     ]
   ],
   "turia": [
@@ -27535,6 +27637,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title7",
       "art-75",
       "Artículo 75. Zonas de marisqueo, especies permitidas y "
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones generales."
     ]
   ],
   "tubuladura": [
@@ -27749,6 +27857,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-3",
       "Artículo 3. Declaración de emergencia en materia de viv"
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title3",
+      "art-7",
+      "Artículo 7. Planes de modernización, mejora e increment"
     ]
   ],
   "tutti": [
@@ -27779,6 +27893,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-124",
       "Artículo 124. Tasa por la realización de análisis de la"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-179",
+      "Artículo 179. Cuota."
     ]
   ],
   "tuc": [

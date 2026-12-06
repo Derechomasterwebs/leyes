@@ -367,6 +367,12 @@ window.BOE_SEARCH_SHARDS["ee"] = {
       "title2",
       "art-5",
       "Artículo 5. Contenedores fabricados en otros Estados mi"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title4",
+      "art-39",
+      "Artículo 39. Protección de los términos referidos a la "
     ]
   ],
   "eets": [

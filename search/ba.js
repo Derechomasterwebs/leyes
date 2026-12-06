@@ -4913,6 +4913,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-58",
       "Artículo 58. Daños y perjuicios causados al dominio púb"
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-26",
+      "Artículo 26. Hecho imponible."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-100",
+      "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-226",
+      "Artículo 226. Tasa T-1. Buques."
     ]
   ],
   "bancarios": [
@@ -5665,6 +5683,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-100",
       "Artículo 100. Servicios financieros y bancarios."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-74",
+      "Artículo 74. Liquidación y documentación justificativa "
     ]
   ],
   "baja": [
@@ -8139,6 +8163,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-72",
       "Artículo 72. Infracciones leves."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-36",
+      "Artículo 36. Clasificación de las empresas turísticas d"
     ]
   ],
   "balizadas": [
@@ -15539,6 +15569,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-27",
       "Artículo 27. Modificación del anexo 1 de la Ley 5/1998,"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-234",
+      "Artículo 234. T-9. Servicios diversos."
     ]
   ],
   "basica": [
@@ -22703,6 +22739,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-60",
+      "Artículo 60. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-103",
+      "Artículo 103. Tarifas."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-51",
+      "Artículo 51. Otros locales habilitados para la instalac"
     ]
   ],
   "bancaria": [
@@ -24081,6 +24135,36 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-65",
       "Artículo 65. Tasa por la inscripción en el Registro de "
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-22",
+      "Artículo 22. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title3",
+      "art-21",
+      "Artículo 21. Juegos de casinos."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-161",
+      "Artículo 161. Hecho imponible."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-163",
+      "Artículo 163. Devengo y pago."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-164",
+      "Artículo 164. Tarifa."
     ]
   ],
   "barras": [
@@ -24569,6 +24653,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-26",
       "Artículo 26. Menores."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "barcelona": [
@@ -26019,6 +26115,78 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-9",
       "Artículo 9. Beneficios fiscales aplicables a determinad"
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-26",
+      "Artículo 26. Hecho imponible."
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-27",
+      "Artículo 27. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-30",
+      "Artículo 30. Exenciones."
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-40",
+      "Artículo 40. Bonificaciones y exenciones."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-100",
+      "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-101",
+      "Artículo 101. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-103",
+      "Artículo 103. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-104",
+      "Artículo 104. Exenciones."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-105",
+      "Artículo 105. Bonificaciones y recargos."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-45",
+      "Artículo 45. Establecimientos de juego."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-229",
+      "Artículo 229. Tasa T-4. Pesca fresca."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-230",
+      "Artículo 230. Tasa T-5. Embarcaciones de listas sexta y"
     ]
   ],
   "basa": [
@@ -28595,6 +28763,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-15",
       "Artículo 15. De la dirección."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title8",
+      "art-92",
+      "Artículo 92. Actuación de la inspección."
+    ],
+    [
+      "BOE-A-2002-7771",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias del Consejo de Administración."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-74",
+      "Artículo 74. Documentación social."
     ]
   ],
   "bancarias": [
@@ -31157,6 +31343,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-27",
       "Artículo 27. Tramitación conjunta de los distintos proc"
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title6",
+      "art-92",
+      "Artículo 92. Planificación de las inspecciones ambienta"
+    ],
+    [
+      "BOE-A-2022-951",
+      "title7",
+      "art-95",
+      "Artículo 95. Planificación de la inspección ambiental."
     ]
   ],
   "bastantes": [
@@ -31441,6 +31639,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-11",
       "Artículo 11. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-36",
+      "Artículo 36. Entidades beneficiarias."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-59",
+      "Artículo 59. Representante de la Entidad solicitante."
     ]
   ],
   "baso": [
@@ -32803,6 +33013,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title8",
       "art-129",
       "Artículo 129. Puesta a disposición de los sistemas incl"
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-11",
+      "Artículo 11. Juegos de competencia autonómica prohibido"
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title7",
+      "art-100",
+      "Artículo 100. Suspensión del expediente."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title2",
+      "art-10",
+      "Artículo 10. Juegos prohibidos."
     ]
   ],
   "bandas": [
@@ -36385,6 +36613,36 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-42",
       "Artículo 42. Grupos de clasificación de los cuerpos y e"
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title4",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-2003-11271",
+      "title4",
+      "art-12",
+      "Artículo 12. De las personas adultas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-51",
+      "Artículo 51. Tarifas."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title6",
+      "art-68",
+      "Artículo 68. Cuota."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title6",
+      "art-77",
+      "Artículo 77. Cuota."
     ]
   ],
   "bachillerato": [
@@ -38763,6 +39021,30 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-95",
       "Artículo 95. Actuaciones en el área de rehabilitación i"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-71",
+      "Artículo 71. Plan especial de renovación urbana."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores de la política de vivie"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title4",
+      "art-15",
+      "Artículo 15. Naturaleza y destino."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title9",
+      "art-59",
+      "Artículo 59. El alquiler forzoso de la vivienda deshabi"
     ]
   ],
   "barrio": [
@@ -38951,6 +39233,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-23",
       "Artículo 23. Suelo de núcleo rural."
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title6",
+      "art-81",
+      "Artículo 81. Consultas sectoriales o de ámbito territor"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de conceptos"
     ]
   ],
   "balear": [
@@ -40231,6 +40525,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-25",
       "Artículo 25. Servicios proactivos personalizados."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-36",
+      "Artículo 36. Funcionamiento."
     ]
   ],
   "baste": [
@@ -41555,6 +41855,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-50",
       "Artículo 50. Clases de áreas de rehabilitación integral"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-171",
+      "Artículo 171. Deducciones."
     ]
   ],
   "bateas": [
@@ -41711,6 +42017,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-100",
+      "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-103",
+      "Artículo 103. Tarifas."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-234",
+      "Artículo 234. T-9. Servicios diversos."
     ]
   ],
   "balcones": [
@@ -41791,6 +42115,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-4",
       "Artículo 4. Glosario."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title9",
+      "art-62",
+      "Artículo 62. Vivienda sobreocupada."
     ]
   ],
   "balnearios": [
@@ -42429,6 +42759,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-63",
       "Artículo 63. Derecho de desistimiento."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-5",
+      "Artículo 5. Forma de presentación de solicitudes."
     ]
   ],
   "baterias": [
@@ -42971,6 +43307,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title8",
       "art-88",
       "Artículo 88. Contenido del patrimonio arquitectónico."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-179",
+      "Artículo 179. Cuota."
     ]
   ],
   "bajada": [
@@ -43099,6 +43441,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-83-bis",
       "Artículo 83 bis. Clases, competencia y ordenación."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-234",
+      "Artículo 234. T-9. Servicios diversos."
     ]
   ],
   "bajados": [
@@ -43501,6 +43849,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-48",
       "Artículo 48. Otorgamiento de autorizaciones."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-179",
+      "Artículo 179. Cuota."
     ]
   ],
   "basura": [
@@ -43773,6 +44127,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-21",
       "Artículo 21. Redes secundarias de fajas de gestión de b"
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-58",
+      "Artículo 58. Intervención en los entornos."
     ]
   ],
   "basilea": [
@@ -44273,6 +44633,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-20",
       "Artículo 20. Derechos, concesiones mineras y proyectos "
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title3",
+      "art-21",
+      "Artículo 21. Fiscalidad ambiental."
     ]
   ],
   "barrera": [
@@ -44551,6 +44917,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-55",
       "Artículo 55. Planes técnicos de gestión de los recursos"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "basar": [
@@ -45655,6 +46027,42 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-31",
+      "Artículo 31. Devengo."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-102",
+      "Artículo 102. Devengo."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-103",
+      "Artículo 103. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-104",
+      "Artículo 104. Exenciones."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-105",
+      "Artículo 105. Bonificaciones y recargos."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-230",
+      "Artículo 230. Tasa T-5. Embarcaciones de listas sexta y"
     ]
   ],
   "baremada": [
@@ -46039,6 +46447,36 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-103",
+      "Artículo 103. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-105",
+      "Artículo 105. Bonificaciones y recargos."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-226",
+      "Artículo 226. Tasa T-1. Buques."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-227",
+      "Artículo 227. Tasa T-2. Pasaje."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-228",
+      "Artículo 228. Tasa T-3. Mercancías."
     ]
   ],
   "bajamar": [
@@ -46095,6 +46533,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-103",
+      "Artículo 103. Tarifas."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-230",
+      "Artículo 230. Tasa T-5. Embarcaciones de listas sexta y"
     ]
   ],
   "bajura": [
@@ -46999,6 +47449,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-21",
       "Artículo 21. La Comisión Técnica de Instituciones Museí"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos generales de las personas benefi"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-37",
+      "Artículo 37. Requisitos específicos de las entidades be"
     ]
   ],
   "ballesteros": [
@@ -48355,6 +48817,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-22",
       "Artículo 22. Tasa por servicios administrativos."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title5",
+      "art-40",
+      "Artículo 40. Hecho imponible."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title5",
+      "art-43",
+      "Artículo 43. Cuota."
     ]
   ],
   "batiduras": [
@@ -49581,6 +50055,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-56",
       "Artículo 56. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-122-bis",
+      "Artículo 122 bis. Hecho imponible."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-122-3",
+      "Artículo 122 quinto. Tarifa."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title6",
+      "art-207",
+      "Artículo 207. Actos sujetos a licencia urbanística."
     ]
   ],
   "banistas": [
@@ -50395,6 +50887,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-111",
       "Artículo 111."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-156-4",
+      "Artículo 156 sexto. Hecho imponible."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-119",
+      "Artículo 119. Hecho imponible."
     ]
   ],
   "barias": [
@@ -50747,6 +51251,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title18",
       "art-30-4",
       "Artículo 30. Normas generales sobre las autorizaciones "
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-95",
+      "Artículo 95. Tarifas."
     ]
   ],
   "baixo": [
@@ -50973,6 +51483,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-19",
       "Artículo 19. Bajadas voluntarias de precios de las pres"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-234",
+      "Artículo 234. T-9. Servicios diversos."
     ]
   ],
   "bacterias": [
@@ -51111,6 +51627,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-9",
       "Artículo 9. Medidas fitosanitarias en las zonas que no "
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-113",
+      "Artículo 113. Tarifas."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-179",
+      "Artículo 179. Cuota."
     ]
   ],
   "barra": [
@@ -51419,6 +51947,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-8",
       "Artículo 8. Fiestas y excursiones en barcos."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-69",
+      "Artículo 69. Patrimonio Etnográfico."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title4",
+      "art-97",
+      "Artículo 97. Enseñanza y formación."
     ]
   ],
   "ballet": [
@@ -53601,6 +54141,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-85",
       "Artículo 85. Infracciones graves."
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title6",
+      "art-43",
+      "Artículo 43."
     ]
   ],
   "bario": [
@@ -53631,6 +54177,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-53",
       "Artículo 53. Residuos de construcción, demolición y des"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "ballenas": [
@@ -54097,6 +54655,62 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-28",
       "Artículo 28. Refinanciación de activos."
+    ]
+  ],
+  "bacarra": [
+    [
+      "BOE-A-2023-19355",
+      "title3",
+      "art-21",
+      "Artículo 21. Juegos de casinos."
+    ]
+  ],
+  "baccara": [
+    [
+      "BOE-A-2023-19355",
+      "title3",
+      "art-21",
+      "Artículo 21. Juegos de casinos."
+    ]
+  ],
+  "barometros": [
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-25",
+      "Artículo 25. Información sobre estudios, estadísticas y"
+    ]
+  ],
+  "baldosines": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
+    ]
+  ],
+  "baltico": [
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-228",
+      "Artículo 228. Tasa T-3. Mercancías."
+    ]
+  ],
+  "baremaran": [
+    [
+      "BOE-A-2015-7802",
+      "title6",
+      "art-32",
+      "Artículo 32. Procedimiento de adjudicación de las vivie"
+    ]
+  ],
+  "basque": [
+    [
+      "BOE-A-2016-8346",
+      "title2",
+      "art-4",
+      "Artículo 4. La política turística."
     ]
   ]
 };

@@ -10663,6 +10663,42 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-8",
       "Artículo 8. El sistema rural y costero no urbano de Gal"
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-11",
+      "Artículo 11. Criterios generales de publicación."
+    ],
+    [
+      "BOE-A-2003-11271",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos de la Educación y Formación Perma"
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-56",
+      "Artículo 56. Autorización de obras."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-177",
+      "Artículo 177. Supuestos expropiatorios por motivos urba"
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title2",
+      "art-12",
+      "Artículo 12. Entidades locales y competencias de los te"
     ]
   ],
   "hidraulicos": [
@@ -21527,6 +21563,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-32",
       "Artículo 32. Trámites de información pública y de consu"
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-50",
+      "Artículo 50. Responsabilidad de las personas administra"
     ]
   ],
   "hipotecaria": [
@@ -24131,6 +24173,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title5",
+      "art-84",
+      "Artículo 84. Definición, contenido y tramitación del pl"
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title5",
+      "art-86",
+      "Artículo 86. Convenios con la Administración general de"
     ]
   ],
   "hipotecados": [
@@ -26783,6 +26837,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-39",
       "Artículo 39. Actuaciones previas."
+    ],
+    [
+      "BOE-A-1998-23234",
+      "title2",
+      "art-18",
+      "Artículo 18. Intereses por cantidades debidas por el Pr"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title7",
+      "art-49",
+      "Artículo 49. Intervención en comunidades vecinales."
     ]
   ],
   "hipotecarias": [
@@ -27205,6 +27271,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-66",
       "Artículo 66. Finalidades y objeto."
+    ],
+    [
+      "BOE-A-2017-490",
+      "title3",
+      "art-18",
+      "Artículo 18. Consideración de la buena fe."
     ]
   ],
   "hipotecado": [
@@ -27855,6 +27927,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-26",
       "Artículo 26. Símbolos de las entidades locales."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-56",
+      "Artículo 56. Autorización de obras."
     ]
   ],
   "hicieren": [
@@ -30619,6 +30697,42 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-57",
       "Artículo 57. Personal inspector."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title4",
+      "art-31",
+      "Artículo 31. Modificaciones de los casinos."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title3",
+      "art-26",
+      "Artículo 26. Intereses."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title2",
+      "art-103",
+      "Artículo 103. Objeto y normas generales."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title3",
+      "art-160",
+      "Artículo 160. Sanciones cooperativas."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-63",
+      "Artículo 63. Solicitudes y plazo de presentación."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-230",
+      "Artículo 230. Tasa T-5. Embarcaciones de listas sexta y"
     ]
   ],
   "hipocarbonicos": [
@@ -31159,6 +31273,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-43",
       "Artículo 43. El arbitraje."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-65",
+      "Artículo 65. Repercusión del canon de gestión de depura"
     ]
   ],
   "higienicas": [
@@ -34203,6 +34323,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-76",
       "Artículo 76. Finalidad y objetivos de la planificación "
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title2",
+      "art-17",
+      "Artículo 17. Objetivos en la prestación de los servicio"
     ]
   ],
   "hidrogeologicas": [
@@ -34277,6 +34403,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-76",
       "Artículo 76."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-96",
+      "Artículo 96. Hecho imponible."
     ]
   ],
   "hidrogeologico": [
@@ -34459,6 +34591,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title8",
       "art-57-sexies",
       "Artículo 57 sexies. Autorización de vertido."
+    ],
+    [
+      "BOE-A-2015-8272",
+      "title3",
+      "art-22",
+      "Artículo 22. Obligación de informar."
     ]
   ],
   "hidrologicas": [
@@ -38661,6 +38799,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por la prestación de servicios de aná"
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-76",
+      "Artículo 76. Patrimonio Histórico-Industrial."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "higienica": [
@@ -39575,6 +39731,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-30",
       "Artículo 30. Información."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-20",
+      "Artículo 20. Inicio de la actividad turística."
     ]
   ],
   "hito": [
@@ -40433,6 +40595,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "articulo-ciento-cuatro",
       "Artículo ciento cuatro."
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title4",
+      "art-25",
+      "Artículo 25. Principios generales."
     ]
   ],
   "hielo": [
@@ -40651,6 +40819,36 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-40",
+      "Artículo 40. Bonificaciones y exenciones."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-228",
+      "Artículo 228. Tasa T-3. Mercancías."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-229",
+      "Artículo 229. Tasa T-4. Pesca fresca."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-235",
+      "Artículo 235. Tasa por ocupación privativa y utilizació"
     ]
   ],
   "hibridado": [
@@ -41109,6 +41307,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-23",
       "Artículo 23. Nuevas edificaciones en terrenos forestale"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-147",
+      "Artículo 147. Cargas de urbanización. Concepto."
     ]
   ],
   "hilados": [
@@ -41927,6 +42131,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del Texto Refundido de las Dis"
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-43",
+      "Artículo 43. Base imponible."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-44",
+      "Artículo 44. Exenciones."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-45",
+      "Artículo 45. Tipos de gravamen."
     ]
   ],
   "hidromasaje": [
@@ -41961,6 +42183,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-4",
       "Artículo 4. Etiquetado, presentación y publicidad."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "hidratacion": [
@@ -41993,6 +42227,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-15",
       "Artículo 15. Embarcación de apoyo a buceadores."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "hipoclorito": [
@@ -44777,6 +45017,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title16",
       "art-250",
       "Artículo 250. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-35",
+      "Artículo 35. Juego de las apuestas."
     ]
   ],
   "histidina": [
@@ -46027,6 +46273,84 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-50",
       "Artículo 50. Reservas piscícolas."
+    ]
+  ],
+  "hidrometricos": [
+    [
+      "BOE-A-2022-18599",
+      "title2",
+      "art-13",
+      "Artículo 13. Medidas relacionadas con la ordenación de "
+    ]
+  ],
+  "hidrofilico": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
+    ]
+  ],
+  "hinchamiento": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
+    ]
+  ],
+  "histopatologicos": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-113",
+      "Artículo 113. Tarifas."
+    ]
+  ],
+  "hipico": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-156-4",
+      "Artículo 156 sexto. Hecho imponible."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-119",
+      "Artículo 119. Hecho imponible."
+    ]
+  ],
+  "hipocarbonica": [
+    [
+      "BOE-A-2022-951",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ]
+  ],
+  "hidroalcoholico": [
+    [
+      "BOE-A-2020-8751",
+      "title4",
+      "art-22",
+      "Artículo 22. Finalidad."
+    ]
+  ],
+  "hidrolimpiadora": [
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-234",
+      "Artículo 234. T-9. Servicios diversos."
+    ]
+  ],
+  "historiadora": [
+    [
+      "BOE-A-2016-8345",
+      "title5",
+      "art-17",
+      "Artículo 17. Composición y constitución."
     ]
   ]
 };

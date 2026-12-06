@@ -8523,6 +8523,186 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title6",
       "art-51",
       "Artículo 51. Reintegro de la ayuda recibida."
+    ],
+    [
+      "BOE-A-2022-951",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias en materia de medio ambiente."
+    ],
+    [
+      "BOE-A-2022-951",
+      "title2",
+      "art-12",
+      "Artículo 12. Composición."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-8",
+      "Artículo 8. La cooperativa en constitución."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-9",
+      "Artículo 9. Calificación previa del proyecto de estatut"
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-10",
+      "Artículo 10. Cooperativa irregular."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-11",
+      "Artículo 11. Constitución."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-12",
+      "Artículo 12. Escritura de constitución."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-15",
+      "Artículo 15. Organización."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-16",
+      "Artículo 16. Eficacia del registro."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-17",
+      "Artículo 17. Funciones."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-18",
+      "Artículo 18. Normas supletorias."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-35",
+      "Artículo 35. Convocatoria."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-39",
+      "Artículo 39. Acta de asamblea general."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-41",
+      "Artículo 41. Impugnación de acuerdos de la asamblea gen"
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-43",
+      "Artículo 43. Elección de las personas administradoras."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-46",
+      "Artículo 46. Duración y cese."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-48",
+      "Artículo 48. Funcionamiento del consejo rector."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-72",
+      "Artículo 72. Contribución para la educación y promoción"
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-74",
+      "Artículo 74. Documentación social."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-75",
+      "Artículo 75. Contabilidad."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-77",
+      "Artículo 77. Letrado o letrada asesora."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-78",
+      "Artículo 78. Modificación de estatutos."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-79",
+      "Artículo 79. Cambio de domicilio social."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-81",
+      "Artículo 81. Proyecto de fusión."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-83",
+      "Artículo 83. El acuerdo de fusión."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-86",
+      "Artículo 86. Escritura e inscripción de la fusión."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-89",
+      "Artículo 89. Transformación de cooperativas."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-92",
+      "Artículo 92. Eficacia de las causas de disolución."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-94",
+      "Artículo 94. Nombramiento de liquidadoras o liquidadore"
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-98",
+      "Artículo 98. Adjudicación del haber social."
     ]
   ],
   "europe": [
@@ -9057,6 +9237,66 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title3",
       "art-36",
       "Artículo 36. Tasa por expedición de títulos y otros con"
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-72",
+      "Artículo 72. Contribución para la educación y promoción"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title6",
+      "art-70",
+      "Artículo 70. Hecho imponible."
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title1",
+      "art-6",
+      "Artículo 6. Lengua oficial de las entidades locales de "
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title1",
+      "art-7",
+      "Artículo 7. Competencias de las entidades locales y de "
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title3",
+      "art-17",
+      "Artículo 17. Competencias propias de los municipios."
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title4",
+      "art-25",
+      "Artículo 25. Principios generales."
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title5",
+      "art-43",
+      "Artículo 43. Derechos de las personas vecinas de un mun"
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title6",
+      "art-50",
+      "Artículo 50. Publicidad activa. Principios generales."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title2",
+      "art-4",
+      "Artículo 4. La política turística."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-26",
+      "Artículo 26. Precios de los servicios turísticos."
     ]
   ],
   "euskaltzaindia": [
@@ -9065,6 +9305,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title1",
+      "art-7",
+      "Artículo 7. Competencias de las entidades locales y de "
     ]
   ],
   "euid": [

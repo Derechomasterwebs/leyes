@@ -85,6 +85,12 @@ window.BOE_SEARCH_SHARDS["zi"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por la prestación de servicios de aná"
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-76",
+      "Artículo 76. Patrimonio Histórico-Industrial."
     ]
   ],
   "zierbena": [

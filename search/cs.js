@@ -543,6 +543,12 @@ window.BOE_SEARCH_SHARDS["cs"] = {
       "title3",
       "art-59",
       "Artículo 59. Obligaciones formales de los notarios en l"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-31",
+      "Artículo 31. Documentación que debe acompañar a la soli"
     ]
   ],
   "csc": [

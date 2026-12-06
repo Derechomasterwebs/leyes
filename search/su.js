@@ -15313,6 +15313,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-44",
       "Artículo 44. Los servicios meteorológicos, climatológic"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title6",
+      "art-31",
+      "Artículo 31. Concurrencia de la licencia municipal de p"
+    ],
+    [
+      "BOE-A-2016-8345",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios de actuación."
+    ],
+    [
+      "BOE-A-2016-8345",
+      "title4",
+      "art-14",
+      "Artículo 14. Instrucción."
     ]
   ],
   "sustituido": [
@@ -32237,6 +32255,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-49",
       "Artículo 49. Comisiones de seguimiento del Fondo de Rec"
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title4",
+      "art-79",
+      "Artículo 79."
     ]
   ],
   "suspension": [
@@ -45539,6 +45563,60 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title8",
       "art-54",
       "Artículo 54. Responsables."
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-29",
+      "Artículo 29. Responsables."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title8",
+      "art-125",
+      "Artículo 125. Ejecución."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title2",
+      "art-5",
+      "Artículo 5. Sujetos pasivos y responsables."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-64",
+      "Articulo 64. Responsables de la percepción de las tasas"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-101",
+      "Artículo 101. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2020-12362",
+      "title1",
+      "art-11",
+      "Artículo 11. Responsabilidad."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title3",
+      "art-24",
+      "Artículo 24. Prescripción."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-167",
+      "Artículo 167. Responsables subsidiarios."
+    ],
+    [
+      "BOE-A-2015-8272",
+      "title6",
+      "art-43",
+      "Artículo 43. Personas físicas o jurídicas obligadas a a"
     ]
   ],
   "subditos": [
@@ -45867,6 +45945,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-78",
       "Artículo 78. Concurrencia de procedimientos."
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title7",
+      "art-110",
+      "Artículo 110. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title6",
+      "art-51",
+      "Artículo 51."
     ]
   ],
   "superficies": [
@@ -47979,6 +48069,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-40",
       "Artículo 40. Acceso al empleo de Inspector o Inspectora"
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title4",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title4",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "suya": [
@@ -48617,6 +48719,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-55-bis",
       "Artículo 55 bis. Código de buen gobierno."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title6",
+      "art-70",
+      "Artículo 70. Infracciones de las personas obligadas al "
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-36",
+      "Artículo 36. Funcionamiento."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title4",
+      "art-129",
+      "Artículo 129. Extinción del derecho de superficie."
     ]
   ],
   "subsanar": [
@@ -52141,6 +52261,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-6",
       "Artículo 6. Mecanismos de colaboración y cooperación."
+    ],
+    [
+      "BOE-A-1995-11843",
+      "title1",
+      "art-10",
+      "Artículo 10. De los pagos."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title1",
+      "art-2-bis",
+      "Artículo 2 bis. Definición de otros conceptos."
     ]
   ],
   "suscripcion": [
@@ -53861,6 +53993,48 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-62",
       "Artículo 62. Infracciones leves."
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title1",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-1984-5399",
+      "title2",
+      "art-10",
+      "Art. 10."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-39",
+      "Artículo 39. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-95",
+      "Artículo 95. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-109",
+      "Artículo 109. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-113",
+      "Artículo 113. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-126",
+      "Artículo 126. Tarifas."
     ]
   ],
   "sufrido": [
@@ -57457,6 +57631,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-104",
       "Artículo 104. Economía del envejecimiento."
+    ],
+    [
+      "BOE-A-2011-2544",
+      "title2",
+      "art-5",
+      "Artículo 5. Ejercicio de la competencia."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-4",
+      "Artículo 4. Políticas de juego responsable y seguro."
     ]
   ],
   "suplementario": [
@@ -70781,6 +70967,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-60",
       "Artículo 60. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title8",
+      "art-109",
+      "Artículo 109. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title2",
+      "art-15",
+      "Artículo 15. Notificación, publicación y efectos de la "
+    ],
+    [
+      "BOE-A-2017-490",
+      "title3",
+      "art-20",
+      "Artículo 20. Suspensión de los lanzamientos en situació"
     ]
   ],
   "subjetivas": [
@@ -73609,6 +73813,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-45",
       "Artículo 45. Formación y capacitación profesional."
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title4",
+      "art-50",
+      "Artículo 50."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title2",
+      "art-110",
+      "Artículo 110. Especialidades de las cooperativas de ens"
     ]
   ],
   "supervisada": [
@@ -74019,6 +74235,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-27",
       "Artículo 27. Recursos paisajísticos."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-60",
+      "Artículo 60. Capital social."
     ]
   ],
   "suscriben": [
@@ -75549,6 +75771,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-35",
       "Artículo 35. Ingreso en la categoría de policía."
+    ],
+    [
+      "BOE-A-2010-14848",
+      "title4",
+      "art-20",
+      "Artículo 20. Atención especializada."
     ]
   ],
   "subsanaciones": [
@@ -75761,6 +75989,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-76",
       "Artículo 76. Reconocimiento de las agrupaciones agrogan"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-94-bis",
+      "Artículo 94 bis. Procedimiento abreviado para los proye"
     ]
   ],
   "subsanada": [
@@ -76081,6 +76315,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-150",
       "Artículo 150. Denuncia."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-41",
+      "Artículo 41. Impugnación de acuerdos de la asamblea gen"
     ]
   ],
   "sustanciara": [
@@ -82861,6 +83101,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-18",
       "Artículo 18. Extinción de los tecores."
+    ],
+    [
+      "BOE-A-1984-5399",
+      "title2",
+      "art-35",
+      "Art. 35."
+    ],
+    [
+      "BOE-A-1998-23234",
+      "title5",
+      "art-56",
+      "Artículo 56. Función interventora."
+    ],
+    [
+      "BOE-A-2017-490",
+      "title2",
+      "art-7",
+      "Artículo 7. Ayudas de urgencia."
     ]
   ],
   "suscriba": [
@@ -84467,6 +84725,36 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-12",
       "Artículo 12. Funciones del Consejo de Gestión de la Tie"
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title2",
+      "art-27",
+      "Artículo 27. Inversiones sobre las infraestructuras que"
+    ],
+    [
+      "BOE-A-2003-13618",
+      "title5",
+      "art-51",
+      "Artículo 51. Colaboración interadministrativa."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title2",
+      "art-118",
+      "Artículo 118. Régimen de adjudicación o cesión."
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title3",
+      "art-16",
+      "Artículo 16. Sustitución y/o traslado."
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title7",
+      "art-35",
+      "Artículo 35. Acreditación de entidades facultadas para "
     ]
   ],
   "superada": [
@@ -84877,6 +85165,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-28",
       "Artículo 28. Principios rectores de la calidad de las v"
+    ],
+    [
+      "BOE-A-2002-977",
+      "title3",
+      "art-18",
+      "Artículo 18. Módulos poblacionales."
     ]
   ],
   "subrogacion": [
@@ -86931,6 +87225,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-15",
       "Artículo 15. Información sobre contratos, convenios y s"
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title6",
+      "art-55",
+      "Artículo 55. Información sobre gestión pública."
     ]
   ],
   "suspenda": [
@@ -87449,6 +87749,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-23",
       "Artículo 23. Derechos y obligaciones de los/las titular"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-46",
+      "Artículo 46. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title7",
+      "art-104",
+      "Artículo 104. Medidas cautelares."
     ]
   ],
   "suplidos": [
@@ -87997,6 +88309,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-109",
       "Artículo 109. Suplencia."
+    ],
+    [
+      "BOE-A-2011-2544",
+      "title2",
+      "art-12",
+      "Artículo 12. Suplencia."
+    ],
+    [
+      "BOE-A-2020-2113",
+      "title3",
+      "art-41",
+      "Artículo 41. Norma específica sobre retribuciones del p"
     ]
   ],
   "subrogara": [
@@ -88491,6 +88815,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-33",
       "Artículo 33. Asunción de la gestión y explotación de la"
+    ],
+    [
+      "BOE-A-2022-951",
+      "title4",
+      "art-28",
+      "Artículo 28. Transmisión de los títulos de intervención"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-187",
+      "Artículo 187. Supuesto de expropiación anticipada de te"
     ]
   ],
   "subsidiario": [
@@ -91561,6 +91897,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-27",
       "Artículo 27. Jefe del cuerpo de Policía local."
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title4",
+      "art-34",
+      "Artículo 34. Grupos políticos municipales."
     ]
   ],
   "sufragio": [
@@ -93537,6 +93879,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title9",
       "art-192",
       "Artículo 192. Principios generales."
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title2",
+      "art-7",
+      "Artículo 7. Informe sobre el estado del medio ambiente."
+    ],
+    [
+      "BOE-A-2022-951",
+      "title3",
+      "art-13",
+      "Artículo 13. Información ambiental."
     ]
   ],
   "sustituible": [
@@ -97273,6 +97627,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-14",
       "Artículo 14. Subrogación real."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-19",
+      "Artículo 19. Carácter estatutario de los derechos y los"
     ]
   ],
   "sueldo": [
@@ -99091,6 +99451,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-167",
       "Artículo 167. Efectos de la resolución judicial sobre l"
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title4",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title2",
+      "art-121",
+      "Artículo 121. Obligación de auditar las cuentas y de di"
     ]
   ],
   "subsiste": [
@@ -103819,6 +104191,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-33",
       "Artículo 33. Contratación o reserva previa."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-19",
+      "Artículo 19. Información patrimonial."
+    ],
+    [
+      "BOE-A-2020-8755",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas de continuidad respecto de la puest"
+    ],
+    [
+      "BOE-A-2020-615",
+      "title2",
+      "art-119",
+      "Artículo 119. Régimen de las personas socias."
     ]
   ],
   "sustituira": [
@@ -111405,6 +111795,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-21",
       "Artículo 21. La Comisión Técnica de Instituciones Museí"
+    ],
+    [
+      "BOE-A-2011-2544",
+      "title2",
+      "art-5",
+      "Artículo 5. Ejercicio de la competencia."
+    ],
+    [
+      "BOE-A-2011-2544",
+      "title2",
+      "art-12",
+      "Artículo 12. Suplencia."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-66",
+      "Artículo 66. Comisión de Valoración."
     ]
   ],
   "sustantivos": [
@@ -111881,6 +112289,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title9",
       "art-56",
       "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-2544",
+      "title2",
+      "art-8",
+      "Artículo 8. Encomienda de gestión intrasubjetiva."
+    ],
+    [
+      "BOE-A-2022-951",
+      "title5",
+      "art-62",
+      "Artículo 62. Competencias."
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title3",
+      "art-7",
+      "Artículo 7. Planes de modernización, mejora e increment"
     ]
   ],
   "supone": [
@@ -113447,6 +113873,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-83",
       "Artículo 83. Secretario."
+    ],
+    [
+      "BOE-A-2022-951",
+      "title4",
+      "art-52",
+      "Artículo 52. Informe de imposición de medidas protector"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title6",
+      "art-32",
+      "Artículo 32. Procedimiento de adjudicación de las vivie"
     ]
   ],
   "suplan": [
@@ -115927,6 +116365,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-54",
       "Artículo 54. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2011-2544",
+      "title2",
+      "art-16",
+      "Artículo 16. Presidencia."
     ]
   ],
   "sufran": [
@@ -118745,6 +119189,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-32",
       "Artículo 32. Fianza de contratos de suministros y servi"
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-67",
+      "Artículo 67. Participaciones especiales."
     ]
   ],
   "subvencion": [
@@ -119961,6 +120411,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-2",
       "Artículo 2. Adscripción orgánica de los servicios perif"
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title4",
+      "art-62",
+      "Artículo 62."
     ]
   ],
   "subsecretarios": [
@@ -124841,6 +125297,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-54",
       "Artículo 54."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title1",
+      "art-6",
+      "Artículo 6. Consideración de alto cargo."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-14",
+      "Artículo 14. Información institucional, organizativa y "
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title5",
+      "art-64",
+      "Artículo 64. Evaluación de los planes y programas."
     ]
   ],
   "suprimen": [
@@ -125443,6 +125917,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-40",
       "Artículo 40. Cuerpos y escalas."
+    ],
+    [
+      "BOE-A-2026-1256",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 2/2006, de 30 de jun"
     ]
   ],
   "supervisando": [
@@ -128157,6 +128637,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-11",
       "Artículo 11. Inscripción."
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title4",
+      "art-58-bis",
+      "Artículo 58 bis."
     ]
   ],
   "subdelegaciones": [
@@ -130259,6 +130745,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-54",
       "Artículo 54."
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title4",
+      "art-62",
+      "Artículo 62."
     ]
   ],
   "suministrados": [
@@ -132747,6 +133239,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-163",
       "Artículo 163. Tramitación del procedimiento de inspecci"
+    ],
+    [
+      "BOE-A-2025-2146",
+      "title4",
+      "art-31",
+      "Artículo 31. Comunicación de datos para fines estadísti"
     ]
   ],
   "supletorio": [
@@ -138223,6 +138721,54 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-11",
       "Artículo 11. Suspensión de las licencias de taxi."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title2",
+      "art-18",
+      "Artículo 18. Contenido de la declaración."
+    ],
+    [
+      "BOE-A-2020-12362",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2020-12362",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2020-8751",
+      "title2",
+      "art-2",
+      "Artículo 2. Prestación extraordinaria para suministros "
+    ],
+    [
+      "BOE-A-2020-8751",
+      "title2",
+      "art-4",
+      "Artículo 4. Finalidad de la prestación."
+    ],
+    [
+      "BOE-A-2020-8751",
+      "title2",
+      "art-5",
+      "Artículo 5. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2020-8751",
+      "title2",
+      "art-6",
+      "Artículo 6. Personas beneficiarias y requisitos."
+    ],
+    [
+      "BOE-A-2020-8751",
+      "title2",
+      "art-10",
+      "Artículo 10. Financiación."
     ]
   ],
   "supremo": [
@@ -139367,6 +139913,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-39",
       "Artículo 39. Controversia entre las personas contratant"
+    ],
+    [
+      "BOE-A-2011-2544",
+      "title2",
+      "art-13",
+      "Artículo 13. Conflictos de atribuciones."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title4",
+      "art-165",
+      "Artículo 165. Naturaleza, composición y funciones."
     ]
   ],
   "sustantivo": [
@@ -140697,6 +141255,36 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-20",
       "Artículo 20. Coordinación y dirección."
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores del régimen local y de "
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title2",
+      "art-10",
+      "Artículo 10. Potestad de autoorganización."
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title3",
+      "art-14",
+      "Artículo 14. Competencias de las entidades locales. Pri"
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title3",
+      "art-17",
+      "Artículo 17. Competencias propias de los municipios."
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title3",
+      "art-18",
+      "Artículo 18. Atribución de competencias municipales pro"
     ]
   ],
   "subsiguientes": [
@@ -141233,6 +141821,30 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-14",
       "Artículo 14. Plan de prevención y defensa contra los in"
+    ],
+    [
+      "BOE-A-2011-2544",
+      "title3",
+      "art-44-bis",
+      "Artículo 44 bis. Procedimiento de tramitación urgente d"
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title3",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title3",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-41",
+      "Artículo 41. Devengo."
     ]
   ],
   "sufragios": [
@@ -144007,6 +144619,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-39",
       "Artículo 39. Actuaciones sanitarias ante intoxicaciones"
+    ],
+    [
+      "BOE-A-2003-13618",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de la violencia de género y ámbi"
+    ],
+    [
+      "BOE-A-2003-13618",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
     ]
   ],
   "supervisa": [
@@ -144123,6 +144747,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-52",
       "Artículo 52. Funciones de inspección."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title7",
+      "art-83",
+      "Artículo 83. Manual de calidad y procedimientos de cont"
     ]
   ],
   "supramunicipal": [
@@ -145435,6 +146065,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-7",
       "Artículo 7. Aprobación de programas temporales."
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title3",
+      "art-7",
+      "Artículo 7. Planes de modernización, mejora e increment"
     ]
   ],
   "subrogatoria": [
@@ -147915,6 +148551,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-20",
+      "Artículo 20. Documentación que debe acompañar a la soli"
+    ],
+    [
+      "BOE-A-2015-8272",
+      "title5",
+      "art-33",
+      "Artículo 33. Participación pública."
     ]
   ],
   "sustitutos": [
@@ -149275,6 +149923,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-95",
       "Artículo 95. Pliegos de condiciones y criterios de eval"
+    ],
+    [
+      "BOE-A-2026-943",
+      "title3",
+      "art-7",
+      "Artículo 7. Medidas de promoción del Tercer Sector de A"
     ]
   ],
   "supraterritorial": [
@@ -149681,6 +150335,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-49-bis",
       "Artículo 49 bis. Funciones de las estructuras para la p"
+    ],
+    [
+      "BOE-A-2021-10673",
+      "title4",
+      "art-18",
+      "Artículo 18. Comisión de seguimiento de la Prestación A"
     ]
   ],
   "sustantiva": [
@@ -150217,6 +150877,36 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-25",
       "Artículo 25. Medidas de agilización procedimental."
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title5",
+      "art-83",
+      "Artículo 83. Tramitación de los procedimientos de autor"
+    ],
+    [
+      "BOE-A-2022-951",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias en materia de medio ambiente."
+    ],
+    [
+      "BOE-A-2022-951",
+      "title5",
+      "art-62",
+      "Artículo 62. Competencias."
+    ],
+    [
+      "BOE-A-2015-8272",
+      "title3",
+      "art-16",
+      "Artículo 16. Conocimiento de la situación del suelo."
     ]
   ],
   "suplementarios": [
@@ -150483,6 +151173,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-90",
       "Artículo 90. Incorporaciones de crédito."
+    ],
+    [
+      "BOE-A-1999-15799",
+      "title2",
+      "art-21",
+      "Artículo 21. Fiscalización de los créditos extraordinar"
     ]
   ],
   "sucesivo": [
@@ -153001,6 +153697,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-79",
       "Artículo 79. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title2",
+      "art-107",
+      "Artículo 107. Cuestiones contenciosas."
     ]
   ],
   "supervivencia": [
@@ -154257,6 +154959,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-99",
       "Artículo 99. Áreas de reparto."
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title6",
+      "art-30",
+      "Artículo 30. Hoteles en régimen de condominio."
     ]
   ],
   "supervisado": [
@@ -154697,6 +155405,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title8",
       "art-219",
       "Artículo 219. Procedimiento de inspección."
+    ],
+    [
+      "BOE-A-2017-490",
+      "title3",
+      "art-26",
+      "Artículo 26. Concepto de vivienda desocupada."
+    ],
+    [
+      "BOE-A-2015-8272",
+      "title2",
+      "art-14",
+      "Artículo 14. Investigación del estado final del suelo."
     ]
   ],
   "supraempresarial": [
@@ -155747,6 +156467,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-9",
       "Artículo 9. Contenido del informe y reglas para tramita"
+    ],
+    [
+      "BOE-A-2011-2544",
+      "title3",
+      "art-44-bis",
+      "Artículo 44 bis. Procedimiento de tramitación urgente d"
     ]
   ],
   "sucursal": [
@@ -159407,6 +160133,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-23",
       "Artículo 23. Utilización de bolsas de plástico, de prod"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-63",
+      "Artículo 63. Solicitudes y plazo de presentación."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-233",
+      "Artículo 233. Tasa T-8. Tasa de suministros de agua y e"
     ]
   ],
   "suministrarse": [
@@ -159913,6 +160651,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-25",
       "Artículo 25. Servicios proactivos personalizados."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-45",
+      "Artículo 45. Establecimientos de juego."
+    ],
+    [
+      "BOE-A-2015-8272",
+      "title3",
+      "art-22",
+      "Artículo 22. Obligación de informar."
     ]
   ],
   "subyacentes": [
@@ -160959,6 +161709,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-14",
       "Artículo 14. Comisión de Ordenación del Territorio."
+    ],
+    [
+      "BOE-A-2021-10673",
+      "title4",
+      "art-18",
+      "Artículo 18. Comisión de seguimiento de la Prestación A"
     ]
   ],
   "sustitutorios": [
@@ -161505,6 +162261,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-53-bis",
       "Artículo 53 bis. Multas coercitivas y ejecución subsidi"
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title5",
+      "art-62",
+      "Artículo 62. Créditos extraordinarios y suplementos."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title6",
+      "art-237",
+      "Artículo 237. Infracciones en materia de edificación."
     ]
   ],
   "superavit": [
@@ -161837,6 +162605,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-55",
       "Artículo 55. Contenido mínimo de los estatutos."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title7",
+      "art-119",
+      "Artículo 119. Contenido."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-17",
+      "Artículo 17. Información de carácter presupuestario, fi"
+    ],
+    [
+      "BOE-A-1998-23234",
+      "title5",
+      "art-64",
+      "Artículo 64. Liquidación de los presupuestos."
     ]
   ],
   "suplementarias": [
@@ -162343,6 +163129,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-86",
       "Artículo 86. Gastos de urbanización"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-147",
+      "Artículo 147. Cargas de urbanización. Concepto."
     ]
   ],
   "suspenso": [
@@ -163385,6 +164177,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title18",
       "art-258",
       "Artículo 258. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title3",
+      "art-27",
+      "Artículo 27. Prescripción."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title5",
+      "art-51",
+      "Artículo 51. Sujeto pasivo."
     ]
   ],
   "sucursales": [
@@ -167775,6 +168579,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-80",
       "Artículo 80. Faltas graves."
+    ],
+    [
+      "BOE-A-2011-2544",
+      "title4",
+      "art-47",
+      "Artículo 47. Carácter de medios propios y servicios téc"
+    ],
+    [
+      "BOE-A-2020-615",
+      "title2",
+      "art-103",
+      "Artículo 103. Objeto y normas generales."
     ]
   ],
   "supusiesen": [
@@ -168013,6 +168829,30 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del Decreto Legislativo 1/2004"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-23",
+      "Artículo 23. Resolución de incidencias."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-44",
+      "Artículo 44. Resolución de incidencias."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title5",
+      "art-57",
+      "Artículo 57. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-183",
+      "Artículo 183. Cuota."
     ]
   ],
   "supera": [
@@ -169671,6 +170511,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-199",
       "Artículo 199. Declaración de ruina."
+    ],
+    [
+      "BOE-A-2022-951",
+      "title9",
+      "art-119",
+      "Artículo 119. Prestación ambiental sustitutoria."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-146",
+      "Artículo 146. Unidades de ejecución y bienes de dominio"
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title3",
+      "art-17",
+      "Artículo 17. Incentivos por sustitución y traslado de e"
     ]
   ],
   "sustituirlos": [
@@ -170665,6 +171523,48 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-25",
       "Artículo 25. Instrumentos de financiación."
+    ],
+    [
+      "BOE-A-2003-13618",
+      "title3",
+      "art-15",
+      "Artículo 15. Información."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-17",
+      "Artículo 17. Importe y pago de las ayudas."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-32",
+      "Artículo 32. Obligaciones."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-33",
+      "Artículo 33. Incumplimiento de las condiciones y de las"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-42",
+      "Artículo 42. Obligaciones."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-74",
+      "Artículo 74. Liquidación y documentación justificativa "
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title5",
+      "art-99",
+      "Artículo 99. Obligaciones de las beneficiarias."
     ]
   ],
   "sustancialmente": [
@@ -172819,6 +173719,30 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-9",
       "Artículo 9. Causas de pérdida de la condición de cooper"
+    ],
+    [
+      "BOE-A-2011-2544",
+      "title4",
+      "art-64",
+      "Artículo 64. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-25",
+      "Artículo 25. Extinción y revocación de las autorizacion"
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-60",
+      "Artículo 60. Capital social."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-67",
+      "Artículo 67. Participaciones especiales."
     ]
   ],
   "subvencionado": [
@@ -173133,6 +174057,54 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-5",
       "Artículo 5. Medidas en materia de subvenciones."
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-46",
+      "Artículo 46. Cuantía de los precios públicos."
+    ],
+    [
+      "BOE-A-2025-590",
+      "title2",
+      "art-10",
+      "Artículo 10. Eliminación de barreras."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-11",
+      "Artículo 11. Control de las ayudas."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-71",
+      "Artículo 71. Circunstancias que pueden dar lugar a la m"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title5",
+      "art-90",
+      "Artículo 90. Requisitos para obtener la condición de be"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title5",
+      "art-94",
+      "Artículo 94. Cuantía y límite de las ayudas."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title5",
+      "art-99",
+      "Artículo 99. Obligaciones de las beneficiarias."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title5",
+      "art-105",
+      "Artículo 105. Pago y justificación."
     ]
   ],
   "subgrupos": [
@@ -174229,6 +175201,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-8",
       "Artículo 8. Seguros."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-199",
+      "Artículo 199. Cuota."
     ]
   ],
   "sujetara": [
@@ -175507,6 +176485,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-29",
       "Artículo 29. Portal de transparencia y Gobierno abierto"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-35",
+      "Artículo 35. Exenciones."
     ]
   ],
   "subsistiendo": [
@@ -175683,6 +176667,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-124",
       "Artículo 124. Discrepancias."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-89",
+      "Artículo 89. Transformación de cooperativas."
     ]
   ],
   "subcontratar": [
@@ -177429,6 +178419,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-55",
       "Artículo 55. Justificación de los requisitos para contr"
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title7",
+      "art-99",
+      "Artículo 99. Reparos y reclamaciones."
+    ],
+    [
+      "BOE-A-1998-23234",
+      "title5",
+      "art-57",
+      "Artículo 57. Reparos de la Intervención General."
     ]
   ],
   "sustraer": [
@@ -177811,6 +178813,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-8",
       "Artículo 8. Límites a que están sujetos los derechos de"
+    ],
+    [
+      "BOE-A-2020-615",
+      "title4",
+      "art-164",
+      "Artículo 164. Uniones, federaciones y confederaciones d"
     ]
   ],
   "sustanciacion": [
@@ -178515,6 +179523,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title9",
       "art-194",
       "Artículo 194. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title10",
+      "art-91",
+      "Artículo 91. Medidas complementarias a la sanción pecun"
     ]
   ],
   "subseccion": [
@@ -181911,6 +182925,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-114",
       "Artículo 114. Facultades."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title8",
+      "art-107",
+      "Artículo 107. Infracciones leves."
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title6",
+      "art-78",
+      "Artículo 78. Iniciativa para el impulso, elaboración y "
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title6",
+      "art-80",
+      "Artículo 80. Consultas populares."
     ]
   ],
   "subsanables": [
@@ -182597,6 +183629,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-59",
       "Artículo 59. La calificación de las viviendas protegida"
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title4",
+      "art-39",
+      "Artículo 39. Verificación y subsanación de la solicitud"
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-9",
+      "Artículo 9. Calificación previa del proyecto de estatut"
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title5",
+      "art-26",
+      "Artículo 26. Procedimiento abreviado de aprobación conv"
     ]
   ],
   "sufragados": [
@@ -182989,6 +184039,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-33-bis",
       "Artículo 33 bis."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title2",
+      "art-145",
+      "Artículo 145. Auditoría de cuentas."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-33",
+      "Artículo 33. Sobrecontratación."
     ]
   ],
   "sucedan": [
@@ -183539,6 +184601,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-169",
       "Artículo 169. Solicitud de participación."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title8",
+      "art-96",
+      "Artículo 96. Adopción."
     ]
   ],
   "subsistan": [
@@ -184027,6 +185095,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-43",
       "Artículo 43. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-1998-23234",
+      "title7",
+      "art-67-septies",
+      "Artículo 67 septies. Tramitación anticipada."
+    ],
+    [
+      "BOE-A-2021-10673",
+      "title2",
+      "art-5",
+      "Artículo 5. Duración."
     ]
   ],
   "sub": [
@@ -184979,6 +186059,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-100",
       "Artículo 100. Otros responsables."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title10",
+      "art-83",
+      "Artículo 83. Infracciones muy graves."
     ]
   ],
   "sufridos": [
@@ -187409,6 +188495,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title2",
+      "art-7",
+      "Artículo 7. Informe sobre el estado del medio ambiente."
+    ],
+    [
+      "BOE-A-2022-951",
+      "title3",
+      "art-13",
+      "Artículo 13. Información ambiental."
+    ],
+    [
+      "BOE-A-2017-490",
+      "title3",
+      "art-17",
+      "Artículo 17. Definición de situación de vulnerabilidad "
     ]
   ],
   "suministrador": [
@@ -190321,6 +191425,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-9",
       "Artículo 9. Duración del mandato."
+    ],
+    [
+      "BOE-A-1999-15799",
+      "title5",
+      "art-32",
+      "Artículo 32. Elección de los consejeros."
     ]
   ],
   "supervisen": [
@@ -190501,6 +191611,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-168",
       "Artículo 168. Deber de conservación y rehabilitación."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-199",
+      "Artículo 199. El deber de conservación y rehabilitación"
     ]
   ],
   "superasen": [
@@ -190901,6 +192017,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-96",
       "Artículo 96. Mejoras."
+    ],
+    [
+      "BOE-A-1998-23234",
+      "title3",
+      "art-30",
+      "Artículo 30. Tramitación anticipada de gasto."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-37",
+      "Artículo 37. Autorización de usos provisionales."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title6",
+      "art-237",
+      "Artículo 237. Infracciones en materia de edificación."
     ]
   ],
   "subsanado": [
@@ -191611,6 +192745,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-54",
       "Artículo 54. Procedimiento de aprobación de los instrum"
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title5",
+      "art-108",
+      "Artículo 108. Infracciones graves."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-165",
+      "Artículo 165. Hecho imponible."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-170",
+      "Artículo 170. Cuota tributaria."
     ]
   ],
   "subhipotecados": [
@@ -193511,6 +194663,60 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-2",
       "Artículo 2. Liquidación y pago de la tasa fiscal sobre "
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title7",
+      "art-56",
+      "Artículo 56. Régimen fiscal."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-40",
+      "Artículo 40. Tipos de gravamen y cuotas fijas."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-41",
+      "Artículo 41. Devengo."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-42",
+      "Artículo 42. Liquidación y pago."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title6",
+      "art-83",
+      "Artículo 83. Hecho imponible."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title6",
+      "art-86",
+      "Artículo 86. Responsables."
+    ],
+    [
+      "BOE-A-2020-7442",
+      "title1",
+      "art-4",
+      "Artículo 4. Bonificación de la tasa fiscal sobre los ju"
     ]
   ],
   "subrogaran": [
@@ -193621,6 +194827,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-67",
       "Artículo 67. Limitaciones de la facultad de disponer."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-37",
+      "Artículo 37. Tipo de gravamen aplicable a las escritura"
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-38",
+      "Artículo 38. Tipo de gravamen aplicable a las escritura"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title7",
+      "art-41",
+      "Artículo 41. Conservación y puesta en valor del patrimo"
     ]
   ],
   "subordinada": [
@@ -194517,6 +195741,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title8",
       "art-173",
       "Artículo 173. Excedencia por interés particular."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-60",
+      "Artículo 60. Capital social."
     ]
   ],
   "subarrendados": [
@@ -196073,6 +197303,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-85",
       "Artículo 85. Ampliaciones de crédito."
+    ],
+    [
+      "BOE-A-2020-2113",
+      "title1",
+      "art-12",
+      "Artículo 12. Créditos ampliables."
     ]
   ],
   "sumas": [
@@ -197147,6 +198383,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-20",
       "Artículo 20. Composición de la Mesa del Comercio de Gal"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-60",
+      "Artículo 60. Tarifas."
     ]
   ],
   "surtidos": [
@@ -201697,6 +202939,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-59",
       "Artículo 59. Declaración de utilidad pública e interés "
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-181",
+      "Artículo 181. Constitución de servidumbres."
     ]
   ],
   "suplira": [
@@ -202005,6 +203253,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-14",
       "Artículo 14. Suplencia."
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title4",
+      "art-36",
+      "Artículo 36. Compatibilidad urbanística."
+    ],
+    [
+      "BOE-A-2022-951",
+      "title4",
+      "art-33",
+      "Artículo 33. Informe de compatibilidad urbanística del "
     ]
   ],
   "suspensivo": [
@@ -202739,6 +203999,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-215",
       "Artículo 215. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title6",
+      "art-225",
+      "Artículo 225. Infracciones urbanísticas."
     ]
   ],
   "sucinta": [
@@ -203865,6 +205131,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-22",
       "Artículo 22. Situación de los fondos de las entidades p"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title5",
+      "art-60",
+      "Artículo 60. Suspensión y disolución de los órganos de "
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title6",
+      "art-90",
+      "Artículo 90. Situación de los fondos de las entidades p"
     ]
   ],
   "surgen": [
@@ -204121,6 +205399,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-48",
       "Artículo 48. Medidas de protección de la salud infantil"
+    ],
+    [
+      "BOE-A-1998-23234",
+      "title7",
+      "art-67",
+      "Artículo 67. Subvenciones y ayudas públicas."
     ]
   ],
   "subsanen": [
@@ -204939,6 +206223,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title10",
       "art-81",
       "Artículo 81. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title4",
+      "art-63",
+      "Artículo 63. Inicio de la actividad."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title6",
+      "art-225",
+      "Artículo 225. Infracciones urbanísticas."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title7",
+      "art-104",
+      "Artículo 104. Medidas cautelares."
     ]
   ],
   "subsumibles": [
@@ -205177,6 +206479,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-19",
       "Artículo 19. Fomento de la obtención de beneficios soci"
+    ],
+    [
+      "BOE-A-2004-741",
+      "title1",
+      "art-6-bis",
+      "Artículo 6 bis. Potestad sancionadora."
+    ],
+    [
+      "BOE-A-2025-590",
+      "title1",
+      "art-2",
+      "Artículo 2. Factores de riesgo de exclusión cultural."
     ]
   ],
   "suiza": [
@@ -207725,6 +209039,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-19",
       "Artículo 19. Investigación de la titularidad."
+    ],
+    [
+      "BOE-A-2022-951",
+      "title9",
+      "art-118",
+      "Artículo 118. Publicidad."
     ]
   ],
   "supiera": [
@@ -208053,6 +209373,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-39",
       "Artículo 39. Acceso al empleo de Subinspector o Subinsp"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-30-3",
+      "Artículo 30 quinto. Tarifas."
     ]
   ],
   "subsanare": [
@@ -209195,6 +210521,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-92",
       "Artículo 92. Reducción y eficacia de las sanciones."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title3",
+      "art-20",
+      "Artículo 20. Suspensión del procedimiento de apremio."
     ]
   ],
   "sustanciado": [
@@ -209425,6 +210757,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-42",
       "Artículo 42. Declaración y efectos."
+    ],
+    [
+      "BOE-A-2022-951",
+      "title8",
+      "art-99",
+      "Artículo 99. Suspensión de actividades."
     ]
   ],
   "sucesor": [
@@ -210869,6 +212207,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-82",
       "Artículo 82. Criterios de graduación de sanciones."
+    ],
+    [
+      "BOE-A-2003-13618",
+      "title3",
+      "art-17",
+      "Artículo 17. Prevención en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-58",
+      "Artículo 58. Comité de recursos. Composición y funcione"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title1",
+      "art-4",
+      "Artículo 4. Principio de subordinación al interés públi"
     ]
   ],
   "surjan": [
@@ -212493,6 +213849,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-15",
       "Artículo 15. Procedimiento."
+    ],
+    [
+      "BOE-A-2003-13618",
+      "title4",
+      "art-36",
+      "Artículo 36. Naturaleza de los servicios."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-95",
+      "Artículo 95. Transmisión de funciones."
     ]
   ],
   "sustituirle": [
@@ -213289,6 +214657,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-126",
       "Artículo 126. Reparación del daño causado e indemnizaci"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title5",
+      "art-58",
+      "Artículo 58. Revocación de la autorización."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title7",
+      "art-100",
+      "Artículo 100. Suspensión del expediente."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-21",
+      "Artículo 21. Comprobación administrativa."
     ]
   ],
   "sustituyendose": [
@@ -213915,6 +215301,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-21-bis",
       "Artículo 21 bis. Obligaciones derivadas de supuestos de"
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title4",
+      "art-73",
+      "Artículo 73. Efectos de la declaración responsable ambi"
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title7",
+      "art-112",
+      "Artículo 112. Restauración de la legalidad ambiental. R"
     ]
   ],
   "sustitutas": [
@@ -214013,6 +215411,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-12",
       "Artículo 12. Derechos relacionados con la prestación de"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-156-5",
+      "Artículo 156 séptimo. Sujetos pasivos."
     ]
   ],
   "superaren": [
@@ -215873,6 +217277,30 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title8",
       "art-126",
       "Artículo 126. Medidas de fomento."
+    ],
+    [
+      "BOE-A-2025-590",
+      "title2",
+      "art-21",
+      "Artículo 21. Acción de fomento."
+    ],
+    [
+      "BOE-A-1995-11843",
+      "title1",
+      "art-10",
+      "Artículo 10. De los pagos."
+    ],
+    [
+      "BOE-A-1998-23234",
+      "title2",
+      "art-14",
+      "Artículo 14. Cantidades adeudadas al Principado de Astu"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-67",
+      "Artículo 67. Criterios de evaluación de solicitudes."
     ]
   ],
   "suprimidos": [
@@ -217001,6 +218429,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-95",
       "Artículo 95. Relaciones con proveedores digitales."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title2",
+      "art-14",
+      "Artículo 14. Medidas para fomentar la eficiencia energé"
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-78",
+      "Artículo 78. Cuota del canon de gestión de abastecimien"
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-17",
+      "Artículo 17. Gestión."
     ]
   ],
   "suprima": [
@@ -217689,6 +219135,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title7",
+      "art-101",
+      "Artículo 101. Discrepancia."
     ]
   ],
   "sustitutoria": [
@@ -218363,6 +219815,30 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title8",
       "art-57",
       "Artículo 57. Sustitución de las sanciones."
+    ],
+    [
+      "BOE-A-2022-951",
+      "title9",
+      "art-119",
+      "Artículo 119. Prestación ambiental sustitutoria."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-25",
+      "Artículo 25. Contenido urbanístico de la propiedad del "
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-42",
+      "Artículo 42. Reparcelación."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-203",
+      "Artículo 203. Órdenes de ejecución."
     ]
   ],
   "suprainsular": [
@@ -218583,6 +220059,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-110",
       "Artículo 110. Actuaciones para mejorar o completar la u"
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-22",
+      "Artículo 22. Control de admisión en locales de juego y "
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title6",
+      "art-60",
+      "Artículo 60. Reutilización de la información."
     ]
   ],
   "supracomarcal": [
@@ -218719,6 +220207,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-31",
       "Artículo 31. Conceptos y definiciones."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title2",
+      "art-4",
+      "Artículo 4. La política turística."
     ]
   ],
   "sugerencia": [
@@ -219551,6 +221045,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-20",
       "Artículo 20. Procedimientos conciliados de resolución d"
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-33",
+      "Artículo 33. Tramitación."
     ]
   ],
   "subescala": [
@@ -219823,6 +221323,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-26",
       "Artículo 26. Subescala facultativa."
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title4",
+      "art-38",
+      "Artículo 38. Funciones de los directivos públicos profe"
     ]
   ],
   "subescalas": [
@@ -220085,6 +221591,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title10",
       "art-240",
       "Artículo 240. Escalas y subescalas de funcionarios de c"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-14",
+      "Artículo 14. Objeto."
     ]
   ],
   "subvencionadas": [
@@ -221597,6 +223109,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-32",
+      "Artículo 32. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-39-3",
+      "Artículo 39 quinto. Tarifa."
     ]
   ],
   "subvencionable": [
@@ -222707,6 +224231,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-951",
+      "title6",
+      "art-85",
+      "Artículo 85. Ecoinnovación."
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title3",
+      "art-16",
+      "Artículo 16. Cláusula universal de competencias municip"
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title9",
+      "art-111",
+      "Artículo 111. Financiación incondicionada. Excepciones."
     ]
   ],
   "supeditandose": [
@@ -222751,6 +224293,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-6",
       "Artículo 6. Planificación y evaluación en materia subve"
+    ],
+    [
+      "BOE-A-1995-11843",
+      "title1",
+      "art-4-bis",
+      "Artículo 4 bis. Planes estratégicos."
     ]
   ],
   "subsidiacion": [
@@ -223023,6 +224571,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-11",
       "Artículo 11. Convenio de colaboración."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title4",
+      "art-83",
+      "Artículo 83. Objeto de la subvención para empresas turí"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title4",
+      "art-84",
+      "Artículo 84. Finalidad y cuantía de la ayuda."
     ]
   ],
   "subcontrate": [
@@ -223745,6 +225305,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-68",
       "Artículo 68. Infracciones graves."
+    ],
+    [
+      "BOE-A-1995-11843",
+      "title1",
+      "art-12",
+      "Artículo 12. Del régimen de control de las subvenciones"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-54",
+      "Artículo 54. Red dotacional de sistemas generales."
     ]
   ],
   "sumariales": [
@@ -225097,6 +226669,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-10",
       "Artículo 10. El precio de los productos y servicios."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-38",
+      "Artículo 38. Procedimiento ordinario de reclamaciones."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-115",
+      "Artículo 115. Hecho imponible."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-118",
+      "Artículo 118. Cuota."
     ]
   ],
   "sumideros": [
@@ -225483,6 +227073,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title3",
+      "art-17",
+      "Artículo 17. Fomento de la inscripción en el registro d"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-147",
+      "Artículo 147. Cargas de urbanización. Concepto."
     ]
   ],
   "subregistro": [
@@ -225571,6 +227173,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2025-2146",
+      "title2",
+      "art-11",
+      "Artículo 11. Finalidad."
     ]
   ],
   "superarla": [
@@ -225609,6 +227217,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-32",
       "Artículo 32. Régimen del suelo rústico."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title8",
+      "art-108",
+      "Artículo 108. Infracciones graves."
     ]
   ],
   "supra": [
@@ -226419,6 +228033,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-150",
       "Artículo 150. Denuncia."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-156-5",
+      "Artículo 156 séptimo. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2016-8345",
+      "title4",
+      "art-13",
+      "Artículo 13. Iniciación."
     ]
   ],
   "suyas": [
@@ -226667,6 +228293,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-109",
       "Artículo 109. Venta y sustitución forzosas."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de conceptos"
     ]
   ],
   "supervisados": [
@@ -228797,6 +230429,90 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-74",
       "Artículo 74. Infracción tributaria por repercutir incor"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title3",
+      "art-19",
+      "Artículo 19. Trazabilidad."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title3",
+      "art-20",
+      "Artículo 20. Identificación de la persona suministrador"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title3",
+      "art-22",
+      "Artículo 22. Registros de los productos."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title3",
+      "art-24",
+      "Artículo 24. Documentos de acompañamiento."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-34",
+      "Artículo 34. Sujeto pasivo y otros obligados tributario"
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-37",
+      "Artículo 37. Determinación de la base imponible mediant"
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-45",
+      "Artículo 45. Cuota del canon de gestión de depuradoras."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-52",
+      "Artículo 52. Sujeto pasivo y otras personas obligadas t"
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-55",
+      "Artículo 55. Determinación de la base imponible mediant"
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-65",
+      "Artículo 65. Repercusión del canon de gestión de depura"
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-69",
+      "Artículo 69. Infracción tributaria por incumplir la obl"
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-70",
+      "Artículo 70. Infracción tributaria por repercutir incor"
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-71",
+      "Artículo 71. Infracción tributaria por repercutir incor"
+    ],
+    [
+      "BOE-A-2020-615",
+      "title2",
+      "art-113",
+      "Artículo 113. Operaciones con terceras personas no soci"
     ]
   ],
   "sufrida": [
@@ -229379,6 +231095,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-13-1985-de-25-de-may",
       "Artículo primero. Modificación de la Ley 13/1985, de 25"
+    ],
+    [
+      "BOE-A-1995-11843",
+      "title1",
+      "art-5",
+      "Artículo 5. De los sujetos participantes."
     ]
   ],
   "suscribira": [
@@ -230041,6 +231763,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title8",
       "art-67",
       "Artículo 67. Colaboración en la formación de la fiscalí"
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title6",
+      "art-99",
+      "Artículo 99. Colaboración interadministrativa."
+    ],
+    [
+      "BOE-A-2002-7771",
+      "title3",
+      "art-15",
+      "Artículo 15. Relaciones con las empresas privadas."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title9",
+      "art-76",
+      "Artículo 76. Venta o sustitución forzosa."
     ]
   ],
   "surtan": [
@@ -230385,6 +232125,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-52",
       "Artículo 52. Competencia y ámbito de representación."
+    ],
+    [
+      "BOE-A-2011-2544",
+      "title3",
+      "art-44",
+      "Artículo 44. Publicación y entrada en vigor."
     ]
   ],
   "supla": [
@@ -230659,6 +232405,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-15",
       "Artículo 15. Otras actividades."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-71",
+      "Artículo 71. Áreas especiales de acogida para autocarav"
     ]
   ],
   "sujetan": [
@@ -230817,6 +232569,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-2544",
+      "title4",
+      "art-95",
+      "Artículo 95. Consorcios: naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title6",
+      "art-217",
+      "Artículo 217. Función inspectora. El deber de colaborac"
     ]
   ],
   "subida": [
@@ -231889,6 +233653,72 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-85",
       "Artículo 85. Vigencia y suspensión."
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title4",
+      "art-40",
+      "Artículo 40. Información pública."
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title4",
+      "art-47",
+      "Artículo 47. Notificación, publicación e inscripción en"
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title5",
+      "art-82",
+      "Artículo 82. Coordinación de los procedimientos de auto"
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title5",
+      "art-83",
+      "Artículo 83. Tramitación de los procedimientos de autor"
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title6",
+      "art-89",
+      "Artículo 89. Obligaciones de los titulares en relación "
+    ],
+    [
+      "BOE-A-2022-951",
+      "title4",
+      "art-36",
+      "Artículo 36. Información pública."
+    ],
+    [
+      "BOE-A-2022-951",
+      "title4",
+      "art-41",
+      "Artículo 41. Resolución."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-25",
+      "Artículo 25. Contenido urbanístico de la propiedad del "
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-26",
+      "Artículo 26. Contenido urbanístico de la propiedad del "
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-94-bis",
+      "Artículo 94 bis. Procedimiento abreviado para los proye"
+    ],
+    [
+      "BOE-A-2015-8272",
+      "title5",
+      "art-31",
+      "Artículo 31. Inicio del procedimiento."
     ]
   ],
   "subcuencas": [
@@ -234059,6 +235889,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-37",
       "Artículo 37. Requisitos de carácter general."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-75",
+      "Artículo 75. Pago de la ayuda."
     ]
   ],
   "suministrando": [
@@ -235519,6 +237355,30 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-117",
       "Artículo 117. Contenido de la Cuenta General de la Comu"
+    ],
+    [
+      "BOE-A-2025-2146",
+      "title3",
+      "art-23",
+      "Artículo 23. Colaboración ciudadana."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-41",
+      "Artículo 41. Reutilización de la información pública."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-90",
+      "Artículo 90. Formulación y tramitación del plan general"
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title6",
+      "art-64",
+      "Artículo 64. Materialización del acceso a la informació"
     ]
   ],
   "sustitutorias": [
@@ -236661,6 +238521,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-47",
       "Artículo 47. Notificación a las personas interesadas qu"
+    ],
+    [
+      "BOE-A-2022-951",
+      "title5",
+      "art-60",
+      "Artículo 60. Evaluación ambiental."
     ]
   ],
   "subrogasen": [
@@ -237151,6 +239017,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-55",
       "Artículo 55. Cuota del canon."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-45",
+      "Artículo 45. Cuota del canon de gestión de depuradoras."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-19-quater",
+      "Artículo 19 quáter. Reducción de la base imponible por "
     ]
   ],
   "superviviente": [
@@ -237965,6 +239843,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-93",
       "Artículo 93. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-8",
+      "Artículo 8. La cooperativa en constitución."
     ]
   ],
   "superstite": [
@@ -238231,6 +240115,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-198",
       "Artículo 198. Contenido del derecho de realojo y de ret"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title7",
+      "art-50",
+      "Artículo 50. Derechos de realojo y retorno."
     ]
   ],
   "superpuesto": [
@@ -239199,6 +241089,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-17",
       "Artículo 17. Transmisión de títulos habilitantes."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title2",
+      "art-142",
+      "Artículo 142. Adaptación de estatutos sociales."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "articulo-51-concepto-y-ambito-de-aplicacion",
+      "Artículo. 51. Concepto y ámbito de aplicación."
     ]
   ],
   "subalterno": [
@@ -240127,6 +242029,30 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-33",
       "Artículo 33. Modificación parcial de la Ley 9/1990, de "
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title5",
+      "art-61",
+      "Artículo 61. Normativa aplicable."
+    ],
+    [
+      "BOE-A-1998-23234",
+      "title3",
+      "art-26",
+      "Artículo 26. Carácter limitativo y vinculante de los cr"
+    ],
+    [
+      "BOE-A-2020-2113",
+      "title1",
+      "art-9",
+      "Artículo 9. Limitación y vinculación de los créditos."
+    ],
+    [
+      "BOE-A-2020-2113",
+      "title1",
+      "art-10",
+      "Artículo 10. Principios generales de las modificaciones"
     ]
   ],
   "subordinara": [
@@ -240201,6 +242127,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-74",
       "Artículo 74."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title5",
+      "art-58",
+      "Artículo 58. Gastos plurianuales."
     ]
   ],
   "sustanciarse": [
@@ -240365,6 +242297,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-43",
       "Artículo 43. Colaboración con otras entidades e institu"
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-39",
+      "Artículo 39. Procedimiento de mediación."
     ]
   ],
   "suspensivos": [
@@ -240979,6 +242917,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-116",
       "Artículo 116. Períodos voluntario y ejecutivo."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title7",
+      "art-97",
+      "Artículo 97. Intervención limitada."
+    ],
+    [
+      "BOE-A-1998-23234",
+      "title5",
+      "art-56",
+      "Artículo 56. Función interventora."
     ]
   ],
   "supuestas": [
@@ -242693,6 +244643,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-10",
       "Artículo 10. Reparación por trabajos forzados."
+    ],
+    [
+      "BOE-A-2016-8345",
+      "title5",
+      "art-18",
+      "Artículo 18. Funcionamiento."
     ]
   ],
   "suscitadas": [
@@ -243743,6 +245699,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-50",
       "Artículo 50. Plan anual de aprovechamiento cinegético."
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencia y procedimiento."
     ]
   ],
   "superfluas": [
@@ -243867,6 +245829,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-132-quater",
       "Artículo 132 quáter. Votación electrónica."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title5",
+      "art-59",
+      "Artículo 59. Medidas por el incumplimiento de las funci"
     ]
   ],
   "supuestamente": [
@@ -244551,6 +246519,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-160",
       "Artículo 160. Personas responsables."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-58",
+      "Artículo 58. Beneficiarios."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-64",
+      "Artículo 64. Documentación."
     ]
   ],
   "supuesta": [
@@ -245525,6 +247505,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-38",
       "Artículo 38. Relación de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title6",
+      "art-92",
+      "Artículo 92. Planificación de las inspecciones ambienta"
+    ],
+    [
+      "BOE-A-2022-951",
+      "title7",
+      "art-95",
+      "Artículo 95. Planificación de la inspección ambiental."
     ]
   ],
   "subastados": [
@@ -246069,6 +248061,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title8",
       "art-87",
       "Artículo 87. Agrupaciones españolas de interés económic"
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-36",
+      "Artículo 36. Las rifas, tómbolas y combinaciones aleato"
     ]
   ],
   "superfluo": [
@@ -246453,6 +248451,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-84",
       "Artículo 84. Efectos de la venta en subasta pública."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title8",
+      "art-99",
+      "Artículo 99. Medidas cautelares respecto a productos pe"
     ]
   ],
   "sumada": [
@@ -247607,6 +249611,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-21-ter",
       "Artículo 21 ter. Personas responsables."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-39",
+      "Artículo 39. Tarifas."
     ]
   ],
   "suministran": [
@@ -248531,6 +250541,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-95",
+      "Artículo 95. Tarifas."
     ]
   ],
   "sustentacion": [
@@ -249035,6 +251051,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-16",
       "Artículo 16. Competencias como instituciones autonómica"
+    ],
+    [
+      "BOE-A-2011-2544",
+      "title4",
+      "art-52",
+      "Artículo 52. Registro de entidades del sector público d"
     ]
   ],
   "sublicencias": [
@@ -252061,6 +254083,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title8",
       "art-60",
       "Artículo 60. Criterios determinantes para la autorizaci"
+    ],
+    [
+      "BOE-A-2020-2113",
+      "title2",
+      "art-30",
+      "Artículo 30. Normas específicas sobre créditos con fina"
     ]
   ],
   "sucios": [
@@ -252301,6 +254329,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-35-bis",
       "Artículo 35 bis. Naturaleza y competencias."
+    ],
+    [
+      "BOE-A-2025-2146",
+      "title3",
+      "art-24",
+      "Artículo 24. Solicitud de información."
     ]
   ],
   "sustentar": [
@@ -252459,6 +254493,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-159",
       "Artículo 159. Recurso extraordinario de revisión."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title5",
+      "art-54",
+      "Artículo 54. Prórroga de los Presupuestos Generales."
     ]
   ],
   "suecia": [
@@ -252865,6 +254905,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-8",
       "Artículo 8. Deberes de uso y conservación."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title7",
+      "art-76",
+      "Artículo 76. Segundo dictamen pericial."
     ]
   ],
   "supeditarse": [
@@ -253017,6 +255063,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-67",
       "Artículo 67. Vinculación de la programación presupuesta"
+    ],
+    [
+      "BOE-A-2022-951",
+      "title4",
+      "art-43",
+      "Artículo 43. Contenido de la autorización ambiental int"
     ]
   ],
   "subir": [
@@ -253445,6 +255497,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-61",
       "Artículo 61. Potestad sancionadora."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-64",
+      "Artículo 64. Documentación."
     ]
   ],
   "subdividen": [
@@ -254373,6 +256431,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-54",
       "Artículo 54. Ingreso y promoción."
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title4",
+      "art-37",
+      "Artículo 37."
     ]
   ],
   "subastadores": [
@@ -254423,6 +256487,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-17",
       "Artículo 17. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-45",
+      "Artículo 45. Derechos de tanteo y retracto."
     ]
   ],
   "suprimidas": [
@@ -255065,6 +257135,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-74",
       "Artículo 74. Cuota tributaria."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-148-bis",
+      "Artículo 148 bis. Hecho imponible."
     ]
   ],
   "suplidas": [
@@ -255413,6 +257489,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-205",
       "Artículo 205. Normas supletorias."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-18",
+      "Artículo 18. Normas supletorias."
     ]
   ],
   "suscitaran": [
@@ -256233,6 +258315,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-9",
       "Artículo 9. Principios del Sistema de Ciencia, Tecnolog"
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title7",
+      "art-99",
+      "Artículo 99. Reparos y reclamaciones."
     ]
   ],
   "subsidencia": [
@@ -256901,6 +258989,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-6",
       "Artículo 6. Venta de bebidas alcohólicas."
+    ],
+    [
+      "BOE-A-2025-2146",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "subinspeccion": [
@@ -257041,6 +259135,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title8",
       "art-100",
       "Artículo 100. Inspección autonómica en materia de vivie"
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title4",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title4",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "subconceptos": [
@@ -257267,6 +259373,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-54",
       "Artículo 54. Transferencias de crédito."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title5",
+      "art-62",
+      "Artículo 62. Créditos extraordinarios y suplementos."
     ]
   ],
   "superandose": [
@@ -257465,6 +259577,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-124",
       "Artículo 124. Discrepancias."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title7",
+      "art-101",
+      "Artículo 101. Discrepancia."
     ]
   ],
   "suicidio": [
@@ -258981,6 +261099,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title8",
       "art-126",
       "Artículo 126. Subrogación en los derechos y las obligac"
+    ],
+    [
+      "BOE-A-2020-615",
+      "title2",
+      "art-103",
+      "Artículo 103. Objeto y normas generales."
     ]
   ],
   "supondria": [
@@ -259711,6 +261835,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-133",
       "Artículo 133. Formas de explotación de los bienes o der"
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-27",
+      "Artículo 27. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-170",
+      "Artículo 170. Modificación de las condiciones de adjudi"
     ]
   ],
   "suspensivas": [
@@ -259963,6 +262099,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-78",
       "Artículo 78. Concurrencia de procedimientos."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title10",
+      "art-80",
+      "Artículo 80. Incoación de diligencias."
     ]
   ],
   "subarrendamiento": [
@@ -261009,6 +263151,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-31",
       "Artículo 31. Elementos contrarios a la memoria democrát"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title8",
+      "art-108",
+      "Artículo 108. Infracciones graves."
     ]
   ],
   "suscitados": [
@@ -261071,6 +263219,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-10",
       "Artículo 10. Deberes."
+    ],
+    [
+      "BOE-A-2011-2544",
+      "title2",
+      "art-26",
+      "Artículo 26. Secretarías generales."
     ]
   ],
   "subarrendador": [
@@ -261497,6 +263651,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-92",
       "Artículo 92. Suelo no urbanizable."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-53",
+      "Artículo 53. Ordenación urbanística estructural."
     ]
   ],
   "subconjunto": [
@@ -262201,6 +264361,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-23",
       "Artículo 23. Información previa de las empresas prestad"
+    ],
+    [
+      "BOE-A-1985-2431",
+      "title3",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1985-2431",
+      "title3",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "subedificacion": [
@@ -262917,6 +265089,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-28",
       "Artículo 28. Modificación de autorizaciones."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-60",
+      "Artículo 60. Gastos subvencionables y no subvencionable"
     ]
   ],
   "subdivision": [
@@ -263321,6 +265499,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-42",
       "Artículo 42. Bienes y derechos destinados a la prestaci"
+    ],
+    [
+      "BOE-A-1998-23234",
+      "title3",
+      "art-35",
+      "Artículo 35. Habilitación de créditos."
     ]
   ],
   "sufrimiento": [
@@ -263905,6 +266089,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-61",
       "Artículo 61. Deberes del/de la cazador/a."
+    ],
+    [
+      "BOE-A-2003-13618",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
     ]
   ],
   "sufrimientos": [
@@ -264171,6 +266361,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title9",
       "art-43",
       "Artículo 43. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-13618",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de la violencia de género y ámbi"
+    ],
+    [
+      "BOE-A-2010-14848",
+      "title4",
+      "art-23",
+      "Artículo 23. Atención sociosanitaria."
     ]
   ],
   "substancial": [
@@ -264355,6 +266557,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title12",
       "art-120",
       "Artículo 120. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-148",
+      "Artículo 148. Tarifas."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title8",
+      "art-151",
+      "Artículo 151. Cuota."
     ]
   ],
   "subdividira": [
@@ -264863,6 +267077,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-61",
       "Artículo 61. Sueltas."
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title3",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title6",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "sujeciones": [
@@ -265289,6 +267515,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del Decreto Legislativo 1/2004"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-229",
+      "Artículo 229. Tasa T-4. Pesca fresca."
     ]
   ],
   "subactividad": [
@@ -266091,6 +268323,30 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-63",
       "Artículo 63. Responsabilidad."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title8",
+      "art-106",
+      "Artículo 106. Responsabilidad por las infracciones."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title5",
+      "art-111",
+      "Artículo 111. Sanciones."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title3",
+      "art-15",
+      "Artículo 15. Responsables."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-167",
+      "Artículo 167. Responsables subsidiarios."
     ]
   ],
   "suscitara": [
@@ -266275,6 +268531,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-92",
       "Artículo 92. Especialidades del proyecto de actuación."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-180",
+      "Artículo 180. Bienes de dominio y uso o servicio públic"
     ]
   ],
   "sufragando": [
@@ -266651,6 +268913,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-130",
       "Artículo 130. Derecho de superficie."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title4",
+      "art-128",
+      "Artículo 128. Constitución y concesión del derecho de s"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title4",
+      "art-129",
+      "Artículo 129. Extinción del derecho de superficie."
     ]
   ],
   "sufragandolas": [
@@ -267081,6 +269355,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-128",
       "Artículo 128. Procedimiento previo a la expropiación po"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-47",
+      "Artículo 47. Reparcelación económica."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-184",
+      "Artículo 184. Expropiación en los casos de incumplimien"
     ]
   ],
   "suprayacente": [
@@ -267489,6 +269775,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 7/1996, de 15 de ene"
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-52",
+      "Artículo 52. Ámbito de aplicación."
     ]
   ],
   "sustentarse": [
@@ -268859,6 +271151,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title3",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "subalternos": [
@@ -269407,6 +271711,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-55",
       "Artículo 55. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title8",
+      "art-108",
+      "Artículo 108. Infracciones graves."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title8",
+      "art-109",
+      "Artículo 109. Infracciones muy graves."
     ]
   ],
   "substituiran": [
@@ -269577,6 +271893,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title8",
       "art-111",
       "Artículo 111. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title2",
+      "art-27",
+      "Artículo 27. Inversiones sobre las infraestructuras que"
     ]
   ],
   "substitutiva": [
@@ -270043,6 +272365,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-80",
       "Artículo 80. Faltas graves."
+    ],
+    [
+      "BOE-A-2003-13618",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-52",
+      "Artículo 52. Superioridad de la ordenación del territor"
     ]
   ],
   "subalterna": [
@@ -270363,6 +272697,30 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-38",
       "Artículo 38. Tasa por la prestación de servicios admini"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-31",
+      "Artículo 31. Hecho imponible."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-33",
+      "Artículo 33. Devengo."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-35",
+      "Artículo 35. Exenciones."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-35-bis",
+      "Artículo 35 bis. Autoliquidación y pago."
     ]
   ],
   "subdito": [
@@ -271027,6 +273385,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "susodichos": [
@@ -272637,6 +275001,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title11",
       "art-129",
       "Artículo 129. Calidad normativa de las universidades pú"
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-9",
+      "Artículo 9. Calificación previa del proyecto de estatut"
     ]
   ],
   "subdirectora": [
@@ -273629,6 +275999,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-69",
       "Artículo 69. Funciones contenciosas."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-47",
+      "Artículo 47. Requisitos específicos de las personas ben"
     ]
   ],
   "sustituyendolos": [
@@ -275537,6 +277913,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-22",
       "Artículo 22. Composición, funcionamiento y facultades."
+    ],
+    [
+      "BOE-A-2004-741",
+      "title1",
+      "art-6-bis",
+      "Artículo 6 bis. Potestad sancionadora."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title6",
+      "art-77",
+      "Artículo 77. Cuota."
     ]
   ],
   "suicidas": [
@@ -275673,6 +278061,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-33",
       "Artículo 33. Refugios de fauna."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones generales."
     ]
   ],
   "sustentaron": [
@@ -276071,6 +278465,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-4-8",
       "Artículo 4.1-8 Determinación del precio básico (Pb) de "
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-148-3",
+      "Artículo 148 quinto. Tarifas."
     ]
   ],
   "surgira": [
@@ -276939,6 +279339,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por la prestación de servicios de aná"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones generales."
     ]
   ],
   "substituida": [
@@ -277515,6 +279921,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por la prestación de servicios de aná"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "supedita": [
@@ -278127,6 +280545,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-24",
       "Artículo 24. Reservas de caza."
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title2",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "suponerle": [
@@ -278587,6 +281011,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-89",
       "Artículo 89. Aportaciones de los miembros."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title4",
+      "art-128",
+      "Artículo 128. Constitución y concesión del derecho de s"
     ]
   ],
   "suaves": [
@@ -278963,6 +281393,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "sublimados": [
@@ -279009,6 +281445,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "sulfuroso": [
@@ -279933,6 +282375,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-116",
       "Artículo 116. Porcentajes de pérdidas admisibles en los"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "subcapas": [
@@ -280109,6 +282557,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-56",
       "Artículo 56. Instrumentos de valoración."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title4",
+      "art-43",
+      "Artículo 43. Obligaciones de las personas operadoras al"
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title5",
+      "art-26",
+      "Artículo 26. Procedimiento abreviado de aprobación conv"
     ]
   ],
   "suizas": [
@@ -280253,6 +282713,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-3",
       "Artículo 3. Exclusiones."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-156-4",
+      "Artículo 156 sexto. Hecho imponible."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-119",
+      "Artículo 119. Hecho imponible."
     ]
   ],
   "sustanciados": [
@@ -280301,6 +282773,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-55",
       "Artículo 55. Organización de la estructura de los porta"
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-41",
+      "Artículo 41. Sitios utilizados bajo la denominación «.e"
     ]
   ],
   "substituye": [
@@ -281019,6 +283497,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-17",
       "Artículo 17. Nombramiento y cese de los miembros del Go"
+    ],
+    [
+      "BOE-A-2002-977",
+      "title3",
+      "art-34",
+      "Artículo 34. Requisitos de los botiquines."
     ]
   ],
   "subfiador": [
@@ -281463,6 +283947,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-4",
       "Artículo 4. Competencias de la Comunidad Autónoma."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-24",
+      "Artículo 24. Información relativa a ordenación del terr"
     ]
   ],
   "subprograma": [
@@ -281831,6 +284321,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-18",
       "Artículo 18. Pagos."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-80",
+      "Artículo 80. Financiación."
     ]
   ],
   "submedidas": [
@@ -282003,6 +284499,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title9",
       "art-180",
       "Artículo 180. Información previa a facilitar a los clie"
+    ],
+    [
+      "BOE-A-2022-951",
+      "title2",
+      "art-8",
+      "Artículo 8. Ejercicio de competencias por las administr"
     ]
   ],
   "suplantaciones": [
@@ -282039,6 +284541,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-426-51",
       "Artículo 426-51. Fideicomiso de residuo."
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title4",
+      "art-70",
+      "Artículo 70."
     ]
   ],
   "sumir": [
@@ -284637,6 +287145,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title6",
+      "art-38",
+      "Artículo 38. Requisitos previos para los actos de dispo"
     ]
   ],
   "supradichas": [
@@ -284833,6 +287347,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-60",
       "Artículo 60. Funciones."
+    ],
+    [
+      "BOE-A-2025-2146",
+      "title2",
+      "art-9",
+      "Artículo 9. Funciones."
     ]
   ],
   "sucedio": [
@@ -285459,6 +287979,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-37",
       "Artículo 37. Deber de comunicación."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title4",
+      "art-38",
+      "Artículo 38. Beneficios."
     ]
   ],
   "substituirlo": [
@@ -285515,6 +288041,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "suponia": [
@@ -285801,6 +288333,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-4",
       "Artículo 4. Reducción excepcional y temporal del tipo d"
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-21",
+      "Artículo 21. Información relativa a convenios de colabo"
     ]
   ],
   "subsp": [
@@ -285995,6 +288533,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-86",
       "Artículo 86. Retenciones a practicar a las Entidades lo"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title10",
+      "art-90",
+      "Artículo 90. Importes de las sanciones y destino."
     ]
   ],
   "sustituyendolas": [
@@ -287407,6 +289951,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-10",
       "Artículo 10. Régimen sancionador."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-156-4",
+      "Artículo 156 sexto. Hecho imponible."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-119",
+      "Artículo 119. Hecho imponible."
     ]
   ],
   "surtida": [
@@ -287471,6 +290027,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-68",
       "Artículo 68. Provisión de puestos de trabajo mediante c"
+    ],
+    [
+      "BOE-A-2015-8272",
+      "title2",
+      "art-9",
+      "Artículo 9. Investigación exploratoria de la calidad de"
     ]
   ],
   "subpartes": [
@@ -288765,6 +291327,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-35",
       "Artículo 35. Sistema integrado de marcas de destino."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title2",
+      "art-4",
+      "Artículo 4. La política turística."
     ]
   ],
   "subparcela": [
@@ -288933,6 +291501,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title11",
       "art-279",
       "Artículo 279. Legalización de actuaciones con disconfor"
+    ],
+    [
+      "BOE-A-2022-951",
+      "title4",
+      "art-49",
+      "Artículo 49. Licencia de actividad clasificada."
+    ],
+    [
+      "BOE-A-2022-951",
+      "title4",
+      "art-59",
+      "Artículo 59. Modificación de la actividad."
     ]
   ],
   "subtitulaciones": [
@@ -289369,6 +291949,30 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title8",
       "art-240",
       "Artículo 240. Extinción."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-54",
+      "Artículo 54. Red dotacional de sistemas generales."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-78",
+      "Artículo 78. Estándares mínimos para reserva de terreno"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title4",
+      "art-116",
+      "Artículo 116. Enajenación de bienes. Concurso."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title4",
+      "art-130",
+      "Artículo 130. Régimen del derecho de superficie sobre l"
     ]
   ],
   "suprarregionales": [
@@ -289525,6 +292129,54 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ]
+  ],
+  "sustituyesen": [
+    [
+      "BOE-A-1999-23410",
+      "title4",
+      "art-38",
+      "Artículo 38. Beneficios."
+    ]
+  ],
+  "sucederlas": [
+    [
+      "BOE-A-2022-8187",
+      "title3",
+      "art-49",
+      "Artículo 49. Composición y estatuto personal."
+    ]
+  ],
+  "succion": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
+    ]
+  ],
+  "suspresion": [
+    [
+      "BOE-A-1989-15374",
+      "title6",
+      "art-44",
+      "Artículo 44."
+    ]
+  ],
+  "supercopas": [
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-127",
+      "Artículo 127. Cuota."
+    ]
+  ],
+  "subsidiaridad": [
+    [
+      "BOE-A-2016-4171",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores del régimen local y de "
     ]
   ]
 };

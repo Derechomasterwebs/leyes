@@ -3765,6 +3765,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2002-7771",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias del Consejo de Administración."
     ]
   ],
   "tarifario": [
@@ -4523,6 +4529,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-53",
       "Artículo 53. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-43",
+      "Artículo 43. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-60",
+      "Artículo 60. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2002-7771",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias y funciones."
     ]
   ],
   "tasa": [
@@ -10473,6 +10497,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-60",
       "Artículo 60. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-194",
+      "Artículo 194. Proyectos de urbanización."
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title3",
+      "art-24",
+      "Artículo 24. Garantía de financiación en los supuestos "
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title6",
+      "art-65",
+      "Artículo 65. Reclamaciones ante el órgano competente en"
     ]
   ],
   "tablon": [
@@ -11737,6 +11779,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-21",
       "Artículo 21. Información pública e informe de las admin"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title10",
+      "art-87",
+      "Artículo 87. Notificación de los actos administrativos "
     ]
   ],
   "tasacion": [
@@ -14067,6 +14115,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-44",
       "Artículo 44. Áreas territoriales de prestación conjunta"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-43",
+      "Artículo 43. Tarifas."
     ]
   ],
   "tabaquica": [
@@ -15195,6 +15249,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-68",
       "Artículo 68. Utilización de medios propios."
+    ],
+    [
+      "BOE-A-2002-7771",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias del Consejo de Administración."
     ]
   ],
   "tardar": [
@@ -17195,6 +17255,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-87",
       "Artículo 87. Financiación de las actuaciones de iniciat"
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title6",
+      "art-60",
+      "Artículo 60. Reutilización de la información."
     ]
   ],
   "tasadora": [
@@ -17547,6 +17613,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-118",
       "Artículo 118. Tasación conjunta: tramitación, aprobació"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-179",
+      "Artículo 179. Procedimiento de tasación conjunta."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title3",
+      "art-11",
+      "Artículo 11. Hecho imponible."
     ]
   ],
   "tarifa": [
@@ -18739,6 +18817,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-3",
       "Artículo 3. Definición y manifestaciones de la violenci"
+    ],
+    [
+      "BOE-A-2003-13618",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
     ]
   ],
   "tasador": [
@@ -19181,6 +19265,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-30",
       "Artículo 30. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title8",
+      "art-108",
+      "Artículo 108. Infracciones graves."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-113",
+      "Artículo 113. Tarifas."
     ]
   ],
   "tanques": [
@@ -19819,6 +19915,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-8",
       "Artículo 8. Derechos y deberes agrarios de los propieta"
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-51",
+      "Artículo 51. Hecho imponible."
     ]
   ],
   "tarjetas": [
@@ -22261,6 +22363,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-85",
       "Artículo 85. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-28",
+      "Artículo 28. Usos y actividades."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title6",
+      "art-207",
+      "Artículo 207. Actos sujetos a licencia urbanística."
     ]
   ],
   "tampones": [
@@ -23201,6 +23315,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-33",
       "Artículo 33. Infracciones graves."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-152",
+      "Artículo 152. Cuota."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-113",
+      "Artículo 113. Cuota."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-170",
+      "Artículo 170. Cuota tributaria."
     ]
   ],
   "tarjeta": [
@@ -26881,6 +27013,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-68",
       "Artículo 68. Estímulo de las actividades económicas."
+    ],
+    [
+      "BOE-A-2025-590",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2025-590",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito."
+    ],
+    [
+      "BOE-A-2025-590",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2025-590",
+      "title2",
+      "art-7",
+      "Artículo 7. Participación activa y autonomía profesiona"
     ]
   ],
   "tamanos": [
@@ -27027,6 +27183,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-20",
       "Artículo 20. Comisión para el Impulso Demográfico."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title7",
+      "art-85",
+      "Artículo 85. Composición del Consejo Vasco de Políticas"
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title7",
+      "art-89",
+      "Artículo 89. Designación de los miembros del nivel inst"
     ]
   ],
   "tacticos": [
@@ -28227,6 +28401,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-45",
       "Artículo 45. De la condición de los municipios mineros."
+    ],
+    [
+      "BOE-A-2025-590",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito."
     ]
   ],
   "tablados": [
@@ -30215,6 +30395,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-2",
       "Artículo 2. Normas subsidiarias y complementarias de pl"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-80",
+      "Artículo 80. Estándares y cuantías mínimas de viviendas"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title5",
+      "art-21",
+      "Artículo 21. Tipos de vivienda de protección pública."
     ]
   ],
   "tactico": [
@@ -30517,6 +30709,36 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-217",
       "Artículo 217."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-80",
+      "Artículo 80. Estándares y cuantías mínimas de viviendas"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title5",
+      "art-21",
+      "Artículo 21. Tipos de vivienda de protección pública."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title6",
+      "art-25",
+      "Artículo 25. Precio o renta de las viviendas de protecc"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title10",
+      "art-84",
+      "Artículo 84. Infracciones graves."
     ]
   ],
   "taras": [
@@ -30773,6 +30995,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-45",
       "Artículo 45. Devengo."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-80",
+      "Artículo 80. Estándares y cuantías mínimas de viviendas"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title3",
+      "art-10",
+      "Artículo 10. De las competencias en materia de vivienda"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title5",
+      "art-20",
+      "Artículo 20. Viviendas de protección pública."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title6",
+      "art-30",
+      "Artículo 30. Concesión de la calificación y contenido m"
     ]
   ],
   "tasan": [
@@ -31415,6 +31661,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-36",
+      "Artículo 36. Las rifas, tómbolas y combinaciones aleato"
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title6",
+      "art-76",
+      "Artículo 76. Cuota íntegra."
     ]
   ],
   "tarifarios": [
@@ -31639,6 +31897,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-4",
       "Artículo 4. Procedimiento para la tramitación de la com"
+    ],
+    [
+      "BOE-A-2002-7771",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias y funciones."
     ]
   ],
   "taurina": [
@@ -33843,6 +34107,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title8",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title2",
+      "art-9",
+      "Artículo 9. Pago."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title2",
+      "art-20",
+      "Artículo 20. Pago."
     ]
   ],
   "tarifacion": [
@@ -34007,6 +34283,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-20",
       "Artículo 20. Tasa sobre juegos de suerte, envite o azar"
+    ],
+    [
+      "BOE-A-1985-2431",
+      "title3",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "tasarse": [
@@ -34333,6 +34615,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-tercero-modificacion-del-real-decreto-1164-2001-de-",
       "Artículo tercero. Modificación del Real Decreto 1164/20"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
     ]
   ],
   "tardio": [
@@ -35387,6 +35675,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-90",
       "Artículo 90. Infracciones graves."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-113",
+      "Artículo 113. Tarifas."
     ]
   ],
   "tanque": [
@@ -36865,6 +37159,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-26",
       "Artículo 26. Tasa por la prestación de servicios admini"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-109",
+      "Artículo 109. Tarifas."
     ]
   ],
   "taludes": [
@@ -38037,6 +38337,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-47",
       "Artículo 47. Régimen general y competencia."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title6",
+      "art-238",
+      "Artículo 238. Infracciones en materia de medio ambiente"
     ]
   ],
   "tablero": [
@@ -38329,6 +38635,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title13",
       "art-231",
       "Artículo 231. Cuota tributaria."
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title6",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "taquigrafia": [
@@ -38961,6 +39273,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-136",
       "Artículo 136."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-239",
+      "Artículo 239. Cuota."
     ]
   ],
   "tacografos": [
@@ -39653,6 +39971,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-44",
       "Artículo 44. Áreas territoriales de prestación conjunta"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-43",
+      "Artículo 43. Tarifas."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title8",
+      "art-136",
+      "Artículo 136. Elementos cuantitativos de la tasa."
     ]
   ],
   "taradas": [
@@ -39685,6 +40015,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones y denominaciones."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "tabla1": [
@@ -39755,6 +40097,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-7",
       "Artículo 7. Presentación."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title3",
+      "art-21",
+      "Artículo 21. Accesibilidad y claridad de la identificac"
     ]
   ],
   "tarjetamovimientoequina": [
@@ -40397,6 +40745,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-265",
       "Artículo 265. Cuota tributaria."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-39",
+      "Artículo 39. Tarifas."
     ]
   ],
   "tartrectomias": [
@@ -40503,6 +40857,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-3-8",
       "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "tartarico": [
@@ -40565,6 +40925,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title29",
       "art-29-23",
       "Artículo 29.3-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-163",
+      "Artículo 163. Cuota."
     ]
   ],
   "tanatologica": [
@@ -40961,6 +41327,46 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por la prestación de servicios de aná"
+    ]
+  ],
+  "tarifara": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-34",
+      "Artículo 34. Tarifas."
+    ]
+  ],
+  "tallado": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
+    ]
+  ],
+  "tabliabue": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
+    ]
+  ],
+  "taex": [
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-20",
+      "Artículo 20. Documentación que debe acompañar a la soli"
+    ]
+  ],
+  "talado": [
+    [
+      "BOE-A-2011-17400",
+      "title6",
+      "art-238",
+      "Artículo 238. Infracciones en materia de medio ambiente"
     ]
   ]
 };

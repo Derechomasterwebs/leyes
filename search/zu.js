@@ -333,6 +333,12 @@ window.BOE_SEARCH_SHARDS["zu"] = {
       "title1",
       "art-72",
       "Artículo 72. Hecho imponible."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title8",
+      "art-143",
+      "Artículo 143. Hecho imponible."
     ]
   ],
   "zujar": [
@@ -395,6 +401,12 @@ window.BOE_SEARCH_SHARDS["zu"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-235",
+      "Artículo 235. Tasa por ocupación privativa y utilizació"
     ]
   ],
   "zumarraga": [
@@ -449,6 +461,22 @@ window.BOE_SEARCH_SHARDS["zu"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "zuberoa": [
+    [
+      "BOE-A-2016-4171",
+      "title8",
+      "art-107",
+      "Artículo 107. Colaboración interterritorial."
+    ]
+  ],
+  "zuzenean": [
+    [
+      "BOE-A-2015-7802",
+      "title10",
+      "art-87",
+      "Artículo 87. Notificación de los actos administrativos "
     ]
   ]
 };

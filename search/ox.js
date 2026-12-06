@@ -435,6 +435,12 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title7",
       "art-115",
       "Artículo 115. Objeto, finalidad y definiciones."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
     ]
   ],
   "oxido": [
@@ -647,6 +653,18 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "oxigeno": [
@@ -991,6 +1009,18 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-47",
+      "Artículo 47. Cuota del canon de gestión de depuradoras "
     ]
   ],
   "oxidante": [
@@ -1197,6 +1227,12 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title4",
       "art-56",
       "Artículo 56. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-46",
+      "Artículo 46. Tipo de gravamen."
     ]
   ],
   "oxofragmentable": [
@@ -1283,6 +1319,14 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "oxigenada": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ]
 };

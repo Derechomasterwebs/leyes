@@ -12661,6 +12661,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-50",
       "Artículo 50. Tasa de expedición de material de informac"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-228",
+      "Artículo 228. Tasa T-3. Mercancías."
     ]
   ],
   "negociaciones": [
@@ -14319,6 +14325,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-64",
       "Artículo 64. Uso y tenencia de perros de caza y aves de"
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-48",
+      "Artículo 48. Funcionamiento del consejo rector."
     ]
   ],
   "negociados": [
@@ -16245,6 +16257,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-154",
       "Artículo 154. Pactos y acuerdos."
+    ],
+    [
+      "BOE-A-2020-2113",
+      "title4",
+      "art-60",
+      "Artículo 60. Normas específicas en materia de retribuci"
     ]
   ],
   "negociacion": [
@@ -24467,6 +24485,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-59",
       "Artículo 59. Licencias. Validez y clases."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title6",
+      "art-90",
+      "Artículo 90. Situación de los fondos de las entidades p"
     ]
   ],
   "negociadores": [
@@ -25123,6 +25147,42 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-7",
       "Artículo 7. Colectivos de protección especial."
+    ],
+    [
+      "BOE-A-2026-3013",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-2003-11271",
+      "title4",
+      "art-12",
+      "Artículo 12. De las personas adultas."
+    ],
+    [
+      "BOE-A-2020-2113",
+      "title4",
+      "art-57",
+      "Artículo 57. Financiación de centros concertados."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-17",
+      "Artículo 17. Calificación de suelos con destino a aloja"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title5",
+      "art-23",
+      "Artículo 23. Alojamientos dotacionales."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-37",
+      "Artículo 37. Concepto de establecimientos de alojamient"
     ]
   ],
   "negociara": [
@@ -25477,6 +25537,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-36",
       "Artículo 36. Funciones de la dirección de la Oficina de"
+    ],
+    [
+      "BOE-A-2025-2146",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios estadísticos."
+    ],
+    [
+      "BOE-A-2025-2146",
+      "title1",
+      "art-5",
+      "Artículo 5. Calidad estadística."
     ]
   ],
   "negocian": [
@@ -32411,6 +32483,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-64",
       "Artículo 64. Uso y tenencia de perros de caza y aves de"
+    ],
+    [
+      "BOE-A-2025-590",
+      "title2",
+      "art-6",
+      "Artículo 6. Pluralidad y universalidad culturales."
+    ],
+    [
+      "BOE-A-2025-590",
+      "title2",
+      "art-11",
+      "Artículo 11. Plan de accesibilidad y de inclusión cultu"
+    ],
+    [
+      "BOE-A-2025-590",
+      "title2",
+      "art-16",
+      "Artículo 16. Formación."
     ]
   ],
   "negar": [
@@ -32985,6 +33075,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-98",
       "Artículo 98. Régimen jurídico de los valores representa"
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title4",
+      "art-35",
+      "Artículo 35. Suscripción y transmisión."
     ]
   ],
   "negociadas": [
@@ -33185,6 +33281,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-15",
       "Artículo 15. Valores representativos de la participació"
+    ],
+    [
+      "BOE-A-2011-2544",
+      "title3",
+      "art-42",
+      "Artículo 42. Fase intermedia."
+    ],
+    [
+      "BOE-A-2011-2544",
+      "title4",
+      "art-58",
+      "Artículo 58. Personal: aspectos generales."
     ]
   ],
   "neutralizacion": [
@@ -34613,6 +34721,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-151",
       "Artículo 151. Premio."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title8",
+      "art-109",
+      "Artículo 109. Infracciones muy graves."
     ]
   ],
   "negrita": [
@@ -34683,6 +34797,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-176",
+      "Artículo 176. Tarifa."
     ]
   ],
   "negociantes": [
@@ -35241,6 +35361,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-26",
       "Artículo 26. Actas."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title2",
+      "art-103",
+      "Artículo 103. Objeto y normas generales."
     ]
   ],
   "neutros": [
@@ -37047,6 +37173,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
     ]
   ],
   "necesitado": [
@@ -37491,6 +37623,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-40",
       "Artículo 40. Otros residuos no peligrosos generados en "
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-43",
+      "Artículo 43. Tarifas."
     ]
   ],
   "network": [
@@ -38149,6 +38287,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title33",
       "art-502",
       "Artículo 502."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title10",
+      "art-84",
+      "Artículo 84. Infracciones graves."
     ]
   ],
   "neutralizadas": [
@@ -40185,6 +40329,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-31",
       "Artículo 31. Modificación del capítulo IV del título IV"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-113",
+      "Artículo 113. Tarifas."
     ]
   ],
   "necesidaddeautorizacion": [
@@ -40597,6 +40747,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-113",
+      "Artículo 113. Tarifas."
     ]
   ],
   "neonata": [
@@ -40667,6 +40823,14 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-83",
       "Artículo 83. Servicios para las personas mayores en el "
+    ]
+  ],
+  "nervadas": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
     ]
   ]
 };

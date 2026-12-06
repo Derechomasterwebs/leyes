@@ -791,6 +791,12 @@ window.BOE_SEARCH_SHARDS["nc"] = {
       "title3",
       "art-41",
       "Artículo 41. Tasa por servicios sanitarios."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-199",
+      "Artículo 199. Cuota."
     ]
   ],
   "nc2710": [

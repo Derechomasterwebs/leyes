@@ -449,6 +449,12 @@ window.BOE_SEARCH_SHARDS["pm"] = {
       "title3",
       "art-44",
       "Artículo 44. Tasa por servicios de extinción de incendi"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-43",
+      "Artículo 43. Tarifas."
     ]
   ],
   "pmv": [

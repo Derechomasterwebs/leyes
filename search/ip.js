@@ -451,6 +451,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title2",
       "art-66",
       "Artículo 66. Precio de venta o renta."
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-40",
+      "Artículo 40. Bonificaciones y exenciones."
     ]
   ],
   "iprem": [
@@ -1167,6 +1173,30 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title4",
       "art-17",
       "Artículo 17. Seguros de vida y rentas temporales o vita"
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-20",
+      "Artículo 20. Reducción en las donaciones dinerarias de "
+    ],
+    [
+      "BOE-A-2017-490",
+      "title2",
+      "art-16",
+      "Artículo 16. Comedores escolares."
+    ],
+    [
+      "BOE-A-2017-490",
+      "title3",
+      "art-17",
+      "Artículo 17. Definición de situación de vulnerabilidad "
+    ],
+    [
+      "BOE-A-2017-490",
+      "title3",
+      "art-24",
+      "Artículo 24. Cesión y uso de viviendas desocupadas."
     ]
   ],
   "ipeem": [

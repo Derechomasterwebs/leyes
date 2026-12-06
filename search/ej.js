@@ -9527,6 +9527,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title10",
       "art-82",
       "Artículo 82. Prescripción."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title6",
+      "art-51",
+      "Artículo 51. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title3",
+      "art-160",
+      "Artículo 160. Sanciones cooperativas."
     ]
   ],
   "ejercitar": [
@@ -14015,6 +14027,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-95",
       "Artículo 95. Ejecutividad de la resolución sancionadora"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-88",
+      "Artículo 88. Efectos de la aprobación o, en su caso, re"
+    ],
+    [
+      "BOE-A-2015-8272",
+      "title5",
+      "art-34",
+      "Artículo 34. Contenido de la resolución que declara la "
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title7",
+      "art-110",
+      "Artículo 110. Ejecutividad de las sanciones."
     ]
   ],
   "ejes": [
@@ -14719,6 +14749,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-13",
       "Artículo 13. Planeamiento de la defensa frente a los in"
+    ],
+    [
+      "BOE-A-2017-490",
+      "title2",
+      "art-7",
+      "Artículo 7. Ayudas de urgencia."
     ]
   ],
   "eje": [
@@ -15483,6 +15519,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-20-bis",
       "Artículo 20 bis. Redes primarias de fajas de gestión de"
+    ],
+    [
+      "BOE-A-2026-3013",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2003-11271",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios de la Educación y Formación Perm"
     ]
   ],
   "ejecutiva": [
@@ -24721,6 +24775,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-57",
       "Artículo 57. Definición de cazador/a."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title2",
+      "art-154",
+      "Artículo 154. Grupos cooperativos."
     ]
   ],
   "ejercerlos": [
@@ -25253,6 +25313,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-65",
       "Artículo 65. Órganos competentes para la adquisición de"
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-20",
+      "Artículo 20. Inicio de la actividad turística."
     ]
   ],
   "ejecutarse": [
@@ -31105,6 +31171,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-9",
       "Artículo 9. Naturaleza y adscripción."
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title9",
+      "art-118",
+      "Artículo 118. Determinación de la participación en cada"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title9",
+      "art-65",
+      "Artículo 65. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title9",
+      "art-66",
+      "Artículo 66. Procedimiento para el ejercicio del tanteo"
     ]
   ],
   "ejecutoriedad": [
@@ -36675,6 +36759,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-86",
       "Artículo 86. Disposiciones comunes a las garantías."
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title4",
+      "art-22",
+      "Artículo 22. Deber de conservación y rehabilitación edi"
     ]
   ],
   "ejecutaran": [
@@ -37795,6 +37885,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-22",
       "Artículo 22. Aprobación definitiva."
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title4",
+      "art-22",
+      "Artículo 22. Deber de conservación y rehabilitación edi"
+    ],
+    [
+      "BOE-A-2015-8272",
+      "title3",
+      "art-22",
+      "Artículo 22. Obligación de informar."
+    ],
+    [
+      "BOE-A-2015-8272",
+      "title5",
+      "art-39",
+      "Artículo 39. Resoluciones de exención."
     ]
   ],
   "ejecute": [
@@ -40579,6 +40687,30 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-18",
       "Artículo 18. Importe total del ajuste por impuestos dif"
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title4",
+      "art-86",
+      "Artículo 86."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-41",
+      "Artículo 41. Impugnación de acuerdos de la asamblea gen"
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-51",
+      "Artículo 51. Acciones de responsabilidad contra las per"
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title6",
+      "art-69",
+      "Artículo 69. Finalidad de la participación ciudadana y "
     ]
   ],
   "ejerciten": [
@@ -41295,6 +41427,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-5",
       "Artículo 5. Competencias de los entes locales."
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title4",
+      "art-62",
+      "Artículo 62."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-49",
+      "Artículo 49. Deberes de las personas administradoras."
     ]
   ],
   "ejercerlo": [
@@ -42491,6 +42635,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-73",
       "Artículo 73. Principios de actuación."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title8",
+      "art-111",
+      "Artículo 111. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title4",
+      "art-54",
+      "Artículo 54. Principios de actuación."
     ]
   ],
   "ejercientes": [
@@ -44163,6 +44319,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-90",
       "Artículo 90. Derecho de oposición de las personas acree"
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title5",
+      "art-79",
+      "Artículo 79. Coordinación de los procedimientos de auto"
     ]
   ],
   "ejercitase": [
@@ -46829,6 +46991,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-136",
       "Artículo 136. Organización urbanística de la Comunidad "
+    ],
+    [
+      "BOE-A-2003-13618",
+      "title4",
+      "art-27",
+      "Artículo 27. Funciones."
+    ],
+    [
+      "BOE-A-2003-13618",
+      "title4",
+      "art-28",
+      "Artículo 28. Funciones."
+    ],
+    [
+      "BOE-A-2003-13618",
+      "title4",
+      "art-30",
+      "Artículo 30. Funciones."
     ]
   ],
   "ejecutor": [
@@ -47061,6 +47241,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-29",
       "Artículo 29. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-2002-7771",
+      "title3",
+      "art-13",
+      "Artículo 13. Relaciones con las empresas públicas prest"
     ]
   ],
   "ejerciere": [
@@ -47227,6 +47413,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title7",
+      "art-50",
+      "Artículo 50. Derechos de realojo y retorno."
     ]
   ],
   "ejecuto": [
@@ -47423,6 +47615,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-102",
       "Artículo 102. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-51",
+      "Artículo 51. Acciones de responsabilidad contra las per"
+    ],
+    [
+      "BOE-A-2020-615",
+      "title2",
+      "art-103",
+      "Artículo 103. Objeto y normas generales."
     ]
   ],
   "ejecutoras": [
@@ -48729,6 +48933,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title9",
       "art-230",
       "Artículo 230. Normas generales."
+    ],
+    [
+      "BOE-A-1995-11843",
+      "title1",
+      "art-4-sexies",
+      "Artículo 4 sexies. Subvenciones gestionadas."
     ]
   ],
   "ejercito": [
@@ -49799,6 +50009,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-28-bis",
       "Artículo 28 bis. Remanentes no invertidos."
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title3",
+      "art-6",
+      "Artículo 6. De la renovación urbana."
     ]
   ],
   "ejercian": [
@@ -50031,6 +50247,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-25",
       "Artículo 25. Transparencia organizativa e institucional"
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-14",
+      "Artículo 14. Información institucional, organizativa y "
     ]
   ],
   "ejercitan": [
@@ -50093,6 +50315,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-272",
       "Artículo 272. Actividad de intermediación en materia de"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-136",
+      "Artículo 136. Bonificaciones."
     ]
   ],
   "ejeme": [

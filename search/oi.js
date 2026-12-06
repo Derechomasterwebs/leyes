@@ -4441,6 +4441,24 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title3",
       "art-57",
       "Artículo 57. Procedimiento de aprobación de los planes "
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-175",
+      "Artículo 175. Liberación de expropiaciones."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-179",
+      "Artículo 179. Procedimiento de tasación conjunta."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title6",
+      "art-224",
+      "Artículo 224. Operaciones de restauración de la ordenac"
     ]
   ],
   "oiran": [
@@ -4771,6 +4789,18 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title2",
       "art-6",
       "Artículo 6. Daños excluidos."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-103",
+      "Artículo 103. Tarifas."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-228",
+      "Artículo 228. Tasa T-3. Mercancías."
     ]
   ],
   "oirles": [

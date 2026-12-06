@@ -32,5 +32,31 @@ window.BOE_SEARCH_SHARDS["24"] = {
       "art-26",
       "Artículo 26. Fuentes de energía."
     ]
+  ],
+  "242a": [
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-18",
+      "Articulo 18. Financiación de las ayudas."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-29",
+      "Articulo 29. Financiación de las ayudas."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-39",
+      "Artículo 39. Financiación de las ayudas."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-50",
+      "Artículo 50. Financiación de las ayudas."
+    ]
   ]
 };

@@ -44,5 +44,13 @@ window.BOE_SEARCH_SHARDS["hp"] = {
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
+  ],
+  "hptlc": [
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-179",
+      "Artículo 179. Cuota."
+    ]
   ]
 };

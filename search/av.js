@@ -67,6 +67,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-228",
+      "Artículo 228. Tasa T-3. Mercancías."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-229",
+      "Artículo 229. Tasa T-4. Pesca fresca."
     ]
   ],
   "avituallamiento": [
@@ -327,6 +339,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del Decreto Legislativo 1/2004"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-104",
+      "Artículo 104. Exenciones."
     ]
   ],
   "avales": [
@@ -4287,6 +4305,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-93",
       "Artículo 93. Revocación y avocación de competencias."
+    ],
+    [
+      "BOE-A-2011-2544",
+      "title2",
+      "art-5",
+      "Artículo 5. Ejercicio de la competencia."
+    ],
+    [
+      "BOE-A-2011-2544",
+      "title2",
+      "art-7",
+      "Artículo 7. Avocación."
     ]
   ],
   "avocado": [
@@ -4519,6 +4549,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-57",
       "Artículo 57. Facultades de la Administración deportiva "
+    ],
+    [
+      "BOE-A-2011-2544",
+      "title2",
+      "art-7",
+      "Artículo 7. Avocación."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title7",
+      "art-96",
+      "Artículo 96. Principios."
+    ],
+    [
+      "BOE-A-1998-23234",
+      "title5",
+      "art-55",
+      "Artículo 55. La Intervención General."
     ]
   ],
   "avalada": [
@@ -5255,6 +5303,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-175",
       "Artículo 175. Competencias en el otorgamiento de avales"
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title4",
+      "art-42",
+      "Artículo 42. Beneficiarios."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title4",
+      "art-44",
+      "Artículo 44. Autorización legal."
     ]
   ],
   "avanza": [
@@ -5879,6 +5939,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-103",
       "Artículo 103. Competencia y procedimiento para el otorg"
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title4",
+      "art-42",
+      "Artículo 42. Beneficiarios."
     ]
   ],
   "avanzadas": [
@@ -6319,6 +6385,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-5",
       "Artículo 5. Servicios públicos digitales."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-14-septies",
+      "Artículo 14 septies. Deducción por gastos de formación "
     ]
   ],
   "avalista": [
@@ -6555,6 +6627,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-25",
       "Artículo 25. Conceptos no deducibles."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title4",
+      "art-43",
+      "Artículo 43. Obligaciones."
     ]
   ],
   "avances": [
@@ -8957,6 +9035,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title13",
       "art-221",
       "Artículo 221. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "aviacion": [
@@ -10467,6 +10551,36 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-42",
       "Artículo 42. Reserva de aparcamiento para las familias."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-14-septies",
+      "Artículo 14 septies. Deducción por gastos de formación "
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-51",
+      "Artículo 51. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-156-7",
+      "Artículo 156 noveno. Tarifas."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-171",
+      "Artículo 171. Resolución del convenio del programa de a"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title6",
+      "art-68",
+      "Artículo 68. Cuota."
     ]
   ],
   "avanzar": [
@@ -11165,6 +11279,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-31",
       "Artículo 31. Incremento de la inversión en políticas de"
+    ],
+    [
+      "BOE-A-2025-590",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-72",
+      "Artículo 72. Contribución para la educación y promoción"
     ]
   ],
   "averiguacion": [
@@ -18543,6 +18669,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidad y objetivos."
+    ],
+    [
+      "BOE-A-2026-943",
+      "title3",
+      "art-7",
+      "Artículo 7. Medidas de promoción del Tercer Sector de A"
     ]
   ],
   "avituallarse": [
@@ -19221,6 +19353,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-57",
       "Artículo 57. Límites de la indemnización."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-13",
+      "Artículo 13. Derechos y obligaciones de las empresas de"
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title6",
+      "art-46",
+      "Artículo 46. Infracciones leves."
     ]
   ],
   "averiadas": [
@@ -19517,6 +19661,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2002-7771",
+      "title2",
+      "art-8",
+      "Artículo 8. El Consejo de Administración."
     ]
   ],
   "avod": [
@@ -20317,6 +20467,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-61",
       "Artículo 61. Centros turísticos de recreo, deportivos, "
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title6",
+      "art-72",
+      "Artículo 72. Concepto y ámbito de aplicación."
     ]
   ],
   "avalan": [
@@ -20423,6 +20579,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-27",
       "Artículo 27. Empoderamiento y participación social de l"
+    ],
+    [
+      "BOE-A-2025-590",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
     ]
   ],
   "avisador": [
@@ -20827,6 +20989,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-7",
       "Artículo 7. Documentación."
+    ],
+    [
+      "BOE-A-2010-14848",
+      "title8",
+      "art-61",
+      "Artículo 61. Competencias en materia de investigación b"
     ]
   ],
   "aversion": [
@@ -21145,6 +21313,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-42",
       "Artículo 42. Tasa por inspecciones y controles sanitari"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-67",
+      "Artículo 67. Cuota tributaria de la tasa por inspeccion"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-170",
+      "Artículo 170. Cuota tributaria."
     ]
   ],
   "averigua": [
@@ -21483,6 +21663,22 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-38",
       "Artículo 38. Sello para establecimientos amigables con "
+    ]
+  ],
+  "avocante": [
+    [
+      "BOE-A-2011-2544",
+      "title2",
+      "art-7",
+      "Artículo 7. Avocación."
+    ]
+  ],
+  "avispas": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-156-4",
+      "Artículo 156 sexto. Hecho imponible."
     ]
   ]
 };

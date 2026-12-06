@@ -1077,6 +1077,12 @@ window.BOE_SEARCH_SHARDS["we"] = {
       "title3",
       "art-11",
       "Artículo 11. Mapa de fosas."
+    ],
+    [
+      "BOE-A-2025-2146",
+      "title3",
+      "art-26",
+      "Artículo 26. Difusión."
     ]
   ],
   "western": [
@@ -1131,6 +1137,14 @@ window.BOE_SEARCH_SHARDS["we"] = {
       "title9",
       "art-3-5",
       "Artículo 3. Generalidades."
+    ]
+  ],
+  "weber": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ]
 };

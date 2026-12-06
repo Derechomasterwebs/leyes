@@ -12513,6 +12513,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-38",
       "Artículo 38. Interacciones informales."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-8",
+      "Artículo 8. Control de acceso."
     ]
   ],
   "efectuara": [
@@ -18149,6 +18161,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title8",
       "art-106",
       "Artículo 106. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title3",
+      "art-20",
+      "Artículo 20. Suspensión del procedimiento de apremio."
     ]
   ],
   "efectue": [
@@ -23113,6 +23131,30 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-20",
       "Artículo 20. Derechos, concesiones mineras y proyectos "
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-5",
+      "Artículo 5. Publicidad, promoción, patrocinio y comunic"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-5",
+      "Artículo 5. Forma de presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title5",
+      "art-48",
+      "Artículo 48. Devengo."
+    ],
+    [
+      "BOE-A-2002-977",
+      "title2",
+      "art-11",
+      "Artículo 11. Registro."
     ]
   ],
   "efectuarla": [
@@ -23673,6 +23715,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-133",
       "Artículo 133. Formas de explotación de los bienes o der"
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title2",
+      "art-11",
+      "Artículo 11. Otras medidas relacionadas con la ordenaci"
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title2",
+      "art-13",
+      "Artículo 13. Medidas relacionadas con la ordenación de "
     ]
   ],
   "eficazmente": [
@@ -24383,6 +24437,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-30",
       "Artículo 30. Medidas para la prevención, detección y tr"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones generales."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title7",
+      "art-68",
+      "Artículo 68. Organismos delegados de control."
     ]
   ],
   "eficientes": [
@@ -26757,6 +26823,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-88",
       "Artículo 88. Competencia y procedimiento."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title9",
+      "art-66",
+      "Artículo 66. Procedimiento para el ejercicio del tanteo"
     ]
   ],
   "efluente": [
@@ -26927,6 +26999,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title4",
+      "art-53",
+      "Artículo 53. Contenido específico para vertidos de agua"
     ]
   ],
   "efluentes": [
@@ -27517,6 +27595,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title9",
       "art-149",
       "Artículo 149. Medidas para evitar actos violentos, raci"
+    ],
+    [
+      "BOE-A-2022-951",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "efe": [
@@ -27669,6 +27753,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title11",
       "art-275",
       "Artículo 275. Actuaciones sin título habilitante o incu"
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title2",
+      "art-7",
+      "Artículo 7. Determinación de los entes públicos represe"
     ]
   ],
   "efimero": [
@@ -28299,6 +28389,14 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-66",
       "Artículo 66. Convenios con la Comunidad Autónoma."
+    ]
+  ],
+  "eflorescencias": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
     ]
   ]
 };

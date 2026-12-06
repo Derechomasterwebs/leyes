@@ -7081,6 +7081,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-46",
       "Artículo 46. Concesiones demaniales."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title2",
+      "art-134",
+      "Artículo 134. Régimen de las personas socias."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title8",
+      "art-139",
+      "Artículo 139. Devengo."
     ]
   ],
   "otorgue": [
@@ -10565,6 +10577,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title10",
       "art-77",
       "Artículo 77. Infracciones."
+    ],
+    [
+      "BOE-A-1995-11843",
+      "title1",
+      "art-11",
+      "Artículo 11. De los reintegros."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title5",
+      "art-105",
+      "Artículo 105. Protección de la legalidad urbanística."
     ]
   ],
   "otorgaron": [
@@ -11307,6 +11331,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-8",
       "Artículo 8. Las voluntades anticipadas."
+    ],
+    [
+      "BOE-A-2022-951",
+      "title4",
+      "art-28",
+      "Artículo 28. Transmisión de los títulos de intervención"
+    ],
+    [
+      "BOE-A-2022-951",
+      "title4",
+      "art-53",
+      "Artículo 53. Concesión de la licencia de actividad."
     ]
   ],
   "otorgandole": [
@@ -11531,6 +11567,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-78",
       "Artículo 78. Informe técnico y propuesta de adjudicació"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-184",
+      "Artículo 184. Expropiación en los casos de incumplimien"
     ]
   ],
   "otorgantes": [
@@ -12181,6 +12223,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-56",
       "Artículo 56. Rescate de las concesiones."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-12",
+      "Artículo 12. Escritura de constitución."
     ]
   ],
   "otorgaran": [
@@ -14983,6 +15031,24 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-171",
       "Artículo 171. Propuesta de reparto."
+    ],
+    [
+      "BOE-A-2022-951",
+      "title4",
+      "art-41",
+      "Artículo 41. Resolución."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title1",
+      "art-7",
+      "Artículo 7. Principio de coherencia de la ordenación ur"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title6",
+      "art-32",
+      "Artículo 32. Procedimiento de adjudicación de las vivie"
     ]
   ],
   "otorgaren": [
@@ -15403,6 +15469,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-63",
       "Artículo 63. Repercusión del canon."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-65",
+      "Artículo 65. Repercusión del canon de gestión de depura"
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title3",
+      "art-18",
+      "Artículo 18. Incentivos por implantación, sustitución y"
     ]
   ],
   "otc": [
@@ -15947,6 +16025,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title6",
       "art-47",
       "Artículo 47. Principios generales."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title7",
+      "art-50",
+      "Artículo 50. Derechos de realojo y retorno."
     ]
   ],
   "otorgaba": [
@@ -16143,6 +16227,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-12",
       "Artículo 12. Exención del pago del canon del agua y del"
+    ],
+    [
+      "BOE-A-2020-8751",
+      "title5",
+      "art-30",
+      "Artículo 30. Finalidad."
     ]
   ],
   "otonales": [

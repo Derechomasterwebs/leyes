@@ -86,5 +86,21 @@ window.BOE_SEARCH_SHARDS["sl"] = {
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
+  ],
+  "slake": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
+    ]
+  ],
+  "slt": [
+    [
+      "BOE-A-2020-8751",
+      "title2",
+      "art-4",
+      "Artículo 4. Finalidad de la prestación."
+    ]
   ]
 };

@@ -4203,6 +4203,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-45",
       "Artículo 45. Zonas de caza permanente."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title2",
+      "art-155",
+      "Artículo 155. Cooperativas mixtas."
     ]
   ],
   "ubicaciones": [
@@ -6225,6 +6231,36 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-41",
       "Artículo 41. Cambio de ubicación, tipos y limitaciones."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-31-bis",
+      "Artículo 31 bis. Tipo de gravamen aplicable a las trans"
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title4",
+      "art-65",
+      "Artículo 65. Transmisión de la titularidad."
+    ],
+    [
+      "BOE-A-2022-951",
+      "title4",
+      "art-48",
+      "Artículo 48. Comunicación de inicio de funcionamiento o"
+    ],
+    [
+      "BOE-A-2022-951",
+      "title4",
+      "art-58",
+      "Artículo 58. Contenido y efectos de la comunicación pre"
+    ],
+    [
+      "BOE-A-2015-8272",
+      "title2",
+      "art-8",
+      "Artículo 8. Informes de situación del suelo."
     ]
   ],
   "ubicada": [
@@ -7431,6 +7467,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-92",
       "Artículo 92. Sostenibilidad de las actividades agrofore"
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-49",
+      "Artículo 49. Concepto."
     ]
   ],
   "ubicado": [
@@ -8937,6 +8979,42 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-24",
       "Artículo 24. Régimen y condiciones de edificación en el"
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title4",
+      "art-36",
+      "Artículo 36. Compatibilidad urbanística."
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title4",
+      "art-42",
+      "Artículo 42. Informe municipal."
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title7",
+      "art-102",
+      "Artículo 102. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2022-951",
+      "title4",
+      "art-49",
+      "Artículo 49. Licencia de actividad clasificada."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-60",
+      "Artículo 60. Gastos subvencionables y no subvencionable"
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title2",
+      "art-4",
+      "Artículo 4. Otorgamiento de autorizaciones administrati"
     ]
   ],
   "ubicara": [
@@ -9119,6 +9197,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-95",
       "Artículo 95. Procedimiento."
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title4",
+      "art-38",
+      "Artículo 38. Contenido del proyecto básico."
+    ],
+    [
+      "BOE-A-2022-951",
+      "title4",
+      "art-34",
+      "Artículo 34. Contenido de la solicitud."
     ]
   ],
   "ubicuidad": [

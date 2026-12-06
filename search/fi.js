@@ -37023,6 +37023,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-43",
       "Artículo 43. Procedimiento en la estimación indirecta."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-4",
+      "Artículo 4. Políticas de juego responsable y seguro."
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title2",
+      "art-11",
+      "Artículo 11. Registro de entidades locales."
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title6",
+      "art-74",
+      "Artículo 74. Información para la efectividad de la part"
     ]
   ],
   "fijan": [
@@ -41143,6 +41161,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-45",
       "Artículo 45. Transmisión mortis causa."
+    ],
+    [
+      "BOE-A-2020-7442",
+      "title1",
+      "art-1",
+      "Artículo 1. Ampliación de los plazos para la presentaci"
     ]
   ],
   "firmeza": [
@@ -46057,6 +46081,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-82",
       "Artículo 82. Política de gestión documental electrónica"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title4",
+      "art-43",
+      "Artículo 43. Obligaciones de las personas operadoras al"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title5",
+      "art-51",
+      "Artículo 51. Funciones de gestión de los consejos regul"
     ]
   ],
   "fiel": [
@@ -52955,6 +52991,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-100",
       "Artículo 100. Actuaciones de puesta en marcha del políg"
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-39",
+      "Artículo 39. Acta de asamblea general."
     ]
   ],
   "fijo": [
@@ -54597,6 +54639,48 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-37",
       "Artículo 37. Cohetes y otras formas de fuego."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title3",
+      "art-27",
+      "Artículo 27. Juego de la tómbola."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-69",
+      "Artículo 69. Patrimonio Etnográfico."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title6",
+      "art-76",
+      "Artículo 76. Cuota íntegra."
+    ],
+    [
+      "BOE-A-2020-12362",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2020-12362",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title2",
+      "art-105",
+      "Artículo 105. Régimen de trabajo."
     ]
   ],
   "fijen": [
@@ -55867,6 +55951,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title3",
+      "art-27",
+      "Artículo 27. Juego de la tómbola."
     ]
   ],
   "finalizara": [
@@ -57931,6 +58021,48 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title9",
       "art-117",
       "Artículo 117. Requisitos específicos para las universid"
+    ],
+    [
+      "BOE-A-2011-2544",
+      "title4",
+      "art-71",
+      "Artículo 71. Recursos económicos."
+    ],
+    [
+      "BOE-A-2011-2544",
+      "title4",
+      "art-82",
+      "Artículo 82. Recursos económicos."
+    ],
+    [
+      "BOE-A-2011-2544",
+      "title4",
+      "art-92",
+      "Artículo 92. Recursos económicos."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title5",
+      "art-79",
+      "Artículo 79. Normas especiales en la gestión presupuest"
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title5",
+      "art-84",
+      "Artículo 84. Definición, contenido y tramitación del pl"
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title5",
+      "art-85",
+      "Artículo 85. Modificaciones presupuestarias."
+    ],
+    [
+      "BOE-A-2003-11271",
+      "title6",
+      "art-17",
+      "Artículo 17. De las redes de servicios educativos y for"
     ]
   ],
   "finalizadas": [
@@ -59701,6 +59833,36 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-46",
       "Artículo 46. Fondo de Recuperación del Territorio Afect"
+    ],
+    [
+      "BOE-A-1998-23234",
+      "title3",
+      "art-23",
+      "Artículo 23. Remisión a la Junta General."
+    ],
+    [
+      "BOE-A-2020-2113",
+      "title1",
+      "art-13",
+      "Artículo 13. Normas específicas sobre transferencias de"
+    ],
+    [
+      "BOE-A-2017-490",
+      "title2",
+      "art-3",
+      "Artículo 3. Naturaleza de las prestaciones económicas d"
+    ],
+    [
+      "BOE-A-2017-490",
+      "title3",
+      "art-24",
+      "Artículo 24. Cesión y uso de viviendas desocupadas."
+    ],
+    [
+      "BOE-A-2010-14848",
+      "title5",
+      "art-36",
+      "Artículo 36. Régimen financiero."
     ]
   ],
   "finalizo": [
@@ -60015,6 +60177,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title10",
       "art-82",
       "Artículo 82. Prescripción."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title6",
+      "art-48",
+      "Artículo 48. Prescripción de las infracciones."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-29",
+      "Artículo 29. Normas de disciplina social."
     ]
   ],
   "firmas": [
@@ -62879,6 +63053,36 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-21",
       "Artículo 21. Comisión Técnica de Atención y Gestión de "
+    ],
+    [
+      "BOE-A-2011-2544",
+      "title2",
+      "art-8",
+      "Artículo 8. Encomienda de gestión intrasubjetiva."
+    ],
+    [
+      "BOE-A-2011-2544",
+      "title2",
+      "art-11",
+      "Artículo 11. Delegación de firma."
+    ],
+    [
+      "BOE-A-2020-2113",
+      "title4",
+      "art-60",
+      "Artículo 60. Normas específicas en materia de retribuci"
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title6",
+      "art-55",
+      "Artículo 55. Información sobre gestión pública."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title7",
+      "art-87",
+      "Artículo 87. Las actas de inspección."
     ]
   ],
   "ficheros": [
@@ -65225,6 +65429,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-5",
       "Artículo 5. Bienes y derechos exentos."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title3",
+      "art-22",
+      "Artículo 22. Registros de los productos."
+    ],
+    [
+      "BOE-A-2011-2544",
+      "title2",
+      "art-20",
+      "Artículo 20. Actas."
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title4",
+      "art-77",
+      "Artículo 77."
     ]
   ],
   "financieramente": [
@@ -65533,6 +65755,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-83",
       "Artículo 83. Créditos extraordinarios y suplementos de "
+    ],
+    [
+      "BOE-A-2020-615",
+      "title2",
+      "art-131",
+      "Artículo 131. Normas complementarias."
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title3",
+      "art-7",
+      "Artículo 7. Planes de modernización, mejora e increment"
     ]
   ],
   "firmante": [
@@ -66255,6 +66489,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-169",
       "Artículo 169. Solicitud de participación."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title2",
+      "art-26",
+      "Artículo 26. Procedimiento para la asunción por parte d"
     ]
   ],
   "fiscalizacion": [
@@ -67195,6 +67435,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-83",
       "Artículo 83. Créditos extraordinarios y suplementos de "
+    ],
+    [
+      "BOE-A-2011-2544",
+      "title4",
+      "art-95",
+      "Artículo 95. Consorcios: naturaleza y régimen jurídico."
     ]
   ],
   "financiarse": [
@@ -67995,6 +68241,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-121",
       "Artículo 121. Actuaciones impulsadas por la Xunta de Ga"
+    ],
+    [
+      "BOE-A-1995-11843",
+      "title1",
+      "art-4-quater",
+      "Artículo 4 quater. Procedimiento de determinación de la"
+    ],
+    [
+      "BOE-A-1998-23234",
+      "title2",
+      "art-4-bis",
+      "Artículo 4 bis. Recursos económicos de los organismos p"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-18",
+      "Articulo 18. Financiación de las ayudas."
     ]
   ],
   "financie": [
@@ -68351,6 +68615,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-26",
       "Artículo 26. Gestión presupuestaria."
+    ],
+    [
+      "BOE-A-1995-11843",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y régimen jurídico."
+    ],
+    [
+      "BOE-A-1998-23234",
+      "title4",
+      "art-47-bis",
+      "Artículo 47 bis. Endeudamiento de otros entes."
     ]
   ],
   "firmara": [
@@ -68983,6 +69259,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-119",
       "Artículo 119. Actuación inspectora del personal dependi"
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title6",
+      "art-42",
+      "Artículo 42. Inspección."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-77",
+      "Artículo 77. Letrado o letrada asesora."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-160",
+      "Artículo 160. Sistema de concertación."
     ]
   ],
   "fiscalizador": [
@@ -69141,6 +69435,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-132",
       "Artículo 132. Del control de la gestión económico-finan"
+    ],
+    [
+      "BOE-A-1998-23234",
+      "title5",
+      "art-55",
+      "Artículo 55. La Intervención General."
     ]
   ],
   "fiscalizadora": [
@@ -69467,6 +69767,54 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-118",
       "Artículo 118. Fiscalización por la Cámara de Comptos."
+    ],
+    [
+      "BOE-A-1999-15799",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-1999-15799",
+      "title2",
+      "art-5",
+      "Artículo 5. Contenido de la función fiscalizadora."
+    ],
+    [
+      "BOE-A-1999-15799",
+      "title2",
+      "art-6",
+      "Artículo 6. Alcance de la función fiscalizadora."
+    ],
+    [
+      "BOE-A-1999-15799",
+      "title2",
+      "art-10",
+      "Artículo 10. Iniciativa fiscalizadora y tramitación de "
+    ],
+    [
+      "BOE-A-1999-15799",
+      "title2",
+      "art-11",
+      "Artículo 11. Deber de colaboración."
+    ],
+    [
+      "BOE-A-1999-15799",
+      "title2",
+      "art-13",
+      "Artículo 13. Responsabilidad contable."
+    ],
+    [
+      "BOE-A-1999-15799",
+      "title4",
+      "art-25",
+      "Artículo 25. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-1998-23234",
+      "title5",
+      "art-57",
+      "Artículo 57. Reparos de la Intervención General."
     ]
   ],
   "filosoficas": [
@@ -69861,6 +70209,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-12",
       "Artículo 12. Información a las empresas y personas empr"
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title3",
+      "art-21",
+      "Artículo 21. Fiscalidad ambiental."
+    ],
+    [
+      "BOE-A-2022-951",
+      "title6",
+      "art-86",
+      "Artículo 86. Fiscalidad ambiental."
+    ],
+    [
+      "BOE-A-2026-943",
+      "title3",
+      "art-8",
+      "Artículo 8. Estrategia de Promoción del Tercer Sector d"
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title7",
+      "art-77",
+      "Artículo 77. Sujeción a otros regímenes."
     ]
   ],
   "figuras": [
@@ -75193,6 +75565,42 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title8",
       "art-97",
       "Artículo 97. Responsabilidad en la dirección de las act"
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title3",
+      "art-24",
+      "Artículo 24. Clasificación de las máquinas recreativas "
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-25",
+      "Artículo 25. Información sobre estudios, estadísticas y"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-34",
+      "Artículo 34. Tarifas."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title2",
+      "art-8",
+      "Artículo 8. Limitaciones de la publicidad, promoción, p"
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-33",
+      "Artículo 33. Clasificación de las máquinas de juego."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title5",
+      "art-59",
+      "Artículo 59. Infracciones muy graves."
     ]
   ],
   "finalizados": [
@@ -75789,6 +76197,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-22",
       "Artículo 22. Procedimiento para la gestión de la biomas"
+    ],
+    [
+      "BOE-A-1985-2431",
+      "title3",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title5",
+      "art-79",
+      "Artículo 79. Coordinación de los procedimientos de auto"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title6",
+      "art-68",
+      "Artículo 68. Cuota."
     ]
   ],
   "fiabilidad": [
@@ -79875,6 +80301,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title9",
       "art-54-bis",
       "Artículo 54 bis. Fomento de la actividad comercial en l"
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title2",
+      "art-4",
+      "Artículo 4. La política turística."
     ]
   ],
   "figuraban": [
@@ -90719,6 +91151,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-109",
       "Artículo 109. Extinción o transformación de derechos y "
+    ],
+    [
+      "BOE-A-2022-951",
+      "title4",
+      "art-31",
+      "Artículo 31. Autorización ambiental integrada."
+    ],
+    [
+      "BOE-A-2022-951",
+      "title4",
+      "art-32",
+      "Artículo 32. Autorización ambiental única."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title4",
+      "art-84",
+      "Artículo 84. Finalidad y cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title5",
+      "art-26",
+      "Artículo 26. Procedimiento abreviado de aprobación conv"
     ]
   ],
   "finalizada": [
@@ -93787,6 +94243,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-79",
       "Artículo 79. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2025-2146",
+      "title1",
+      "art-5",
+      "Artículo 5. Calidad estadística."
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title4",
+      "art-83",
+      "Artículo 83."
     ]
   ],
   "ficticios": [
@@ -94117,6 +94585,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-85",
       "Artículo 85. Determinación de resultados."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-60",
+      "Artículo 60. Capital social."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-67",
+      "Artículo 67. Participaciones especiales."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-68",
+      "Artículo 68. Otras financiaciones."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-69",
+      "Artículo 69. Determinación de excedentes netos."
     ]
   ],
   "fiscalice": [
@@ -94173,6 +94665,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-21",
       "Artículo 21. Función interventora."
+    ],
+    [
+      "BOE-A-1995-11843",
+      "title1",
+      "art-12",
+      "Artículo 12. Del régimen de control de las subvenciones"
     ]
   ],
   "fiscalizara": [
@@ -94899,6 +95397,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-4",
       "Artículo 4. Ámbito de la competencia urbanística."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title7",
+      "art-100",
+      "Artículo 100. Suspensión del expediente."
     ]
   ],
   "finalizaran": [
@@ -95901,6 +96405,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-88-ter",
       "Artículo 88 ter. Causas de finalización de la comisión "
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-14",
+      "Artículo 14. Información institucional, organizativa y "
     ]
   ],
   "fisiologia": [
@@ -96599,6 +97109,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-52",
       "Artículo 52. Autorizaciones de actividades arqueológica"
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title5",
+      "art-57",
+      "Artículo 57. Nulidad de obligaciones."
     ]
   ],
   "financia": [
@@ -97099,6 +97615,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-25",
       "Artículo 25. Promotores."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title5",
+      "art-64",
+      "Artículo 64. Créditos ampliables."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title5",
+      "art-71",
+      "Artículo 71. Incorporaciones."
     ]
   ],
   "finalizando": [
@@ -97257,6 +97785,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-131",
       "Artículo 131. Subasta pública a la baja."
+    ],
+    [
+      "BOE-A-1995-11843",
+      "title1",
+      "art-4-sexies",
+      "Artículo 4 sexies. Subvenciones gestionadas."
     ]
   ],
   "figuracion": [
@@ -97369,6 +97903,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-95",
       "Artículo 95. Procedimiento."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-14-septies",
+      "Artículo 14 septies. Deducción por gastos de formación "
+    ],
+    [
+      "BOE-A-2020-7442",
+      "title1",
+      "art-2",
+      "Artículo 2. Ampliación del plazo para solicitar la prór"
     ]
   ],
   "figuraron": [
@@ -97761,6 +98307,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-118",
       "Artículo 118. Fiscalización e intervención previa de re"
+    ],
+    [
+      "BOE-A-1999-15799",
+      "title2",
+      "art-8",
+      "Artículo 8. Informes de fiscalización."
+    ],
+    [
+      "BOE-A-1999-15799",
+      "title2",
+      "art-9",
+      "Artículo 9. Contenido de los informes de fiscalización."
     ]
   ],
   "fiscalizaciones": [
@@ -97805,6 +98363,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-22",
       "Artículo 22. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title7",
+      "art-97",
+      "Artículo 97. Intervención limitada."
+    ],
+    [
+      "BOE-A-1999-15799",
+      "title4",
+      "art-25",
+      "Artículo 25. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-1999-15799",
+      "title4",
+      "art-27",
+      "Artículo 27. Funciones del Presidente."
+    ],
+    [
+      "BOE-A-1998-23234",
+      "title5",
+      "art-56",
+      "Artículo 56. Función interventora."
     ]
   ],
   "fiscalizadas": [
@@ -97855,6 +98437,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-10",
       "Artículo 10. Fiscalización patrimonial del sector públi"
+    ],
+    [
+      "BOE-A-1999-15799",
+      "title2",
+      "art-12",
+      "Artículo 12. Audiencia."
     ]
   ],
   "filtro": [
@@ -99269,6 +99857,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-2",
       "Artículo 2. Representación de la marca."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones generales."
     ]
   ],
   "fiscalizadores": [
@@ -99653,6 +100247,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-179",
+      "Artículo 179. Cuota."
     ]
   ],
   "filtrado": [
@@ -101085,6 +101691,48 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-64",
       "Artículo 64. Proyectos de I+D liderados por el sector p"
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title5",
+      "art-50-bis",
+      "Artículo 50 bis. Oficina presupuestaria."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title5",
+      "art-66",
+      "Artículo 66. Facultades de la Consejería de Economía y "
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title5",
+      "art-68",
+      "Artículo 68. Limitaciones."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title5",
+      "art-71",
+      "Artículo 71. Incorporaciones."
+    ],
+    [
+      "BOE-A-1998-23234",
+      "title3",
+      "art-35",
+      "Artículo 35. Habilitación de créditos."
+    ],
+    [
+      "BOE-A-2002-7771",
+      "title4",
+      "art-16",
+      "Artículo 16. Financiación."
+    ],
+    [
+      "BOE-A-2020-2113",
+      "title3",
+      "art-50",
+      "Artículo 50. Nombramiento de personal funcionario inter"
     ]
   ],
   "fisionables": [
@@ -101593,6 +102241,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-120",
       "Artículo 120. Exención de fiscalización."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title7",
+      "art-98",
+      "Artículo 98. Documentación y plazo."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title7",
+      "art-41",
+      "Artículo 41. Conservación y puesta en valor del patrimo"
     ]
   ],
   "fideicomisos": [
@@ -105223,6 +105883,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title22",
       "art-292",
       "Artículo 292."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title3",
+      "art-159",
+      "Artículo 159. Infracciones cooperativas."
     ]
   ],
   "fil": [
@@ -105367,6 +106033,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-126",
       "Artículo 126. Junta de compensación y transmisión de te"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-163",
+      "Artículo 163. Naturaleza jurídica. Funciones y fines de"
     ]
   ],
   "fidedigno": [
@@ -105949,6 +106621,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "finito": [
@@ -106669,6 +107353,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-69",
       "Artículo 69. Actuación inspectora."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-35",
+      "Artículo 35. Convocatoria."
     ]
   ],
   "figuradas": [
@@ -106723,6 +107413,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-137",
       "Artículo 137 (1). Regímenes especiales aplicables en la"
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-87",
+      "Artículo 87. Patrimonio Bibliográfico."
     ]
   ],
   "fieltro": [
@@ -106859,6 +107555,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "ficticiamente": [
@@ -107027,6 +107735,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-10",
       "Artículo 10. Objetivos e instrumentos económicos de fin"
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title5",
+      "art-85",
+      "Artículo 85. Modificaciones presupuestarias."
     ]
   ],
   "fidedignamente": [
@@ -107229,6 +107943,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-45",
       "Artículo 45. Régimen de intervenciones en el entorno de"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "fir": [
@@ -107765,6 +108491,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-98",
       "Artículo 98. Intervención de la liquidación."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-97",
+      "Artículo 97. Intervención de la liquidación."
     ]
   ],
   "fila": [
@@ -108189,6 +108921,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-22",
       "Artículo 22. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-1999-15799",
+      "title4",
+      "art-25",
+      "Artículo 25. Funciones del Consejo."
     ]
   ],
   "fidedignas": [
@@ -109619,6 +110357,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-4",
       "Artículo 4. Mantenimiento de los conciertos educativos "
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-151",
+      "Artículo 151. Relaciones entre el agente urbanizador y "
     ]
   ],
   "finalizarla": [
@@ -109671,6 +110415,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-7",
       "Artículo 7. Dirección General para América del Norte, E"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title13",
+      "art-244",
+      "Artículo 244. Exenciones."
     ]
   ],
   "fijaren": [
@@ -111049,6 +111799,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-4",
       "Artículo 4. Características de los productos terminados"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title7",
+      "art-69",
+      "Artículo 69. Realización de la toma de muestras."
     ]
   ],
   "fitotecnia": [
@@ -111175,6 +111931,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-28",
       "Artículo 28. Seguros."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
     ]
   ],
   "fig": [
@@ -111587,6 +112349,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-3-8",
       "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "fito": [
@@ -111625,6 +112399,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-70",
       "Artículo 70."
+    ],
+    [
+      "BOE-A-2011-2544",
+      "title3",
+      "art-44-bis",
+      "Artículo 44 bis. Procedimiento de tramitación urgente d"
     ]
   ],
   "fijarles": [
@@ -112169,6 +112949,46 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-65",
       "Artículo 65. Cuota tributaria."
+    ]
+  ],
+  "fic": [
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-25",
+      "Artículo 25. Información sobre estudios, estadísticas y"
+    ]
+  ],
+  "field": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
+    ]
+  ],
+  "filler": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
+    ]
+  ],
+  "fingers": [
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-230",
+      "Artículo 230. Tasa T-5. Embarcaciones de listas sexta y"
+    ]
+  ],
+  "finger": [
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-230",
+      "Artículo 230. Tasa T-5. Embarcaciones de listas sexta y"
     ]
   ]
 };

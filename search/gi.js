@@ -675,6 +675,30 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title4",
       "art-38",
       "Artículo 38. Zonas de protección de la carretera y líne"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title2",
+      "art-9",
+      "Artículo 9. Pago."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title2",
+      "art-20",
+      "Artículo 20. Pago."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-6",
+      "Artículo 6. Secciones."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-173",
+      "Artículo 173. Sistema de cooperación."
     ]
   ],
   "girar": [
@@ -893,6 +917,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title13",
       "art-52",
       "Artículo 52. Liquidación provisional."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-57",
+      "Artículo 57. Definiciones."
     ]
   ],
   "giros": [
@@ -1045,6 +1075,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title2",
       "art-23",
       "Artículo 23. Ingresos y medios de pago."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title6",
+      "art-91",
+      "Artículo 91. Ingresos y medios de pago."
     ]
   ],
   "gitana": [
@@ -1241,6 +1277,18 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title4",
       "art-29",
       "Artículo 29. Procedimiento de la tasación pericial cont"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-86",
+      "Artículo 86. Devengo."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-91-2",
+      "Artículo 91 cuarto. Devengo."
     ]
   ],
   "girarse": [
@@ -1455,6 +1503,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title3",
       "art-52",
       "Artículo 52. Plazos y recargos."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title10",
+      "art-208",
+      "Artículo 208. Elementos cuantitativos de la tasa."
     ]
   ],
   "girada": [
@@ -2771,6 +2825,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por la prestación de servicios de aná"
+    ],
+    [
+      "BOE-A-2020-2113",
+      "title6",
+      "art-69",
+      "Artículo 69. Tipos de gravamen del canon de aducción y "
     ]
   ],
   "gijon": [
@@ -2965,6 +3025,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2002-7771",
+      "title2",
+      "art-8",
+      "Artículo 8. El Consejo de Administración."
     ]
   ],
   "gibraltar": [
@@ -3133,6 +3199,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title8",
+      "art-107",
+      "Artículo 107. Colaboración interterritorial."
     ]
   ],
   "giese": [

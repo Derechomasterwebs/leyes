@@ -2417,6 +2417,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title9",
       "art-51",
       "Artículo 51. Responsabilidad."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-113",
+      "Artículo 113. Tarifas."
     ]
   ],
   "zoologia": [
@@ -3509,6 +3515,48 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title3",
       "art-23",
       "Artículo 23. Nuevas edificaciones en terrenos forestale"
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-7",
+      "Artículo 7. Deducción por arrendamiento de vivienda hab"
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-14-bis",
+      "Artículo 14 bis. Deducción por gastos de descendientes "
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-14-quater",
+      "Artículo 14 quáter. Deducción por nacimiento o adopción"
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-14-quinquies",
+      "Artículo 14 quinquies. Deducción para contribuyentes qu"
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-14-sexies",
+      "Artículo 14 sexies. Deducción por gastos de transporte "
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-14-decies",
+      "Artículo 14 decies. Deducción por adquisición o rehabil"
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-32-bis",
+      "Artículo 32 bis. Tipo de gravamen aplicable a la adquis"
     ]
   ],
   "zonificaran": [
@@ -4169,6 +4217,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title2",
       "art-13",
       "Artículo 13. Cría con fines comerciales y venta de anim"
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title6",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "zootecnica": [
@@ -5627,6 +5681,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title7",
       "art-70",
       "Artículo 70. La distribución y dispensación de medicame"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-113",
+      "Artículo 113. Tarifas."
     ]
   ],
   "zoosanitario": [

@@ -5567,6 +5567,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title7",
       "art-160",
       "Artículo 160. Personas responsables."
+    ],
+    [
+      "BOE-A-2020-12362",
+      "title1",
+      "art-11",
+      "Artículo 11. Responsabilidad."
     ]
   ],
   "guardador": [
@@ -12133,6 +12139,42 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-1",
       "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
+    ],
+    [
+      "BOE-A-2003-13618",
+      "title4",
+      "art-27",
+      "Artículo 27. Funciones."
+    ],
+    [
+      "BOE-A-2003-13618",
+      "title4",
+      "art-28",
+      "Artículo 28. Funciones."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-104",
+      "Artículo 104. Exenciones."
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title5",
+      "art-37",
+      "Artículo 37."
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title6",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title6",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "gubernamental": [
@@ -12279,6 +12321,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title8",
       "art-225",
       "Artículo 225. Procedimiento de deslinde."
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencia y procedimiento."
     ]
   ],
   "guipuzcoa": [
@@ -14263,6 +14311,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-51",
       "Artículo 51. Planificación."
+    ],
+    [
+      "BOE-A-2025-2146",
+      "title3",
+      "art-26",
+      "Artículo 26. Difusión."
+    ],
+    [
+      "BOE-A-2025-2146",
+      "title4",
+      "art-29",
+      "Artículo 29. Objeto."
     ]
   ],
   "guiara": [
@@ -14459,6 +14519,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-21",
       "Artículo 21. Situación de los fondos de la Comunidad Au"
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title6",
+      "art-89",
+      "Artículo 89. Situación de los fondos de la Comunidad Au"
     ]
   ],
   "guiar": [
@@ -14779,6 +14845,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-6",
       "Artículo 6. Fines de las actuaciones de las administrac"
+    ],
+    [
+      "BOE-A-2010-14848",
+      "title7",
+      "art-55",
+      "Artículo 55. De la calidad."
     ]
   ],
   "guardas": [
@@ -15171,6 +15243,30 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title6",
       "art-85",
       "Artículo 85. Infracciones graves."
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title4",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title5",
+      "art-37",
+      "Artículo 37."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-115",
+      "Artículo 115. Hecho imponible."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-118",
+      "Artículo 118. Cuota."
     ]
   ],
   "guinovart": [
@@ -16631,6 +16727,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-55",
       "Artículo 55. Tarifas."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores de la política de vivie"
     ]
   ],
   "guepardo": [
@@ -16665,6 +16767,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-5",
       "Artículo 5. Criterios de contratación."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title7",
+      "art-83",
+      "Artículo 83. Manual de calidad y procedimientos de cont"
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title5",
+      "art-64",
+      "Artículo 64. Evaluación de los planes y programas."
     ]
   ],
   "guardandose": [
@@ -18099,6 +18213,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-94",
       "Artículo 94. Convenios urbanísticos."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-59",
+      "Artículo 59. Centrales de reservas y mediadoras turísti"
     ]
   ],
   "guardada": [
@@ -19091,6 +19211,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title9",
       "art-225",
       "Artículo 225. Ayudas por razones de solidaridad."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
     ]
   ],
   "guaguas": [
@@ -19259,6 +19385,14 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ]
+  ],
+  "guarecerse": [
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-67",
+      "Artículo 67. Acampada libre."
     ]
   ]
 };

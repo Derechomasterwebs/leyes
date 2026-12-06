@@ -1003,6 +1003,12 @@ window.BOE_SEARCH_SHARDS["xe"] = {
       "title9",
       "art-163",
       "Artículo 163. Criterios modificativos de la responsabil"
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-5",
+      "Artículo 5. Publicidad, promoción, patrocinio y comunic"
     ]
   ],
   "xerostomia": [

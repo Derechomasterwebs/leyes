@@ -1071,6 +1071,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-22",
       "Artículo 22. Situaciones de Alerta y Emergencia en Salu"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title4",
+      "art-86",
+      "Artículo 86. Financiación de la subvención para empresa"
     ]
   ],
   "brazos": [
@@ -1825,6 +1831,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales de actuación."
+    ],
+    [
+      "BOE-A-2025-590",
+      "title2",
+      "art-9",
+      "Artículo 9. Brecha digital."
     ]
   ],
   "breve": [
@@ -2941,6 +2953,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-156-7",
+      "Artículo 156 noveno. Tarifas."
     ]
   ],
   "bruselas": [
@@ -3015,6 +3033,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title8",
       "art-99",
       "Artículo 99. Servicios especiales."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-25",
+      "Artículo 25. Entidades beneficiarias."
     ]
   ],
   "brevedad": [
@@ -5291,6 +5315,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title9",
       "art-234",
       "Artículo 234. Reducciones en la cuantía de la multa."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title6",
+      "art-75",
+      "Artículo 75. Base imponible."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title6",
+      "art-87",
+      "Artículo 87. Base imponible."
     ]
   ],
   "bruta": [
@@ -6347,6 +6383,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title6",
       "art-174",
       "Artículo 174. Tramitación, aprobación y adjudicación de"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-166",
+      "Artículo 166. Criterios del concurso público para la ad"
     ]
   ],
   "brillo": [
@@ -6367,6 +6409,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "brechas": [
@@ -7003,6 +7051,24 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title2",
       "art-19",
       "Artículo 19. Información institucional, organizativa y "
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-15",
+      "Artículo 15. Información sobre altos cargos y asimilado"
+    ],
+    [
+      "BOE-A-2020-2113",
+      "title3",
+      "art-53",
+      "Artículo 53. Anticipos de retribuciones."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-60",
+      "Artículo 60. Gastos subvencionables y no subvencionable"
     ]
   ],
   "brazoladas": [
@@ -9575,6 +9641,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-3-30",
       "Artículo 3.7-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-113",
+      "Artículo 113. Tarifas."
     ]
   ],
   "broncodisplasia": [
@@ -9727,6 +9799,74 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por la prestación de servicios de aná"
+    ]
+  ],
+  "brasileno": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
+    ]
+  ],
+  "brta": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
+    ]
+  ],
+  "brocha": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
+    ]
+  ],
+  "breas": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-103",
+      "Artículo 103. Tarifas."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-228",
+      "Artículo 228. Tasa T-3. Mercancías."
+    ]
+  ],
+  "bromatologicos": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-113",
+      "Artículo 113. Tarifas."
+    ]
+  ],
+  "brekky": [
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-54",
+      "Artículo 54. El alojamiento en habitaciones de vivienda"
+    ]
+  ],
+  "breakfast": [
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-54",
+      "Artículo 54. El alojamiento en habitaciones de vivienda"
     ]
   ]
 };

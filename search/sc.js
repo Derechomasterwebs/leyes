@@ -880,5 +880,13 @@ window.BOE_SEARCH_SHARDS["sc"] = {
       "art-10",
       "Artículo 10. Donaciones para contribuir a la financiaci"
     ]
+  ],
+  "schmidt": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
+    ]
   ]
 };

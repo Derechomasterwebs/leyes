@@ -1155,6 +1155,60 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title3",
       "art-15",
       "Artículo 15. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-22",
+      "Artículo 22. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-27",
+      "Artículo 27. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-34",
+      "Artículo 34. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-39",
+      "Artículo 39. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title2",
+      "art-5",
+      "Artículo 5. Sujetos pasivos y responsables."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title2",
+      "art-21",
+      "Artículo 21. Obligados al pago."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-63",
+      "Artículo 63. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title3",
+      "art-14",
+      "Artículo 14. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title9",
+      "art-57",
+      "Artículo 57. Canon de vivienda deshabitada."
     ]
   ],
   "yacente": [
@@ -1699,6 +1753,12 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title4",
       "art-19-bis",
       "Artículo 19 bis. Solicitudes de reclasificación de dere"
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-65",
+      "Artículo 65. Espacios Arqueológicos."
     ]
   ],
   "yacijas": [
@@ -1891,6 +1951,18 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title15",
       "art-245",
       "Artículo 245. Cuota tributaria."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-148-3",
+      "Artículo 148 quinto. Tarifas."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title6",
+      "art-81",
+      "Artículo 81. Cuota."
     ]
   ],
   "yan": [

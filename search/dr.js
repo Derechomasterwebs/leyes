@@ -1837,6 +1837,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title5",
       "art-110",
       "Artículo 110. Actividades permitidas, autorizables y pr"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "dragados": [
@@ -2395,6 +2401,18 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title2",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-51",
+      "Artículo 51. Tarifas."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title6",
+      "art-68",
+      "Artículo 68. Cuota."
     ]
   ],
   "drenajes": [
@@ -3227,6 +3245,18 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title3",
       "art-13",
       "Artículo 13. Definición y funciones."
+    ],
+    [
+      "BOE-A-2002-977",
+      "title2",
+      "art-8",
+      "Artículo 8. Actuaciones de la Administración sanitaria."
+    ],
+    [
+      "BOE-A-2002-977",
+      "title3",
+      "art-12",
+      "Artículo 12. Definición y funciones."
     ]
   ],
   "drogodependientes": [
@@ -3505,6 +3535,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title4",
       "art-29",
       "Artículo 29. Conciertos, convenios y subvenciones."
+    ],
+    [
+      "BOE-A-2010-14848",
+      "title7",
+      "art-54",
+      "Artículo 54. Estrategias regionales de salud y programa"
     ]
   ],
   "droga": [
@@ -4255,6 +4291,18 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-103",
+      "Artículo 103. Tarifas."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-226",
+      "Artículo 226. Tasa T-1. Buques."
     ]
   ],
   "drenando": [
@@ -4319,6 +4367,18 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title4",
       "art-7",
       "Artículo 7. Arbolado de especial protección."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2020-8751",
+      "title2",
+      "art-4",
+      "Artículo 4. Finalidad de la prestación."
     ]
   ],
   "drb4": [
@@ -4465,6 +4525,14 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación de la Ley."
+    ]
+  ],
+  "drenantes": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ]
 };

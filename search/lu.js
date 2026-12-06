@@ -4729,6 +4729,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-42",
       "Artículo 42. Tasa por inspecciones y controles sanitari"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-70",
+      "Artículo 70. Liquidación de ingreso."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-226",
+      "Artículo 226. Tasa T-1. Buques."
     ]
   ],
   "lucrativos": [
@@ -6717,6 +6729,42 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-21",
       "Artículo 21. Deberes de los propietarios de suelo urban"
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title3",
+      "art-26",
+      "Artículo 26. Juego de la rifa."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-104",
+      "Artículo 104. Exenciones."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación de la ley."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-235",
+      "Artículo 235. Tasa por ocupación privativa y utilizació"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title13",
+      "art-244",
+      "Artículo 244. Exenciones."
     ]
   ],
   "lubricantes": [
@@ -6869,6 +6917,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-95",
+      "Artículo 95. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-103",
+      "Artículo 103. Tarifas."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-228",
+      "Artículo 228. Tasa T-3. Mercancías."
     ]
   ],
   "lubrificantes": [
@@ -8461,6 +8527,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-51",
       "Artículo 51. Normas de aplicación directa para las inst"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-100",
+      "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-2026-943",
+      "title1",
+      "art-2",
+      "Artículo 2. Organizaciones del Tercer Sector de Acción "
     ]
   ],
   "luminica": [
@@ -8637,6 +8715,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-74-bis",
       "Artículo 74 bis."
+    ],
+    [
+      "BOE-A-2022-951",
+      "title1",
+      "art-6",
+      "Artículo 6. Deberes de las personas."
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title2",
+      "art-4",
+      "Artículo 4. Otorgamiento de autorizaciones administrati"
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title3",
+      "art-17",
+      "Artículo 17. Competencias propias de los municipios."
     ]
   ],
   "lucrativamente": [
@@ -9157,6 +9253,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title7",
       "art-73",
       "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-43",
+      "Artículo 43. Tarifas."
     ]
   ],
   "lucernarios": [
@@ -9683,6 +9785,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-34",
       "Artículo 34. Tipo de gravamen y cuota."
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title3",
+      "art-11",
+      "Artículo 11. Incentivos en edificabilidad."
     ]
   ],
   "luchando": [
@@ -9979,6 +10087,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title5",
       "art-61",
       "Artículo 61. Infracciones graves."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-235",
+      "Artículo 235. Tasa por ocupación privativa y utilizació"
     ]
   ],
   "lusitania": [
@@ -10247,6 +10361,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-86",
       "Artículo 86. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title3",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "luna": [
@@ -10509,6 +10629,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title4",
       "art-59",
       "Artículo 59. Usos de aguas termales, minero-medicinales"
+    ],
+    [
+      "BOE-A-2020-8751",
+      "title4",
+      "art-22",
+      "Artículo 22. Finalidad."
     ]
   ],
   "lumbreras": [
@@ -10657,6 +10783,54 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title4",
       "art-68",
       "Artículo 68. Modificación de la Ley 6/1998, de 18 de ju"
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-4",
+      "Artículo 4. Políticas de juego responsable y seguro."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-5",
+      "Artículo 5. Publicidad, promoción, patrocinio y comunic"
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title2",
+      "art-5",
+      "Artículo 5. Medidas de carácter general para la prevenc"
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title2",
+      "art-6",
+      "Artículo 6. Estrategia Valenciana Integral de Prevenció"
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title2",
+      "art-8",
+      "Artículo 8. Limitaciones de la publicidad, promoción, p"
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-14",
+      "Artículo 14. La Comisión de Juego de la Comunitat Valen"
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-26",
+      "Artículo 26. Requisitos de constitución de las empresas"
     ]
   ],
   "luminosa": [
@@ -10785,6 +10959,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-139",
       "Artículo 139. Reglamento de circulación."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "luminosamente": [
@@ -11277,6 +11457,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-16",
       "Artículo 16. Inversiones elegibles."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-51",
+      "Artículo 51. Otros locales habilitados para la instalac"
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title5",
+      "art-60",
+      "Artículo 60. Infracciones graves."
     ]
   ],
   "lumbares": [
@@ -11673,6 +11865,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-73",
       "Artículo 73. Apoyo a iniciativas de promoción de la igu"
+    ],
+    [
+      "BOE-A-2025-590",
+      "title2",
+      "art-9",
+      "Artículo 9. Brecha digital."
     ]
   ],
   "lucrado": [
@@ -11765,6 +11963,22 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-69",
       "Artículo 69. Medidas específicas de salvaguarda."
+    ]
+  ],
+  "lugeon": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
+    ]
+  ],
+  "lutheria": [
+    [
+      "BOE-A-2025-8489",
+      "title6",
+      "art-68",
+      "Artículo 68. Cuota."
     ]
   ]
 };

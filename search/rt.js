@@ -431,6 +431,12 @@ window.BOE_SEARCH_SHARDS["rt"] = {
       "title3",
       "art-4",
       "Artículo 4. Número de operador registrado."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
     ]
   ],
   "rte": [

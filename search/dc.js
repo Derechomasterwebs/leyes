@@ -190,5 +190,13 @@ window.BOE_SEARCH_SHARDS["dc"] = {
       "art-4",
       "Artículo 4. Estudios sistemáticos."
     ]
+  ],
+  "dce": [
+    [
+      "BOE-A-2025-8489",
+      "title8",
+      "art-132",
+      "Artículo 132. Elementos cuantitativos de la tasa."
+    ]
   ]
 };

@@ -1413,6 +1413,18 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title3",
       "art-30",
       "Artículo 30. Actuaciones de la Administración y partici"
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-40",
+      "Artículo 40. Apertura de datos."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title4",
+      "art-83",
+      "Artículo 83. Objeto de la subvención para empresas turí"
     ]
   ],
   "pygmaeus": [

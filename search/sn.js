@@ -219,6 +219,12 @@ window.BOE_SEARCH_SHARDS["sn"] = {
       "title3",
       "art-41-quater",
       "Artículo 41 quater. Régimen de personal de los Servicio"
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-14-7",
+      "Artículo 14 novodecies. Deducción por gastos derivados "
     ]
   ],
   "sng": [
@@ -477,6 +483,34 @@ window.BOE_SEARCH_SHARDS["sn"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "snowbike": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-156-4",
+      "Artículo 156 sexto. Hecho imponible."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-119",
+      "Artículo 119. Hecho imponible."
+    ]
+  ],
+  "snowboard": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-156-4",
+      "Artículo 156 sexto. Hecho imponible."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-119",
+      "Artículo 119. Hecho imponible."
     ]
   ]
 };

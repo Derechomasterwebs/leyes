@@ -193,6 +193,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-83-bis",
       "Artículo 83 bis. Clases, competencia y ordenación."
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-26",
+      "Artículo 26. Hecho imponible."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-100",
+      "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-230",
+      "Artículo 230. Tasa T-5. Embarcaciones de listas sexta y"
     ]
   ],
   "dara": [
@@ -7123,6 +7141,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-46",
       "Artículo 46. Fondo de Recuperación del Territorio Afect"
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-15",
+      "Artículo 15. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title3",
+      "art-17",
+      "Artículo 17. Elementos cuantitativos de la tasa."
     ]
   ],
   "dato": [
@@ -11483,6 +11513,36 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-17",
       "Artículo 17. Tramitación ambiental."
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title2",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title5",
+      "art-26",
+      "Artículo 26. Procedimiento abreviado de aprobación conv"
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title7",
+      "art-87",
+      "Artículo 87. Comisión de Gobiernos Locales de Euskadi. "
+    ],
+    [
+      "BOE-A-2015-8272",
+      "title4",
+      "art-24",
+      "Artículo 24. Supuestos de declaración de aptitud de uso"
+    ],
+    [
+      "BOE-A-2015-8272",
+      "title4",
+      "art-25",
+      "Artículo 25. Supuestos de exención de los procedimiento"
     ]
   ],
   "dada": [
@@ -12843,6 +12903,30 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title7",
+      "art-98",
+      "Artículo 98. Documentación y plazo."
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title4",
+      "art-40",
+      "Artículo 40. Información pública."
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title4",
+      "art-60",
+      "Artículo 60. Solicitud de modificación sustancial."
+    ],
+    [
+      "BOE-A-2022-951",
+      "title4",
+      "art-36",
+      "Artículo 36. Información pública."
     ]
   ],
   "danoso": [
@@ -13875,6 +13959,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-60",
       "Artículo 60. Toma de muestras y control analítico."
+    ],
+    [
+      "BOE-A-2011-2544",
+      "title4",
+      "art-48",
+      "Artículo 48. Control de los medios propios y servicios "
     ]
   ],
   "daria": [
@@ -15549,6 +15639,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-32",
       "Artículo 32. Especies amenazadas."
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-69",
+      "Artículo 69. Zonas de acampada de titularidad pública."
     ]
   ],
   "dacion": [
@@ -15995,6 +16097,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-64",
       "Artículo 64. Situaciones excepcionales en el régimen de"
+    ],
+    [
+      "BOE-A-2017-490",
+      "title3",
+      "art-19",
+      "Artículo 19. Garantía del derecho a una alternativa hab"
+    ],
+    [
+      "BOE-A-2017-490",
+      "title3",
+      "art-20",
+      "Artículo 20. Suspensión de los lanzamientos en situació"
+    ],
+    [
+      "BOE-A-2017-490",
+      "title3",
+      "art-24",
+      "Artículo 24. Cesión y uso de viviendas desocupadas."
     ]
   ],
   "danosa": [
@@ -16325,6 +16445,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-21",
       "Artículo 21. Derechos y obligaciones del público."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title7",
+      "art-95",
+      "Artículo 95. Infracciones muy graves."
     ]
   ],
   "danar": [
@@ -16783,6 +16909,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title7",
       "art-72",
       "Artículo 72. Infracciones leves."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title3",
+      "art-9",
+      "Artículo 9. Deber de preservación y respeto medioambien"
     ]
   ],
   "danando": [
@@ -17663,6 +17795,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-6",
       "Artículo 6. Reglas especiales en relación con la repara"
+    ],
+    [
+      "BOE-A-2015-8272",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "dandoseles": [
@@ -18495,6 +18633,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title9",
       "art-241",
       "Artículo 241. Concurrencia de sanciones."
+    ],
+    [
+      "BOE-A-2022-951",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "damasquinados": [
@@ -18653,6 +18797,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-92",
       "Artículo 92."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title4",
+      "art-45",
+      "Artículo 45. Avales de los organismos autónomos."
     ]
   ],
   "dasocraticos": [
@@ -19671,6 +19821,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-100",
+      "Artículo 100. Hecho imponible."
     ]
   ],
   "daimiel": [
@@ -20159,6 +20315,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "articulo-51-concepto-y-ambito-de-aplicacion",
+      "Artículo. 51. Concepto y ámbito de aplicación."
     ]
   ],
   "daci": [
@@ -21075,6 +21237,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title9",
       "art-115",
       "Artículo 115. Clasificación de las infracciones en mate"
+    ],
+    [
+      "BOE-A-2017-490",
+      "title3",
+      "art-27",
+      "Artículo 27. Registro de Viviendas Desocupadas de Aragó"
     ]
   ],
   "danaus": [

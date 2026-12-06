@@ -2323,6 +2323,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-6",
       "Artículo 6. El derecho a la igualdad de trato y no disc"
+    ],
+    [
+      "BOE-A-2002-977",
+      "title3",
+      "art-38",
+      "Artículo 38. Funciones."
+    ],
+    [
+      "BOE-A-2002-977",
+      "title4",
+      "art-50",
+      "Artículo 50. Centros psiquiátricos."
+    ],
+    [
+      "BOE-A-2002-977",
+      "title10",
+      "art-66",
+      "Artículo 66. Infracciones."
     ]
   ],
   "psiquica": [
@@ -5847,6 +5865,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-15",
       "Artículo 15. Conductas gravemente perjudiciales para la"
+    ],
+    [
+      "BOE-A-2020-615",
+      "title2",
+      "art-103",
+      "Artículo 103. Objeto y normas generales."
+    ],
+    [
+      "BOE-A-2002-977",
+      "title3",
+      "art-13",
+      "Artículo 13. Titularidad y recursos humanos de las ofic"
     ]
   ],
   "psiquicos": [
@@ -6347,6 +6377,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-7",
       "Artículo 7. Excepciones a la exigencia del consentimien"
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-23",
+      "Artículo 23. Exenciones."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title5",
+      "art-23",
+      "Artículo 23. Alojamientos dotacionales."
+    ],
+    [
+      "BOE-A-2016-8345",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios de actuación."
     ]
   ],
   "psicotecnicas": [
@@ -6755,6 +6803,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-18",
       "Artículo 18. Asistencia psicopedagógica."
+    ],
+    [
+      "BOE-A-2016-8345",
+      "title3",
+      "art-11",
+      "Artículo 11. Asistencia sanitaria."
     ]
   ],
   "psicofisica": [
@@ -9085,6 +9139,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-39",
       "Artículo 39. Actuaciones sanitarias ante intoxicaciones"
+    ],
+    [
+      "BOE-A-2010-14848",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-2016-8345",
+      "title3",
+      "art-11",
+      "Artículo 11. Asistencia sanitaria."
     ]
   ],
   "psicofisico": [
@@ -9951,6 +10017,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-3013",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos específicos."
     ]
   ],
   "psicopedagogia": [
@@ -10473,6 +10545,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-11",
       "Artículo 11. Adscripción a ramas de conocimiento de las"
+    ],
+    [
+      "BOE-A-2026-3013",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos específicos."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-60",
+      "Artículo 60. Tarifas."
     ]
   ],
   "psicofarmacos": [
@@ -10719,6 +10803,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-51",
       "Artículo 51. Atención hospitalaria."
+    ],
+    [
+      "BOE-A-2002-977",
+      "title2",
+      "art-3",
+      "Artículo 3. De los niveles de atención farmacéutica."
     ]
   ],
   "psiquiatria": [
@@ -11197,6 +11287,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-27",
       "Artículo 27. Estupefacientes y psicótropos."
+    ],
+    [
+      "BOE-A-2002-977",
+      "title3",
+      "art-12",
+      "Artículo 12. Definición y funciones."
+    ],
+    [
+      "BOE-A-2002-977",
+      "title3",
+      "art-38",
+      "Artículo 38. Funciones."
+    ],
+    [
+      "BOE-A-2002-977",
+      "title4",
+      "art-44",
+      "Artículo 44. Funciones de los servicios de farmacia hos"
     ]
   ],
   "psitacidas": [
@@ -11315,6 +11423,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title11",
       "art-146",
       "Artículo 146. Excedencia voluntaria por motivos de viol"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title6",
+      "art-69",
+      "Artículo 69. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-2016-8345",
+      "title3",
+      "art-11",
+      "Artículo 11. Asistencia sanitaria."
     ]
   ],
   "psicologo": [
@@ -11455,6 +11575,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-24",
       "Artículo 24. Armamento."
+    ],
+    [
+      "BOE-A-2016-8345",
+      "title5",
+      "art-17",
+      "Artículo 17. Composición y constitución."
     ]
   ],
   "psicometricas": [
@@ -11831,6 +11957,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-24",
       "Artículo 24. Armamento."
+    ],
+    [
+      "BOE-A-2016-8345",
+      "title5",
+      "art-17",
+      "Artículo 17. Composición y constitución."
     ]
   ],
   "psicoactivos": [
@@ -12333,6 +12465,14 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-9",
       "Artículo 9. Escalas y especialidades de los cuerpos de "
+    ]
+  ],
+  "pseudomona": [
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-179",
+      "Artículo 179. Cuota."
     ]
   ]
 };

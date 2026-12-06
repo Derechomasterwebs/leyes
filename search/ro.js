@@ -475,6 +475,36 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-19",
       "Artículo 19. Tasa sobre rifas, tómbolas, apuestas y com"
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-30",
+      "Artículo 30. Exenciones."
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-40",
+      "Artículo 40. Bonificaciones y exenciones."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title6",
+      "art-72",
+      "Artículo 72. Exenciones."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-119",
+      "Artículo 119. Hecho imponible."
+    ],
+    [
+      "BOE-A-2026-943",
+      "title1",
+      "art-2",
+      "Artículo 2. Organizaciones del Tercer Sector de Acción "
     ]
   ],
   "rol": [
@@ -1367,6 +1397,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-44",
       "Artículo 44. Tasa por servicios de extinción de incendi"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-156-4",
+      "Artículo 156 sexto. Hecho imponible."
     ]
   ],
   "rotacion": [
@@ -2373,6 +2409,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-6",
       "Artículo 6. La cohesión social y económica y la perspec"
+    ],
+    [
+      "BOE-A-2025-590",
+      "title2",
+      "art-7",
+      "Artículo 7. Participación activa y autonomía profesiona"
     ]
   ],
   "rodeado": [
@@ -3783,6 +3825,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-37",
+      "Artículo 37. Tipo de gravamen aplicable a las escritura"
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-38",
+      "Artículo 38. Tipo de gravamen aplicable a las escritura"
     ]
   ],
   "ropas": [
@@ -4601,6 +4655,36 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title7",
       "art-81",
       "Artículo 81. Señalización de los Caminos de Santiago."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title3",
+      "art-20",
+      "Artículo 20. Identificación de la persona suministrador"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title8",
+      "art-107",
+      "Artículo 107. Infracciones leves."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title8",
+      "art-108",
+      "Artículo 108. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-57",
+      "Artículo 57. Criterios de intervención."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-56",
+      "Artículo 56. Agencias de viajes."
     ]
   ],
   "roca": [
@@ -4711,6 +4795,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2015-8272",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "rotura": [
@@ -5115,6 +5211,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-46",
       "Artículo 46. Infracciones."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "rodaje": [
@@ -6133,6 +6241,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-53",
       "Artículo 53. Publicidad."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title3",
+      "art-23",
+      "Artículo 23. Productos no conformes."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title7",
+      "art-94",
+      "Artículo 94. Infracciones graves."
     ]
   ],
   "rodadura": [
@@ -7381,6 +7501,30 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-53",
       "Artículo 53. Publicidad."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-11",
+      "Artículo 11. Clasificación del suelo urbano."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-12",
+      "Artículo 12. Condición de solar. Adquisición y pérdida."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-54",
+      "Artículo 54. Red dotacional de sistemas generales."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-57",
+      "Artículo 57. Red dotacional de sistemas locales."
     ]
   ],
   "rotulo": [
@@ -8371,6 +8515,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-23",
       "Artículo 23. Derechos en suelo rústico."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-95",
+      "Artículo 95. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "roj": [
@@ -8483,6 +8639,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-27",
       "Artículo 27. Registro de entidades de memoria democráti"
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title4",
+      "art-38",
+      "Artículo 38. Beneficios."
     ]
   ],
   "roma": [
@@ -8801,6 +8963,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-50",
       "Artículo 50. Tasa de expedición de material de informac"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-156",
+      "Artículo 156. Cuota."
     ]
   ],
   "rodada": [
@@ -8947,6 +9115,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title8",
       "art-130",
       "Artículo 130. Plan Especial de protección de vías de co"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-54",
+      "Artículo 54. Red dotacional de sistemas generales."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-57",
+      "Artículo 57. Red dotacional de sistemas locales."
     ]
   ],
   "rodantes": [
@@ -8997,6 +9177,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title7",
       "art-267",
       "Artículo 267. Infracciones urbanísticas y compatibilida"
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-52",
+      "Artículo 52. Ámbito de aplicación."
     ]
   ],
   "ropax": [
@@ -9153,6 +9339,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-20",
       "Artículo 20. Líneas de intervención de la Estrategia Va"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title2",
+      "art-6",
+      "Artículo 6. Devengo."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-228",
+      "Artículo 228. Tasa T-3. Mercancías."
     ]
   ],
   "rombica": [
@@ -9407,6 +9605,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-9",
       "Artículo 9. Defectos."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-39",
+      "Artículo 39. Expropiación."
     ]
   ],
   "roturas": [
@@ -10951,6 +11155,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas que deben reunir las ex"
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title2",
+      "art-11",
+      "Artículo 11. Bienes inmuebles: Tipos."
     ]
   ],
   "rompan": [
@@ -12017,6 +12227,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-2",
       "Artículo 2. Reclasificación de suelos urbanos sin urban"
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title2",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "roscas": [
@@ -12707,6 +12923,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-4",
       "Artículo 4. Concepto de monte."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-109-3",
+      "Artículo 109 quinto. Tarifas."
     ]
   ],
   "romanones": [
@@ -12917,6 +13139,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-80",
       "Artículo 80. Estudios de detalle."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-17",
+      "Artículo 17. Calificación de suelos con destino a aloja"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-81",
+      "Artículo 81. Estándares y cuantías mínimas de reservas "
     ]
   ],
   "robot": [
@@ -13053,6 +13287,62 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-11",
       "Artículo 11. Adscripción a ramas de conocimiento de las"
+    ]
+  ],
+  "rozamiento": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
+    ]
+  ],
+  "rotopercusion": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
+    ]
+  ],
+  "rozo": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-126",
+      "Artículo 126. Tarifas."
+    ]
+  ],
+  "rotondas": [
+    [
+      "BOE-A-2002-7771",
+      "title2",
+      "art-12-ter",
+      "Artículo 12 ter. Objetivos y funciones de la Oficina de"
+    ]
+  ],
+  "roberto": [
+    [
+      "BOE-A-2020-2113",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de los Presupuestos Generales de la "
+    ]
+  ],
+  "rotatorias": [
+    [
+      "BOE-A-2020-615",
+      "title2",
+      "art-110",
+      "Artículo 110. Especialidades de las cooperativas de ens"
+    ]
+  ],
+  "rotavapor": [
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-179",
+      "Artículo 179. Cuota."
     ]
   ]
 };

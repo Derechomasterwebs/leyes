@@ -685,6 +685,24 @@ window.BOE_SEARCH_SHARDS["dn"] = {
       "title4",
       "art-47",
       "Artículo 47. Contenido mínimo de los estatutos."
+    ],
+    [
+      "BOE-A-2020-8755",
+      "title1",
+      "art-6",
+      "Artículo 6. Comunicación de datos por parte de las empr"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-31",
+      "Artículo 31. Documentación que debe acompañar a la soli"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-64",
+      "Artículo 64. Documentación."
     ]
   ],
   "dnsh": [

@@ -5947,6 +5947,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-82",
       "Artículo 82. Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-9",
+      "Artículo 9. Protección de datos personales."
+    ],
+    [
+      "BOE-A-2015-8272",
+      "title1",
+      "art-5",
+      "Artículo 5. Emplazamientos con actividad de deposición "
     ]
   ],
   "equidad": [
@@ -8763,6 +8781,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-12",
       "Artículo 12. Personal laboral temporal que desempeñe pu"
+    ],
+    [
+      "BOE-A-2003-13618",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios del sistema."
     ]
   ],
   "equivalentes": [
@@ -10045,6 +10069,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-91",
       "Artículo 91. Imposición de las sanciones."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title7",
+      "art-50",
+      "Artículo 50. Derechos de realojo y retorno."
     ]
   ],
   "equipajes": [
@@ -10815,6 +10845,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-42",
       "Artículo 42. Derechos de las personas usuarias."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title4",
+      "art-34",
+      "Artículo 34. Administración y cobro de los precios públ"
     ]
   ],
   "equipamiento": [
@@ -12553,6 +12589,36 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-87",
       "Artículo 87. Formación profesional."
+    ],
+    [
+      "BOE-A-1998-23234",
+      "title3",
+      "art-27",
+      "Artículo 27. Créditos ampliables."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title1",
+      "art-3",
+      "Artículo 3. Principio de desarrollo sostenible."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title1",
+      "art-4",
+      "Artículo 4. Principio de subordinación al interés públi"
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title9",
+      "art-117",
+      "Artículo 117. Rendimiento de los tributos concertados."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de conceptos"
     ]
   ],
   "equilibrio": [
@@ -14089,6 +14155,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title8",
       "art-100",
       "Artículo 100. Definición del grupo fiscal. Entidad domi"
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-24",
+      "Artículo 24. Régimen de equiparaciones."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-31-bis",
+      "Artículo 31 bis. Tipo de gravamen aplicable a las trans"
     ]
   ],
   "equitativo": [
@@ -15369,6 +15447,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-11",
       "Artículo 11. Exclusión de la renta derivada del transpo"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-70",
+      "Artículo 70. Liquidación de ingreso."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-235",
+      "Artículo 235. Tasa por ocupación privativa y utilizació"
     ]
   ],
   "equivalent": [
@@ -16251,6 +16341,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title10",
       "art-241",
       "Artículo 241. Movilidad funcional."
+    ],
+    [
+      "BOE-A-2022-951",
+      "title9",
+      "art-119",
+      "Artículo 119. Prestación ambiental sustitutoria."
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title4",
+      "art-42",
+      "Artículo 42. Personal directivo de los municipios de gr"
     ]
   ],
   "equiparable": [
@@ -16703,6 +16805,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-26",
       "Artículo 26. Definición y naturaleza del Registro de Pr"
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title2",
+      "art-4",
+      "Artículo 4. La política turística."
     ]
   ],
   "equiparado": [
@@ -17625,6 +17733,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title6",
+      "art-76",
+      "Artículo 76. Acuerdos de deliberación participativa."
     ]
   ],
   "equitativos": [
@@ -19413,6 +19527,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-37",
       "Artículo 37. Cohetes y otras formas de fuego."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title2",
+      "art-111",
+      "Artículo 111. Socias o socios de naturaleza o de utilid"
     ]
   ],
   "equipar": [
@@ -19463,6 +19583,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-11",
       "Artículo 11. Medios técnicos."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title2",
+      "art-126",
+      "Artículo 126. Cooperativas de instalaciones sanitarias."
     ]
   ],
   "equivaler": [
@@ -19957,6 +20083,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-33",
       "Artículo 33. Garantía de acceso al Sistema Público de S"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "equivaldria": [
@@ -20079,6 +20211,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-25",
       "Artículo 25. Limitaciones del derecho de acceso a la in"
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-29",
+      "Artículo 29. Acceso parcial."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title7",
+      "art-94",
+      "Artículo 94. Infracciones graves."
     ]
   ],
   "equavet": [
@@ -20235,6 +20379,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-4",
       "Artículo 4. Beneficios fiscales en la modalidad de Dona"
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-11",
+      "Artículo 11. Deducción para familias numerosas."
+    ],
+    [
+      "BOE-A-2015-8272",
+      "title2",
+      "art-7",
+      "Artículo 7. Procedimientos de declaración en materia de"
     ]
   ],
   "equino": [
@@ -20435,6 +20591,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-53",
       "Artículo 53. Tasa por la expedición de documentos sanit"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-113",
+      "Artículo 113. Tarifas."
     ]
   ],
   "equilibrios": [
@@ -20599,6 +20761,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title3",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "equivalga": [
@@ -20717,6 +20885,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-31",
       "Artículo 31. Equiparaciones."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-20",
+      "Artículo 20. Reducción en las donaciones dinerarias de "
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-24",
+      "Artículo 24. Régimen de equiparaciones."
     ]
   ],
   "equilibrados": [
@@ -20945,6 +21125,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-103",
+      "Artículo 103. Tarifas."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-230",
+      "Artículo 230. Tasa T-5. Embarcaciones de listas sexta y"
     ]
   ],
   "equipada": [
@@ -21085,6 +21277,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title11",
       "art-50",
       "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-27",
+      "Artículo 27. Participación de la comunidad en las plusv"
     ]
   ],
   "equiparando": [
@@ -21395,6 +21593,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-32",
       "Artículo 32. Excepciones."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-69",
+      "Artículo 69. Zonas de acampada de titularidad pública."
     ]
   ],
   "equiparse": [
@@ -22007,6 +22211,36 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-62",
+      "Artículo 62. Hecho imponible."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-67",
+      "Artículo 67. Cuota tributaria de la tasa por inspeccion"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-113",
+      "Artículo 113. Tarifas."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-165",
+      "Artículo 165. Hecho imponible."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-170",
+      "Artículo 170. Cuota tributaria."
     ]
   ],
   "equidistribucion": [
@@ -22717,6 +22951,72 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-19",
       "Artículo 19. Las formas de gestión."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-48",
+      "Artículo 48. Reparcelación voluntaria y forzosa."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-56",
+      "Artículo 56. Ordenación urbanística pormenorizada."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-131",
+      "Artículo 131. Contenido y desarrollo de la actividad ad"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-144",
+      "Artículo 144. Requisitos para la delimitación de unidad"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-160",
+      "Artículo 160. Sistema de concertación."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-163",
+      "Artículo 163. Naturaleza jurídica. Funciones y fines de"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-168",
+      "Artículo 168. Contenido de las proposiciones jurídico-e"
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title3",
+      "art-6",
+      "Artículo 6. De la renovación urbana."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title7",
+      "art-43",
+      "Artículo 43. Planificación de la rehabilitación y regen"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title7",
+      "art-46",
+      "Artículo 46. Gestión de la rehabilitación y regeneració"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title7",
+      "art-51",
+      "Artículo 51. División de viviendas existentes."
     ]
   ],
   "equitativamente": [
@@ -23331,6 +23631,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-53",
       "Artículo 53. Tasa por la expedición de documentos sanit"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-170",
+      "Artículo 170. Cuota tributaria."
     ]
   ],
   "equinas": [
@@ -23921,6 +24227,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title7",
       "art-75",
       "Artículo 75. Zonas de marisqueo, especies permitidas y "
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones generales."
     ]
   ],
   "equipe": [
@@ -24059,6 +24371,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title7",
       "art-61",
       "Artículo 61. Dispensas."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-41",
+      "Artículo 41. Régimen de dispensa."
     ]
   ],
   "equis": [
@@ -24075,6 +24393,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-56",
       "Artículo 56. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-46",
+      "Artículo 46. Tipo de gravamen."
     ]
   ],
   "equitox": [
@@ -24083,6 +24407,34 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-56",
       "Artículo 56. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-46",
+      "Artículo 46. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-47",
+      "Artículo 47. Cuota del canon de gestión de depuradoras "
+    ]
+  ],
+  "equiviscosidad": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
+    ]
+  ],
+  "equilibradoras": [
+    [
+      "BOE-A-2020-615",
+      "title2",
+      "art-110",
+      "Artículo 110. Especialidades de las cooperativas de ens"
     ]
   ]
 };

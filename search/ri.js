@@ -607,6 +607,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-12",
       "Artículo 12. Actuaciones en materia hidráulica."
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-40",
+      "Artículo 40. Bonificaciones y exenciones."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title8",
+      "art-148",
+      "Artículo 148. Hecho imponible."
     ]
   ],
   "rias": [
@@ -837,6 +849,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-83",
       "Artículo 83. Normas sobre vertidos de aguas residuales "
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title8",
+      "art-148",
+      "Artículo 148. Hecho imponible."
     ]
   ],
   "ria": [
@@ -3841,6 +3859,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-7",
       "Artículo 7. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title4",
+      "art-87",
+      "Artículo 87."
+    ],
+    [
+      "BOE-A-1998-23234",
+      "title2",
+      "art-4",
+      "Artículo 4. Sector público autonómico."
     ]
   ],
   "rinones": [
@@ -5239,6 +5269,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-27",
       "Artículo 27. Auditoría técnica."
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title4",
+      "art-50",
+      "Artículo 50."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title1",
+      "art-4",
+      "Artículo 4. Colaboración de los particulares."
+    ],
+    [
+      "BOE-A-2016-8345",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios de actuación."
     ]
   ],
   "ritmo": [
@@ -5721,6 +5769,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title1",
+      "art-3",
+      "Artículo 3. Principio de desarrollo sostenible."
     ]
   ],
   "rigen": [
@@ -11051,6 +11105,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title9",
       "art-74",
       "Artículo 74. Garantías en la información, promoción y p"
+    ],
+    [
+      "BOE-A-2002-977",
+      "title7",
+      "art-60",
+      "Artículo 60. Información, promoción y publicidad de med"
     ]
   ],
   "riqueza": [
@@ -13555,6 +13615,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-80",
       "Artículo 80. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-228",
+      "Artículo 228. Tasa T-3. Mercancías."
     ]
   ],
   "rigurosos": [
@@ -13707,6 +13773,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-174",
       "Artículo 174. Tramitación, aprobación y adjudicación de"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-166",
+      "Artículo 166. Criterios del concurso público para la ad"
     ]
   ],
   "rieles": [
@@ -14655,6 +14727,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-57",
       "Artículo 57. Personal inspector de la administración."
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title3",
+      "art-16",
+      "Artículo 16. Sustitución y/o traslado."
     ]
   ],
   "rindan": [
@@ -14885,6 +14963,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-63",
       "Artículo 63. Concepto."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-69",
+      "Artículo 69. Patrimonio Etnográfico."
     ]
   ],
   "riia": [
@@ -15447,6 +15531,144 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-47",
       "Artículo 47. Tasas derivadas de la actividad del juego."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-10",
+      "Artículo 10. Juegos de competencia autonómica permitido"
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-14",
+      "Artículo 14. Régimen de intervención administrativa en "
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title3",
+      "art-26",
+      "Artículo 26. Juego de la rifa."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title4",
+      "art-29",
+      "Artículo 29. Establecimientos de juego."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title4",
+      "art-32",
+      "Artículo 32. Salas de bingo."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title4",
+      "art-34",
+      "Artículo 34. Salones de juego."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title4",
+      "art-35",
+      "Artículo 35. Tiendas de apuestas."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title4",
+      "art-38",
+      "Artículo 38. Limitaciones a la instalación de terminale"
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title7",
+      "art-56",
+      "Artículo 56. Régimen fiscal."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-43",
+      "Artículo 43. Base imponible."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-44",
+      "Artículo 44. Exenciones."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-45",
+      "Artículo 45. Tipos de gravamen."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-46",
+      "Artículo 46. Devengo."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-47",
+      "Artículo 47. Pago."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-156-2",
+      "Artículo 156 cuarto. Tarifas."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title2",
+      "art-9",
+      "Artículo 9. Juegos autorizables."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-36",
+      "Artículo 36. Las rifas, tómbolas y combinaciones aleato"
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-54",
+      "Artículo 54. Registro General de Juego de la Comunitat "
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title5",
+      "art-59",
+      "Artículo 59. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title6",
+      "art-71",
+      "Artículo 71. Hecho imponible."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title6",
+      "art-72",
+      "Artículo 72. Exenciones."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-109",
+      "Artículo 109. Cuota."
     ]
   ],
   "rinda": [
@@ -16971,6 +17193,30 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-5",
       "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-14",
+      "Artículo 14. Régimen de intervención administrativa en "
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title3",
+      "art-26",
+      "Artículo 26. Juego de la rifa."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-36",
+      "Artículo 36. Las rifas, tómbolas y combinaciones aleato"
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title6",
+      "art-73",
+      "Artículo 73. Devengo y exigibilidad."
     ]
   ],
   "rindio": [
@@ -19415,6 +19661,14 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-85",
       "Artículo 85. Infracciones graves."
+    ]
+  ],
+  "riedel": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ]
 };

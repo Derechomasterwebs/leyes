@@ -4115,6 +4115,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title4",
       "art-53",
       "Artículo 53. Régimen general y especialidades."
+    ],
+    [
+      "BOE-A-2003-13618",
+      "title3",
+      "art-18",
+      "Artículo 18. Subvenciones de las actividades de prevenc"
     ]
   ],
   "ajena": [
@@ -11301,6 +11307,30 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-90",
       "Artículo 90. Edificios fuera de ordenación."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title5",
+      "art-51",
+      "Artículo 51. Elaboración de los Presupuestos Generales."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-77",
+      "Artículo 77. Letrado o letrada asesora."
+    ],
+    [
+      "BOE-A-2021-10673",
+      "title3",
+      "art-12",
+      "Artículo 12. Concepto y naturaleza."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de conceptos"
     ]
   ],
   "ajustandose": [
@@ -16035,6 +16065,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-5",
       "Artículo 5. Bienes y derechos exentos."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-69",
+      "Artículo 69. Patrimonio Etnográfico."
     ]
   ],
   "ajustaren": [
@@ -16351,6 +16387,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title6",
       "art-17",
       "Artículo 17. Impuestos cubiertos ajustados."
+    ],
+    [
+      "BOE-A-2022-951",
+      "title2",
+      "art-8",
+      "Artículo 8. Ejercicio de competencias por las administr"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-69",
+      "Artículo 69. Ámbito y contenido de los planes especiale"
     ]
   ],
   "ajustarla": [
@@ -16659,6 +16707,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title4",
       "art-44",
       "Artículo 44. Usos autorizables en la zona de servidumbr"
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title3",
+      "art-12",
+      "Artículo 12. Aplicación del estándar de densidad en sue"
     ]
   ],
   "ajos": [
@@ -16789,6 +16843,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title8",
       "art-236",
       "Artículo 236. Contenido de los Planes Especiales de Reg"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-147",
+      "Artículo 147. Cargas de urbanización. Concepto."
     ]
   ],
   "ajustadores": [
@@ -16919,6 +16979,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title5",
+      "art-88",
+      "Artículo 88."
     ]
   ],
   "ajustaba": [

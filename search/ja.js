@@ -1483,6 +1483,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title2",
       "art-10",
       "Artículo 10. Categorías de bienes inmuebles declarados "
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title2",
+      "art-11",
+      "Artículo 11. Bienes inmuebles: Tipos."
     ]
   ],
   "jardineria": [
@@ -2897,6 +2903,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title3",
       "art-42",
       "Artículo 42. Tasa por inspecciones y controles sanitari"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-67",
+      "Artículo 67. Cuota tributaria de la tasa por inspeccion"
     ]
   ],
   "jarras": [
@@ -3117,6 +3129,18 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title4",
       "art-72",
       "Artículo 72. Modalidades de caza."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-134",
+      "Artículo 134. Tarifas."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-170",
+      "Artículo 170. Cuota tributaria."
     ]
   ],
   "jamas": [
@@ -3551,6 +3575,14 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title2",
       "art-13",
       "Artículo 13. Proyectos científicos."
+    ]
+  ],
+  "jack": [
+    [
+      "BOE-A-2023-19355",
+      "title3",
+      "art-21",
+      "Artículo 21. Juegos de casinos."
     ]
   ]
 };

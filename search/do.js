@@ -145,6 +145,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-40",
       "Artículo 40. Conservación y restauración de los fondos "
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title5",
+      "art-46-ter",
+      "Artículo 46 ter. Planificación económica."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-70",
+      "Artículo 70. Acampada provisional para eventos."
     ]
   ],
   "doce": [
@@ -1259,6 +1271,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-15",
       "Artículo 15. Superficie mínima."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "dominio": [
@@ -6263,6 +6281,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-18",
       "Artículo 18. Valoración de la solvencia económica y téc"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-75",
+      "Artículo 75. Ordenanzas municipales complementarias de "
     ]
   ],
   "documentos": [
@@ -8507,6 +8531,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-36",
       "Artículo 36. Donaciones."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-21",
+      "Artículo 21. Tarifa del impuesto."
     ]
   ],
   "donaciones": [
@@ -15417,6 +15447,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-74",
       "Artículo 74. Tarjeta de acreditación personal."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title9",
+      "art-57",
+      "Artículo 57. Canon de vivienda deshabitada."
     ]
   ],
   "doctorado": [
@@ -23475,6 +23511,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-52",
       "Artículo 52. Accesos, parcelaciones y segregaciones."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-66",
+      "Artículo 66. Carta Arqueológica de Asturias."
     ]
   ],
   "domingos": [
@@ -23909,6 +23951,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-137",
       "Artículo 137. Retribuciones complementarias."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-70",
+      "Artículo 70. Liquidación de ingreso."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-122-3",
+      "Artículo 122 quinto. Tarifa."
     ]
   ],
   "domingo": [
@@ -24657,6 +24711,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-5",
       "Artículo 5. Competencias de los entes locales."
+    ],
+    [
+      "BOE-A-2020-12362",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2020-12362",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2020-12362",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2010-14848",
+      "title10",
+      "art-70",
+      "Artículo 70. Autoridad sanitaria."
     ]
   ],
   "dotados": [
@@ -26919,6 +26997,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-27",
       "Artículo 27. Principios de funcionamiento de la gestión"
+    ],
+    [
+      "BOE-A-1984-5399",
+      "title6",
+      "art-74",
+      "Art. 74."
+    ],
+    [
+      "BOE-A-2020-2113",
+      "title6",
+      "art-71",
+      "Artículo 71. Afectación de los recursos procedentes de "
     ]
   ],
   "dotada": [
@@ -27791,6 +27881,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title4",
+      "art-74",
+      "Artículo 74."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-12",
+      "Artículo 12. Condición de solar. Adquisición y pérdida."
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title1",
+      "art-2",
+      "Artículo 2. Entidades locales: potestades y prestación "
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title2",
+      "art-9",
+      "Artículo 9. Autonomía local."
     ]
   ],
   "dolor": [
@@ -31319,6 +31433,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-76",
       "Artículo 76. Los/Las guardas de caza."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title7",
+      "art-52",
+      "Artículo 52. La inspección técnica de los edificios (IT"
     ]
   ],
   "documentar": [
@@ -32161,6 +32281,48 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-74",
       "Artículo 74. Infracción tributaria por repercutir incor"
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-65",
+      "Artículo 65. Repercusión del canon de gestión de depura"
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-69",
+      "Artículo 69. Infracción tributaria por incumplir la obl"
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-70",
+      "Artículo 70. Infracción tributaria por repercutir incor"
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-71",
+      "Artículo 71. Infracción tributaria por repercutir incor"
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-63",
+      "Artículo 63. Autorización de intervenciones."
+    ],
+    [
+      "BOE-A-2016-8345",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios de actuación."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title7",
+      "art-81",
+      "Artículo 81. Facultades."
     ]
   ],
   "domiciliado": [
@@ -32757,6 +32919,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-11",
       "Artículo 11. Exención del pago de las tasas de la Comun"
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-12-bis",
+      "Artículo 12 bis. Supuestos de exención."
     ]
   ],
   "domiciliados": [
@@ -33419,6 +33587,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-63",
       "Artículo 63. Autorización de las entidades de distribuc"
+    ],
+    [
+      "BOE-A-2021-10673",
+      "title2",
+      "art-4",
+      "Artículo 4. Cuantía de la Prestación Aragonesa Compleme"
     ]
   ],
   "dolencia": [
@@ -33999,6 +34173,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-17",
       "Artículo 17. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-147",
+      "Artículo 147. Cargas de urbanización. Concepto."
+    ],
+    [
+      "BOE-A-2002-977",
+      "title2",
+      "art-8",
+      "Artículo 8. Actuaciones de la Administración sanitaria."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title9",
+      "art-61",
+      "Artículo 61. Declaración de inhabitabilidad."
     ]
   ],
   "domiciliada": [
@@ -34811,6 +35003,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-46",
       "Artículo 46. Competencias para su otorgamiento."
+    ],
+    [
+      "BOE-A-2016-8345",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "documentaran": [
@@ -35497,6 +35695,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-44",
       "Artículo 44. La mediación."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title4",
+      "art-43",
+      "Artículo 43. Obligaciones."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title7",
+      "art-85",
+      "Artículo 85. La actuación inspectora."
     ]
   ],
   "doloso": [
@@ -37785,6 +37995,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-80",
       "Artículo 80. Condiciones del contrato de venta en subas"
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-57",
+      "Artículo 57. Criterios de intervención."
     ]
   ],
   "dotar": [
@@ -39331,6 +39547,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-40",
       "Artículo 40. Régimen económico."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones generales."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title3",
+      "art-16",
+      "Artículo 16. Obligaciones generales de las personas ope"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title3",
+      "art-17",
+      "Artículo 17. Sistema de autocontrol."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-82",
+      "Artículo 82. Controles."
     ]
   ],
   "documentada": [
@@ -40065,6 +40305,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-132",
       "Artículo 132. De las garantías en los controles y de su"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones generales."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-226",
+      "Artículo 226. Tasa T-1. Buques."
     ]
   ],
   "dolosa": [
@@ -40715,6 +40967,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-81",
       "Artículo 81. Faltas leves."
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title7",
+      "art-102",
+      "Artículo 102. Tipificación de las infracciones."
     ]
   ],
   "dotandola": [
@@ -41635,6 +41893,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-1",
       "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
+    ],
+    [
+      "BOE-A-1984-5399",
+      "title2",
+      "art-15",
+      "Art. 15."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title5",
+      "art-44",
+      "Artículo 44. Exenciones."
     ]
   ],
   "documenten": [
@@ -42075,6 +42345,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-135",
       "Artículo 135. Actas de inspección: Contenido y lugar de"
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-34-bis",
+      "Artículo 34 bis. Tipo de gravamen aplicable a las escri"
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-36",
+      "Artículo 36. Tipo de gravamen aplicable a las escritura"
     ]
   ],
   "dominante": [
@@ -44469,6 +44751,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-83",
       "Artículo 83. Normas sobre vertidos de aguas residuales "
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-66",
+      "Artículo 66. Liquidaciones."
+    ],
+    [
+      "BOE-A-2025-590",
+      "title1",
+      "art-2",
+      "Artículo 2. Factores de riesgo de exclusión cultural."
+    ],
+    [
+      "BOE-A-2003-13618",
+      "title1",
+      "art-4",
+      "Artículo 4. Situaciones de violencia de género."
     ]
   ],
   "domicilios": [
@@ -45275,6 +45581,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-67",
       "Artículo 67. Requisitos especiales."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-61",
+      "Artículo 61. Objeto."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-62",
+      "Artículo 62. Hecho imponible."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-67",
+      "Artículo 67. Cuota tributaria de la tasa por inspeccion"
     ]
   ],
   "doctrinal": [
@@ -47693,6 +48017,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-4",
       "Artículo 4. Competencias."
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title6",
+      "art-30",
+      "Artículo 30. Hoteles en régimen de condominio."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho al disfrute de una vivienda digna y"
     ]
   ],
   "dominada": [
@@ -50193,6 +50529,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-4",
       "Artículo 4. Beneficios fiscales en la modalidad de Dona"
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-19-quater",
+      "Artículo 19 quáter. Reducción de la base imponible por "
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-20",
+      "Artículo 20. Reducción en las donaciones dinerarias de "
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-21",
+      "Artículo 21. Tarifa del impuesto."
     ]
   ],
   "donativo": [
@@ -50255,6 +50609,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-1",
       "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "articulo-51-concepto-y-ambito-de-aplicacion",
+      "Artículo. 51. Concepto y ámbito de aplicación."
     ]
   ],
   "donado": [
@@ -50455,6 +50815,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-36",
       "Artículo 36. Donaciones."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-20",
+      "Artículo 20. Reducción en las donaciones dinerarias de "
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-21",
+      "Artículo 21. Tarifa del impuesto."
     ]
   ],
   "donataria": [
@@ -51037,6 +51409,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-114",
       "Artículo 114. Plazos, forma y lugar de presentación."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-42",
+      "Artículo 42. Liquidación y pago."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title3",
+      "art-21",
+      "Artículo 21. Pago."
     ]
   ],
   "dolencias": [
@@ -51371,6 +51755,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-4",
       "Artículo 4. Ámbito de la competencia urbanística."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title1",
+      "art-2",
+      "Artículo 2. Urbanismo."
     ]
   ],
   "documentes": [
@@ -51761,6 +52151,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-73",
       "Artículo 73. Concepto de los Caminos de Santiago."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title4",
+      "art-31",
+      "Artículo 31. Deuda de Tesorería."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-38",
+      "Artículo 38. Tipo de gravamen aplicable a las escritura"
     ]
   ],
   "dolosas": [
@@ -51835,6 +52237,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-59",
       "Artículo 59. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-741",
+      "title1",
+      "art-6-bis",
+      "Artículo 6 bis. Potestad sancionadora."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title7",
+      "art-90",
+      "Artículo 90. Concepto."
     ]
   ],
   "documentandose": [
@@ -53379,6 +53793,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-13",
       "Artículo 13. Definición y funciones."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "domesticas": [
@@ -53795,6 +54221,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-42",
       "Artículo 42. Tasa por inspecciones y controles sanitari"
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "donantes": [
@@ -54499,6 +54931,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-4",
       "Artículo 4. Beneficios fiscales en la modalidad de Dona"
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-19-quater",
+      "Artículo 19 quáter. Reducción de la base imponible por "
     ]
   ],
   "dote": [
@@ -55125,6 +55563,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-28",
       "Artículo 28. Refinanciación de activos."
+    ],
+    [
+      "BOE-A-2011-2544",
+      "title4",
+      "art-95",
+      "Artículo 95. Consorcios: naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2011-2544",
+      "title4",
+      "art-97",
+      "Artículo 97. Régimen de organización y funcionamiento."
+    ],
+    [
+      "BOE-A-2003-13618",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title4",
+      "art-69",
+      "Artículo 69. Fines."
     ]
   ],
   "dor": [
@@ -55237,6 +55699,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-18",
       "Artículo 18. La Secretaría General."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-62",
+      "Artículo 62. Procedimiento de concesión y de convocator"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-69",
+      "Artículo 69. Resolución."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-72",
+      "Artículo 72. Obligaciones de las entidades beneficiaria"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-78",
+      "Artículo 78. Causas de pérdida del derecho al cobro y d"
     ]
   ],
   "dotacionales": [
@@ -55821,6 +56307,240 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-52",
       "Artículo 52. Autorizaciones o permisos administrativos."
+    ],
+    [
+      "BOE-A-2026-1256",
+      "title3",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 3/2015, de 18 de jun"
+    ],
+    [
+      "BOE-A-2017-490",
+      "title3",
+      "art-28",
+      "Artículo 28. Parque Público de Vivienda Social de Aragó"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-17",
+      "Artículo 17. Calificación de suelos con destino a aloja"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-25",
+      "Artículo 25. Contenido urbanístico de la propiedad del "
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-35",
+      "Artículo 35. Edificabilidad física, urbanística, ponder"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-53",
+      "Artículo 53. Ordenación urbanística estructural."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-54",
+      "Artículo 54. Red dotacional de sistemas generales."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-57",
+      "Artículo 57. Red dotacional de sistemas locales."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-73",
+      "Artículo 73. Estudios de detalle."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-81",
+      "Artículo 81. Estándares y cuantías mínimas de reservas "
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-105",
+      "Artículo 105. Límites de las modificaciones y revisione"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title4",
+      "art-116",
+      "Artículo 116. Enajenación de bienes. Concurso."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title4",
+      "art-117",
+      "Artículo 117. Enajenación directa."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-131",
+      "Artículo 131. Contenido y desarrollo de la actividad ad"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-143",
+      "Artículo 143. Unidades de ejecución."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores de la política de vivie"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de conceptos"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title1",
+      "art-5",
+      "Artículo 5. Servicio de interés general."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title1",
+      "art-6",
+      "Artículo 6. Acción pública y derecho subjetivo."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title2",
+      "art-9",
+      "Artículo 9. Modos de satisfacción y requisitos de exige"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title3",
+      "art-10",
+      "Artículo 10. De las competencias en materia de vivienda"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title3",
+      "art-12",
+      "Artículo 12. El Registro de Viviendas de Protección Púb"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title3",
+      "art-13",
+      "Artículo 13. El Registro de Solicitantes de Vivienda Pr"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title4",
+      "art-14",
+      "Artículo 14. Constitución del Patrimonio Público de Sue"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title4",
+      "art-16",
+      "Artículo 16. Bienes y recursos integrantes."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title5",
+      "art-19",
+      "Artículo 19. Sistema residencial de protección pública."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title5",
+      "art-23",
+      "Artículo 23. Alojamientos dotacionales."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title5",
+      "art-24",
+      "Artículo 24. Obtención de suelo para la construcción de"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title6",
+      "art-25",
+      "Artículo 25. Precio o renta de las viviendas de protecc"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title6",
+      "art-26",
+      "Artículo 26. Precio y renta o canon en posteriores tran"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title6",
+      "art-32",
+      "Artículo 32. Procedimiento de adjudicación de las vivie"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title6",
+      "art-35",
+      "Artículo 35. Tipos de promoción de vivienda protegida y"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title6",
+      "art-36",
+      "Artículo 36. Incumplimiento sobrevenido de los requisit"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title7",
+      "art-41",
+      "Artículo 41. Conservación y puesta en valor del patrimo"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title9",
+      "art-59",
+      "Artículo 59. El alquiler forzoso de la vivienda deshabi"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title9",
+      "art-70",
+      "Artículo 70. Del desahucio administrativo."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title10",
+      "art-83",
+      "Artículo 83. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title10",
+      "art-84",
+      "Artículo 84. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title10",
+      "art-85",
+      "Artículo 85. Infracciones leves."
     ]
   ],
   "doctoradas": [
@@ -56577,6 +57297,126 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-56",
       "Artículo 56. Modificación de los instrumentos de ordena"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-17",
+      "Artículo 17. Calificación de suelos con destino a aloja"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-25",
+      "Artículo 25. Contenido urbanístico de la propiedad del "
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-54",
+      "Artículo 54. Red dotacional de sistemas generales."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-57",
+      "Artículo 57. Red dotacional de sistemas locales."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-101",
+      "Artículo 101. Régimen jurídico de las edificaciones, co"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-105",
+      "Artículo 105. Límites de las modificaciones y revisione"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-137",
+      "Artículo 137. Actuaciones de dotación."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-183",
+      "Artículo 183. Destino de los bienes y derechos expropia"
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title3",
+      "art-11",
+      "Artículo 11. Incentivos en edificabilidad."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de conceptos"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title1",
+      "art-4",
+      "Artículo 4. Cumplimiento de la función social."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title1",
+      "art-6",
+      "Artículo 6. Acción pública y derecho subjetivo."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho al disfrute de una vivienda digna y"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title5",
+      "art-23",
+      "Artículo 23. Alojamientos dotacionales."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title5",
+      "art-24",
+      "Artículo 24. Obtención de suelo para la construcción de"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title6",
+      "art-32",
+      "Artículo 32. Procedimiento de adjudicación de las vivie"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title6",
+      "art-35",
+      "Artículo 35. Tipos de promoción de vivienda protegida y"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title9",
+      "art-71",
+      "Artículo 71. Competencia para el desahucio."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title10",
+      "art-84",
+      "Artículo 84. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title10",
+      "art-85",
+      "Artículo 85. Infracciones leves."
     ]
   ],
   "dorado": [
@@ -57165,6 +58005,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-4",
       "Artículo 4. Normas sobre los pagos."
+    ],
+    [
+      "BOE-A-1998-23234",
+      "title2",
+      "art-17",
+      "Artículo 17. Obligaciones económicas del Principado de "
     ]
   ],
   "dotandolas": [
@@ -57221,6 +58067,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-3013",
+      "title1",
+      "art-3",
+      "Artículo 3. Elementos principales."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-28",
+      "Artículo 28. Deber de conservación y uso."
     ]
   ],
   "dops": [
@@ -57983,6 +58841,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del Texto Refundido de las Dis"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title4",
+      "art-16",
+      "Artículo 16. Bienes y recursos integrantes."
     ]
   ],
   "domain": [
@@ -58249,6 +59113,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-88",
       "Artículo 88. Portal de Contratación de Navarra."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-25",
+      "Artículo 25. Entidades beneficiarias."
     ]
   ],
   "doras": [
@@ -58729,6 +59599,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-53",
       "Artículo 53. Protección."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title4",
+      "art-28",
+      "Artículo 28. Clasificación de las figuras de promoción "
     ]
   ],
   "doctorales": [
@@ -59075,6 +59951,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-60",
       "Artículo 60. Registro de nombres de dominio."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title4",
+      "art-31",
+      "Artículo 31. Protección."
     ]
   ],
   "dorso": [
@@ -60065,6 +60947,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-61",
       "Artículo 61. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-42",
+      "Artículo 42. Liquidación y pago."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-230",
+      "Artículo 230. Tasa T-5. Embarcaciones de listas sexta y"
     ]
   ],
   "domicilie": [
@@ -62173,6 +63067,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-109",
       "Artículo 109. Advertencias ópticas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "dominarlos": [
@@ -62543,6 +63449,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-4",
       "Artículo 4. Beneficios fiscales en la modalidad de Dona"
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-19",
+      "Artículo 19. Reducción de la base imponible por la adqu"
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-19-ter",
+      "Artículo 19 ter. Reducción de la base imponible por la "
     ]
   ],
   "dona": [
@@ -62691,6 +63609,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-10",
       "Artículo 10. Comisión de Catalogación de Defensa."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title3",
+      "art-48",
+      "Artículo 48. Funciones del Consejo Valenciano de Transp"
     ]
   ],
   "doseles": [
@@ -62967,6 +63891,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-77",
+      "Artículo 77. Límites a la edificabilidad urbanística."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-232",
+      "Artículo 232. Tasa T-7. Aparcamiento."
     ]
   ],
   "documen": [

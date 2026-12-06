@@ -15,6 +15,12 @@ window.BOE_SEARCH_SHARDS["tg"] = {
       "title9",
       "art-309",
       "Artículo 309. Censo."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-20",
+      "Artículo 20. Documentación que debe acompañar a la soli"
     ]
   ],
   "tgd": [

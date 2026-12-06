@@ -7143,6 +7143,54 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-41",
       "Artículo 41. Declaración de interés autonómico."
+    ],
+    [
+      "BOE-A-2025-590",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2003-13618",
+      "title5",
+      "art-51",
+      "Artículo 51. Colaboración interadministrativa."
+    ],
+    [
+      "BOE-A-2022-951",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title1",
+      "art-4",
+      "Artículo 4. Políticas de juego responsable."
+    ],
+    [
+      "BOE-A-2020-8755",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas de continuidad respecto de la habil"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-78",
+      "Artículo 78. Causas de pérdida del derecho al cobro y d"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title5",
+      "art-99",
+      "Artículo 99. Obligaciones de las beneficiarias."
+    ],
+    [
+      "BOE-A-2016-8345",
+      "title4",
+      "art-14",
+      "Artículo 14. Instrucción."
     ]
   ],
   "futuro": [
@@ -23489,6 +23537,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-61",
       "Artículo 61. Infracciones graves."
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title6",
+      "art-74",
+      "Artículo 74. Información para la efectividad de la part"
     ]
   ],
   "fundamentada": [
@@ -24079,6 +24133,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-45",
       "Artículo 45. Criterios generales de actuación en materi"
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title2",
+      "art-27",
+      "Artículo 27. Inversiones sobre las infraestructuras que"
+    ],
+    [
+      "BOE-A-2002-977",
+      "title7",
+      "art-60",
+      "Artículo 60. Información, promoción y publicidad de med"
     ]
   ],
   "fundamento": [
@@ -28445,6 +28511,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-38",
       "Artículo 38. Concejo abierto."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-13",
+      "Artículo 13. Derechos y obligaciones de las empresas de"
     ]
   ],
   "fundacion": [
@@ -30735,6 +30807,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-31",
       "Artículo 31. Fusión."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-80",
+      "Artículo 80. Modalidades y efectos de la fusión."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-87",
+      "Artículo 87. Fusiones especiales."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title4",
+      "art-164",
+      "Artículo 164. Uniones, federaciones y confederaciones d"
     ]
   ],
   "futuros": [
@@ -32697,6 +32787,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-47",
       "Artículo 47. Contenido mínimo de los estatutos."
+    ],
+    [
+      "BOE-A-2011-2544",
+      "title4",
+      "art-115",
+      "Artículo 115. Régimen jurídico."
+    ],
+    [
+      "BOE-A-1984-5399",
+      "title6",
+      "art-73",
+      "Art. 73."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-14",
+      "Artículo 14. Nulidad de la cooperativa."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-19",
+      "Artículo 19. Personas que pueden ser socios o socias."
     ]
   ],
   "funcionalidades": [
@@ -34909,6 +35023,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-37",
       "Artículo 37. Cohetes y otras formas de fuego."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-45",
+      "Artículo 45. Establecimientos de juego."
     ]
   ],
   "funiculares": [
@@ -36073,6 +36193,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-78",
       "Artículo 78. Plataforma de intermediación."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title4",
+      "art-30",
+      "Artículo 30. Casinos."
     ]
   ],
   "fuesen": [
@@ -37427,6 +37553,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-64",
       "Artículo 64. Tasaciones periciales e informes técnicos."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-58",
+      "Artículo 58. Beneficiarios."
     ]
   ],
   "funciona": [
@@ -38963,6 +39095,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-19",
       "Artículo 19. Investigación de la titularidad."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-12",
+      "Artículo 12. Escritura de constitución."
     ]
   ],
   "funcionaria": [
@@ -41425,6 +41563,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-43",
       "Artículo 43. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title7",
+      "art-109",
+      "Artículo 109. El procedimiento sancionador."
     ]
   ],
   "fundadamente": [
@@ -42371,6 +42515,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-25",
       "Artículo 25. Formas de finalización de los procedimient"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title5",
+      "art-51",
+      "Artículo 51. Funciones de gestión de los consejos regul"
+    ],
+    [
+      "BOE-A-1995-11843",
+      "title1",
+      "art-8",
+      "Artículo 8. De las obligaciones del beneficiario."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-72",
+      "Artículo 72. Obligaciones de las entidades beneficiaria"
     ]
   ],
   "fundacionales": [
@@ -45279,6 +45441,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-39",
       "Artículo 39. Actuaciones previas."
+    ],
+    [
+      "BOE-A-2026-943",
+      "title3",
+      "art-8",
+      "Artículo 8. Estrategia de Promoción del Tercer Sector d"
     ]
   ],
   "funerales": [
@@ -45853,6 +46021,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-67",
       "Artículo 67. Entidades para la gestión urbanística."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-148",
+      "Artículo 148. Agrupaciones de interés urbanístico. Conc"
     ]
   ],
   "fundicion": [
@@ -47225,6 +47399,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-80",
       "Artículo 80. Organización."
+    ],
+    [
+      "BOE-A-2025-2146",
+      "title2",
+      "art-16",
+      "Artículo 16. Funcionamiento y medios."
     ]
   ],
   "fundamentaran": [
@@ -47715,6 +47895,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-82",
       "Artículo 82. Infracciones graves."
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title7",
+      "art-86",
+      "Artículo 86. Funciones del Consejo Vasco de Políticas P"
     ]
   ],
   "fundamentadas": [
@@ -50971,6 +51157,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-65-bis",
       "Artículo 65 bis. Control de las obligaciones materiales"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-72",
+      "Artículo 72. Obligaciones de las entidades beneficiaria"
     ]
   ],
   "fusionado": [
@@ -51167,6 +51359,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-97",
       "Artículo 97. Preparación de la fusión, contenido del pr"
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-80",
+      "Artículo 80. Modalidades y efectos de la fusión."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-81",
+      "Artículo 81. Proyecto de fusión."
     ]
   ],
   "funcionen": [
@@ -51675,6 +51879,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-62",
       "Artículo 62. Usos, actividades y construcciones de inte"
+    ],
+    [
+      "BOE-A-2020-8755",
+      "title1",
+      "art-6",
+      "Artículo 6. Comunicación de datos por parte de las empr"
     ]
   ],
   "funcionariales": [
@@ -51839,6 +52049,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-43",
       "Artículo 43. Agrupaciones profesionales del personal fu"
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title4",
+      "art-40",
+      "Artículo 40. Provisión de los puestos de personal direc"
     ]
   ],
   "fundamentaron": [
@@ -52215,6 +52431,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del Decreto Legislativo 1/2004"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-52-4",
+      "Artículo 52 sexto. Hecho imponible."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-52-5",
+      "Artículo 52 séptimo. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-127",
+      "Artículo 127. Cuota."
     ]
   ],
   "fungibles": [
@@ -53071,6 +53305,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-14",
       "Artículo 14. Cambio de régimen."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-87",
+      "Artículo 87. Fusiones especiales."
     ]
   ],
   "funcionariado": [
@@ -53259,6 +53499,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title8",
       "art-105",
       "Artículo 105. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-13618",
+      "title3",
+      "art-15",
+      "Artículo 15. Información."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title2",
+      "art-3",
+      "Artículo 3. Responsabilidades."
     ]
   ],
   "fundo": [
@@ -55061,6 +55313,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title8",
       "art-123",
       "Artículo 123. Competencias propias de las entidades loc"
+    ],
+    [
+      "BOE-A-2020-8755",
+      "title1",
+      "art-6",
+      "Artículo 6. Comunicación de datos por parte de las empr"
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title3",
+      "art-17",
+      "Artículo 17. Competencias propias de los municipios."
     ]
   ],
   "fuertes": [
@@ -55947,6 +56211,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title2",
+      "art-17",
+      "Artículo 17. Objetivos en la prestación de los servicio"
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title4",
+      "art-38",
+      "Artículo 38. Contenido del proyecto básico."
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title4",
+      "art-50",
+      "Artículo 50. Contenido mínimo de la autorización ambien"
+    ],
+    [
+      "BOE-A-2022-951",
+      "title4",
+      "art-43",
+      "Artículo 43. Contenido de la autorización ambiental int"
     ]
   ],
   "fungible": [
@@ -56257,6 +56545,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-45",
+      "Artículo 45. Establecimientos de juego."
     ]
   ],
   "furgonetas": [
@@ -56747,6 +57041,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-5-bis",
       "Artículo 5 bis."
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title2",
+      "art-4",
+      "Artículo 4. Otorgamiento de autorizaciones administrati"
     ]
   ],
   "fundador": [
@@ -57527,6 +57827,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-53",
       "Artículo 53. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-43",
+      "Artículo 43. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-60",
+      "Artículo 60. Tipo de gravamen."
     ]
   ],
   "fuerte": [
@@ -58099,6 +58411,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-54",
       "Artículo 54. Constitución de federaciones deportivas."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-86",
+      "Artículo 86. Escritura e inscripción de la fusión."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-87",
+      "Artículo 87. Fusiones especiales."
     ]
   ],
   "funcione": [
@@ -58245,6 +58569,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-41",
       "Artículo 41. Del grupo de trabajo o comisión independie"
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2003-11271",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, ámbito y finalidades de la Ley."
     ]
   ],
   "fusiona": [
@@ -58425,6 +58761,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-39-bis",
       "Artículo 39 bis. Los servicios de intervención y asiste"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-103",
+      "Artículo 103. Tarifas."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-228",
+      "Artículo 228. Tasa T-3. Mercancías."
     ]
   ],
   "fueleu": [
@@ -59499,6 +59847,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-43",
       "Artículo 43. Tasa de actividades y servicios relativos "
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-43",
+      "Artículo 43. Tarifas."
     ]
   ],
   "fumat": [
@@ -60247,6 +60601,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2026-3013",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
     ]
   ],
   "fumigenos": [
@@ -61421,6 +61781,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-90",
       "Artículo 90. Concurso ordinario."
+    ],
+    [
+      "BOE-A-2011-2544",
+      "title4",
+      "art-46",
+      "Artículo 46. Principios básicos."
     ]
   ],
   "fustes": [
@@ -61477,6 +61843,22 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-37",
       "Artículo 37. Cohetes y otras formas de fuego."
+    ]
+  ],
+  "futbolines": [
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ]
+  ],
+  "funcionas": [
+    [
+      "BOE-A-2020-11046",
+      "title4",
+      "art-56",
+      "Artículo 56. Funciones y facultades de la inspección."
     ]
   ]
 };

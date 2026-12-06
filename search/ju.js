@@ -23657,6 +23657,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-10",
       "Artículo 10. Tipos tributarios, cuotas fijas, devengo, "
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title6",
+      "art-45",
+      "Artículo 45. Infracciones graves."
     ]
   ],
   "jugadores": [
@@ -24193,6 +24199,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title9",
       "art-162",
       "Artículo 162. Personas responsables."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-40",
+      "Artículo 40. Tipos de gravamen y cuotas fijas."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-43",
+      "Artículo 43. Base imponible."
     ]
   ],
   "jugada": [
@@ -24219,6 +24237,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-33",
+      "Artículo 33. Clasificación de las máquinas de juego."
     ]
   ],
   "jugadas": [
@@ -24305,6 +24329,42 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-68",
       "Artículo 68. Modificación de la Ley 6/1998, de 18 de ju"
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title6",
+      "art-45",
+      "Artículo 45. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title6",
+      "art-46",
+      "Artículo 46. Infracciones leves."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-34",
+      "Artículo 34. Requisitos y ubicación de las máquinas de "
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-40",
+      "Artículo 40. Obligaciones de las empresas de juego."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-42",
+      "Artículo 42. Derechos y obligaciones de las personas ju"
     ]
   ],
   "justo": [
@@ -30157,6 +30217,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-63",
       "Artículo 63. Sanciones."
+    ],
+    [
+      "BOE-A-1984-5399",
+      "title2",
+      "art-35",
+      "Art. 35."
+    ],
+    [
+      "BOE-A-1998-23234",
+      "title5",
+      "art-56",
+      "Artículo 56. Función interventora."
     ]
   ],
   "justificado": [
@@ -31739,6 +31811,42 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-80",
       "Artículo 80. Adaptación de la explotación de los contra"
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-39",
+      "Artículo 39. Expropiación."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-22",
+      "Artículo 22. Incumplimiento de las condiciones y de las"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-43",
+      "Artículo 43. Incumplimiento de las condiciones y de las"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title1",
+      "art-7",
+      "Artículo 7. Principio de coherencia de la ordenación ur"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-47",
+      "Artículo 47. Reparcelación económica."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title4",
+      "art-120",
+      "Artículo 120. Delimitación de reservas."
     ]
   ],
   "juntas": [
@@ -38009,6 +38117,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios inspiradores."
+    ],
+    [
+      "BOE-A-2011-2544",
+      "title1",
+      "art-3",
+      "Artículo 3. El sector público autonómico."
+    ],
+    [
+      "BOE-A-2011-2544",
+      "title2",
+      "art-9",
+      "Artículo 9. Encomienda de gestión intersubjetiva entre "
+    ],
+    [
+      "BOE-A-2020-615",
+      "title2",
+      "art-154",
+      "Artículo 154. Grupos cooperativos."
     ]
   ],
   "jueces": [
@@ -40703,6 +40829,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-59",
       "Artículo 59. Restricciones a los aprovechamientos piscí"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title6",
+      "art-217",
+      "Artículo 217. Función inspectora. El deber de colaborac"
     ]
   ],
   "juvenil": [
@@ -50685,6 +50817,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-44",
       "Artículo 44. Contenido de los proyectos de interés auto"
+    ],
+    [
+      "BOE-A-2022-951",
+      "title4",
+      "art-29",
+      "Artículo 29. Cese de la actividad y cierre de la instal"
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-30",
+      "Artículo 30. Suspensión o baja obligatoria de la person"
     ]
   ],
   "jurado": [
@@ -51497,6 +51641,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-125",
       "Artículo 125. Proyecto de compensación."
+    ],
+    [
+      "BOE-A-2020-2113",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de los Presupuestos Generales de la "
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-179",
+      "Artículo 179. Procedimiento de tasación conjunta."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-185",
+      "Artículo 185. Plazo para la expropiación de terrenos."
     ]
   ],
   "justifica": [
@@ -53375,6 +53537,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-64",
       "Artículo 64. Tasaciones periciales e informes técnicos."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title2",
+      "art-22",
+      "Artículo 22. Gestión de las infraestructuras de titular"
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title2",
+      "art-23",
+      "Artículo 23. Gestión de las infraestructuras de titular"
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title5",
+      "art-76",
+      "Artículo 76. Tramitación."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title3",
+      "art-23",
+      "Artículo 23. Consignación y afianzamiento."
     ]
   ],
   "justificadores": [
@@ -54841,6 +55027,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-47",
       "Artículo 47. Supresión voluntaria de municipios."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito subjetivo de aplicación."
     ]
   ],
   "justifico": [
@@ -55023,6 +55215,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-85",
       "Artículo 85. Reconocimiento de la responsabilidad."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-28",
+      "Artículo 28. Límites al derecho de acceso a la informac"
+    ],
+    [
+      "BOE-A-2010-14848",
+      "title10",
+      "art-69",
+      "Artículo 69. Medidas de limitación sanitaria."
     ]
   ],
   "juezas": [
@@ -55409,6 +55613,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-105",
       "Artículo 105. Reglas comunes a los procedimientos."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-44",
+      "Artículo 44. Incapacidad y prohibiciones."
     ]
   ],
   "juzgando": [
@@ -55857,6 +56067,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-94",
       "Artículo 94. Consultas tributarias."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-52",
+      "Artículo 52. Ámbito de aplicación."
     ]
   ],
   "juicios": [
@@ -57265,6 +57481,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-82",
       "Artículo 82. Régimen económico y tarifario de los servi"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-104",
+      "Artículo 104. Exenciones."
     ]
   ],
   "jurista": [
@@ -57393,6 +57615,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-7",
       "Artículo 7. Participación de las Cortes de Aragón."
+    ],
+    [
+      "BOE-A-2016-8345",
+      "title5",
+      "art-17",
+      "Artículo 17. Composición y constitución."
     ]
   ],
   "juro": [
@@ -57505,6 +57733,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-53",
       "Artículo 53. Régimen general y especialidades."
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title4",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "justificarla": [
@@ -58609,6 +58843,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-26",
       "Artículo 26. Naturaleza del bien o derecho adquirido."
+    ],
+    [
+      "BOE-A-2010-14848",
+      "title5",
+      "art-36",
+      "Artículo 36. Régimen financiero."
     ]
   ],
   "juzguen": [
@@ -59049,6 +59289,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-78",
       "Artículo 78. Procedimiento de aprobación."
+    ],
+    [
+      "BOE-A-1995-11843",
+      "title1",
+      "art-6",
+      "Artículo 6. De las bases reguladoras."
     ]
   ],
   "jurados": [
@@ -60421,6 +60667,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-31",
       "Artículo 31. Dispensa de requisitos."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title8",
+      "art-126",
+      "Artículo 126. Diligencias previas."
     ]
   ],
   "justipreciados": [
@@ -60793,6 +61045,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-33",
+      "Artículo 33. Clasificación de las máquinas de juego."
     ]
   ],
   "justos": [
@@ -60873,6 +61131,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title8",
       "art-146",
       "Artículo 146. Fines de la venta directa."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title2",
+      "art-5",
+      "Artículo 5. Atribuciones de la consejería competente en"
     ]
   ],
   "justificarlos": [
@@ -60975,6 +61239,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-43",
+      "Artículo 43. Base imponible."
     ]
   ],
   "jucar": [
@@ -61845,6 +62115,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-9",
       "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-12",
+      "Artículo 12. Derechos y obligaciones de las personas us"
     ]
   ],
   "jugos": [
@@ -62141,6 +62417,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-53",
       "Artículo 53. Base imponible."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-40",
+      "Artículo 40. Tipos de gravamen y cuotas fijas."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-16",
+      "Artículo 16. Derechos de las personas jugadoras."
     ]
   ],
   "jugar": [
@@ -62179,6 +62467,66 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-57",
       "Artículo 57. Derechos en la atención sanitaria."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-4",
+      "Artículo 4. Políticas de juego responsable y seguro."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-12",
+      "Artículo 12. Derechos y obligaciones de las personas us"
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-40",
+      "Artículo 40. Tipos de gravamen y cuotas fijas."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title1",
+      "art-4",
+      "Artículo 4. Políticas de juego responsable."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-16",
+      "Artículo 16. Derechos de las personas jugadoras."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-19",
+      "Artículo 19. Prohibiciones de acceso a locales y portal"
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-22",
+      "Artículo 22. Control de admisión en locales de juego y "
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-34",
+      "Artículo 34. Requisitos y ubicación de las máquinas de "
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-35",
+      "Artículo 35. Juego de las apuestas."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-41",
+      "Artículo 41. Sitios utilizados bajo la denominación «.e"
     ]
   ],
   "jugados": [
@@ -62205,6 +62553,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Texto Refundido de las dis"
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-43",
+      "Artículo 43. Base imponible."
     ]
   ],
   "justrficar": [
@@ -62305,6 +62659,96 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title4",
+      "art-29",
+      "Artículo 29. Establecimientos de juego."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación de la ley."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title1",
+      "art-4",
+      "Artículo 4. Políticas de juego responsable."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-16",
+      "Artículo 16. Derechos de las personas jugadoras."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-17",
+      "Artículo 17. Obligaciones de las personas jugadoras."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-22",
+      "Artículo 22. Control de admisión en locales de juego y "
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-28",
+      "Artículo 28. Fianzas."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-40",
+      "Artículo 40. Obligaciones de las empresas de juego."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-42",
+      "Artículo 42. Derechos y obligaciones de las personas ju"
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-45",
+      "Artículo 45. Establecimientos de juego."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title5",
+      "art-59",
+      "Artículo 59. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title5",
+      "art-60",
+      "Artículo 60. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title5",
+      "art-61",
+      "Artículo 61. Infracciones leves."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title5",
+      "art-65",
+      "Artículo 65. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title6",
+      "art-99",
+      "Artículo 99. Cuota íntegra."
     ]
   ],
   "judo": [
@@ -62835,6 +63279,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-4",
       "Artículo 4. Desembalses de referencia."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-20",
+      "Artículo 20. Documentación que debe acompañar a la soli"
     ]
   ],
   "jumilla": [
@@ -63101,6 +63551,102 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-20",
       "Artículo 20. Tasa sobre juegos de suerte, envite o azar"
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-4",
+      "Artículo 4. Políticas de juego responsable y seguro."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación de la ley."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title1",
+      "art-4",
+      "Artículo 4. Políticas de juego responsable."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-16",
+      "Artículo 16. Derechos de las personas jugadoras."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-18",
+      "Artículo 18. Prohibiciones de participación en activida"
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-19",
+      "Artículo 19. Prohibiciones de acceso a locales y portal"
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-22",
+      "Artículo 22. Control de admisión en locales de juego y "
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-29",
+      "Artículo 29. Juegos de loterías y boletos."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-32",
+      "Artículo 32. Juegos de máquinas recreativas o de azar."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-33",
+      "Artículo 33. Clasificación de las máquinas de juego."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-36",
+      "Artículo 36. Las rifas, tómbolas y combinaciones aleato"
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-37",
+      "Artículo 37. Definición."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-40",
+      "Artículo 40. Obligaciones de las empresas de juego."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-51",
+      "Artículo 51. Otros locales habilitados para la instalac"
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title5",
+      "art-59",
+      "Artículo 59. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title6",
+      "art-99",
+      "Artículo 99. Cuota íntegra."
     ]
   ],
   "junior": [
@@ -63139,6 +63685,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-43",
       "Artículo 43. Tasa de actividades y servicios relativos "
+    ],
+    [
+      "BOE-A-2020-615",
+      "title2",
+      "art-132",
+      "Artículo 132. Junior cooperativas."
     ]
   ],
   "jurais": [
@@ -63221,6 +63773,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-22",
       "Artículo 22. Derechos económicos por visita pública."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-148",
+      "Artículo 148. Tarifas."
     ]
   ],
   "jubilen": [
@@ -63399,6 +63957,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-68",
       "Artículo 68. Modificación de la Ley 6/1998, de 18 de ju"
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación de la ley."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title2",
+      "art-8",
+      "Artículo 8. Limitaciones de la publicidad, promoción, p"
     ]
   ],
   "justiciable": [
@@ -63913,6 +64483,72 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-5",
+      "Artículo 5. Forma de presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-11",
+      "Artículo 11. Control de las ayudas."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-20",
+      "Artículo 20. Documentación que debe acompañar a la soli"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-31",
+      "Artículo 31. Documentación que debe acompañar a la soli"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-41",
+      "Artículo 41. Documentación que debe acompañar a la soli"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-58",
+      "Artículo 58. Beneficiarios."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-63",
+      "Artículo 63. Solicitudes y plazo de presentación."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-69",
+      "Artículo 69. Resolución."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-74",
+      "Artículo 74. Liquidación y documentación justificativa "
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title5",
+      "art-91",
+      "Artículo 91. Solicitudes y documentación."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title5",
+      "art-99",
+      "Artículo 99. Obligaciones de las beneficiarias."
     ]
   ],
   "junoniae": [
@@ -64009,6 +64645,20 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-43",
       "Artículo 43. Forma o formato de la información."
+    ]
+  ],
+  "juegue": [
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-12",
+      "Artículo 12. Derechos y obligaciones de las personas us"
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-16",
+      "Artículo 16. Derechos de las personas jugadoras."
     ]
   ]
 };

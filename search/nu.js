@@ -15885,6 +15885,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-35",
       "Artículo 35. Convocatoria de concursos de derechos mine"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title8",
+      "art-108",
+      "Artículo 108. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title3",
+      "art-26",
+      "Artículo 26. Juego de la rifa."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-36",
+      "Artículo 36. Las rifas, tómbolas y combinaciones aleato"
     ]
   ],
   "numismatico": [
@@ -18643,6 +18661,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-14",
       "Artículo 14. Colaboración con el sector privado."
+    ],
+    [
+      "BOE-A-2025-2146",
+      "title1",
+      "art-5",
+      "Artículo 5. Calidad estadística."
     ]
   ],
   "nucleares": [
@@ -19811,6 +19835,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-64",
       "Artículo 64. Presupuestos de organismos autónomos merca"
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-14-7",
+      "Artículo 14 novodecies. Deducción por gastos derivados "
+    ],
+    [
+      "BOE-A-1998-23234",
+      "title3",
+      "art-23",
+      "Artículo 23. Remisión a la Junta General."
     ]
   ],
   "num": [
@@ -20221,6 +20257,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-1",
       "Artículo 1. Tramitación de emergencia."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-25",
+      "Artículo 25. Entidades beneficiarias."
     ]
   ],
   "nutren": [
@@ -21411,6 +21453,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-23",
       "Artículo 23. Reducción por adquisición de la vivienda h"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "numeral": [
@@ -22801,6 +22849,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-82",
       "Artículo 82. Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2003-11271",
+      "title2",
+      "art-8",
+      "Artículo 8. De la identidad canaria."
+    ],
+    [
+      "BOE-A-2003-11271",
+      "title2",
+      "art-9",
+      "Artículo 9. De la igualdad."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title2",
+      "art-4",
+      "Artículo 4. La política turística."
     ]
   ],
   "nube": [

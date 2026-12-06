@@ -695,6 +695,12 @@ window.BOE_SEARCH_SHARDS["iz"] = {
       "title5",
       "art-102",
       "Artículo 102. Servicio de carga, estiba, descarga, dese"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-231",
+      "Artículo 231. Tasa T-6. Servicios de elevación."
     ]
   ],
   "izada": [
@@ -769,6 +775,12 @@ window.BOE_SEARCH_SHARDS["iz"] = {
       "title2",
       "art-27",
       "Artículo 27. Modificación del anexo 1 de la Ley 5/1998,"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-234",
+      "Artículo 234. T-9. Servicios diversos."
     ]
   ],
   "izar": [
@@ -857,6 +869,12 @@ window.BOE_SEARCH_SHARDS["iz"] = {
       "title33",
       "art-20-6",
       "Artículo 20. Cargaderos."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-234",
+      "Artículo 234. T-9. Servicios diversos."
     ]
   ],
   "iza": [

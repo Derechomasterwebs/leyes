@@ -3585,6 +3585,60 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-14",
       "Artículo 14. Cambio de régimen."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-16",
+      "Artículo 16. Requisitos específicos de las personas ben"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-19",
+      "Artículo 19. Plazo de presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-21",
+      "Artículo 21. Obligaciones."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-35",
+      "Artículo 35. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-38",
+      "Artículo 38. Importe y pago de las ayudas."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-40",
+      "Artículo 40. Plazo de presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-41",
+      "Artículo 41. Documentación que debe acompañar a la soli"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-42",
+      "Artículo 42. Obligaciones."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-43",
+      "Artículo 43. Incumplimiento de las condiciones y de las"
     ]
   ],
   "pierdan": [
@@ -3977,6 +4031,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title8",
       "art-167",
       "Artículo 167. Situación de servicios especiales."
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title4",
+      "art-62",
+      "Artículo 62."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-27",
+      "Artículo 27. Baja obligatoria."
     ]
   ],
   "piden": [
@@ -4943,6 +5009,54 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2003-13618",
+      "title4",
+      "art-24",
+      "Artículo 24. Enumeración."
+    ],
+    [
+      "BOE-A-2003-13618",
+      "title4",
+      "art-30",
+      "Artículo 30. Funciones."
+    ],
+    [
+      "BOE-A-2003-13618",
+      "title4",
+      "art-31",
+      "Artículo 31. Personas usuarias."
+    ],
+    [
+      "BOE-A-2003-13618",
+      "title4",
+      "art-37",
+      "Artículo 37. Acceso a la vivienda."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-168",
+      "Artículo 168. Tarifa."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-44",
+      "Artículo 44. Concepto."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-50",
+      "Artículo 50. Requisitos."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-53",
+      "Artículo 53. Las viviendas para uso turístico: concepto"
     ]
   ],
   "pignoraticios": [
@@ -5891,6 +6005,30 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-15799",
+      "title4",
+      "art-26",
+      "Artículo 26. El presidente de la Cámara de Cuentas."
+    ],
+    [
+      "BOE-A-1999-15799",
+      "title4",
+      "art-28",
+      "Artículo 28. El vicepresidente."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-27",
+      "Artículo 27. Tipo de gravamen aplicable a la adquisició"
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-32-bis",
+      "Artículo 32 bis. Tipo de gravamen aplicable a la adquis"
     ]
   ],
   "pignoracion": [
@@ -6169,6 +6307,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-14",
       "Artículo 14. Políticas activas de la Xunta de Galicia e"
+    ],
+    [
+      "BOE-A-2015-8272",
+      "title4",
+      "art-25",
+      "Artículo 25. Supuestos de exención de los procedimiento"
     ]
   ],
   "pinacotecas": [
@@ -6395,6 +6539,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-45",
       "Artículo 45. Régimen de intervenciones en el entorno de"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-95",
+      "Artículo 95. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "pinturas": [
@@ -6625,6 +6781,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-18",
       "Artículo 18. Objetos de arte, antigüedades, joyas, piel"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "pintados": [
@@ -9445,6 +9607,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-17",
+      "Artículo 17. Información de carácter presupuestario, fi"
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-18",
+      "Artículo 18. Información sobre endeudamiento."
     ]
   ],
   "piscinas": [
@@ -9849,6 +10023,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-47",
       "Artículo 47. Supuestos de no sujeción y exenciones."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-60",
+      "Artículo 60. Tarifas."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-179",
+      "Artículo 179. Cuota."
     ]
   ],
   "pivat": [
@@ -13881,6 +14067,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-81",
       "Artículo 81. Causas."
+    ],
+    [
+      "BOE-A-2003-13618",
+      "title4",
+      "art-31",
+      "Artículo 31. Personas usuarias."
     ]
   ],
   "pii": [
@@ -14261,6 +14453,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-21-bis",
       "Artículo 21 bis. Redes terciarias de fajas de gestión d"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "pipa": [
@@ -16057,6 +16255,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title11",
       "art-59",
       "Artículo 59. Tipos de gravamen aplicables a las entrega"
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-14-undecies",
+      "Artículo 14 undecies. Deducción por adquisición de vehí"
     ]
   ],
   "pino": [
@@ -16263,6 +16467,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title6",
+      "art-39",
+      "Artículo 39. Itinerarios de vivienda y movilidad geográ"
+    ],
+    [
+      "BOE-A-2015-8272",
+      "title5",
+      "art-35",
+      "Artículo 35. Plazo para la resolución del procedimiento"
+    ],
+    [
+      "BOE-A-2015-8272",
+      "title5",
+      "art-37",
+      "Artículo 37. Plazo para la resolución del procedimiento"
     ]
   ],
   "pidiesen": [
@@ -16983,6 +17205,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-127",
       "Artículo 127. Tarifas."
+    ],
+    [
+      "BOE-A-2020-2113",
+      "title6",
+      "art-69",
+      "Artículo 69. Tipos de gravamen del canon de aducción y "
     ]
   ],
   "picada": [
@@ -19743,6 +19971,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-61",
       "Artículo 61. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-67",
+      "Artículo 67. Cuota tributaria de la tasa por inspeccion"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-170",
+      "Artículo 170. Cuota tributaria."
     ]
   ],
   "pistolas": [
@@ -20205,6 +20445,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-73",
       "Artículo 73. Plazo de las concesiones."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-119",
+      "Artículo 119. Hecho imponible."
     ]
   ],
   "piraguista": [
@@ -20601,6 +20847,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-11",
       "Artículo 11. Desafectación y competencia."
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title4",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-1999-15799",
+      "title5",
+      "art-35",
+      "Artículo 35. Pérdida de la condición de Consejero."
     ]
   ],
   "piadosas": [
@@ -20869,6 +21127,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-36-quater",
       "Artículo 36 quáter. Consideración de los riesgos."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-145",
+      "Artículo 145. Hecho imponible."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-147",
+      "Artículo 147. Devengo."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-148",
+      "Artículo 148. Tarifas."
     ]
   ],
   "pizarra": [
@@ -21545,6 +21821,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-43",
       "Artículo 43. Plan Estratégico de Atención a la Diversid"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
     ]
   ],
   "pignoraticias": [
@@ -21803,6 +22085,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2020-8755",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas de continuidad respecto de la habil"
     ]
   ],
   "pistacia": [
@@ -22109,6 +22397,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos específicos para la autorización"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "pivistea": [
@@ -23343,6 +23637,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-46",
       "Artículo 46. La promoción y protección de la pilota val"
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title6",
+      "art-82",
+      "Artículo 82. Cuota íntegra."
     ]
   ],
   "pipican": [
@@ -23721,6 +24021,14 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-90",
       "Artículo 90. Prohibición de las ventas piramidales."
+    ]
+  ],
+  "pindal": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-56",
+      "Artículo 56. Tarifas."
     ]
   ]
 };

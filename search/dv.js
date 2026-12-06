@@ -55,6 +55,12 @@ window.BOE_SEARCH_SHARDS["dv"] = {
       "title3",
       "art-31",
       "Artículo 31. Tasa por servicio de reprografía de docume"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-109-3",
+      "Artículo 109 quinto. Tarifas."
     ]
   ],
   "dvb": [

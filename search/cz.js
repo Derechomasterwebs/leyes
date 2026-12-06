@@ -29,6 +29,12 @@ window.BOE_SEARCH_SHARDS["cz"] = {
       "title4",
       "art-56",
       "Artículo 56. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-46",
+      "Artículo 46. Tipo de gravamen."
     ]
   ]
 };

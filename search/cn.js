@@ -3221,6 +3221,12 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title7",
       "art-55-bis",
       "Artículo 55 bis. Procedimiento sancionador especial par"
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-14-7",
+      "Artículo 14 novodecies. Deducción por gastos derivados "
     ]
   ]
 };

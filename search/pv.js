@@ -207,6 +207,12 @@ window.BOE_SEARCH_SHARDS["pv"] = {
       "title7",
       "art-77-bis",
       "Artículo 77 bis. Usos, actividades e intervenciones com"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "pvlref": [

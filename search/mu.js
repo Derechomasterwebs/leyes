@@ -469,6 +469,54 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-88",
       "Artículo 88. Contenido del patrimonio arquitectónico."
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-26",
+      "Artículo 26. Hecho imponible."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-100",
+      "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-103",
+      "Artículo 103. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-105",
+      "Artículo 105. Bonificaciones y recargos."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-226",
+      "Artículo 226. Tasa T-1. Buques."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-228",
+      "Artículo 228. Tasa T-3. Mercancías."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-229",
+      "Artículo 229. Tasa T-4. Pesca fresca."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-230",
+      "Artículo 230. Tasa T-5. Embarcaciones de listas sexta y"
     ]
   ],
   "municipal": [
@@ -9961,6 +10009,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-103",
+      "Artículo 103. Tarifas."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-230",
+      "Artículo 230. Tasa T-5. Embarcaciones de listas sexta y"
     ]
   ],
   "muestreo": [
@@ -11369,6 +11429,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-5",
       "Artículo 5. Medidas en materia de subvenciones."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title6",
+      "art-232",
+      "Artículo 232. Exención de responsabilidad y reducción d"
     ]
   ],
   "multidisciplinar": [
@@ -12193,6 +12259,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-55",
       "Artículo 55. Funciones de las unidades de farmacia de a"
+    ],
+    [
+      "BOE-A-2002-977",
+      "title4",
+      "art-44",
+      "Artículo 44. Funciones de los servicios de farmacia hos"
     ]
   ],
   "multilingues": [
@@ -12611,6 +12683,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-164",
       "Artículo 164. Remanente hereditario y caudal distribuib"
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title2",
+      "art-26",
+      "Artículo 26. Procedimiento para la asunción por parte d"
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-4",
+      "Artículo 4. Políticas de juego responsable y seguro."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title2",
+      "art-8",
+      "Artículo 8. Limitaciones de la publicidad, promoción, p"
     ]
   ],
   "multidisciplinares": [
@@ -12937,6 +13027,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-19",
       "Artículo 19. Instrumentos de ordenación del territorio."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title2",
+      "art-5",
+      "Artículo 5. Medidas de carácter general para la prevenc"
     ]
   ],
   "mundial": [
@@ -14537,6 +14633,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-52",
       "Artículo 52. Infracciones graves."
+    ],
+    [
+      "BOE-A-2025-590",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito."
     ]
   ],
   "mutuo": [
@@ -24389,6 +24491,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-80",
       "Artículo 80. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-30",
+      "Artículo 30. Reconstrucción de caseríos y su autorizaci"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title6",
+      "art-207",
+      "Artículo 207. Actos sujetos a licencia urbanística."
     ]
   ],
   "multilaterales": [
@@ -26915,6 +27029,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-150",
       "Artículo 150. Mesas de negociación del personal funcion"
+    ],
+    [
+      "BOE-A-2003-13618",
+      "title5",
+      "art-51",
+      "Artículo 51. Colaboración interadministrativa."
+    ],
+    [
+      "BOE-A-2022-951",
+      "title2",
+      "art-8",
+      "Artículo 8. Ejercicio de competencias por las administr"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title3",
+      "art-13",
+      "Artículo 13. El Registro de Solicitantes de Vivienda Pr"
     ]
   ],
   "mutua": [
@@ -32095,6 +32227,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-59",
+      "Artículo 59. Cuota del canon de gestión de redes de col"
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-62",
+      "Artículo 62. Cuota del canon de gestión de redes de col"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-233",
+      "Artículo 233. Tasa T-8. Tasa de suministros de agua y e"
     ]
   ],
   "multiplo": [
@@ -34151,6 +34301,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-40",
       "Artículo 40. Detección y atención en materia de mutilac"
+    ],
+    [
+      "BOE-A-2003-13618",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
     ]
   ],
   "mutualismo": [
@@ -38259,6 +38415,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-111",
       "Artículo 111. Desistimiento."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-39",
+      "Artículo 39. Expropiación."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-93",
+      "Artículo 93. Funciones de las Bibliotecas, Archivos y M"
     ]
   ],
   "mutualista": [
@@ -39495,6 +39663,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title9",
       "art-43",
       "Artículo 43. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2016-8345",
+      "title3",
+      "art-9",
+      "Artículo 9. Indemnización."
     ]
   ],
   "muface": [
@@ -40537,6 +40711,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title11",
       "art-42",
       "Artículo 42. Sistemas tributarios de distribución admis"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-127",
+      "Artículo 127. Cuota."
     ]
   ],
   "mueran": [
@@ -40781,6 +40961,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-56",
       "Artículo 56. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-42",
+      "Artículo 42. Cuota del canon de gestión de depuradoras."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-59",
+      "Artículo 59. Cuota del canon de gestión de redes de col"
     ]
   ],
   "multiplicadores": [
@@ -41245,6 +41437,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-4",
       "Artículo 4. Beneficios fiscales en la modalidad de Dona"
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-22",
+      "Artículo 22. Coeficientes del patrimonio preexistente."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-24",
+      "Artículo 24. Régimen de equiparaciones."
     ]
   ],
   "multigrupo": [
@@ -42015,6 +42219,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title9",
       "art-332",
       "Artículo 332. Actuaciones sujetas a comunicación previa"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-95",
+      "Artículo 95. Tarifas."
     ]
   ],
   "muelle": [
@@ -42569,6 +42779,42 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-31",
+      "Artículo 31. Devengo."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-102",
+      "Artículo 102. Devengo."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-103",
+      "Artículo 103. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-105",
+      "Artículo 105. Bonificaciones y recargos."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-226",
+      "Artículo 226. Tasa T-1. Buques."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-230",
+      "Artículo 230. Tasa T-5. Embarcaciones de listas sexta y"
     ]
   ],
   "multiplicacion": [
@@ -43297,6 +43543,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-82",
       "Artículo 82. Régimen económico y tarifario de los servi"
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-47",
+      "Artículo 47. Cuota del canon de gestión de depuradoras "
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-78",
+      "Artículo 78. Cuota del canon de gestión de abastecimien"
     ]
   ],
   "multiplicados": [
@@ -45245,6 +45503,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-43",
       "Artículo 43. Medidas de protección de los fondos Museís"
+    ],
+    [
+      "BOE-A-2025-590",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title4",
+      "art-101",
+      "Artículo 101. Difusión."
     ]
   ],
   "museistico": [
@@ -46235,6 +46505,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-69",
       "Artículo 69. Otros instrumentos, medios y procedimiento"
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title3",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "mutatis": [
@@ -47407,6 +47683,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title3",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title6",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title6",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "multidivisa": [
@@ -47477,6 +47771,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-12",
       "Artículo 12. Principios de colaboración interadministra"
+    ],
+    [
+      "BOE-A-2002-7771",
+      "title3",
+      "art-15",
+      "Artículo 15. Relaciones con las empresas privadas."
     ]
   ],
   "multidonantes": [
@@ -47871,6 +48171,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-14-octies",
+      "Artículo 14 octies. Deducción para contribuyentes que t"
     ]
   ],
   "multimodales": [
@@ -47963,6 +48269,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-24",
       "Artículo 24. Condiciones generales para las infraestruc"
+    ],
+    [
+      "BOE-A-2002-7771",
+      "title4",
+      "art-16",
+      "Artículo 16. Financiación."
     ]
   ],
   "multiviaje": [
@@ -48749,6 +49061,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-30",
       "Artículo 30. Impuesto complementario adicional."
+    ],
+    [
+      "BOE-A-2016-8345",
+      "title3",
+      "art-9",
+      "Artículo 9. Indemnización."
     ]
   ],
   "muchas": [
@@ -48799,6 +49117,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-16",
       "Artículo 16. Funciones."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-60",
+      "Artículo 60. Gastos subvencionables y no subvencionable"
     ]
   ],
   "muevan": [
@@ -49107,6 +49431,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos del sistema gallego de servicios "
+    ],
+    [
+      "BOE-A-2003-11271",
+      "title2",
+      "art-8",
+      "Artículo 8. De la identidad canaria."
     ]
   ],
   "multisectorial": [
@@ -49199,6 +49529,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-94",
       "Artículo 94. Ferias de oportunidades celebradas por per"
+    ],
+    [
+      "BOE-A-2003-13618",
+      "title2",
+      "art-5",
+      "Artículo 5. Concepto y ámbito."
     ]
   ],
   "musculatura": [
@@ -49439,6 +49775,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title13",
       "art-169",
       "Artículo 169. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title2",
+      "art-25",
+      "Artículo 25. Informe previo a la gestión de las infraes"
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title2",
+      "art-26",
+      "Artículo 26. Procedimiento para la asunción por parte d"
     ]
   ],
   "mudas": [
@@ -50141,6 +50489,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-14",
       "Artículo 14. Subrogación real."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-180",
+      "Artículo 180. Bienes de dominio y uso o servicio públic"
     ]
   ],
   "mutilado": [
@@ -50421,6 +50775,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-86",
       "Artículo 86. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title6",
+      "art-44",
+      "Artículo 44."
     ]
   ],
   "multipunto": [
@@ -51059,6 +51419,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definición y manifestaciones de la violenci"
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title3",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "muere": [
@@ -51905,6 +52271,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-81",
       "Artículo 81. Decomisos."
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title3",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title6",
+      "art-43",
+      "Artículo 43."
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title6",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title6",
+      "art-47",
+      "Artículo 47."
     ]
   ],
   "muda": [
@@ -53373,6 +53763,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-42",
       "Artículo 42. Obtención de imágenes y realización de rep"
+    ],
+    [
+      "BOE-A-2025-590",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito."
     ]
   ],
   "muera": [
@@ -54081,6 +54477,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-53",
       "Artículo 53. Fomento del retorno y atención a los emigr"
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title6",
+      "art-50",
+      "Artículo 50. Publicidad activa. Principios generales."
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title6",
+      "art-61",
+      "Artículo 61. Portal de transparencia y sistema multican"
     ]
   ],
   "museografica": [
@@ -55055,6 +55463,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-20",
       "Artículo 20. El Departamento Editorial BOE."
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title6",
+      "art-50",
+      "Artículo 50. Publicidad activa. Principios generales."
     ]
   ],
   "mulas": [
@@ -55113,6 +55527,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2020-2113",
+      "title6",
+      "art-69",
+      "Artículo 69. Tipos de gravamen del canon de aducción y "
     ]
   ],
   "multiusuarios": [
@@ -55263,6 +55683,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Servicios comunes en el área de Oficialía M"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-156-7",
+      "Artículo 156 noveno. Tarifas."
     ]
   ],
   "mueva": [
@@ -56329,6 +56755,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-235",
+      "Artículo 235. Tasa por ocupación privativa y utilizació"
     ]
   ],
   "mutriku": [
@@ -56337,6 +56769,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-232",
+      "Artículo 232. Tasa T-7. Aparcamiento."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-235",
+      "Artículo 235. Tasa por ocupación privativa y utilizació"
     ]
   ],
   "mutiloa": [
@@ -56501,6 +56945,28 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-6",
       "Artículo 6. Principios informadores."
+    ]
+  ],
+  "mushing": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-156-4",
+      "Artículo 156 sexto. Hecho imponible."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-119",
+      "Artículo 119. Hecho imponible."
+    ]
+  ],
+  "multisocorro": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-156-7",
+      "Artículo 156 noveno. Tarifas."
     ]
   ]
 };

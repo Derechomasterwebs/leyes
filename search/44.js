@@ -256,5 +256,45 @@ window.BOE_SEARCH_SHARDS["44"] = {
       "art-11",
       "Artículo 11. Reducción del precio de los títulos multiv"
     ]
+  ],
+  "442f": [
+    [
+      "BOE-A-2020-2113",
+      "title6",
+      "art-71",
+      "Artículo 71. Afectación de los recursos procedentes de "
+    ]
+  ],
+  "442c": [
+    [
+      "BOE-A-2020-2113",
+      "title6",
+      "art-71",
+      "Artículo 71. Afectación de los recursos procedentes de "
+    ]
+  ],
+  "442b": [
+    [
+      "BOE-A-2020-2113",
+      "title6",
+      "art-71",
+      "Artículo 71. Afectación de los recursos procedentes de "
+    ]
+  ],
+  "442e": [
+    [
+      "BOE-A-2020-2113",
+      "title6",
+      "art-71",
+      "Artículo 71. Afectación de los recursos procedentes de "
+    ]
+  ],
+  "442d": [
+    [
+      "BOE-A-2020-2113",
+      "title6",
+      "art-71",
+      "Artículo 71. Afectación de los recursos procedentes de "
+    ]
   ]
 };

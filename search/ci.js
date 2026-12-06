@@ -23809,6 +23809,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-99",
       "Artículo 99. Notificaciones."
+    ],
+    [
+      "BOE-A-2016-8345",
+      "title4",
+      "art-14",
+      "Artículo 14. Instrucción."
     ]
   ],
   "ciertas": [
@@ -29371,6 +29377,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-11",
       "Artículo 11. Estatuto personal."
+    ],
+    [
+      "BOE-A-2025-590",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito."
     ]
   ],
   "cigarritos": [
@@ -31697,6 +31709,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-40",
       "Artículo 40. Alcance y régimen jurídico de la actividad"
+    ],
+    [
+      "BOE-A-2026-3013",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos específicos."
+    ],
+    [
+      "BOE-A-2026-943",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de actuación."
     ]
   ],
   "civica": [
@@ -35259,6 +35283,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title4",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-60",
+      "Artículo 60. Tarifas."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-187",
+      "Artículo 187. Cuota."
     ]
   ],
   "circulares": [
@@ -36397,6 +36439,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-45-bis",
       "Artículo 45 bis. Usos sujetos a declaración responsable"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title6",
+      "art-207",
+      "Artículo 207. Actos sujetos a licencia urbanística."
     ]
   ],
   "citacion": [
@@ -39419,6 +39467,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-69",
       "Artículo 69. Otros instrumentos, medios y procedimiento"
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title3",
+      "art-26",
+      "Artículo 26. Juego de la rifa."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title4",
+      "art-38",
+      "Artículo 38. Limitaciones a la instalación de terminale"
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title6",
+      "art-72",
+      "Artículo 72. Exenciones."
     ]
   ],
   "circuitos": [
@@ -40117,6 +40183,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title9",
       "art-157",
       "Artículo 157. Infracciones de las personas organizadora"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones generales."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title6",
+      "art-63",
+      "Artículo 63. Desarrollo y promoción de los productos al"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title8",
+      "art-91",
+      "Artículo 91. Funciones de la inspección."
     ]
   ],
   "cigarrillos": [
@@ -43511,6 +43601,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-152",
       "Artículo 152. Actuaciones previas: informe preliminar."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title8",
+      "art-106",
+      "Artículo 106. Responsabilidad por las infracciones."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title5",
+      "art-73",
+      "Artículo 73. Fases del gasto."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title5",
+      "art-78",
+      "Artículo 78. Fases de los derechos económicos."
     ]
   ],
   "circos": [
@@ -44349,6 +44457,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-43",
       "Artículo 43. Tasa de actividades y servicios relativos "
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title8",
+      "art-136",
+      "Artículo 136. Elementos cuantitativos de la tasa."
     ]
   ],
   "cinegeticas": [
@@ -45367,6 +45481,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-60",
+      "Artículo 60. Tarifas."
     ]
   ],
   "cif": [
@@ -46695,6 +46815,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones generales."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title3",
+      "art-17",
+      "Artículo 17. Sistema de autocontrol."
     ]
   ],
   "circunstanciada": [
@@ -46997,6 +47129,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-105",
       "Artículo 105. Carácter reservado de los datos con trasc"
+    ],
+    [
+      "BOE-A-2011-2544",
+      "title3",
+      "art-41",
+      "Artículo 41. Fase inicial."
     ]
   ],
   "cincos": [
@@ -47289,6 +47427,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title8",
       "art-65",
       "Artículo 65. Personación en los procedimientos penales "
+    ],
+    [
+      "BOE-A-1999-15799",
+      "title5",
+      "art-35",
+      "Artículo 35. Pérdida de la condición de Consejero."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-77",
+      "Artículo 77. Letrado o letrada asesora."
     ]
   ],
   "cia": [
@@ -47879,6 +48029,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-55",
       "Artículo 55. Contenido de los presupuestos generales."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title5",
+      "art-46",
+      "Artículo 46. Concepto."
+    ],
+    [
+      "BOE-A-1998-23234",
+      "title3",
+      "art-20",
+      "Artículo 20. Concepto."
     ]
   ],
   "circulo": [
@@ -49093,6 +49255,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-43",
       "Artículo 43. Tasa de actividades y servicios relativos "
+    ],
+    [
+      "BOE-A-2002-7771",
+      "title2",
+      "art-12-ter",
+      "Artículo 12 ter. Objetivos y funciones de la Oficina de"
     ]
   ],
   "ciberneticos": [
@@ -52893,6 +53061,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-32",
       "Artículo 32. Principios del sistema de selección."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-20",
+      "Artículo 20. Información sobre contratación pública."
     ]
   ],
   "cite": [
@@ -53375,6 +53549,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-12",
       "Artículo 12. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-41",
+      "Artículo 41. Reutilización de la información pública."
     ]
   ],
   "circula": [
@@ -54363,6 +54543,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "circule": [
@@ -54695,6 +54887,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-70",
       "Artículo 70. Protección y conservación de las especies "
+    ],
+    [
+      "BOE-A-2002-7771",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias y funciones."
     ]
   ],
   "circunscriba": [
@@ -54823,6 +55021,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-33",
       "Artículo 33. Reconocimiento e inscripción."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-56",
+      "Artículo 56. Objeto y Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-102",
+      "Artículo 102. Revisión de los planes de ordenación urba"
     ]
   ],
   "circulados": [
@@ -56871,6 +57081,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-46",
       "Artículo 46. Usos prohibidos."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-75",
+      "Artículo 75. Protección de hórreos, paneras y cabazos."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-92",
+      "Artículo 92. Hecho imponible."
+    ],
+    [
+      "BOE-A-2002-977",
+      "title3",
+      "art-26",
+      "Artículo 26. Cierre definitivo o temporal."
+    ],
+    [
+      "BOE-A-2010-14848",
+      "title10",
+      "art-69",
+      "Artículo 69. Medidas de limitación sanitaria."
     ]
   ],
   "ciemat": [
@@ -58357,6 +58591,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-4",
       "Artículo 4. Clases de carreteras."
+    ],
+    [
+      "BOE-A-2002-7771",
+      "title2",
+      "art-12-ter",
+      "Artículo 12 ter. Objetivos y funciones de la Oficina de"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-104",
+      "Artículo 104. Cuota."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-105",
+      "Artículo 105. Exenciones."
     ]
   ],
   "circunstanciales": [
@@ -58443,6 +58695,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-22",
       "Artículo 22. Eventos deportivos."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-101",
+      "Artículo 101. Régimen jurídico de las edificaciones, co"
     ]
   ],
   "cinegetico": [
@@ -59921,6 +60179,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-8",
       "Artículo 8. Estacionamiento de bicicletas"
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title4",
+      "art-29",
+      "Artículo 29. Establecimientos de juego."
     ]
   ],
   "cilindros": [
@@ -60611,6 +60875,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title8",
       "art-194",
       "Artículo 194. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title5",
+      "art-44",
+      "Artículo 44. Deberes y responsabilidades ciudadanas de "
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title6",
+      "art-69",
+      "Artículo 69. Finalidad de la participación ciudadana y "
     ]
   ],
   "ciprian": [
@@ -61229,6 +61505,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-3-8",
       "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "cibrao": [
@@ -63099,6 +63381,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-26",
       "Artículo 26. Competencias de la Administración hidráuli"
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title2",
+      "art-10",
+      "Artículo 10. Medidas para el cumplimiento de las obliga"
     ]
   ],
   "ciberresiliencia": [
@@ -63367,6 +63655,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-42",
       "Artículo 42. Tasa por inspecciones y controles sanitari"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-67",
+      "Artículo 67. Cuota tributaria de la tasa por inspeccion"
+    ],
+    [
+      "BOE-A-2020-2113",
+      "title1",
+      "art-3",
+      "Artículo 3. Financiación de los créditos aprobados en e"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-170",
+      "Artículo 170. Cuota tributaria."
     ]
   ],
   "cijara": [
@@ -64399,6 +64705,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-42",
       "Artículo 42. Obligaciones de las personas con discapaci"
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title7",
+      "art-101",
+      "Artículo 101. Discrepancia."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-44",
+      "Artículo 44. Unidad Central de Juego."
     ]
   ],
   "ciertamente": [
@@ -65105,6 +65423,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-38",
       "Artículo 38. Determinación de los municipios turísticos"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-73",
+      "Artículo 73. Estudios de detalle."
     ]
   ],
   "cicera": [
@@ -65745,6 +66069,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-19",
       "Artículo 19. Procedimientos de concesión."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-57",
+      "Artículo 57. Red dotacional de sistemas locales."
     ]
   ],
   "cinematografo": [
@@ -65835,6 +66165,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-56",
       "Artículo 56. Infracciones y sanciones de las entidades "
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title8",
+      "art-107",
+      "Artículo 107. Infracciones leves."
     ]
   ],
   "circunde": [
@@ -67719,6 +68055,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-29",
       "Artículo 29. Transporte a la demanda."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title7",
+      "art-85",
+      "Artículo 85. Consecuencias de los incumplimientos."
     ]
   ],
   "cifp": [
@@ -67987,6 +68329,36 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por la prestación de servicios de aná"
+    ]
+  ],
+  "cilindricas": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
+    ]
+  ],
+  "cinegeticia": [
+    [
+      "BOE-A-1989-15374",
+      "title6",
+      "art-45",
+      "Artículo 45."
+    ]
+  ],
+  "ciaria": [
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-9",
+      "Artículo 9. Justificación y pago de las subvenciones."
     ]
   ]
 };

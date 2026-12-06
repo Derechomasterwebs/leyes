@@ -4805,6 +4805,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-12",
       "Artículo 12. Perímetros de alto riesgo de incendio."
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-40",
+      "Artículo 40. Bonificaciones y exenciones."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-76",
+      "Artículo 76. Patrimonio Histórico-Industrial."
     ]
   ],
   "medio": [
@@ -26637,6 +26655,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-29",
       "Artículo 29. Competencias de la Administración de la Ge"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-228",
+      "Artículo 228. Tasa T-3. Mercancías."
     ]
   ],
   "mencion": [
@@ -36689,6 +36713,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-162",
       "Artículo 162. Solución extrajudicial de conflictos cole"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-157",
+      "Artículo 157. Hecho imponible."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title10",
+      "art-84",
+      "Artículo 84. Infracciones graves."
     ]
   ],
   "mejorara": [
@@ -42943,6 +42979,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-61",
       "Artículo 61. Distancias de explotaciones ganaderas porc"
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title2",
+      "art-25",
+      "Artículo 25. Informe previo a la gestión de las infraes"
     ]
   ],
   "metodologicas": [
@@ -43461,6 +43503,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-10",
       "Artículo 10. Contenido del estudio de impacto ambiental"
+    ],
+    [
+      "BOE-A-2025-590",
+      "title2",
+      "art-17",
+      "Artículo 17. Investigación, desarrollo e innovación."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-25",
+      "Artículo 25. Información sobre estudios, estadísticas y"
     ]
   ],
   "memorias": [
@@ -44995,6 +45049,48 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-81",
       "Artículo 81. Faltas leves."
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title4",
+      "art-74",
+      "Artículo 74."
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title7",
+      "art-102",
+      "Artículo 102. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title6",
+      "art-225",
+      "Artículo 225. Infracciones urbanísticas."
+    ],
+    [
+      "BOE-A-2002-977",
+      "title10",
+      "art-66",
+      "Artículo 66. Infracciones."
+    ],
+    [
+      "BOE-A-2010-14848",
+      "title11",
+      "art-72",
+      "Artículo 72. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-14848",
+      "title11",
+      "art-74",
+      "Artículo 74. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-8272",
+      "title8",
+      "art-57",
+      "Artículo 57. Infracciones leves."
     ]
   ],
   "mediacion": [
@@ -46781,6 +46877,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-82",
       "Artículo 82. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación de la ley."
     ]
   ],
   "mensuales": [
@@ -54989,6 +55103,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-45",
       "Artículo 45. Fines de los servicios meteorológicos, cli"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-156-4",
+      "Artículo 156 sexto. Hecho imponible."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-119",
+      "Artículo 119. Hecho imponible."
     ]
   ],
   "mesas": [
@@ -56823,6 +56949,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-62",
       "Artículo 62. Infracciones leves."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-95",
+      "Artículo 95. Tarifas."
     ]
   ],
   "medicion": [
@@ -57811,6 +57943,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-62",
       "Artículo 62. Prohibición de barreras técnicas a la libr"
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title2",
+      "art-8",
+      "Artículo 8. Limitaciones de la publicidad, promoción, p"
     ]
   ],
   "merindades": [
@@ -61985,6 +62123,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-73",
       "Artículo 73. Coordinación y cooperación de actuaciones "
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title8",
+      "art-108",
+      "Artículo 108. Áreas metropolitanas que superen el ámbit"
     ]
   ],
   "medicina": [
@@ -63719,6 +63863,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-43",
       "Artículo 43. Ordenación de las competencias de ejecució"
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-27",
+      "Artículo 27. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-39",
+      "Artículo 39. Tarifas."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title8",
+      "art-133",
+      "Artículo 133. Hecho imponible."
     ]
   ],
   "meteorologica": [
@@ -64611,6 +64773,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-8",
       "Artículo 8. Obligaciones de los establecimientos y serv"
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title6",
+      "art-44",
+      "Artículo 44."
     ]
   ],
   "meteorologia": [
@@ -64997,6 +65165,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-156-4",
+      "Artículo 156 sexto. Hecho imponible."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-119",
+      "Artículo 119. Hecho imponible."
     ]
   ],
   "medido": [
@@ -65581,6 +65761,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-49",
       "Artículo 49. Determinación de la base imponible mediant"
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-37",
+      "Artículo 37. Determinación de la base imponible mediant"
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-55",
+      "Artículo 55. Determinación de la base imponible mediant"
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-77",
+      "Artículo 77. Base imponible."
     ]
   ],
   "metodologias": [
@@ -69293,6 +69491,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-951",
+      "title6",
+      "art-83",
+      "Artículo 83. Huella ambiental."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-45",
+      "Artículo 45. Establecimientos de juego."
     ]
   ],
   "menoscabar": [
@@ -69805,6 +70015,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-43",
       "Artículo 43. Ocupación de espacios en edificios adminis"
+    ],
+    [
+      "BOE-A-2026-943",
+      "title2",
+      "art-5",
+      "Artículo 5. Diálogo civil."
     ]
   ],
   "meramente": [
@@ -72839,6 +73055,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-36",
       "Artículo 36. Base imponible."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-103",
+      "Artículo 103. Tarifas."
     ]
   ],
   "mediciones": [
@@ -75017,6 +75239,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-81",
       "Artículo 81. Faltas leves."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title7",
+      "art-75",
+      "Artículo 75. Resultados analíticos."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title6",
+      "art-225",
+      "Artículo 225. Infracciones urbanísticas."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title7",
+      "art-94",
+      "Artículo 94. Infracciones graves."
     ]
   ],
   "mediando": [
@@ -75433,6 +75673,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-80",
       "Artículo 80. Faltas graves."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title4",
+      "art-122",
+      "Artículo 122. Actuaciones en concertación interadminist"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title5",
+      "art-57",
+      "Artículo 57. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title8",
+      "art-132",
+      "Artículo 132. Elementos cuantitativos de la tasa."
     ]
   ],
   "mencionar": [
@@ -75845,6 +76103,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-98",
       "Artículo 98. Contenido de los planes de recuperación y "
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title5",
+      "art-46-quinquies",
+      "Artículo 46 quinquies. Asignación presupuestaria y gest"
     ]
   ],
   "mejorada": [
@@ -80529,6 +80793,36 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-10",
       "Artículo 10. Escalas y especialidades de los cuerpos de"
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title3",
+      "art-23",
+      "Artículo 23. Juegos con máquinas recreativas o de azar."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-100",
+      "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-148-3",
+      "Artículo 148 quinto. Tarifas."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title7",
+      "art-94",
+      "Artículo 94. Infracciones graves."
     ]
   ],
   "mentalmente": [
@@ -82999,6 +83293,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-43",
       "Artículo 43. Finalidad y estructura."
+    ],
+    [
+      "BOE-A-2010-14848",
+      "title7",
+      "art-54",
+      "Artículo 54. Estrategias regionales de salud y programa"
     ]
   ],
   "mezclados": [
@@ -83885,6 +84185,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-59",
       "Artículo 59. Usos de aguas termales, minero-medicinales"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-183",
+      "Artículo 183. Cuota."
     ]
   ],
   "metodologica": [
@@ -84169,6 +84475,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-28",
       "Artículo 28. Utilización de la huella de carbono en la "
+    ],
+    [
+      "BOE-A-2003-11271",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios de la Educación y Formación Perm"
     ]
   ],
   "medias": [
@@ -84735,6 +85047,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-78",
+      "Artículo 78. Estándares mínimos para reserva de terreno"
     ]
   ],
   "menguadas": [
@@ -85361,6 +85679,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-33",
       "Artículo 33. Limitaciones a la publicidad y patrocinio."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-5",
+      "Artículo 5. Publicidad, promoción, patrocinio y comunic"
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-41",
+      "Artículo 41. Sitios utilizados bajo la denominación «.e"
     ]
   ],
   "mencione": [
@@ -86853,6 +87183,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-25",
       "Artículo 25. Monumento natural."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title2",
+      "art-27",
+      "Artículo 27. Catálogos urbanísticos de protección de bi"
     ]
   ],
   "mensualidad": [
@@ -88231,6 +88573,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-20",
       "Artículo 20. Procedimientos conciliados de resolución d"
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-39",
+      "Artículo 39. Procedimiento de mediación."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-59",
+      "Artículo 59. Centrales de reservas y mediadoras turísti"
     ]
   ],
   "menorca": [
@@ -92761,6 +93115,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-62",
       "Artículo 62. Formación orientada al mercado laboral y a"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title6",
+      "art-64",
+      "Artículo 64. Promoción de la economía social en el sect"
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title2",
+      "art-17",
+      "Artículo 17. Objetivos en la prestación de los servicio"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-56",
+      "Artículo 56. Objeto y Ámbito de aplicación."
     ]
   ],
   "mejoraran": [
@@ -93191,6 +93563,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-4",
       "Artículo 4. Planificación y ordenación."
+    ],
+    [
+      "BOE-A-2002-7771",
+      "title2",
+      "art-12-ter",
+      "Artículo 12 ter. Objetivos y funciones de la Oficina de"
     ]
   ],
   "metas": [
@@ -93703,6 +94081,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-14",
       "Artículo 14. Plan de prevención y defensa contra los in"
+    ],
+    [
+      "BOE-A-2025-2146",
+      "title3",
+      "art-17",
+      "Artículo 17. Plan gallego de estadística."
+    ],
+    [
+      "BOE-A-2025-2146",
+      "title3",
+      "art-19",
+      "Artículo 19. Programa estadístico anual."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title5",
+      "art-63",
+      "Artículo 63. Fomento de la cultura de la planificación "
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title4",
+      "art-41",
+      "Artículo 41. Responsabilidad por la gestión."
     ]
   ],
   "mediatica": [
@@ -94685,6 +95087,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-162",
       "Artículo 162. Enajenación onerosa."
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "medien": [
@@ -97745,6 +98153,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title10",
       "art-77",
       "Artículo 77. Infracciones."
+    ],
+    [
+      "BOE-A-2017-490",
+      "title2",
+      "art-7",
+      "Artículo 7. Ayudas de urgencia."
+    ],
+    [
+      "BOE-A-2017-490",
+      "title2",
+      "art-13",
+      "Artículo 13. Medicación de enfermos crónicos."
     ]
   ],
   "mediata": [
@@ -98131,6 +98551,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-52",
       "Artículo 52. Aceites usados."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title7",
+      "art-70",
+      "Artículo 70. Representatividad de las muestras."
     ]
   ],
   "medicinal": [
@@ -100007,6 +100433,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-44",
       "Artículo 44. Tasa por servicios de extinción de incendi"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2020-2113",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de los Presupuestos Generales de la "
     ]
   ],
   "megavatio": [
@@ -100455,6 +100893,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-26",
       "Artículo 26. Reserva de contratos a centros especiales "
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-85",
+      "Artículo 85. Derecho de oposición de los acreedores."
     ]
   ],
   "meros": [
@@ -100787,6 +101231,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-63",
       "Artículo 63. Práctica de la toma de muestras."
+    ],
+    [
+      "BOE-A-2022-951",
+      "title4",
+      "art-41",
+      "Artículo 41. Resolución."
     ]
   ],
   "menoscabara": [
@@ -101509,6 +101959,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-49",
       "Artículo 49. Determinación de la base imponible mediant"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-230",
+      "Artículo 230. Tasa T-5. Embarcaciones de listas sexta y"
     ]
   ],
   "metodologico": [
@@ -101943,6 +102399,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-21",
       "Artículo 21. Redes secundarias de fajas de gestión de b"
+    ],
+    [
+      "BOE-A-2025-2146",
+      "title1",
+      "art-5",
+      "Artículo 5. Calidad estadística."
     ]
   ],
   "mensurable": [
@@ -102165,6 +102627,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-25",
       "Artículo 25. Asignación de iniciativas residenciales a "
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title2",
+      "art-9",
+      "Artículo 9. Funciones de la Agencia Gallega de la Calid"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title5",
+      "art-51",
+      "Artículo 51. Funciones de gestión de los consejos regul"
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title2",
+      "art-4",
+      "Artículo 4. La política turística."
     ]
   ],
   "mezclaran": [
@@ -102381,6 +102861,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-103",
+      "Artículo 103. Tarifas."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-228",
+      "Artículo 228. Tasa T-3. Mercancías."
     ]
   ],
   "medical": [
@@ -103521,6 +104013,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-82",
       "Artículo 82. Política de gestión documental electrónica"
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-25",
+      "Artículo 25. Información sobre estudios, estadísticas y"
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-40",
+      "Artículo 40. Apertura de datos."
     ]
   ],
   "mecu": [
@@ -104667,6 +105171,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-41",
       "Artículo 41. Taxímetro e indicadores externos."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title8",
+      "art-136",
+      "Artículo 136. Elementos cuantitativos de la tasa."
     ]
   ],
   "metrologica": [
@@ -104933,6 +105443,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-43",
       "Artículo 43. Ordenación de las competencias de ejecució"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title8",
+      "art-136",
+      "Artículo 136. Elementos cuantitativos de la tasa."
     ]
   ],
   "metabolicas": [
@@ -106933,6 +107449,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-123",
       "Artículo 123. Constitución, modificación y supresión de"
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title3",
+      "art-48",
+      "Artículo 48. Funciones del Consejo Valenciano de Transp"
     ]
   ],
   "mereciere": [
@@ -107459,6 +107981,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title10",
       "art-341",
       "Artículo 341."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-170",
+      "Artículo 170. Modificación de las condiciones de adjudi"
     ]
   ],
   "megabit": [
@@ -107761,6 +108289,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-76",
       "Artículo 76. Leves."
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title6",
+      "art-43",
+      "Artículo 43."
     ]
   ],
   "metraje": [
@@ -108105,6 +108639,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-155",
       "Artículo 155. Objeto, ámbito de actuación y operaciones"
+    ],
+    [
+      "BOE-A-2020-615",
+      "title2",
+      "art-129",
+      "Artículo 129. Cooperativas de transportes."
     ]
   ],
   "mezcladas": [
@@ -108835,6 +109375,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-32",
       "Artículo 32. Contribuciones especiales."
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title6",
+      "art-51",
+      "Artículo 51. Carácter de la publicidad activa."
     ]
   ],
   "mecanizado": [
@@ -109887,6 +110433,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-30",
       "Artículo 30. Medidas para la prevención, detección y tr"
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-55",
+      "Artículo 55. Concepto."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-59",
+      "Artículo 59. Centrales de reservas y mediadoras turísti"
     ]
   ],
   "mecanicamente": [
@@ -110003,6 +110561,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-23",
       "Artículo 23. Utilización de bolsas de plástico, de prod"
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación de la ley."
     ]
   ],
   "metanfetaminas": [
@@ -110803,6 +111367,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-51",
       "Artículo 51. Atención farmacéutica veterinaria."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-180",
+      "Artículo 180. Hecho imponible."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-183",
+      "Artículo 183. Cuota."
     ]
   ],
   "metabolica": [
@@ -112589,6 +113165,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-9",
       "Artículo 9. Ejercicios prácticos."
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title4",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "mega": [
@@ -112693,6 +113275,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-3",
       "Artículo 3. Principios por los que se rige la atención "
+    ],
+    [
+      "BOE-A-2002-977",
+      "title2",
+      "art-8",
+      "Artículo 8. Actuaciones de la Administración sanitaria."
     ]
   ],
   "mengua": [
@@ -113235,6 +113823,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "articulo-veintiuno",
       "Artículo veintiuno."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-76",
+      "Artículo 76. Patrimonio Histórico-Industrial."
     ]
   ],
   "mensurabilidad": [
@@ -114161,6 +114755,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-60",
       "Artículo 60. Frezaderos."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title7",
+      "art-41",
+      "Artículo 41. Conservación y puesta en valor del patrimo"
     ]
   ],
   "member": [
@@ -116189,6 +116789,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-179",
+      "Artículo 179. Cuota."
     ]
   ],
   "medusas": [
@@ -116255,6 +116861,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "mesia": [
@@ -117095,6 +117713,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title29",
       "art-29-12",
       "Artículo 29.1-12 Cuota íntegra por otros conceptos."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-156-7",
+      "Artículo 156 noveno. Tarifas."
     ]
   ],
   "meliferas": [
@@ -117619,6 +118243,34 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title8",
       "art-64",
       "Artículo 64. Promoción de sistemas de valorización inte"
+    ]
+  ],
+  "metainformacion": [
+    [
+      "BOE-A-2025-2146",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-2146",
+      "title3",
+      "art-25",
+      "Artículo 25. Aprovechamiento de la información disponib"
+    ],
+    [
+      "BOE-A-2025-2146",
+      "title3",
+      "art-26",
+      "Artículo 26. Difusión."
+    ]
+  ],
+  "melc": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
     ]
   ]
 };

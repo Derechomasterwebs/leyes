@@ -823,6 +823,18 @@ window.BOE_SEARCH_SHARDS["rd"] = {
       "title3",
       "art-23",
       "Artículo 23. Solicitudes."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-21",
+      "Artículo 21. Obligaciones."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-32",
+      "Artículo 32. Obligaciones."
     ]
   ],
   "rdt": [

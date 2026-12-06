@@ -434,5 +434,13 @@ window.BOE_SEARCH_SHARDS["sp"] = {
       "art-10",
       "Artículo 10. Escalas y especialidades de los cuerpos de"
     ]
+  ],
+  "spt": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
+    ]
   ]
 };

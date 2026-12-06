@@ -3375,5 +3375,25 @@ window.BOE_DESCARTADAS = {
   "BOE-A-2021-4397": {
     "fechaAct": "20260219T133608Z",
     "motivo": "sin fecha informada"
+  },
+  "BOE-A-2019-10598": {
+    "fechaAct": "20260211T131522Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2013-11497": {
+    "fechaAct": "20260123T231003Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2005-20662": {
+    "fechaAct": "20260123T231002Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2010-5218": {
+    "fechaAct": "20260123T231002Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2003-10296": {
+    "fechaAct": "20260120T112015Z",
+    "motivo": "sin fecha informada"
   }
 };

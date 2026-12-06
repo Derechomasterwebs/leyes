@@ -427,6 +427,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title7",
       "art-80",
       "Artículo 80. Faltas graves."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "epoca": [
@@ -1101,6 +1107,42 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title7",
       "art-73",
       "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-80",
+      "Artículo 80. Patrimonio Documental. Documentos de entid"
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title3",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title3",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title6",
+      "art-43",
+      "Artículo 43."
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title6",
+      "art-44",
+      "Artículo 44."
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title6",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "epidemiologica": [
@@ -1883,6 +1925,24 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-4",
       "Artículo 4. Formulación del derecho a la información ep"
+    ],
+    [
+      "BOE-A-2010-14848",
+      "title3",
+      "art-7",
+      "Articulo 7. Competencias de la Consejería competente en"
+    ],
+    [
+      "BOE-A-2010-14848",
+      "title4",
+      "art-21",
+      "Artículo 21. Salud pública."
+    ],
+    [
+      "BOE-A-2010-14848",
+      "title10",
+      "art-70",
+      "Artículo 70. Autoridad sanitaria."
     ]
   ],
   "epigrafes": [
@@ -4331,6 +4391,24 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title7",
       "art-73",
       "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-57",
+      "Artículo 57. Criterios de intervención."
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title2",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title3",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "epidemiologicas": [
@@ -4881,6 +4959,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-13",
       "Artículo 13. Definición y funciones."
+    ],
+    [
+      "BOE-A-2002-977",
+      "title2",
+      "art-8",
+      "Artículo 8. Actuaciones de la Administración sanitaria."
+    ],
+    [
+      "BOE-A-2010-14848",
+      "title4",
+      "art-15",
+      "Artículo 15. Zonas Básicas de Salud."
     ]
   ],
   "epizootias": [
@@ -5369,6 +5459,24 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title6",
       "art-83",
       "Artículo 83. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2020-2113",
+      "title1",
+      "art-12",
+      "Artículo 12. Créditos ampliables."
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title6",
+      "art-44",
+      "Artículo 44."
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title6",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "episiotomia": [
@@ -6307,6 +6415,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title8",
       "art-53",
       "Artículo 53. Sanidad. Enfermedades y epizootias."
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title3",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "epizootico": [
@@ -6561,6 +6675,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-85",
       "Artículo 85. Ampliaciones de crédito."
+    ],
+    [
+      "BOE-A-2020-2113",
+      "title1",
+      "art-12",
+      "Artículo 12. Créditos ampliables."
+    ],
+    [
+      "BOE-A-2010-14848",
+      "title10",
+      "art-70",
+      "Artículo 70. Autoridad sanitaria."
     ]
   ],
   "epitome": [
@@ -6843,6 +6969,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-8",
       "Artículo 8. Determinación de los componentes de la fact"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-60-bis",
+      "Artículo 60 bis. Hecho imponible."
     ]
   ],
   "epizootiologica": [

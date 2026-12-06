@@ -22325,6 +22325,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-11",
       "Artículo 11. Tenencia y mantenimiento de animales."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-31",
+      "Artículo 31. Deberes de las empresas turísticas."
     ]
   ],
   "gases": [
@@ -26981,6 +26987,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-9",
       "Artículo 9. Derecho al buen trato y protección de la in"
+    ],
+    [
+      "BOE-A-2025-590",
+      "title1",
+      "art-2",
+      "Artículo 2. Factores de riesgo de exclusión cultural."
     ]
   ],
   "gaciones": [
@@ -27643,6 +27655,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 5/1986, de 28 de jul"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-103",
+      "Artículo 103. Tarifas."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-228",
+      "Artículo 228. Tasa T-3. Mercancías."
     ]
   ],
   "gasoleos": [
@@ -28595,6 +28619,48 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-35",
       "Artículo 35. Usos y actividades en suelo rústico."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-31-bis",
+      "Artículo 31 bis. Tipo de gravamen aplicable a las trans"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-168",
+      "Artículo 168. Tarifa."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title4",
+      "art-125",
+      "Artículo 125. Bienes sujetos a los derechos de tanteo y"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title5",
+      "art-20",
+      "Artículo 20. Viviendas de protección pública."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title6",
+      "art-30",
+      "Artículo 30. Concesión de la calificación y contenido m"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title6",
+      "art-37",
+      "Artículo 37. Visado de los contratos de transmisión de "
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title7",
+      "art-48",
+      "Artículo 48. Rehabilitación subvencionada de viviendas "
     ]
   ],
   "galvanicos": [
@@ -29929,6 +29995,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-1",
       "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-32-bis",
+      "Artículo 32 bis. Tipo de gravamen aplicable a la adquis"
     ]
   ],
   "gaseosas": [
@@ -32977,6 +33049,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-81",
       "Artículo 81. Movilidad."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title6",
+      "art-63",
+      "Artículo 63. Desarrollo y promoción de los productos al"
+    ],
+    [
+      "BOE-A-2025-590",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito."
+    ],
+    [
+      "BOE-A-2025-590",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "gallegas": [
@@ -33663,6 +33759,54 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-109",
       "Artículo 109. Refuerzo de las relaciones intergeneracio"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title2",
+      "art-9",
+      "Artículo 9. Funciones de la Agencia Gallega de la Calid"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title2",
+      "art-12",
+      "Artículo 12. Consejo Alimentario de Galicia."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title4",
+      "art-37",
+      "Artículo 37. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2011-2544",
+      "title2",
+      "art-35",
+      "Artículo 35. Departamentos territoriales."
+    ],
+    [
+      "BOE-A-2004-741",
+      "title1",
+      "art-6",
+      "Artículo 6. Normativa aplicable."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title2",
+      "art-20",
+      "Artículo 20. Comisión de Juego de Galicia."
+    ],
+    [
+      "BOE-A-2025-590",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2025-590",
+      "title2",
+      "art-7",
+      "Artículo 7. Participación activa y autonomía profesiona"
     ]
   ],
   "galleguidad": [
@@ -33913,6 +34057,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-14",
       "Artículo 14. Políticas activas de la Xunta de Galicia e"
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title4",
+      "art-58-bis",
+      "Artículo 58 bis."
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title4",
+      "art-62",
+      "Artículo 62."
     ]
   ],
   "garantista": [
@@ -35355,6 +35511,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-63",
       "Artículo 63. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-14-undecies",
+      "Artículo 14 undecies. Deducción por adquisición de vehí"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title9",
+      "art-65",
+      "Artículo 65. Derechos de tanteo y retracto."
     ]
   ],
   "gastronomia": [
@@ -36021,6 +36189,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title1",
+      "art-4",
+      "Artículo 4. Políticas de juego responsable."
     ]
   ],
   "gasolina": [
@@ -36419,6 +36593,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-13-bis",
       "Artículo 13 bis. Planes de contingencia para los servic"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-95",
+      "Artículo 95. Tarifas."
     ]
   ],
   "gasoleo": [
@@ -37269,6 +37449,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-951",
+      "title9",
+      "art-106",
+      "Artículo 106. Tipificación de infracciones."
     ]
   ],
   "ganada": [
@@ -37301,6 +37487,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-58",
       "Artículo 58. Aplicación y efectos."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title3",
+      "art-24",
+      "Artículo 24. Prescripción."
     ]
   ],
   "gais": [
@@ -38847,6 +39039,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por la prestación de servicios de aná"
+    ],
+    [
+      "BOE-A-2015-8272",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "gasoducto": [
@@ -39117,6 +39315,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-17",
       "Artículo 17. Especificidades de los concursos de ideas "
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title3",
+      "art-26",
+      "Artículo 26. Juego de la rifa."
     ]
   ],
   "gastados": [
@@ -39613,6 +39817,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-113",
+      "Artículo 113. Tarifas."
     ]
   ],
   "garantizandoles": [
@@ -39805,6 +40015,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-11",
       "Artículo 11. Medios técnicos."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-95",
+      "Artículo 95. Tarifas."
     ]
   ],
   "garantir": [
@@ -39913,6 +40129,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-103",
+      "Artículo 103. Tarifas."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-226",
+      "Artículo 226. Tasa T-1. Buques."
     ]
   ],
   "gaceta": [
@@ -41081,6 +41309,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-13-bis",
       "Artículo 13 bis. Planes de contingencia para los servic"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-228",
+      "Artículo 228. Tasa T-3. Mercancías."
     ]
   ],
   "galianas": [
@@ -41835,6 +42069,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-72",
       "Artículo 72. Establecimientos de restauración."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-43",
+      "Artículo 43. Clasificación."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-50",
+      "Artículo 50. Requisitos."
     ]
   ],
   "gana": [
@@ -42369,6 +42615,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-77",
+      "Artículo 77. Límites a la edificabilidad urbanística."
     ]
   ],
   "gamiento": [
@@ -42441,6 +42693,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title8",
+      "art-143",
+      "Artículo 143. Hecho imponible."
     ]
   ],
   "galardonadas": [
@@ -42633,6 +42891,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-113",
+      "Artículo 113. Tarifas."
     ]
   ],
   "ganen": [
@@ -43133,6 +43397,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-42",
       "Artículo 42. Tasa por inspecciones y controles sanitari"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-67",
+      "Artículo 67. Cuota tributaria de la tasa por inspeccion"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-170",
+      "Artículo 170. Cuota tributaria."
     ]
   ],
   "gasteropodos": [
@@ -43159,6 +43435,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-4",
       "Artículo 4. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones generales."
     ]
   ],
   "galopando": [
@@ -43193,6 +43475,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-110",
       "Artículo 110. Modificación de la tasa por los permisos "
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-134",
+      "Artículo 134. Tarifas."
     ]
   ],
   "galego": [
@@ -43675,6 +43963,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-33",
       "Artículo 33. Otros reconocimientos e iniciativas."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title2",
+      "art-4",
+      "Artículo 4. La política turística."
     ]
   ],
   "gargantillo": [
@@ -43801,6 +44095,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-49",
       "Artículo 49. Condiciones."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title3",
+      "art-26",
+      "Artículo 26. Juego de la rifa."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title3",
+      "art-27",
+      "Artículo 27. Juego de la tómbola."
     ]
   ],
   "gaseta": [
@@ -43861,6 +44167,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-7",
       "Artículo 7. Derechos."
+    ],
+    [
+      "BOE-A-2003-13618",
+      "title3",
+      "art-8",
+      "Artículo 8. Funciones del sistema de prevención."
     ]
   ],
   "gastronomico": [
@@ -43911,6 +44223,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-63",
       "Artículo 63. Apoyo al turismo."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title2",
+      "art-4",
+      "Artículo 4. La política turística."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-45",
+      "Artículo 45. Clasificación."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-64",
+      "Artículo 64. Guías de turismo."
     ]
   ],
   "gastronomicos": [
@@ -44667,6 +44997,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-113",
       "Artículo 113. Cumplimiento de las previsiones de gestió"
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title4",
+      "art-43",
+      "Artículo 43. Obligaciones."
     ]
   ],
   "galega": [
@@ -44693,6 +45029,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title8",
       "art-64",
       "Artículo 64. Promoción de sistemas de valorización inte"
+    ]
+  ],
+  "gallegoasturiano": [
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-71",
+      "Artículo 71. Principios de protección."
+    ]
+  ],
+  "gasometros": [
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-76",
+      "Artículo 76. Patrimonio Histórico-Industrial."
+    ]
+  ],
+  "ganguiles": [
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-226",
+      "Artículo 226. Tasa T-1. Buques."
     ]
   ]
 };

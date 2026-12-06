@@ -529,6 +529,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-63",
       "Artículo 63. Derecho de desistimiento."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title1",
+      "art-7",
+      "Artículo 7. Consejo del Patrimonio Cultural de Asturias"
+    ],
+    [
+      "BOE-A-2002-977",
+      "title4",
+      "art-44",
+      "Artículo 44. Funciones de los servicios de farmacia hos"
     ]
   ],
   "razon": [
@@ -6051,6 +6063,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title4",
+      "art-29",
+      "Artículo 29. Establecimientos de juego."
     ]
   ],
   "razas": [
@@ -6809,6 +6827,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-9",
       "Artículo 9. Certámenes y otras concertaciones."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title2",
+      "art-9",
+      "Artículo 9. Funciones de la Agencia Gallega de la Calid"
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title3",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "raza": [
@@ -11729,6 +11759,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-85",
       "Artículo 85. Infracciones leves."
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title2",
+      "art-9",
+      "Artículo 9. Sistema de información ambiental."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title2",
+      "art-109",
+      "Artículo 109. Objeto y modalidades."
     ]
   ],
   "razonable": [
@@ -13505,6 +13547,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-35-ter",
       "Artículo 35 ter. Composición."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title4",
+      "art-56",
+      "Artículo 56. Funciones y facultades de la inspección."
     ]
   ],
   "racionalizacion": [
@@ -19441,6 +19489,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title8",
       "art-168",
       "Artículo 168. Formalización y perfeccionamiento."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-28",
+      "Artículo 28. Expulsión."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-50",
+      "Artículo 50. Responsabilidad de las personas administra"
+    ],
+    [
+      "BOE-A-2020-615",
+      "title2",
+      "art-106",
+      "Artículo 106. Régimen disciplinario."
     ]
   ],
   "ratificar": [
@@ -20031,6 +20097,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-54",
       "Artículo 54. Constitución de federaciones deportivas."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-39",
+      "Artículo 39. Procedimiento de mediación."
     ]
   ],
   "rastrojeras": [
@@ -24965,6 +25037,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-49",
       "Artículo 49. Medidas derivadas de la actividad inspecto"
+    ],
+    [
+      "BOE-A-2022-951",
+      "title9",
+      "art-113",
+      "Artículo 113. Medidas de carácter provisional."
     ]
   ],
   "ratifican": [
@@ -27355,6 +27433,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-98",
       "Artículo 98. Control del acaparamiento."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title2",
+      "art-131",
+      "Artículo 131. Normas complementarias."
     ]
   ],
   "razonadamente": [
@@ -27903,6 +27987,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-1",
       "Artículo 1. Tramitación de procedimientos administrativ"
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title3",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-2022-951",
+      "title4",
+      "art-30",
+      "Artículo 30. Modificación de las actividades e instalac"
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-41",
+      "Artículo 41. Régimen de dispensa."
     ]
   ],
   "ratio": [
@@ -28763,6 +28865,36 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title11",
       "art-39",
       "Artículo 39. Grupos multinacionales con múltiples entid"
+    ],
+    [
+      "BOE-A-2020-2113",
+      "title4",
+      "art-57",
+      "Artículo 57. Financiación de centros concertados."
+    ],
+    [
+      "BOE-A-2020-2113",
+      "title4",
+      "art-61",
+      "Artículo 61. Fijación de la ratio profesor/unidad conce"
+    ],
+    [
+      "BOE-A-2020-2113",
+      "title4",
+      "art-62",
+      "Artículo 62. Aplicación de medidas de mantenimiento de "
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-60",
+      "Artículo 60. Capital social."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-53",
+      "Artículo 53. Las viviendas para uso turístico: concepto"
     ]
   ],
   "ratios": [
@@ -29167,6 +29299,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-33",
       "Artículo 33. Servicios de atención al consumidor."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title9",
+      "art-62",
+      "Artículo 62. Vivienda sobreocupada."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title3",
+      "art-10",
+      "Artículo 10. Plan territorial sectorial."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-53",
+      "Artículo 53. Las viviendas para uso turístico: concepto"
     ]
   ],
   "rangos": [
@@ -30137,6 +30287,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-72",
       "Artículo 72. Sanciones por infracciones simples."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-164",
+      "Artículo 164. Objeto."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-165",
+      "Artículo 165. Hecho imponible."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-170",
+      "Artículo 170. Cuota tributaria."
     ]
   ],
   "racionalizar": [
@@ -31353,6 +31521,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-128",
       "Artículo 128. Concepto y normativa aplicable."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title2",
+      "art-124",
+      "Artículo 124. Cooperativas de seguros."
     ]
   ],
   "radiologicas": [
@@ -32017,6 +32191,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-46",
       "Artículo 46. Usos prohibidos."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-35",
+      "Artículo 35. Edificabilidad física, urbanística, ponder"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-77",
+      "Artículo 77. Límites a la edificabilidad urbanística."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-79",
+      "Artículo 79. Estándares mínimos para reserva de terreno"
     ]
   ],
   "razonamiento": [
@@ -36277,6 +36469,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-5",
       "Artículo 5. La racionalidad territorial."
+    ],
+    [
+      "BOE-A-1999-15799",
+      "title2",
+      "art-9",
+      "Artículo 9. Contenido de los informes de fiscalización."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-53",
+      "Artículo 53. Ordenación urbanística estructural."
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title9",
+      "art-110",
+      "Artículo 110. Principios de actuación de las haciendas "
     ]
   ],
   "radica": [
@@ -36579,6 +36789,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-20",
       "Artículo 20. Atribución específica de los impuestos cub"
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title2",
+      "art-19",
+      "Artículo 19. Notificación y publicación de la declaraci"
     ]
   ],
   "radiotelevision": [
@@ -37061,6 +37277,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title7",
+      "art-106",
+      "Artículo 106. Ámbito de aplicación."
     ]
   ],
   "radicado": [
@@ -37447,6 +37669,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-12",
       "Artículo 12. Perímetros de alto riesgo de incendio."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-80",
+      "Artículo 80. Patrimonio Documental. Documentos de entid"
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-81",
+      "Artículo 81. Otros documentos de entidades públicas."
     ]
   ],
   "radicara": [
@@ -37731,6 +37965,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-19",
       "Artículo 19. Procedimiento de aprobación."
+    ],
+    [
+      "BOE-A-2002-977",
+      "title3",
+      "art-21",
+      "Artículo 21. Efectos de la autorización."
     ]
   ],
   "radioelectrico": [
@@ -41513,6 +41753,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-14",
       "Artículo 14. Procedimiento a seguir para el inicio de l"
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title7",
+      "art-99",
+      "Artículo 99. Reparos y reclamaciones."
     ]
   ],
   "ratificarse": [
@@ -45003,6 +45249,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-59",
       "Artículo 59. Plataforma de créditos de carbono."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-119",
+      "Artículo 119. Hecho imponible."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-123",
+      "Artículo 123. Exenciones y bonificaciones."
     ]
   ],
   "ramales": [
@@ -45557,6 +45815,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-29",
       "Artículo 29. Competencias de la Administración de la Ge"
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-40",
+      "Artículo 40. Bonificaciones y exenciones."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-100",
+      "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-103",
+      "Artículo 103. Tarifas."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-234",
+      "Artículo 234. T-9. Servicios diversos."
     ]
   ],
   "radios": [
@@ -46041,6 +46323,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-96",
       "Artículo 96. Formación del expediente."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-37",
+      "Artículo 37. Requisitos específicos de las entidades be"
     ]
   ],
   "rafagas": [
@@ -47175,6 +47463,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title8",
       "art-24",
       "Artículo 24. Cuota del Impuesto Complementario."
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title8",
+      "art-103",
+      "Artículo 103. Mancomunidades de municipios pertenecient"
     ]
   ],
   "radioavisos": [
@@ -48543,6 +48837,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-79",
       "Artículo 79. Estudios de detalle."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title1",
+      "art-2-bis",
+      "Artículo 2 bis. Definición de otros conceptos."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-12",
+      "Artículo 12. Condición de solar. Adquisición y pérdida."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-56",
+      "Artículo 56. Ordenación urbanística pormenorizada."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-73",
+      "Artículo 73. Estudios de detalle."
     ]
   ],
   "ratificandolo": [
@@ -53007,6 +53325,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-42",
       "Artículo 42. La Red de observación meteorológica y clim"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-39",
+      "Artículo 39. Tarifas."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title8",
+      "art-133",
+      "Artículo 133. Hecho imponible."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title8",
+      "art-136",
+      "Artículo 136. Elementos cuantitativos de la tasa."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-201",
+      "Artículo 201. Cuota."
     ]
   ],
   "rastreos": [
@@ -53681,6 +54023,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-31",
       "Artículo 31. Actuación específica de los miembros de la"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
     ]
   ],
   "raros": [
@@ -54087,6 +54435,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-18",
       "Artículo 18. Estructura de los ciclos, inicial de grado"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-156-4",
+      "Artículo 156 sexto. Hecho imponible."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-119",
+      "Artículo 119. Hecho imponible."
     ]
   ],
   "radicales": [
@@ -54201,6 +54561,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-179",
+      "Artículo 179. Cuota."
     ]
   ],
   "radionucleidos": [
@@ -56361,6 +56727,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-25",
       "Artículo 25. Modificación de la denominación de categor"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-200",
+      "Artículo 200. Hecho imponible."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-201",
+      "Artículo 201. Cuota."
     ]
   ],
   "raimundo": [
@@ -56461,6 +56839,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-49-bis",
       "Artículo 49 bis. Orden de preferencia de usos privativo"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-156-4",
+      "Artículo 156 sexto. Hecho imponible."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-119",
+      "Artículo 119. Hecho imponible."
     ]
   ],
   "racionaliza": [
@@ -56499,6 +56889,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-18",
       "Artículo 18."
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title2",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "ratificare": [
@@ -57313,6 +57709,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-29",
       "Artículo 29. Transparencia en las cuentas bancarias."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title4",
+      "art-42",
+      "Artículo 42. Beneficiarios."
     ]
   ],
   "ramillas": [
@@ -57885,6 +58287,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-27",
       "Artículo 27. Medidas relativas al personal de la Empres"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-200",
+      "Artículo 200. Hecho imponible."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-201",
+      "Artículo 201. Cuota."
     ]
   ],
   "razonaran": [
@@ -57953,6 +58367,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Definición y manifestaciones de la violenci"
+    ],
+    [
+      "BOE-A-2003-13618",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
     ]
   ],
   "ralentizar": [
@@ -58473,6 +58893,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-53",
       "Artículo 53. Tasa por la expedición de documentos sanit"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-67",
+      "Artículo 67. Cuota tributaria de la tasa por inspeccion"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-170",
+      "Artículo 170. Cuota tributaria."
     ]
   ],
   "rasve": [
@@ -59615,6 +60047,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
     ]
   ],
   "radiotecnia": [
@@ -60173,6 +60611,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-10",
       "Artículo 10. Escudos de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
     ]
   ],
   "radca": [
@@ -60693,6 +61137,22 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "radialmente": [
+    [
+      "BOE-A-2023-19355",
+      "title4",
+      "art-29",
+      "Artículo 29. Establecimientos de juego."
+    ]
+  ],
+  "racionalizara": [
+    [
+      "BOE-A-1986-23734",
+      "title4",
+      "art-43",
+      "Artículo 43."
     ]
   ]
 };

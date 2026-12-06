@@ -14263,6 +14263,36 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-84",
       "Artículo 84. Infracciones leves."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title8",
+      "art-107",
+      "Artículo 107. Infracciones leves."
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title7",
+      "art-102",
+      "Artículo 102. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title5",
+      "art-61",
+      "Artículo 61. Infracciones leves."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title7",
+      "art-93",
+      "Artículo 93. Infracciones leves."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title7",
+      "art-109",
+      "Artículo 109. El procedimiento sancionador."
     ]
   ],
   "titulados": [
@@ -17993,6 +18023,54 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title8",
       "art-52",
       "Artículo 52. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-8",
+      "Artículo 8. Control de acceso."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title4",
+      "art-29",
+      "Artículo 29. Establecimientos de juego."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title4",
+      "art-35",
+      "Artículo 35. Tiendas de apuestas."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title4",
+      "art-37",
+      "Artículo 37. Modificaciones de los salones de juego, la"
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-46",
+      "Artículo 46. Concepto."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-67",
+      "Artículo 67. Acampada libre."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-69",
+      "Artículo 69. Zonas de acampada de titularidad pública."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-71",
+      "Artículo 71. Áreas especiales de acogida para autocarav"
     ]
   ],
   "tiendan": [
@@ -18523,6 +18601,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-8",
       "Artículo 8. Funciones de los cuerpos de Policía local."
+    ],
+    [
+      "BOE-A-2003-13618",
+      "title2",
+      "art-7",
+      "Artículo 7. Ámbito funcional del sistema."
     ]
   ],
   "ticu": [
@@ -20457,6 +20541,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title8",
       "art-166",
       "Artículo 166. Responsables de las infracciones."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title2",
+      "art-107",
+      "Artículo 107. Cuestiones contenciosas."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-41",
+      "Artículo 41. Régimen de dispensa."
     ]
   ],
   "titulizaciones": [
@@ -20743,6 +20839,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-108",
       "Artículo 108. Multas y graduación."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title10",
+      "art-90",
+      "Artículo 90. Importes de las sanciones y destino."
     ]
   ],
   "tipicos": [
@@ -20841,6 +20943,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-86",
       "Artículo 86. Deber de adaptación al ambiente."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title4",
+      "art-42",
+      "Artículo 42. Catálogo de productos alimenticios tradici"
     ]
   ],
   "tic": [
@@ -21281,6 +21389,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-16",
       "Artículo 16. La prevención en el ámbito sanitario."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-57",
+      "Artículo 57. Definiciones."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-60",
+      "Artículo 60. Gastos subvencionables y no subvencionable"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-67",
+      "Artículo 67. Criterios de evaluación de solicitudes."
     ]
   ],
   "tipifique": [
@@ -22675,6 +22801,30 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-16",
+      "Artículo 16. Pago."
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-48",
+      "Artículo 48. Aplicación de precios públicos."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title2",
+      "art-9",
+      "Artículo 9. Pago."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title3",
+      "art-21",
+      "Artículo 21. Pago."
     ]
   ],
   "tierras": [
@@ -23669,6 +23819,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-62",
       "Artículo 62. Coordinación catastral."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-95",
+      "Artículo 95. Tramitación de los planes parciales."
     ]
   ],
   "tiradas": [
@@ -26725,6 +26881,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-23",
       "Artículo 23. Farmacéutico/a adjunto/a."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-156-7",
+      "Artículo 156 noveno. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-157",
+      "Artículo 157. Hecho imponible."
     ]
   ],
   "ticket": [
@@ -26777,6 +26945,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-41",
       "Artículo 41. Niveles de protección."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-42",
+      "Artículo 42. Reparcelación."
     ]
   ],
   "tienda": [
@@ -27187,6 +27361,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines y objetivos fundamentales en materia "
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title4",
+      "art-35",
+      "Artículo 35. Tiendas de apuestas."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title4",
+      "art-37",
+      "Artículo 37. Modificaciones de los salones de juego, la"
     ]
   ],
   "tipologicas": [
@@ -27339,6 +27525,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-55",
       "Artículo 55. Determinaciones en suelo de núcleo rural."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-57",
+      "Artículo 57. Criterios de intervención."
     ]
   ],
   "tipifican": [
@@ -27725,6 +27917,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title7",
       "art-77",
       "Artículo 77. Personas responsables, obligación de comun"
+    ],
+    [
+      "BOE-A-2004-741",
+      "title1",
+      "art-6-bis",
+      "Artículo 6 bis. Potestad sancionadora."
+    ],
+    [
+      "BOE-A-2002-977",
+      "title10",
+      "art-66",
+      "Artículo 66. Infracciones."
     ]
   ],
   "titularidades": [
@@ -28315,6 +28519,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title8",
       "art-204",
       "Artículo 204. Control de inscripción en el Inventario g"
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-20",
+      "Artículo 20. Información sobre contratación pública."
     ]
   ],
   "tireostatico": [
@@ -28417,6 +28627,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-31",
       "Artículo 31. Documento justificativo de la relación de "
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title7",
+      "art-94",
+      "Artículo 94. Infracciones graves."
     ]
   ],
   "tickets": [
@@ -28617,6 +28833,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-133",
       "Artículo 133. Formas de explotación de los bienes o der"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title6",
+      "art-238",
+      "Artículo 238. Infracciones en materia de medio ambiente"
     ]
   ],
   "tipifi": [
@@ -28817,6 +29039,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-71",
       "Artículo 71. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-100",
+      "Artículo 100. Hecho imponible."
     ]
   ],
   "tiro": [
@@ -29191,6 +29419,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-11",
       "Artículo 11. Medios técnicos."
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title3",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "titeres": [
@@ -29773,6 +30007,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title9",
       "art-187",
       "Artículo 187. Faltas leves."
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title4",
+      "art-84",
+      "Artículo 84."
     ]
   ],
   "tipograficamente": [
@@ -30269,6 +30509,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-395",
       "Artículo 395."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-235",
+      "Artículo 235. Tasa por ocupación privativa y utilizació"
     ]
   ],
   "tijera": [
@@ -30555,6 +30801,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-12-bis",
       "Artículo 12 bis. Pactos sobre actividades promocionales"
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title3",
+      "art-24",
+      "Artículo 24. Clasificación de las máquinas recreativas "
     ]
   ],
   "tiem": [
@@ -30577,6 +30829,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-179",
+      "Artículo 179. Cuota."
     ]
   ],
   "timbales": [
@@ -31479,6 +31737,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title8",
       "art-88",
       "Artículo 88. Contenido del patrimonio arquitectónico."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-73",
+      "Artículo 73. Estudios de detalle."
     ]
   ],
   "tipologico": [
@@ -31831,6 +32095,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-34",
+      "Artículo 34. Tarifas."
     ]
   ],
   "titulari": [
@@ -31989,6 +32259,22 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-12",
       "Artículo 12."
+    ]
+  ],
+  "tito": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-56",
+      "Artículo 56. Tarifas."
+    ]
+  ],
+  "tizon": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
     ]
   ]
 };

@@ -14305,6 +14305,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-36",
       "Artículo 36. Asistencia para la identificación o firma "
+    ],
+    [
+      "BOE-A-2025-2146",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-57",
+      "Artículo 57. Requisitos de las agencias de viajes."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title7",
+      "art-94",
+      "Artículo 94. Infracciones graves."
     ]
   ],
   "ideas": [
@@ -14823,6 +14841,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title8",
       "art-127",
       "Artículo 127. Intercambio de datos, informaciones y doc"
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title4",
+      "art-83",
+      "Artículo 83."
+    ],
+    [
+      "BOE-A-2003-13618",
+      "title3",
+      "art-17",
+      "Artículo 17. Prevención en el ámbito educativo."
     ]
   ],
   "identificarse": [
@@ -18395,6 +18425,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-93",
       "Artículo 93. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title8",
+      "art-107",
+      "Artículo 107. Infracciones leves."
+    ],
+    [
+      "BOE-A-2025-2146",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title6",
+      "art-94",
+      "Artículo 94. Actas e informes de inspección ambiental."
     ]
   ],
   "identificativa": [
@@ -21645,6 +21693,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-45",
       "Artículo 45. Tramos de agua de especial interés para la"
+    ],
+    [
+      "BOE-A-2025-2146",
+      "title2",
+      "art-10",
+      "Artículo 10. Dirección."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-12",
+      "Artículo 12. Condición de solar. Adquisición y pérdida."
     ]
   ],
   "identifique": [
@@ -23053,6 +23113,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-10",
       "Artículo 10. El precio de los productos y servicios."
+    ],
+    [
+      "BOE-A-2025-2146",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-2146",
+      "title4",
+      "art-32",
+      "Artículo 32. Acceso a datos con fines científicos."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title2",
+      "art-11",
+      "Artículo 11. Bienes inmuebles: Tipos."
     ]
   ],
   "idiomas": [
@@ -24397,6 +24475,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-20",
       "Artículo 20. La integración del principio de igualdad e"
+    ],
+    [
+      "BOE-A-2026-3013",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-2003-11271",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos de la Educación y Formación Perma"
     ]
   ],
   "identificadores": [
@@ -24819,6 +24909,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-8",
       "Artículo 8. Datos no protegidos."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title8",
+      "art-109",
+      "Artículo 109. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-81",
+      "Artículo 81. Proyecto de fusión."
     ]
   ],
   "identificador": [
@@ -25415,6 +25517,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-40",
       "Artículo 40. Tasa por la expedición de certificados de "
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title8",
+      "art-97",
+      "Artículo 97. Tipos de medidas cautelares."
     ]
   ],
   "identificables": [
@@ -25963,6 +26071,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title6",
       "art-46-bis",
       "Artículo 46 bis. La red de vigilancia de los espacios f"
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title5",
+      "art-46-quinquies",
+      "Artículo 46 quinquies. Asignación presupuestaria y gest"
     ]
   ],
   "ida": [
@@ -28029,6 +28143,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-38",
       "Artículo 38. Responsabilidad de las infracciones."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-41",
+      "Artículo 41. Sitios utilizados bajo la denominación «.e"
     ]
   ],
   "identificandose": [
@@ -28833,6 +28953,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-8",
       "Artículo 8. Instrumentos."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title6",
+      "art-88",
+      "Artículo 88. Funciones."
+    ],
+    [
+      "BOE-A-2022-951",
+      "title6",
+      "art-88",
+      "Artículo 88. Voluntariado ambiental."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-11",
+      "Artículo 11. Clasificación del suelo urbano."
     ]
   ],
   "ideales": [
@@ -29365,6 +29503,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-10",
       "Artículo 10. Catálogos de carreteras e inventarios de t"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-76",
+      "Artículo 76. Catálogos. Documentación."
     ]
   ],
   "identification": [
@@ -30465,6 +30609,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title7",
       "art-132",
       "Artículo 132. Inventario."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title8",
+      "art-108",
+      "Artículo 108. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-30",
+      "Artículo 30. Reconstrucción de caseríos y su autorizaci"
     ]
   ],
   "ideacion": [
@@ -30801,6 +30957,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-77",
       "Artículo 77. Non bis in idem."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "ido": [
@@ -31479,6 +31641,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title6",
       "art-69",
       "Artículo 69. Medidas específicas de salvaguarda."
+    ],
+    [
+      "BOE-A-2026-3013",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
     ]
   ],
   "identificarles": [
@@ -31533,6 +31701,14 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-15",
       "Artículo 15. Planes y contenidos educativos."
+    ]
+  ],
+  "identificabilidad": [
+    [
+      "BOE-A-2025-2146",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

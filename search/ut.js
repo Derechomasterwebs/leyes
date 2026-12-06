@@ -15881,6 +15881,36 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-30",
       "Artículo 30. Actuaciones de la Administración y partici"
+    ],
+    [
+      "BOE-A-2004-741",
+      "title1",
+      "art-2",
+      "Artículo 2. Tipo de instrumentos."
+    ],
+    [
+      "BOE-A-2004-741",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen presupuestario y aplicación obligat"
+    ],
+    [
+      "BOE-A-2025-590",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "articulo-51-concepto-y-ambito-de-aplicacion",
+      "Artículo. 51. Concepto y ámbito de aplicación."
     ]
   ],
   "utensilios": [
@@ -16303,6 +16333,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-5",
       "Artículo 5. Bienes y derechos exentos."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title5",
+      "art-112",
+      "Artículo 112. Comiso."
     ]
   ],
   "utilizo": [
@@ -16835,6 +16871,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-19",
       "Artículo 19. Régimen patrimonial."
+    ],
+    [
+      "BOE-A-2002-7771",
+      "title4",
+      "art-18",
+      "Artículo 18. Régimen patrimonial."
     ]
   ],
   "utiliza": [
@@ -18941,6 +18983,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-49",
       "Artículo 49. Procedimiento para el otorgamiento de auto"
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "uti": [
@@ -19121,6 +19169,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title4",
+      "art-38",
+      "Artículo 38. Contenido del proyecto básico."
     ]
   ],
   "utillaje": [
@@ -19291,6 +19345,24 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del Decreto Legislativo 1/2004"
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-76",
+      "Artículo 76. Patrimonio Histórico-Industrial."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-60",
+      "Artículo 60. Tarifas."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-235",
+      "Artículo 235. Tasa por ocupación privativa y utilizació"
     ]
   ],
   "uterinos": [
@@ -19513,6 +19585,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-10",
       "Artículo 10. Reparación por trabajos forzados."
+    ],
+    [
+      "BOE-A-1999-15799",
+      "title2",
+      "art-6",
+      "Artículo 6. Alcance de la función fiscalizadora."
     ]
   ],
   "utcuts": [

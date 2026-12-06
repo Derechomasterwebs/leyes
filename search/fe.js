@@ -163,6 +163,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title8",
       "art-102",
       "Artículo 102. Concepto y clases."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title4",
+      "art-29",
+      "Artículo 29. Establecimientos de juego."
     ]
   ],
   "ferroviarias": [
@@ -4103,6 +4109,42 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-4",
+      "Artículo 4. Políticas de juego responsable y seguro."
+    ],
+    [
+      "BOE-A-2025-590",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito."
+    ],
+    [
+      "BOE-A-2025-2146",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2025-2146",
+      "title1",
+      "art-5",
+      "Artículo 5. Calidad estadística."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title1",
+      "art-4",
+      "Artículo 4. Políticas de juego responsable."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title2",
+      "art-4",
+      "Artículo 4. La política turística."
     ]
   ],
   "fermentacion": [
@@ -4459,6 +4501,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por la prestación de servicios de aná"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones generales."
     ]
   ],
   "febrero": [
@@ -7129,6 +7177,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-137",
       "Artículo 137. Retribuciones complementarias."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-39",
+      "Artículo 39. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-122-3",
+      "Artículo 122 quinto. Tarifa."
+    ],
+    [
+      "BOE-A-2002-977",
+      "title5",
+      "art-54",
+      "Artículo 54. Requisitos técnicos y obligaciones."
     ]
   ],
   "fenomenos": [
@@ -8025,6 +8091,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-45",
       "Artículo 45. Fines de los servicios meteorológicos, cli"
+    ],
+    [
+      "BOE-A-2025-2146",
+      "title1",
+      "art-5",
+      "Artículo 5. Calidad estadística."
     ]
   ],
   "fechadas": [
@@ -8203,6 +8275,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-87",
       "Artículo 87. Ámbito disciplinario."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title4",
+      "art-164",
+      "Artículo 164. Uniones, federaciones y confederaciones d"
     ]
   ],
   "federacion": [
@@ -16407,6 +16485,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-17",
       "Artículo 17. Contratación."
+    ],
+    [
+      "BOE-A-2025-590",
+      "title2",
+      "art-14",
+      "Artículo 14. Igualdad de género y visibilización."
+    ],
+    [
+      "BOE-A-2003-13618",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
     ]
   ],
   "fedatario": [
@@ -16847,6 +16937,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-164",
       "Artículo 164. Características de las operaciones financ"
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title4",
+      "art-35",
+      "Artículo 35. Suscripción y transmisión."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title6",
+      "art-32",
+      "Artículo 32. Procedimiento de adjudicación de las vivie"
     ]
   ],
   "federal": [
@@ -17797,6 +17899,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-51",
       "Artículo 51. Tasa por la gestión técnico-facultativa de"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones generales."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-122",
+      "Artículo 122. Tarifas."
     ]
   ],
   "fermentada": [
@@ -19357,6 +19471,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-48",
       "Artículo 48. Hoja de servicios."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-14",
+      "Artículo 14. Información institucional, organizativa y "
     ]
   ],
   "federativas": [
@@ -19795,6 +19915,30 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-3",
       "Artículo 3. Definición y manifestaciones de la violenci"
+    ],
+    [
+      "BOE-A-2003-13618",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2003-13618",
+      "title3",
+      "art-19",
+      "Artículo 19. Medidas de apoyo a las asociaciones de muj"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-105",
+      "Artículo 105. Exenciones."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-128",
+      "Artículo 128. Exenciones."
     ]
   ],
   "federativa": [
@@ -20205,6 +20349,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title8",
       "art-133",
       "Artículo 133. De la competencia para la realización de "
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-148-3",
+      "Artículo 148 quinto. Tarifas."
     ]
   ],
   "federativos": [
@@ -21025,6 +21175,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-18",
       "Artículo 18. Las Secciones."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title6",
+      "art-32",
+      "Artículo 32. Procedimiento de adjudicación de las vivie"
     ]
   ],
   "festival": [
@@ -21069,6 +21225,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-74",
       "Artículo 74. Pago e ingreso."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-103",
+      "Artículo 103. Tarifas."
     ]
   ],
   "femenino": [
@@ -21509,6 +21671,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-4",
       "Artículo 4. Concreción de los beneficios sociales y eco"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2026-943",
+      "title3",
+      "art-7",
+      "Artículo 7. Medidas de promoción del Tercer Sector de A"
     ]
   ],
   "fehacientes": [
@@ -21763,6 +21937,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-60",
       "Artículo 60. Valor estratégico de los activos de inform"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title9",
+      "art-67",
+      "Artículo 67. Escritura pública e inscripción registral "
     ]
   ],
   "festivo": [
@@ -22143,6 +22323,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-57",
       "Artículo 57. Conceptos retributivos."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-170",
+      "Artículo 170. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-226",
+      "Artículo 226. Tasa T-1. Buques."
     ]
   ],
   "ferreas": [
@@ -22433,6 +22625,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-42",
       "Artículo 42. Definición."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title2",
+      "art-11",
+      "Artículo 11. Bienes inmuebles: Tipos."
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title2",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "ferrea": [
@@ -22605,6 +22809,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-11",
+      "Artículo 11. Clasificación del suelo urbano."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-12",
+      "Artículo 12. Condición de solar. Adquisición y pérdida."
     ]
   ],
   "fertilizante": [
@@ -22969,6 +23185,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-38",
       "Artículo 38. Gestión del impuesto."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-64",
+      "Artículo 64. Documentación."
     ]
   ],
   "feminizadas": [
@@ -25427,6 +25649,36 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-74",
       "Artículo 74. Financiación desde los Fondos Estructurale"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title4",
+      "art-38",
+      "Artículo 38. Productos artesanos de montaña y caseros."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-56",
+      "Artículo 56. Objeto y Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-60",
+      "Artículo 60. Gastos subvencionables y no subvencionable"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-80",
+      "Artículo 80. Financiación."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-81",
+      "Artículo 81. Medidas de publicidad."
     ]
   ],
   "feaga": [
@@ -27541,6 +27793,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-44",
       "Artículo 44. Tasa por servicios de extinción de incendi"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-156-4",
+      "Artículo 156 sexto. Hecho imponible."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-156-5",
+      "Artículo 156 séptimo. Sujetos pasivos."
     ]
   ],
   "festividad": [
@@ -29071,6 +29335,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-3",
       "Artículo 3. Definición y manifestaciones de la violenci"
+    ],
+    [
+      "BOE-A-2003-13618",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
     ]
   ],
   "federico": [
@@ -30255,6 +30525,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-15",
       "Artículo 15. Las administraciones locales."
+    ],
+    [
+      "BOE-A-2003-11271",
+      "title5",
+      "art-15",
+      "Artículo 15. De la Comisión Canaria para la Educación y"
     ]
   ],
   "ferreterias": [
@@ -30279,6 +30555,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-15",
       "Artículo 15. Las administraciones locales."
+    ],
+    [
+      "BOE-A-2003-11271",
+      "title5",
+      "art-15",
+      "Artículo 15. De la Comisión Canaria para la Educación y"
     ]
   ],
   "feminismos": [
@@ -30739,6 +31021,38 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-43",
       "Artículo 43. Tasa de actividades y servicios relativos "
+    ]
+  ],
+  "fer": [
+    [
+      "BOE-A-2023-19355",
+      "title3",
+      "art-21",
+      "Artículo 21. Juegos de casinos."
+    ]
+  ],
+  "feriantes": [
+    [
+      "BOE-A-2023-19355",
+      "title3",
+      "art-27",
+      "Artículo 27. Juego de la tómbola."
+    ]
+  ],
+  "fenoles": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
+    ]
+  ],
+  "fe2o3": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ]
 };

@@ -4179,6 +4179,36 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-43",
       "Artículo 43. Movilidad."
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-42",
+      "Artículo 42. Tarifas."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-235",
+      "Artículo 235. Tasa por ocupación privativa y utilizació"
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-26",
+      "Artículo 26. Precios de los servicios turísticos."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-46",
+      "Artículo 46. Concepto."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-52",
+      "Artículo 52. Ámbito de aplicación."
     ]
   ],
   "ofrecer": [
@@ -5161,6 +5191,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title8",
       "art-147",
       "Artículo 147. Potestades públicas."
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title1",
+      "art-6",
+      "Artículo 6. Lengua oficial de las entidades locales de "
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title1",
+      "art-7",
+      "Artículo 7. Competencias de las entidades locales y de "
     ]
   ],
   "oficinas": [
@@ -13365,6 +13407,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-48",
       "Artículo 48. Concepto."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title4",
+      "art-14",
+      "Artículo 14. Derechos de las personas usuarias turístic"
     ]
   ],
   "ofrecerse": [
@@ -13823,6 +13871,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-21",
       "Artículo 21. Reserva de viviendas de futura construcció"
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-60",
+      "Artículo 60. Capital social."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-67",
+      "Artículo 67. Participaciones especiales."
+    ],
+    [
+      "BOE-A-2021-10673",
+      "title2",
+      "art-2",
+      "Artículo 2. Concepto y naturaleza."
     ]
   ],
   "ofertadas": [
@@ -14701,6 +14767,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-43",
       "Artículo 43. Movilidad."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-235",
+      "Artículo 235. Tasa por ocupación privativa y utilizació"
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-44",
+      "Artículo 44. Concepto."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-53",
+      "Artículo 53. Las viviendas para uso turístico: concepto"
     ]
   ],
   "ofertada": [
@@ -15527,6 +15611,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-82",
       "Artículo 82. Régimen económico y tarifario de los servi"
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "articulo-51-concepto-y-ambito-de-aplicacion",
+      "Artículo. 51. Concepto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-54",
+      "Artículo 54. El alojamiento en habitaciones de vivienda"
     ]
   ],
   "ofrecido": [
@@ -18325,6 +18421,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-82",
       "Artículo 82. Infracciones graves."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title4",
+      "art-31",
+      "Artículo 31. Protección."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-60",
+      "Artículo 60. Capital social."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-67",
+      "Artículo 67. Participaciones especiales."
     ]
   ],
   "ofrecen": [
@@ -19355,6 +19469,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-10",
       "Artículo 10. El precio de los productos y servicios."
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-53",
+      "Artículo 53. Régimen jurídico."
     ]
   ],
   "ofrecera": [
@@ -20817,6 +20937,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title8",
       "art-64",
       "Artículo 64. Promoción de sistemas de valorización inte"
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-32",
+      "Artículo 32. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-33",
+      "Artículo 33. Sobrecontratación."
     ]
   ],
   "ofreceran": [
@@ -22903,6 +23035,48 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title7",
       "art-70",
       "Artículo 70. La distribución y dispensación de medicame"
+    ],
+    [
+      "BOE-A-2002-977",
+      "title3",
+      "art-12",
+      "Artículo 12. Definición y funciones."
+    ],
+    [
+      "BOE-A-2002-977",
+      "title3",
+      "art-23",
+      "Artículo 23. Requisitos de los locales e instalaciones "
+    ],
+    [
+      "BOE-A-2002-977",
+      "title3",
+      "art-38",
+      "Artículo 38. Funciones."
+    ],
+    [
+      "BOE-A-2002-977",
+      "title4",
+      "art-44",
+      "Artículo 44. Funciones de los servicios de farmacia hos"
+    ],
+    [
+      "BOE-A-2002-977",
+      "title6",
+      "art-58",
+      "Artículo 58. Dispensación de medicamentos veterinarios."
+    ],
+    [
+      "BOE-A-2002-977",
+      "title7",
+      "art-60",
+      "Artículo 60. Información, promoción y publicidad de med"
+    ],
+    [
+      "BOE-A-2002-977",
+      "title10",
+      "art-66",
+      "Artículo 66. Infracciones."
     ]
   ],
   "oferte": [
@@ -23455,6 +23629,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-2003-11271",
+      "title4",
+      "art-12",
+      "Artículo 12. De las personas adultas."
     ]
   ],
   "ofendido": [
@@ -24001,6 +24181,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-31",
       "Artículo 31. Convocatorias de pruebas selectivas."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-54",
+      "Artículo 54. El alojamiento en habitaciones de vivienda"
     ]
   ],
   "oficios": [
@@ -24669,6 +24855,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-69",
+      "Artículo 69. Patrimonio Etnográfico."
     ]
   ],
   "ofimaticos": [
@@ -25413,6 +25605,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-79",
       "Artículo 79. Concepto."
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-47",
+      "Artículo 47. Fijación de precios públicos."
+    ],
+    [
+      "BOE-A-2004-741",
+      "title3",
+      "art-54",
+      "Artículo 54. Concepto."
+    ],
+    [
+      "BOE-A-2004-741",
+      "title3",
+      "art-55",
+      "Artículo 55. Establecimiento de instrumentos reguladore"
     ]
   ],
   "ofreciese": [
@@ -25947,6 +26157,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-23",
       "Artículo 23. Objeto, ámbito y funciones de las Directri"
+    ],
+    [
+      "BOE-A-2003-13618",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios del sistema."
     ]
   ],
   "ofrecerla": [
@@ -26573,6 +26789,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-36",
       "Artículo 36. Compromiso con el trabajo digno e igualita"
+    ],
+    [
+      "BOE-A-2003-13618",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
     ]
   ],
   "off": [
@@ -26739,6 +26961,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-46",
       "Artículo 46. Derechos lingüísticos de los consumidores."
+    ],
+    [
+      "BOE-A-2017-490",
+      "title3",
+      "art-28",
+      "Artículo 28. Parque Público de Vivienda Social de Aragó"
     ]
   ],
   "ofrecieran": [
@@ -27291,6 +27519,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-193",
       "Artículo 193. El registro autonómico de adopciones."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title6",
+      "art-34",
+      "Artículo 34. Derecho de realojo en supuestos de desaloj"
     ]
   ],
   "ofrecerlos": [
@@ -27311,6 +27545,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-63",
       "Artículo 63. Material audiovisual."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones generales."
     ]
   ],
   "ofimatica": [

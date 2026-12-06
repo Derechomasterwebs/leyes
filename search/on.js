@@ -3737,6 +3737,18 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title3",
       "art-44",
       "Artículo 44. Transmisión inter vivos."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title8",
+      "art-112",
+      "Artículo 112. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-45",
+      "Artículo 45. Derechos de tanteo y retracto."
     ]
   ],
   "onomastica": [
@@ -3915,6 +3927,24 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title7",
       "art-83",
       "Artículo 83. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title6",
+      "art-55",
+      "Artículo 55. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2022-951",
+      "title8",
+      "art-100",
+      "Artículo 100. Procedimiento de restauración de la legal"
+    ],
+    [
+      "BOE-A-2022-951",
+      "title9",
+      "art-113",
+      "Artículo 113. Medidas de carácter provisional."
     ]
   ],
   "onda": [
@@ -4867,6 +4897,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title5",
       "art-22",
       "Artículo 22. Composición, funcionamiento y facultades."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-57",
+      "Artículo 57. Criterios de intervención."
     ]
   ],
   "ondeara": [
@@ -5705,6 +5741,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-235",
+      "Artículo 235. Tasa por ocupación privativa y utilizació"
     ]
   ],
   "ona": [
@@ -5861,6 +5903,14 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ]
+  ],
+  "onduladas": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
     ]
   ]
 };

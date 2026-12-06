@@ -13339,6 +13339,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title2",
+      "art-22",
+      "Artículo 22. Definición."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-69",
+      "Artículo 69. Patrimonio Etnográfico."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title2",
+      "art-110",
+      "Artículo 110. Especialidades de las cooperativas de ens"
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title6",
+      "art-50",
+      "Artículo 50. Publicidad activa. Principios generales."
     ]
   ],
   "notorio": [
@@ -14465,6 +14489,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-59",
       "Artículo 59. Recursos materiales y humanos de los servi"
+    ],
+    [
+      "BOE-A-2003-13618",
+      "title4",
+      "art-22",
+      "Artículo 22. Principios de actuación."
+    ],
+    [
+      "BOE-A-2020-8755",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas de continuidad respecto de la puest"
     ]
   ],
   "notificado": [
@@ -25315,6 +25351,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-223",
       "Artículo 223. Denuncia y premio en el procedimiento de "
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title8",
+      "art-126",
+      "Artículo 126. Diligencias previas."
     ]
   ],
   "notaria": [
@@ -27801,6 +27843,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-29",
       "Artículo 29. Horarios y servicios de guardia de las ofi"
+    ],
+    [
+      "BOE-A-2020-615",
+      "title2",
+      "art-103",
+      "Artículo 103. Objeto y normas generales."
     ]
   ],
   "noventa": [
@@ -29359,6 +29407,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-37",
       "Artículo 37. Servicio nocturno."
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title3",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "noche": [
@@ -35435,6 +35489,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-78",
       "Artículo 78. Transferencias internas y aportaciones al "
+    ],
+    [
+      "BOE-A-1998-23234",
+      "title7",
+      "art-67-quater",
+      "Artículo 67 quater. Procedimiento de concesión."
+    ],
+    [
+      "BOE-A-2020-2113",
+      "title2",
+      "art-26",
+      "Artículo 26. Aportaciones a empresas, fundaciones y con"
+    ],
+    [
+      "BOE-A-2020-2113",
+      "title2",
+      "art-32",
+      "Artículo 32. Libramiento de los créditos correspondient"
     ]
   ],
   "notificaciones": [
@@ -37637,6 +37709,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-17",
       "Artículo 17. El grupo auxiliar de trabajo."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title3",
+      "art-49",
+      "Artículo 49. Composición y estatuto personal."
     ]
   ],
   "nominativas": [
@@ -38533,6 +38611,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-176",
       "Artículo 176. Reestructuración del patrimonio empresari"
+    ],
+    [
+      "BOE-A-1995-11843",
+      "title1",
+      "art-4-quinquies",
+      "Artículo 4 quinquies. Subvenciones nominativas."
     ]
   ],
   "nomenclatura": [
@@ -39027,6 +39111,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-108",
       "Artículo 108. Los bienes inmuebles del patrimonio etnol"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-25",
+      "Artículo 25. Entidades beneficiarias."
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title1",
+      "art-7",
+      "Artículo 7. Competencias de las entidades locales y de "
     ]
   ],
   "normativos": [
@@ -40279,6 +40375,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los estados de gastos e ingre"
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-40",
+      "Artículo 40. Tipos de gravamen y cuotas fijas."
     ]
   ],
   "notariales": [
@@ -41521,6 +41623,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-44",
       "Artículo 44. Declaración de obra nueva."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-81",
+      "Artículo 81. Otros documentos de entidades públicas."
+    ],
+    [
+      "BOE-A-2015-8272",
+      "title3",
+      "art-17",
+      "Artículo 17. Transmisión de suelos."
     ]
   ],
   "nombren": [
@@ -44681,6 +44795,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-23",
       "Artículo 23. Ingresos y medios de pago."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title6",
+      "art-91",
+      "Artículo 91. Ingresos y medios de pago."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-60",
+      "Artículo 60. Capital social."
     ]
   ],
   "notablemente": [
@@ -46891,6 +47017,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-91",
       "Artículo 91. Infracciones leves."
+    ],
+    [
+      "BOE-A-2025-590",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title6",
+      "art-87",
+      "Artículo 87. Hecho imponible."
     ]
   ],
   "nominados": [
@@ -47921,6 +48059,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-76",
       "Artículo 76. Reconocimiento de las agrupaciones agrogan"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title4",
+      "art-31",
+      "Artículo 31. Protección."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title10",
+      "art-84",
+      "Artículo 84. Infracciones graves."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title7",
+      "art-109",
+      "Artículo 109. El procedimiento sancionador."
     ]
   ],
   "notifican": [
@@ -48551,6 +48707,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-52",
       "Artículo 52. Cuota del canon."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-42",
+      "Artículo 42. Cuota del canon de gestión de depuradoras."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-59",
+      "Artículo 59. Cuota del canon de gestión de redes de col"
     ]
   ],
   "notificados": [
@@ -50291,6 +50459,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-10",
       "Artículo 10. Colaboración y cooperación interadministra"
+    ],
+    [
+      "BOE-A-2026-3013",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
     ]
   ],
   "noches": [
@@ -51599,6 +51773,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-185",
       "Artículo 185. Medios de recaudación y pago."
+    ],
+    [
+      "BOE-A-1995-11843",
+      "title1",
+      "art-1",
+      "Artículo 1. Concepto de subvención."
+    ],
+    [
+      "BOE-A-1998-23234",
+      "title2",
+      "art-17",
+      "Artículo 17. Obligaciones económicas del Principado de "
+    ],
+    [
+      "BOE-A-1998-23234",
+      "title7",
+      "art-67",
+      "Artículo 67. Subvenciones y ayudas públicas."
     ]
   ],
   "noniesdecies": [
@@ -52509,6 +52701,54 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-1",
       "Artículo 1. Procedimiento extraordinario para la reducc"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-39-7",
+      "Artículo 39 noveno. Devengo."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-47-7",
+      "Artículo 47 noveno. Devengo."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-52-7",
+      "Artículo 52 noveno. Tarifa."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-56-7",
+      "Artículo 56 noveno. Tarifa."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-60-7",
+      "Artículo 60 noveno. Devengo y pago."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-87-7",
+      "Artículo 87 noveno. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-91-7",
+      "Artículo 91 noveno. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-156-7",
+      "Artículo 156 noveno. Tarifas."
     ]
   ],
   "nonies": [
@@ -52793,6 +53033,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-51-2",
       "Artículo 51 nonies. Colaboración con la Autoridad Galle"
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-14-2",
+      "Artículo 14 nonies. Deducción por la obtención de subve"
     ]
   ],
   "novovicies": [
@@ -53221,6 +53467,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-120",
       "Artículo 120. Exención de fiscalización."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title7",
+      "art-97",
+      "Artículo 97. Intervención limitada."
+    ],
+    [
+      "BOE-A-1995-11843",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales y procedimientos de co"
+    ],
+    [
+      "BOE-A-1995-11843",
+      "title1",
+      "art-10",
+      "Artículo 10. De los pagos."
     ]
   ],
   "notoria": [
@@ -53997,6 +54261,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-6",
       "Artículo 6. La afectación y sus formas."
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title4",
+      "art-83",
+      "Artículo 83."
     ]
   ],
   "nombrarse": [
@@ -54305,6 +54575,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-87",
       "Artículo 87. Procedimiento."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-36",
+      "Artículo 36. Entidades beneficiarias."
     ]
   ],
   "nombradas": [
@@ -55743,6 +56019,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-30",
       "Artículo 30. Medidas para la prevención, detección y tr"
+    ],
+    [
+      "BOE-A-2025-590",
+      "title2",
+      "art-9",
+      "Artículo 9. Brecha digital."
     ]
   ],
   "nombro": [
@@ -55937,6 +56219,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-49",
       "Artículo 49. Libre designación."
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title4",
+      "art-40",
+      "Artículo 40. Provisión de los puestos de personal direc"
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title7",
+      "art-85",
+      "Artículo 85. Composición del Consejo Vasco de Políticas"
     ]
   ],
   "nombrada": [
@@ -56987,6 +57281,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-224",
       "Artículo 224. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title3",
+      "art-162",
+      "Artículo 162. Intervención temporal de las cooperativas"
     ]
   ],
   "notorios": [
@@ -57169,6 +57469,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-109",
       "Artículo 109. Prueba."
+    ],
+    [
+      "BOE-A-2016-8345",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios de actuación."
     ]
   ],
   "normalizadoras": [
@@ -57825,6 +58131,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-14",
       "Artículo 14. Exclusión de rentas vinculadas a la sustan"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-74",
+      "Artículo 74. Liquidación y documentación justificativa "
     ]
   ],
   "notificandolo": [
@@ -59073,6 +59385,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-55",
       "Artículo 55. Procedimiento de aprobación de los instrum"
+    ],
+    [
+      "BOE-A-2002-977",
+      "title3",
+      "art-12",
+      "Artículo 12. Definición y funciones."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-21",
+      "Artículo 21. Comprobación administrativa."
     ]
   ],
   "notificarla": [
@@ -60615,6 +60939,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-35-quinquies",
       "Artículo 35 quinquies. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title4",
+      "art-29",
+      "Artículo 29. Establecimientos de juego."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title7",
+      "art-86",
+      "Artículo 86. Las comunicaciones, diligencias e informes"
     ]
   ],
   "notificante": [
@@ -61973,6 +62309,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-8345",
+      "title4",
+      "art-13",
+      "Artículo 13. Iniciación."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title2",
+      "art-4",
+      "Artículo 4. La política turística."
     ]
   ],
   "nobiliarios": [
@@ -62819,6 +63167,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-11",
       "Artículo 11. Extensión del ámbito de aplicación de los "
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title1",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2020-2113",
+      "title4",
+      "art-62",
+      "Artículo 62. Aplicación de medidas de mantenimiento de "
     ]
   ],
   "notifico": [
@@ -62917,6 +63277,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-147",
       "Artículo 147. Declaración de lesividad de actos anulabl"
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title3",
+      "art-26",
+      "Artículo 26. Juego de la rifa."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title3",
+      "art-27",
+      "Artículo 27. Juego de la tómbola."
     ]
   ],
   "notarialmente": [
@@ -63387,6 +63759,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-93",
       "Artículo 93. Reestructuración de la propiedad de polígo"
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-35",
+      "Artículo 35. Convocatoria."
     ]
   ],
   "notificase": [
@@ -65067,6 +65445,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-12",
       "Artículo 12. Objetivos y características de la educació"
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title6",
+      "art-47",
+      "Artículo 47. Gobierno abierto."
     ]
   ],
   "normalizar": [
@@ -66035,6 +66419,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-39",
       "Artículo 39. Funciones."
+    ],
+    [
+      "BOE-A-2025-2146",
+      "title2",
+      "art-8",
+      "Artículo 8. Naturaleza y adscripción."
+    ],
+    [
+      "BOE-A-2025-2146",
+      "title2",
+      "art-9",
+      "Artículo 9. Funciones."
+    ],
+    [
+      "BOE-A-2025-2146",
+      "title2",
+      "art-14",
+      "Artículo 14. Funciones."
     ]
   ],
   "nodo": [
@@ -66487,6 +66889,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-22",
       "Artículo 22. Promoción."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title8",
+      "art-106",
+      "Artículo 106. Responsabilidad por las infracciones."
     ]
   ],
   "novedosa": [
@@ -66785,6 +67193,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-14",
       "Artículo 14. La Red de Información Ambiental de Andaluc"
+    ],
+    [
+      "BOE-A-2022-951",
+      "title3",
+      "art-14",
+      "Artículo 14. Difusión de la información ambiental."
     ]
   ],
   "noia": [
@@ -66873,6 +67287,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-12",
       "Artículo 12. Obligaciones."
+    ],
+    [
+      "BOE-A-2002-977",
+      "title4",
+      "art-45",
+      "Artículo 45. Depósito de medicamentos."
     ]
   ],
   "notificadora": [
@@ -66973,6 +67393,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-59",
       "Artículo 59. Aportaciones obligatorias al Capital socia"
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-61",
+      "Artículo 61. Aportaciones obligatorias al capital socia"
     ]
   ],
   "no2": [
@@ -67277,6 +67703,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-5",
       "Artículo 5. Operaciones de transbordo."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-156-7",
+      "Artículo 156 noveno. Tarifas."
     ]
   ],
   "nodrizas": [
@@ -67431,6 +67863,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-7",
       "Artículo 7. Competencias de la Agencia Gallega de Desar"
+    ],
+    [
+      "BOE-A-2020-615",
+      "title2",
+      "art-154",
+      "Artículo 154. Grupos cooperativos."
     ]
   ],
   "notificadores": [
@@ -67621,6 +68059,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-8",
       "Artículo 8. Naturaleza y alcance de la actividad de con"
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title8",
+      "art-98",
+      "Artículo 98. Coste efectivo de los servicios públicos l"
     ]
   ],
   "novatorio": [
@@ -68125,6 +68569,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-2",
       "Artículo 2. Legitimación."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-228",
+      "Artículo 228. Tasa T-3. Mercancías."
     ]
   ],
   "norteamerica": [
@@ -69119,6 +69569,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title15",
       "art-541",
       "Artículo 541. Informe anual sobre remuneraciones de los"
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-14-7",
+      "Artículo 14 novodecies. Deducción por gastos derivados "
     ]
   ],
   "noras": [
@@ -69939,6 +70395,14 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-13",
       "Artículo 13. Definición y funciones."
+    ]
+  ],
+  "noventina": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-156-2",
+      "Artículo 156 cuarto. Tarifas."
     ]
   ]
 };

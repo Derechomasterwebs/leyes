@@ -4969,6 +4969,24 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title4",
       "art-131",
       "Artículo 131. Facultades de la inspección de los tribut"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title7",
+      "art-69",
+      "Artículo 69. Realización de la toma de muestras."
+    ],
+    [
+      "BOE-A-2022-951",
+      "title8",
+      "art-101",
+      "Artículo 101. Ejecución forzosa de las medidas de resta"
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title7",
+      "art-94",
+      "Artículo 94. Infracciones graves."
     ]
   ],
   "ninos": [
@@ -7147,6 +7165,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-7",
       "Artículo 7. Libertad de ejercicio y títulos habilitante"
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title3",
+      "art-14",
+      "Artículo 14. Recursos de la Hacienda autonómica."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title7",
+      "art-119",
+      "Artículo 119. Contenido."
     ]
   ],
   "niquel": [
@@ -8611,6 +8641,24 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-3",
       "Artículo 3. Características generales."
+    ],
+    [
+      "BOE-A-2020-8755",
+      "title1",
+      "art-6",
+      "Artículo 6. Comunicación de datos por parte de las empr"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-31",
+      "Artículo 31. Documentación que debe acompañar a la soli"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-64",
+      "Artículo 64. Documentación."
     ]
   ],
   "nietos": [
@@ -8835,6 +8883,24 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-12-bis",
       "Artículo 12 bis. Bonificaciones en la cuota."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title13",
+      "art-244",
+      "Artículo 244. Exenciones."
+    ],
+    [
+      "BOE-A-2016-8345",
+      "title1",
+      "art-3",
+      "Artículo 3. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2016-8345",
+      "title4",
+      "art-13",
+      "Artículo 13. Iniciación."
     ]
   ],
   "ninas": [
@@ -11159,6 +11225,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title8",
       "art-113",
       "Artículo 113. Cuota tributaria."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "nieve": [
@@ -11377,6 +11449,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title5",
       "art-78",
       "Artículo 78. Muy graves."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-156-4",
+      "Artículo 156 sexto. Hecho imponible."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-119",
+      "Artículo 119. Hecho imponible."
     ]
   ],
   "nicotina": [
@@ -12873,6 +12957,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title4",
       "art-56",
       "Artículo 56. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-46",
+      "Artículo 46. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-47",
+      "Artículo 47. Cuota del canon de gestión de depuradoras "
     ]
   ],
   "niif": [
@@ -13281,6 +13377,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title6",
       "art-84",
       "Artículo 84. Infracciones leves."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-156-4",
+      "Artículo 156 sexto. Hecho imponible."
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title6",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "nitrico": [
@@ -13451,6 +13559,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title4",
       "art-70",
       "Artículo 70. Protección y conservación de las especies "
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "nieblas": [
@@ -13533,6 +13647,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title8",
       "art-113",
       "Artículo 113. Cuota tributaria."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "nitrogenados": [
@@ -14731,6 +14851,42 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-55",
       "Artículo 55. Generaciones de crédito."
+    ]
+  ],
+  "nira": [
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-179",
+      "Artículo 179. Cuota."
+    ]
+  ],
+  "nietas": [
+    [
+      "BOE-A-2025-8489",
+      "title13",
+      "art-244",
+      "Artículo 244. Exenciones."
+    ],
+    [
+      "BOE-A-2016-8345",
+      "title1",
+      "art-3",
+      "Artículo 3. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2016-8345",
+      "title4",
+      "art-13",
+      "Artículo 13. Iniciación."
+    ]
+  ],
+  "nitaria": [
+    [
+      "BOE-A-2002-977",
+      "title2",
+      "art-9",
+      "Artículo 9. Colaboración de los profesionales farmacéut"
     ]
   ]
 };

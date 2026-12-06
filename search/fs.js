@@ -41,6 +41,30 @@ window.BOE_SEARCH_SHARDS["fs"] = {
       "title1",
       "art-4",
       "Artículo 4. Supresión de la Gerencia del Sector de la C"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-18",
+      "Articulo 18. Financiación de las ayudas."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-29",
+      "Articulo 29. Financiación de las ayudas."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-50",
+      "Artículo 50. Financiación de las ayudas."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title5",
+      "art-104",
+      "Artículo 104. Financiación."
     ]
   ],
   "fss": [
@@ -57,6 +81,22 @@ window.BOE_SEARCH_SHARDS["fs"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "fs14080203": [
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-18",
+      "Articulo 18. Financiación de las ayudas."
+    ]
+  ],
+  "fs14080105": [
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-29",
+      "Articulo 29. Financiación de las ayudas."
     ]
   ]
 };

@@ -2663,6 +2663,42 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-20-bis",
       "Artículo 20 bis. Redes primarias de fajas de gestión de"
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title4",
+      "art-40",
+      "Artículo 40. Información pública."
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title4",
+      "art-60",
+      "Artículo 60. Solicitud de modificación sustancial."
+    ],
+    [
+      "BOE-A-2022-951",
+      "title4",
+      "art-36",
+      "Artículo 36. Información pública."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title5",
+      "art-60",
+      "Artículo 60. Exenciones."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title10",
+      "art-87",
+      "Artículo 87. Notificación de los actos administrativos "
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title10",
+      "art-89",
+      "Artículo 89. Interrupción de los plazos de prescripción"
     ]
   ],
   "edicto": [
@@ -3159,6 +3195,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-18",
       "Artículo 18. Competencias ejecutivas."
+    ],
+    [
+      "BOE-A-2002-977",
+      "title4",
+      "art-44",
+      "Artículo 44. Funciones de los servicios de farmacia hos"
     ]
   ],
   "educacion": [
@@ -9463,6 +9505,30 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-11",
       "Artículo 11. Políticas prioritarias para el impulso dem"
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title4",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-14-4",
+      "Artículo 14 sexdecies. Deducción por los gastos vitales"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "edificio": [
@@ -10721,6 +10787,24 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-23",
       "Artículo 23. Nuevas edificaciones en terrenos forestale"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-56",
+      "Artículo 56. Ordenación urbanística pormenorizada."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-193",
+      "Artículo 193. Expropiación forzosa por incumplimiento d"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title9",
+      "art-65",
+      "Artículo 65. Derechos de tanteo y retracto."
     ]
   ],
   "edificar": [
@@ -13205,6 +13289,42 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title7",
       "art-158",
       "Artículo 158. Tipificación de las infracciones urbaníst"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title1",
+      "art-2-bis",
+      "Artículo 2 bis. Definición de otros conceptos."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-27",
+      "Artículo 27. Participación de la comunidad en las plusv"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-143",
+      "Artículo 143. Unidades de ejecución."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-146",
+      "Artículo 146. Unidades de ejecución y bienes de dominio"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-150",
+      "Artículo 150. Relaciones entre el agente urbanizador y "
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-194",
+      "Artículo 194. Proyectos de urbanización."
     ]
   ],
   "editores": [
@@ -15581,6 +15701,30 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "art-40",
       "Artículo 40. Alcance y régimen jurídico de la actividad"
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-87",
+      "Artículo 87. Patrimonio Bibliográfico."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-60-8",
+      "Artículo 60 décimo. Tarifas."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title1",
+      "art-2-bis",
+      "Artículo 2 bis. Definición de otros conceptos."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title1",
+      "art-9",
+      "Artículo 9. Principio de información pública."
     ]
   ],
   "edictal": [
@@ -17863,6 +18007,42 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-13",
       "Artículo 13. Efectos de la delimitación espacial de un "
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title1",
+      "art-2-bis",
+      "Artículo 2 bis. Definición de otros conceptos."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-27",
+      "Artículo 27. Participación de la comunidad en las plusv"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-44",
+      "Artículo 44. Criterios para la reparcelación."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title6",
+      "art-225",
+      "Artículo 225. Infracciones urbanísticas."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title6",
+      "art-237",
+      "Artículo 237. Infracciones en materia de edificación."
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title3",
+      "art-19",
+      "Artículo 19. Sustitución de usos terciarios."
     ]
   ],
   "editando": [
@@ -18383,6 +18563,102 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-21",
       "Artículo 21. Suspensión cautelar motivada por la formul"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-50",
+      "Artículo 50. Ordenación urbanística."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title4",
+      "art-128",
+      "Artículo 128. Constitución y concesión del derecho de s"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title4",
+      "art-129",
+      "Artículo 129. Extinción del derecho de superficie."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-190",
+      "Artículo 190. Incumplimiento del deber de edificar."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title6",
+      "art-225",
+      "Artículo 225. Infracciones urbanísticas."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de conceptos"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title1",
+      "art-5",
+      "Artículo 5. Servicio de interés general."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title4",
+      "art-14",
+      "Artículo 14. Constitución del Patrimonio Público de Sue"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title7",
+      "art-40",
+      "Artículo 40. Principios reguladores de la intervención "
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title7",
+      "art-41",
+      "Artículo 41. Conservación y puesta en valor del patrimo"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title7",
+      "art-43",
+      "Artículo 43. Planificación de la rehabilitación y regen"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title7",
+      "art-44",
+      "Artículo 44. Acciones en el patrimonio edificado existe"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title7",
+      "art-47",
+      "Artículo 47. Sociedades urbanísticas de rehabilitación."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title7",
+      "art-51",
+      "Artículo 51. División de viviendas existentes."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title9",
+      "art-72",
+      "Artículo 72. Expropiación forzosa de viviendas y anejos"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title9",
+      "art-76",
+      "Artículo 76. Venta o sustitución forzosa."
     ]
   ],
   "edificatorio": [
@@ -18601,6 +18877,30 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-46",
       "Artículo 46. Usos prohibidos."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-29",
+      "Artículo 29. Régimen específico de los núcleos rurales."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-34",
+      "Artículo 34. Usos y actividades en suelo urbano consoli"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de conceptos"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho al disfrute de una vivienda digna y"
     ]
   ],
   "editado": [
@@ -18689,6 +18989,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-49",
       "Artículo 49."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-21",
+      "Artículo 21. Contenido urbanístico legal de la propieda"
     ]
   ],
   "editadas": [
@@ -19187,6 +19493,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-41",
       "Artículo 41. Del grupo de trabajo o comisión independie"
+    ],
+    [
+      "BOE-A-2003-11271",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios de la Educación y Formación Perm"
+    ],
+    [
+      "BOE-A-2003-11271",
+      "title4",
+      "art-13",
+      "Artículo 13. De la participación."
     ]
   ],
   "ede": [
@@ -19917,6 +20235,96 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-29",
       "Artículo 29. Apoyo al acceso y a la permanencia en la v"
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title2",
+      "art-4",
+      "Artículo 4. Otorgamiento de autorizaciones administrati"
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title3",
+      "art-6",
+      "Artículo 6. De la renovación urbana."
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title3",
+      "art-7",
+      "Artículo 7. Planes de modernización, mejora e increment"
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencia y procedimiento."
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title3",
+      "art-10",
+      "Artículo 10. Incentivos a la renovación."
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title3",
+      "art-11",
+      "Artículo 11. Incentivos en edificabilidad."
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title3",
+      "art-12",
+      "Artículo 12. Aplicación del estándar de densidad en sue"
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title3",
+      "art-13",
+      "Artículo 13. Incentivos en forma de plazas adicionales."
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title3",
+      "art-14",
+      "Artículo 14. Incentivos económicos y fiscales."
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title3",
+      "art-15",
+      "Artículo 15. Agilización de trámites."
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title3",
+      "art-20",
+      "Artículo 20. Registro turístico de plazas de alojamient"
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title3",
+      "art-21",
+      "Artículo 21. Obtención y materialización del derecho a "
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title4",
+      "art-22",
+      "Artículo 22. Deber de conservación y rehabilitación edi"
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title5",
+      "art-26",
+      "Artículo 26. Procedimiento abreviado de aprobación conv"
     ]
   ],
   "editen": [
@@ -20207,6 +20615,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-72",
       "Artículo 72. Suelo para viviendas protegidas."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title5",
+      "art-24",
+      "Artículo 24. Obtención de suelo para la construcción de"
     ]
   ],
   "edificaren": [
@@ -20349,6 +20763,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-87",
       "Artículo 87. Alturas."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-189",
+      "Artículo 189. Deber de edificar y plazos máximos."
     ]
   ],
   "edificarlos": [
@@ -20685,6 +21105,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-20",
       "Artículo 20. Redes de fajas de gestión de biomasa."
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-40",
+      "Artículo 40. Bonificaciones y exenciones."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-235",
+      "Artículo 235. Tasa por ocupación privativa y utilizació"
     ]
   ],
   "edifica": [
@@ -20729,6 +21161,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title8",
       "art-240",
       "Artículo 240. Extinción."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title4",
+      "art-129",
+      "Artículo 129. Extinción del derecho de superficie."
     ]
   ],
   "edafoclimaticas": [
@@ -20873,6 +21311,42 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-39",
       "Artículo 39. Medidas para la eliminación de la infraviv"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-50",
+      "Artículo 50. Ordenación urbanística."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-56",
+      "Artículo 56. Ordenación urbanística pormenorizada."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-77",
+      "Artículo 77. Límites a la edificabilidad urbanística."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-83",
+      "Artículo 83. Mantenimiento de densidades y estándares."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-188",
+      "Artículo 188. Ocupación directa de terrenos destinados "
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title6",
+      "art-27",
+      "Artículo 27. Precio del suelo con destino a vivienda de"
     ]
   ],
   "edificada": [
@@ -21079,6 +21553,24 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-21",
       "Artículo 21. Deberes de los propietarios de suelo urban"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-30",
+      "Artículo 30. Reconstrucción de caseríos y su autorizaci"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-235",
+      "Artículo 235. Tasa por ocupación privativa y utilizació"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de conceptos"
     ]
   ],
   "edifico": [
@@ -21807,6 +22299,48 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-12",
       "Artículo 12. Requisitos previos para la ordenación de l"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-17",
+      "Artículo 17. Calificación de suelos con destino a aloja"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-80",
+      "Artículo 80. Estándares y cuantías mínimas de viviendas"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-136",
+      "Artículo 136. Actuaciones aisladas."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-140",
+      "Artículo 140. Esferas de actuación en la ejecución."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title6",
+      "art-226",
+      "Artículo 226. Sanciones urbanísticas."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title6",
+      "art-235",
+      "Artículo 235. Infracciones en materia de urbanización y"
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title3",
+      "art-6",
+      "Artículo 6. De la renovación urbana."
     ]
   ],
   "edafologia": [
@@ -22239,6 +22773,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-35",
       "Artículo 35. Publicidad, promoción y patrocinio de bebi"
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-14-ter",
+      "Artículo 14 ter. Deducción por adquisición de libros de"
     ]
   ],
   "edifact": [
@@ -23181,6 +23721,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title7",
       "art-136",
       "Artículo 136. Órdenes de ejecución."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-190",
+      "Artículo 190. Incumplimiento del deber de edificar."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-191",
+      "Artículo 191. Venta forzosa."
     ]
   ],
   "edafologicos": [
@@ -23321,6 +23873,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-54",
       "Artículo 54. Delimitación de las áreas de regeneración "
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-77",
+      "Artículo 77. Límites a la edificabilidad urbanística."
     ]
   ],
   "educarla": [
@@ -23549,6 +24107,22 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title7",
       "art-150",
       "Artículo 150. Régimen de parcelaciones y divisiones de "
+    ]
+  ],
+  "edometro": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
+    ]
+  ],
+  "editable": [
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-64",
+      "Artículo 64. Documentación."
     ]
   ]
 };

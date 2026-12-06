@@ -421,6 +421,12 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title9",
       "art-251",
       "Artículo 251. Acreditación de las entidades privadas co"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title7",
+      "art-81",
+      "Artículo 81. Delegación de tareas de control de figuras"
     ]
   ],
   "iet": [

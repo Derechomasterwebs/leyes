@@ -2033,6 +2033,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title3",
       "art-83",
       "Artículo 83. Servicios para las personas mayores en el "
+    ],
+    [
+      "BOE-A-2025-590",
+      "title2",
+      "art-13",
+      "Artículo 13. Participación cultural en el rural."
     ]
   ],
   "italia": [
@@ -2399,6 +2405,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title1",
       "art-7",
       "Artículo 7. Obligatoriedad del informe de evaluación de"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title7",
+      "art-52",
+      "Artículo 52. La inspección técnica de los edificios (IT"
     ]
   ],
   "itc": [

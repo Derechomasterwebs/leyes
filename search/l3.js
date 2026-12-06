@@ -135,6 +135,12 @@ window.BOE_SEARCH_SHARDS["l3"] = {
       "title1",
       "art-10",
       "Artículo 10. Ordenación e instrucción del procedimiento"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-25",
+      "Artículo 25. Entidades beneficiarias."
     ]
   ]
 };

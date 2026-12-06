@@ -865,6 +865,36 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-60",
       "Artículo 60. Infracciones viarias."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title8",
+      "art-96",
+      "Artículo 96. Adopción."
+    ],
+    [
+      "BOE-A-2020-2113",
+      "title3",
+      "art-43",
+      "Artículo 43. Control de los costes del personal al serv"
+    ],
+    [
+      "BOE-A-2020-12362",
+      "title1",
+      "art-3",
+      "Artículo 3. Infracciones."
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title3",
+      "art-11",
+      "Artículo 11. Incentivos en edificabilidad."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title7",
+      "art-95",
+      "Artículo 95. Infracciones muy graves."
     ]
   ],
   "vulnerar": [
@@ -1515,6 +1545,48 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-51",
       "Artículo 51. Gestión de los proyectos de interés autonó"
+    ],
+    [
+      "BOE-A-2011-2544",
+      "title3",
+      "art-39",
+      "Artículo 39. Jerarquía."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-33",
+      "Artículo 33. Tramitación."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-13",
+      "Artículo 13. Contenido mínimo de los estatutos."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title6",
+      "art-217",
+      "Artículo 217. Función inspectora. El deber de colaborac"
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title4",
+      "art-22",
+      "Artículo 22. Deber de conservación y rehabilitación edi"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title10",
+      "art-83",
+      "Artículo 83. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title10",
+      "art-84",
+      "Artículo 84. Infracciones graves."
     ]
   ],
   "vulnerado": [
@@ -1895,6 +1967,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title6",
       "art-48",
       "Artículo 48. De las actas."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title6",
+      "art-228",
+      "Artículo 228. Sujetos responsables de las infracciones "
     ]
   ],
   "vuelva": [
@@ -2415,6 +2493,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-45",
       "Artículo 45. Limitaciones al ejercicio de actividades p"
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title7",
+      "art-86",
+      "Artículo 86. Funciones del Consejo Vasco de Políticas P"
     ]
   ],
   "vulneracion": [
@@ -3505,6 +3589,84 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-28",
       "Artículo 28. Contratación pública de innovación."
+    ],
+    [
+      "BOE-A-2016-8345",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2016-8345",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-8345",
+      "title1",
+      "art-3",
+      "Artículo 3. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2016-8345",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios de actuación."
+    ],
+    [
+      "BOE-A-2016-8345",
+      "title3",
+      "art-5",
+      "Artículo 5. La declaración de víctima."
+    ],
+    [
+      "BOE-A-2016-8345",
+      "title3",
+      "art-6",
+      "Artículo 6. Derecho al reconocimiento público."
+    ],
+    [
+      "BOE-A-2016-8345",
+      "title3",
+      "art-7",
+      "Artículo 7. Derecho a la verdad."
+    ],
+    [
+      "BOE-A-2016-8345",
+      "title3",
+      "art-8",
+      "Artículo 8. Derecho a la reparación."
+    ],
+    [
+      "BOE-A-2016-8345",
+      "title3",
+      "art-9",
+      "Artículo 9. Indemnización."
+    ],
+    [
+      "BOE-A-2016-8345",
+      "title3",
+      "art-11",
+      "Artículo 11. Asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2016-8345",
+      "title4",
+      "art-13",
+      "Artículo 13. Iniciación."
+    ],
+    [
+      "BOE-A-2016-8345",
+      "title4",
+      "art-15",
+      "Artículo 15. Resolución."
+    ],
+    [
+      "BOE-A-2016-8345",
+      "title5",
+      "art-17",
+      "Artículo 17. Composición y constitución."
     ]
   ],
   "vulnerables": [
@@ -5291,6 +5453,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-45",
       "Artículo 45. Régimen de intervenciones en el entorno de"
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-25",
+      "Artículo 25. Información sobre estudios, estadísticas y"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-56",
+      "Artículo 56. Ordenación urbanística pormenorizada."
     ]
   ],
   "vuelo": [
@@ -8875,6 +9049,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title8",
       "art-14",
       "Artículo 14. Fabricación y transformación de labores de"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-105",
+      "Artículo 105. Bonificaciones y recargos."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-228",
+      "Artículo 228. Tasa T-3. Mercancías."
     ]
   ],
   "vuelen": [
@@ -10147,6 +10333,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-75",
       "Artículo 75. Funciones de los centros de regeneración u"
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title2",
+      "art-7",
+      "Artículo 7. Perspectiva inclusiva."
     ]
   ],
   "vuelven": [
@@ -10497,6 +10689,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-7",
       "Artículo 7. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title3",
+      "art-159",
+      "Artículo 159. Infracciones cooperativas."
     ]
   ],
   "vuelto": [

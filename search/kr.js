@@ -16,5 +16,13 @@ window.BOE_SEARCH_SHARDS["kr"] = {
       "art-62",
       "Artículo 62. Impuesto sobre Actividades Económicas."
     ]
+  ],
+  "krebs": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
+    ]
   ]
 };

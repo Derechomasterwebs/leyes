@@ -132,5 +132,19 @@ window.BOE_SEARCH_SHARDS["ts"] = {
       "art-67",
       "Artículo 67. Condiciones que deben cumplir las repoblac"
     ]
+  ],
+  "tsf": [
+    [
+      "BOE-A-2020-8751",
+      "title5",
+      "art-32",
+      "Artículo 32. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2020-8751",
+      "title5",
+      "art-33",
+      "Artículo 33. Personas destinatarias."
+    ]
   ]
 };

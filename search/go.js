@@ -2983,6 +2983,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title3",
+      "art-19",
+      "Artículo 19. Garantías."
+    ],
+    [
+      "BOE-A-2010-14848",
+      "title10",
+      "art-70",
+      "Artículo 70. Autoridad sanitaria."
     ]
   ],
   "gozar": [
@@ -3807,6 +3819,24 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-76",
       "Artículo 76. Sanciones por infracciones graves."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-3",
+      "Artículo 3. Deducción por acogimiento no remunerado de "
+    ],
+    [
+      "BOE-A-2022-951",
+      "title4",
+      "art-27",
+      "Artículo 27. Confidencialidad."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title3",
+      "art-156",
+      "Artículo 156. Interés social, utilidad pública e inicia"
     ]
   ],
   "gobiernos": [
@@ -8077,6 +8107,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-8",
       "Artículo 8. Régimen jurídico y fiscal de la Agencia Gal"
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title4",
+      "art-56",
+      "Artículo 56. Funciones y facultades de la inspección."
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title7",
+      "art-84",
+      "Artículo 84. Naturaleza del Consejo Vasco de Políticas "
     ]
   ],
   "gocen": [
@@ -10517,6 +10559,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones generales."
     ]
   ],
   "gomera": [
@@ -13595,6 +13643,34 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ]
+  ],
+  "gobex": [
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-63",
+      "Artículo 63. Solicitudes y plazo de presentación."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title5",
+      "art-91",
+      "Artículo 91. Solicitudes y documentación."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title5",
+      "art-99",
+      "Artículo 99. Obligaciones de las beneficiarias."
+    ]
+  ],
+  "goming": [
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-119",
+      "Artículo 119. Hecho imponible."
     ]
   ]
 };

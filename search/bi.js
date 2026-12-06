@@ -8677,6 +8677,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-9",
       "Artículo 9. Ejercicio del derecho de acceso en los tran"
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title3",
+      "art-26",
+      "Artículo 26. Juego de la rifa."
     ]
   ],
   "billetes": [
@@ -10199,6 +10205,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-63",
       "Artículo 63. Revisión."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title2",
+      "art-10",
+      "Artículo 10. Medidas para el cumplimiento de las obliga"
+    ],
+    [
+      "BOE-A-2026-943",
+      "title3",
+      "art-12",
+      "Artículo 12. Observatorio Andaluz del Tercer Sector de "
     ]
   ],
   "biblioteca": [
@@ -14179,6 +14197,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-80",
       "Artículo 80. Condiciones del contrato de venta en subas"
+    ],
+    [
+      "BOE-A-2025-590",
+      "title2",
+      "art-9",
+      "Artículo 9. Brecha digital."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title2",
+      "art-9",
+      "Artículo 9. Categorías de bienes."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-87",
+      "Artículo 87. Patrimonio Bibliográfico."
     ]
   ],
   "bibliograficos": [
@@ -14499,6 +14541,36 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-10",
       "Artículo 10. Criterios Generales."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-43",
+      "Artículo 43. Acceso."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-79",
+      "Artículo 79. Definición de documento."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-87",
+      "Artículo 87. Patrimonio Bibliográfico."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-90",
+      "Artículo 90. Obligación de conservación."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-92",
+      "Artículo 92. Documentos y bienes bibliográficos de cará"
     ]
   ],
   "biometricos": [
@@ -14609,6 +14681,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-43",
       "Artículo 43. Sistemas de firma electrónica admitidos."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-22",
+      "Artículo 22. Control de admisión en locales de juego y "
     ]
   ],
   "biometricas": [
@@ -15539,6 +15617,168 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-47",
       "Artículo 47. Tasas derivadas de la actividad del juego."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-8",
+      "Artículo 8. Control de acceso."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-10",
+      "Artículo 10. Juegos de competencia autonómica permitido"
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-11",
+      "Artículo 11. Juegos de competencia autonómica prohibido"
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-13",
+      "Artículo 13. Derechos y obligaciones de las empresas de"
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-14",
+      "Artículo 14. Régimen de intervención administrativa en "
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-15",
+      "Artículo 15. Registros en materia de juego."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title3",
+      "art-22",
+      "Artículo 22. Juego del bingo."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title4",
+      "art-29",
+      "Artículo 29. Establecimientos de juego."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title4",
+      "art-32",
+      "Artículo 32. Salas de bingo."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title4",
+      "art-33",
+      "Artículo 33. Modificaciones de las salas de bingo."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title4",
+      "art-36",
+      "Artículo 36. Espacios de apuestas."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title5",
+      "art-39",
+      "Artículo 39. Requisitos generales de las empresas de ju"
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-40",
+      "Artículo 40. Tipos de gravamen y cuotas fijas."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-41",
+      "Artículo 41. Devengo."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-42",
+      "Artículo 42. Liquidación y pago."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-156-2",
+      "Artículo 156 cuarto. Tarifas."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación de la ley."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title2",
+      "art-9",
+      "Artículo 9. Juegos autorizables."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title2",
+      "art-10",
+      "Artículo 10. Juegos prohibidos."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-26",
+      "Artículo 26. Requisitos de constitución de las empresas"
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-31",
+      "Artículo 31. Juegos de bingo."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-45",
+      "Artículo 45. Establecimientos de juego."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-47",
+      "Artículo 47. Salas de bingo."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title6",
+      "art-88",
+      "Artículo 88. Cuota íntegra."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-106",
+      "Artículo 106. Hecho imponible."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-109",
+      "Artículo 109. Cuota."
     ]
   ],
   "bisuteria": [
@@ -15699,6 +15939,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-6",
       "Artículo 6. Contenido del informe de evaluación de los "
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-40",
+      "Artículo 40. Bonificaciones y exenciones."
     ]
   ],
   "biomedicina": [
@@ -15997,6 +16243,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-84",
       "Artículo 84. Obligación de la Administración tributaria"
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-36",
+      "Artículo 36. Funcionamiento."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-48",
+      "Artículo 48. Funcionamiento del consejo rector."
+    ],
+    [
+      "BOE-A-2026-943",
+      "title2",
+      "art-5",
+      "Artículo 5. Diálogo civil."
     ]
   ],
   "biotecnologia": [
@@ -17261,6 +17525,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-54",
       "Artículo 54. Difusión."
+    ],
+    [
+      "BOE-A-2002-977",
+      "title10",
+      "art-66",
+      "Artículo 66. Infracciones."
     ]
   ],
   "bibliotecaria": [
@@ -19355,6 +19625,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-25",
       "Artículo 25. Medidas de prevención de envases."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "biocarburante": [
@@ -19509,6 +19785,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "biocombustible": [
@@ -20185,6 +20467,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-36",
       "Artículo 36. Medidas específicas de mitigación por área"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title7",
+      "art-40",
+      "Artículo 40. Principios reguladores de la intervención "
     ]
   ],
   "biorresiduos": [
@@ -21243,6 +21531,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title8",
       "art-79",
       "Artículo 79. Cuota tributaria."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-57",
+      "Artículo 57. Hecho imponible."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-60",
+      "Artículo 60. Tarifas."
     ]
   ],
   "biomedica": [
@@ -21833,6 +22133,36 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title8",
       "art-105",
       "Artículo 105. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2010-14848",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-2010-14848",
+      "title3",
+      "art-7",
+      "Articulo 7. Competencias de la Consejería competente en"
+    ],
+    [
+      "BOE-A-2010-14848",
+      "title8",
+      "art-60",
+      "Artículo 60. Investigación científica"
+    ],
+    [
+      "BOE-A-2010-14848",
+      "title8",
+      "art-61",
+      "Artículo 61. Competencias en materia de investigación b"
+    ],
+    [
+      "BOE-A-2010-14848",
+      "title8",
+      "art-63",
+      "Artículo 63. Cooperación en investigación."
     ]
   ],
   "bilingue": [
@@ -21967,6 +22297,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title7",
+      "art-87",
+      "Artículo 87. Las actas de inspección."
     ]
   ],
   "bilingues": [
@@ -22861,6 +23197,36 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-60",
       "Artículo 60. Promoción de la movilidad sostenible."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-156-4",
+      "Artículo 156 sexto. Hecho imponible."
+    ],
+    [
+      "BOE-A-2002-7771",
+      "title2",
+      "art-12-ter",
+      "Artículo 12 ter. Objetivos y funciones de la Oficina de"
+    ],
+    [
+      "BOE-A-2002-7771",
+      "title4",
+      "art-16",
+      "Artículo 16. Financiación."
+    ],
+    [
+      "BOE-A-2002-7771",
+      "title4",
+      "art-21",
+      "Artículo 21. Régimen de personal."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-119",
+      "Artículo 119. Hecho imponible."
     ]
   ],
   "bianualmente": [
@@ -23863,6 +24229,36 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title16",
       "art-250",
       "Artículo 250. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-15",
+      "Artículo 15. Registros en materia de juego."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-16",
+      "Artículo 16. Homologación de material de juego."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title2",
+      "art-20",
+      "Artículo 20. Comisión de Juego de Galicia."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title3",
+      "art-24",
+      "Artículo 24. Clasificación de las máquinas recreativas "
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-109",
+      "Artículo 109. Cuota."
     ]
   ],
   "bioenergia": [
@@ -24467,6 +24863,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-6",
       "Artículo 6. Elementos funcionales de las carreteras."
+    ],
+    [
+      "BOE-A-2002-7771",
+      "title2",
+      "art-12-ter",
+      "Artículo 12 ter. Objetivos y funciones de la Oficina de"
     ]
   ],
   "biosfera": [
@@ -25113,6 +25515,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-77",
+      "Artículo 77. Límites a la edificabilidad urbanística."
     ]
   ],
   "bibliometricos": [
@@ -25355,6 +25763,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title9",
       "art-73",
       "Artículo 73. Bienes integrantes del Patrimonio Bibliogr"
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-87",
+      "Artículo 87. Patrimonio Bibliográfico."
     ]
   ],
   "bibliometria": [
@@ -25525,6 +25939,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-29",
       "Artículo 29. Informe al Parlamento de Andalucía."
+    ],
+    [
+      "BOE-A-2015-8272",
+      "title7",
+      "art-49",
+      "Artículo 49. Entidades acreditadas en investigación y r"
     ]
   ],
   "bizkaia": [
@@ -25569,6 +25989,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title8",
+      "art-107",
+      "Artículo 107. Colaboración interterritorial."
     ]
   ],
   "biologos": [
@@ -26023,6 +26449,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-94",
       "Artículo 94. Funciones."
+    ],
+    [
+      "BOE-A-2010-14848",
+      "title5",
+      "art-28",
+      "Artículo 28. Funciones."
     ]
   ],
   "biotico": [
@@ -26165,6 +26597,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-11",
       "Artículo 11. Adscripción a ramas de conocimiento de las"
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-47",
+      "Artículo 47. Cuota del canon de gestión de depuradoras "
     ]
   ],
   "bioticos": [
@@ -26751,6 +27195,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-13",
       "Artículo 13. Efectos de la delimitación espacial de un "
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title7",
+      "art-40",
+      "Artículo 40. Principios reguladores de la intervención "
     ]
   ],
   "bici": [
@@ -27275,6 +27725,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
     ]
   ],
   "bianual": [
@@ -27379,6 +27835,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-29",
       "Artículo 29. Informe bianual en relación con el mapa y "
+    ],
+    [
+      "BOE-A-2025-590",
+      "title2",
+      "art-11",
+      "Artículo 11. Plan de accesibilidad y de inclusión cultu"
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title2",
+      "art-6",
+      "Artículo 6. Estrategia Valenciana Integral de Prevenció"
     ]
   ],
   "bisabuelo": [
@@ -27453,6 +27921,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "biscarrues": [
@@ -27497,6 +27971,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "bitumen": [
@@ -27825,6 +28305,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-69",
       "Artículo 69. Incorporación al sistema educativo."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title6",
+      "art-82",
+      "Artículo 82. Hecho imponible."
     ]
   ],
   "biocenosis": [
@@ -28205,6 +28691,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title8",
       "art-85",
       "Artículo 85. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones generales."
     ]
   ],
   "birf": [
@@ -28299,6 +28791,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-32",
       "Artículo 32. Energía y sostenibilidad ambiental y conec"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-75",
+      "Artículo 75. Ordenanzas municipales complementarias de "
     ]
   ],
   "bigote": [
@@ -30029,6 +30527,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-1",
       "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
+    ],
+    [
+      "BOE-A-2010-14848",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-2010-14848",
+      "title3",
+      "art-7",
+      "Articulo 7. Competencias de la Consejería competente en"
+    ],
+    [
+      "BOE-A-2010-14848",
+      "title8",
+      "art-60",
+      "Artículo 60. Investigación científica"
     ]
   ],
   "bito": [
@@ -30153,6 +30669,38 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title8",
       "art-62",
       "Artículo 62. Valorización integral de residuos biometan"
+    ]
+  ],
+  "billar": [
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ]
+  ],
+  "bibliografias": [
+    [
+      "BOE-A-2001-10676",
+      "title4",
+      "art-101",
+      "Artículo 101. Difusión."
+    ]
+  ],
+  "billares": [
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-48",
+      "Artículo 48. Salones recreativos."
+    ]
+  ],
+  "biometrica": [
+    [
+      "BOE-A-2020-11046",
+      "title5",
+      "art-59",
+      "Artículo 59. Infracciones muy graves."
     ]
   ]
 };

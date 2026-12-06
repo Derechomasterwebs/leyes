@@ -313,6 +313,18 @@ window.BOE_SEARCH_SHARDS["bd"] = {
       "title1",
       "art-16",
       "Artículo 16. Bases reguladoras de la concesión de las s"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-21",
+      "Artículo 21. Obligaciones."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-32",
+      "Artículo 32. Obligaciones."
     ]
   ],
   "bda": [

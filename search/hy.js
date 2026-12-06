@@ -44,5 +44,19 @@ window.BOE_SEARCH_SHARDS["hy"] = {
       "art-1",
       "Artículo 1. Naturaleza jurídica de la Organización Cole"
     ]
+  ],
+  "hydrospeed": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-156-4",
+      "Artículo 156 sexto. Hecho imponible."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-119",
+      "Artículo 119. Hecho imponible."
+    ]
   ]
 };

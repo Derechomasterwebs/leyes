@@ -3651,6 +3651,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-25",
       "Artículo 25. El pleno."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito subjetivo de aplicación."
     ]
   ],
   "economicas": [
@@ -7153,6 +7159,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-20",
       "Artículo 20. Líneas de intervención de la Estrategia Va"
+    ],
+    [
+      "BOE-A-2022-951",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias en materia de medio ambiente."
     ]
   ],
   "ecosistemas": [
@@ -8291,6 +8303,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-20",
       "Artículo 20. Contratación eficiente y centralizada."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title4",
+      "art-86",
+      "Artículo 86. Financiación de la subvención para empresa"
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title3",
+      "art-19",
+      "Artículo 19. Garantía y prestación de las competencias "
     ]
   ],
   "eco": [
@@ -9249,6 +9273,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-79",
       "Artículo 79. Desarrollo sostenible de las políticas y s"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-21",
+      "Artículo 21. Contenido urbanístico legal de la propieda"
     ]
   ],
   "ecologicos": [
@@ -10457,6 +10487,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-5",
       "Artículo 5. Contenido del Patrimonio Documental."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-48",
+      "Artículo 48. Limitaciones a la transmisión."
     ]
   ],
   "eclesiastica": [
@@ -11617,6 +11653,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-10",
       "Artículo 10. Colaboración con la Iglesia Católica y otr"
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-82",
+      "Artículo 82. Documentos de entidades privadas."
     ]
   ],
   "economato": [
@@ -12553,6 +12595,48 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title6",
       "art-148",
       "Artículo 148. Incentivos para medidas horizontales de a"
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title3",
+      "art-19",
+      "Artículo 19. Fomento de la ecoinnovación y la economía "
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title3",
+      "art-20",
+      "Artículo 20. Compra y contratación pública verde."
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title3",
+      "art-21",
+      "Artículo 21. Fiscalidad ambiental."
+    ],
+    [
+      "BOE-A-2022-951",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-951",
+      "title4",
+      "art-24",
+      "Artículo 24. Obligaciones de las administraciones públi"
+    ],
+    [
+      "BOE-A-2022-951",
+      "title6",
+      "art-84",
+      "Artículo 84. Compra pública verde."
+    ],
+    [
+      "BOE-A-2022-951",
+      "title6",
+      "art-85",
+      "Artículo 85. Ecoinnovación."
     ]
   ],
   "ecoeficiente": [
@@ -13915,6 +13999,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-95",
       "Artículo 95. Innovación y tecnología en el medio rural "
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-135",
+      "Artículo 135. Exenciones."
     ]
   ],
   "ecr": [
@@ -15991,6 +16081,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-77",
       "Artículo 77. Uso de los Caminos de Santiago."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-156-4",
+      "Artículo 156 sexto. Hecho imponible."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-119",
+      "Artículo 119. Hecho imponible."
     ]
   ],
   "ecuestres": [
@@ -16811,6 +16913,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-8272",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ecotoxicologicas": [
@@ -17069,6 +17177,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title8",
       "art-124",
       "Artículo 124. Determinaciones."
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title2",
+      "art-4",
+      "Artículo 4. Otorgamiento de autorizaciones administrati"
     ]
   ],
   "ecoarqueologicas": [
@@ -17221,6 +17335,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title13",
       "art-162",
       "Artículo 162. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title3",
+      "art-20",
+      "Artículo 20. Compra y contratación pública verde."
     ]
   ],
   "ecomuseos": [
@@ -17803,6 +17923,22 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-104",
       "Artículo 104. Infracciones leves."
+    ]
+  ],
+  "ecw": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-109-3",
+      "Artículo 109 quinto. Tarifas."
+    ]
+  ],
+  "ecuatoguineanas": [
+    [
+      "BOE-A-2025-8489",
+      "title13",
+      "art-244",
+      "Artículo 244. Exenciones."
     ]
   ]
 };

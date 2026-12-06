@@ -499,6 +499,30 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title1",
       "art-5",
       "Artículo 5. La racionalidad territorial."
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title4",
+      "art-74",
+      "Artículo 74."
+    ],
+    [
+      "BOE-A-1995-11843",
+      "title1",
+      "art-1",
+      "Artículo 1. Concepto de subvención."
+    ],
+    [
+      "BOE-A-2002-7771",
+      "title4",
+      "art-16",
+      "Artículo 16. Financiación."
+    ],
+    [
+      "BOE-A-2020-2113",
+      "title2",
+      "art-32",
+      "Artículo 32. Libramiento de los créditos correspondient"
     ]
   ],
   "globales": [
@@ -2557,6 +2581,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title2",
       "art-70",
       "Artículo 70. Historia social única electrónica."
+    ],
+    [
+      "BOE-A-2010-14848",
+      "title4",
+      "art-19",
+      "Artículo 19. Atención primaria."
     ]
   ],
   "glp": [

@@ -837,6 +837,36 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-62",
+      "Artículo 62. Hecho imponible."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-67",
+      "Artículo 67. Cuota tributaria de la tasa por inspeccion"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-113",
+      "Artículo 113. Tarifas."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-165",
+      "Artículo 165. Hecho imponible."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-170",
+      "Artículo 170. Cuota tributaria."
     ]
   ],
   "ovalos": [
@@ -1175,6 +1205,42 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title5",
       "art-35",
       "Artículo 35. Consejo Asesor de Bienestar Social del Pri"
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title1",
+      "art-6",
+      "Artículo 6. Instituciones consultivas."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title1",
+      "art-7",
+      "Artículo 7. Consejo del Patrimonio Cultural de Asturias"
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title2",
+      "art-14",
+      "Artículo 14. Composición del Consejo de Medio Ambiente."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-156-8",
+      "Artículo 156 décimo. Exenciones."
+    ],
+    [
+      "BOE-A-2002-7771",
+      "title2",
+      "art-8",
+      "Artículo 8. El Consejo de Administración."
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title5",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "overa": [
@@ -2061,6 +2127,14 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por la prestación de servicios de aná"
+    ]
+  ],
+  "ovalizacion": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ]
 };

@@ -12443,6 +12443,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-2",
       "Artículo 2. Reclasificación de suelos urbanos sin urban"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-11",
+      "Artículo 11. Clasificación del suelo urbano."
     ]
   ],
   "url": [
@@ -13203,6 +13209,60 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-32",
       "Artículo 32. Contribuciones especiales."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-115",
+      "Artículo 115. Hecho imponible."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-118",
+      "Artículo 118. Cuota."
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title3",
+      "art-6",
+      "Artículo 6. De la renovación urbana."
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title3",
+      "art-7",
+      "Artículo 7. Planes de modernización, mejora e increment"
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title3",
+      "art-16",
+      "Artículo 16. Sustitución y/o traslado."
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title7",
+      "art-34",
+      "Artículo 34. Informes técnicos turísticos."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title10",
+      "art-84",
+      "Artículo 84. Infracciones graves."
     ]
   ],
   "urbanas": [
@@ -14955,6 +15015,24 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-18",
       "Artículo 18. De la asistencia sanitaria pública."
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title4",
+      "art-39",
+      "Artículo 39."
+    ],
+    [
+      "BOE-A-2002-977",
+      "title3",
+      "art-15",
+      "Artículo 15. Jornadas y horarios de servicio."
+    ],
+    [
+      "BOE-A-2002-977",
+      "title10",
+      "art-66",
+      "Artículo 66. Infracciones."
     ]
   ],
   "urbanizado": [
@@ -15587,6 +15665,60 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title5",
       "art-81",
       "Artículo 81. Entidades urbanísticas de conservación de "
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title1",
+      "art-3",
+      "Artículo 3. Principio de desarrollo sostenible."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-35",
+      "Artículo 35. Edificabilidad física, urbanística, ponder"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-50",
+      "Artículo 50. Ordenación urbanística."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores de la política de vivie"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de conceptos"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title1",
+      "art-5",
+      "Artículo 5. Servicio de interés general."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title7",
+      "art-43",
+      "Artículo 43. Planificación de la rehabilitación y regen"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title7",
+      "art-44",
+      "Artículo 44. Acciones en el patrimonio edificado existe"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title9",
+      "art-72",
+      "Artículo 72. Expropiación forzosa de viviendas y anejos"
     ]
   ],
   "urbanizables": [
@@ -16123,6 +16255,48 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-9",
       "Artículo 9. La infraestructura verde."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-14",
+      "Artículo 14. Clasificación de suelo urbanizable."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-28",
+      "Artículo 28. Usos y actividades."
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title3",
+      "art-6",
+      "Artículo 6. De la renovación urbana."
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title3",
+      "art-12",
+      "Artículo 12. Aplicación del estándar de densidad en sue"
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title3",
+      "art-18",
+      "Artículo 18. Incentivos por implantación, sustitución y"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title7",
+      "art-44",
+      "Artículo 44. Acciones en el patrimonio edificado existe"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title7",
+      "art-46",
+      "Artículo 46. Gestión de la rehabilitación y regeneració"
     ]
   ],
   "urbanisticamente": [
@@ -16269,6 +16443,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-54",
       "Artículo 54. Delimitación de las áreas de regeneración "
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title3",
+      "art-13",
+      "Artículo 13. Incentivos en forma de plazas adicionales."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title9",
+      "art-65",
+      "Artículo 65. Derechos de tanteo y retracto."
     ]
   ],
   "urbanizadas": [
@@ -16537,6 +16723,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-28",
       "Artículo 28. Expropiaciones."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-12",
+      "Artículo 12. Condición de solar. Adquisición y pérdida."
     ]
   ],
   "urbanizar": [
@@ -16899,6 +17091,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-29",
       "Artículo 29. Deberes de los propietarios de suelo urban"
+    ],
+    [
+      "BOE-A-2020-615",
+      "title2",
+      "art-117",
+      "Artículo 117. Objeto, operaciones y ámbito."
     ]
   ],
   "urbanizador": [
@@ -17747,6 +17945,60 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title5",
       "art-120",
       "Artículo 120. Características del sistema."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-12",
+      "Artículo 12. Condición de solar. Adquisición y pérdida."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-34",
+      "Artículo 34. Usos y actividades en suelo urbano consoli"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-42",
+      "Artículo 42. Reparcelación."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-43",
+      "Artículo 43. Régimen de la reparcelación."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-47",
+      "Artículo 47. Reparcelación económica."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-48",
+      "Artículo 48. Reparcelación voluntaria y forzosa."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-68",
+      "Artículo 68. Documentación de los planes parciales."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-145",
+      "Artículo 145. Procedimiento de programación de actuacio"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-147",
+      "Artículo 147. Cargas de urbanización. Concepto."
     ]
   ],
   "urbanizarse": [
@@ -17937,6 +18189,30 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title5",
       "art-124",
       "Artículo 124. Incorporación de propietarios a la junta "
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-161",
+      "Artículo 161. Constitución de la junta de concertación "
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title6",
+      "art-226",
+      "Artículo 226. Sanciones urbanísticas."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title6",
+      "art-235",
+      "Artículo 235. Infracciones en materia de urbanización y"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores de la política de vivie"
     ]
   ],
   "urgentemente": [
@@ -18547,6 +18823,228 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title5",
       "art-78",
       "Artículo 78. Régimen de aplicación."
+    ],
+    [
+      "BOE-A-2026-1256",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 2/2006, de 30 de jun"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-22",
+      "Artículo 22. Contenido urbanístico legal de la propieda"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-25",
+      "Artículo 25. Contenido urbanístico de la propiedad del "
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-32",
+      "Artículo 32. Usos y actividades en suelo urbanizable y "
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-33",
+      "Artículo 33. Usos y actividades en suelo urbanizable y "
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-41",
+      "Artículo 41. Régimen de las parcelaciones urbanísticas."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-48",
+      "Artículo 48. Reparcelación voluntaria y forzosa."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-49",
+      "Artículo 49. Especialidades del procedimiento de reparc"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-56",
+      "Artículo 56. Ordenación urbanística pormenorizada."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-67",
+      "Artículo 67. Ámbito y contenido de los planes parciales"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-68",
+      "Artículo 68. Documentación de los planes parciales."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-131",
+      "Artículo 131. Contenido y desarrollo de la actividad ad"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-138",
+      "Artículo 138. Actuaciones integradas."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-141",
+      "Artículo 141. Régimen de ejecución pública o privada de"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-143",
+      "Artículo 143. Unidades de ejecución."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-144",
+      "Artículo 144. Requisitos para la delimitación de unidad"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-145",
+      "Artículo 145. Procedimiento de programación de actuacio"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-147",
+      "Artículo 147. Cargas de urbanización. Concepto."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-149",
+      "Artículo 149. Agente urbanizador. Concepto."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-150",
+      "Artículo 150. Relaciones entre el agente urbanizador y "
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-151",
+      "Artículo 151. Relaciones entre el agente urbanizador y "
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-160",
+      "Artículo 160. Sistema de concertación."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-166",
+      "Artículo 166. Criterios del concurso público para la ad"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-167",
+      "Artículo 167. Tramitación del concurso para la adjudica"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-168",
+      "Artículo 168. Contenido de las proposiciones jurídico-e"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-169",
+      "Artículo 169. Adjudicación de los programas de actuació"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-170",
+      "Artículo 170. Modificación de las condiciones de adjudi"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-171",
+      "Artículo 171. Resolución del convenio del programa de a"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-172",
+      "Artículo 172. Aplicabilidad de la legislación en materi"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-174",
+      "Artículo 174. Sistema de expropiación."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-176",
+      "Artículo 176. Legitimación de las expropiaciones urbaní"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-185",
+      "Artículo 185. Plazo para la expropiación de terrenos."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-189",
+      "Artículo 189. Deber de edificar y plazos máximos."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-190",
+      "Artículo 190. Incumplimiento del deber de edificar."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-197",
+      "Artículo 197. El deber de conservación de las obras de "
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-198",
+      "Artículo 198. Recepción municipal de las obras de urban"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title6",
+      "art-235",
+      "Artículo 235. Infracciones en materia de urbanización y"
     ]
   ],
   "urgel": [

@@ -361,6 +361,12 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title4",
       "art-35",
       "Artículo 35. Hecho imponible."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-39-5",
+      "Artículo 39 séptimo. Hecho imponible."
     ]
   ],
   "eolicidad": [
@@ -1327,6 +1333,12 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title4",
       "art-37",
       "Artículo 37. Obligados tributarios."
+    ],
+    [
+      "BOE-A-2020-2113",
+      "title6",
+      "art-71",
+      "Artículo 71. Afectación de los recursos procedentes de "
     ]
   ],
   "eot": [

@@ -2989,6 +2989,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-10",
       "Artículo 10. Escalas y especialidades de los cuerpos de"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
     ]
   ],
   "ayudar": [
@@ -3723,6 +3729,36 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title5",
       "art-11",
       "Artículo 11. Usos de la historia clínica."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-37",
+      "Artículo 37. Asistencia y colaboración."
+    ],
+    [
+      "BOE-A-2003-11271",
+      "title7",
+      "art-23",
+      "Artículo 23. Convenios de colaboración."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-72",
+      "Artículo 72. Contribución para la educación y promoción"
+    ],
+    [
+      "BOE-A-2020-615",
+      "title3",
+      "art-157",
+      "Artículo 157. Medidas de fomento y difusión del coopera"
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title6",
+      "art-50",
+      "Artículo 50. Publicidad activa. Principios generales."
     ]
   ],
   "ayuntamiento": [
@@ -5173,6 +5209,18 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title4",
       "art-42",
       "Artículo 42. Grupos de clasificación de los cuerpos y e"
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title4",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-2002-977",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones generales."
     ]
   ],
   "ayudarse": [
@@ -5613,6 +5661,18 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-30",
       "Artículo 30. Medidas para la prevención, detección y tr"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-57",
+      "Artículo 57. Definiciones."
+    ],
+    [
+      "BOE-A-2010-14848",
+      "title7",
+      "art-55",
+      "Artículo 55. De la calidad."
     ]
   ],
   "ayude": [
@@ -5807,6 +5867,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-26",
       "Artículo 26. Medidas de fomento de Redes y circuitos. F"
+    ],
+    [
+      "BOE-A-2016-8345",
+      "title5",
+      "art-18",
+      "Artículo 18. Funcionamiento."
     ]
   ],
   "ayudara": [

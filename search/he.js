@@ -3945,6 +3945,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title6",
       "art-85",
       "Artículo 85. Infracciones graves."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-134",
+      "Artículo 134. Tarifas."
     ]
   ],
   "herramientas": [
@@ -10707,6 +10713,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-61",
       "Artículo 61. Deberes del/de la cazador/a."
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-23",
+      "Artículo 23. Exenciones."
     ]
   ],
   "herbicidas": [
@@ -14039,6 +14051,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-147",
       "Artículo 147. Objeto y competencia."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-18-quater",
+      "Artículo 18 quáter. Reducción de la base imponible por "
     ]
   ],
   "hereditario": [
@@ -14993,6 +15011,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-3-8",
       "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-103",
+      "Artículo 103. Tarifas."
     ]
   ],
   "hereditarios": [
@@ -15513,6 +15537,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-6",
       "Artículo 6. Consideración de víctimas."
+    ],
+    [
+      "BOE-A-2016-8345",
+      "title1",
+      "art-3",
+      "Artículo 3. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2016-8345",
+      "title4",
+      "art-13",
+      "Artículo 13. Iniciación."
     ]
   ],
   "heterogenea": [
@@ -16553,6 +16589,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-44",
       "Artículo 44. Tasa por servicios de extinción de incendi"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-156-7",
+      "Artículo 156 noveno. Tarifas."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-122",
+      "Artículo 122. Cuota."
     ]
   ],
   "helipuerto": [
@@ -17203,6 +17251,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title7",
       "art-72",
       "Artículo 72. Infracciones leves."
+    ],
+    [
+      "BOE-A-2016-8345",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "heladas": [
@@ -17867,6 +17921,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title26",
       "art-26-2",
       "Artículo 26.1-2 Exenciones."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-134",
+      "Artículo 134. Tarifas."
     ]
   ],
   "hertzianas": [
@@ -18491,6 +18551,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title6",
       "art-84",
       "Artículo 84. Infracciones leves."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-134",
+      "Artículo 134. Tarifas."
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title6",
+      "art-43",
+      "Artículo 43."
     ]
   ],
   "herido": [
@@ -19139,6 +19211,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-29",
       "Artículo 29. Plan de uso y gestión."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-179",
+      "Artículo 179. Cuota."
     ]
   ],
   "heroes": [
@@ -20115,6 +20193,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title7",
       "art-184",
       "Artículo 184. Planes Viarios."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title2",
+      "art-11",
+      "Artículo 11. Bienes inmuebles: Tipos."
     ]
   ],
   "hevc": [
@@ -20323,6 +20407,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title2",
+      "art-12",
+      "Artículo 12. Entidades locales y competencias de los te"
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title6",
+      "art-49",
+      "Artículo 49. Ámbito de aplicación de las normas del pre"
     ]
   ],
   "hermandad": [
@@ -21209,6 +21305,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-5",
       "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-133",
+      "Artículo 133. Devengo."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-33",
+      "Artículo 33. Clasificación de las máquinas de juego."
     ]
   ],
   "hematopoyeticas": [
@@ -22017,6 +22125,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-179",
+      "Artículo 179. Cuota."
     ]
   ],
   "hemosiderina": [
@@ -22207,6 +22321,36 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-11",
       "Artículo 11. Adscripción a ramas de conocimiento de las"
+    ]
+  ],
+  "heladicidad": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
+    ]
+  ],
+  "heptano": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
+    ]
+  ],
+  "heterotrofos": [
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-179",
+      "Artículo 179. Cuota."
     ]
   ]
 };

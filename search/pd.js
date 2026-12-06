@@ -21,6 +21,12 @@ window.BOE_SEARCH_SHARDS["pd"] = {
       "title1",
       "art-5",
       "Artículo 5. Doble financiación."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-60",
+      "Artículo 60. Gastos subvencionables y no subvencionable"
     ]
   ],
   "pdf": [
@@ -83,6 +89,12 @@ window.BOE_SEARCH_SHARDS["pd"] = {
       "title3",
       "art-63",
       "Artículo 63. Tasa por expedición de documentación, info"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-109-3",
+      "Artículo 109 quinto. Tarifas."
     ]
   ],
   "pdj": [

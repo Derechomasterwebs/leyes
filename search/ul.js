@@ -6015,6 +6015,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "art-15",
       "Artículo 15. Carácter vinculante de la publicidad."
+    ],
+    [
+      "BOE-A-1995-11843",
+      "title1",
+      "art-6",
+      "Artículo 6. De las bases reguladoras."
     ]
   ],
   "ultimacion": [
@@ -6215,6 +6221,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title3",
       "art-8",
       "Artículo 8. Ultimación del régimen suspensivo."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-59",
+      "Artículo 59. Clases de planes."
     ]
   ],
   "ultimen": [
@@ -6543,6 +6555,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title10",
       "art-237",
       "Artículo 237. Procedimiento para la declaración de incu"
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title3",
+      "art-6",
+      "Artículo 6. De la renovación urbana."
     ]
   ],
   "ultrarrapido": [
@@ -7321,6 +7339,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title4",
       "art-80",
       "Artículo 80. Proyecto de plan hidrológico de cuenca."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title5",
+      "art-54",
+      "Artículo 54. Prórroga de los Presupuestos Generales."
     ]
   ],
   "ultramar": [
@@ -7693,6 +7717,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por la prestación de servicios de aná"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-179",
+      "Artículo 179. Cuota."
     ]
   ],
   "ultrarrapidas": [
@@ -8057,6 +8087,18 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title3",
       "art-8",
       "Artículo 8. Otras obligaciones de las escuelas de vuelo"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-156-4",
+      "Artículo 156 sexto. Hecho imponible."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-119",
+      "Artículo 119. Hecho imponible."
     ]
   ],
   "ultraje": [
@@ -8391,6 +8433,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
     ]
   ],
   "ultrajare": [
@@ -8547,6 +8595,22 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "ultramarinos": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-60",
+      "Artículo 60. Tarifas."
+    ]
+  ],
+  "ultrasonicos": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ]
 };

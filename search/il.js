@@ -1233,6 +1233,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-34",
       "Artículo 34. Denegación del servicio."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-63",
+      "Artículo 63. Autorización de intervenciones."
     ]
   ],
   "ilegal": [
@@ -4285,6 +4291,30 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title7",
       "art-213",
       "Artículo 213. Personas responsables."
+    ],
+    [
+      "BOE-A-2011-2544",
+      "title2",
+      "art-7",
+      "Artículo 7. Avocación."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title8",
+      "art-122",
+      "Artículo 122. Sujetos responsables."
+    ],
+    [
+      "BOE-A-1998-23234",
+      "title6",
+      "art-66",
+      "Artículo 66. Responsabilidad ante la Hacienda."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title6",
+      "art-239",
+      "Artículo 239. Infracciones en materia de patrimonios pú"
     ]
   ],
   "ilimitada": [
@@ -4855,6 +4885,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title6",
       "art-86",
       "Artículo 86. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title6",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title6",
+      "art-52",
+      "Artículo 52."
+    ],
+    [
+      "BOE-A-2017-490",
+      "title3",
+      "art-26",
+      "Artículo 26. Concepto de vivienda desocupada."
     ]
   ],
   "ilicitos": [
@@ -5457,6 +5505,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-67",
       "Artículo 67. Gradación."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title5",
+      "art-65",
+      "Artículo 65. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2016-8345",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "ilustrisima": [
@@ -7699,6 +7759,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title8",
       "art-46",
       "Artículo 46. Efectos."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-73",
+      "Artículo 73. Causas que impiden o prohíben ser entidade"
     ]
   ],
   "ilegitimos": [
@@ -8195,6 +8261,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title7",
       "art-77",
       "Artículo 77. Criterios para la graduación de las sancio"
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-38",
+      "Artículo 38. Reparación de daños causados ilícitamente."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title5",
+      "art-65",
+      "Artículo 65. Sanciones accesorias."
     ]
   ],
   "ilustrada": [
@@ -8815,6 +8899,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-56",
       "Artículo 56. Infracciones de terceros que consultan o a"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title5",
+      "art-51",
+      "Artículo 51. Funciones de gestión de los consejos regul"
     ]
   ],
   "ilmo": [
@@ -9073,6 +9163,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-37",
       "Artículo 37. Deberes de las personas propietarias de su"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-24",
+      "Artículo 24. Contenido urbanístico de la propiedad del "
     ]
   ],
   "ilegitimidad": [
@@ -9093,6 +9189,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-9",
       "Artículo 9. Acciones y medidas para la reparación y el "
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-31",
+      "Artículo 31. Otorgamiento de licencias y documentación "
     ]
   ],
   "ilustres": [
@@ -9229,6 +9331,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-69",
       "Artículo 69. Otros instrumentos, medios y procedimiento"
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title3",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "ilevadas": [

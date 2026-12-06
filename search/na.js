@@ -2501,6 +2501,36 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-25",
       "Artículo 25. Canon de explotación de actividades."
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-40",
+      "Artículo 40. Bonificaciones y exenciones."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-105",
+      "Artículo 105. Bonificaciones y recargos."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-148-3",
+      "Artículo 148 quinto. Tarifas."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-230",
+      "Artículo 230. Tasa T-5. Embarcaciones de listas sexta y"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-235",
+      "Artículo 235. Tasa por ocupación privativa y utilizació"
     ]
   ],
   "nacional": [
@@ -4403,6 +4433,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-40",
+      "Artículo 40. Bonificaciones y exenciones."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-148-bis",
+      "Artículo 148 bis. Hecho imponible."
     ]
   ],
   "navegaciones": [
@@ -7129,6 +7171,36 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title8",
       "art-104",
       "Artículo 104. Contenido del patrimonio industrial."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-76",
+      "Artículo 76. Patrimonio Histórico-Industrial."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-226",
+      "Artículo 226. Tasa T-1. Buques."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-227",
+      "Artículo 227. Tasa T-2. Pasaje."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-228",
+      "Artículo 228. Tasa T-3. Mercancías."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-233",
+      "Artículo 233. Tasa T-8. Tasa de suministros de agua y e"
     ]
   ],
   "navales": [
@@ -7677,6 +7749,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-11",
       "Artículo 11. Adscripción a ramas de conocimiento de las"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-228",
+      "Artículo 228. Tasa T-3. Mercancías."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-229",
+      "Artículo 229. Tasa T-4. Pesca fresca."
     ]
   ],
   "naturaleza": [
@@ -8809,6 +8893,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-61",
       "Artículo 61. Presidencia."
+    ],
+    [
+      "BOE-A-2011-2544",
+      "title4",
+      "art-64",
+      "Artículo 64. Órganos de gobierno."
     ]
   ],
   "naviero": [
@@ -10905,6 +10995,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-40",
+      "Artículo 40. Bonificaciones y exenciones."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-148-3",
+      "Artículo 148 quinto. Tarifas."
     ]
   ],
   "naval": [
@@ -13045,6 +13147,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title6",
+      "art-50",
+      "Artículo 50. Publicidad activa. Principios generales."
     ]
   ],
   "navegabilidad": [
@@ -16847,6 +16955,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title13",
+      "art-244",
+      "Artículo 244. Exenciones."
     ]
   ],
   "nacido": [
@@ -19349,6 +19463,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-25",
       "Artículo 25. Composición."
+    ],
+    [
+      "BOE-A-2003-11271",
+      "title5",
+      "art-14",
+      "Artículo 14. De la coordinación general."
     ]
   ],
   "nauticos": [
@@ -24035,6 +24155,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-9",
       "Artículo 9. Administración y cobro."
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-31",
+      "Artículo 31. Devengo."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title5",
+      "art-78",
+      "Artículo 78. Fases de los derechos económicos."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-98",
+      "Artículo 98. Devengo."
     ]
   ],
   "navegado": [
@@ -24447,6 +24585,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title13",
       "art-82",
       "Artículo 82. Régimen de deducciones y compensaciones."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title8",
+      "art-139",
+      "Artículo 139. Devengo."
     ]
   ],
   "nave": [
@@ -27047,6 +27191,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-41",
       "Artículo 41. Fuentes de las obligaciones."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title3",
+      "art-24",
+      "Artículo 24. Nacimiento y exigibilidad."
+    ],
+    [
+      "BOE-A-1998-23234",
+      "title2",
+      "art-17",
+      "Artículo 17. Obligaciones económicas del Principado de "
     ]
   ],
   "naceran": [
@@ -27829,6 +27985,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-44",
       "Artículo 44. Tasa por servicios de extinción de incendi"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-119",
+      "Artículo 119. Hecho imponible."
     ]
   ],
   "narrajera": [
@@ -28293,6 +28455,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-26",
       "Artículo 26. Actuaciones incompatibles."
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-40",
+      "Artículo 40. Bonificaciones y exenciones."
+    ],
+    [
+      "BOE-A-2025-2146",
+      "title4",
+      "art-30",
+      "Artículo 30. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title3",
+      "art-15",
+      "Artículo 15. Responsables."
     ]
   ],
   "nazantini": [
@@ -28725,6 +28905,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title8",
       "art-93",
       "Artículo 93. Profesión de monitor o monitora deportivo."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-119",
+      "Artículo 119. Hecho imponible."
     ]
   ],
   "naturalizado": [
@@ -29021,6 +29207,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-116",
       "Artículo 116. Porcentajes de pérdidas admisibles en los"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-103",
+      "Artículo 103. Tarifas."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-228",
+      "Artículo 228. Tasa T-3. Mercancías."
     ]
   ],
   "nafta": [
@@ -29097,6 +29295,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-71",
+      "Artículo 71. Principios de protección."
     ]
   ],
   "nansa": [
@@ -30843,6 +31047,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-42",
       "Artículo 42. Tasa por inspecciones y controles sanitari"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-67",
+      "Artículo 67. Cuota tributaria de la tasa por inspeccion"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-170",
+      "Artículo 170. Cuota tributaria."
     ]
   ],
   "nacederas": [
@@ -31287,6 +31503,22 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-65",
       "Artículo 65. Ampliación del plazo de las concesiones po"
+    ]
+  ],
+  "naftalinas": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
+    ]
+  ],
+  "nafarroa": [
+    [
+      "BOE-A-2016-4171",
+      "title8",
+      "art-107",
+      "Artículo 107. Colaboración interterritorial."
     ]
   ]
 };

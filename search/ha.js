@@ -24609,6 +24609,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-48",
       "Artículo 48. Medidas de protección de la salud infantil"
+    ],
+    [
+      "BOE-A-2011-2544",
+      "title2",
+      "art-20",
+      "Artículo 20. Actas."
+    ],
+    [
+      "BOE-A-2022-951",
+      "title7",
+      "art-94",
+      "Artículo 94. Acta e informe de inspección ambiental."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-99",
+      "Artículo 99. Balance final."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-20",
+      "Artículo 20. Inicio de la actividad turística."
     ]
   ],
   "habilitadas": [
@@ -27545,6 +27569,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-42",
       "Artículo 42. Definición."
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title2",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "habilitantes": [
@@ -29507,6 +29537,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-47",
       "Artículo 47. Funciones específicas de los sistemas de g"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-60",
+      "Artículo 60. Gastos subvencionables y no subvencionable"
     ]
   ],
   "habilitados": [
@@ -33901,6 +33937,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-48",
       "Artículo 48. Cierre definitivo."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title4",
+      "art-43",
+      "Artículo 43. Obligaciones de las personas operadoras al"
     ]
   ],
   "habil": [
@@ -39323,6 +39365,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-72",
       "Artículo 72. Tramitación de Planes Parciales, Planes Es"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-46",
+      "Artículo 46. Extinción o transformación de derechos y c"
     ]
   ],
   "habidas": [
@@ -39727,6 +39775,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-156",
       "Artículo 156. Contenido de las cuentas anuales de las e"
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title5",
+      "art-86",
+      "Artículo 86. Convenios con la Administración general de"
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title5",
+      "art-65",
+      "Artículo 65. Sanciones accesorias."
     ]
   ],
   "haberle": [
@@ -42253,6 +42313,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-19",
       "Artículo 19. Eliminación de cadáveres de animales muert"
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-63",
+      "Artículo 63. Autorización de intervenciones."
     ]
   ],
   "habilitada": [
@@ -44655,6 +44721,48 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-14",
       "Artículo 14. Faltas graves."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title6",
+      "art-38",
+      "Artículo 38. Requisitos previos para los actos de dispo"
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y definiciones."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-20",
+      "Artículo 20. Inicio de la actividad turística."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-36",
+      "Artículo 36. Clasificación de las empresas turísticas d"
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-43",
+      "Artículo 43. Clasificación."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "articulo-51-concepto-y-ambito-de-aplicacion",
+      "Artículo. 51. Concepto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-54",
+      "Artículo 54. El alojamiento en habitaciones de vivienda"
     ]
   ],
   "haciendas": [
@@ -46375,6 +46483,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-87",
       "Artículo 87. Decomiso."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title3",
+      "art-49",
+      "Artículo 49. Composición y estatuto personal."
     ]
   ],
   "hallarse": [
@@ -49953,6 +50067,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del Decreto Legislativo 1/2004"
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-34",
+      "Artículo 34. Resolución."
     ]
   ],
   "hacerlas": [
@@ -53381,6 +53501,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title10",
       "art-66",
       "Artículo 66. Infracciones en materia de residuos."
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title4",
+      "art-58-bis",
+      "Artículo 58 bis."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-68",
+      "Artículo 68. Suspensión cautelar de obras."
     ]
   ],
   "hayanse": [
@@ -53637,6 +53769,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-42",
       "Artículo 42. Definición."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de conceptos"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title9",
+      "art-62",
+      "Artículo 62. Vivienda sobreocupada."
     ]
   ],
   "harinas": [
@@ -54229,6 +54373,48 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-80",
       "Artículo 80. Faltas graves."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title3",
+      "art-26",
+      "Artículo 26. Juego de la rifa."
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-44",
+      "Artículo 44. Concepto."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "articulo-51-concepto-y-ambito-de-aplicacion",
+      "Artículo. 51. Concepto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-53",
+      "Artículo 53. Las viviendas para uso turístico: concepto"
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-54",
+      "Artículo 54. El alojamiento en habitaciones de vivienda"
     ]
   ],
   "habiendolos": [
@@ -54695,6 +54881,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-156",
       "Artículo 156. Contenido de las cuentas anuales de las e"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-191",
+      "Artículo 191. Venta forzosa."
     ]
   ],
   "habria": [
@@ -56181,6 +56373,42 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-41",
       "Artículo 41. Determinaciones de ordenación general."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-17",
+      "Artículo 17. Información de carácter presupuestario, fi"
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-18",
+      "Artículo 18. Información sobre endeudamiento."
+    ],
+    [
+      "BOE-A-2020-2113",
+      "title6",
+      "art-69",
+      "Artículo 69. Tipos de gravamen del canon de aducción y "
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-78",
+      "Artículo 78. Estándares mínimos para reserva de terreno"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-105",
+      "Artículo 105. Límites de las modificaciones y revisione"
     ]
   ],
   "hallada": [
@@ -57107,6 +57335,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title2",
+      "art-103",
+      "Artículo 103. Objeto y normas generales."
     ]
   ],
   "habitan": [
@@ -57367,6 +57601,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-53",
       "Artículo 53. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-43",
+      "Artículo 43. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-60",
+      "Artículo 60. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2017-490",
+      "title3",
+      "art-21",
+      "Artículo 21. Comunicación con órganos judiciales para l"
+    ],
+    [
+      "BOE-A-2015-8272",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "habilitando": [
@@ -57549,6 +57807,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-33",
       "Artículo 33. Finalización de la evaluación ambiental si"
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title5",
+      "art-65",
+      "Artículo 65. Competencias del Consejo de la Junta."
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title4",
+      "art-22",
+      "Artículo 22. Deber de conservación y rehabilitación edi"
+    ],
+    [
+      "BOE-A-2026-943",
+      "title3",
+      "art-9",
+      "Artículo 9. Cooperación con el Tercer Sector de Acción "
     ]
   ],
   "habilitaran": [
@@ -58331,6 +58607,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-115",
       "Artículo 115. Canales para la innovación digital."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title4",
+      "art-96",
+      "Artículo 96. Planes de protección del Patrimonio Cultur"
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title4",
+      "art-78",
+      "Artículo 78. Interconexión del Registro de Autorizacion"
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title6",
+      "art-72",
+      "Artículo 72. Seguimiento de los procesos de participaci"
     ]
   ],
   "habilitaba": [
@@ -61883,6 +62177,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2025-590",
+      "title1",
+      "art-2",
+      "Artículo 2. Factores de riesgo de exclusión cultural."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title5",
+      "art-23",
+      "Artículo 23. Alojamientos dotacionales."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title9",
+      "art-64",
+      "Artículo 64. Medios para acreditar el uso inadecuado de"
     ]
   ],
   "hacerles": [
@@ -62271,6 +62583,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-150",
       "Artículo 150. Criterios de formulación de la reparcelac"
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title5",
+      "art-51",
+      "Artículo 51. Elaboración de los Presupuestos Generales."
     ]
   ],
   "habilito": [
@@ -62877,6 +63195,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-47",
       "Artículo 47. Suspensión de licencias."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-18-ter",
+      "Artículo 18 ter. Reducción de la base imponible por la "
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-19-ter",
+      "Artículo 19 ter. Reducción de la base imponible por la "
     ]
   ],
   "habitacional": [
@@ -63407,6 +63737,42 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title8",
       "art-102",
       "Artículo 102. Criterios generales de planificación."
+    ],
+    [
+      "BOE-A-2017-490",
+      "title3",
+      "art-19",
+      "Artículo 19. Garantía del derecho a una alternativa hab"
+    ],
+    [
+      "BOE-A-2017-490",
+      "title3",
+      "art-20",
+      "Artículo 20. Suspensión de los lanzamientos en situació"
+    ],
+    [
+      "BOE-A-2017-490",
+      "title3",
+      "art-21",
+      "Artículo 21. Comunicación con órganos judiciales para l"
+    ],
+    [
+      "BOE-A-2017-490",
+      "title3",
+      "art-22",
+      "Artículo 22. Medidas para promover el arrendamiento y l"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores de la política de vivie"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title2",
+      "art-8",
+      "Artículo 8. Necesidad de vivienda."
     ]
   ],
   "habilitare": [
@@ -63865,6 +64231,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Reclasificación de suelos urbanos sin urban"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-170",
+      "Artículo 170. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2015-8272",
+      "title6",
+      "art-43",
+      "Artículo 43. Personas físicas o jurídicas obligadas a a"
     ]
   ],
   "habitando": [
@@ -64217,6 +64595,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-25",
       "Artículo 25. Limitaciones a la venta."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores de las actuaciones en m"
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores de la actividad de jueg"
     ]
   ],
   "hacerle": [
@@ -64827,6 +65217,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title8",
       "art-99",
       "Artículo 99. Hallazgos arqueológicos casuales."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-63",
+      "Artículo 63. Autorización de intervenciones."
     ]
   ],
   "hablen": [
@@ -65331,6 +65727,36 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-53",
       "Artículo 53. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-43",
+      "Artículo 43. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-60",
+      "Artículo 60. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-27",
+      "Artículo 27. Tipo de gravamen aplicable a la adquisició"
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-32-bis",
+      "Artículo 32 bis. Tipo de gravamen aplicable a la adquis"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title5",
+      "art-23",
+      "Artículo 23. Alojamientos dotacionales."
     ]
   ],
   "hac": [
@@ -65593,6 +66019,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-89",
       "Artículo 89. Alojamientos compartidos."
+    ],
+    [
+      "BOE-A-2017-490",
+      "title3",
+      "art-23",
+      "Artículo 23. Colaboración con entidades financieras y d"
     ]
   ],
   "hacerlos": [
@@ -67049,6 +67481,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title13",
       "art-169",
       "Artículo 169. Cuota tributaria."
+    ],
+    [
+      "BOE-A-1995-11843",
+      "title1",
+      "art-4-sexies",
+      "Artículo 4 sexies. Subvenciones gestionadas."
     ]
   ],
   "haria": [
@@ -67531,6 +67969,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title3",
+      "art-15",
+      "Artículo 15. Definición de competencia de las entidades"
     ]
   ],
   "hayase": [
@@ -67765,6 +68209,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-34",
       "Artículo 34. Objeto y finalidad de la rehabilitación."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho al disfrute de una vivienda digna y"
     ]
   ],
   "habitaculos": [
@@ -68189,6 +68639,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title6",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "habilitarian": [
@@ -68585,6 +69041,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-5",
       "Artículo 5. Deducciones en la cuota íntegra autonómica "
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-69",
+      "Artículo 69. Patrimonio Etnográfico."
     ]
   ],
   "haces": [
@@ -68669,6 +69131,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-63",
       "Artículo 63. Infracciones graves."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-56-4",
+      "Artículo 56 sexto. Hecho imponible."
     ]
   ],
   "habilitadora": [
@@ -68805,6 +69273,42 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-106",
       "Artículo 106. Marco gallego de competencias digitales."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title3",
+      "art-24",
+      "Artículo 24. Clasificación de las máquinas recreativas "
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación de la ley."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-33",
+      "Artículo 33. Clasificación de las máquinas de juego."
     ]
   ],
   "haciendolas": [
@@ -69421,6 +69925,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-117",
       "Artículo 117. Obligaciones de servicio público."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones generales."
     ]
   ],
   "hangares": [
@@ -69533,6 +70043,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-179",
+      "Artículo 179. Cuota."
     ]
   ],
   "hagberg": [
@@ -69835,6 +70351,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-65",
       "Artículo 65. Deducción por inversiones en películas cin"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-58",
+      "Artículo 58. Beneficiarios."
     ]
   ],
   "hau": [
@@ -69873,6 +70395,14 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-6",
       "Artículo 6. Venta de bebidas alcohólicas."
+    ]
+  ],
+  "harvard": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ]
 };

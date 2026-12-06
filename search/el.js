@@ -17353,6 +17353,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-27",
       "Artículo 27. Municipios."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title3",
+      "art-17",
+      "Artículo 17. Sistema de autocontrol."
     ]
   ],
   "eliminar": [
@@ -30415,6 +30421,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-21-ter",
       "Artículo 21 ter. Personas responsables."
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-15",
+      "Artículo 15. Cuota tributaria."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title6",
+      "art-92",
+      "Artículo 92. Flujos financieros."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title7",
+      "art-110",
+      "Artículo 110. Competencias de la Consejería de Economía"
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title4",
+      "art-55",
+      "Artículo 55. Códigos éticos y de conducta."
     ]
   ],
   "electoral": [
@@ -37453,6 +37483,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-105",
       "Artículo 105. Declaración de utilidad pública e interés"
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title2",
+      "art-7",
+      "Artículo 7. Determinación de los entes públicos represe"
     ]
   ],
   "eluda": [
@@ -37705,6 +37741,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-27",
       "Artículo 27. Modificación del anexo 1 de la Ley 5/1998,"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-37",
+      "Artículo 37. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-39",
+      "Artículo 39. Tarifas."
     ]
   ],
   "elabora": [
@@ -38181,6 +38229,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title11",
       "art-39",
       "Artículo 39. Grupos multinacionales con múltiples entid"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title3",
+      "art-25",
+      "Artículo 25. Sustancias y materias primas no autorizada"
+    ],
+    [
+      "BOE-A-2025-2146",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "elevada": [
@@ -39949,6 +40009,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-112",
       "Artículo 112. Elección del sistema de actuación."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-47",
+      "Artículo 47. Composición y renovación del consejo recto"
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-94",
+      "Artículo 94. Nombramiento de liquidadoras o liquidadore"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-159",
+      "Artículo 159. Sistemas de actuación."
     ]
   ],
   "els": [
@@ -40187,6 +40265,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title2",
+      "art-13",
+      "Artículo 13. Mesa de la Calidad Alimentaria Diferenciad"
+    ],
+    [
+      "BOE-A-2020-615",
+      "title2",
+      "art-110",
+      "Artículo 110. Especialidades de las cooperativas de ens"
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title1",
+      "art-7",
+      "Artículo 7. Competencias de las entidades locales y de "
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title7",
+      "art-87",
+      "Artículo 87. Las actas de inspección."
     ]
   ],
   "eligen": [
@@ -42301,6 +42403,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2022-951",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias en materia de medio ambiente."
     ]
   ],
   "elegible": [
@@ -42999,6 +43107,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-161",
       "Artículo 161. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-2025-2146",
+      "title3",
+      "art-24",
+      "Artículo 24. Solicitud de información."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-61",
+      "Artículo 61. Cuantía y límite de la ayuda."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-74",
+      "Artículo 74. Liquidación y documentación justificativa "
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title5",
+      "art-43",
+      "Artículo 43. Derechos de las personas vecinas de un mun"
     ]
   ],
   "elevaran": [
@@ -43787,6 +43919,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Racionalización, reordenación y reestructur"
+    ],
+    [
+      "BOE-A-2011-2544",
+      "title4",
+      "art-104",
+      "Artículo 104. Constitución."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title7",
+      "art-97",
+      "Artículo 97. Intervención limitada."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title7",
+      "art-108",
+      "Artículo 108. Resultado e informes."
     ]
   ],
   "elevado": [
@@ -45221,6 +45371,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-46",
       "Artículo 46. Notificación a las personas interesadas qu"
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-36",
+      "Artículo 36. Funcionamiento."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title7",
+      "art-46",
+      "Artículo 46. Gestión de la rehabilitación y regeneració"
     ]
   ],
   "electivos": [
@@ -45889,6 +46057,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title8",
       "art-167",
       "Artículo 167. Situación de servicios especiales."
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title4",
+      "art-62",
+      "Artículo 62."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-27",
+      "Artículo 27. Prohibiciones para ser titular de autoriza"
     ]
   ],
   "elaborarlo": [
@@ -46049,6 +46229,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-44",
       "Artículo 44. Criterios de intervención en los bienes."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-57",
+      "Artículo 57. Criterios de intervención."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title3",
+      "art-162",
+      "Artículo 162. Intervención temporal de las cooperativas"
     ]
   ],
   "elementales": [
@@ -48827,6 +49019,36 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-108",
       "Artículo 108. Pago y formalización."
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title4",
+      "art-70",
+      "Artículo 70."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title3",
+      "art-50",
+      "Artículo 50. Estructura y funcionamiento."
+    ],
+    [
+      "BOE-A-1998-23234",
+      "title5",
+      "art-62",
+      "Artículo 62. Gestión."
+    ],
+    [
+      "BOE-A-2021-10673",
+      "title3",
+      "art-17",
+      "Artículo 17. Participación de las personas sujeto de in"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title6",
+      "art-31",
+      "Artículo 31. Concurrencia de la licencia municipal de p"
     ]
   ],
   "elegidas": [
@@ -49531,6 +49753,60 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-40",
       "Artículo 40. Condiciones."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title3",
+      "art-49",
+      "Artículo 49. Composición y estatuto personal."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-22",
+      "Artículo 22. Obligaciones de las personas socias."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-23",
+      "Artículo 23. Derechos de las personas socias."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-40",
+      "Artículo 40. Asamblea de delegadas y delegados."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-43",
+      "Artículo 43. Elección de las personas administradoras."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-46",
+      "Artículo 46. Duración y cese."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-53",
+      "Artículo 53. Composición, mandato y nombramiento."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-58",
+      "Artículo 58. Comité de recursos. Composición y funcione"
+    ],
+    [
+      "BOE-A-2020-615",
+      "title2",
+      "art-104",
+      "Artículo 104. Periodo de prueba."
     ]
   ],
   "elevados": [
@@ -50295,6 +50571,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-9",
       "Artículo 9. Condiciones de la oferta."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title2",
+      "art-113",
+      "Artículo 113. Operaciones con terceras personas no soci"
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title7",
+      "art-88",
+      "Artículo 88. Funciones de la Comisión de Gobiernos Loca"
     ]
   ],
   "elevando": [
@@ -50761,6 +51049,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-131",
       "Artículo 131."
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title4",
+      "art-32",
+      "Artículo 32. Derechos económicos y régimen de dedicació"
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title4",
+      "art-35",
+      "Artículo 35. Código de conducta de las entidades locale"
     ]
   ],
   "electo": [
@@ -53691,6 +53991,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-13",
       "Artículo 13. Criterios generales de ordenación e integr"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-109-3",
+      "Artículo 109 quinto. Tarifas."
     ]
   ],
   "eliminen": [
@@ -55717,6 +56023,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-83",
       "Artículo 83. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title7",
+      "art-90",
+      "Artículo 90. Funcionamiento de la Comisión de Gobiernos"
     ]
   ],
   "eliminarse": [
@@ -56893,6 +57205,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-42",
       "Artículo 42. Funciones de la Agencia Catalana de Seguri"
+    ],
+    [
+      "BOE-A-1999-15799",
+      "title4",
+      "art-25",
+      "Artículo 25. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2002-7771",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias del Consejo de Administración."
     ]
   ],
   "elevarla": [
@@ -57521,6 +57845,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-61",
       "Artículo 61. Movimientos de animales."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-134",
+      "Artículo 134. Tarifas."
     ]
   ],
   "eliminado": [
@@ -57751,6 +58081,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-46",
       "Artículo 46. Calendario de conservación."
+    ],
+    [
+      "BOE-A-2022-951",
+      "title8",
+      "art-100",
+      "Artículo 100. Procedimiento de restauración de la legal"
     ]
   ],
   "elor": [
@@ -57871,6 +58207,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-38",
       "Artículo 38. Modificación de la Ley 8/2003, de 24 de ab"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title8",
+      "art-106",
+      "Artículo 106. Responsabilidad por las infracciones."
     ]
   ],
   "elemental": [
@@ -58725,6 +59067,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-126",
       "Artículo 126. Licencia por riesgo en el embarazo o dura"
+    ],
+    [
+      "BOE-A-2022-951",
+      "title9",
+      "art-107",
+      "Artículo 107. Prescripción de las infracciones."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-92",
+      "Artículo 92. Eficacia de las causas de disolución."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-13",
+      "Artículo 13. Clasificación del suelo no urbanizable."
     ]
   ],
   "electrodomesticos": [
@@ -59489,6 +59849,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-58",
       "Artículo 58. Responsabilidad de las infracciones."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-183",
+      "Artículo 183. Cuota."
     ]
   ],
   "elprimer": [
@@ -59663,6 +60029,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-24",
       "Artículo 24. Difusión específica."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title6",
+      "art-63",
+      "Artículo 63. Desarrollo y promoción de los productos al"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title6",
+      "art-66",
+      "Artículo 66. Fomento de la calidad diferenciada."
+    ],
+    [
+      "BOE-A-2025-2146",
+      "title3",
+      "art-26",
+      "Artículo 26. Difusión."
     ]
   ],
   "electromovilidad": [
@@ -61527,6 +61917,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-16",
       "Artículo 16. Competencias de los cabildos insulares."
+    ],
+    [
+      "BOE-A-1998-23234",
+      "title5",
+      "art-56",
+      "Artículo 56. Función interventora."
     ]
   ],
   "electoras": [
@@ -61855,6 +62251,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por la prestación de servicios de aná"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-179",
+      "Artículo 179. Cuota."
     ]
   ],
   "electroforesis": [
@@ -63285,6 +63687,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-3",
       "Artículo 3. Procedimiento de análisis de mercado."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "elastica": [
@@ -63863,6 +64271,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-3",
       "Artículo 3. Empleos."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-47",
+      "Artículo 47. Tarifas."
     ]
   ],
   "electroportatil": [
@@ -64025,6 +64439,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "electrogeno": [
@@ -64693,6 +65119,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-65",
       "Artículo 65. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-179",
+      "Artículo 179. Cuota."
     ]
   ],
   "elencos": [
@@ -64717,6 +65149,44 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por la prestación de servicios de aná"
+    ]
+  ],
+  "electrosoldadas": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
+    ]
+  ],
+  "electrosoldada": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
+    ]
+  ],
+  "electrofisicas": [
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-179",
+      "Artículo 179. Cuota."
+    ]
+  ],
+  "elantxobe": [
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-235",
+      "Artículo 235. Tasa por ocupación privativa y utilizació"
     ]
   ]
 };

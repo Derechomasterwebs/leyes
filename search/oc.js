@@ -10177,6 +10177,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-121",
       "Artículo 121. Actuaciones impulsadas por la Xunta de Ga"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title6",
+      "art-62",
+      "Artículo 62. Fomento de la formación, el desarrollo tec"
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title4",
+      "art-39",
+      "Artículo 39."
+    ],
+    [
+      "BOE-A-2003-11271",
+      "title2",
+      "art-7",
+      "Artículo 7. De la formación para el empleo."
+    ],
+    [
+      "BOE-A-2003-11271",
+      "title6",
+      "art-19",
+      "Artículo 19. De la red de Centros Públicos."
     ]
   ],
   "ocupaciones": [
@@ -12397,6 +12421,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-51-octies",
       "Artículo 51 octies. Funciones del Pleno y de la persona"
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-14-septies",
+      "Artículo 14 septies. Deducción por gastos de formación "
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-14-octies",
+      "Artículo 14 octies. Deducción para contribuyentes que t"
+    ],
+    [
+      "BOE-A-1998-23234",
+      "title7",
+      "art-67-octies",
+      "Artículo 67 octies. Tramitación urgente."
     ]
   ],
   "ocupados": [
@@ -14929,6 +14971,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title8",
       "art-176",
       "Artículo 176. Excedencia por cuidado de familiares."
+    ],
+    [
+      "BOE-A-2011-2544",
+      "title4",
+      "art-79",
+      "Artículo 79. Personal directivo."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-14-ter-2",
+      "Artículo 14 terdecies. Deducción por emancipación de jó"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-81",
+      "Artículo 81. Medidas de publicidad."
     ]
   ],
   "ocupe": [
@@ -16397,6 +16457,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-71",
       "Artículo 71. Tipología de venta ambulante o no sedentar"
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title2",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-28",
+      "Artículo 28. Venta ocasional."
     ]
   ],
   "ochenta": [
@@ -17985,6 +18057,36 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title6",
+      "art-68",
+      "Artículo 68. Infracciones imputables a altos cargos y a"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-81",
+      "Artículo 81. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title6",
+      "art-39",
+      "Artículo 39. Itinerarios de vivienda y movilidad geográ"
+    ],
+    [
+      "BOE-A-2015-8272",
+      "title1",
+      "art-2",
+      "Artículo 2. Actividades e instalaciones potencialmente "
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-43",
+      "Artículo 43. Clasificación."
     ]
   ],
   "ocurra": [
@@ -21055,6 +21157,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title8",
       "art-169",
       "Artículo 169. Reingreso al servicio activo."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-30",
+      "Artículo 30. Suspensión o baja obligatoria de la person"
+    ],
+    [
+      "BOE-A-2020-615",
+      "title2",
+      "art-103",
+      "Artículo 103. Objeto y normas generales."
     ]
   ],
   "ocasionar": [
@@ -22091,6 +22205,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-58-novies",
       "Artículo 58 novies. Seguimiento y control de la activid"
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-14",
+      "Artículo 14. Información institucional, organizativa y "
     ]
   ],
   "ocasiono": [
@@ -22227,6 +22347,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-65-bis",
       "Artículo 65 bis. Control de las obligaciones materiales"
+    ],
+    [
+      "BOE-A-2016-8345",
+      "title4",
+      "art-14",
+      "Artículo 14. Instrucción."
     ]
   ],
   "ocupa": [
@@ -23815,6 +23941,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-76",
       "Artículo 76. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-57",
+      "Artículo 57. Red dotacional de sistemas locales."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title7",
+      "art-50",
+      "Artículo 50. Derechos de realojo y retorno."
     ]
   ],
   "oculten": [
@@ -26761,6 +26899,48 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-81",
       "Artículo 81. Causas."
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title4",
+      "art-53-bis",
+      "Artículo 53 bis."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title4",
+      "art-118",
+      "Artículo 118. Enajenaciones gratuitas o por debajo de v"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-188",
+      "Artículo 188. Ocupación directa de terrenos destinados "
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-230",
+      "Artículo 230. Tasa T-5. Embarcaciones de listas sexta y"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-235",
+      "Artículo 235. Tasa por ocupación privativa y utilizació"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title4",
+      "art-18",
+      "Artículo 18. Enajenación directa y enajenaciones gratui"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title6",
+      "art-26",
+      "Artículo 26. Precio y renta o canon en posteriores tran"
     ]
   ],
   "ocde": [
@@ -27789,6 +27969,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-51",
       "Artículo 51. Garantías."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title3",
+      "art-27",
+      "Artículo 27. Juego de la tómbola."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-11",
+      "Artículo 11. Criterios generales de publicación."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title2",
+      "art-118",
+      "Artículo 118. Régimen de adjudicación o cesión."
     ]
   ],
   "ocasionalmente": [
@@ -29003,6 +29201,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-9",
       "Artículo 9. Uniformidad."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title3",
+      "art-161",
+      "Artículo 161. Descalificación de la cooperativa."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-44",
+      "Artículo 44. Concepto."
     ]
   ],
   "ocasionan": [
@@ -29665,6 +29875,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-65",
       "Artículo 65. Destino y ocupación."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title2",
+      "art-12",
+      "Artículo 12. Consejo Alimentario de Galicia."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title5",
+      "art-23",
+      "Artículo 23. Alojamientos dotacionales."
     ]
   ],
   "ocuparen": [
@@ -30853,6 +31075,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-80-bis",
       "Artículo 80 bis. Colaboración entre administraciones."
+    ],
+    [
+      "BOE-A-2010-14848",
+      "title4",
+      "art-22",
+      "Artículo 22. Atención de urgencia."
     ]
   ],
   "ocasionada": [
@@ -31557,6 +31785,114 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-8755",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas de continuidad respecto de la puest"
+    ],
+    [
+      "BOE-A-2020-8755",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas de continuidad respecto de la habil"
+    ],
+    [
+      "BOE-A-2020-7442",
+      "title1",
+      "art-1",
+      "Artículo 1. Ampliación de los plazos para la presentaci"
+    ],
+    [
+      "BOE-A-2020-7442",
+      "title1",
+      "art-2",
+      "Artículo 2. Ampliación del plazo para solicitar la prór"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title1",
+      "art-3",
+      "Artículo 3. Programas de subvenciones."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-16",
+      "Artículo 16. Requisitos específicos de las personas ben"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-19",
+      "Artículo 19. Plazo de presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-24",
+      "Artículo 24. Objeto."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-27",
+      "Artículo 27. Personas destinatarias de las ayudas y con"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-35",
+      "Artículo 35. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-38",
+      "Artículo 38. Importe y pago de las ayudas."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-40",
+      "Artículo 40. Plazo de presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-41",
+      "Artículo 41. Documentación que debe acompañar a la soli"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-42",
+      "Artículo 42. Obligaciones."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-43",
+      "Artículo 43. Incumplimiento de las condiciones y de las"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-47",
+      "Artículo 47. Requisitos específicos de las personas ben"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-56",
+      "Artículo 56. Objeto y Ámbito de aplicación."
     ]
   ],
   "ocultando": [
@@ -31769,6 +32105,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-36",
       "Artículo 36. Causas de reintegro."
+    ],
+    [
+      "BOE-A-1995-11843",
+      "title1",
+      "art-14",
+      "Artículo 14. De las infracciones administrativas y de l"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-78",
+      "Artículo 78. Causas de pérdida del derecho al cobro y d"
     ]
   ],
   "ocultado": [
@@ -32853,6 +33201,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos para su titularidad."
+    ],
+    [
+      "BOE-A-2022-951",
+      "title4",
+      "art-43",
+      "Artículo 43. Contenido de la autorización ambiental int"
     ]
   ],
   "ocupaba": [
@@ -33053,6 +33407,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-12",
       "Artículo 12. Funcionarización de personal laboral."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title6",
+      "art-34",
+      "Artículo 34. Derecho de realojo en supuestos de desaloj"
     ]
   ],
   "ocurrido": [
@@ -34175,6 +34535,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-53",
       "Artículo 53. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title6",
+      "art-68",
+      "Artículo 68. Infracciones imputables a altos cargos y a"
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title7",
+      "art-102",
+      "Artículo 102. Tipificación de las infracciones."
     ]
   ],
   "ocasionara": [
@@ -34555,6 +34927,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-42",
       "Artículo 42. Tasa por inspecciones y controles sanitari"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-67",
+      "Artículo 67. Cuota tributaria de la tasa por inspeccion"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-63",
+      "Artículo 63. Solicitudes y plazo de presentación."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-170",
+      "Artículo 170. Cuota tributaria."
     ]
   ],
   "ochoa": [
@@ -34601,6 +34991,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-29",
+      "Artículo 29. Juegos de loterías y boletos."
     ]
   ],
   "ocuparse": [
@@ -35025,6 +35421,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title15",
       "art-529-6",
       "Artículo 529 octodecies. Remuneración de los consejeros"
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-14-6",
+      "Artículo 14 octodecies. Deducción por inversión en la a"
     ]
   ],
   "oceanograficas": [
@@ -37005,6 +37407,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-28",
       "Artículo 28. Igualdad y no discriminación en el acceso "
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title10",
+      "art-84",
+      "Artículo 84. Infracciones graves."
     ]
   ],
   "occurring": [
@@ -38443,6 +38851,14 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "ocluido": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ]
 };

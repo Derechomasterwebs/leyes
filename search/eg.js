@@ -398,5 +398,13 @@ window.BOE_SEARCH_SHARDS["eg"] = {
       "art-65",
       "Artículo 65. Deducción por inversiones en películas cin"
     ]
+  ],
+  "ega": [
+    [
+      "BOE-A-2025-8489",
+      "title6",
+      "art-68",
+      "Artículo 68. Cuota."
+    ]
   ]
 };

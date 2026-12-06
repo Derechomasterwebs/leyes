@@ -3027,6 +3027,24 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title5",
       "art-56",
       "Artículo 56. Infracciones de carácter disciplinario."
+    ],
+    [
+      "BOE-A-2011-2544",
+      "title3",
+      "art-42",
+      "Artículo 42. Fase intermedia."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title10",
+      "art-84",
+      "Artículo 84. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title10",
+      "art-85",
+      "Artículo 85. Infracciones leves."
     ]
   ],
   "omitido": [
@@ -3683,6 +3701,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title2",
       "art-77",
       "Artículo 77. Procedimiento para el ejercicio del derech"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title4",
+      "art-126",
+      "Artículo 126. Notificación a la administración de la tr"
     ]
   ],
   "omitida": [
@@ -3799,6 +3823,18 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title2",
       "art-31",
       "Artículo 31. Acceso parcial."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-29",
+      "Artículo 29. Acceso parcial."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-102",
+      "Artículo 102. Revisión de los planes de ordenación urba"
     ]
   ],
   "omite": [
@@ -3977,6 +4013,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title3",
       "art-49",
       "Artículo 49. Registro de Actividades de Altos Cargos y "
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-29",
+      "Artículo 29. Acceso parcial."
     ]
   ],
   "omita": [
@@ -4203,6 +4245,18 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title5",
       "art-10",
       "Artículo 10. Ajustes para determinar las ganancias o pé"
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title7",
+      "art-100",
+      "Artículo 100. Suspensión del expediente."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title6",
+      "art-239",
+      "Artículo 239. Infracciones en materia de patrimonios pú"
     ]
   ],
   "omitirse": [
@@ -4433,6 +4487,18 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title4",
       "art-41",
       "Artículo 41. Medidas preventivas durante el procedimien"
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title6",
+      "art-55",
+      "Artículo 55. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-30",
+      "Artículo 30. Procedimiento para el acceso a la informac"
     ]
   ],
   "omfn": [
@@ -4795,6 +4861,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title1",
       "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
       "Artículo primero. Modificación del articulado de la Ley"
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title7",
+      "art-102",
+      "Artículo 102. Omisiones."
     ]
   ],
   "omitirlos": [
@@ -4981,6 +5053,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title1",
       "art-16",
       "Artículo 16. Plazos."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title5",
+      "art-113",
+      "Artículo 113. Órganos competentes."
     ]
   ],
   "omnivoros": [

@@ -445,6 +445,24 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title3",
       "art-113",
       "Artículo 113. Desarrollo."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title2",
+      "art-9",
+      "Artículo 9. Pago."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title2",
+      "art-20",
+      "Artículo 20. Pago."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title3",
+      "art-21",
+      "Artículo 21. Pago."
     ]
   ],
   "cheques": [
@@ -849,6 +867,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title2",
       "art-23",
       "Artículo 23. Ingresos y medios de pago."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title6",
+      "art-91",
+      "Artículo 91. Ingresos y medios de pago."
     ]
   ],
   "chipre": [
@@ -2559,6 +2583,24 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-103",
+      "Artículo 103. Tarifas."
     ]
   ],
   "chera": [
@@ -3393,6 +3435,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title3",
       "art-45",
       "Artículo 45. Régimen de intervenciones en el entorno de"
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-76",
+      "Artículo 76. Patrimonio Histórico-Industrial."
     ]
   ],
   "chequeos": [
@@ -4451,6 +4499,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title4",
       "art-21",
       "Artículo 21. Coeducación."
+    ],
+    [
+      "BOE-A-2020-8751",
+      "title5",
+      "art-30",
+      "Artículo 30. Finalidad."
     ]
   ],
   "chicos": [
@@ -4465,6 +4519,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title4",
       "art-21",
       "Artículo 21. Coeducación."
+    ],
+    [
+      "BOE-A-2020-8751",
+      "title5",
+      "art-30",
+      "Artículo 30. Finalidad."
     ]
   ],
   "chica": [
@@ -4757,6 +4817,52 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title2",
       "art-38",
       "Artículo 38. Interacciones informales."
+    ]
+  ],
+  "chemin": [
+    [
+      "BOE-A-2023-19355",
+      "title3",
+      "art-21",
+      "Artículo 21. Juegos de casinos."
+    ]
+  ],
+  "chatelier": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
+    ]
+  ],
+  "churrerias": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-103",
+      "Artículo 103. Tarifas."
+    ]
+  ],
+  "chorreo": [
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-234",
+      "Artículo 234. T-9. Servicios diversos."
+    ]
+  ],
+  "chalets": [
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-44",
+      "Artículo 44. Concepto."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-53",
+      "Artículo 53. Las viviendas para uso turístico: concepto"
     ]
   ]
 };

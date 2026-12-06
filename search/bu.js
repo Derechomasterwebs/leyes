@@ -7477,6 +7477,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title8",
       "art-102",
       "Artículo 102. Definición."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-148-bis",
+      "Artículo 148 bis. Hecho imponible."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-148-3",
+      "Artículo 148 quinto. Tarifas."
     ]
   ],
   "bursatil": [
@@ -11027,6 +11039,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title5",
       "art-76",
       "Artículo 76. Finalidad y objetivos de la planificación "
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title2",
+      "art-9",
+      "Artículo 9. Funciones de la Agencia Gallega de la Calid"
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title2",
+      "art-4",
+      "Artículo 4. La política turística."
     ]
   ],
   "buscaran": [
@@ -11161,6 +11185,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-31",
       "Artículo 31. Dispensa de requisitos."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title7",
+      "art-44",
+      "Artículo 44. Acciones en el patrimonio edificado existe"
     ]
   ],
   "burunduky": [
@@ -12039,6 +12069,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title7",
       "art-72",
       "Artículo 72. Hecho imponible."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-148-3",
+      "Artículo 148 quinto. Tarifas."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title6",
+      "art-81",
+      "Artículo 81. Cuota."
     ]
   ],
   "bucle": [
@@ -12157,6 +12199,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-12",
       "Artículo 12. Concepto."
+    ],
+    [
+      "BOE-A-2011-2544",
+      "title3",
+      "art-42",
+      "Artículo 42. Fase intermedia."
     ]
   ],
   "burocraticas": [
@@ -12597,6 +12645,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-58",
       "Artículo 58. Dominio en los portales web."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-11",
+      "Artículo 11. Criterios generales de publicación."
     ]
   ],
   "bullying": [
@@ -13531,6 +13585,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-6",
       "Artículo 6. Requisitos para solicitar los reconocimient"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title6",
+      "art-81",
+      "Artículo 81. Cuota."
     ]
   ],
   "buzones": [
@@ -13671,6 +13731,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-38",
       "Artículo 38. Interacciones informales."
+    ],
+    [
+      "BOE-A-2026-943",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de actuación."
     ]
   ],
   "bubalus": [
@@ -13923,6 +13989,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-56",
+      "Artículo 56. Tarifas."
     ]
   ],
   "burlata": [
@@ -14245,6 +14317,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-8",
       "Artículo 8. Lugares y espacios públicos o de uso públic"
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-46",
+      "Artículo 46. Concepto."
     ]
   ],
   "bufes": [
@@ -14349,6 +14427,50 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-35",
       "Artículo 35. Artes, medios y modalidades de pesca prohi"
+    ]
+  ],
+  "buxu": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-56",
+      "Artículo 56. Tarifas."
+    ]
+  ],
+  "butacas": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-103",
+      "Artículo 103. Tarifas."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-227",
+      "Artículo 227. Tasa T-2. Pasaje."
+    ]
+  ],
+  "buggy": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-156-4",
+      "Artículo 156 sexto. Hecho imponible."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-119",
+      "Artículo 119. Hecho imponible."
+    ]
+  ],
+  "buy": [
+    [
+      "BOE-A-2020-11046",
+      "title6",
+      "art-96",
+      "Artículo 96. Cuota líquida."
     ]
   ]
 };

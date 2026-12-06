@@ -6807,6 +6807,24 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title7",
       "art-80",
       "Artículo 80. Faltas graves."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title8",
+      "art-126",
+      "Artículo 126. Diligencias previas."
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title4",
+      "art-79",
+      "Artículo 79."
+    ],
+    [
+      "BOE-A-2022-951",
+      "title5",
+      "art-68",
+      "Artículo 68. Determinación del alcance de las evaluacio"
     ]
   ],
   "jefa": [
@@ -7037,6 +7055,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title4",
       "art-83",
       "Artículo 83. Procedimiento para la imposición de sancio"
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title4",
+      "art-27",
+      "Artículo 27. Delegaciones del alcalde o alcaldesa."
     ]
   ],
   "jergas": [
@@ -8219,6 +8243,24 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-57",
       "Artículo 57. Criterios generales."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title3",
+      "art-47",
+      "Artículo 47. Naturaleza y actuación."
+    ],
+    [
+      "BOE-A-2021-10673",
+      "title2",
+      "art-10",
+      "Artículo 10. Comisión de Reclamaciones de la Prestación"
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title5",
+      "art-28",
+      "Artículo 28. Fin de la vía administrativa."
     ]
   ],
   "jeringuillas": [
@@ -8403,6 +8445,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-18",
       "Artículo 18. Composición."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title11",
+      "art-220",
+      "Artículo 220. Hecho imponible."
     ]
   ],
   "jerarquizacion": [
@@ -8569,6 +8617,14 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title6",
       "art-70",
       "Artículo 70. Protección del patrimonio cultural inmater"
+    ]
+  ],
+  "jerarquiza": [
+    [
+      "BOE-A-1999-23410",
+      "title5",
+      "art-46-ter",
+      "Artículo 46 ter. Planificación económica."
     ]
   ]
 };

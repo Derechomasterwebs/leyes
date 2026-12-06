@@ -2959,6 +2959,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-4",
       "Artículo 4. Ámbito de la competencia urbanística."
+    ],
+    [
+      "BOE-A-2025-2146",
+      "title1",
+      "art-5",
+      "Artículo 5. Calidad estadística."
     ]
   ],
   "unicamente": [
@@ -15673,6 +15679,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-82",
       "Artículo 82. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-2544",
+      "title2",
+      "art-10",
+      "Artículo 10. Encomiendas a otras entidades."
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title1",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-21",
+      "Artículo 21. Personas socias de trabajo."
     ]
   ],
   "unilaterales": [
@@ -16165,6 +16189,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-125",
       "Artículo 125. Proyecto de compensación."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-44",
+      "Artículo 44. Criterios para la reparcelación."
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title6",
+      "art-30",
+      "Artículo 30. Hoteles en régimen de condominio."
     ]
   ],
   "uniendose": [
@@ -16305,6 +16341,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-85",
       "Artículo 85. Actas."
+    ],
+    [
+      "BOE-A-2011-2544",
+      "title2",
+      "art-20",
+      "Artículo 20. Actas."
     ]
   ],
   "uniones": [
@@ -18497,6 +18539,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-8",
       "Artículo 8. Obligaciones."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title2",
+      "art-4",
+      "Artículo 4. La política turística."
     ]
   ],
   "unanimidad": [
@@ -19201,6 +19249,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-21",
       "Artículo 21. Normas específicas de gestión de la regene"
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-35",
+      "Artículo 35. Convocatoria."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-44",
+      "Artículo 44. Criterios para la reparcelación."
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title5",
+      "art-26",
+      "Artículo 26. Procedimiento abreviado de aprobación conv"
     ]
   ],
   "unidas": [
@@ -21535,6 +21601,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2025-590",
+      "title2",
+      "art-6",
+      "Artículo 6. Pluralidad y universalidad culturales."
     ]
   ],
   "unificacion": [
@@ -22227,6 +22299,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-12",
       "Artículo 12. Concepto."
+    ],
+    [
+      "BOE-A-2003-13618",
+      "title4",
+      "art-33",
+      "Artículo 33. Coordinación."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-109",
+      "Artículo 109. Tarifas."
+    ],
+    [
+      "BOE-A-2002-7771",
+      "title3",
+      "art-15",
+      "Artículo 15. Relaciones con las empresas privadas."
+    ],
+    [
+      "BOE-A-2022-951",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "unitario": [
@@ -25791,6 +25887,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title2",
+      "art-24",
+      "Artículo 24. Procedimiento de inclusión en el Inventari"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-230",
+      "Artículo 230. Tasa T-5. Embarcaciones de listas sexta y"
     ]
   ],
   "unido": [
@@ -29071,6 +29179,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title8",
       "art-96",
       "Artículo 96. Uniformidad."
+    ],
+    [
+      "BOE-A-2003-13618",
+      "title4",
+      "art-33",
+      "Artículo 33. Coordinación."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-118",
+      "Artículo 118. Cuota."
     ]
   ],
   "univoca": [
@@ -29151,6 +29271,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-61",
       "Artículo 61. Inventario de información administrativa."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones generales."
     ]
   ],
   "undecimo": [
@@ -29561,6 +29687,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-19",
       "Artículo 19. Investigación de la titularidad."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-60-9",
+      "Artículo 60 undécimo. Exenciones."
     ]
   ],
   "unifamiliares": [
@@ -30043,6 +30175,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-49",
       "Artículo 49. Áreas de rehabilitación integral."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-168",
+      "Artículo 168. Tarifa."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-53",
+      "Artículo 53. Las viviendas para uso turístico: concepto"
     ]
   ],
   "unir": [
@@ -30419,6 +30563,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title11",
       "art-112-undecies",
       "Artículo 112 undecies. Daños irreparables por infraccio"
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-14-undecies",
+      "Artículo 14 undecies. Deducción por adquisición de vehí"
     ]
   ],
   "unvicies": [
@@ -35561,6 +35711,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-160",
       "Artículo 160. Contenido de la Cuenta General de la Comu"
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title7",
+      "art-102",
+      "Artículo 102. Omisiones."
     ]
   ],
   "unidos": [
@@ -36639,6 +36795,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-72",
       "Artículo 72. Terminación."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title7",
+      "art-102",
+      "Artículo 102. Omisiones."
     ]
   ],
   "unipersonal": [
@@ -38651,6 +38813,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-57",
+      "Artículo 57. Definiciones."
     ]
   ],
   "unicliente": [
@@ -39149,6 +39317,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-49",
       "Artículo 49. Educación infantil 0-3."
+    ],
+    [
+      "BOE-A-2010-14848",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
     ]
   ],
   "uns": [
@@ -40391,6 +40565,14 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-150",
       "Artículo 150. Denuncia."
+    ]
+  ],
+  "unibasq": [
+    [
+      "BOE-A-2025-8489",
+      "title6",
+      "art-87",
+      "Artículo 87. Hecho imponible."
     ]
   ]
 };

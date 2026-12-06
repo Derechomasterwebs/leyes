@@ -2549,6 +2549,18 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title3",
       "art-45",
       "Artículo 45. Régimen de intervenciones en el entorno de"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-39-3",
+      "Artículo 39 quinto. Tarifa."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
     ]
   ],
   "bloqueada": [
@@ -4965,6 +4977,42 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title6",
       "art-84",
       "Artículo 84. Infracciones leves."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title2",
+      "art-12",
+      "Artículo 12. Medidas para mejorar la gestión de las agu"
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title2",
+      "art-17",
+      "Artículo 17. Objetivos en la prestación de los servicio"
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title2",
+      "art-20",
+      "Artículo 20. De la calidad de los servicios."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-33",
+      "Artículo 33. Hecho imponible."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-51",
+      "Artículo 51. Hecho imponible."
     ]
   ],
   "blandas": [
@@ -4997,6 +5045,18 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title3",
       "art-42",
       "Artículo 42. Tipos de actividades."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "blancos": [
@@ -5077,6 +5137,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title4",
       "art-69",
       "Artículo 69. Otros instrumentos, medios y procedimiento"
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title3",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "bloquearan": [
@@ -5241,6 +5307,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "art-5",
       "Artículo 5. Solicitudes con una o varias propuestas de "
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title3",
+      "art-19",
+      "Artículo 19. Trazabilidad."
     ]
   ],
   "blas": [
@@ -5909,6 +5981,18 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title8",
       "art-212",
       "Artículo 212. Obras y usos terminados, sin licencia o s"
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-39",
+      "Artículo 39. Base liquidable de la parte variable de la"
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-57",
+      "Artículo 57. Base liquidable en los usos urbanos."
     ]
   ],
   "blastocito": [
@@ -5987,6 +6071,42 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación de la ley."
+    ]
+  ],
+  "blpc": [
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-39",
+      "Artículo 39. Base liquidable de la parte variable de la"
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-57",
+      "Artículo 57. Base liquidable en los usos urbanos."
+    ]
+  ],
+  "black": [
+    [
+      "BOE-A-2023-19355",
+      "title3",
+      "art-21",
+      "Artículo 21. Juegos de casinos."
+    ]
+  ],
+  "blaine": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ]
 };

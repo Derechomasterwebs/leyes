@@ -49,6 +49,12 @@ window.BOE_SEARCH_SHARDS["sm"] = {
       "title3",
       "art-56",
       "Artículo 56. Tasa por derechos de examen."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title13",
+      "art-243",
+      "Artículo 243. Cuota."
     ]
   ],
   "sms": [

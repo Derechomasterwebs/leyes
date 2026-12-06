@@ -32,5 +32,13 @@ window.BOE_SEARCH_SHARDS["wh"] = {
       "art-3-30",
       "Artículo 3.7-5 Cuota íntegra."
     ]
+  ],
+  "wheel": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
+    ]
   ]
 };

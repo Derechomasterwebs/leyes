@@ -511,6 +511,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-69",
       "Artículo 69. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-15",
+      "Artículo 15. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title3",
+      "art-17",
+      "Artículo 17. Elementos cuantitativos de la tasa."
     ]
   ],
   "iran": [
@@ -3455,6 +3467,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-153",
       "Artículo 153. Órgano competente."
+    ],
+    [
+      "BOE-A-2011-2544",
+      "title2",
+      "art-5",
+      "Artículo 5. Ejercicio de la competencia."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title6",
+      "art-204",
+      "Artículo 204. Funciones de garantía y protección de la "
     ]
   ],
   "irretroactividad": [
@@ -4089,6 +4113,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-1999-15799",
+      "title2",
+      "art-9",
+      "Artículo 9. Contenido de los informes de fiscalización."
     ]
   ],
   "irregularidades": [
@@ -6107,6 +6137,30 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-69",
       "Artículo 69. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title8",
+      "art-96",
+      "Artículo 96. Adopción."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title8",
+      "art-103",
+      "Artículo 103. Principios generales y calificación de la"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2002-977",
+      "title10",
+      "art-66",
+      "Artículo 66. Infracciones."
     ]
   ],
   "irrevocable": [
@@ -6717,6 +6771,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-7",
       "Artículo 7. Unidad de convivencia."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title5",
+      "art-96",
+      "Artículo 96. Procedimiento de concesión de las ayudas."
     ]
   ],
   "irrigacion": [
@@ -7275,6 +7335,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-46",
       "Artículo 46. Concesiones demaniales."
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-40",
+      "Artículo 40. Bonificaciones y exenciones."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title5",
+      "art-54",
+      "Artículo 54. Exenciones."
     ]
   ],
   "irroguen": [
@@ -8875,6 +8947,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "irrogados": [
@@ -8943,6 +9021,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title10",
       "art-161",
       "Artículo 161. Régimen jurídico del importe de los perju"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title10",
+      "art-80",
+      "Artículo 80. Incoación de diligencias."
     ]
   ],
   "irresponsables": [
@@ -9571,6 +9655,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title7",
       "art-44",
       "Artículo 44. Infracciones."
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title6",
+      "art-93",
+      "Artículo 93. Suspensión del funcionamiento de instalaci"
     ]
   ],
   "irrecuperable": [
@@ -9603,6 +9693,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-58",
       "Artículo 58. Requisitos y efectos de la declaración de "
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-34",
+      "Artículo 34. Ruina."
     ]
   ],
   "irr": [
@@ -9817,6 +9913,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-214",
       "Artículo 214."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title5",
+      "art-109",
+      "Artículo 109. Infracciones muy graves."
     ]
   ],
   "irradiado": [
@@ -10611,6 +10713,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-144",
       "Artículo 144. Condición de cooperativa como entidad sin"
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-70",
+      "Artículo 70. Distribución de excedentes."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-71",
+      "Artículo 71. Fondo de Reserva Obligatorio."
     ]
   ],
   "iris": [
@@ -10715,6 +10829,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-20",
       "Artículo 20. Publicidad."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores de las actuaciones en m"
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-5",
+      "Artículo 5. Publicidad, promoción, patrocinio y comunic"
     ]
   ],
   "irrepartibles": [
@@ -10759,6 +10885,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-9",
       "Artículo 9. Causas de pérdida de la condición de cooper"
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-89",
+      "Artículo 89. Transformación de cooperativas."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title3",
+      "art-159",
+      "Artículo 159. Infracciones cooperativas."
     ]
   ],
   "irreemplazable": [
@@ -11073,6 +11211,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title12",
       "art-215",
       "Artículo 215. Modificación del Decreto 142/2010 (Carter"
+    ],
+    [
+      "BOE-A-2020-8751",
+      "title2",
+      "art-3",
+      "Artículo 3. Cuantía de la prestación."
     ]
   ],
   "irredimibilidad": [
@@ -11141,6 +11285,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title12",
       "art-170",
       "Artículo 170. Faltas leves."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title8",
+      "art-108",
+      "Artículo 108. Infracciones graves."
     ]
   ],
   "irrepartibilidad": [

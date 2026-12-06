@@ -10131,6 +10131,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-17",
       "Artículo 17. Requisitos de los locales."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title8",
+      "art-108",
+      "Artículo 108. Infracciones graves."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "huida": [
@@ -11067,6 +11085,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-53",
       "Artículo 53. Limitación del derecho de huelga."
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title4",
+      "art-67",
+      "Artículo 67."
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title4",
+      "art-77",
+      "Artículo 77."
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title4",
+      "art-83",
+      "Artículo 83."
     ]
   ],
   "huespedes": [
@@ -11631,6 +11667,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-70",
       "Artículo 70. Protección y conservación de las especies "
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title3",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "humanitaria": [
@@ -12625,6 +12667,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title7",
       "art-79",
       "Artículo 79. Faltas muy graves."
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title4",
+      "art-83",
+      "Artículo 83."
     ]
   ],
   "humanitarias": [
@@ -13853,6 +13901,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-29",
       "Artículo 29. Autorizaciones especiales."
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title6",
+      "art-43",
+      "Artículo 43."
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title6",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "humanidades": [
@@ -14531,6 +14591,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-70",
       "Artículo 70. Requisitos para la tramitación de subvenci"
+    ],
+    [
+      "BOE-A-1995-11843",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales y procedimientos de co"
+    ],
+    [
+      "BOE-A-1998-23234",
+      "title7",
+      "art-67-quater",
+      "Artículo 67 quater. Procedimiento de concesión."
     ]
   ],
   "humanidad": [
@@ -16325,6 +16397,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-52",
       "Artículo 52. Determinaciones sobre desarrollo sostenibl"
+    ],
+    [
+      "BOE-A-2010-14848",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
     ]
   ],
   "humanisticos": [
@@ -17747,6 +17825,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-81",
       "Artículo 81. Modificación de la cubierta vegetal y dive"
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title2",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-72",
+      "Artículo 72. Plan especial de protección y conservación"
     ]
   ],
   "hulla": [
@@ -17859,6 +17949,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-4",
       "Artículo 4. Cumplimentación de los formularios RSA."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title8",
+      "art-108",
+      "Artículo 108. Infracciones graves."
     ]
   ],
   "huecos": [
@@ -18059,6 +18155,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-20",
       "Artículo 20. Condiciones especiales de la solicitud de "
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-95",
+      "Artículo 95. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "hungria": [
@@ -19231,6 +19339,78 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-5",
       "Artículo 5. Desarrollo de indicadores cuantitativos."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones generales."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title6",
+      "art-65",
+      "Artículo 65. Contratación pública de productos alimenti"
+    ],
+    [
+      "BOE-A-2025-590",
+      "title2",
+      "art-14",
+      "Artículo 14. Igualdad de género y visibilización."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-16",
+      "Artículo 16. Información de relevancia jurídica."
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title3",
+      "art-17",
+      "Artículo 17. Fomento de la inscripción en el registro d"
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title3",
+      "art-20",
+      "Artículo 20. Compra y contratación pública verde."
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title3",
+      "art-21",
+      "Artículo 21. Fiscalidad ambiental."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2022-951",
+      "title6",
+      "art-83",
+      "Artículo 83. Huella ambiental."
+    ],
+    [
+      "BOE-A-2022-951",
+      "title9",
+      "art-106",
+      "Artículo 106. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title3",
+      "art-11",
+      "Artículo 11. Incentivos en edificabilidad."
     ]
   ],
   "hurtados": [
@@ -19263,6 +19443,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-99",
       "Artículo 99. Régimen de los valores representativos de "
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title4",
+      "art-38",
+      "Artículo 38. Beneficios."
     ]
   ],
   "humillantes": [
@@ -19399,6 +19585,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-44",
       "Artículo 44. Tasa por servicios de extinción de incendi"
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-23",
+      "Artículo 23. Exenciones."
     ]
   ],
   "humillante": [
@@ -19503,6 +19695,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-28",
       "Artículo 28. Igualdad y no discriminación en el acceso "
+    ],
+    [
+      "BOE-A-2003-13618",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
     ]
   ],
   "huertas": [
@@ -19741,6 +19939,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-227",
       "Artículo 227. Competencia para autorizar construcciones"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-95",
+      "Artículo 95. Tarifas."
     ]
   ],
   "hules": [
@@ -20137,6 +20341,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "huyen": [
@@ -20245,6 +20461,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-33",
       "Artículo 33. Incumplimiento de la obligación de elimina"
+    ],
+    [
+      "BOE-A-2003-13618",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
     ]
   ],
   "huerfana": [
@@ -20441,6 +20663,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "humedal": [
@@ -20967,6 +21195,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-79",
       "Artículo 79. Coordinación de otros dispositivos asisten"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-67",
+      "Artículo 67. Cuota tributaria de la tasa por inspeccion"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-170",
+      "Artículo 170. Cuota tributaria."
     ]
   ],
   "huevo": [
@@ -21837,6 +22077,14 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-35",
       "Artículo 35. Artes, medios y modalidades de pesca prohi"
+    ]
+  ],
+  "hubbard": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ]
 };

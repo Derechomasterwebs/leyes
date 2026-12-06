@@ -2903,6 +2903,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-4",
       "Artículo 4. Clases de carreteras."
+    ],
+    [
+      "BOE-A-2011-2544",
+      "title4",
+      "art-46",
+      "Artículo 46. Principios básicos."
     ]
   ],
   "duplicidad": [
@@ -3427,6 +3433,42 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-11",
       "Artículo 11. Eficacia de los procesos de participación "
+    ],
+    [
+      "BOE-A-1999-15799",
+      "title4",
+      "art-25",
+      "Artículo 25. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title4",
+      "art-29",
+      "Artículo 29. Fines."
+    ],
+    [
+      "BOE-A-2022-951",
+      "title5",
+      "art-68",
+      "Artículo 68. Determinación del alcance de las evaluacio"
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title3",
+      "art-14",
+      "Artículo 14. Competencias de las entidades locales. Pri"
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title3",
+      "art-16",
+      "Artículo 16. Cláusula universal de competencias municip"
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title3",
+      "art-18",
+      "Artículo 18. Atribución de competencias municipales pro"
     ]
   ],
   "duplicidades": [
@@ -4047,6 +4089,36 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios de actuación."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-11",
+      "Artículo 11. Criterios generales de publicación."
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title2",
+      "art-11",
+      "Artículo 11. Registro de entidades locales."
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title3",
+      "art-16",
+      "Artículo 16. Cláusula universal de competencias municip"
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title3",
+      "art-22",
+      "Artículo 22. Delegación de competencias."
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title8",
+      "art-100",
+      "Artículo 100. Convenios de cooperación."
     ]
   ],
   "duplo": [
@@ -7105,6 +7177,126 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-43",
+      "Artículo 43. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-47-bis",
+      "Artículo 47 bis. Hecho imponible."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-47-3",
+      "Artículo 47 quinto. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-47-4",
+      "Artículo 47 sexto. Exenciones y Bonificaciones."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-48",
+      "Artículo 48. Hecho imponible."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-51",
+      "Artículo 51. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-113",
+      "Artículo 113. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-122",
+      "Artículo 122. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-156-2",
+      "Artículo 156 cuarto. Tarifas."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title6",
+      "art-65",
+      "Artículo 65. Hecho imponible."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title6",
+      "art-66",
+      "Artículo 66. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title6",
+      "art-70",
+      "Artículo 70. Hecho imponible."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title6",
+      "art-71",
+      "Artículo 71. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title6",
+      "art-73",
+      "Artículo 73. Cuota."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title6",
+      "art-78",
+      "Artículo 78. Hecho imponible."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title6",
+      "art-91",
+      "Artículo 91. Hecho imponible."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title6",
+      "art-92",
+      "Artículo 92. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title6",
+      "art-94",
+      "Artículo 94. Cuota."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title6",
+      "art-95",
+      "Artículo 95. Exenciones."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-104",
+      "Artículo 104. Cuota."
     ]
   ],
   "duda": [
@@ -7929,6 +8121,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-96",
       "Artículo 96. Admisión de participantes."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title2",
+      "art-146",
+      "Artículo 146. Objeto y características."
     ]
   ],
   "duren": [
@@ -9209,6 +9407,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 9/2001, de 17 de jul"
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-14-bis",
+      "Artículo 14 bis. Deducción por gastos de descendientes "
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-14-duodecies",
+      "Artículo 14 duodecies. Deducción por el cuidado de desc"
     ]
   ],
   "duotricies": [
@@ -10399,6 +10609,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios de gestión de los servicios de a"
+    ],
+    [
+      "BOE-A-1995-11843",
+      "title1",
+      "art-6",
+      "Artículo 6. De las bases reguladoras."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-60-10",
+      "Artículo 60 duodécimo. Hecho imponible."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title3",
+      "art-22",
+      "Artículo 22. Recaudación."
     ]
   ],
   "duraran": [
@@ -12991,6 +13219,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title6",
       "art-51",
       "Artículo 51. Normas de aplicación directa para las inst"
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title6",
+      "art-80",
+      "Artículo 80. Responsables."
     ]
   ],
   "duplicaran": [
@@ -13709,6 +13943,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title8",
       "art-192",
       "Artículo 192. Fomento de la reforestación."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-37",
+      "Artículo 37. Suspensión cautelar de intervenciones."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-30",
+      "Artículo 30. Suspensión o baja obligatoria de la person"
     ]
   ],
   "dura": [
@@ -13903,6 +14149,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-13",
       "Artículo 13. Venta en puestos en la vía pública."
+    ],
+    [
+      "BOE-A-1984-5399",
+      "title2",
+      "art-46",
+      "Art. 46."
     ]
   ],
   "durabilidad": [
@@ -14291,6 +14543,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-18",
       "Artículo 18. Centralización y coordinación del endeudam"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title1",
+      "art-3",
+      "Artículo 3. Principio de desarrollo sostenible."
     ]
   ],
   "duales": [
@@ -15301,6 +15559,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-58",
       "Artículo 58. Dominio en los portales web."
+    ],
+    [
+      "BOE-A-2025-2146",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios estadísticos."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-105",
+      "Artículo 105. Bonificaciones y recargos."
     ]
   ],
   "duque": [
@@ -16325,6 +16595,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title10",
       "art-47",
       "Artículo 47. Almacenamiento de líquidos de la subclase "
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "durum": [
@@ -16507,6 +16783,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-119",
       "Artículo 119. Retribución a la persona o entidad que os"
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title6",
+      "art-86",
+      "Artículo 86. Responsables."
     ]
   ],
   "ducado": [
@@ -16537,6 +16819,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-3-8",
       "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "durane": [

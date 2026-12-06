@@ -25,6 +25,12 @@ window.BOE_SEARCH_SHARDS["pt"] = {
       "title4",
       "art-5",
       "Artículo 5. Reducción de tarifas eléctricas de consumid"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-130",
+      "Artículo 130. Tarifas."
     ]
   ],
   "ptd": [

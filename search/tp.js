@@ -270,5 +270,25 @@ window.BOE_SEARCH_SHARDS["tp"] = {
       "art-7",
       "Artículo 7. Estructura general de los precios voluntari"
     ]
+  ],
+  "tph": [
+    [
+      "BOE-A-2015-8272",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-8272",
+      "title6",
+      "art-40",
+      "Artículo 40. Alcance de las medidas de recuperación de "
+    ],
+    [
+      "BOE-A-2015-8272",
+      "title6",
+      "art-41",
+      "Artículo 41. Alcance de las medidas de recuperación de "
+    ]
   ]
 };

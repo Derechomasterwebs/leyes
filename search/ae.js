@@ -5779,6 +5779,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-12",
       "Artículo 12. Hecho imponible."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title3",
+      "art-11",
+      "Artículo 11. Hecho imponible."
     ]
   ],
   "aeroportuarias": [
@@ -16759,6 +16765,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-3",
       "Artículo 3. Procedimiento para la tramitación de la com"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-20",
+      "Artículo 20. Documentación que debe acompañar a la soli"
     ]
   ],
   "aeronauticos": [
@@ -20579,6 +20591,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-5",
       "Artículo 5. Contenedores fabricados en otros Estados mi"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title4",
+      "art-39",
+      "Artículo 39. Protección de los términos referidos a la "
     ]
   ],
   "aerospacial": [
@@ -21227,6 +21245,28 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-12",
       "Artículo 12. Planes de acción del paisaje."
+    ]
+  ],
+  "aerostacion": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-156-4",
+      "Artículo 156 sexto. Hecho imponible."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-119",
+      "Artículo 119. Hecho imponible."
+    ]
+  ],
+  "aeruginosa": [
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-179",
+      "Artículo 179. Cuota."
     ]
   ]
 };

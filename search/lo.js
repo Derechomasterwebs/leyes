@@ -1617,6 +1617,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-98",
       "Artículo 98. Suelo empresarial."
+    ],
+    [
+      "BOE-A-2002-7771",
+      "title2",
+      "art-12-ter",
+      "Artículo 12 ter. Objetivos y funciones de la Oficina de"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-228",
+      "Artículo 228. Tasa T-3. Mercancías."
     ]
   ],
   "lograr": [
@@ -6505,6 +6517,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-68-bis",
       "Artículo 68 bis."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title2",
+      "art-4",
+      "Artículo 4. La política turística."
     ]
   ],
   "lotes": [
@@ -8035,6 +8053,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title7",
       "art-52",
       "Artículo 52. Del Registro de la huella de carbono de pr"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title3",
+      "art-27",
+      "Artículo 27. Sistema de certificación de la sostenibili"
     ]
   ],
   "localizara": [
@@ -8273,6 +8297,30 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-93",
       "Artículo 93. Política de seguridad de la información."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-16",
+      "Artículo 16. Información de relevancia jurídica."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-55",
+      "Artículo 55. Reglas específicas de la ordenación estruc"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-133",
+      "Artículo 133. Organización temporal de la ejecución."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title3",
+      "art-13",
+      "Artículo 13. Planes directores de un destino turístico."
     ]
   ],
   "logicos": [
@@ -9859,6 +9907,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-138",
       "Artículo 138. Supervisión continua del sector público i"
+    ],
+    [
+      "BOE-A-1998-23234",
+      "title5",
+      "art-56",
+      "Artículo 56. Función interventora."
     ]
   ],
   "logro": [
@@ -11237,6 +11291,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-58",
       "Artículo 58. Modificaciones."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-156-7",
+      "Artículo 156 noveno. Tarifas."
     ]
   ],
   "localizarse": [
@@ -11371,6 +11431,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-61",
       "Artículo 61. Cesión gratuita con transmisión de la prop"
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title4",
+      "art-54",
+      "Artículo 54. Contenido adicional para autorizaciones am"
+    ],
+    [
+      "BOE-A-2022-951",
+      "title4",
+      "art-43",
+      "Artículo 43. Contenido de la autorización ambiental int"
     ]
   ],
   "lonjas": [
@@ -11763,6 +11835,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title7",
       "art-73",
       "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-40",
+      "Artículo 40. Bonificaciones y exenciones."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-235",
+      "Artículo 235. Tasa por ocupación privativa y utilizació"
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title3",
+      "art-17",
+      "Artículo 17. Competencias propias de los municipios."
     ]
   ],
   "localizados": [
@@ -12221,6 +12311,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-154",
       "Artículo 154. Instrucción."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-61",
+      "Artículo 61. Patrimonio Arqueológico."
     ]
   ],
   "localizadas": [
@@ -12601,6 +12697,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title7",
       "art-87",
       "Artículo 87. Exclusiones."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title2",
+      "art-7",
+      "Artículo 7. Determinación de los entes públicos represe"
     ]
   ],
   "logra": [
@@ -12851,6 +12953,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-65",
       "Artículo 65. Permutas para eliminación de parcelas encl"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-142",
+      "Artículo 142. Actuaciones de las administraciones de la"
     ]
   ],
   "logisticas": [
@@ -13225,6 +13333,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-7",
       "Artículo 7. Clasificación."
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-26",
+      "Artículo 26. Hecho imponible."
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-40",
+      "Artículo 40. Bonificaciones y exenciones."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-228",
+      "Artículo 228. Tasa T-3. Mercancías."
     ]
   ],
   "logren": [
@@ -13805,6 +13931,36 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title3",
+      "art-26",
+      "Artículo 26. Juego de la rifa."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title4",
+      "art-38",
+      "Artículo 38. Limitaciones a la instalación de terminale"
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación de la ley."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title2",
+      "art-9",
+      "Artículo 9. Juegos autorizables."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-29",
+      "Artículo 29. Juegos de loterías y boletos."
     ]
   ],
   "logopedas": [
@@ -15141,6 +15297,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-11",
       "Artículo 11. Determinaciones."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title2",
+      "art-24",
+      "Artículo 24. Procedimiento de inclusión en el Inventari"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title6",
+      "art-218",
+      "Artículo 218. Servicios de inspección."
     ]
   ],
   "lograre": [
@@ -15771,6 +15939,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-5",
       "Artículo 5. Explanación, calzada y arcén."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
     ]
   ],
   "logros": [
@@ -17813,6 +17987,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title7",
       "art-84",
       "Artículo 84. Estudio de viabilidad."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title2",
+      "art-8",
+      "Artículo 8. Administraciones públicas titulares de infr"
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencia y procedimiento."
     ]
   ],
   "losas": [
@@ -18325,6 +18511,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title2",
+      "art-15",
+      "Artículo 15. Medidas de investigación e innovación tecn"
     ]
   ],
   "logran": [
@@ -18527,6 +18719,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-96",
       "Artículo 96. Gestión de los recursos tecnológicos del s"
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title6",
+      "art-31",
+      "Artículo 31. Ordenación urbanística de las villas."
     ]
   ],
   "lo3": [
@@ -19269,6 +19467,36 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-72",
       "Artículo 72. Modalidades de caza."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title3",
+      "art-20",
+      "Artículo 20. Identificación de la persona suministrador"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title8",
+      "art-91",
+      "Artículo 91. Funciones de la inspección."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-37",
+      "Artículo 37. Asistencia y colaboración."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-38",
+      "Artículo 38. Procedimiento ordinario de reclamaciones."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-131",
+      "Artículo 131. Contenido y desarrollo de la actividad ad"
     ]
   ],
   "logo": [
@@ -19723,6 +19951,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title7",
       "art-75",
       "Artículo 75. Protección de los Caminos de Santiago."
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-40",
+      "Artículo 40. Bonificaciones y exenciones."
     ]
   ],
   "lonja": [
@@ -19983,6 +20217,30 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones generales."
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-40",
+      "Artículo 40. Bonificaciones y exenciones."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-170",
+      "Artículo 170. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-229",
+      "Artículo 229. Tasa T-4. Pesca fresca."
     ]
   ],
   "logrono": [
@@ -20571,6 +20829,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-69",
       "Artículo 69. Otros instrumentos, medios y procedimiento"
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title3",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "locomotores": [
@@ -21447,6 +21711,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title9",
       "art-121",
       "Artículo 121. Estructura de las retribuciones."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-11",
+      "Artículo 11. Criterios generales de publicación."
     ]
   ],
   "lonas": [
@@ -21727,6 +21997,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
     ]
   ],
   "lobon": [
@@ -22005,6 +22281,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-154",
       "Artículo 154. Instrucción."
+    ],
+    [
+      "BOE-A-2015-8272",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "localizaron": [
@@ -22693,6 +22975,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-51",
+      "Artículo 51. Tarifas."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title6",
+      "art-68",
+      "Artículo 68. Cuota."
     ]
   ],
   "login": [
@@ -22797,6 +23091,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title14",
       "art-14-33",
       "Artículo 14.5-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-51",
+      "Artículo 51. Tarifas."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title6",
+      "art-68",
+      "Artículo 68. Cuota."
     ]
   ],
   "loco": [
@@ -23457,6 +23763,14 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-10",
       "Artículo 10. Contenido de la historia clínica."
+    ]
+  ],
+  "localizarla": [
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-33",
+      "Artículo 33. Tramitación."
     ]
   ]
 };

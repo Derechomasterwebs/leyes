@@ -9435,6 +9435,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-8",
       "Artículo 8. Instalaciones equipadas con caldera mixta."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-103",
+      "Artículo 103. Tarifas."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-228",
+      "Artículo 228. Tasa T-3. Mercancías."
     ]
   ],
   "cruzados": [
@@ -10255,6 +10267,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title7",
       "art-85",
       "Artículo 85. Infracciones leves."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-95",
+      "Artículo 95. Tarifas."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-33",
+      "Artículo 33. Clasificación de las máquinas de juego."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-35",
+      "Artículo 35. Juego de las apuestas."
     ]
   ],
   "cruces": [
@@ -12757,6 +12787,36 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-4",
       "Artículo 4. Fines y principios de actuación."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title7",
+      "art-112",
+      "Artículo 112. Funciones como centro gestor."
+    ],
+    [
+      "BOE-A-2026-3013",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos específicos."
+    ],
+    [
+      "BOE-A-2003-11271",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios de la Educación y Formación Perm"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-70",
+      "Artículo 70. Liquidación de ingreso."
+    ],
+    [
+      "BOE-A-1998-23234",
+      "title5",
+      "art-62",
+      "Artículo 62. Gestión."
     ]
   ],
   "criticos": [
@@ -13407,6 +13467,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-20",
       "Artículo 20. Derechos, concesiones mineras y proyectos "
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones generales."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title3",
+      "art-17",
+      "Artículo 17. Sistema de autocontrol."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title7",
+      "art-67",
+      "Artículo 67. Control oficial."
     ]
   ],
   "creadas": [
@@ -15109,6 +15187,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-28",
       "Artículo 28. Refinanciación de activos."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-19",
+      "Artículo 19. Información patrimonial."
     ]
   ],
   "criterio": [
@@ -16835,6 +16919,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-19",
       "Artículo 19. Programas y actuaciones complementarias a "
+    ],
+    [
+      "BOE-A-1984-5399",
+      "title5",
+      "art-72",
+      "Art. 72."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title2",
+      "art-103",
+      "Artículo 103. Objeto y normas generales."
+    ],
+    [
+      "BOE-A-2017-490",
+      "title2",
+      "art-15",
+      "Artículo 15. Respuesta educativa."
     ]
   ],
   "crearse": [
@@ -19511,6 +19613,36 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-17",
       "Artículo 17. Estructura territorial."
+    ],
+    [
+      "BOE-A-2026-3013",
+      "title3",
+      "art-7",
+      "Artículo 7. Colaboración con la Asociación Canaria de U"
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title4",
+      "art-67",
+      "Artículo 67. Cierre de la instalación."
+    ],
+    [
+      "BOE-A-2002-7771",
+      "title2",
+      "art-12",
+      "Artículo 12. La Comisión Delegada del Consejo de Admini"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos generales de las personas benefi"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title6",
+      "art-39",
+      "Artículo 39. Itinerarios de vivienda y movilidad geográ"
     ]
   ],
   "creados": [
@@ -21765,6 +21897,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-88",
       "Artículo 88. Acceso a la cultura y fomento de las activ"
+    ],
+    [
+      "BOE-A-2025-590",
+      "title2",
+      "art-7",
+      "Artículo 7. Participación activa y autonomía profesiona"
     ]
   ],
   "crueldad": [
@@ -23361,6 +23499,36 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-65",
       "Artículo 65. Impulso de la innovación, tecnología y cre"
+    ],
+    [
+      "BOE-A-2025-590",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2026-3013",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos específicos."
+    ],
+    [
+      "BOE-A-2003-11271",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios de la Educación y Formación Perm"
+    ],
+    [
+      "BOE-A-2003-11271",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos de la Educación y Formación Perma"
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title4",
+      "art-99",
+      "Artículo 99. 1 por 100 cultural."
     ]
   ],
   "crimen": [
@@ -24681,6 +24849,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-103",
       "Artículo 103. Deber de colaboración."
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title2",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title2",
+      "art-123",
+      "Artículo 123. Cooperativas de crédito."
+    ],
+    [
+      "BOE-A-2016-8345",
+      "title7",
+      "art-21",
+      "Artículo 21. Recursos económicos."
     ]
   ],
   "criticas": [
@@ -27601,6 +27787,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title11",
       "art-370",
       "Artículo 370."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title3",
+      "art-29",
+      "Artículo 29. Identificación."
     ]
   ],
   "cruzar": [
@@ -28109,6 +28301,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-4",
       "Artículo 4. Clases y cuantía de las ayudas, medidas y r"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-35",
+      "Artículo 35. Exenciones."
     ]
   ],
   "crucen": [
@@ -29367,6 +29565,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-10",
       "Artículo 10. Categorías de bienes inmuebles declarados "
+    ],
+    [
+      "BOE-A-2025-590",
+      "title2",
+      "art-14",
+      "Artículo 14. Igualdad de género y visibilización."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title2",
+      "art-11",
+      "Artículo 11. Bienes inmuebles: Tipos."
     ]
   ],
   "creibles": [
@@ -30391,6 +30601,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-4",
       "Artículo 4. Clases de carreteras."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-43",
+      "Artículo 43. Base imponible."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-45",
+      "Artículo 45. Tipos de gravamen."
     ]
   ],
   "creadores": [
@@ -30537,6 +30759,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-10",
       "Artículo 10. De la coordinación y colaboración de los ó"
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title4",
+      "art-98",
+      "Artículo 98. Fomento de la creación."
     ]
   ],
   "critica": [
@@ -31289,6 +31523,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title8",
       "art-90",
       "Artículo 90. Planes de conservación del patrimonio arqu"
+    ],
+    [
+      "BOE-A-2003-11271",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos de la Educación y Formación Perma"
+    ],
+    [
+      "BOE-A-1998-23234",
+      "title5",
+      "art-56",
+      "Artículo 56. Función interventora."
     ]
   ],
   "crecidas": [
@@ -31671,6 +31917,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-55",
       "Artículo 55. Revisión de croquis de montes vecinales en"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title7",
+      "art-81",
+      "Artículo 81. Facultades."
     ]
   ],
   "crediticio": [
@@ -32061,6 +32319,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-68",
       "Artículo 68. La promoción de la salud."
+    ],
+    [
+      "BOE-A-2017-490",
+      "title2",
+      "art-13",
+      "Artículo 13. Medicación de enfermos crónicos."
     ]
   ],
   "criaderos": [
@@ -32267,6 +32531,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-126",
       "Artículo 126. Tramitación de la reclamación."
+    ],
+    [
+      "BOE-A-2011-2544",
+      "title3",
+      "art-43",
+      "Artículo 43. Fase final."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-38",
+      "Artículo 38. Procedimiento ordinario de reclamaciones."
     ]
   ],
   "cruzado": [
@@ -33443,6 +33719,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2020-2113",
+      "title3",
+      "art-44",
+      "Artículo 44. Requisitos para la determinación o modific"
     ]
   ],
   "crecimientoyalamejora": [
@@ -33819,6 +34101,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-160",
       "Artículo 160. Contenido de la Cuenta General de la Comu"
+    ],
+    [
+      "BOE-A-2010-14848",
+      "title8",
+      "art-61",
+      "Artículo 61. Competencias en materia de investigación b"
     ]
   ],
   "creativa": [
@@ -33959,6 +34247,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-49",
       "Artículo 49. Promoción de la cultura."
+    ],
+    [
+      "BOE-A-2025-590",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2025-590",
+      "title2",
+      "art-7",
+      "Artículo 7. Participación activa y autonomía profesiona"
+    ],
+    [
+      "BOE-A-2003-11271",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos de la Educación y Formación Perma"
     ]
   ],
   "criticamente": [
@@ -34101,6 +34407,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-28",
       "Artículo 28. Marco de financiación."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-41",
+      "Artículo 41. Sitios utilizados bajo la denominación «.e"
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-45",
+      "Artículo 45. Establecimientos de juego."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title5",
+      "art-60",
+      "Artículo 60. Infracciones graves."
     ]
   ],
   "cronicas": [
@@ -34301,6 +34625,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-7",
       "Artículo 7. Supuestos especiales de entrega de medicame"
+    ],
+    [
+      "BOE-A-2010-14848",
+      "title7",
+      "art-54",
+      "Artículo 54. Estrategias regionales de salud y programa"
     ]
   ],
   "crece": [
@@ -34581,6 +34911,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-8",
       "Artículo 8. Prevención del juego problemático."
+    ],
+    [
+      "BOE-A-2025-590",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito."
+    ],
+    [
+      "BOE-A-2003-11271",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos de la Educación y Formación Perma"
     ]
   ],
   "cruzamientos": [
@@ -35137,6 +35479,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-50",
       "Artículo 50. Atención de las necesidades puntuales de c"
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title3",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "criminalizacion": [
@@ -37023,6 +37371,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-16",
       "Artículo 16. Tipo de gravamen y cuota tributaria."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-105",
+      "Artículo 105. Bonificaciones y recargos."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-227",
+      "Artículo 227. Tasa T-2. Pasaje."
     ]
   ],
   "creo": [
@@ -37563,6 +37923,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-47",
       "Artículo 47. Planes de ordenación de recursos humanos."
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title4",
+      "art-67",
+      "Artículo 67. Cierre de la instalación."
     ]
   ],
   "creador": [
@@ -37741,6 +38107,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-18",
       "Artículo 18. Devengo."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-105",
+      "Artículo 105. Bonificaciones y recargos."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-226",
+      "Artículo 226. Tasa T-1. Buques."
     ]
   ],
   "creativos": [
@@ -38695,6 +39073,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-85",
       "Artículo 85. Infracciones graves."
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title6",
+      "art-43",
+      "Artículo 43."
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title6",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "criadora": [
@@ -39465,6 +39855,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por la prestación de servicios de aná"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-179",
+      "Artículo 179. Cuota."
     ]
   ],
   "cruzaron": [
@@ -39769,6 +40165,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definición y manifestaciones de la violenci"
+    ],
+    [
+      "BOE-A-2003-13618",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
     ]
   ],
   "crearla": [
@@ -39889,6 +40291,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-13618",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
     ]
   ],
   "criptograficas": [
@@ -40353,6 +40761,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-78",
       "Artículo 78. Tipos impositivos."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-163",
+      "Artículo 163. Cuota."
     ]
   ],
   "crematorio": [
@@ -40613,6 +41027,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-53",
       "Artículo 53. Atención sociosanitaria."
+    ],
+    [
+      "BOE-A-2017-490",
+      "title2",
+      "art-13",
+      "Artículo 13. Medicación de enfermos crónicos."
+    ],
+    [
+      "BOE-A-2010-14848",
+      "title4",
+      "art-23",
+      "Artículo 23. Atención sociosanitaria."
+    ],
+    [
+      "BOE-A-2010-14848",
+      "title7",
+      "art-54",
+      "Artículo 54. Estrategias regionales de salud y programa"
     ]
   ],
   "cristianas": [
@@ -41681,6 +42113,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title11",
       "art-54",
       "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "cruza": [
@@ -42163,6 +42601,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-10",
       "Artículo 10. Modificación de la Ley 16/2015, de 23 de a"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-163",
+      "Artículo 163. Cuota."
     ]
   ],
   "crearen": [
@@ -43145,6 +43589,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-6",
       "Artículo 6. Contenido del informe de evaluación de los "
+    ]
+  ],
+  "crearles": [
+    [
+      "BOE-A-2003-13618",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
+    ]
+  ],
+  "cr2o7k2": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
+    ]
+  ],
+  "cromatologia": [
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-179",
+      "Artículo 179. Cuota."
     ]
   ]
 };

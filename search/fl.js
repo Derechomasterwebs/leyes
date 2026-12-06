@@ -1233,6 +1233,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-26",
       "Artículo 26. Embarcaciones o artefactos flotantes."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-103",
+      "Artículo 103. Tarifas."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-230",
+      "Artículo 230. Tasa T-5. Embarcaciones de listas sexta y"
     ]
   ],
   "fletes": [
@@ -7019,6 +7031,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title7",
       "art-70",
       "Artículo 70. Vigilantes privados de pesca fluvial."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-49",
+      "Artículo 49. Concepto."
     ]
   ],
   "flujo": [
@@ -8487,6 +8505,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines y objetivos fundamentales en materia "
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-72",
+      "Artículo 72. Plan especial de protección y conservación"
     ]
   ],
   "fletamento": [
@@ -10207,6 +10231,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2020-8303",
+      "title2",
+      "art-7",
+      "Artículo 7. Flexibilización de apertura de establecimie"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title1",
+      "art-2-bis",
+      "Artículo 2 bis. Definición de otros conceptos."
     ]
   ],
   "flexibles": [
@@ -11867,6 +11903,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-179",
+      "Artículo 179. Cuota."
     ]
   ],
   "fluyentes": [
@@ -12135,6 +12177,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-63",
       "Artículo 63. Derecho de desistimiento."
+    ],
+    [
+      "BOE-A-1998-23234",
+      "title4",
+      "art-51",
+      "Artículo 51. Régimen de las operaciones de endeudamient"
     ]
   ],
   "fluctuacion": [
@@ -13605,6 +13653,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-101",
       "Art. 101. Manipulación."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "fluyente": [
@@ -13979,6 +14039,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-14",
       "Artículo 14. Senda de flexibilidad para el cumplimiento"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title1",
+      "art-2-bis",
+      "Artículo 2 bis. Definición de otros conceptos."
     ]
   ],
   "flotables": [
@@ -14447,6 +14513,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title10",
       "art-47",
       "Artículo 47. Almacenamiento de líquidos de la subclase "
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "fleco": [
@@ -15039,6 +15111,50 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ]
+  ],
+  "flexotraccion": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
+    ]
+  ],
+  "fluidificados": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
+    ]
+  ],
+  "fleximetro": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
+    ]
+  ],
+  "flysurf": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-156-4",
+      "Artículo 156 sexto. Hecho imponible."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-119",
+      "Artículo 119. Hecho imponible."
     ]
   ]
 };

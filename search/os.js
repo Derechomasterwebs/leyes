@@ -4503,6 +4503,42 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title7",
       "art-149",
       "Artículo 149. Principios generales de la negociación co"
+    ],
+    [
+      "BOE-A-2002-7771",
+      "title3",
+      "art-13",
+      "Artículo 13. Relaciones con las empresas públicas prest"
+    ],
+    [
+      "BOE-A-2022-951",
+      "title5",
+      "art-62",
+      "Artículo 62. Competencias."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-96",
+      "Artículo 96. Funciones de las liquidadoras o liquidador"
+    ],
+    [
+      "BOE-A-2020-615",
+      "title2",
+      "art-118",
+      "Artículo 118. Régimen de adjudicación o cesión."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title6",
+      "art-206",
+      "Artículo 206. Régimen de control de las actividades y l"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title3",
+      "art-10",
+      "Artículo 10. De las competencias en materia de vivienda"
     ]
   ],
   "ostentada": [
@@ -4667,6 +4703,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-61",
       "Artículo 61. Presidencia."
+    ],
+    [
+      "BOE-A-2025-2146",
+      "title2",
+      "art-15",
+      "Artículo 15. Composición."
     ]
   ],
   "ostenta": [
@@ -7127,6 +7169,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title8",
       "art-89",
       "Artículo 89. Funciones."
+    ],
+    [
+      "BOE-A-2002-977",
+      "title3",
+      "art-21",
+      "Artículo 21. Efectos de la autorización."
     ]
   ],
   "ostentaria": [
@@ -7223,6 +7271,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title7",
       "art-52",
       "Artículo 52. Provisión de puestos de jefatura de servic"
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title5",
+      "art-89",
+      "Artículo 89."
     ]
   ],
   "ostentadas": [
@@ -7521,6 +7575,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-13",
       "Artículo 13. Emisión de informes provisionales y trámit"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-25",
+      "Artículo 25. Entidades beneficiarias."
     ]
   ],
   "oscilara": [
@@ -7665,6 +7725,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title7",
       "art-84",
       "Artículo 84."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title2",
+      "art-20",
+      "Artículo 20. De la calidad de los servicios."
     ]
   ],
   "oscuro": [
@@ -7841,6 +7907,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-128",
       "Artículo 128. Aclaraciones sobre los Acuerdos del Tribu"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-179",
+      "Artículo 179. Cuota."
     ]
   ],
   "ostentarse": [
@@ -8191,6 +8263,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title7",
       "art-38",
       "Artículo 38. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title6",
+      "art-237",
+      "Artículo 237. Infracciones en materia de edificación."
     ]
   ],
   "ostentare": [
@@ -8405,6 +8483,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-33",
       "Artículo 33. Asunción de la gestión y explotación de la"
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title5",
+      "art-109",
+      "Artículo 109. Infracciones muy graves."
     ]
   ],
   "oscile": [
@@ -8519,6 +8603,24 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito temporal."
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title4",
+      "art-53-ter",
+      "Artículo 53 ter."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-89",
+      "Artículo 89. Transformación de cooperativas."
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title3",
+      "art-18",
+      "Artículo 18. Incentivos por implantación, sustitución y"
     ]
   ],
   "oscuridad": [
@@ -9881,6 +9983,22 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-51",
       "Artículo 51. Funciones de la Mesa de Contratación."
+    ]
+  ],
+  "oso": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-109-3",
+      "Artículo 109 quinto. Tarifas."
+    ]
+  ],
+  "ostatu": [
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-43",
+      "Artículo 43. Clasificación."
     ]
   ]
 };

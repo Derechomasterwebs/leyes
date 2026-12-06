@@ -6543,6 +6543,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-105",
       "Artículo 105. Naturaleza de los derechos derivados de l"
+    ],
+    [
+      "BOE-A-1998-23234",
+      "title5",
+      "art-57",
+      "Artículo 57. Reparos de la Intervención General."
     ]
   ],
   "quedara": [
@@ -8869,6 +8875,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-2",
       "Artículo 2. La arquitectura y sus valores."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-20",
+      "Artículo 20. Inicio de la actividad turística."
     ]
   ],
   "quality": [
@@ -9179,6 +9191,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-10",
       "Artículo 10. Contenido de la historia clínica."
+    ],
+    [
+      "BOE-A-2003-13618",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-60",
+      "Artículo 60. Tarifas."
     ]
   ],
   "quinientos": [
@@ -9661,6 +9685,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-32",
       "Artículo 32. Módulos de población."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-40",
+      "Artículo 40. Tipos de gravamen y cuotas fijas."
     ]
   ],
   "quorum": [
@@ -14703,6 +14733,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title11",
       "art-37",
       "Artículo 37. Transmisión de elementos patrimoniales."
+    ],
+    [
+      "BOE-A-1999-15799",
+      "title5",
+      "art-32",
+      "Artículo 32. Elección de los consejeros."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title3",
+      "art-49",
+      "Artículo 49. Composición y estatuto personal."
     ]
   ],
   "queja": [
@@ -16805,6 +16847,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-100",
       "Artículo 100. Instrumentos de ordenación forestal y pla"
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title2",
+      "art-11",
+      "Artículo 11. Otras medidas relacionadas con la ordenaci"
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title2",
+      "art-13",
+      "Artículo 13. Medidas relacionadas con la ordenación de "
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title7",
+      "art-34",
+      "Artículo 34. Informes técnicos turísticos."
     ]
   ],
   "quintos": [
@@ -21417,6 +21477,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-35",
+      "Artículo 35. Convocatoria."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-40",
+      "Artículo 40. Asamblea de delegadas y delegados."
     ]
   ],
   "quepa": [
@@ -22441,6 +22513,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title8",
       "art-158-quater-2",
       "Artículo 158 quaterdecies. Régimen de responsabilidad d"
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-14-quater-2",
+      "Artículo 14 quaterdecies. Deducción por la obtención de"
     ]
   ],
   "quinquiesdecies": [
@@ -25001,6 +25079,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
       "Artículo primero. Modificación de la Ley 29/1994, de 24"
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-73",
+      "Artículo 73. Imputación de pérdidas."
     ]
   ],
   "quorums": [
@@ -27541,6 +27625,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title8",
       "art-158-3",
       "Artículo 158 quindecies. Sanciones."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-14-3",
+      "Artículo 14 quindecies. Deducción por gastos derivados "
     ]
   ],
   "quintuplo": [
@@ -27993,6 +28083,36 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title10",
       "art-78",
       "Artículo 78. Sanciones y criterios de graduación."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-43",
+      "Artículo 43. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-60",
+      "Artículo 60. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-78",
+      "Artículo 78. Cuota del canon de gestión de abastecimien"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-105",
+      "Artículo 105. Bonificaciones y recargos."
+    ],
+    [
+      "BOE-A-2002-977",
+      "title10",
+      "art-67",
+      "Artículo 67. Sanciones."
     ]
   ],
   "quincena": [
@@ -29239,6 +29359,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-48",
       "Artículo 48. Obligación de la ordenación."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-20",
+      "Artículo 20. Inicio de la actividad turística."
     ]
   ],
   "quisiere": [
@@ -31947,6 +32073,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title8",
       "art-198",
       "Artículo 198. Custodia de títulos."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-73",
+      "Artículo 73. Imputación de pérdidas."
     ]
   ],
   "queso": [
@@ -32065,6 +32197,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-27",
       "Artículo 27. Responsabilidad de los síndicos o síndicas"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title6",
+      "art-238",
+      "Artículo 238. Infracciones en materia de medio ambiente"
     ]
   ],
   "quitaran": [
@@ -33975,6 +34113,36 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-6",
       "Artículo 6. Principios informadores."
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-29",
+      "Artículo 29. Responsables."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title3",
+      "art-20",
+      "Artículo 20. Suspensión del procedimiento de apremio."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title7",
+      "art-100",
+      "Artículo 100. Suspensión del expediente."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-64",
+      "Articulo 64. Responsables de la percepción de las tasas"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-167",
+      "Artículo 167. Responsables subsidiarios."
     ]
   ],
   "quebrantase": [
@@ -34455,6 +34623,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-514",
       "Artículo 514. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-156-4",
+      "Artículo 156 sexto. Hecho imponible."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-119",
+      "Artículo 119. Hecho imponible."
     ]
   ],
   "quarta": [

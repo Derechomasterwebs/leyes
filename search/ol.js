@@ -1575,6 +1575,24 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title4",
+      "art-51",
+      "Artículo 51. Contenido específico para actividades pote"
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title4",
+      "art-72",
+      "Artículo 72. Presentación de la declaración responsable"
+    ],
+    [
+      "BOE-A-2022-951",
+      "title1",
+      "art-6",
+      "Artículo 6. Deberes de las personas."
     ]
   ],
   "olvido": [
@@ -1625,6 +1643,18 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-7",
       "Artículo 7. Protección de datos personales."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-9",
+      "Artículo 9. Protección de datos personales."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-11",
+      "Artículo 11. Criterios generales de publicación."
     ]
   ],
   "olas": [
@@ -2041,6 +2071,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title11",
       "art-122-bis",
       "Artículo 122 bis. Objeto de las agrupaciones forestales"
+    ],
+    [
+      "BOE-A-2025-590",
+      "title2",
+      "art-6",
+      "Artículo 6. Pluralidad y universalidad culturales."
     ]
   ],
   "olivenza": [

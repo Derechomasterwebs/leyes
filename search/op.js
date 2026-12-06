@@ -3411,6 +3411,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-28",
       "Artículo 28. Refinanciación de activos."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title2",
+      "art-17",
+      "Artículo 17. Objetivos en la prestación de los servicio"
     ]
   ],
   "optimizacion": [
@@ -17891,6 +17897,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-25",
       "Artículo 25. Información sobre convenios de colaboració"
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title3",
+      "art-28",
+      "Artículo 28. Juego de apuestas."
     ]
   ],
   "operara": [
@@ -18553,6 +18565,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title7",
       "art-98",
       "Artículo 98. Control del acaparamiento."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-92",
+      "Artículo 92. Eficacia de las causas de disolución."
     ]
   ],
   "optara": [
@@ -18885,6 +18903,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-54",
       "Artículo 54. Aprobación del planeamiento general."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-65",
+      "Artículo 65. Contenido de los planes de sectorización."
     ]
   ],
   "optar": [
@@ -22385,6 +22409,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-57",
       "Artículo 57. Pago del precio del arrendamiento y garant"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-150",
+      "Artículo 150. Relaciones entre el agente urbanizador y "
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title4",
+      "art-25",
+      "Artículo 25. Especialización de usos en las zonas turís"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title9",
+      "art-63",
+      "Artículo 63. Instrumentos públicos de intervención admi"
     ]
   ],
   "opte": [
@@ -31529,6 +31571,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-72",
       "Artículo 72. Clarificación de la propiedad, acceso y mo"
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title2",
+      "art-17",
+      "Artículo 17. Objetivos en la prestación de los servicio"
+    ],
+    [
+      "BOE-A-2015-8272",
+      "title2",
+      "art-13",
+      "Artículo 13. Plan de excavación selectiva."
     ]
   ],
   "optarse": [
@@ -31717,6 +31771,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-23",
       "Artículo 23. Farmacéutico/a adjunto/a."
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title4",
+      "art-29",
+      "Artículo 29. Organización complementaria."
     ]
   ],
   "opera": [
@@ -32793,6 +32853,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-29",
       "Artículo 29. Sistema electoral."
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title4",
+      "art-22",
+      "Artículo 22. Deber de conservación y rehabilitación edi"
     ]
   ],
   "oponer": [
@@ -33991,6 +34057,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-24",
       "Artículo 24. Contratación documentalmente simplificada."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title5",
+      "art-84",
+      "Artículo 84. Definición, contenido y tramitación del pl"
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-76",
+      "Artículo 76. Auditoría de cuentas."
     ]
   ],
   "optase": [
@@ -37053,6 +37131,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title2",
+      "art-103",
+      "Artículo 103. Objeto y normas generales."
     ]
   ],
   "optativo": [
@@ -39187,6 +39271,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-45",
       "Artículo 45. Documentación de los proyectos de interés "
+    ],
+    [
+      "BOE-A-2010-14848",
+      "title4",
+      "art-14",
+      "Artículo 14. Áreas de Salud."
     ]
   ],
   "optimicen": [
@@ -39611,6 +39701,336 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-83-ter",
       "Artículo 83 ter. Regímenes de utilización de las estaci"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones generales."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title2",
+      "art-5",
+      "Artículo 5. Atribuciones de la consejería competente en"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title2",
+      "art-9",
+      "Artículo 9. Funciones de la Agencia Gallega de la Calid"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title2",
+      "art-13",
+      "Artículo 13. Mesa de la Calidad Alimentaria Diferenciad"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title3",
+      "art-14",
+      "Artículo 14. Aseguramiento de la calidad alimentaria."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title3",
+      "art-15",
+      "Artículo 15. Ámbito del aseguramiento de la calidad ali"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title3",
+      "art-16",
+      "Artículo 16. Obligaciones generales de las personas ope"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title3",
+      "art-17",
+      "Artículo 17. Sistema de autocontrol."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title3",
+      "art-19",
+      "Artículo 19. Trazabilidad."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title3",
+      "art-20",
+      "Artículo 20. Identificación de la persona suministrador"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title3",
+      "art-21",
+      "Artículo 21. Accesibilidad y claridad de la identificac"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title3",
+      "art-22",
+      "Artículo 22. Registros de los productos."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title3",
+      "art-23",
+      "Artículo 23. Productos no conformes."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title3",
+      "art-25",
+      "Artículo 25. Sustancias y materias primas no autorizada"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title3",
+      "art-26",
+      "Artículo 26. Registro Industrial de Galicia."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title3",
+      "art-27",
+      "Artículo 27. Sistema de certificación de la sostenibili"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title4",
+      "art-31",
+      "Artículo 31. Protección."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title4",
+      "art-43",
+      "Artículo 43. Obligaciones de las personas operadoras al"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title5",
+      "art-47",
+      "Artículo 47. Naturaleza de los consejos reguladores de "
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title5",
+      "art-48",
+      "Artículo 48. Requisitos de los consejos reguladores par"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title5",
+      "art-51",
+      "Artículo 51. Funciones de gestión de los consejos regul"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title5",
+      "art-54",
+      "Artículo 54. Recursos y financiación de los consejos re"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title5",
+      "art-61",
+      "Artículo 61. Asociaciones sectoriales en las denominaci"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title6",
+      "art-63",
+      "Artículo 63. Desarrollo y promoción de los productos al"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title6",
+      "art-64",
+      "Artículo 64. Promoción de la economía social en el sect"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title6",
+      "art-66",
+      "Artículo 66. Fomento de la calidad diferenciada."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title7",
+      "art-67",
+      "Artículo 67. Control oficial."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title7",
+      "art-76",
+      "Artículo 76. Segundo dictamen pericial."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title7",
+      "art-79",
+      "Artículo 79. Autoridad competente y organismos delegado"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title7",
+      "art-83",
+      "Artículo 83. Manual de calidad y procedimientos de cont"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title7",
+      "art-84",
+      "Artículo 84. No conformidades."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title7",
+      "art-85",
+      "Artículo 85. Consecuencias de los incumplimientos."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title8",
+      "art-87",
+      "Artículo 87. Obligaciones de las personas operadoras al"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title8",
+      "art-89",
+      "Artículo 89. Función inspectora."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title8",
+      "art-91",
+      "Artículo 91. Funciones de la inspección."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title8",
+      "art-93",
+      "Artículo 93. Personal inspector."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title8",
+      "art-96",
+      "Artículo 96. Adopción."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title8",
+      "art-97",
+      "Artículo 97. Tipos de medidas cautelares."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title8",
+      "art-107",
+      "Artículo 107. Infracciones leves."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title8",
+      "art-108",
+      "Artículo 108. Infracciones graves."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title8",
+      "art-111",
+      "Artículo 111. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-14",
+      "Artículo 14. Régimen de intervención administrativa en "
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-15",
+      "Artículo 15. Registros en materia de juego."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-156-2",
+      "Artículo 156 cuarto. Tarifas."
+    ],
+    [
+      "BOE-A-2002-7771",
+      "title2",
+      "art-8",
+      "Artículo 8. El Consejo de Administración."
+    ],
+    [
+      "BOE-A-2022-951",
+      "title8",
+      "art-102",
+      "Artículo 102. Responsabilidad por daños medioambientale"
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores de la actividad de jueg"
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title1",
+      "art-4",
+      "Artículo 4. Políticas de juego responsable."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title2",
+      "art-8",
+      "Artículo 8. Limitaciones de la publicidad, promoción, p"
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-26",
+      "Artículo 26. Requisitos de constitución de las empresas"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-109",
+      "Artículo 109. Cuota."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-171",
+      "Artículo 171. Deducciones."
     ]
   ],
   "operadora": [
@@ -40075,6 +40495,180 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones generales."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title3",
+      "art-14",
+      "Artículo 14. Aseguramiento de la calidad alimentaria."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title3",
+      "art-16",
+      "Artículo 16. Obligaciones generales de las personas ope"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title3",
+      "art-17",
+      "Artículo 17. Sistema de autocontrol."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title3",
+      "art-18",
+      "Artículo 18. Modulación del autocontrol."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title3",
+      "art-19",
+      "Artículo 19. Trazabilidad."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title3",
+      "art-22",
+      "Artículo 22. Registros de los productos."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title3",
+      "art-23",
+      "Artículo 23. Productos no conformes."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title5",
+      "art-51",
+      "Artículo 51. Funciones de gestión de los consejos regul"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title5",
+      "art-61",
+      "Artículo 61. Asociaciones sectoriales en las denominaci"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title7",
+      "art-76",
+      "Artículo 76. Segundo dictamen pericial."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title7",
+      "art-78",
+      "Artículo 78. Muestras para el control de productos come"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title7",
+      "art-81",
+      "Artículo 81. Delegación de tareas de control de figuras"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title7",
+      "art-82",
+      "Artículo 82. Obligaciones de las entidades de control y"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title7",
+      "art-85",
+      "Artículo 85. Consecuencias de los incumplimientos."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title8",
+      "art-92",
+      "Artículo 92. Actuación de la inspección."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title8",
+      "art-100",
+      "Artículo 100. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title8",
+      "art-101",
+      "Artículo 101. Requerimiento de rectificación y paraliza"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title8",
+      "art-107",
+      "Artículo 107. Infracciones leves."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title8",
+      "art-108",
+      "Artículo 108. Infracciones graves."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title8",
+      "art-116",
+      "Artículo 116. Órganos competentes en materia sancionado"
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title3",
+      "art-28",
+      "Artículo 28. Juego de apuestas."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title6",
+      "art-46",
+      "Artículo 46. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-43",
+      "Artículo 43. Base imponible."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-41",
+      "Artículo 41. Sitios utilizados bajo la denominación «.e"
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-50",
+      "Artículo 50. Locales específicos de apuestas."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-106",
+      "Artículo 106. Hecho imponible."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-171",
+      "Artículo 171. Deducciones."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-228",
+      "Artículo 228. Tasa T-3. Mercancías."
     ]
   ],
   "optima": [
@@ -40731,6 +41325,36 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines y principios informadores de las norm"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-56",
+      "Artículo 56. Objeto y Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-57",
+      "Artículo 57. Definiciones."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-64",
+      "Artículo 64. Documentación."
+    ],
+    [
+      "BOE-A-2010-14848",
+      "title9",
+      "art-64",
+      "Artículo 64. Complementariedad de la iniciativa privada"
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title2",
+      "art-4",
+      "Artículo 4. La política turística."
     ]
   ],
   "oponible": [
@@ -41763,6 +42387,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios y criterios orientadores."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "opusieron": [
@@ -41825,6 +42455,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-6",
       "Artículo 6. Obligaciones de los patronos."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title4",
+      "art-32",
+      "Artículo 32. Reconocimiento."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-50",
+      "Artículo 50. Responsabilidad de las personas administra"
     ]
   ],
   "optasen": [
@@ -42251,6 +42893,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-131",
       "Artículo 131. Facultades de la inspección de los tribut"
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-85",
+      "Artículo 85. Derecho de oposición de los acreedores."
+    ],
+    [
+      "BOE-A-2021-10673",
+      "title2",
+      "art-7",
+      "Artículo 7. Tramitación."
     ]
   ],
   "opuesto": [
@@ -42715,6 +43369,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-62",
       "Artículo 62. Régimen de responsabilidad de las presiden"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-11",
+      "Artículo 11. Control de las ayudas."
     ]
   ],
   "opuestas": [
@@ -43115,6 +43775,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-39",
       "Artículo 39. Intervención de terceros."
+    ],
+    [
+      "BOE-A-2017-490",
+      "title2",
+      "art-6",
+      "Artículo 6. Ayudas de apoyo a la integración familiar."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-31",
+      "Artículo 31. Documentación que debe acompañar a la soli"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title5",
+      "art-91",
+      "Artículo 91. Solicitudes y documentación."
     ]
   ],
   "optare": [
@@ -43649,6 +44327,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-15",
       "Artículo 15. Otras actividades."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-4",
+      "Artículo 4. Políticas de juego responsable y seguro."
+    ],
+    [
+      "BOE-A-2002-977",
+      "title3",
+      "art-23",
+      "Artículo 23. Requisitos de los locales e instalaciones "
     ]
   ],
   "opcionales": [
@@ -44133,6 +44823,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-5",
       "Artículo 5. Materias de enseñanza."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-104",
+      "Artículo 104. Procedimiento para la modificación y revi"
     ]
   ],
   "operados": [
@@ -44547,6 +45243,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-70",
       "Artículo 70. Zonas preferentes para los polígonos de in"
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title3",
+      "art-20",
+      "Artículo 20. Compra y contratación pública verde."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title5",
+      "art-91",
+      "Artículo 91. Solicitudes y documentación."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-174",
+      "Artículo 174. Sistema de expropiación."
     ]
   ],
   "oponibilidad": [
@@ -45063,6 +45777,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-31",
       "Artículo 31. Principio de jerarquía e inderogabilidad s"
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-44",
+      "Artículo 44. Incapacidad y prohibiciones."
     ]
   ],
   "opi": [
@@ -45153,6 +45873,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-76",
       "Artículo 76. Acceso abierto a internet."
+    ],
+    [
+      "BOE-A-2010-14848",
+      "title5",
+      "art-32",
+      "Artículo 32. Del Director Gerente."
     ]
   ],
   "operations": [
@@ -45313,6 +46039,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-45",
       "Artículo 45. Recuperación integral del territorio afect"
+    ],
+    [
+      "BOE-A-2003-11271",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos de la Educación y Formación Perma"
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title8",
+      "art-97",
+      "Artículo 97. Gestión de servicios mínimos obligatorios "
     ]
   ],
   "opiaceos": [
@@ -45789,6 +46527,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-174",
       "Artículo 174. Itinerario y requisitos."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title2",
+      "art-123",
+      "Artículo 123. Cooperativas de crédito."
     ]
   ],
   "opticas": [
@@ -45905,6 +46649,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-46-bis",
       "Artículo 46 bis. La red de vigilancia de los espacios f"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-60",
+      "Artículo 60. Tarifas."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-187",
+      "Artículo 187. Cuota."
     ]
   ],
   "optimistas": [
@@ -46337,6 +47093,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title7",
       "art-568-12",
       "Artículo 568-12. Ejercicio."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-191",
+      "Artículo 191. Venta forzosa."
     ]
   ],
   "oponerlo": [
@@ -47323,6 +48085,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-59",
       "Artículo 59. Procedimiento de ejecución."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-42",
+      "Artículo 42. Liquidación y pago."
     ]
   ],
   "opendata": [
@@ -47339,6 +48107,22 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-10",
       "Artículo 10. El Espacio Digital del Gobierno Abierto."
+    ]
+  ],
+  "optimizante": [
+    [
+      "BOE-A-2026-3013",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
+    ]
+  ],
+  "optimizado": [
+    [
+      "BOE-A-2010-14848",
+      "title5",
+      "art-31",
+      "Artículo 31. Del Presidente."
     ]
   ]
 };

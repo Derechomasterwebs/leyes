@@ -3595,6 +3595,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title5",
       "art-45",
       "Artículo 45. Recuperación integral del territorio afect"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-13",
+      "Artículo 13. Clasificación del suelo no urbanizable."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-21",
+      "Artículo 21. Contenido urbanístico legal de la propieda"
     ]
   ],
   "erradicar": [
@@ -4191,6 +4203,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivo y ámbito."
+    ],
+    [
+      "BOE-A-2003-13618",
+      "title3",
+      "art-19",
+      "Artículo 19. Medidas de apoyo a las asociaciones de muj"
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines de la ley."
     ]
   ],
   "eran": [
@@ -4791,6 +4815,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-34",
       "Artículo 34. Materialización del acceso a la informació"
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title6",
+      "art-64",
+      "Artículo 64. Materialización del acceso a la informació"
     ]
   ],
   "erroneas": [
@@ -4907,6 +4937,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-8",
       "Artículo 8. Procesos de estabilización de empleo tempor"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title8",
+      "art-96",
+      "Artículo 96. Adopción."
     ]
   ],
   "erronea": [
@@ -5765,6 +5801,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title4",
+      "art-76",
+      "Artículo 76."
+    ],
+    [
+      "BOE-A-2002-977",
+      "title3",
+      "art-21",
+      "Artículo 21. Efectos de la autorización."
     ]
   ],
   "erasmus": [
@@ -6175,6 +6223,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title6",
       "art-181",
       "Artículo 181."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title8",
+      "art-108",
+      "Artículo 108. Infracciones graves."
     ]
   ],
   "erha": [
@@ -6341,6 +6395,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-151",
       "Artículo 151. Premio."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title10",
+      "art-84",
+      "Artículo 84. Infracciones graves."
     ]
   ],
   "erupcion": [
@@ -7407,6 +7467,30 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title5",
       "art-123",
       "Artículo 123."
+    ],
+    [
+      "BOE-A-2022-951",
+      "title7",
+      "art-91",
+      "Artículo 91. Finalidad de la inspección ambiental y com"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title6",
+      "art-95",
+      "Artículo 95. Exenciones."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-124",
+      "Artículo 124. Hecho imponible."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title7",
+      "art-81",
+      "Artículo 81. Facultades."
     ]
   ],
   "eresma": [
@@ -7477,6 +7561,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title5",
       "art-84",
       "Artículo 84. Efectos de la entrada en vigor."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-57",
+      "Artículo 57. Criterios de intervención."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-88",
+      "Artículo 88. Efectos de la aprobación o, en su caso, re"
     ]
   ],
   "erosiones": [
@@ -7687,6 +7783,42 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-2",
       "Artículo 2. Normal funcionamiento de los servicios de i"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-15",
+      "Artículo 15. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-16",
+      "Artículo 16. Requisitos específicos de las personas ben"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-17",
+      "Artículo 17. Importe y pago de las ayudas."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-19",
+      "Artículo 19. Plazo de presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-21",
+      "Artículo 21. Obligaciones."
+    ],
+    [
+      "BOE-A-2020-8751",
+      "title4",
+      "art-25",
+      "Artículo 25. Incompatibilidades o exclusiones."
     ]
   ],
   "eras": [
@@ -8003,6 +8135,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-2",
       "Artículo 2. Compartimentos de la Línea y asignación ent"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-50",
+      "Artículo 50. Financiación de las ayudas."
     ]
   ],
   "erev": [
@@ -8527,6 +8665,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-10",
       "Artículo 10. Modificación de la Ley 6/2009, de 6 de may"
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title2",
+      "art-5",
+      "Artículo 5. Suelo turístico."
     ]
   ],
   "eroticos": [

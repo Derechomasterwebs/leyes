@@ -8977,6 +8977,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-3",
       "Artículo 3. Ejercicio de las competencias de las entida"
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-19",
+      "Artículo 19. Prohibiciones de acceso a locales y portal"
+    ],
+    [
+      "BOE-A-2026-943",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de actuación."
     ]
   ],
   "llevan": [
@@ -10715,6 +10727,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-165",
       "Artículo 165. Prescripción."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-167",
+      "Artículo 167. Tramitación del concurso para la adjudica"
     ]
   ],
   "llegue": [
@@ -14053,6 +14071,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-20",
       "Artículo 20. Vinculación de las determinaciones de los "
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title4",
+      "art-61",
+      "Artículo 61. Comunicación de modificación no sustancial"
+    ],
+    [
+      "BOE-A-2022-951",
+      "title4",
+      "art-47",
+      "Artículo 47. Procedimiento de modificación no sustancia"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-203",
+      "Artículo 203. Órdenes de ejecución."
     ]
   ],
   "llegasen": [
@@ -15475,6 +15511,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-92",
+      "Artículo 92. Eficacia de las causas de disolución."
     ]
   ],
   "llegado": [
@@ -17329,6 +17371,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-103",
       "Artículo 103. Formas de venta."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-39",
+      "Artículo 39. Base liquidable de la parte variable de la"
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-40",
+      "Artículo 40. Base liquidable de la parte variable de la"
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-57",
+      "Artículo 57. Base liquidable en los usos urbanos."
     ]
   ],
   "llegaren": [
@@ -17753,6 +17813,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-12",
       "Artículo 12. Requisitos previos para la ordenación de l"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-156-6",
+      "Artículo 156 octavo. Devengo."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title3",
+      "art-13",
+      "Artículo 13. Devengo."
     ]
   ],
   "llengua": [
@@ -17785,6 +17857,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-21",
       "Artículo 21. Procedimiento para el cambio de denominaci"
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito subjetivo de aplicación."
     ]
   ],
   "llevarlo": [
@@ -18069,6 +18147,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-53",
       "Artículo 53. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-43",
+      "Artículo 43. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-60",
+      "Artículo 60. Tipo de gravamen."
     ]
   ],
   "llamada": [
@@ -18935,6 +19025,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-29",
       "Artículo 29. Forma de concertación."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y definiciones."
     ]
   ],
   "llamamientos": [
@@ -20073,6 +20169,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-61",
       "Artículo 61. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title7",
+      "art-81",
+      "Artículo 81. Delegación de tareas de control de figuras"
+    ],
+    [
+      "BOE-A-1998-23234",
+      "title5",
+      "art-63",
+      "Artículo 63. La Cuenta General."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-48",
+      "Artículo 48. Funcionamiento del consejo rector."
     ]
   ],
   "llamados": [
@@ -20741,6 +20855,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title6",
       "art-84",
       "Artículo 84. Infracciones leves."
+    ],
+    [
+      "BOE-A-1984-5399",
+      "title2",
+      "art-7",
+      "Art. 7."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-43",
+      "Artículo 43. Clasificación."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-53",
+      "Artículo 53. Las viviendas para uso turístico: concepto"
     ]
   ],
   "llamando": [
@@ -22085,6 +22217,30 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-41",
       "Artículo 41. Colaboración con las comunidades autónomas"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title7",
+      "art-68",
+      "Artículo 68. Organismos delegados de control."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-13",
+      "Artículo 13. Control."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-46",
+      "Artículo 46. Planificación estratégica y seguimiento en"
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-55",
+      "Artículo 55. Concepto."
     ]
   ],
   "llevare": [
@@ -22547,6 +22703,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-62",
       "Artículo 62. Infracciones leves."
+    ],
+    [
+      "BOE-A-2021-10673",
+      "title3",
+      "art-15",
+      "Artículo 15. Distribución competencial y deber de coope"
     ]
   ],
   "llenado": [
@@ -23401,6 +23563,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-7",
       "Artículo 7. Adaptación de la normativa autonómica."
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "llenadores": [
@@ -23677,6 +23845,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-60",
       "Artículo 60. Personas inhabilitadas para renovar la lic"
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-21",
+      "Artículo 21. Personas socias de trabajo."
     ]
   ],
   "llano": [
@@ -24285,6 +24459,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-82",
       "Artículo 82. Procedimiento."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-115",
+      "Artículo 115. Hecho imponible."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-118",
+      "Artículo 118. Cuota."
     ]
   ],
   "llevo": [
@@ -25611,6 +25797,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-43",
       "Artículo 43."
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-40",
+      "Artículo 40. Bonificaciones y exenciones."
     ]
   ],
   "llanta": [
@@ -26763,6 +26955,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-7",
       "Artículo 7. Clasificación."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title2",
+      "art-113",
+      "Artículo 113. Operaciones con terceras personas no soci"
     ]
   ],
   "llevaba": [
@@ -27227,6 +27425,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-14",
       "Artículo 14. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "llevaren": [
@@ -27853,6 +28057,22 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-4",
       "Artículo 4. Excepciones."
+    ]
+  ],
+  "llingua": [
+    [
+      "BOE-A-2001-10676",
+      "title1",
+      "art-6",
+      "Artículo 6. Instituciones consultivas."
+    ]
+  ],
+  "lluera": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-56",
+      "Artículo 56. Tarifas."
     ]
   ]
 };

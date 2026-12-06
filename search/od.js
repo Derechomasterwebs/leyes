@@ -1279,6 +1279,12 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title8",
       "art-73",
       "Artículo 73. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2002-977",
+      "title9",
+      "art-62",
+      "Artículo 62. Incompatibilidades profesionales."
     ]
   ],
   "ods": [

@@ -3223,6 +3223,18 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title4",
       "art-142",
       "Artículo 142. Objeto del control financiero de subvenci"
+    ],
+    [
+      "BOE-A-1995-11843",
+      "title1",
+      "art-7",
+      "Artículo 7. De la concesión."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-10",
+      "Artículo 10. Incompatibilidades."
     ]
   ],
   "aislada": [
@@ -6283,6 +6295,24 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title9",
       "art-106",
       "Artículo 106. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title10",
+      "art-83",
+      "Artículo 83. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title10",
+      "art-84",
+      "Artículo 84. Infracciones graves."
     ]
   ],
   "aireacion": [
@@ -6369,6 +6399,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title2",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-75",
+      "Artículo 75. Ordenanzas municipales complementarias de "
     ]
   ],
   "aitat": [

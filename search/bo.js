@@ -1877,6 +1877,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-27",
       "Artículo 27. Modificación del anexo 1 de la Ley 5/1998,"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-231",
+      "Artículo 231. Tasa T-6. Servicios de elevación."
     ]
   ],
   "bonificaciones": [
@@ -5263,6 +5269,30 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-32",
       "Artículo 32. Principios del sistema de selección."
+    ],
+    [
+      "BOE-A-1984-5399",
+      "title2",
+      "art-21",
+      "Art. 21."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-156-4",
+      "Artículo 156 sexto. Hecho imponible."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-92",
+      "Artículo 92. Formulación, tramitación y aprobación del "
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title10",
+      "art-86",
+      "Artículo 86. Responsables de las infracciones."
     ]
   ],
   "bolsa": [
@@ -9885,6 +9915,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title7",
       "art-58",
       "Artículo 58. Proyectos y metodologías del sistema de ce"
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title3",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "botanica": [
@@ -10741,6 +10777,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title7",
       "art-115",
       "Artículo 115. Aprobación del proyecto de ordenación pro"
+    ],
+    [
+      "BOE-A-1998-23234",
+      "title3",
+      "art-38",
+      "Artículo 38. Limitación del gasto público."
     ]
   ],
   "borrara": [
@@ -11707,6 +11749,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-81",
       "Artículo 81. Medidas municipales de carácter fiscal."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-105",
+      "Artículo 105. Bonificaciones y recargos."
+    ],
+    [
+      "BOE-A-2020-7442",
+      "title1",
+      "art-4",
+      "Artículo 4. Bonificación de la tasa fiscal sobre los ju"
     ]
   ],
   "bombeo": [
@@ -12261,6 +12315,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-57",
       "Artículo 57. Usos industriales de refrigeración y usos "
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title2",
+      "art-15",
+      "Artículo 15. Medidas de investigación e innovación tecn"
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-76",
+      "Artículo 76. Patrimonio Histórico-Industrial."
     ]
   ],
   "bonald": [
@@ -12589,6 +12655,84 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title10",
       "art-76",
       "Artículo 76. Acción inspectora."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-60",
+      "Artículo 60. Tarifas."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-183",
+      "Artículo 183. Cuota."
+    ],
+    [
+      "BOE-A-2002-977",
+      "title2",
+      "art-3",
+      "Artículo 3. De los niveles de atención farmacéutica."
+    ],
+    [
+      "BOE-A-2002-977",
+      "title3",
+      "art-31",
+      "Artículo 31. Autorización de botiquines."
+    ],
+    [
+      "BOE-A-2002-977",
+      "title3",
+      "art-32",
+      "Artículo 32. Vinculación de los botiquines."
+    ],
+    [
+      "BOE-A-2002-977",
+      "title3",
+      "art-34",
+      "Artículo 34. Requisitos de los botiquines."
+    ],
+    [
+      "BOE-A-2002-977",
+      "title3",
+      "art-36",
+      "Artículo 36. Cierre de botiquines."
+    ],
+    [
+      "BOE-A-2002-977",
+      "title3",
+      "art-38",
+      "Artículo 38. Funciones."
+    ],
+    [
+      "BOE-A-2002-977",
+      "title3",
+      "art-40",
+      "Artículo 40. Botiquines de urgencia."
+    ],
+    [
+      "BOE-A-2002-977",
+      "title3",
+      "art-41",
+      "Artículo 41. Procedimiento de autorización."
+    ],
+    [
+      "BOE-A-2002-977",
+      "title4",
+      "art-49",
+      "Artículo 49. Centros residenciales de carácter social."
+    ],
+    [
+      "BOE-A-2002-977",
+      "title6",
+      "art-59",
+      "Artículo 59. Botiquines de urgencia de medicamentos vet"
+    ],
+    [
+      "BOE-A-2002-977",
+      "title9",
+      "art-62",
+      "Artículo 62. Incompatibilidades profesionales."
     ]
   ],
   "bocas": [
@@ -12753,6 +12897,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-47",
       "Artículo 47. Supuestos de no sujeción y exenciones."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-35",
+      "Artículo 35. Supuestos de no sujeción y exenciones."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-53",
+      "Artículo 53. Supuestos de no sujeción y exenciones."
     ]
   ],
   "bonificada": [
@@ -12839,6 +12995,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title10",
       "art-76",
       "Artículo 76. Reconocimiento de responsabilidad o pago v"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-105",
+      "Artículo 105. Bonificaciones y recargos."
     ]
   ],
   "bombones": [
@@ -14059,6 +14221,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-48",
       "Artículo 48. Extinción, remate, vigilancia, investigaci"
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title4",
+      "art-37",
+      "Artículo 37."
     ]
   ],
   "borde": [
@@ -15267,6 +15435,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title8",
       "art-129",
       "Artículo 129. Medidas financieras de incentivo a la rec"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-105",
+      "Artículo 105. Bonificaciones y recargos."
     ]
   ],
   "boca": [
@@ -15625,6 +15799,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-13",
       "Artículo 13. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title2",
+      "art-25",
+      "Artículo 25. Informe previo a la gestión de las infraes"
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-51",
+      "Artículo 51. Hecho imponible."
     ]
   ],
   "bordeando": [
@@ -16287,6 +16473,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-53",
       "Artículo 53. Tasa por la expedición de documentos sanit"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-62",
+      "Artículo 62. Hecho imponible."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-165",
+      "Artículo 165. Hecho imponible."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-170",
+      "Artículo 170. Cuota tributaria."
     ]
   ],
   "bonn": [
@@ -17111,6 +17315,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-42",
       "Artículo 42. La Red de observación meteorológica y clim"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-100",
+      "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-103",
+      "Artículo 103. Tarifas."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-226",
+      "Artículo 226. Tasa T-1. Buques."
     ]
   ],
   "boya": [
@@ -17283,6 +17505,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title7",
       "art-214",
       "Artículo 214. Infracciones leves."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
     ]
   ],
   "botanicas": [
@@ -17883,6 +18111,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-9",
       "Artículo 9. Artes y aparejos."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "bochas": [
@@ -18617,6 +18851,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-53",
       "Artículo 53. Tasa por la expedición de documentos sanit"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-113",
+      "Artículo 113. Tarifas."
     ]
   ],
   "boleto": [
@@ -18637,6 +18877,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-55",
+      "Artículo 55. Devengo."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-29",
+      "Artículo 29. Juegos de loterías y boletos."
     ]
   ],
   "boletos": [
@@ -18753,6 +19005,54 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del Texto Refundido de las Dis"
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title3",
+      "art-28",
+      "Artículo 28. Juego de apuestas."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-43",
+      "Artículo 43. Base imponible."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-44",
+      "Artículo 44. Exenciones."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title2",
+      "art-9",
+      "Artículo 9. Juegos autorizables."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-29",
+      "Artículo 29. Juegos de loterías y boletos."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-36",
+      "Artículo 36. Las rifas, tómbolas y combinaciones aleato"
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title5",
+      "art-59",
+      "Artículo 59. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-109",
+      "Artículo 109. Cuota."
     ]
   ],
   "bocadillos": [
@@ -19123,6 +19423,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-18",
       "Artículo 18. Zona de dominio público."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "bordillos": [
@@ -19161,6 +19467,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-158",
       "Artículo 158. Definiciones."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "bonificarse": [
@@ -19169,6 +19481,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-38",
       "Artículo 38. Limitaciones a la circulación."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-105",
+      "Artículo 105. Bonificaciones y recargos."
     ]
   ],
   "boniato": [
@@ -20111,6 +20429,36 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-52",
       "Artículo 52. Cierre del botiquín."
+    ],
+    [
+      "BOE-A-2002-977",
+      "title3",
+      "art-33",
+      "Artículo 33. Procedimiento de autorización."
+    ],
+    [
+      "BOE-A-2002-977",
+      "title3",
+      "art-34",
+      "Artículo 34. Requisitos de los botiquines."
+    ],
+    [
+      "BOE-A-2002-977",
+      "title3",
+      "art-35",
+      "Artículo 35. Funcionamiento."
+    ],
+    [
+      "BOE-A-2002-977",
+      "title3",
+      "art-36",
+      "Artículo 36. Cierre de botiquines."
+    ],
+    [
+      "BOE-A-2002-977",
+      "title6",
+      "art-59",
+      "Artículo 59. Botiquines de urgencia de medicamentos vet"
     ]
   ],
   "borrado": [
@@ -20805,6 +21153,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-57",
       "Artículo 57. Usos industriales de refrigeración y usos "
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title2",
+      "art-25",
+      "Artículo 25. Informe previo a la gestión de las infraes"
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-55",
+      "Artículo 55. Determinación de la base imponible mediant"
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-58",
+      "Artículo 58. Devengo."
     ]
   ],
   "bolvir": [
@@ -21007,6 +21373,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-113",
+      "Artículo 113. Tarifas."
     ]
   ],
   "bozal": [
@@ -21503,6 +21875,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-10",
       "Artículo 10. Escalas y especialidades de los cuerpos de"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-156-7",
+      "Artículo 156 noveno. Tarifas."
     ]
   ],
   "bompus": [
@@ -21687,6 +22065,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-7",
       "Artículo 7. Modificación del Reglamento de Juego del Bi"
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title3",
+      "art-21",
+      "Artículo 21. Juegos de casinos."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "borgona": [
@@ -22491,6 +22881,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-68",
       "Artículo 68. Modificación de la Ley 6/1998, de 18 de ju"
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "boc": [
@@ -22645,6 +23041,84 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title7",
       "art-77-bis",
       "Artículo 77 bis. Usos, actividades e intervenciones com"
+    ]
+  ],
+  "boule": [
+    [
+      "BOE-A-2023-19355",
+      "title3",
+      "art-21",
+      "Artículo 21. Juegos de casinos."
+    ]
+  ],
+  "bocaminas": [
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-76",
+      "Artículo 76. Patrimonio Histórico-Industrial."
+    ]
+  ],
+  "bovedillas": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
+    ]
+  ],
+  "bogue": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
+    ]
+  ],
+  "borros": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
+    ]
+  ],
+  "botada": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-104",
+      "Artículo 104. Exenciones."
+    ]
+  ],
+  "bodyboard": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-156-4",
+      "Artículo 156 sexto. Hecho imponible."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-119",
+      "Artículo 119. Hecho imponible."
+    ]
+  ],
+  "bornova": [
+    [
+      "BOE-A-2020-2113",
+      "title6",
+      "art-69",
+      "Artículo 69. Tipos de gravamen del canon de aducción y "
+    ]
+  ],
+  "bordas": [
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-49",
+      "Artículo 49. Concepto."
     ]
   ]
 };

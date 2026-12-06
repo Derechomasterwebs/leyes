@@ -1115,6 +1115,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title4",
       "art-24",
       "Artículo 24. Mecanismos de retribución de la energía el"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-233",
+      "Artículo 233. Tasa T-8. Tasa de suministros de agua y e"
     ]
   ],
   "kilometros": [
@@ -2481,6 +2487,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title3",
       "art-53",
       "Artículo 53. Tasa por la expedición de documentos sanit"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-148",
+      "Artículo 148. Tarifas."
     ]
   ],
   "kioto": [
@@ -3369,6 +3381,30 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title4",
       "art-39",
       "Artículo 39. Tipo de gravamen y cuota tributaria."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-14-undecies",
+      "Artículo 14 undecies. Deducción por adquisición de vehí"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-126",
+      "Artículo 126. Tarifas."
     ]
   ],
   "kilotoneladas": [
@@ -3435,6 +3471,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title2",
       "art-40",
       "Artículo 40. Régimen económico."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "kilowatios": [
@@ -3879,6 +3921,20 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title5",
       "art-70",
       "Artículo 70. Base imponible."
+    ]
+  ],
+  "kite": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-156-4",
+      "Artículo 156 sexto. Hecho imponible."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-119",
+      "Artículo 119. Hecho imponible."
     ]
   ]
 };

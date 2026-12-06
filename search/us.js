@@ -2237,6 +2237,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title5",
       "art-177",
       "Artículo 177. Formalización de los avales."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title2",
+      "art-116",
+      "Artículo 116. Estructura económica."
     ]
   ],
   "uso": [
@@ -5455,6 +5461,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-86",
       "Artículo 86. Objeto y personas beneficiarias."
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title6",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "usados": [
@@ -7917,6 +7935,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title7",
       "art-80",
       "Artículo 80. Instrumentos de selección."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title6",
+      "art-49",
+      "Artículo 49. Ámbito de aplicación de las normas del pre"
     ]
   ],
   "usufructo": [
@@ -8893,6 +8923,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-4",
       "Artículo 4. Clasificación de las tensiones. Frecuencia "
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title4",
+      "art-37",
+      "Artículo 37. Competencia y atribuciones del Consejero d"
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "usarlos": [
@@ -9215,6 +9257,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-85",
       "Artículo 85."
+    ],
+    [
+      "BOE-A-2025-590",
+      "title2",
+      "art-13",
+      "Artículo 13. Participación cultural en el rural."
     ]
   ],
   "usuaria": [
@@ -10473,6 +10521,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-46",
       "Artículo 46. Sujeto pasivo y otros obligados tributario"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title8",
+      "art-96",
+      "Artículo 96. Adopción."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
     ]
   ],
   "usufructuario": [
@@ -11195,6 +11255,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-19",
       "Artículo 19. Derechos reales."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title10",
+      "art-84",
+      "Artículo 84. Infracciones graves."
     ]
   ],
   "usufructos": [
@@ -11927,6 +11993,24 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-47",
       "Artículo 47. Supuestos de no sujeción y exenciones."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-35",
+      "Artículo 35. Supuestos de no sujeción y exenciones."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-53",
+      "Artículo 53. Supuestos de no sujeción y exenciones."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-52",
+      "Artículo 52. Homologación de material de juego."
     ]
   ],
   "usual": [
@@ -12235,6 +12319,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-109",
       "Artículo 109. Pago aplazado del precio de venta."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title4",
+      "art-37",
+      "Artículo 37. Competencia y atribuciones del Consejero d"
     ]
   ],
   "usura": [
@@ -12615,6 +12705,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios de actuación en la gestión del c"
     ]
   ],
   "usara": [
@@ -12815,6 +12911,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-15",
       "Artículo 15. Del sacrificio y eutanasia de los animales"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title3",
+      "art-21",
+      "Artículo 21. Accesibilidad y claridad de la identificac"
     ]
   ],
   "usurarios": [
@@ -13151,6 +13253,24 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-48",
       "Artículo 48. Base imponible y métodos de determinación "
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-36",
+      "Artículo 36. Base imponible y métodos de determinación "
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-54",
+      "Artículo 54. Base imponible y métodos de determinación "
+    ],
+    [
+      "BOE-A-2025-2146",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "usb": [
@@ -13897,6 +14017,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title9",
       "art-149",
       "Artículo 149. Medidas para evitar actos violentos, raci"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-24",
+      "Artículo 24. Contenido urbanístico de la propiedad del "
     ]
   ],
   "usurpacion": [

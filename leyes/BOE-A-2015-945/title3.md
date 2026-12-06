@@ -1,0 +1,2865 @@
+<!-- ART:art-2 -->
+# Artículo 2. Escala autonómica aplicable a la base liquidable general.
+
+La escala autonómica aplicable a la base liquidable general del impuesto sobre la renta de las personas físicas será la siguiente:
+
+| Base liquidable – Hasta euros | Cuota íntegra – Euros | Resto base liquidable – Hasta euros | Tipo aplicable – Porcentaje |
+| --- | --- | --- | --- |
+| – | 0,00 | 12 450,00 | 9,00 |
+| 12 450,00 | 1 120,50 | 5 257,20 | 12,00 |
+| 17 707,20 | 1 751,36 | 15 300,00 | 14,00 |
+| 33 007,20 | 3 893,36 | 20 400,00 | 19,20 |
+| 53 407,20 | 7 810,16 | 16 592,80 | 21,50 |
+| 70 000,00 | 11 377,62 | 20 000,00 | 22,50 |
+| 90 000,00 | 15 877,62 | 85 000,00 | 25,00 |
+| 175 000,00 | 37 127,62 | En adelante | 26,00 |
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2025-12-03 — en vigor desde 2015-01-01 | redacción BOE-A-2015-1764 | Se modifica por el art. 39.1 de la Ley 11/2014, de 29 de diciembre. Ref. BOE-A-2015-1764.)
+
+# Artículo 2. Escala autonómica aplicable a la base liquidable general.
+
+La escala autonómica aplicable a la base liquidable general del Impuesto sobre la Renta de las Personas Físicas será la siguiente:
+
+| Base liquidable – Hasta euros | Cuota íntegra – Euros | Resto base liquidable – Hasta euros | Tipo aplicable – Porcentaje |
+| --- | --- | --- | --- |
+| – | 0,00 | 12.450,00 | 10,00 |
+| 12.450,00 | 1.245,00 | 5.257,20 | 12,00 |
+| 17.707,20 | 1.875,86 | 15.300,00 | 14,00 |
+| 33.007,20 | 4.017,86 | 20.400,00 | 18,50 |
+| 53.407,20 | 7.791,86 | 16.592,80 | 21,50 |
+| 70.000,00 | 11.359,32 | 20.000,00 | 22,50 |
+| 90.000,00 | 15.859,32 | 85.000,00 | 25,00 |
+| 175.000,00 | 37.109,32 | En adelante | 25,50.» |
+
+---
+
+### Anterior (vigente hasta el 2015-01-01 — en vigor desde 2014-10-30 | redacción BOE-A-2015-945)
+
+# Artículo 2. Escala autonómica aplicable a la base liquidable general.
+
+La escala autonómica aplicable a la base liquidable general del Impuesto sobre la Renta de las Personas Físicas es la siguiente:
+
+| Base liquidable – Hasta euros | Cuota íntegra – Euros | Resto base liquidable – Hasta euros | Tipo aplicable – Porcentaje |
+| --- | --- | --- | --- |
+| 0,00 | 0,00 | 17.707,20 | 12,00 |
+| 17.707,20 | 2.124,86 | 15.300,00 | 14,00 |
+| 33.007,20 | 4.266,86 | 20.400,00 | 18,50 |
+| 53.407,20 | 8.040,86 | 16.592,80 | 21,50 |
+| 70.000,00 | 11.608,32 | 20.000,00 | 22,50 |
+| 90.000,00 | 16.108,32 | 85.000,00 | 25,00 |
+| 175.000,00 | 37.358,32 | en adelante | 25,50 |
+
+<!-- ART:art-2-bis -->
+# Artículo 2 bis. Mínimo del contribuyente.
+
+1. El mínimo del contribuyente será, con carácter general, de 6.105 euros anuales.
+
+2. Cuando el contribuyente tenga una edad superior a 65 años, el mínimo se aumentará en 1.265 euros anuales. Si la edad es superior a 75 años, el mínimo se aumentará adicionalmente en 1.540 euros anuales.
+
+<!-- ART:art-2-ter -->
+# Artículo 2 ter. Mínimo por descendientes.
+
+1. El mínimo por descendientes será, por cada uno de ellos menor de 25 años o con discapacidad cualquiera que sea su edad, siempre que conviva con el contribuyente y no tenga rentas anuales, excluidas las exentas, superiores a 8.000 euros, de:
+
+2.640 euros anuales por el primero.
+
+2.970 euros anuales por el segundo.
+
+4.400 euros anuales por el tercero.
+
+4.950 euros anuales por el cuarto y siguientes.
+
+A estos efectos, se asimilarán a los descendientes aquellas personas vinculadas al contribuyente por razón de tutela y acogimiento, en los términos previstos en la legislación civil aplicable. Asimismo, se asimilará a la convivencia con el contribuyente la dependencia respecto de este último, salvo cuando resulte de aplicación lo dispuesto en los artículos 64 y 75 de la “Ley 35/2006, de 28 de noviembre, del impuesto sobre la renta de las personas físicas y de modificación parcial de las leyes de los impuestos sobre sociedades, sobre la renta de no residentes y sobre el patrimonio”.
+
+2. Cuando el descendiente sea menor de 3 años, el mínimo a que se refiere el apartado 1 anterior se aumentará en 3.080 euros anuales.
+
+En los supuestos de adopción o acogimiento, tanto preadoptivo como permanente, dicho aumento se producirá, con independencia de la edad del menor, en el período impositivo en que se inscriba en el Registro Civil y en los dos siguientes. Cuando la inscripción no sea necesaria, el aumento se podrá practicar en el período impositivo en que se produzca la resolución judicial o administrativa correspondiente y en los dos siguientes.
+
+<!-- ART:art-2-quater -->
+# Artículo 2 quater. Mínimo por ascendientes.
+
+1. El mínimo por ascendientes será de 1.265 euros anuales, por cada uno de ellos mayor de 65 años o con discapacidad cualquiera que sea su edad que conviva con el contribuyente y no tenga rentas anuales, excluidas las exentas, superiores a 8.000 euros.
+
+Entre otros casos, se considerará que conviven con el contribuyente los ascendientes con discapacidad que, dependiendo del mismo, sean internados en centros especializados.
+
+2. Cuando el ascendiente sea mayor de 75 años, el mínimo a que se refiere el apartado 1 anterior se aumentará en 1.540 euros anuales.
+
+<!-- ART:art-2-quinquies -->
+# Artículo 2 quinquies. Mínimo por discapacidad.
+
+1. El mínimo por discapacidad será la suma del mínimo por discapacidad del contribuyente y del mínimo por discapacidad de ascendientes y descendientes.
+
+2. El mínimo por discapacidad del contribuyente será de 3.300 euros anuales cuando sea una persona con discapacidad y 9.900 euros anuales cuando sea una persona con discapacidad y acredite un grado de discapacidad igual o superior al 65 por ciento.
+
+Dicho mínimo se aumentará, en concepto de gastos de asistencia, en 3.300 euros anuales cuando acredite necesitar ayuda de terceras personas o movilidad reducida, o un grado de discapacidad igual o superior al 65 por ciento.
+
+3. El mínimo por discapacidad de ascendientes o descendientes será de 3.300 euros anuales por cada uno de los descendientes o ascendientes que generen derecho a la aplicación del mínimo a que se refieren los artículos 58 y 59 de la "Ley 35/2006, de 28 de noviembre, del impuesto sobre la renta de las personas físicas y de modificación parcial de las leyes de los impuestos sobre sociedades, sobre la renta de no residentes y sobre el patrimonio", que sean personas con discapacidad, cualquiera que sea su edad. El mínimo será de 9.900 euros anuales, por cada uno de ellos que acredite un grado de discapacidad igual o superior al 65 por ciento.
+
+Dicho mínimo se aumentará, en concepto de gastos de asistencia, en 3.300 euros anuales por cada ascendiente o descendiente que acredite necesitar ayuda de terceras personas o movilidad reducida, o un grado de discapacidad igual o superior al 65 por ciento.
+
+4. A los efectos de este impuesto, tendrán la consideración de personas con discapacidad los contribuyentes que acrediten, en las condiciones que reglamentariamente se establezcan, un grado de discapacidad igual o superior al 33 por ciento.
+
+En particular, se considerará acreditado un grado de discapacidad igual o superior al 33 por ciento en el caso de los pensionistas de la Seguridad Social que tengan reconocida una pensión de incapacidad permanente total, absoluta o gran invalidez, y en el caso de los pensionistas de clases pasivas que tengan reconocida una pensión de jubilación o retiro por incapacidad permanente para el servicio o inutilidad. Igualmente, se considerará acreditado un grado de discapacidad igual o superior al 65 por ciento cuando se trate de personas cuya incapacidad sea declarada judicialmente, aunque no alcance dicho grado.
+
+<!-- ART:art-3 -->
+# Artículo 3. Deducción por acogimiento no remunerado de mayores de 65 años.
+
+1. El contribuyente podrá deducir 500 euros por cada persona mayor de 65 años que conviva con él durante más de 183 días al año en régimen de acogimiento sin contraprestación.
+
+2. La presente deducción no será de aplicación cuando:
+
+a) El acogedor o acogido perciban ayudas o subvenciones del Principado de Asturias por causa del acogimiento.
+
+b) El acogido esté ligado al contribuyente por un vínculo de parentesco de consanguinidad o de afinidad de grado igual o inferior al tercero.
+
+3. Sólo tendrá derecho a esta deducción el contribuyente cuya base imponible no resulte superior a 26.000 euros en tributación individual ni a 37.000 euros en tributación conjunta.
+
+4. Cuando el sujeto acogido conviva con más de un contribuyente, el importe de la deducción se prorrateará por partes iguales entre los contribuyentes que convivan con el acogido y se aplicará únicamente en la declaración de aquéllos que cumplan las condiciones establecidas para ser beneficiarios de la misma.
+
+5. El contribuyente que desee gozar de la deducción deberá estar en posesión del documento acreditativo del correspondiente acogimiento no remunerado, expedido por la Consejería competente en materia de asuntos sociales.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2022-12-30 — en vigor desde 2014-10-30 | redacción BOE-A-2015-945)
+
+# Artículo 3. Deducción por acogimiento no remunerado de mayores de 65 años.
+
+1. El contribuyente podrá deducir 341 euros por cada persona mayor de 65 años que conviva con él durante más de 183 días al año en régimen de acogimiento sin contraprestación.
+
+2. La presente deducción no será de aplicación cuando:
+
+a) El acogedor o acogido perciban ayudas o subvenciones del Principado de Asturias por causa del acogimiento.
+
+b) El acogido esté ligado al contribuyente por un vínculo de parentesco de consanguinidad o de afinidad de grado igual o inferior al tercero.
+
+3. Sólo tendrá derecho a esta deducción el contribuyente cuya base imponible no resulte superior a 25.009 euros en tributación individual ni a 35.240 euros en tributación conjunta.
+
+4. Cuando el sujeto acogido conviva con más de un contribuyente, el importe de la deducción se prorrateará por partes iguales entre los contribuyentes que convivan con el acogido y se aplicará únicamente en la declaración de aquéllos que cumplan las condiciones establecidas para ser beneficiarios de la misma.
+
+5. El contribuyente que desee gozar de la deducción deberá estar en posesión del documento acreditativo del correspondiente acogimiento no remunerado, expedido por la Consejería competente en materia de asuntos sociales.
+
+<!-- ART:art-4 -->
+# Artículo 4. Deducción por adquisición o adecuación de vivienda habitual en el Principado de Asturias para contribuyentes con discapacidad.
+
+1. Los contribuyentes que acrediten un grado de discapacidad igual o superior al 65 por ciento, con residencia habitual en el Principado de Asturias, podrán deducir el 3 por ciento de las cantidades satisfechas durante el ejercicio en la adquisición o adecuación de aquella vivienda que constituya o vaya a constituir su residencia habitual.
+
+2. La presente deducción resultará igualmente aplicable cuando la discapacidad sea padecida por el cónyuge, ascendientes o descendientes que convivan con el contribuyente durante más de 183 días al año y que no tengan rentas anuales, incluidas las exentas, superiores a 35 000 euros.
+
+3. La adquisición de la nueva vivienda o, en su caso, las obras e instalaciones en que la adecuación consista, deberán resultar estrictamente necesarias para la accesibilidad y comunicación sensorial, de manera que faciliten el desenvolvimiento digno y adecuado de las personas con discapacidad, extremo que habrá de ser acreditado ante la administración tributaria mediante resolución o certificado expedido por la consejería competente en materia de valoración de discapacidad.
+
+4. La base de la deducción la constituyen las cantidades satisfechas durante el ejercicio en la adquisición o rehabilitación de la vivienda, incluyéndose los importes destinados a la amortización de préstamos hipotecarios.
+
+5. La base máxima de esta deducción será de 15 000 euros.
+
+6. Cuando dos o más contribuyentes tengan derecho a la aplicación de esta deducción respecto de los mismos ascendientes o descendientes para un mismo período impositivo, la base máxima de la deducción se prorrateará entre ellos por partes iguales. No obstante, cuando los contribuyentes tengan distinto grado de parentesco con el ascendiente o descendiente, la aplicación de la reducción corresponderá a los de grado más cercano.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2023-12-29 — en vigor desde 2014-10-30 | redacción BOE-A-2015-945)
+
+# Artículo 4. Deducción por adquisición o adecuación de vivienda habitual en el Principado de Asturias para contribuyentes con discapacidad.
+
+1. Los contribuyentes que acrediten un grado de discapacidad igual o superior al 65 por ciento, con residencia habitual en el Principado de Asturias, podrán deducir el 3 por ciento de las cantidades satisfechas durante el ejercicio en la adquisición o adecuación de aquella vivienda que constituya o vaya a constituir su residencia habitual, excepción hecha de la parte de dichas cantidades correspondiente a intereses.
+
+2. La adquisición de la nueva vivienda o, en su caso, las obras e instalaciones en que la adecuación consista, deberán resultar estrictamente necesarias para la accesibilidad y comunicación sensorial de manera que faciliten el desenvolvimiento digno y adecuado de las personas con discapacidad, extremo que habrá de ser acreditado ante la Administración tributaria mediante resolución o certificado expedido por la Consejería competente en materia de valoración de discapacidad.
+
+3. La base máxima de esta deducción será de 13.664 euros.
+
+<!-- ART:art-5 -->
+# Artículo 5. Deducción por adquisición o adecuación de vivienda habitual para contribuyentes con los que convivan sus cónyuges, ascendientes o descendientes con discapacidad.
+
+(Suprimido).
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2023-12-29 — en vigor desde 2014-10-30 | redacción BOE-A-2015-945)
+
+# Artículo 5. Deducción por adquisición o adecuación de vivienda habitual para contribuyentes con los que convivan sus cónyuges, ascendientes o descendientes con discapacidad.
+
+1. La deducción regulada en el artículo anterior resultará igualmente aplicable cuando la discapacidad sea padecida por el cónyuge, ascendientes o descendientes que convivan con el contribuyente durante más de 183 días al año y no tengan rentas anuales, incluidas las exentas, superiores al Indicador Público de Renta de Efectos Múltiples (IPREM).
+
+2. La base máxima de esta deducción será de 13.664 euros y será en todo caso incompatible con la deducción anterior relativa a contribuyentes con discapacidad.
+
+3. Cuando dos o más contribuyentes tengan derecho a la aplicación de esta deducción respecto de los mismos ascendientes o descendientes para un mismo período impositivo, la base máxima de la deducción se prorrateará entre ellos por partes iguales. No obstante, cuando los contribuyentes tengan distinto grado de parentesco con el ascendiente o descendiente, la aplicación de la reducción corresponderá a los de grado más cercano.
+
+<!-- ART:art-6 -->
+# Artículo 6. Deducción por inversión en vivienda habitual que tenga la consideración de protegida.
+
+1. Los contribuyentes que adquieran o rehabiliten una vivienda habitual que tenga la consideración de protegida, conforme a la normativa estatal o autonómica en la materia, tendrán derecho a aplicar la siguiente deducción por las cantidades satisfechas durante el ejercicio en la adquisición o rehabilitación de aquella:
+
+Hasta 5.000 euros en el ejercicio en el que se lleve a cabo la adquisición o rehabilitación.
+
+Hasta 1.000 euros en los ejercicios sucesivos.
+
+2. En el supuesto de que el gasto que origine el derecho a la deducción no resulte superior a los importes establecidos en el apartado anterior, el límite máximo de la deducción se fijará en la cuantía del citado gasto efectivo. El importe total de esta deducción no podrá superar en ningún caso los importes fijados en el apartado anterior.
+
+3. La base de la deducción la constituyen las cantidades satisfechas durante el ejercicio en la adquisición o rehabilitación de la vivienda, incluyéndose los importes destinados a la amortización de préstamos hipotecarios.
+
+4. En su caso, la acreditación documental de los gastos que generen derecho a deducción deberá realizarse mediante factura o cualquier otro medio del tráfico jurídico o económico admitido en Derecho.
+
+5. En el supuesto en que el contribuyente carezca de cuota íntegra autonómica suficiente para aplicarse el total de la deducción en el período impositivo en que se lleve a cabo el gasto, el importe no deducido podrá aplicarse en los tres períodos impositivos siguientes hasta agotar, en su caso, el importe total de la deducción respetando lo previsto en el apartado 2. La aplicación de las cantidades pendientes de ejercicios previos se llevará a cabo después de aplicar las deducciones del ejercicio a las que el contribuyente tenga derecho.
+
+6. Cuando dos o más contribuyentes tengan derecho a la aplicación de esta deducción respecto de los mismos bienes para un mismo período impositivo, el importe máximo de la deducción se prorrateará entre ellos por partes iguales, aplicándose el beneficio fiscal únicamente en la declaración de aquéllos que cumplan las condiciones establecidas para ser beneficiarios de la misma.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2025-12-31 — en vigor desde 2023-12-29 | redacción BOE-A-2024-1776 | Se modifica por el art. 39.3 de la Ley 4/2023, de 29 de diciembre. Ref. BOE-A-2024-1776)
+
+# Artículo 6. Deducción por inversión en vivienda habitual que tenga la consideración de protegida.
+
+1. Los contribuyentes que adquieran o rehabiliten una vivienda habitual que tenga la consideración de protegida, conforme a la normativa estatal o autonómica en la materia, tendrán derecho a aplicar una deducción de hasta 5000 euros por las cantidades satisfechas durante el ejercicio en la adquisición o rehabilitación de aquella.
+
+2. En el supuesto de que el gasto que origine el derecho a la deducción no resulte superior a 5000 euros, el límite máximo de la deducción se fijará en la cuantía del citado gasto efectivo. El importe total de esta deducción no podrá superar en ningún caso el máximo fijado en el apartado anterior.
+
+3. La base de la deducción la constituyen las cantidades satisfechas durante el ejercicio en la adquisición o rehabilitación de la vivienda, incluyéndose los importes destinados a la amortización de préstamos hipotecarios.
+
+4. En su caso, la acreditación documental de los gastos que generen derecho a deducción deberá realizarse mediante factura o cualquier otro medio del tráfico jurídico o económico admitido en Derecho.
+
+5. En el supuesto en que el contribuyente carezca de cuota íntegra autonómica suficiente para aplicarse el total de la deducción en el período impositivo en que se lleve a cabo el gasto, el importe no deducido podrá aplicarse en los tres períodos impositivos siguientes hasta agotar, en su caso, el importe total de la deducción respetando lo previsto en el apartado 2. La aplicación de las cantidades pendientes de ejercicios previos se llevará a cabo después de aplicar las deducciones del ejercicio a las que el contribuyente tenga derecho.
+
+6. Cuando dos o más contribuyentes tengan derecho a la aplicación de esta deducción respecto de los mismos bienes para un mismo período impositivo, el importe máximo de la deducción se prorrateará entre ellos por partes iguales, aplicándose el beneficio fiscal únicamente en la declaración de aquéllos que cumplan las condiciones establecidas para ser beneficiarios de la misma.
+
+---
+
+### Anterior (vigente hasta el 2023-12-29 — en vigor desde 2022-12-30 | redacción BOE-A-2023-3293 | Se modifica por el art. 38.2 de la Ley 10/2022, de 30 de diciembre. Ref. BOE-A-2023-3293)
+
+# Artículo 6. Deducción por inversión en vivienda habitual que tenga la consideración de protegida.
+
+1. Los contribuyentes que durante el período impositivo adquieran o rehabiliten una vivienda habitual que tenga la consideración de protegida, conforme a la normativa estatal o autonómica en la materia, tendrán derecho a aplicar una deducción de hasta 5.000 euros.
+
+2. En el supuesto de que el gasto que origine el derecho a la deducción no resulte superior a 5.000 euros, el límite máximo de la deducción se fijará en la cuantía del citado gasto efectivo. El importe total de esta deducción no podrá superar en ningún caso el máximo fijado en el apartado anterior.
+
+3. La base de la deducción la constituyen las cantidades invertidas durante el ejercicio en la adquisición o rehabilitación de la vivienda. La presente deducción resultará aplicable a aquellos ejercicios en que el contribuyente incurra en el gasto con independencia de la fecha en que se produzca la adquisición jurídica de la vivienda o se finalice la obra de rehabilitación.
+
+4. En su caso, la acreditación documental de los gastos que generen derecho a deducción deberá realizarse mediante factura o cualquier otro medio del tráfico jurídico o económico admitido en Derecho.
+
+5. En el supuesto en que el contribuyente carezca de cuota íntegra autonómica suficiente para aplicarse el total de la deducción en el período impositivo en que se lleve a cabo el gasto, el importe no deducido podrá aplicarse en los tres períodos impositivos siguientes hasta agotar, en su caso, el importe total de la deducción respetando lo previsto en el apartado 2. La aplicación de las cantidades pendientes de ejercicios previos se llevará a cabo después de aplicar las deducciones del ejercicio a las que el contribuyente tenga derecho.
+
+6. Cuando dos o más contribuyentes tengan derecho a la aplicación de esta deducción respecto de los mismos bienes para un mismo período impositivo, el importe máximo de la deducción se prorrateará entre ellos por partes iguales, aplicándose el beneficio fiscal únicamente en la declaración de aquéllos que cumplan las condiciones establecidas para ser beneficiarios de la misma.
+
+---
+
+### Anterior (vigente hasta el 2022-12-30 — en vigor desde 2021-01-01 | redacción BOE-A-2021-905 | Se modifica por el art. 39.1 de la Ley 3/2020, de 30 de diciembre. Ref. BOE-A-2021-905)
+
+# Artículo 6. Deducción por inversión en vivienda habitual que tenga la consideración de protegida.
+
+1. Los contribuyentes que durante el período impositivo adquieran o rehabiliten una vivienda habitual que tenga la consideración de protegida, conforme a la normativa estatal o autonómica en la materia, tendrán derecho a aplicar en la cuota íntegra autonómica una deducción de hasta 5.000 euros.
+
+2. En el supuesto de que el gasto que origine el derecho a la deducción no resulte superior a 5.000 euros, el límite máximo de la deducción se fijará en la cuantía del citado gasto efectivo. El importe total de esta deducción no podrá superar en ningún caso el máximo fijado en el apartado anterior.
+
+3. En el supuesto en que el contribuyente carezca de cuota íntegra autonómica suficiente para aplicarse el total de la deducción en el período impositivo en que se lleve a cabo la adquisición o rehabilitación, el importe no deducido podrá aplicarse en los tres períodos impositivos siguientes hasta agotar, en su caso, el importe total de la deducción respetando lo previsto en el apartado 2 anterior.
+
+4. Cuando dos o más contribuyentes tengan derecho a la aplicación de esta deducción respecto de los mismos bienes para un mismo período impositivo, el importe máximo de la deducción se prorrateará entre ellos por partes iguales.
+
+---
+
+### Anterior (vigente hasta el 2021-01-01 — en vigor desde 2014-10-30 | redacción BOE-A-2015-945)
+
+# Artículo 6. Deducción por inversión en vivienda habitual que tenga la consideración de protegida.
+
+1. Los contribuyentes que tengan derecho a percibir subvenciones o ayudas económicas para la adquisición o rehabilitación de vivienda habitual que tenga la consideración de protegida, conforme a la normativa estatal o autonómica en la materia, tendrán derecho a aplicar en la cuota íntegra autonómica del Impuesto sobre la Renta de las Personas Físicas una deducción de 113 euros.
+
+2. Cuando dos o más contribuyentes tengan derecho a la aplicación de esta deducción respecto de los mismos bienes para un mismo período impositivo, su importe se prorrateará entre ellos por partes iguales.
+
+<!-- ART:art-7 -->
+# Artículo 7. Deducción por arrendamiento de vivienda habitual.
+
+1. El contribuyente podrá deducirse el 10 por ciento de las cantidades satisfechas en el período impositivo por arrendamiento de la vivienda habitual, con un máximo de 500 euros y siempre que la base imponible no exceda de 35.000 euros en tributación individual ni de 45.000 euros en tributación conjunta.
+
+2. Siempre que la base imponible no exceda de 35.000 euros en tributación individual ni de 45.000 euros en tributación conjunta, el porcentaje de deducción será del 30 por ciento con el límite de 1.500 euros en caso de arrendamiento de vivienda habitual por contribuyentes con residencia en concejos en riesgo de despoblamiento o en crisis demográfica, así clasificados según lo dispuesto en el Decreto 83/2025, de 23 de junio, por el que establece la zonificación demográfica y se regula el Indicador Sintético de Estado Demográfico del Principado de Asturias.
+
+3. El porcentaje de deducción será del 30 por ciento con el límite de 1.500 euros en caso de arrendamiento de vivienda habitual por jóvenes de hasta 35 años, familias numerosas, familias monoparentales y mujeres víctimas de violencia de género, cualquiera que sea la ubicación del inmueble, siempre que la base imponible no exceda de 35.000 euros en tributación individual ni de 45.000 euros en tributación conjunta.
+
+4. (Suprimido)
+
+5. Las condiciones necesarias para la consideración de familia numerosa y su clasificación por categorías se determinarán con arreglo a lo establecido en la Ley 40/2003, de 18 de noviembre, de Protección a las Familias Numerosas.
+
+6. A los efectos de la presente deducción, se consideran miembros de familias monoparentales a las unidades familiares que cumplan los requisitos previstos en el artículo 12.
+
+7. Cuando dos o más contribuyentes tengan derecho a la aplicación de esta deducción respecto de los mismos bienes para un mismo período impositivo, el importe máximo de la deducción se prorrateará entre ellos por partes iguales, aplicándose el beneficio fiscal únicamente en la declaración de aquéllos que cumplan las condiciones establecidas para ser beneficiarios de la misma.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2025-12-31 — en vigor desde 2024-12-31 | redacción BOE-A-2025-3124 | Se modifica por el 39.1 de la Ley 8/2024, de 27 de diciembre. Ref. BOE-A-2025-3124)
+
+# Artículo 7. Deducción por arrendamiento de vivienda habitual.
+
+1. El contribuyente podrá deducirse el 10 por ciento de las cantidades satisfechas en el período impositivo por arrendamiento de la vivienda habitual, con un máximo de 500 euros y siempre que la base imponible no exceda de 35.000 euros en tributación individual ni de 45.000 euros en tributación conjunta.
+
+2. El porcentaje de deducción será del 30 por ciento con el límite de 1.500 euros en caso de arrendamiento de vivienda habitual por contribuyentes con residencia en concejos en riesgo de despoblamiento, siempre que la base imponible no exceda de 35.000 euros en tributación individual ni de 45.000 euros en tributación conjunta.
+
+3. El porcentaje de deducción será del 30 por ciento con el límite de 1.500 euros en caso de arrendamiento de vivienda habitual por jóvenes de hasta 35 años, familias numerosas, familias monoparentales y mujeres víctimas de violencia de género, cualquiera que sea la ubicación del inmueble, siempre que la base imponible no exceda de 35.000 euros en tributación individual ni de 45.000 euros en tributación conjunta.
+
+4. A los efectos de la presente deducción, tendrán la consideración de concejos en riesgo de despoblamiento, aquellos con una población de hasta 20.000 habitantes, siempre que la población se haya reducido al menos un 10 por ciento desde el año 2000.
+
+5. Las condiciones necesarias para la consideración de familia numerosa y su clasificación por categorías se determinarán con arreglo a lo establecido en la Ley 40/2003, de 18 de noviembre, de Protección a las Familias Numerosas.
+
+6. A los efectos de la presente deducción, se consideran miembros de familias monoparentales a las unidades familiares que cumplan los requisitos previstos en el artículo 12.
+
+7. Cuando dos o más contribuyentes tengan derecho a la aplicación de esta deducción respecto de los mismos bienes para un mismo período impositivo, el importe máximo de la deducción se prorrateará entre ellos por partes iguales, aplicándose el beneficio fiscal únicamente en la declaración de aquéllos que cumplan las condiciones establecidas para ser beneficiarios de la misma.
+
+---
+
+### Anterior (vigente hasta el 2024-12-31 — en vigor desde 2023-12-29 | redacción BOE-A-2024-1776 | Se modifica por el art. 39.4 de la Ley 4/2023, de 29 de diciembre. Ref. BOE-A-2024-1776)
+
+# Artículo 7. Deducción por arrendamiento de vivienda habitual.
+
+1. El contribuyente podrá deducirse el 10 por ciento de las cantidades satisfechas en el período impositivo por arrendamiento de la vivienda habitual, con un máximo de 500 euros y siempre que concurran los siguientes requisitos:
+
+a) Que la base imponible no exceda de 26 000 euros en tributación individual ni de 37 000 euros en tributación conjunta.
+
+b) Que las cantidades satisfechas en concepto de alquiler excedan del 10 por ciento de la base imponible.
+
+2. El porcentaje de deducción será del 20 por ciento con el límite de 1000 euros en caso de arrendamiento de vivienda habitual por contribuyentes con residencia en concejos en riesgo de despoblación, siempre que concurran los siguientes requisitos:
+
+a) Que la base imponible no exceda de 35 000 euros en tributación individual ni de 45 000 euros en tributación conjunta.
+
+b) Que las cantidades satisfechas en concepto de alquiler excedan del 10 por ciento de la base imponible.
+
+3. El porcentaje de deducción será del 20 por ciento con el límite de 1000 euros en caso de arrendamiento de vivienda habitual por jóvenes de hasta 35 años, siempre que concurran los siguientes requisitos:
+
+a) Que la base imponible no exceda de 26 000 euros en tributación individual ni de 37 000 euros en tributación conjunta.
+
+b) Que las cantidades satisfechas en concepto de alquiler excedan del 10 por ciento de la base imponible.
+
+4. A los efectos de la presente deducción, tendrán la consideración de concejos en riesgo de despoblación aquellos con una población de hasta 20 000 habitantes, siempre que la población se haya reducido al menos un 10 por ciento desde el año 2000.
+
+5. Cuando dos o más contribuyentes tengan derecho a la aplicación de esta deducción respecto de los mismos bienes para un mismo período impositivo, el importe máximo de la deducción se prorrateará entre ellos por partes iguales, aplicándose el beneficio fiscal únicamente en la declaración de aquéllos que cumplan las condiciones establecidas para ser beneficiarios de la misma.
+
+---
+
+### Anterior (vigente hasta el 2023-12-29 — en vigor desde 2022-12-30 | redacción BOE-A-2023-3293 | Se modifica por el art. 38.3 de la Ley 10/2022, de 30 de diciembre. Ref. BOE-A-2023-3293)
+
+# Artículo 7. Deducción por arrendamiento de vivienda habitual.
+
+1. El contribuyente podrá deducirse el 10 por ciento de las cantidades satisfechas en el período impositivo por arrendamiento de la vivienda habitual, con un máximo de 500 euros y siempre que concurran los siguientes requisitos:
+
+a) Que la base imponible no exceda de 26.000 euros en tributación individual ni de 37.000 euros en tributación conjunta.
+
+b) Que las cantidades satisfechas en concepto de alquiler excedan del 10 por ciento de la base imponible.
+
+2. El porcentaje de deducción será del 20 por ciento con el límite de 1.000 euros en caso de arrendamiento de vivienda habitual por contribuyentes con residencia en concejos en riesgo de despoblación, siempre que concurran los siguientes requisitos:
+
+a) Que la base imponible no exceda de 35.000 euros en tributación individual ni de 45.000 euros en tributación conjunta.
+
+b) Que las cantidades satisfechas en concepto de alquiler excedan del 10 por ciento de la base imponible.
+
+3. A los efectos de la presente deducción, tendrán la consideración de concejos en riesgo de despoblación aquellos con una población de hasta 20.000 habitantes, siempre que la población se haya reducido al menos un 10 por ciento desde el año 2000.
+
+4. Cuando dos o más contribuyentes tengan derecho a la aplicación de esta deducción respecto de los mismos bienes para un mismo período impositivo, el importe máximo de la deducción se prorrateará entre ellos por partes iguales, aplicándose el beneficio fiscal únicamente en la declaración de aquéllos que cumplan las condiciones establecidas para ser beneficiarios de la misma.
+
+---
+
+### Anterior (vigente hasta el 2022-12-30 — en vigor desde 2021-01-01 | redacción BOE-A-2021-905 | Se modifica por el art. 39.2 de la Ley 3/2020, de 30 de diciembre. Ref. BOE-A-2021-905)
+
+# Artículo 7. Deducción por arrendamiento de vivienda habitual.
+
+1. Podrá deducirse de la cuota íntegra autonómica el 10 por ciento de las cantidades satisfechas en el período impositivo por arrendamiento de la vivienda habitual del contribuyente, con un máximo de 455 euros y siempre que concurran los siguientes requisitos:
+
+a) Que la base imponible no exceda de 25.009 euros en tributación individual ni de 35.240 euros en tributación conjunta.
+
+b) Que las cantidades satisfechas en concepto de alquiler excedan del 10 por ciento de la base imponible.
+
+2. El porcentaje de deducción será del 15 por ciento con el límite de 606 euros en caso de alquiler de vivienda habitual en el medio rural, entendiéndose como tal la vivienda que se ubique en suelo no urbanizable según la normativa urbanística vigente en el Principado de Asturias, y la que se encuentre en concejos de población inferior a 3.000 habitantes, con independencia de la clasificación del suelo.
+
+3. El porcentaje de deducción será del 20 por ciento con el límite de 700 euros en caso de alquiler de vivienda habitual por contribuyentes con residencia habitual en zonas rurales en riesgo de despoblación. En el supuesto en que el inmueble se ubique en medio rural en los términos previstos en el apartado 2 anterior y a su vez en una zona rural en riesgo de despoblación, se aplicará el porcentaje y límite previsto en el presente apartado.
+
+4. los efectos de la presente deducción, tendrán la consideración de zonas rurales en riesgo de despoblación las que se determinen por la resolución de la Consejería de Hacienda a que se refiere el artículo 14 quáter.
+
+---
+
+### Anterior (vigente hasta el 2021-01-01 — en vigor desde 2014-10-30 | redacción BOE-A-2015-945)
+
+# Artículo 7. Deducción por arrendamiento de vivienda habitual.
+
+1. Podrá deducirse de la cuota íntegra autonómica el 10 por ciento de las cantidades satisfechas en el período impositivo por arrendamiento de la vivienda habitual del contribuyente, con un máximo de 455 euros y siempre que concurran los siguientes requisitos:
+
+a) Que la base imponible, no exceda de 25.009 euros en tributación individual ni de 35.240 euros en tributación conjunta.
+
+b) Que las cantidades satisfechas en concepto de alquiler excedan del 10 por ciento de la base imponible.
+
+2. El porcentaje de deducción será del 15 por ciento con el límite de 606 euros en caso de alquiler de vivienda habitual en el medio rural, entendiéndose como tal la vivienda que se ubique en suelo no urbanizable según la normativa urbanística vigente en el Principado de Asturias, y la que se encuentre en concejos de población inferior a 3.000 habitantes, con independencia de la clasificación del suelo.
+
+<!-- ART:art-8 -->
+# Artículo 8. Deducción por donación de fincas rústicas a favor del Principado de Asturias.
+
+(Suprimido).
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2023-12-29 — en vigor desde 2014-10-30 | redacción BOE-A-2015-945)
+
+# Artículo 8. Deducción por donación de fincas rústicas a favor del Principado de Asturias.
+
+Podrá deducirse de la cuota íntegra autonómica el 20 por ciento del valor de las donaciones de fincas rústicas hechas a favor del Principado de Asturias con el límite del 10 por ciento de la base liquidable del contribuyente. Las fincas donadas se valorarán conforme a los criterios establecidos en la Ley 58/2003, de 17 de diciembre, General Tributaria.
+
+<!-- ART:art-9 -->
+# Artículo 9. Deducción por adopción internacional de menores.
+
+1. En los supuestos de adopción internacional de menores, en los términos establecidos en la Ley 54/2007, de 28 de diciembre, de Adopción internacional, el contribuyente podrá practicar una deducción de 1.500 euros por cada hijo adoptado en el período impositivo, siempre que el menor conviva con el declarante.
+
+2. La adopción se entenderá realizada en el ejercicio impositivo en que se lleve a cabo la inscripción en el Registro Civil español. Cuando la inscripción no sea necesaria, se atenderá al período impositivo en que se produzca la resolución judicial o administrativa correspondiente.
+
+3. Cuando exista más de un contribuyente con derecho a la aplicación de la deducción y éstos realicen declaración individual del impuesto, la deducción se prorrateará por partes iguales en la declaración de cada uno de ellos.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2022-12-30 — en vigor desde 2014-10-30 | redacción BOE-A-2015-945)
+
+# Artículo 9. Deducción por adopción internacional de menores.
+
+1. En los supuestos de adopción internacional de menores, en los términos establecidos en la Ley 54/2007, de 28 de diciembre, de Adopción Internacional, el contribuyente podrá practicar en la cuota autonómica del Impuesto sobre la Renta de las Personas Físicas una deducción de 1.010 euros por cada hijo adoptado en el período impositivo siempre que el menor conviva con el declarante. La presente deducción será compatible con la aplicación de las restantes deducciones autonómicas.
+
+2. La adopción se entenderá realizada en el ejercicio impositivo en que se lleve a cabo la inscripción en el Registro Civil español. Cuando la inscripción no sea necesaria se atenderá al período impositivo en que se produzca la resolución judicial o administrativa correspondiente.
+
+3. Cuando exista más de un contribuyente con derecho a la aplicación de la deducción y éstos realicen declaración individual del impuesto, la deducción se prorrateará por partes iguales en la declaración de cada uno de ellos.
+
+<!-- ART:art-10 -->
+# Artículo 10. Deducción por partos múltiples.
+
+1. Como consecuencia de partos múltiples o de dos o más adopciones constituidas en la misma fecha, los contribuyentes tendrán derecho a la aplicación de una deducción de 1.000 euros por hijo nacido o adoptado en el período impositivo en que se lleve a cabo el nacimiento o adopción.
+
+2. La adopción se entenderá realizada en el ejercicio impositivo en que se lleve a cabo la inscripción en el Registro Civil español. Cuando la inscripción no sea necesaria, se atenderá al período impositivo en que se produzca la resolución judicial o administrativa correspondiente.
+
+3. Esta deducción únicamente será de aplicación cuando el menor conviva con el progenitor o adoptante. En el supuesto de matrimonios o uniones de hecho la deducción se prorrateará por partes iguales en la declaración de cada uno de ellos cuando éstos opten por la presentación de declaración individual. Las anteriores circunstancias se entenderán referidas a la fecha de devengo del impuesto.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2022-12-30 — en vigor desde 2014-10-30 | redacción BOE-A-2015-945)
+
+# Artículo 10. Deducción por partos múltiples.
+
+1. Como consecuencia de partos múltiples o de dos o más adopciones constituidas en la misma fecha, los contribuyentes tendrán derecho a la aplicación de una deducción de 505 euros por hijo nacido o adoptado en el período impositivo en que se lleve a cabo el nacimiento o adopción.
+
+2. La adopción se entenderá realizada en el ejercicio impositivo en que se lleve a cabo la inscripción en el Registro Civil español. Cuando la inscripción no sea necesaria se atenderá al período impositivo en que se produzca la resolución judicial o administrativa correspondiente.
+
+3. Esta deducción únicamente será de aplicación cuando el menor conviva con el progenitor o adoptante. En el supuesto de matrimonios o uniones de hecho la deducción se prorrateará por partes iguales en la declaración de cada uno de ellos cuando éstos opten por la presentación de declaración individual. Las anteriores circunstancias se entenderán referidas a la fecha de devengo del impuesto.
+
+<!-- ART:art-11 -->
+# Artículo 11. Deducción para familias numerosas.
+
+1. Los contribuyentes que formen parte de una unidad familiar que, a fecha de devengo del impuesto, ostente el título de familia numerosa expedido por la autoridad competente en materia de servicios sociales, tendrán derecho a una deducción de:
+
+a) 1000 euros para familias numerosas de categoría general.
+
+b) 2000 euros para familias numerosas de categoría especial.
+
+Se equiparan a familia numerosa de categoría general, a los efectos de la presente deducción, las familias que a fecha de devengo del impuesto estén constituidas por uno o dos ascendientes con dos hijos, sean o no comunes. En este supuesto solo tendrá derecho a esta deducción el contribuyente cuya base imponible no resulte superior a 35 000 euros en tributación individual ni a 45 000 euros en tributación conjunta.
+
+2. Las condiciones necesarias para la consideración de familia numerosa y su clasificación por categorías se determinarán con arreglo a lo establecido en la Ley 40/2003, de 18 de noviembre, de Protección a las Familias Numerosas.
+
+3. La deducción únicamente resultará aplicable en los supuestos de convivencia del contribuyente con el resto de la unidad familiar. Cuando exista más de un contribuyente con derecho a la aplicación de la deducción y éstos realicen declaración individual del impuesto, la deducción se prorrateará por partes iguales, aplicándose el beneficio fiscal únicamente en la declaración de aquéllos que cumplan las condiciones establecidas para ser beneficiarios de la misma. Las anteriores circunstancias se entenderán referidas a la fecha de devengo del impuesto.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2023-12-29 — en vigor desde 2022-12-30 | redacción BOE-A-2023-3293 | Se modifica por el art. 38.6 de la Ley 10/2022, de 30 de diciembre. Ref. BOE-A-2023-3293)
+
+# Artículo 11. Deducción para familias numerosas.
+
+1. Los contribuyentes que formen parte de una unidad familiar que, a fecha de devengo del impuesto, ostente el título de familia numerosa expedido por la autoridad competente en materia de servicios sociales, tendrán derecho a una deducción de:
+
+a) 1.000 euros para familias numerosas de categoría general.
+
+b) 2.000 euros para familias numerosas de categoría especial.
+
+2. Las condiciones necesarias para la consideración de familia numerosa y su clasificación por categorías se determinarán con arreglo a lo establecido en la Ley 40/2003, de 18 de noviembre, de Protección a las Familias Numerosas.
+
+3. La deducción únicamente resultará aplicable en los supuestos de convivencia del contribuyente con el resto de la unidad familiar. Cuando exista más de un contribuyente con derecho a la aplicación de la deducción y éstos realicen declaración individual del impuesto, la deducción se prorrateará por partes iguales. Las anteriores circunstancias se entenderán referidas a la fecha de devengo del impuesto.
+
+---
+
+### Anterior (vigente hasta el 2022-12-30 — en vigor desde 2014-10-30 | redacción BOE-A-2015-945)
+
+# Artículo 11. Deducción para familias numerosas.
+
+1. Los contribuyentes que formen parte de una unidad familiar que, a fecha de devengo del impuesto, ostente el título de familia numerosa expedido por la autoridad competente en materia de servicios sociales, tendrán derecho a una deducción de:
+
+a) 505 euros para familias numerosas de categoría general.
+
+b) 1.010 euros para familias numerosas de categoría especial.
+
+2. Las condiciones necesarias para la consideración de familia numerosa y su clasificación por categorías se determinarán con arreglo a lo establecido en la Ley 40/2003, de 18 de noviembre, de Protección a las Familias Numerosas.
+
+3. La deducción únicamente resultará aplicable en los supuestos de convivencia del contribuyente con el resto de la unidad familiar. Cuando exista más de un contribuyente con derecho a la aplicación de la deducción y éstos realicen declaración individual del impuesto, la deducción se prorrateará por partes iguales en la declaración de cada uno de ellos. Las anteriores circunstancias se entenderán referidas a la fecha de devengo del impuesto.
+
+4. Sólo tendrá derecho a esta deducción el contribuyente cuya base imponible no resulte superior a 25.009 euros en tributación individual ni a 35.240 euros en tributación conjunta.
+
+<!-- ART:art-12 -->
+# Artículo 12. Deducción para familias monoparentales.
+
+1. Podrá aplicar una deducción de 500 euros todo contribuyente que tenga a su cargo descendientes, siempre que no conviva con cualquier otra persona ajena a los citados descendientes, salvo que se trate de ascendientes que generen el derecho a la aplicación del mínimo por ascendientes establecido en el artículo 59 de la Ley 35/2006, de 28 de noviembre, del Impuesto sobre la Renta de las Personas Físicas y de modificación parcial de las leyes de los Impuestos sobre Sociedades, sobre la Renta de no Residentes y sobre el Patrimonio.
+
+2. Se considerarán descendientes a los efectos de la presente deducción:
+
+a) Los hijos menores de edad, tanto por relación de paternidad como de adopción, siempre que convivan con el contribuyente y no tengan rentas anuales, excluidas las exentas, superiores a 8.000 euros.
+
+b) Los hijos mayores de edad con discapacidad, tanto por relación de paternidad como de adopción, siempre que convivan con el contribuyente y no tengan rentas anuales, excluidas las exentas, superiores a 8.000 euros.
+
+c) Los descendientes a que se refieren las letras a) y b) anteriores que, sin convivir con el contribuyente, dependan económicamente de él y estén internados en centros especializados.
+
+3. Se asimilarán a descendientes aquellas personas vinculadas al contribuyente por razón de tutela y acogimiento, en los términos previstos en la legislación civil aplicable.
+
+4. En caso de convivencia con descendientes que no generen derecho a deducción, no se perderá el derecho a la misma siempre y cuando las rentas anuales de aquél, excluidas las exentas, no sean superiores a 8.000 euros.
+
+5. Sólo tendrá derecho a esta deducción el contribuyente cuya base imponible no resulte superior a 45.000 euros. No tendrán derecho a deducir cantidad alguna por esta vía los contribuyentes cuya suma de renta del período y anualidades por alimentos exentas excedan de 45.000 euros.
+
+6. La presente deducción no resultará aplicable a los supuestos de custodia compartida.
+
+7. Cuando a lo largo del ejercicio se lleve a cabo una alteración de la situación familiar por cualquier causa, a efectos de aplicación de la deducción, se entenderá que ha existido convivencia cuando tal situación se haya producido durante al menos 183 días al año.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2022-12-30 — en vigor desde 2014-10-30 | redacción BOE-A-2015-945)
+
+# Artículo 12. Deducción para familias monoparentales.
+
+1. Podrá aplicar una deducción de 303 euros sobre la cuota autonómica del impuesto todo contribuyente que tenga a su cargo descendientes, siempre que no conviva con cualquier otra persona ajena a los citados descendientes, salvo que se trate de ascendientes que generen el derecho a la aplicación del mínimo por ascendientes establecido en el artículo 59 de la Ley 35/2006, de 28 de noviembre, del Impuesto sobre la Renta de las Personas Físicas y de modificación parcial de las leyes de los Impuestos sobre Sociedades, sobre la Renta de no Residentes y sobre el Patrimonio.
+
+2. Se considerarán descendientes a los efectos de la presente deducción:
+
+a) Los hijos menores de edad, tanto por relación de paternidad como de adopción, siempre que convivan con el contribuyente y no tengan rentas anuales, excluidas las exentas, superiores a 8.000 euros.
+
+b) Los hijos mayores de edad con discapacidad, tanto por relación de paternidad como de adopción, siempre que convivan con el contribuyente y no tengan rentas anuales, excluidas las exentas, superiores a 8.000 euros.
+
+c) Los descendientes a que se refieren las letras a) y b) anteriores que, sin convivir con el contribuyente, dependan económicamente de él y estén internados en centros especializados.
+
+3. Se asimilarán a descendientes aquellas personas vinculadas al contribuyente por razón de tutela y acogimiento, en los términos previstos en la legislación civil aplicable.
+
+4. En caso de convivencia con descendientes que no den derecho a deducción, no se perderá el derecho a la misma siempre y cuando las rentas anuales del descendiente, excluidas las exentas, no sean superiores a 8.000 euros.
+
+5. Sólo tendrá derecho a esta deducción el contribuyente cuya base imponible no resulte superior a 35.240 euros. No tendrán derecho a deducir cantidad alguna por esta vía los contribuyentes cuya suma de renta del período y anualidades por alimentos exentas excedan de 35.240 euros.
+
+6. La presente deducción es compatible con la deducción para familias numerosas establecida en el artículo 11 del presente texto refundido.
+
+7. Cuando a lo largo del ejercicio se lleve a cabo una alteración de la situación familiar por cualquier causa, a efectos de aplicación de la deducción, se entenderá que ha existido convivencia cuando tal situación se haya producido durante al menos 183 días al año.
+
+<!-- ART:art-13 -->
+# Artículo 13. Deducción por acogimiento familiar de menores.
+
+1. El contribuyente podrá aplicar una deducción de 500 euros por cada menor en régimen de acogimiento familiar, con exclusión de aquéllos que tengan finalidad preadoptiva, siempre que conviva con el menor 183 días durante el período impositivo. Si el tiempo de convivencia durante el período impositivo fuera superior a 90 e inferior a 183 días, el importe de la deducción por cada menor acogido será de 250 euros.
+
+2. Cuando exista más de un contribuyente con derecho a la aplicación de la deducción y éstos realicen declaración individual del impuesto, la deducción se prorrateará por partes iguales en la declaración de cada uno de ellos.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2022-12-30 — en vigor desde 2014-10-30 | redacción BOE-A-2015-945)
+
+# Artículo 13. Deducción por acogimiento familiar de menores.
+
+1. El contribuyente podrá deducir de la cuota íntegra autonómica la cantidad de 253 euros por cada menor en régimen de acogimiento familiar simple o permanente, con exclusión de aquéllos que tengan finalidad preadoptiva, siempre que conviva con el menor 183 días durante el período impositivo. Si el tiempo de convivencia durante el período impositivo fuera superior a 90 e inferior a 183 días, el importe de la deducción por cada menor acogido será de 126 euros.
+
+2. Cuando exista más de un contribuyente con derecho a la aplicación de la deducción y éstos realicen declaración individual del impuesto, la deducción se prorrateará por partes iguales en la declaración de cada uno de ellos.
+
+<!-- ART:art-14 -->
+# Artículo 14. Deducción por certificación de la gestión forestal sostenible.
+
+1. Los contribuyentes que sean propietarios de montes ubicados en el territorio de la Comunidad Autónoma y que hayan obtenido certificación de la gestión forestal sostenible otorgada por la Entidad Solicitante de la Certificación Forestal Regional del Principado de Asturias o entidad equivalente, podrán aplicar una deducción del 30 por ciento de las cantidades invertidas durante el ejercicio para la obtención de la citada certificación.
+
+2. La base de la deducción la constituyen las cantidades invertidas durante el ejercicio en la obtención de la certificación de la gestión forestal sostenible, incluyendo todos los costes asociados al logro de la propia certificación y excluyendo las subvenciones que, en su caso, hubiese recibido el propietario de la finca para ese fin.
+
+3. La deducción se aplicará en el ejercicio en que se obtenga la certificación de la gestión forestal sostenible y el importe máximo será de 1.000 euros por contribuyente.
+
+4. Cuando exista más de un contribuyente con derecho a la aplicación de la deducción en relación con los mismos bienes y aquéllos realicen declaración individual del impuesto, la deducción se prorrateará por partes iguales en la declaración de cada uno de ellos.
+
+<!-- ART:art-14-bis -->
+# Artículo 14 bis. Deducción por gastos de descendientes en centros de cero a tres años.
+
+1. Los contribuyentes podrán deducir el 15 por ciento de las cantidades satisfechas en el período impositivo en concepto de gastos de descendientes en centros de cero a tres años con el límite de 500 euros anuales por cada descendiente que no supere la citada edad.
+
+2. El porcentaje de deducción será del 30 por ciento con un límite de 1.000 euros anuales para contribuyentes con residencia habitual en concejos en riesgo de despoblamiento o en crisis demográfica, así clasificados según lo dispuesto en el Decreto 83/2025, de 23 de junio, por el que establece la zonificación demográfica y se regula el Indicador Sintético de Estado Demográfico del Principado de Asturias.
+
+3. Sólo tendrá derecho a esta deducción el contribuyente cuya base imponible no resulte superior a 26.000 euros en tributación individual ni a 37.000 euros en tributación conjunta. No obstante, para contribuyentes con residencia en concejos en riesgo de despoblación, los límites de base imponible serán de 35.000 en tributación individual y 45.000 euros en tributación conjunta.
+
+4. La deducción y el límite a la misma en el período impositivo en el que el menor cumpla los tres años se calcularán de forma proporcional al número de meses en que se cumplan los requisitos previstos en el presente artículo.
+
+5. La deducción establecida en el presente artículo deberá minorarse, por cada descendiente, en la cantidad correspondiente a las ayudas percibidas en el período impositivo procedentes del Principado de Asturias asociadas a los gastos generados por el cuidado de hijos de cero a tres años.
+
+6. La deducción únicamente resultará aplicable cuando los progenitores, adoptantes, o tutores convivan con el menor. Cuando exista más de un contribuyente con derecho a la aplicación del beneficio fiscal, el importe de la deducción se prorrateará por partes iguales en la declaración de cada uno de ellos, aplicándose únicamente a aquellos que cumplan las condiciones establecidas para ser beneficiarios de la misma.
+
+7. La presente deducción será incompatible con la prevista en el artículo 14 duodecies del presente texto refundido.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2025-12-31 — en vigor desde 2022-12-30 | redacción BOE-A-2023-3293 | Se modifica por el art. 38.9 de la Ley 10/2022, de 30 de diciembre. Ref. BOE-A-2023-3293)
+
+# Artículo 14 bis. Deducción por gastos de descendientes en centros de cero a tres años.
+
+1. Los contribuyentes podrán deducir el 15 por ciento de las cantidades satisfechas en el período impositivo en concepto de gastos de descendientes en centros de cero a tres años con el límite de 500 euros anuales por cada descendiente que no supere la citada edad. Dicho porcentaje de deducción será del 30 por ciento con un límite de 1.000 euros anuales para contribuyentes con residencia habitual en concejos en riesgo de despoblación.
+
+2. A los efectos de la presente deducción, tendrán la consideración de concejos en riesgo de despoblación aquellos con una población de hasta 20.000 habitantes, siempre que la población se haya reducido al menos un 10 por ciento desde el año 2000.
+
+3. Sólo tendrá derecho a esta deducción el contribuyente cuya base imponible no resulte superior a 26.000 euros en tributación individual ni a 37.000 euros en tributación conjunta. No obstante, para contribuyentes con residencia en concejos en riesgo de despoblación, los límites de base imponible serán de 35.000 en tributación individual y 45.000 euros en tributación conjunta.
+
+4. La deducción y el límite a la misma en el período impositivo en el que el menor cumpla los tres años se calcularán de forma proporcional al número de meses en que se cumplan los requisitos previstos en el presente artículo.
+
+5. La deducción establecida en el presente artículo deberá minorarse, por cada descendiente, en la cantidad correspondiente a las ayudas percibidas en el período impositivo procedentes del Principado de Asturias asociadas a los gastos generados por el cuidado de hijos de cero a tres años.
+
+6. La deducción únicamente resultará aplicable cuando los progenitores, adoptantes, o tutores convivan con el menor. Cuando exista más de un contribuyente con derecho a la aplicación del beneficio fiscal, el importe de la deducción se prorrateará por partes iguales en la declaración de cada uno de ellos, aplicándose únicamente a aquellos que cumplan las condiciones establecidas para ser beneficiarios de la misma.
+
+7. La presente deducción será incompatible con la prevista en el artículo 14 duodecies del presente texto refundido.
+
+---
+
+### Anterior (vigente hasta el 2022-12-30 — en vigor desde 2021-01-01 | redacción BOE-A-2021-905 | Se modifica por el art. 39.3 de la Ley 3/2020, de 30 de diciembre. Ref. BOE-A-2021-905)
+
+# Artículo 14 bis. Deducción por gastos de descendientes en centros de cero a tres años.
+
+1. Los contribuyentes podrán deducir de la cuota íntegra autonómica el 15 por ciento de las cantidades satisfechas en el período impositivo en concepto de gastos de descendientes en centros de cero a tres años con el límite de 330 euros anuales por cada descendiente que no supere la citada edad. Dicho porcentaje de deducción será del 30 por ciento con un límite de 660 euros anuales para contribuyentes con residencia habitual en zonas rurales en riesgo de despoblación.
+
+2. La deducción únicamente resultará aplicable cuando los progenitores, adoptantes, o tutores convivan con el menor. Cuando exista más de un contribuyente con derecho a la aplicación del beneficio fiscal, el importe de la deducción se prorrateará por partes iguales en la declaración de cada uno de ellos.
+
+3. Sólo tendrá derecho a esta deducción el contribuyente cuya base imponible no resulte superior a 25.009 euros en tributación individual ni a 35.240 euros en tributación conjunta.
+
+4. La deducción y el límite a la misma en el período impositivo en el que el menor cumpla los tres años se calcularán de forma proporcional al número de meses en que se cumplan los requisitos previstos en el presente artículo.
+
+5. A los efectos de la presente deducción, tendrán la consideración de zonas rurales en riesgo de despoblación las que se determinen por la resolución de la Consejería de Hacienda a que se refiere el artículo 14 quáter.
+
+---
+
+### Anterior (vigente hasta el 2021-01-01 — en vigor desde 2015-01-01 | redacción BOE-A-2015-1764 | Se añade por el art. 13.2 de la Ley 11/2014, de 29 de diciembre. Ref. BOE-A-2015-1764.)
+
+# Artículo 14 bis. Deducción por gastos de descendientes en centros de cero a tres años.
+
+1. Los contribuyentes podrán deducir el 15% de las cantidades satisfechas en el período impositivo en concepto de gastos de descendientes en centros de cero a tres años con el límite de 330 euros anuales por cada descendiente que no supere la citada edad.
+
+2. La deducción únicamente resultará aplicable cuando los progenitores, adoptantes, o tutores convivan con el menor. Cuando exista más de un contribuyente con derecho a la aplicación del beneficio fiscal, el importe de la deducción se prorrateará por partes iguales en la declaración de cada uno de ellos.
+
+3. Sólo tendrá derecho a esta deducción el contribuyente cuya base imponible no resulte superior a 25.009 euros en tributación individual ni a 35.240 euros en tributación conjunta.
+
+4. La deducción y el límite a la misma en el período impositivo en el que el menor cumpla los tres años se calcularán de forma proporcional al número de meses en que se cumplan los requisitos previstos en el presente artículo.
+
+<!-- ART:art-14-ter -->
+# Artículo 14 ter. Deducción por adquisición de libros de texto y material escolar.
+
+1. Los contribuyentes podrán deducirse los importes destinados a la adquisición de libros de texto para sus descendientes, que hayan sido editados para Educación Primaria y Educación Secundaria Obligatoria, así como las cantidades destinadas a la adquisición de material escolar para dichos niveles educativos con los siguientes límites:
+
+a) En las declaraciones conjuntas, los contribuyentes para los que la cantidad resultante de la suma de la base imponible general y de la base imponible del ahorro se encuentre comprendida en los tramos que se indican a continuación, podrán deducirse hasta las siguientes cuantías:
+
+– Hasta 12 000,00 euros: 100 euros por descendiente.
+
+– Entre 12 000,01 y 20 000,00 euros: 75 euros por descendiente.
+
+– Entre 20 000,01 y 37 000,00 euros: 50 euros por descendiente.
+
+b) En las declaraciones individuales, los contribuyentes para los que la cantidad resultante de la suma de la base imponible general y de la base imponible del ahorro se encuentre comprendida en los tramos que se indican a continuación, podrán deducirse hasta las siguientes cuantías:
+
+– Hasta 6 500,00 euros: 50 euros por descendiente.
+
+– Entre 6 500,01 y 10 000,00: euros 37,50 euros por descendiente.
+
+– Entre 10 000,01 y 26 000,00 euros: 25 euros por descendiente.
+
+c) En el supuesto de contribuyentes que formen parte de una unidad familiar que, a fecha de devengo del impuesto, ostente el título de familia numerosa expedido por la autoridad competente en materia de servicios sociales, el importe máximo de la deducción será de 150 euros en el supuesto de declaración conjunta y 75 euros cuando se opte por presentar declaración individual.
+
+2. Solo tendrá derecho a esta deducción el contribuyente cuya base imponible no resulte superior a 26 000 euros en tributación individual, ni a 37 000 euros en tributación conjunta.
+
+3. La deducción corresponderá al ascendiente que haya satisfecho las cantidades destinadas a la adquisición de los libros de texto y del material escolar. Cuando exista más de un contribuyente con derecho a la aplicación del beneficio fiscal, el importe de la deducción se prorrateará por partes iguales en la declaración de cada uno de ellos.
+
+4. La deducción establecida en el presente artículo deberá minorarse, por cada descendiente, en la cantidad correspondiente a las becas y ayudas percibidas en el período impositivo procedentes del Principado de Asturias o de cualquier otra Administración Pública que cubra la totalidad o parte de los gastos por adquisición de los libros de texto y material escolar.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2023-12-29 — en vigor desde 2022-12-30 | redacción BOE-A-2023-3293 | Se modifica el apartado 2 por el art. 38.10 de la Ley 10/2022, de 30 de diciembre. Ref. BOE-A-2023-3293)
+
+# Artículo 14 ter. Deducción por adquisición de libros de texto y material escolar.
+
+1. Los contribuyentes podrán deducirse los importes destinados a la adquisición de libros de texto para sus descendientes, que hayan sido editados para Educación Primaria y Educación Secundaria Obligatoria, así como las cantidades destinadas a la adquisición de material escolar para dichos niveles educativos con los siguientes límites:
+
+a) En las declaraciones conjuntas, los contribuyentes para los que la cantidad resultante de la suma de la base imponible general y de la base imponible del ahorro se encuentre comprendida en los tramos que se indican a continuación podrán deducirse hasta las siguientes cuantías:
+
+Hasta 12.000 euros: 100 euros por descendiente.
+
+Entre 12.000,01 y 20.000,00 euros: 75 euros por descendiente.
+
+Entre 20.000,01 y 25.000,00 euros: 50 euros por descendiente.
+
+b) En las declaraciones individuales, los contribuyentes para los que la cantidad resultante de la suma de la base imponible general y de la base imponible del ahorro se encuentre comprendida en los tramos que se indican a continuación podrán deducirse hasta las siguientes cuantías:
+
+Hasta 6.500 euros 50 euros por descendiente.
+
+Entre 6.500,01 y 10.000,00 euros 37,50 euros por descendiente.
+
+Entre 10.000,01 y 12.500,00 euros 25 euros por descendiente.
+
+c) En el supuesto de contribuyentes que formen parte de una unidad familiar que, a fecha de devengo del impuesto, ostente el título de familia numerosa expedido por la autoridad competente en materia de servicios sociales, el importe máximo de la deducción será de 150 euros en el supuesto de declaración conjunta y 75 euros cuando se opte por presentar declaración individual.
+
+2. Solo tendrá derecho a esta deducción el contribuyente cuya base imponible no resulte superior a 26.000 euros en tributación individual ni a 37.000 euros en tributación conjunta.
+
+3. La deducción corresponderá al ascendiente que haya satisfecho las cantidades destinadas a la adquisición de los libros de texto y del material escolar. Cuando exista más de un contribuyente con derecho a la aplicación del beneficio fiscal, el importe de la deducción se prorrateará por partes iguales en la declaración de cada uno de ellos.
+
+4. La deducción establecida en el presente artículo deberá minorarse, por cada descendiente, en la cantidad correspondiente a las becas y ayudas percibidas en el período impositivo procedentes del Principado de Asturias o de cualquier otra Administración Pública que cubra la totalidad o parte de los gastos por adquisición de los libros de texto y material escolar.
+
+---
+
+### Anterior (vigente hasta el 2022-12-30 — en vigor desde 2015-01-01 | redacción BOE-A-2015-1764 | Se añade por el art. 13.3 de la Ley 11/2014, de 29 de diciembre. Ref. BOE-A-2015-1764.)
+
+# Artículo 14 ter. Deducción por adquisición de libros de texto y material escolar.
+
+1. Los contribuyentes podrán deducirse los importes destinados a la adquisición de libros de texto para sus descendientes, que hayan sido editados para Educación Primaria y Educación Secundaria Obligatoria, así como las cantidades destinadas a la adquisición de material escolar para dichos niveles educativos con los siguientes límites:
+
+a) En las declaraciones conjuntas, los contribuyentes para los que la cantidad resultante de la suma de la base imponible general y de la base imponible del ahorro se encuentre comprendida en los tramos que se indican a continuación podrán deducirse hasta las siguientes cuantías:
+
+Hasta 12.000 euros: 100 euros por descendiente.
+
+Entre 12.000,01 y 20.000,00 euros: 75 euros por descendiente.
+
+Entre 20.000,01 y 25.000,00 euros: 50 euros por descendiente.
+
+b) En las declaraciones individuales, los contribuyentes para los que la cantidad resultante de la suma de la base imponible general y de la base imponible del ahorro se encuentre comprendida en los tramos que se indican a continuación podrán deducirse hasta las siguientes cuantías:
+
+Hasta 6.500 euros 50 euros por descendiente.
+
+Entre 6.500,01 y 10.000,00 euros 37,50 euros por descendiente.
+
+Entre 10.000,01 y 12.500,00 euros 25 euros por descendiente.
+
+c) En el supuesto de contribuyentes que formen parte de una unidad familiar que, a fecha de devengo del impuesto, ostente el título de familia numerosa expedido por la autoridad competente en materia de servicios sociales, el importe máximo de la deducción será de 150 euros en el supuesto de declaración conjunta y 75 euros cuando se opte por presentar declaración individual.
+
+2. Solo tendrá derecho a esta deducción el contribuyente cuya base imponible no resulte superior a 12.500 euros en tributación individual ni a 25.000 euros en tributación conjunta.
+
+3. La deducción corresponderá al ascendiente que haya satisfecho las cantidades destinadas a la adquisición de los libros de texto y del material escolar. Cuando exista más de un contribuyente con derecho a la aplicación del beneficio fiscal, el importe de la deducción se prorrateará por partes iguales en la declaración de cada uno de ellos.
+
+4. La deducción establecida en el presente artículo deberá minorarse, por cada descendiente, en la cantidad correspondiente a las becas y ayudas percibidas en el período impositivo procedentes del Principado de Asturias o de cualquier otra Administración Pública que cubra la totalidad o parte de los gastos por adquisición de los libros de texto y material escolar.
+
+<!-- ART:art-14-quater -->
+# Artículo 14 quáter. Deducción por nacimiento o adopción de segundo y sucesivos hijos en concejos en riesgo de despoblamiento o en crisis demográfica.
+
+1. El contribuyente podrá practicar una deducción de 300 euros por cada segundo hijo y sucesivos, nacido o adoptado en el período impositivo, siempre que el menor conviva con el declarante y que el mismo tenga su residencia habitual en concejos en riesgo de despoblamiento o en crisis demográfica, así clasificados según lo dispuesto en el Decreto 83/2025, de 23 de junio, por el que establece la zonificación demográfica y se regula el Indicador Sintético de Estado Demográfico del Principado de Asturias.
+
+2. La deducción únicamente resultará aplicable en los supuestos de convivencia del contribuyente con el resto de la unidad familiar. Cuando exista más de un contribuyente con derecho a la aplicación de la deducción y estos realicen declaración individual del impuesto, la deducción se prorrateará por partes iguales en la declaración de cada uno de ellos aplicándose a aquellos que cumplan los requisitos para aplicarse el beneficio fiscal. Las anteriores circunstancias se entenderán referidas a la fecha de devengo del impuesto.
+
+3. Solo tendrá derecho a esta deducción el contribuyente cuya base imponible no resulte superior a 35.000 euros en tributación individual ni a 45.000 euros en tributación conjunta.
+
+4. (Suprimido)
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2025-12-31 — en vigor desde 2022-12-30 | redacción BOE-A-2023-3293 | Se modifica por el art. 38.11 de la Ley 10/2022, de 30 de diciembre. Ref. BOE-A-2023-3293)
+
+# Artículo 14 quáter. Deducción por nacimiento o adopción de segundo y sucesivos hijos en concejos en riesgo de despoblación.
+
+1. El contribuyente podrá practicar una deducción de 300 euros por cada segundo hijo y sucesivos, nacido o adoptado en el período impositivo, siempre que el menor conviva con el declarante y que el mismo tenga su residencia habitual en concejos en riesgo de despoblación.
+
+2. La deducción únicamente resultará aplicable en los supuestos de convivencia del contribuyente con el resto de la unidad familiar. Cuando exista más de un contribuyente con derecho a la aplicación de la deducción y estos realicen declaración individual del impuesto, la deducción se prorrateará por partes iguales en la declaración de cada uno de ellos aplicándose a aquellos que cumplan los requisitos para aplicarse el beneficio fiscal. Las anteriores circunstancias se entenderán referidas a la fecha de devengo del impuesto.
+
+3. Solo tendrá derecho a esta deducción el contribuyente cuya base imponible no resulte superior a 35.000 euros en tributación individual ni a 45.000 euros en tributación conjunta.
+
+4. A los efectos de la presente deducción, tendrán la consideración de concejos en riesgo de despoblación aquellos con una población de hasta 20.000 habitantes, siempre que la población se haya reducido al menos un 10 por ciento desde el año 2000.
+
+---
+
+### Anterior (vigente hasta el 2022-12-30 — en vigor desde 2020-01-01 | redacción BOE-A-2020-1203 | Se añade por el art. 37.1 de la Ley 8/2019, de 30 de diciembre. Ref. BOE-A-2020-1203)
+
+# Artículo 14 quáter. Deducción por nacimiento o adopción de segundo y sucesivos hijos en zonas rurales en riesgo de despoblación.
+
+1. El contribuyente podrá practicar en la cuota autonómica del Impuesto sobre la Renta de las Personas Físicas una deducción de 100 euros por cada hijo nacido o adoptado en el período impositivo siempre que el menor conviva con el declarante y que el mismo tenga su residencia habitual en zonas rurales en riesgo de despoblación. La presente deducción será compatible con la aplicación de las restantes deducciones autonómicas.
+
+2. La deducción únicamente resultará aplicable en los supuestos de convivencia del contribuyente con el resto de la unidad familiar. Cuando exista más de un contribuyente con derecho a la aplicación de la deducción y estos realicen declaración individual del impuesto, la deducción se prorrateará por partes iguales en la declaración de cada uno de ellos. Las anteriores circunstancias se entenderán referidas a la fecha de devengo del impuesto.
+
+3. Solo tendrá derecho a esta deducción el contribuyente cuya base imponible no resulte superior a 25.009 euros en tributación individual ni a 35.240 euros en tributación conjunta.
+
+4. Por resolución de la Consejería de Hacienda se determinarán las zonas rurales en riesgo de despoblación a las que resultará de aplicación el presente beneficio fiscal.
+
+<!-- ART:art-14-quinquies -->
+# Artículo 14 quinquies. Deducción para contribuyentes que se establezcan como trabajadores por cuenta propia, o autónomos en concejos en riesgo de despoblamiento o en crisis demográfica.
+
+1. Tendrán derecho a practicar una deducción de 1.000 euros los contribuyentes que comiencen el ejercicio de una actividad en el Principado de Asturias como trabajadores autónomos o por cuenta propia cuando su residencia habitual se ubique en concejos en riesgo de despoblamiento o en crisis demográfica, así clasificados según lo dispuesto en el Decreto 83/2025, de 23 de junio, por el que establece la zonificación demográfica y se regula el Indicador Sintético de Estado Demográfico del Principado de Asturias.
+
+2. A efectos de la presente deducción, y con independencia de su situación de alta en el régimen especial de la Seguridad Social o en la mutualidad de previsión social correspondiente, no tendrán la consideración de trabajadores por cuenta propia o autónomos, los autónomos colaboradores ni los socios de sociedades mercantiles de capital.
+
+3. Esta deducción se aplicará en el período impositivo en el que se produzca el inicio de la actividad, entendiendo por tal la fecha del alta en el régimen especial de la Seguridad Social o en la mutualidad de previsión social correspondiente. La situación de alta habrá de mantenerse durante un período mínimo de un año, salvo fallecimiento dentro de dicho período.
+
+4. No podrán beneficiarse de la presente deducción quienes, en los seis meses inmediatamente anteriores a la fecha de inicio de la actividad que sirve de base a la deducción, hubieran cesado en la misma actividad. A estos efectos, se entenderá como fecha de cese en la actividad la de la baja en el régimen especial de la Seguridad Social o, en su caso, en la mutualidad correspondiente.
+
+5. Solo tendrá derecho a esta deducción el contribuyente cuya base imponible no resulte superior a 35.000 euros en tributación individual ni a 45.000 euros en tributación conjunta. En el supuesto de tributación conjunta, si más de un contribuyente de la unidad familiar cumpliese los requisitos para la aplicación de la deducción, el importe de la misma será el resultado de multiplicar la deducción de 1.000 euros por el número de contribuyentes con derecho a deducción.
+
+6. (Suprimido)
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2025-12-31 — en vigor desde 2022-12-30 | redacción BOE-A-2023-3293 | Se modifica por el art. 38.12 de la Ley 10/2022, de 30 de diciembre. Ref. BOE-A-2023-3293)
+
+# Artículo 14 quinquies. Deducción para contribuyentes que se establezcan como trabajadores por cuenta propia, o autónomos en concejos en riesgo de despoblación.
+
+1. El contribuyente con residencia habitual en concejos en riesgo de despoblación que comience el ejercicio de una actividad en el Principado de Asturias como trabajador autónomo o por cuenta propia podrá practicar una deducción de 1.000 euros.
+
+2. A efectos de la presente deducción, y con independencia de su situación de alta en el régimen especial de la Seguridad Social o en la mutualidad de previsión social correspondiente, no tendrán la consideración de trabajadores por cuenta propia o autónomos, los autónomos colaboradores ni los socios de sociedades mercantiles de capital.
+
+3. Esta deducción se aplicará en el período impositivo en el que se produzca el inicio de la actividad, entendiendo por tal la fecha del alta en el régimen especial de la Seguridad Social o en la mutualidad de previsión social correspondiente. La situación de alta habrá de mantenerse durante un período mínimo de un año, salvo fallecimiento dentro de dicho período.
+
+4. No podrán beneficiarse de la presente deducción quienes, en los seis meses inmediatamente anteriores a la fecha de inicio de la actividad que sirve de base a la deducción, hubieran cesado en la misma actividad. A estos efectos, se entenderá como fecha de cese en la actividad la de la baja en el régimen especial de la Seguridad Social o, en su caso, en la mutualidad correspondiente.
+
+5. Solo tendrá derecho a esta deducción el contribuyente cuya base imponible no resulte superior a 35.000 euros en tributación individual ni a 45.000 euros en tributación conjunta. En el supuesto de tributación conjunta, si más de un contribuyente de la unidad familiar cumpliese los requisitos para la aplicación de la deducción, el importe de la misma será el resultado de multiplicar la deducción de 1.000 euros por el número de contribuyentes con derecho a deducción.
+
+6. A los efectos de la presente deducción, tendrán la consideración de concejos en riesgo de despoblación aquellos con una población de hasta 20.000 habitantes, siempre que la población se haya reducido al menos un 10 por ciento desde el año 2000.
+
+---
+
+### Anterior (vigente hasta el 2022-12-30 — en vigor desde 2021-01-01 | redacción BOE-A-2021-905 | Se modifica el apartado 6 por el art. 39.4 de la Ley 3/2020, de 30 de diciembre. Ref. BOE-A-2021-905)
+
+# Artículo 14 quinquies. Deducción para contribuyentes que se establezcan como trabajadores por cuenta propia, o autónomos en zonas rurales en riesgo de despoblación.
+
+1. El contribuyente con residencia habitual en zonas rurales en riesgo de despoblación que comience el ejercicio de una actividad en el Principado de Asturias como trabajador autónomo o por cuenta propia podrá practicar en la cuota autonómica del Impuesto sobre la Renta de las Personas Físicas una deducción de 1.000 euros.
+
+2. A efectos de la presente deducción, y con independencia de su situación de alta en el régimen especial de la Seguridad Social o en la mutualidad de previsión social correspondiente, no tendrán la consideración de trabajadores por cuenta propia o autónomos, los autónomos colaboradores ni los socios de sociedades mercantiles de capital.
+
+3. Esta deducción se aplicará en el período impositivo en el que se produzca el inicio de la actividad, entendiendo por tal la fecha del alta en el régimen especial de la Seguridad Social o en la mutualidad de previsión social correspondiente. La situación de alta habrá de mantenerse durante un período mínimo de un año, salvo fallecimiento dentro de dicho período.
+
+4. No podrán beneficiarse de la presente deducción quienes, en los seis meses inmediatamente anteriores a la fecha de inicio de la actividad que sirve de base a la deducción, hubieran cesado en la misma actividad. A estos efectos, se entenderá como fecha de cese en la actividad la de la baja en el régimen especial de la Seguridad Social o, en su caso, en la mutualidad correspondiente.
+
+5. Solo tendrá derecho a esta deducción el contribuyente cuya base imponible no resulte superior a 25.009 euros en tributación individual ni a 35.240 euros en tributación conjunta.
+
+6. A los efectos de la presente deducción, tendrán la consideración de zonas rurales en riesgo de despoblación las que se determinen por la resolución de la Consejería de Hacienda a que se refiere el artículo 14 quáter.
+
+---
+
+### Anterior (vigente hasta el 2021-01-01 — en vigor desde 2020-01-01 | redacción BOE-A-2020-1203 | Se añade por el art. 37.2 de la Ley 8/2019, de 30 de diciembre. Ref. BOE-A-2020-1203)
+
+# Artículo 14 quinquies. Deducción para contribuyentes que se establezcan como trabajadores por cuenta propia, o autónomos en zonas rurales en riesgo de despoblación.
+
+1. El contribuyente con residencia habitual en zonas rurales en riesgo de despoblación que comience el ejercicio de una actividad en el Principado de Asturias como trabajador autónomo o por cuenta propia podrá practicar en la cuota autonómica del Impuesto sobre la Renta de las Personas Físicas una deducción de 1.000 euros.
+
+2. A efectos de la presente deducción, y con independencia de su situación de alta en el régimen especial de la Seguridad Social o en la mutualidad de previsión social correspondiente, no tendrán la consideración de trabajadores por cuenta propia o autónomos, los autónomos colaboradores ni los socios de sociedades mercantiles de capital.
+
+3. Esta deducción se aplicará en el período impositivo en el que se produzca el inicio de la actividad, entendiendo por tal la fecha del alta en el régimen especial de la Seguridad Social o en la mutualidad de previsión social correspondiente. La situación de alta habrá de mantenerse durante un período mínimo de un año, salvo fallecimiento dentro de dicho período.
+
+4. No podrán beneficiarse de la presente deducción quienes, en los seis meses inmediatamente anteriores a la fecha de inicio de la actividad que sirve de base a la deducción, hubieran cesado en la misma actividad. A estos efectos, se entenderá como fecha de cese en la actividad la de la baja en el régimen especial de la Seguridad Social o, en su caso, en la mutualidad correspondiente.
+
+5. Solo tendrá derecho a esta deducción el contribuyente cuya base imponible no resulte superior a 25.009 euros en tributación individual ni a 35.240 euros en tributación conjunta.
+
+6. Por resolución de la Consejería de Hacienda se determinarán las zonas rurales en riesgo de despoblación a las que resultará de aplicación el presente beneficio fiscal.
+
+<!-- ART:art-14-sexies -->
+# Artículo 14 sexies. Deducción por gastos de transporte público para residentes en concejos en riesgo de despoblamiento o en crisis demográfica.
+
+1. Los contribuyentes que tengan su residencia habitual en concejos en riesgo de despoblamiento o en crisis demográfica, así clasificados según lo dispuesto en el Decreto 83/2025, de 23 de junio, por el que establece la zonificación demográfica y se regula el Indicador Sintético de Estado Demográfico del Principado de Asturias, podrán practicar una deducción por el importe de los gastos en que incurran para adquirir abonos de transporte público de carácter unipersonal y nominal, con el límite de 100 euros.
+
+2. Adicionalmente, los contribuyentes podrán deducirse por cada descendiente que genere derecho a la aplicación del mínimo por descendientes regulado en el artículo 58 de la Ley del Impuesto y que curse estudios de bachillerato, de formación profesional o enseñanzas universitarias fuera del concejo en riesgo de despoblación, el 10 por ciento de los gastos de transporte originados con el límite de 300 euros, siempre y cuando los citados gastos se deban a la adquisición de abonos de transporte público de carácter unipersonal y nominal.
+
+Cuando varios contribuyentes tengan distinto grado de parentesco con quien curse los estudios que originan el derecho a la deducción, solamente podrán practicar la deducción los de grado más cercano.
+
+Cuando el descendiente conviva con más de un contribuyente con los que tenga idéntico grado de parentesco, el importe de la deducción se prorrateará entre ellos por partes iguales aplicándose la deducción en la declaración de aquellos que cumplan los requisitos establecidos.
+
+En el supuesto de tributación conjunta, si más de un contribuyente de la unidad familiar cumpliese los requisitos para la aplicación de la deducción de hasta 100 euros, el importe de la misma será el resultado de multiplicar la deducción por el número de contribuyentes con derecho a deducción, siempre con el límite de los gastos efectivos en los que se haya incurrido.
+
+3. En su caso, la acreditación documental de los gastos que generen derecho a deducción deberá realizarse mediante factura o cualquier otro medio del tráfico jurídico o económico admitido en Derecho.
+
+4. Esta deducción se aplicará en el período impositivo en el que se efectúe el gasto con independencia del período de vigencia del abono adquirido.
+
+5. Solo tendrá derecho a esta deducción el contribuyente cuya base imponible no resulte superior a 35.000 euros en tributación individual ni a 45.000 euros en tributación conjunta.
+
+6. (Suprimido)
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2025-12-31 — en vigor desde 2022-12-30 | redacción BOE-A-2023-3293 | Se modifica por el art. 38.13 de la Ley 10/2022, de 30 de diciembre. Ref. BOE-A-2023-3293)
+
+# Artículo 14 sexies. Deducción por gastos de transporte público para residentes en concejos en riesgo de despoblación.
+
+1. El contribuyente con residencia habitual en concejos en riesgo de despoblación podrá practicar una deducción por el importe de los gastos en que incurra para adquirir abonos de transporte público de carácter unipersonal y nominal, con el límite de 100 euros.
+
+2. Adicionalmente, los contribuyentes podrán deducirse por cada descendiente que genere derecho a la aplicación del mínimo por descendientes regulado en el artículo 58 de la Ley del Impuesto y que curse estudios de bachillerato, de formación profesional o enseñanzas universitarias fuera del concejo en riesgo de despoblación, el 10 por ciento de los gastos de transporte originados con el límite de 300 euros, siempre y cuando los citados gastos se deban a la adquisición de abonos de transporte público de carácter unipersonal y nominal.
+
+Cuando varios contribuyentes tengan distinto grado de parentesco con quien curse los estudios que originan el derecho a la deducción, solamente podrán practicar la deducción los de grado más cercano.
+
+Cuando el descendiente conviva con más de un contribuyente con los que tenga idéntico grado de parentesco, el importe de la deducción se prorrateará entre ellos por partes iguales aplicándose la deducción en la declaración de aquellos que cumplan los requisitos establecidos.
+
+En el supuesto de tributación conjunta, si más de un contribuyente de la unidad familiar cumpliese los requisitos para la aplicación de la deducción de hasta 100 euros, el importe de la misma será el resultado de multiplicar la deducción por el número de contribuyentes con derecho a deducción, siempre con el límite de los gastos efectivos en los que se haya incurrido.
+
+3. En su caso, la acreditación documental de los gastos que generen derecho a deducción deberá realizarse mediante factura o cualquier otro medio del tráfico jurídico o económico admitido en Derecho.
+
+4. Esta deducción se aplicará en el período impositivo en el que se efectúe el gasto con independencia del período de vigencia del abono adquirido.
+
+5. Solo tendrá derecho a esta deducción el contribuyente cuya base imponible no resulte superior a 35.000 euros en tributación individual ni a 45.000 euros en tributación conjunta.
+
+6. A los efectos de la presente deducción, tendrán la consideración de concejos en riesgo de despoblación aquellos con una población de hasta 20.000 habitantes, siempre que la población se haya reducido al menos un 10 por ciento desde el año 2000.
+
+---
+
+### Anterior (vigente hasta el 2022-12-30 — en vigor desde 2022-01-01 | redacción BOE-A-2022-863 | Se modifica por el art. 39.1 de la Ley 6/2021, de 30 de diciembre. Ref. BOE-A-2022-863)
+
+# Artículo 14 sexies. Deducción por gastos de transporte público para residentes en zonas rurales en riesgo de despoblación.
+
+1. El contribuyente con residencia habitual en zonas rurales en riesgo de despoblación podrá practicar en la cuota íntegra autonómica una deducción por el importe de los gastos en que incurra para adquirir abonos de transporte público de carácter unipersonal y nominal, con el límite de 100 euros.
+
+2. Adicionalmente, los contribuyentes podrán deducirse por cada descendiente o adoptado soltero menor de 25 años que conviva con el contribuyente y no tenga rentas anuales, excluidas las exentas, superiores a 8.000 euros y que curse estudios de bachillerato, de formación profesional o enseñanzas universitarias fuera de la zona rural en riesgo de despoblación, el 10 % de los gastos de transporte originados con el límite de 300 euros, siempre y cuando los citados gastos se deban a la adquisición de abonos de transporte público de carácter unipersonal y nominal.
+
+A estos efectos, se asimilan a descendientes aquellas personas vinculadas con el contribuyente por razón de tutela o acogimiento, en los términos previstos en la legislación vigente.
+
+Cuando varios contribuyentes tengan distinto grado de parentesco con quien curse los estudios que originan el derecho a la deducción, solamente podrán practicar la deducción los de grado más cercano.
+
+Cuando el descendiente conviva con más de un contribuyente con los que tenga idéntico grado de parentesco, el importe de la deducción se prorrateará entre ellos por partes iguales.
+
+3. En su caso, la acreditación documental de los gastos que generen derecho a deducción deberá realizarse mediante factura o cualquier otro medio del tráfico jurídico o económico admitido en Derecho.
+
+4. Esta deducción se aplicará en el período impositivo en el que se efectúe el gasto con independencia del período de vigencia del abono adquirido.
+
+5. Solo tendrá derecho a esta deducción el contribuyente cuya base imponible no resulte superior a 25.009 euros en tributación individual ni a 35.240 euros en tributación conjunta.
+
+6. A los efectos de la presente deducción, tendrán la consideración de zonas rurales en riesgo de despoblación las que se determinen por la resolución de la Consejería de Hacienda a que se refiere el artículo 14 quater.
+
+---
+
+### Anterior (vigente hasta el 2022-01-01 — en vigor desde 2021-01-01 | redacción BOE-A-2021-905 | Se modifica por el art. 39.5 de la Ley 3/2020, de 30 de diciembre. Ref. BOE-A-2021-905)
+
+# Artículo 14 sexies. Deducción por gastos de transporte público para residentes en zonas rurales en riesgo de despoblación.
+
+1. El contribuyente con residencia habitual en zonas rurales en riesgo de despoblación podrá practicar en la cuota íntegra autonómica una deducción por el importe de los gastos en que incurra para adquirir abonos de transporte público de carácter unipersonal y nominal, con el límite de 100 euros.
+
+2. En su caso, la acreditación documental de los gastos que generen derecho a deducción deberá realizarse mediante factura o cualquier otro medio del tráfico jurídico o económico admitido en Derecho.
+
+3. Esta deducción se aplicará en el período impositivo en el que se efectúe el gasto con independencia del período de vigencia del abono adquirido.
+
+4. Solo tendrá derecho a esta deducción el contribuyente cuya base imponible no resulte superior a 25.009 euros en tributación individual ni a 35.240 euros en tributación conjunta.
+
+5. A los efectos de la presente deducción, tendrán la consideración de zonas rurales en riesgo de despoblación las que se determinen por la resolución de la Consejería de Hacienda a que se refiere el artículo 14 quáter.
+
+---
+
+### Anterior (vigente hasta el 2021-01-01 — en vigor desde 2020-01-01 | redacción BOE-A-2020-1203 | Se añade por el art. 37.3 de la Ley 8/2019, de 30 de diciembre. Ref. BOE-A-2020-1203)
+
+# Artículo 14 sexies. Deducción por gastos de transporte público para residentes en zonas rurales en riesgo de despoblación.
+
+1. El contribuyente con residencia habitual en zonas rurales en riesgo de despoblación podrá practicar en la cuota autonómica del Impuesto sobre la Renta de las Personas Físicas una deducción por el importe de los gastos en que incurra para adquirir abonos de transporte público de carácter unipersonal y nominal, con el límite de 50 euros.
+
+2. En su caso, la acreditación documental de los gastos que generen derecho a deducción deberá realizarse mediante factura o cualquier otro medio del tráfico jurídico o económico admitido en Derecho.
+
+3. Esta deducción se aplicará en el período impositivo en el que se efectúe el gasto con independencia del período de vigencia del abono adquirido.
+
+4. Solo tendrá derecho a esta deducción el contribuyente cuya base imponible no resulte superior a 25.009 euros en tributación individual ni a 35.240 euros en tributación conjunta.
+
+5. Por resolución de la Consejería de Hacienda se determinarán las zonas rurales en riesgo de despoblación a las que resultará de aplicación el presente beneficio fiscal.
+
+<!-- ART:art-14-septies -->
+# Artículo 14 septies. Deducción por gastos de formación en que hayan incurrido los contribuyentes que desarrollen trabajos especialmente cualificados, relacionados directa y principalmente con actividades de investigación y desarrollo, científicas o de carácter técnico.
+
+1. Los contribuyentes que hayan incurrido en gastos de formación para el desarrollo de trabajos especialmente cualificados, relacionados directa y principalmente con actividades de investigación y desarrollo, científicas o de carácter técnico, podrán practicar en la cuota íntegra autonómica una deducción por el importe de los gastos de formación satisfechos, con el límite máximo de 2.000 euros, siempre que se cumplan las siguientes condiciones:
+
+a) Que no hayan transcurrido más de tres años desde que el contribuyente finalizase su formación académica.
+
+b) Que el contribuyente tenga su residencia habitual en el Principado de Asturias y la misma se mantenga durante al menos tres años.
+
+c) Que, si la actividad se desarrolla por cuenta ajena, exista un contrato de trabajo. Si la actividad se desarrolla por cuenta propia, el contribuyente deberá figurar de alta en el régimen especial de la Seguridad Social o en la mutualidad de previsión social correspondiente.
+
+2. Esta deducción se aplicará una sola vez, por todos los gastos en que hayan incurrido los contribuyentes durante la formación, en el período impositivo en el que se produzca la incorporación al mercado laboral, entendiendo por tal, para el supuesto de inicio de actividades por cuenta ajena, la fecha de firma del contrato de trabajo y, para el inicio de actividades por cuenta propia, la fecha del alta en el régimen especial de la Seguridad Social o en la mutualidad de previsión social correspondiente. En este último supuesto, la situación de alta habrá de mantenerse durante un período mínimo de un año, salvo fallecimiento dentro de dicho período.
+
+3. A los efectos de la presente deducción, tendrán la consideración de trabajos especialmente cualificados aquellos realizados por personas trabajadoras con una categoría profesional comprendida en el Grupo de Cotización 1 del Régimen General de la Seguridad Social, conforme a lo dispuesto por la normativa vigente al efecto, relacionados, directa y principalmente, con las siguientes actividades:
+
+a) Actividades de investigación y desarrollo, comprendiendo:
+
+1.º La “investigación básica” o la indagación original y planificada que persiga descubrir nuevos conocimientos y una superior comprensión en el ámbito científico o tecnológico, desvinculada de fines comerciales o industriales.
+
+2.º La “investigación aplicada” o la indagación original y planificada que persiga la obtención de nuevos conocimientos con el propósito de que los mismos puedan ser utilizados en el desarrollo de nuevos productos, procesos o servicios, o en la mejora significativa de los ya existentes.
+
+3.º El “desarrollo experimental” o la materialización de los resultados de la investigación aplicada en un plan, esquema o diseño de nuevos productos, procesos o servicios, o su mejora significativa, así como la creación de prototipos no comercializables y los proyectos de demostración inicial o proyectos piloto, siempre que los mismos no puedan convertirse o utilizarse para aplicaciones industriales o para su explotación comercial.
+
+4.º La concepción de “software” avanzado, entendiendo como tal el que suponga la implementación de soluciones innovadoras. No se incluyen a estos efectos las actividades habituales o rutinarias relacionadas con el “software”. En cualquier caso, este supuesto deberá contar con informe favorable por parte de los órganos de la Administración del Principado de Asturias con competencias en este ámbito.
+
+b) Actividades científicas y de carácter técnico, comprendiendo:
+
+1.º La “innovación tecnológica” entendida como aquella actividad cuyo resultado sea un avance tecnológico en la obtención de nuevos productos o procesos de producción o mejoras sustanciales de los ya existentes. Se considerarán nuevos aquellos productos o procesos cuyas características o aplicaciones, desde el punto de vista tecnológico, difieran sustancialmente de las existentes con anterioridad. Esta actividad incluirá la materialización de los nuevos productos o procesos en un plan, esquema o diseño, así como la elaboración de estudios de viabilidad y la creación de prototipos y los proyectos de demostración inicial o proyectos piloto, incluso los que puedan convertirse o utilizarse para aplicaciones industriales o para su explotación comercial. También se incluyen las actividades de diagnóstico tecnológico tendentes a la identificación, la definición y la orientación de soluciones tecnológicas avanzadas.
+
+2.º Las actividades relacionadas con proyectos dentro del ámbito del desarrollo sostenible y de la protección y mejora medioambiental que tengan como objeto:
+
+La minimización, reutilización y valoración de residuos.
+
+La movilidad y el transporte sostenible.
+
+La regeneración medioambiental de espacios naturales consecuencia de la ejecución de medidas compensatorias o de otro tipo de actuaciones voluntarias.
+
+La minimización del consumo de agua y su depuración.
+
+El empleo de energías renovables y eficiencia energética.
+
+3.º Las actividades que se presten para entidades que se consideren “empresas innovadoras” por cumplir los requisitos establecidos en la normativa comunitaria.
+
+4.º Las actividades que se presten a entidades que cumplan con la finalidad de promoción empresarial y reforzamiento de la actividad productiva. Se entenderá que cumplen dicha finalidad las empresas que implementen proyectos empresariales relevantes que supongan el desarrollo de nuevas actividades, productos o mercados, la ampliación o consolidación de otros existentes o la creación de empleos estables. A estos efectos, la entidad para la que preste servicios la persona trabajadora deberá justificar el cumplimiento de la finalidad de promoción empresarial y reforzamiento de la actividad productiva resultante de su actividad.
+
+5.º Las actividades que se presten para entidades que se encuentren en la etapa inicial de desarrollo de un nuevo proyecto empresarial o en su fase de desarrollo, siempre que se trate de microempresas y pequeñas y medianas empresas con alto potencial de crecimiento.
+
+4. La presente deducción será incompatible con la prevista en el artículo 14 octies del presente texto refundido.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2022-12-30 — en vigor desde 2021-12-31 | redacción BOE-A-2022-863 | Se modifican el título y los apartados 1 y 2 por el art. 39.2 de la Ley 6/2021, de 30 de diciembre. Ref. BOE-A-2022-863)
+
+# Artículo 14 septies. Deducción por gastos de formación en que hayan incurrido los contribuyentes que desarrollen trabajos especialmente cualificados, relacionados directa y principalmente con actividades de investigación y desarrollo, científicas o de carácter técnico.
+
+1. Los contribuyentes que hayan incurrido en gastos de formación para el desarrollo de trabajos especialmente cualificados, relacionados directa y principalmente con actividades de investigación y desarrollo, científicas o de carácter técnico, podrán practicar en la cuota íntegra autonómica una deducción por el importe de los gastos de formación satisfechos, con el límite máximo de 2.000 euros, siempre que se cumplan las siguientes condiciones:
+
+a) Que no hayan transcurrido más de tres años desde que el contribuyente finalizase su formación académica.
+
+b) Que el contribuyente tenga su residencia habitual en el Principado de Asturias y la misma se mantenga durante al menos tres años.
+
+c) Que, si la actividad se desarrolla por cuenta ajena, exista un contrato de trabajo. Si la actividad se desarrolla por cuenta propia, el contribuyente deberá figurar de alta en el régimen especial de la Seguridad Social o en la mutualidad de previsión social correspondiente.
+
+2. Esta deducción se aplicará una sola vez, por todos los gastos en que hayan incurrido los contribuyentes durante la formación, en el período impositivo en el que se produzca la incorporación al mercado laboral, entendiendo por tal, para el supuesto de inicio de actividades por cuenta ajena, la fecha de firma del contrato de trabajo y, para el inicio de actividades por cuenta propia, la fecha del alta en el régimen especial de la Seguridad Social o en la mutualidad de previsión social correspondiente. En este último supuesto, la situación de alta habrá de mantenerse durante un período mínimo de un año, salvo fallecimiento dentro de dicho período.
+
+3. A los efectos de la presente deducción, tendrán la consideración de trabajos especialmente cualificados aquellos realizados por personas trabajadoras con una categoría profesional comprendida en el Grupo de Cotización 1 del Régimen General de la Seguridad Social, conforme a lo dispuesto por la normativa vigente al efecto, relacionados, directa y principalmente, con las siguientes actividades:
+
+a) Actividades de investigación y desarrollo, comprendiendo:
+
+1.º La “investigación básica” o la indagación original y planificada que persiga descubrir nuevos conocimientos y una superior comprensión en el ámbito científico o tecnológico, desvinculada de fines comerciales o industriales.
+
+2.º La “investigación aplicada” o la indagación original y planificada que persiga la obtención de nuevos conocimientos con el propósito de que los mismos puedan ser utilizados en el desarrollo de nuevos productos, procesos o servicios, o en la mejora significativa de los ya existentes.
+
+3.º El “desarrollo experimental” o la materialización de los resultados de la investigación aplicada en un plan, esquema o diseño de nuevos productos, procesos o servicios, o su mejora significativa, así como la creación de prototipos no comercializables y los proyectos de demostración inicial o proyectos piloto, siempre que los mismos no puedan convertirse o utilizarse para aplicaciones industriales o para su explotación comercial.
+
+4.º La concepción de “software” avanzado, entendiendo como tal el que suponga la implementación de soluciones innovadoras. No se incluyen a estos efectos las actividades habituales o rutinarias relacionadas con el “software”. En cualquier caso, este supuesto deberá contar con informe favorable por parte de los órganos de la Administración del Principado de Asturias con competencias en este ámbito.
+
+b) Actividades científicas y de carácter técnico, comprendiendo:
+
+1.º La “innovación tecnológica” entendida como aquella actividad cuyo resultado sea un avance tecnológico en la obtención de nuevos productos o procesos de producción o mejoras sustanciales de los ya existentes. Se considerarán nuevos aquellos productos o procesos cuyas características o aplicaciones, desde el punto de vista tecnológico, difieran sustancialmente de las existentes con anterioridad. Esta actividad incluirá la materialización de los nuevos productos o procesos en un plan, esquema o diseño, así como la elaboración de estudios de viabilidad y la creación de prototipos y los proyectos de demostración inicial o proyectos piloto, incluso los que puedan convertirse o utilizarse para aplicaciones industriales o para su explotación comercial. También se incluyen las actividades de diagnóstico tecnológico tendentes a la identificación, la definición y la orientación de soluciones tecnológicas avanzadas.
+
+2.º Las actividades relacionadas con proyectos dentro del ámbito del desarrollo sostenible y de la protección y mejora medioambiental que tengan como objeto:
+
+La minimización, reutilización y valoración de residuos.
+
+La movilidad y el transporte sostenible.
+
+La regeneración medioambiental de espacios naturales consecuencia de la ejecución de medidas compensatorias o de otro tipo de actuaciones voluntarias.
+
+La minimización del consumo de agua y su depuración.
+
+El empleo de energías renovables y eficiencia energética.
+
+3.º Las actividades que se presten para entidades que se consideren “empresas innovadoras” por cumplir los requisitos establecidos en la normativa comunitaria.
+
+4.º Las actividades que se presten a entidades que cumplan con la finalidad de promoción empresarial y reforzamiento de la actividad productiva. Se entenderá que cumplen dicha finalidad las empresas que implementen proyectos empresariales relevantes que supongan el desarrollo de nuevas actividades, productos o mercados, la ampliación o consolidación de otros existentes o la creación de empleos estables. A estos efectos, la entidad para la que preste servicios la persona trabajadora deberá justificar el cumplimiento de la finalidad de promoción empresarial y reforzamiento de la actividad productiva resultante de su actividad.
+
+5.º Las actividades que se presten para entidades que se encuentren en la etapa inicial de desarrollo de un nuevo proyecto empresarial o en su fase de desarrollo, siempre que se trate de microempresas y pequeñas y medianas empresas con alto potencial de crecimiento.
+
+---
+
+### Anterior (vigente hasta el 2021-12-31 — en vigor desde 2021-01-01 | redacción BOE-A-2021-905 | Se añade por el art. 39.6 de la Ley 3/2020, de 30 de diciembre. Ref. BOE-A-2021-905)
+
+# Artículo 14 septies. Deducción para contribuyentes que se incorporen al mercado laboral desarrollando trabajos especialmente cualificados, relacionados directa y principalmente con actividades de investigación y desarrollo, científicas o de carácter técnico.
+
+1. Los contribuyentes que se incorporen al mercado laboral desarrollando trabajos especialmente cualificados, relacionados directa y principalmente con actividades de investigación y desarrollo, científicas o de carácter técnico, podrán practicar en la cuota íntegra autonómica una deducción de 2.000 euros siempre que se cumplan las siguientes condiciones:
+
+a) Que no hayan transcurrido más de tres años desde que el contribuyente finalizase su formación académica.
+
+b) Que el contribuyente tenga su residencia habitual en el Principado de Asturias y la misma se mantenga durante al menos tres años.
+
+c) Que, cuando la actividad se inicie por cuenta ajena, se firme un contrato de trabajo.
+
+d) Que, cuando la actividad se inicie por cuenta propia, el contribuyente cause alta en el régimen especial de la Seguridad Social o en la mutualidad de previsión social correspondiente.
+
+2. Esta deducción se aplicará en el período impositivo en el que se produzca la incorporación al mercado laboral, entendiendo por tal, para el supuesto de inicio de actividades por cuenta ajena, la fecha de firma del contrato de trabajo y, para el inicio de actividades por cuenta propia, la fecha del alta en el régimen especial de la Seguridad Social o en la mutualidad de previsión social correspondiente. En este último supuesto, la situación de alta habrá de mantenerse durante un período mínimo de un año, salvo fallecimiento dentro de dicho período.
+
+3. A los efectos de la presente deducción, tendrán la consideración de trabajos especialmente cualificados aquellos realizados por personas trabajadoras con una categoría profesional comprendida en el Grupo de Cotización 1 del Régimen General de la Seguridad Social, conforme a lo dispuesto por la normativa vigente al efecto, relacionados, directa y principalmente, con las siguientes actividades:
+
+a) Actividades de investigación y desarrollo, comprendiendo:
+
+1.º La “investigación básica” o la indagación original y planificada que persiga descubrir nuevos conocimientos y una superior comprensión en el ámbito científico o tecnológico, desvinculada de fines comerciales o industriales.
+
+2.º La “investigación aplicada” o la indagación original y planificada que persiga la obtención de nuevos conocimientos con el propósito de que los mismos puedan ser utilizados en el desarrollo de nuevos productos, procesos o servicios, o en la mejora significativa de los ya existentes.
+
+3.º El “desarrollo experimental” o la materialización de los resultados de la investigación aplicada en un plan, esquema o diseño de nuevos productos, procesos o servicios, o su mejora significativa, así como la creación de prototipos no comercializables y los proyectos de demostración inicial o proyectos piloto, siempre que los mismos no puedan convertirse o utilizarse para aplicaciones industriales o para su explotación comercial.
+
+4.º La concepción de “software” avanzado, entendiendo como tal el que suponga la implementación de soluciones innovadoras. No se incluyen a estos efectos las actividades habituales o rutinarias relacionadas con el “software”. En cualquier caso, este supuesto deberá contar con informe favorable por parte de los órganos de la Administración del Principado de Asturias con competencias en este ámbito.
+
+b) Actividades científicas y de carácter técnico, comprendiendo:
+
+1.º La “innovación tecnológica” entendida como aquella actividad cuyo resultado sea un avance tecnológico en la obtención de nuevos productos o procesos de producción o mejoras sustanciales de los ya existentes. Se considerarán nuevos aquellos productos o procesos cuyas características o aplicaciones, desde el punto de vista tecnológico, difieran sustancialmente de las existentes con anterioridad. Esta actividad incluirá la materialización de los nuevos productos o procesos en un plan, esquema o diseño, así como la elaboración de estudios de viabilidad y la creación de prototipos y los proyectos de demostración inicial o proyectos piloto, incluso los que puedan convertirse o utilizarse para aplicaciones industriales o para su explotación comercial. También se incluyen las actividades de diagnóstico tecnológico tendentes a la identificación, la definición y la orientación de soluciones tecnológicas avanzadas.
+
+2.º Las actividades relacionadas con proyectos dentro del ámbito del desarrollo sostenible y de la protección y mejora medioambiental que tengan como objeto:
+
+La minimización, reutilización y valoración de residuos.
+
+La movilidad y el transporte sostenible.
+
+La regeneración medioambiental de espacios naturales consecuencia de la ejecución de medidas compensatorias o de otro tipo de actuaciones voluntarias.
+
+La minimización del consumo de agua y su depuración.
+
+El empleo de energías renovables y eficiencia energética.
+
+3.º Las actividades que se presten para entidades que se consideren “empresas innovadoras” por cumplir los requisitos establecidos en la normativa comunitaria.
+
+4.º Las actividades que se presten a entidades que cumplan con la finalidad de promoción empresarial y reforzamiento de la actividad productiva. Se entenderá que cumplen dicha finalidad las empresas que implementen proyectos empresariales relevantes que supongan el desarrollo de nuevas actividades, productos o mercados, la ampliación o consolidación de otros existentes o la creación de empleos estables. A estos efectos, la entidad para la que preste servicios la persona trabajadora deberá justificar el cumplimiento de la finalidad de promoción empresarial y reforzamiento de la actividad productiva resultante de su actividad.
+
+5.º Las actividades que se presten para entidades que se encuentren en la etapa inicial de desarrollo de un nuevo proyecto empresarial o en su fase de desarrollo, siempre que se trate de microempresas y pequeñas y medianas empresas con alto potencial de crecimiento.
+
+<!-- ART:art-14-octies -->
+# Artículo 14 octies. Deducción para contribuyentes que trasladen su domicilio fiscal al Principado de Asturias por motivos laborales.
+
+1. Los contribuyentes que trasladen su domicilio fiscal al Principado de Asturias por motivos laborales, podrán practicar en la cuota íntegra autonómica una deducción del 15 por ciento de los gastos que se generen como consecuencia del citado traslado, con el límite de 1000 euros, siempre que se cumplan las siguientes condiciones:
+
+a) Que el contribuyente no haya tenido su residencia habitual en el Principado de Asturias durante los cuatro años anteriores a la fecha del traslado por motivos laborales.
+
+b) Que el contribuyente fije su residencia habitual en el Principado de Asturias y la misma se mantenga durante al menos tres años adicionales al del propio traslado.
+
+c) Que, en el supuesto de trabajos por cuenta ajena, exista un contrato de trabajo.
+
+d) Que, en el supuesto de trabajos por cuenta propia, el contribuyente se encuentre en situación de alta en el régimen especial de la Seguridad Social o en la mutualidad de previsión social correspondiente.
+
+En el supuesto en que el contribuyente desarrolle trabajos especialmente cualificados, relacionados directa y principalmente con actividades de investigación y desarrollo, científicas o de carácter técnico, el límite de la deducción será de 2000 euros.
+
+2. Esta deducción se aplicará en el período impositivo en el que se produzca el traslado de domicilio por motivos laborales y durante los tres ejercicios posteriores.
+
+3. A los efectos de la presente deducción, se considerarán gastos generados como consecuencia del traslado de domicilio los siguientes:
+
+a) Gastos de viaje y mudanza necesarios para el establecimiento del contribuyente y los miembros de su unidad familiar en el Principado de Asturias.
+
+b) Gastos derivados de la escolarización en el Principado de Asturias de los descendientes del contribuyente.
+
+c) Gastos por adquisición o arrendamiento de vivienda habitual del contribuyente en el Principado de Asturias, incluyéndose a estos efectos los gastos originados por la contratación de servicios o suministros vinculados a la misma.
+
+4. A los efectos de la presente deducción, tendrán la consideración de trabajos especialmente cualificados los definidos en el apartado 3 del artículo 14 septies.
+
+5. Para los trabajadores que desarrollen trabajos especialmente cualificados, relacionados directa y principalmente con actividades de investigación y desarrollo, científicas o de carácter técnico, la presente deducción será incompatible con la prevista en el artículo 14 septies del presente texto refundido.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2023-12-29 — en vigor desde 2022-12-30 | redacción BOE-A-2023-3293 | Se añade el apartado 5 por el art. 38.15 de la Ley 10/2022, de 30 de diciembre. Ref. BOE-A-2023-3293)
+
+# Artículo 14 octies. Deducción para contribuyentes que trasladen su domicilio fiscal al Principado de Asturias por motivos laborales para el desarrollo de trabajos especialmente cualificados, relacionados directa y principalmente con actividades de investigación y desarrollo, científicas o de carácter técnico.
+
+1. Los contribuyentes que trasladen su domicilio fiscal al Principado de Asturias por motivos laborales para el desarrollo de trabajos especialmente cualificados, relacionados directa y principalmente con actividades de investigación y desarrollo, científicas o de carácter técnico, podrán practicar en la cuota íntegra autonómica una deducción del 15 por ciento de los gastos que se generen como consecuencia del citado traslado, con el límite de 2.000 euros, siempre que se cumplan las siguientes condiciones:
+
+a) Que el contribuyente no haya sido residente en el Principado de Asturias durante los cuatro años anteriores a la fecha del traslado por motivos laborales.
+
+b) Que el contribuyente fije su residencia habitual en el Principado de Asturias y la misma se mantenga durante al menos tres años adicionales al del propio traslado.
+
+c) Que, en el supuesto de trabajos por cuenta ajena, exista un contrato de trabajo para el desarrollo de trabajos especialmente cualificados.
+
+d) Que, en el supuesto de trabajos por cuenta propia, el contribuyente se encuentre en situación de alta en el régimen especial de la Seguridad Social o en la mutualidad de previsión social correspondiente.
+
+2. Esta deducción se aplicará en el período impositivo en el que se produzca el traslado de domicilio por motivos laborales y durante los tres ejercicios posteriores.
+
+3. A los efectos de la presente deducción, se considerarán gastos generados como consecuencia del traslado de domicilio los siguientes:
+
+a) Gastos de viaje y mudanza necesarios para el establecimiento del contribuyente y los miembros de su unidad familiar en el Principado de Asturias.
+
+b) Gastos derivados de la escolarización en el Principado de Asturias de los descendientes del contribuyente.
+
+c) Gastos por adquisición o arrendamiento de vivienda habitual del contribuyente en el Principado de Asturias, incluyéndose a estos efectos los gastos originados por la contratación de servicios o suministros vinculados a la misma.
+
+4. A los efectos de la presente deducción, tendrán la consideración de trabajos especialmente cualificados los definidos en el apartado 3 del artículo 14 septies.
+
+5. La presente deducción será incompatible con la prevista en el artículo 14 septies del presente texto refundido.
+
+---
+
+### Anterior (vigente hasta el 2022-12-30 — en vigor desde 2021-01-01 | redacción BOE-A-2021-905 | Se añade por el art. 39.7 de la Ley 3/2020, de 30 de diciembre. Ref. BOE-A-2021-905)
+
+# Artículo 14 octies. Deducción para contribuyentes que trasladen su domicilio fiscal al Principado de Asturias por motivos laborales para el desarrollo de trabajos especialmente cualificados, relacionados directa y principalmente con actividades de investigación y desarrollo, científicas o de carácter técnico.
+
+1. Los contribuyentes que trasladen su domicilio fiscal al Principado de Asturias por motivos laborales para el desarrollo de trabajos especialmente cualificados, relacionados directa y principalmente con actividades de investigación y desarrollo, científicas o de carácter técnico, podrán practicar en la cuota íntegra autonómica una deducción del 15 por ciento de los gastos que se generen como consecuencia del citado traslado, con el límite de 2.000 euros, siempre que se cumplan las siguientes condiciones:
+
+a) Que el contribuyente no haya sido residente en el Principado de Asturias durante los cuatro años anteriores a la fecha del traslado por motivos laborales.
+
+b) Que el contribuyente fije su residencia habitual en el Principado de Asturias y la misma se mantenga durante al menos tres años adicionales al del propio traslado.
+
+c) Que, en el supuesto de trabajos por cuenta ajena, exista un contrato de trabajo para el desarrollo de trabajos especialmente cualificados.
+
+d) Que, en el supuesto de trabajos por cuenta propia, el contribuyente se encuentre en situación de alta en el régimen especial de la Seguridad Social o en la mutualidad de previsión social correspondiente.
+
+2. Esta deducción se aplicará en el período impositivo en el que se produzca el traslado de domicilio por motivos laborales y durante los tres ejercicios posteriores.
+
+3. A los efectos de la presente deducción, se considerarán gastos generados como consecuencia del traslado de domicilio los siguientes:
+
+a) Gastos de viaje y mudanza necesarios para el establecimiento del contribuyente y los miembros de su unidad familiar en el Principado de Asturias.
+
+b) Gastos derivados de la escolarización en el Principado de Asturias de los descendientes del contribuyente.
+
+c) Gastos por adquisición o arrendamiento de vivienda habitual del contribuyente en el Principado de Asturias, incluyéndose a estos efectos los gastos originados por la contratación de servicios o suministros vinculados a la misma.
+
+4. A los efectos de la presente deducción, tendrán la consideración de trabajos especialmente cualificados los definidos en el apartado 3 del artículo 14 septies.
+
+<!-- ART:art-14-2 -->
+# Artículo 14 nonies. Deducción por la obtención de subvenciones y/o ayudas para paliar el impacto provocado por la COVID-19 sobre los sectores especialmente afectados por la pandemia.
+
+1. Los contribuyentes que integren en la base imponible general el importe correspondiente a subvenciones y/o ayudas otorgadas por la Administración del Principado de Asturias o su sector público para paliar el impacto provocado por la COVID-19 sobre los sectores especialmente afectados por la pandemia, podrán aplicar una deducción en la cuota íntegra autonómica del impuesto.
+
+2. El importe de la deducción será el resultado de aplicar el tipo medio de gravamen sobre el importe de la subvención integrado en la base liquidable autonómica.
+
+<!-- ART:art-14-decies -->
+# Artículo 14 decies. Deducción por adquisición o rehabilitación de vivienda habitual para determinados colectivos.
+
+1. Los contribuyentes que adquieran o rehabiliten una vivienda que vaya a constituir su vivienda habitual y que se ubique en concejos en riesgo de despoblamiento o en crisis demográfica, así clasificados según lo dispuesto en el Decreto 83/2025, de 23 de junio, por el que establece la zonificación demográfica y se regula el Indicador Sintético de Estado Demográfico del Principado de Asturias, podrán aplicar una deducción del 5 por ciento de las cantidades satisfechas durante el ejercicio en concepto de adquisición o rehabilitación de la citada vivienda. El porcentaje de deducción será del 10 por ciento cuando la adquisición o rehabilitación se lleve a cabo por contribuyentes de hasta 35 años, así como por los miembros de familias numerosas o monoparentales.
+
+2. Los contribuyentes de hasta 35 años de edad que adquieran o rehabiliten inmuebles que vaya a constituir su vivienda habitual y que no se ubique en un concejo en riesgo de despoblamiento o en crisis demográfica, podrán aplicar una deducción del 5 por ciento de las cantidades satisfechas durante el ejercicio en concepto de adquisición o rehabilitación de la citada vivienda siempre y cuando el valor de los mismos no exceda de 250.000 euros.
+
+3. En el supuesto previsto en el apartado 1 el domicilio fiscal deberá mantenerse en el concejo en riesgo de despoblamiento o en crisis demográfica durante al menos tres años.
+
+4. La base máxima de esta deducción será de 10.000 euros y vendrá constituida por las cantidades invertidas durante el ejercicio en la adquisición o rehabilitación de la vivienda, incluyéndose los importes destinados a la amortización de préstamos hipotecarios.
+
+5. Para la aplicación de la presente deducción la base imponible del contribuyente no excederá de 35.000 euros en tributación individual ni de 45.000 euros en tributación conjunta. En el supuesto de que más de un contribuyente tenga derecho a la aplicación de la deducción por los mismos bienes para un mismo período impositivo, la base máxima de la deducción se prorrateará entre ellos por partes iguales, aplicándose el beneficio fiscal únicamente en la declaración de aquellos que cumplan las condiciones establecidas para ser beneficiarios de la misma.
+
+6. En su caso, la acreditación documental de los gastos que generen derecho a deducción deberá realizarse mediante factura o cualquier otro medio del tráfico jurídico o económico admitido en Derecho.
+
+7. A los efectos de la presente deducción, se consideran miembros de familias numerosas a los contribuyentes que formen parte de una unidad familiar que, a fecha de devengo del impuesto, ostente el título de familia numerosa expedido por la autoridad competente en materia de servicios sociales.
+
+8. A los efectos de la presente deducción, se consideran miembros de familias monoparentales a las unidades familiares que cumplan los requisitos previstos en el artículo 12.
+
+9. (Suprimido)
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2025-12-31 — en vigor desde 2024-12-31 | redacción BOE-A-2025-3124 | Se modifica por el 39.2 de la Ley 8/2024, de 27 de diciembre. Ref. BOE-A-2025-3124)
+
+# Artículo 14 decies. Deducción por adquisición o rehabilitación de vivienda habitual para determinados colectivos.
+
+1. Los contribuyentes que adquieran o rehabiliten una vivienda ubicada en concejos en riesgo de despoblamiento, que vaya a constituir su vivienda habitual podrán aplicar una deducción del 5 por ciento de las cantidades satisfechas durante el ejercicio en concepto de adquisición o rehabilitación de la citada vivienda. El porcentaje de deducción será del 10 por ciento cuando la adquisición o rehabilitación se lleve a cabo por contribuyentes de hasta 35 años, así como por los miembros de familias numerosas o monoparentales.
+
+2. Los contribuyentes de hasta 35 años de edad que adquieran o rehabiliten inmuebles que vaya a constituir su vivienda habitual y que no se ubique en un concejo en riesgo de despoblación podrán aplicar una deducción del 5 por ciento de las cantidades satisfechas durante el ejercicio en concepto de adquisición o rehabilitación de la citada vivienda siempre y cuando el valor de los mismos no exceda de 250.000 euros.
+
+3. En el supuesto previsto en el apartado 1 el domicilio fiscal deberá mantenerse en el concejo en riesgo de despoblación durante al menos tres años.
+
+4. La base máxima de esta deducción será de 10.000 euros y vendrá constituida por las cantidades invertidas durante el ejercicio en la adquisición o rehabilitación de la vivienda, incluyéndose los importes destinados a la amortización de préstamos hipotecarios.
+
+5. Para la aplicación de la presente deducción la base imponible del contribuyente no excederá de 35.000 euros en tributación individual ni de 45.000 euros en tributación conjunta. En el supuesto de que más de un contribuyente tenga derecho a la aplicación de la deducción por los mismos bienes para un mismo período impositivo, la base máxima de la deducción se prorrateará entre ellos por partes iguales, aplicándose el beneficio fiscal únicamente en la declaración de aquellos que cumplan las condiciones establecidas para ser beneficiarios de la misma.
+
+6. En su caso, la acreditación documental de los gastos que generen derecho a deducción deberá realizarse mediante factura o cualquier otro medio del tráfico jurídico o económico admitido en Derecho.
+
+7. A los efectos de la presente deducción, se consideran miembros de familias numerosas a los contribuyentes que formen parte de una unidad familiar que, a fecha de devengo del impuesto, ostente el título de familia numerosa expedido por la autoridad competente en materia de servicios sociales.
+
+8. A los efectos de la presente deducción, se consideran miembros de familias monoparentales a las unidades familiares que cumplan los requisitos previstos en el artículo 12.
+
+9. A los efectos de la presente deducción, tendrán la consideración de concejos en riesgo de despoblamiento, aquellos con una población de hasta 20.000 habitantes, siempre que la población se haya reducido al menos un 10 ciento desde el año 2000.
+
+---
+
+### Anterior (vigente hasta el 2024-12-31 — en vigor desde 2023-12-29 | redacción BOE-A-2024-1776 | Se modifica por el art. 39.9 de la Ley 4/2023, de 29 de diciembre. Ref. BOE-A-2024-1776)
+
+# Artículo 14 decies. Deducción por adquisición o rehabilitación de vivienda habitual en concejos en riesgo de despoblación.
+
+1. Los contribuyentes que adquieran o rehabiliten una vivienda ubicada en concejos en riesgo de despoblación que vaya a constituir su vivienda habitual, podrán aplicar una deducción del 5 por ciento de las cantidades satisfechas durante el ejercicio en concepto de adquisición o rehabilitación de la citada vivienda.
+
+El porcentaje de deducción será del 10 por ciento cuando la adquisición o rehabilitación se lleve a cabo por contribuyentes de hasta 35 años, así como por los miembros de familias numerosas o monoparentales.
+
+2. Esta deducción se aplicará siempre que el inmueble vaya a constituir la vivienda habitual del contribuyente y que el domicilio fiscal se mantenga en el concejo en riesgo de despoblación durante al menos tres años.
+
+3. La base máxima de esta deducción será de 10 000 euros y vendrá constituida por las cantidades invertidas durante el ejercicio en la adquisición o rehabilitación de la vivienda incluyéndose los importes destinados a la amortización de préstamos hipotecarios.
+
+4. Para la aplicación de la presente deducción la base imponible del contribuyente no excederá de 35 000 euros en tributación individual ni de 45 000 euros en tributación conjunta. En el supuesto de que más de un contribuyente tenga derecho a la aplicación de la deducción por los mismos bienes para un mismo período impositivo, la base máxima de la deducción se prorrateará entre ellos por partes iguales, aplicándose el beneficio fiscal únicamente en la declaración de aquellos que cumplan las condiciones establecidas para ser beneficiarios de la misma.
+
+5. En su caso, la acreditación documental de los gastos que generen derecho a deducción deberá realizarse mediante factura o cualquier otro medio del tráfico jurídico o económico admitido en Derecho.
+
+6. A los efectos de la presente deducción, se consideran miembros de familias numerosas a los contribuyentes que formen parte de una unidad familiar que, a fecha de devengo del impuesto, ostente el título de familia numerosa expedido por la autoridad competente en materia de servicios sociales.
+
+7. A los efectos de la presente deducción, se consideran miembros de familias monoparentales a las unidades familiares que cumplan los requisitos previstos en el artículo 12.
+
+8. A los efectos de la presente deducción, tendrán la consideración de concejos en riesgo de despoblación aquellos con una población de hasta 20 000 habitantes, siempre que la población se haya reducido al menos un 10 ciento desde el año 2000.
+
+9. La presente deducción será incompatible con la prevista en el artículo 6 del presente texto refundido.
+
+---
+
+### Anterior (vigente hasta el 2023-12-29 — en vigor desde 2022-12-30 | redacción BOE-A-2023-3293 | Se modifica por el art. 38.16 de la Ley 10/2022, de 30 de diciembre. Ref. BOE-A-2023-3293)
+
+# Artículo 14 decies. Deducción por adquisición o rehabilitación de vivienda habitual en concejos en riesgo de despoblación.
+
+1. Los contribuyentes que durante el período impositivo adquieran o rehabiliten una vivienda ubicada en concejos en riesgo de despoblación que vaya a constituir su vivienda habitual, podrán aplicar una deducción del 5 por ciento de las cantidades satisfechas durante el ejercicio en concepto de adquisición o rehabilitación de la citada vivienda.
+
+El porcentaje de deducción será del 10 por ciento cuando la adquisición o rehabilitación se lleve a cabo por contribuyentes de hasta 35 años, así como por los miembros de familias numerosas o monoparentales.
+
+2. Esta deducción se aplicará siempre que el inmueble vaya a constituir la vivienda habitual del contribuyente y que el domicilio fiscal se mantenga en el concejo en riesgo de despoblación durante al menos tres años.
+
+3. La base máxima de esta deducción será de 10.000 euros y vendrá constituida por las cantidades invertidas durante el ejercicio en la adquisición o rehabilitación de la vivienda. La presente deducción resultará aplicable a aquellos ejercicios en que el contribuyente incurra en el gasto con independencia de la fecha en que se produzca la adquisición jurídica de la vivienda o se finalice la obra de rehabilitación.
+
+4. Para la aplicación de la presente deducción la base imponible del contribuyente no excederá de 35.000 euros en tributación individual ni de 45.000 euros en tributación conjunta. En el supuesto de que más de un contribuyente tenga derecho a la aplicación de la deducción por los mismos bienes para un mismo período impositivo, la base máxima de la deducción se prorrateará entre ellos por partes iguales, aplicándose el beneficio fiscal únicamente en la declaración de aquéllos que cumplan las condiciones establecidas para ser beneficiarios de la misma.
+
+5. En su caso, la acreditación documental de los gastos que generen derecho a deducción deberá realizarse mediante factura o cualquier otro medio del tráfico jurídico o económico admitido en Derecho.
+
+6. A los efectos de la presente deducción, se consideran miembros de familias numerosas a los contribuyentes que formen parte de una unidad familiar que, a fecha de devengo del impuesto, ostente el título de familia numerosa expedido por la autoridad competente en materia de servicios sociales.
+
+7. A los efectos de la presente deducción, se consideran miembros de familias monoparentales a las unidades familiares que cumplan los requisitos previstos en el artículo 12.
+
+8. A los efectos de la presente deducción, tendrán la consideración de concejos en riesgo de despoblación aquellos con una población de hasta 20.000 habitantes, siempre que la población se haya reducido al menos un 10 ciento desde el año 2000.
+
+9. La presente deducción será incompatible con la prevista en el artículo 6 del presente texto refundido.
+
+---
+
+### Anterior (vigente hasta el 2022-12-30 — en vigor desde 2022-01-01 | redacción BOE-A-2022-863 | Se modifica el título y el apartado 1 por el art. 39.3 de la Ley 6/2021, de 30 de diciembre. Ref. BOE-A-2022-863)
+
+# Artículo 14 decies. Deducción por adquisición o rehabilitación de vivienda habitual en zonas rurales en riesgo de despoblación.
+
+1. Los contribuyentes que adquieran o rehabiliten una vivienda ubicada en zonas rurales en riesgo de despoblación sitas en el Principado de Asturias que vaya a constituir su vivienda habitual, podrán aplicar una deducción en la cuota íntegra autonómica del 5 por ciento de las cantidades satisfechas durante el ejercicio en concepto de adquisición o rehabilitación de la citada vivienda.
+
+El porcentaje de deducción será del 10 por ciento cuando la adquisición o rehabilitación se lleve a cabo por contribuyentes de hasta 35 años, así como por los miembros de familias numerosas o monoparentales.
+
+2. Esta deducción se aplicará siempre que el inmueble vaya a constituir la vivienda habitual del contribuyente y que el domicilio fiscal se mantenga en la zona rural en riesgo de despoblación durante al menos tres años. La deducción resultará de aplicación en el período impositivo en el que se adquiera o inicie la rehabilitación de la vivienda.
+
+3. La base máxima de esta deducción será de 10.000 euros.
+
+4. Para la aplicación de la presente deducción la base imponible del contribuyente no excederá de 25.009 euros en tributación individual ni de 35.240 euros en tributación conjunta.
+
+5. A los efectos de la presente deducción, se consideran miembros de familias numerosas a los contribuyentes que formen parte de una unidad familiar que, a fecha de devengo del impuesto, ostente el título de familia numerosa expedido por la autoridad competente en materia de servicios sociales.
+
+6. A los efectos de la presente deducción, se consideran miembros de familias monoparentales, en los términos previstos en el artículo 12, a los contribuyentes que tengan a su cargo descendientes, siempre que no convivan con cualquier otra persona ajena a los citados descendientes, salvo que se trate de ascendientes que generen el derecho a la aplicación del mínimo por ascendientes establecido en el artículo 59 de la Ley 35/2006, de 28 de noviembre, del Impuesto sobre la Renta de las Personas Físicas y de modificación parcial de las leyes de los Impuestos sobre Sociedades, sobre la Renta de no Residentes y sobre el Patrimonio.
+
+7. Cuando dos o más contribuyentes tengan derecho a la aplicación de esta deducción respecto de los mismos bienes para un mismo período impositivo, el importe máximo de la deducción se prorrateará entre ellos por partes iguales.
+
+8. A los efectos de la presente deducción, tendrán la consideración de zonas rurales en riesgo de despoblación las que se determinen por la resolución de la Consejería de Hacienda a que se refiere el artículo 14 quáter.
+
+---
+
+### Anterior (vigente hasta el 2022-01-01 — en vigor desde 2021-01-01 | redacción BOE-A-2021-905 | Se añade por el art. 39.9 de la Ley 3/2020, de 30 de diciembre. Ref. BOE-A-2021-905)
+
+# Artículo 14 decies. Deducción por adquisición o rehabilitación de vivienda habitual en zonas rurales en riesgo de despoblación para contribuyentes de hasta 35 años, familias numerosas y monoparentales.
+
+1. Los contribuyentes de hasta 35 años, así como los miembros de familias numerosas o monoparentales que adquieran o rehabiliten una vivienda ubicada en zonas rurales en riesgo de despoblación sitas en el Principado de Asturias que vaya a constituir su vivienda habitual, podrán aplicar una deducción en la cuota íntegra autonómica del 10 por ciento de las cantidades satisfechas durante el ejercicio en concepto de adquisición o rehabilitación de la citada vivienda.
+
+2. Esta deducción se aplicará siempre que el inmueble vaya a constituir la vivienda habitual del contribuyente y que el domicilio fiscal se mantenga en la zona rural en riesgo de despoblación durante al menos tres años. La deducción resultará de aplicación en el período impositivo en el que se adquiera o inicie la rehabilitación de la vivienda.
+
+3. La base máxima de esta deducción será de 10.000 euros.
+
+4. Para la aplicación de la presente deducción la base imponible del contribuyente no excederá de 25.009 euros en tributación individual ni de 35.240 euros en tributación conjunta.
+
+5. A los efectos de la presente deducción, se consideran miembros de familias numerosas a los contribuyentes que formen parte de una unidad familiar que, a fecha de devengo del impuesto, ostente el título de familia numerosa expedido por la autoridad competente en materia de servicios sociales.
+
+6. A los efectos de la presente deducción, se consideran miembros de familias monoparentales, en los términos previstos en el artículo 12, a los contribuyentes que tengan a su cargo descendientes, siempre que no convivan con cualquier otra persona ajena a los citados descendientes, salvo que se trate de ascendientes que generen el derecho a la aplicación del mínimo por ascendientes establecido en el artículo 59 de la Ley 35/2006, de 28 de noviembre, del Impuesto sobre la Renta de las Personas Físicas y de modificación parcial de las leyes de los Impuestos sobre Sociedades, sobre la Renta de no Residentes y sobre el Patrimonio.
+
+7. Cuando dos o más contribuyentes tengan derecho a la aplicación de esta deducción respecto de los mismos bienes para un mismo período impositivo, el importe máximo de la deducción se prorrateará entre ellos por partes iguales.
+
+8. A los efectos de la presente deducción, tendrán la consideración de zonas rurales en riesgo de despoblación las que se determinen por la resolución de la Consejería de Hacienda a que se refiere el artículo 14 quáter.
+
+<!-- ART:art-14-undecies -->
+# Artículo 14 undecies. Deducción por adquisición de vehículos eléctricos.
+
+1. Los contribuyentes que adquieran vehículos eléctricos nuevos o kilómetro cero “enchufables” y de pila de combustible durante los ejercicios 2022, 2023, 2024, 2025 y 2026 tendrán derecho a aplicar una deducción del 15 por ciento de las cantidades satisfechas en el periodo impositivo por la adquisición de los citados vehículos.
+
+2. Para la aplicación de la presente deducción el contribuyente deberá disponer del correspondiente contrato de compraventa. En el supuesto de compraventa de vehículos en régimen de gananciales, salvo que en el contrato se identifique claramente al comprador, la deducción podrá prorratearse a partes iguales por ambos cónyuges aun cuando la factura se emita únicamente a nombre de uno de ellos.
+
+3. La base máxima de la deducción será de 50 000,00 euros; no obstante, a los efectos de la aplicación de la deducción, la base de la deducción se reducirá, en su caso, por el importe de las ayudas públicas percibidas por el contribuyente para la adquisición del vehículo. El beneficio fiscal resultará de aplicación al ejercicio en el que se incurra en el gasto.
+
+4. Únicamente darán derecho a la aplicación de la presente deducción los vehículos nuevos o kilómetro cero pertenecientes a las categorías descritas en el anexo I, Programa de incentivos 1: Adquisición de vehículos eléctricos "enchufables" y de pila combustible, del Real Decreto 266/2021, de 13 de abril, por el que se aprueba la concesión directa de ayudas a las comunidades autónomas y a las ciudades de Ceuta y Melilla para la ejecución de programas de incentivos ligados a la movilidad eléctrica (MOVES III) en el marco del Plan de Recuperación, Transformación y Resiliencia de la Economía Española.
+
+5. La presente deducción no resultará aplicable a vehículos afectados al desarrollo de actividades económicas por parte del adquirente.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2026-01-01 — en vigor desde 2024-12-31 | redacción BOE-A-2025-3124 | Se modifica el apartado 1 por el 39.3 de la Ley 8/2024, de 27 de diciembre. Ref. BOE-A-2025-3124)
+
+# Artículo 14 undecies. Deducción por adquisición de vehículos eléctricos.
+
+1. Los contribuyentes que adquieran vehículos eléctricos nuevos o kilómetro cero «enchufables» y de pila de combustible durante los ejercicios 2022, 2023, 2024 y 2025, tendrán derecho a aplicar una deducción del 15 por ciento de las cantidades satisfechas en el período impositivo por la adquisición de los citados vehículos.
+
+2. Para la aplicación de la presente deducción el contribuyente deberá disponer del correspondiente contrato de compraventa. En el supuesto de compraventa de vehículos en régimen de gananciales, salvo que en el contrato se identifique claramente al comprador, la deducción podrá prorratearse a partes iguales por ambos cónyuges aun cuando la factura se emita únicamente a nombre de uno de ellos.
+
+3. La base máxima de la deducción será de 50 000,00 euros; no obstante, a los efectos de la aplicación de la deducción, la base de la deducción se reducirá, en su caso, por el importe de las ayudas públicas percibidas por el contribuyente para la adquisición del vehículo. El beneficio fiscal resultará de aplicación al ejercicio en el que se incurra en el gasto.
+
+4. Únicamente darán derecho a la aplicación de la presente deducción los vehículos nuevos o kilómetro cero pertenecientes a las categorías descritas en el anexo I, Programa de incentivos 1: Adquisición de vehículos eléctricos "enchufables" y de pila combustible, del Real Decreto 266/2021, de 13 de abril, por el que se aprueba la concesión directa de ayudas a las comunidades autónomas y a las ciudades de Ceuta y Melilla para la ejecución de programas de incentivos ligados a la movilidad eléctrica (MOVES III) en el marco del Plan de Recuperación, Transformación y Resiliencia de la Economía Española.
+
+5. La presente deducción no resultará aplicable a vehículos afectados al desarrollo de actividades económicas por parte del adquirente.
+
+---
+
+### Anterior (vigente hasta el 2024-12-31 — en vigor desde 2024-01-01 | redacción BOE-A-2024-1776 | Se modifica por el art. 39.20 de la Ley 4/2023, de 29 de diciembre. Ref. BOE-A-2024-1776)
+
+# Artículo 14 undecies. Deducción por adquisición de vehículos eléctricos.
+
+1. Los contribuyentes que adquieran vehículos eléctricos nuevos o kilómetro cero "enchufables" y de pila combustible durante los ejercicios 2022, 2023 y 2024, tendrán derecho a aplicar una deducción del 15 por ciento de las cantidades satisfechas en el periodo impositivo por la adquisición de los citados vehículos.
+
+2. Para la aplicación de la presente deducción el contribuyente deberá disponer del correspondiente contrato de compraventa. En el supuesto de compraventa de vehículos en régimen de gananciales, salvo que en el contrato se identifique claramente al comprador, la deducción podrá prorratearse a partes iguales por ambos cónyuges aun cuando la factura se emita únicamente a nombre de uno de ellos.
+
+3. La base máxima de la deducción será de 50 000,00 euros; no obstante, a los efectos de la aplicación de la deducción, la base de la deducción se reducirá, en su caso, por el importe de las ayudas públicas percibidas por el contribuyente para la adquisición del vehículo. El beneficio fiscal resultará de aplicación al ejercicio en el que se incurra en el gasto.
+
+4. Únicamente darán derecho a la aplicación de la presente deducción los vehículos nuevos o kilómetro cero pertenecientes a las categorías descritas en el anexo I, Programa de incentivos 1: Adquisición de vehículos eléctricos "enchufables" y de pila combustible, del Real Decreto 266/2021, de 13 de abril, por el que se aprueba la concesión directa de ayudas a las comunidades autónomas y a las ciudades de Ceuta y Melilla para la ejecución de programas de incentivos ligados a la movilidad eléctrica (MOVES III) en el marco del Plan de Recuperación, Transformación y Resiliencia de la Economía Española.
+
+5. La presente deducción no resultará aplicable a vehículos afectados al desarrollo de actividades económicas por parte del adquirente.
+
+---
+
+### Anterior (vigente hasta el 2024-01-01 — en vigor desde 2022-01-01 | redacción BOE-A-2022-863 | Se añade por el art. 39.4 de la Ley 6/2021, de 30 de diciembre. Ref. BOE-A-2022-863)
+
+# Artículo 14 undecies. Deducción por adquisición de vehículos eléctricos.
+
+1. Los contribuyentes que adquieran vehículos eléctricos nuevos “enchufables” y de pila de combustible durante los ejercicios 2022 y 2023, tendrán derecho a aplicar una deducción del 15 por ciento de las cantidades satisfechas en el período impositivo por la adquisición de los citados vehículos.
+
+2. Para la aplicación de la presente deducción el contribuyente deberá disponer del correspondiente contrato de compraventa.
+
+3. La base máxima de la deducción será de 50.000 euros; no obstante, a los efectos de la aplicación de la deducción, la base de la deducción se reducirá, en su caso, por el importe de las ayudas públicas percibidas por el contribuyente para la adquisición del vehículo. El beneficio fiscal resultará de aplicación al ejercicio en el que se incurra en el gasto.
+
+4. Únicamente darán derecho a la aplicación de la presente deducción los vehículos nuevos pertenecientes a las categorías descritas en el anexo I, Programa de incentivos 1: Adquisición de vehículos eléctricos “enchufables” y de pila de combustible, del Real Decreto 266/2021, de 13 de abril, por el que se aprueba la concesión directa de ayudas a las comunidades autónomas y a las ciudades de Ceuta y Melilla para la ejecución de programas de incentivos ligados a la movilidad eléctrica (MOVES III) en el marco del Plan de Recuperación, Transformación y Resiliencia de la Economía Española.
+
+5. La presente deducción no resultará aplicable a vehículos afectos al desarrollo de actividades económicas por parte del adquirente.
+
+<!-- ART:art-14-duodecies -->
+# Artículo 14 duodecies. Deducción por el cuidado de descendientes o adoptados de hasta 25 años de edad.
+
+1. Los contribuyentes podrán deducir 600 euros por cada descendiente que genere derecho a la aplicación del mínimo por descendientes regulado en el artículo 58 de la Ley del Impuesto.
+
+La deducción será igualmente aplicable hasta que el descendiente cumpla los 26 años de edad, aun cuando no genere derecho a la aplicación del mínimo por descendientes, siempre que cumplan los restantes requisitos definidos en el citado artículo 58.
+
+2. Sólo tendrá derecho a esta deducción el contribuyente cuya base imponible no resulte superior a 35 000 euros en tributación individual ni a 45 000 euros en tributación conjunta.
+
+3. En el período impositivo en el que el descendiente cumpla veintiséis años el importe de la deducción se calculará de forma proporcional al número de meses en que se cumplan los requisitos previstos en el presente artículo.
+
+4. La deducción únicamente resultará aplicable cuando los progenitores, adoptantes, o tutores convivan con el descendiente. Cuando exista más de un contribuyente con derecho a la aplicación del beneficio fiscal, el importe de la deducción se prorrateará por partes iguales en la declaración de cada uno de ellos, aplicándose únicamente a aquellos que cumplan las condiciones establecidas para ser beneficiarios de la misma.
+
+5. La presente deducción será incompatible con la prevista en el artículo 14 bis del presente texto refundido.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2025-12-31 — en vigor desde 2024-12-31 | redacción BOE-A-2025-3124 | Se modifica el apartado 1 por el 39.4 de la Ley 8/2024, de 27 de diciembre. Ref. BOE-A-2025-3124)
+
+# Artículo 14 duodecies. Deducción por el cuidado de descendientes o adoptados de hasta 25 años de edad.
+
+1. Los contribuyentes podrán deducir las siguientes cantidades por cada descendiente que genere derecho a la aplicación del mínimo por descendientes regulado en el artículo 58 de la Ley del Impuesto:
+
+500 euros por el primer descendiente.
+
+600 euros por el segundo descendiente y sucesivos.
+
+La deducción será igualmente aplicable hasta que el descendiente cumpla los 26 años de edad, aun cuando no genere derecho a la aplicación del mínimo por descendientes, siempre que cumplan los restantes requisitos definidos en el citado artículo 58.
+
+2. Sólo tendrá derecho a esta deducción el contribuyente cuya base imponible no resulte superior a 35 000 euros en tributación individual ni a 45 000 euros en tributación conjunta.
+
+3. En el período impositivo en el que el descendiente cumpla veintiséis años el importe de la deducción se calculará de forma proporcional al número de meses en que se cumplan los requisitos previstos en el presente artículo.
+
+4. La deducción únicamente resultará aplicable cuando los progenitores, adoptantes, o tutores convivan con el descendiente. Cuando exista más de un contribuyente con derecho a la aplicación del beneficio fiscal, el importe de la deducción se prorrateará por partes iguales en la declaración de cada uno de ellos, aplicándose únicamente a aquellos que cumplan las condiciones establecidas para ser beneficiarios de la misma.
+
+5. La presente deducción será incompatible con la prevista en el artículo 14 bis del presente texto refundido.
+
+---
+
+### Anterior (vigente hasta el 2024-12-31 — en vigor desde 2023-12-29 | redacción BOE-A-2024-1776 | Se modifica por el art. 39.10 de la Ley 4/2023, de 29 de diciembre. Ref. BOE-A-2024-1776)
+
+# Artículo 14 duodecies. Deducción por el cuidado de descendientes o adoptados de hasta 25 años de edad.
+
+1. Los contribuyentes podrán deducir las siguientes cantidades por cada descendiente que genere derecho a la aplicación del mínimo por descendientes regulado en el artículo 58 de la Ley del Impuesto.
+
+300 euros por el primer descendiente.
+
+600 euros por el segundo descendiente y sucesivos.
+
+La deducción será igualmente aplicable hasta que el descendiente cumpla los 26 años de edad, aun cuando no genere derecho a la aplicación del mínimo por descendientes, siempre que cumplan los restantes requisitos definidos en el citado artículo 58.
+
+2. Sólo tendrá derecho a esta deducción el contribuyente cuya base imponible no resulte superior a 35 000 euros en tributación individual ni a 45 000 euros en tributación conjunta.
+
+3. En el período impositivo en el que el descendiente cumpla veintiséis años el importe de la deducción se calculará de forma proporcional al número de meses en que se cumplan los requisitos previstos en el presente artículo.
+
+4. La deducción únicamente resultará aplicable cuando los progenitores, adoptantes, o tutores convivan con el descendiente. Cuando exista más de un contribuyente con derecho a la aplicación del beneficio fiscal, el importe de la deducción se prorrateará por partes iguales en la declaración de cada uno de ellos, aplicándose únicamente a aquellos que cumplan las condiciones establecidas para ser beneficiarios de la misma.
+
+5. La presente deducción será incompatible con la prevista en el artículo 14 bis del presente texto refundido.
+
+---
+
+### Anterior (vigente hasta el 2023-12-29 — en vigor desde 2022-12-30 | redacción BOE-A-2023-3293 | Se añade por el art. 38.17 de la Ley 10/2022, de 30 de diciembre. Ref. BOE-A-2023-3293)
+
+# Artículo 14 duodecies. Deducción por el cuidado de descendientes o adoptados de hasta 25 años de edad.
+
+1. Los contribuyentes podrán deducir 300 euros por cada descendiente que genere derecho a la aplicación del mínimo por descendientes regulado en el artículo 58 de la Ley del Impuesto.
+
+2. Sólo tendrá derecho a esta deducción el contribuyente cuya base imponible no resulte superior a 35.000 euros en tributación individual ni a 45.000 euros en tributación conjunta.
+
+3. La deducción en el período impositivo en el que el descendiente cumpla veintiséis años se calculará de forma proporcional al número de meses en que se cumplan los requisitos previstos en el presente artículo.
+
+4. La deducción únicamente resultará aplicable cuando los progenitores, adoptantes, o tutores convivan con el menor. Cuando exista más de un contribuyente con derecho a la aplicación del beneficio fiscal, el importe de la deducción se prorrateará por partes iguales en la declaración de cada uno de ellos, aplicándose únicamente a aquellos que cumplan las condiciones establecidas para ser beneficiarios de la misma.
+
+5. La presente deducción será incompatible con la prevista en el artículo 14 bis del presente texto refundido.
+
+<!-- ART:art-14-ter-2 -->
+# Artículo 14 terdecies. Deducción por emancipación de jóvenes de hasta 35 años de edad.
+
+1. Los contribuyentes de hasta 35 años de edad que se emancipen durante el ejercicio impositivo podrán aplicar una deducción de hasta 1.000 euros.
+
+2. Se entenderá que se lleva a cabo la emancipación en el ejercicio en que el contribuyente deja de convivir con sus ascendientes y traslada su domicilio a una nueva vivienda habitual situada en el Principado de Asturias que ocupará en régimen de propiedad o arrendamiento. Se perderá el derecho de deducción en el supuesto en el que el contribuyente retorne al hogar familiar antes de que transcurran tres años.
+
+3. La deducción podrá aplicarse una única vez en el ejercicio en que se lleve a cabo la primera emancipación.
+
+4. Sólo tendrá derecho a esta deducción el contribuyente cuya base imponible no resulte superior a 35.000 euros en tributación individual ni a 45.000 euros en tributación conjunta.
+
+5. En su caso, la acreditación documental de los gastos que generen derecho a deducción deberá realizarse mediante factura o cualquier otro medio del tráfico jurídico o económico admitido en Derecho.
+
+<!-- ART:art-14-quater-2 -->
+# Artículo 14 quaterdecies. Deducción por la obtención de ayudas o subvenciones otorgadas por el Principado de Asturias a enfermos de Esclerosis Lateral Amiotrófica.
+
+Cuando el contribuyente hubiese integrado en la base imponible general el importe correspondiente a una subvención o cualquier otra ayuda pública otorgada por el Principado de Asturias a enfermos de Esclerosis Lateral Amiotrófica, podrá aplicar una deducción en la cuota íntegra por el importe que resulte de aplicar los tipos medios de gravamen a la cuantía de la subvención o ayuda que se integre en la base liquidable.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2023-12-29 — en vigor desde 2022-12-30 | redacción BOE-A-2023-3293 | Se añade por el art. 38.18 de la Ley 10/2022, de 30 de diciembre. Ref. BOE-A-2023-3293)
+
+# Artículo 14 terdecies. Deducción por emancipación de jóvenes de hasta 35 años de edad.
+
+1. Los contribuyentes de hasta 35 años de edad que se emancipen durante el ejercicio impositivo podrán aplicar una deducción de hasta 1.000 euros.
+
+2. Se entenderá que se lleva a cabo la emancipación en el ejercicio en que el contribuyente deja de convivir con sus ascendientes y traslada su domicilio a una nueva vivienda habitual situada en el Principado de Asturias que ocupará en régimen de propiedad o arrendamiento. Se perderá el derecho de deducción en el supuesto en el que el contribuyente retorne al hogar familiar antes de que transcurran tres años.
+
+3. La deducción podrá aplicarse una única vez en el ejercicio en que se lleve a cabo la primera emancipación.
+
+4. Sólo tendrá derecho a esta deducción el contribuyente cuya base imponible no resulte superior a 35.000 euros en tributación individual ni a 45.000 euros en tributación conjunta.
+
+5. En su caso, la acreditación documental de los gastos que generen derecho a deducción deberá realizarse mediante factura o cualquier otro medio del tráfico jurídico o económico admitido en Derecho.
+
+<!-- ART:art-14-3 -->
+# Artículo 14 quindecies. Deducción por gastos derivados del arrendamiento de viviendas.
+
+Los contribuyentes que obtengan rendimientos del capital inmobiliario por el arrendamiento de viviendas, cuando su destino sea el de vivienda habitual del arrendatario, siempre y cuando correspondan a arrendamientos retribuidos a precios con sostenibilidad social, podrán deducirse el importe de las cantidades satisfechas en el ejercicio por gastos de conservación y reparación, la formalización de contratos de arrendamiento, primas de seguros por daños e impagos y la obtención de certificados de eficiencia energética vinculados con tales arrendamientos, con un límite de deducción de 500 euros anuales.
+
+Se considerará que el arrendamiento de vivienda habitual se retribuye a precios con sostenibilidad en virtud de lo previsto en la normativa del Principado de Asturias a estos efectos.
+
+<!-- ART:art-14-4 -->
+# Artículo 14 sexdecies. Deducción por los gastos vitales en que incurran los contribuyentes de hasta 35 años.
+
+1. Los contribuyentes de hasta 35 años de edad cuya base imponible no resulte superior a 28.000 euros anuales, podrán deducirse el importe de las cantidades satisfechas en concepto de:
+
+a) Gastos de vivienda y suministros asociados a la misma.
+
+b) Gastos educativos.
+
+c) Gastos de transporte y movilidad.
+
+d) Gastos en tecnología.
+
+e) Gastos deportivos.
+
+f) Gastos culturales.
+
+2. El importe máximo de la deducción será de:
+
+2.000 euros para los contribuyentes de hasta 25 años.
+
+1.500 euros para los contribuyentes con edades comprendidas entre los 26 y los 30 años.
+
+1.000 euros para los contribuyentes con edades comprendidas entre los 30 y los 35 años.
+
+3. En su caso, la acreditación documental de los gastos que generen derecho a deducción deberá realizarse mediante factura o cualquier otro medio del tráfico jurídico o económico admitido en Derecho.
+
+<!-- ART:art-14-5 -->
+# Artículo 14 septendecies. Deducción por descendientes en caso de fallecimiento de progenitor como consecuencia de accidentes laborales.
+
+1. Los contribuyentes con descendientes que generen derecho a la aplicación del mínimo por descendientes regulado en el artículo 58 de la Ley del Impuesto, podrán aplicar una deducción de 1.000 euros por cada uno de los citados descendientes en los supuestos en que se haya producido el fallecimiento del otro progenitor como consecuencia de un accidente laboral.
+
+2. La deducción resultará de aplicación hasta la fecha en que el descendiente deje de generar el derecho a la aplicación del mínimo por descendientes.
+
+<!-- ART:art-14-6 -->
+# Artículo 14 octodecies. Deducción por inversión en la adquisición de acciones y participaciones sociales de nuevas entidades o de reciente creación.
+
+1. Los contribuyentes podrán aplicar una deducción del 30 por ciento de las cantidades invertidas durante el ejercicio en la adquisición de acciones y participaciones sociales como consecuencia de acuerdos de constitución de sociedades o de ampliación de capital en las sociedades mercantiles que revistan la forma de sociedad anónima, sociedad de responsabilidad limitada y sociedad cooperativa, incluidas las sociedades laborales.
+
+2. El límite de deducción aplicable será de 6.000 euros anuales.
+
+3. Para la aplicación de la deducción deberán cumplirse los siguientes requisitos:
+
+a) Que, como consecuencia de la participación adquirida por el contribuyente, computada junto con la que posean de la misma entidad su cónyuge o personas unidas al contribuyente por razón de parentesco, en línea recta o colateral, por consanguinidad o afinidad hasta el tercer grado incluido, no se llegue a poseer durante ningún día del año natural más del 40 por ciento del total del capital social de la entidad o de sus derechos de voto.
+
+b) Que dicha participación se mantenga un mínimo de tres años.
+
+c) Que la entidad de la que se adquieran las acciones o participaciones cumpla los siguientes requisitos:
+
+– Que tenga su domicilio social y fiscal en el Principado de Asturias.
+
+– Que tenga la condición de microempresa o pequeña y mediana empresa.
+
+– Que desarrolle una actividad económica. A estos efectos no se considerará que desarrolla una actividad económica cuando tenga por actividad principal la gestión de un patrimonio mobiliario o inmobiliario, de acuerdo con lo establecido en el artículo 4.ocho.dos.a) de la Ley 19/1991, de 6 de junio, del Impuesto sobre el Patrimonio.
+
+– Que, para el caso en que la inversión efectuada corresponda a la constitución de la entidad, desde el primer ejercicio fiscal esta cuente, al menos, con una persona contratada con contrato laboral y a jornada completa y dada de alta en el Régimen General de la Seguridad Social.
+
+– Que, para el caso en que la inversión efectuada corresponda a una ampliación de capital de la entidad, dicha entidad hubiera sido constituida dentro de los tres años anteriores a la ampliación de capital y que la plantilla media de la entidad durante los dos ejercicios fiscales posteriores al de la ampliación se incremente respecto de la plantilla media que tuviera en los doce meses anteriores al menos en una persona con los requisitos anteriores, y dicho incremento se mantenga durante al menos otros veinticuatro meses. Para el cálculo de la plantilla media total de la entidad y de su incremento se tomarán las personas empleadas en los términos que disponga la legislación laboral, teniendo en cuenta la jornada contratada en relación a la jornada completa.
+
+<!-- ART:art-14-7 -->
+# Artículo 14 novodecies. Deducción por gastos derivados de la enfermedad celíaca diagnosticada.
+
+1. Los contribuyentes podrán aplicar una deducción de 100 euros por los gastos en que incurran asociados a la enfermedad celíaca por cada miembro de la unidad familiar diagnosticado con la citada enfermedad.
+
+2. A los exclusivos efectos de esta deducción, se considerarán personas integrantes de la unidad familiar del contribuyente al propio contribuyente, su cónyuge en los casos de declaración conjunta y aquellas personas que generen el derecho a la aplicación del mínimo por ascendientes o descendientes regulado en la normativa estatal del impuesto sobre la renta de las personas físicas.
+
+3. Cuando dos o más contribuyentes tengan derecho a la aplicación de esta deducción respecto de los mismos ascendientes o descendientes para un mismo período impositivo, el importe máximo de la deducción se prorrateará entre ellos por partes iguales.
+
+4. La condición de enfermedad celíaca deberá acreditarse mediante informe médico oficial que recoja el diagnóstico definitivo conforme a los criterios reconocidos por la comunidad científica. Dicho informe deberá ser emitido:
+
+a) Por profesionales en ejercicio en el Servicio de Salud del Principado de Asturias o en otros servicios de salud públicos integrados en el Sistema Nacional de Salud (SNS), debidamente identificados mediante su Código Numérico Personal (CNP) o el homólogo que corresponda en cada Comunidad Autónoma.
+
+b) En el caso de pacientes con aseguramiento sanitario privado, por profesionales adscritos a la entidad aseguradora correspondiente, debidamente identificados mediante su número de colegiado.
+
+5. Sólo tendrán derecho a esta deducción los contribuyentes cuya base imponible no resulte superior a 35.000 en tributación individual y 45.000 euros en tributación conjunta.
+
+<!-- ART:art-15 -->
+# Artículo 15. Escala aplicable a la base liquidable.
+
+La cuota íntegra del impuesto regulada en el artículo 30 de la Ley 19/1991, de 6 de junio, del Impuesto sobre el Patrimonio, se obtendrá aplicando a la base liquidable los tipos que se indican en la siguiente escala:
+
+| Base liquidable – Hasta euros | Cuota íntegra – Euros | Resto base liquidable – Hasta euros | Tipo aplicable – Porcentaje |
+| --- | --- | --- | --- |
+| 0,00 |  | 167.129,45 | 0,22 |
+| 167.129,45 | 367,68 | 167.123,43 | 0,33 |
+| 334.252,88 | 919,19 | 334.246,87 | 0,56 |
+| 668.499,75 | 2.790,97 | 668.499,76 | 1,02 |
+| 1.336.999,51 | 9.609,67 | 1.336.999,50 | 1,48 |
+| 2.673.999,01 | 29.397,26 | 2.673.999,02 | 1,97 |
+| 5.347.998,03 | 82.075,05 | 5.347.998,03 | 2,48 |
+| 10.695.996,06 | 214.705,40 | en adelante | 3,00 |
+
+<!-- ART:art-16 -->
+# Artículo 16. Bonificación de los patrimonios especialmente protegidos de contribuyentes con discapacidad.
+
+Si entre los bienes o derechos de contenido económico computados para la determinación de la base imponible se incluyen aquéllos que forman parte del patrimonio especialmente protegido del contribuyente constituido al amparo de la Ley 41/2003, de 18 de noviembre, de protección patrimonial de las personas con discapacidad y de modificación del Código Civil, de la Ley de Enjuiciamiento Civil y de la Normativa Tributaria con esta finalidad, podrá aplicarse una bonificación del 99 por ciento en la parte de la cuota que proporcionalmente corresponda a dichos bienes o derechos.
+
+<!-- ART:art-17 -->
+# Artículo 17. Mejora de la reducción de la base imponible para contribuyentes de los grupos I y II de parentesco.
+
+La reducción aplicable a los grupos I y II de parentesco prevista en el artículo 20.2.a) de la Ley 29/1987, de 18 de diciembre, del Impuesto sobre Sucesiones y Donaciones, será de 300.000 euros.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2017-07-13 — en vigor desde 2014-10-30 | redacción BOE-A-2015-945)
+
+# Artículo 17. Reducción de la base imponible por la adquisición «mortis causa» de empresas individuales, negocios profesionales y participaciones en entidades.
+
+1. Sin perjuicio de las reducciones establecidas en el artículo 20.2 de la Ley 29/1987, de 18 de diciembre, del Impuesto sobre Sucesiones y Donaciones, cuando en la base imponible de una adquisición «mortis causa» esté incluido el valor de una empresa individual, de un negocio profesional o de participaciones en entidades, situados en el Principado de Asturias, para obtener la base liquidable se aplicará en la base imponible una reducción propia del 4 por ciento del mencionado valor, siempre que concurran las siguientes circunstancias:
+
+a) Que sea de aplicación la exención regulada en el apartado ocho del artículo 4 de la Ley del Impuesto sobre el Patrimonio.
+
+b) Que la actividad se ejerza en el territorio del Principado de Asturias.
+
+c) Que la adquisición corresponda al cónyuge, descendientes o adoptados, ascendientes o adoptantes y colaterales, por consanguinidad, hasta el tercer grado de la persona fallecida.
+
+d) Que el adquirente mantenga en su patrimonio la adquisición durante los diez años siguientes a la fecha de transmisión, salvo que fallezca éste dentro de este plazo. El adquirente no podrá realizar en el mismo plazo actos de disposición ni operaciones societarias que directa o indirectamente, puedan dar lugar a una minoración sustancial del valor de la adquisición.
+
+e) Que se mantenga el domicilio fiscal o social de la empresa, negocio o entidad a que corresponda la participación en el territorio del Principado de Asturias durante los diez años siguientes al fallecimiento del causante.
+
+f) Que el valor de la empresa individual, negocio profesional o participación en entidades no exceda de cinco millones de euros.
+
+2. La reducción prevista en este artículo será compatible, para una misma adquisición, con la aplicación de las reducciones previstas en el artículo 20.2.c) de la Ley del Impuesto sobre Sucesiones y Donaciones, y se aplicará con posterioridad a las mismas.
+
+3. En caso de incumplimiento del requisito de permanencia, el adquirente beneficiario de esta reducción deberá comunicar tal circunstancia a la oficina liquidadora competente, dentro del plazo de 30 días hábiles desde la fecha en que se produzca el incumplimiento, y pagar la parte del impuesto que se hubiese dejado de ingresar como consecuencia de la reducción practicada, así como los correspondientes intereses de demora.
+
+<!-- ART:art-17-bis -->
+# Artículo 17 bis. Mejora de la reducción de la base imponible por la adquisición mortis causa de la vivienda habitual.
+
+1. El porcentaje de reducción previsto en el artículo 20.2.c) de la Ley del Impuesto sobre Sucesiones y Donaciones será el que resulte de aplicar la siguiente escala:
+
+| Valor real inmueble – Euros | Porcentaje de reducción |
+| --- | --- |
+| Hasta 90.000 | 99 |
+| De 90.000,01 a 120.000 | 98 |
+| De 120.000,01 a 180.000 | 97 |
+| De 180.000,01 a 240.000 | 96 |
+| Más de 240.000 | 95 |
+
+2. Este porcentaje será de aplicación cuando la adquisición se mantenga durante los tres años siguientes al fallecimiento del causante, salvo que falleciera el adquirente dentro de este plazo. Los restantes límites y requisitos serán los establecidos en la legislación estatal.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2017-07-13 — en vigor desde 2017-01-01 | redacción BOE-A-2017-1576 | Se añade por el art. 38.1 de la Ley 6/2016, de 30 de diciembre. Ref. BOE-A-2017-1576.)
+
+# Artículo 17 bis. Mejora de la reducción de la base imponible para contribuyentes de los Grupos I y II de parentesco.
+
+La reducción aplicable a los Grupos I y II de parentesco prevista en el artículo 20.2.a) de la Ley del Impuesto sobre Sucesiones y Donaciones será de 200.000 euros.
+
+<!-- ART:art-18 -->
+# Artículo 18. Reducción de la base imponible por la adquisición mortis causa de empresas individuales, negocios profesionales y participaciones en entidades por herederos con grado de parentesco con el causante.
+
+1. Sin perjuicio de las reducciones establecidas en el artículo 20.2 de la Ley del Impuesto sobre Sucesiones y Donaciones, cuando en la base imponible de una adquisición mortis causa esté incluido el valor de una empresa individual, de un negocio profesional o de participaciones en entidades, situados en el Principado de Asturias, para obtener la base liquidable se aplicará en la base imponible una reducción propia del 4 por ciento del mencionado valor, siempre que concurran las siguientes circunstancias:
+
+a) Que sea de aplicación la exención regulada en el artículo 4 Ocho de la Ley del Impuesto sobre el Patrimonio.
+
+b) Que la adquisición corresponda al cónyuge, descendientes o adoptados, ascendientes o adoptantes y colaterales, por consanguinidad, hasta el cuarto grado de la persona fallecida.
+
+c) Que el domicilio fiscal de la empresa individual, negocio profesional o entidad a que corresponda la participación radique en el Principado de Asturias y se mantenga durante los cinco años siguientes al fallecimiento del causante.
+
+d) Que el adquirente mantenga en su patrimonio la adquisición durante los cinco años siguientes a la fecha de transmisión, salvo que fallezca dentro de este plazo. El adquirente no podrá realizar durante el citado plazo actos de disposición ni operaciones societarias que, directa o indirectamente, puedan dar lugar a una minoración sustancial del valor de la adquisición.
+
+2. La reducción prevista en este artículo será compatible, para una misma adquisición, con la aplicación de las reducciones previstas en el artículo 20.2.c) de la Ley del Impuesto sobre Sucesiones y Donaciones y se aplicará con posterioridad a las mismas.
+
+3. En caso de incumplimiento de los requisitos anteriores, el adquirente beneficiario de esta reducción deberá comunicar tal circunstancia a la oficina liquidadora competente, dentro del plazo de treinta días hábiles desde la fecha en que se produzca el incumplimiento, y pagar la parte del impuesto que se hubiese dejado de ingresar como consecuencia de la reducción practicada, así como los correspondientes intereses de demora.
+
+4. Cuando no existan descendientes o adoptados, la reducción regulada en el apartado 1 del presente artículo aplicable a los adquirentes del cuarto grado será del 99 por ciento. En este supuesto, el plazo previsto en la letra d) del apartado 1 será de diez años.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2025-01-01 — en vigor desde 2017-07-13 | redacción BOE-A-2017-9804 | Se modifica por el art. único.3 de la Ley 7/2017, de 30 de junio. Ref. BOE-A-2017-9804)
+
+# Artículo 18. Reducción de la base imponible por la adquisición mortis causa de empresas individuales, negocios profesionales y participaciones en entidades por herederos con grado de parentesco con el causante.
+
+1. Sin perjuicio de las reducciones establecidas en el artículo 20.2 de la Ley del Impuesto sobre Sucesiones y Donaciones, cuando en la base imponible de una adquisición mortis causa esté incluido el valor de una empresa individual, de un negocio profesional o de participaciones en entidades, situados en el Principado de Asturias, para obtener la base liquidable se aplicará en la base imponible una reducción propia del 4 por ciento del mencionado valor, siempre que concurran las siguientes circunstancias:
+
+a) Que sea de aplicación la exención regulada en el artículo 4.Ocho de la Ley del Impuesto sobre el Patrimonio.
+
+b) Que la adquisición corresponda al cónyuge, descendientes o adoptados, ascendientes o adoptantes y colaterales, por consanguinidad, hasta el tercer grado de la persona fallecida.
+
+c) Que el domicilio fiscal de la empresa individual, negocio profesional o entidad a que corresponda la participación radique en el Principado de Asturias y se mantenga durante los cinco años siguientes al fallecimiento del causante.
+
+d) Que el adquirente mantenga en su patrimonio la adquisición durante los cinco años siguientes a la fecha de transmisión, salvo que fallezca dentro de este plazo. El adquirente no podrá realizar durante el citado plazo actos de disposición ni operaciones societarias que, directa o indirectamente, puedan dar lugar a una minoración sustancial del valor de la adquisición.
+
+2. La reducción prevista en este artículo será compatible, para una misma adquisición, con la aplicación de las reducciones previstas en el artículo 20.2.c) de la Ley del Impuesto sobre Sucesiones y Donaciones y se aplicará con posterioridad a las mismas.
+
+3. En caso de incumplimiento de los requisitos anteriores, el adquirente beneficiario de esta reducción deberá comunicar tal circunstancia a la oficina liquidadora competente, dentro del plazo de treinta días hábiles desde la fecha en que se produzca el incumplimiento, y pagar la parte del impuesto que se hubiese dejado de ingresar como consecuencia de la reducción practicada, así como los correspondientes intereses de demora.
+
+---
+
+### Anterior (vigente hasta el 2017-07-13 — en vigor desde 2014-10-30 | redacción BOE-A-2015-945)
+
+# Artículo 18. Mejora de la reducción de la base imponible por la adquisición «mortis causa» de la vivienda habitual.
+
+1. El porcentaje de reducción previsto en el artículo 20.2.c de la Ley del Impuesto sobre Sucesiones y Donaciones, será el que resulte de aplicar la siguiente escala:
+
+| Valor real inmueble – Euros | Porcentaje de reducción |
+| --- | --- |
+| Hasta 90.000 | 99 |
+| De 90.000,01 a 120.000 | 98 |
+| De 120.000,01 a 180.000 | 97 |
+| De 180.000,01 a 240.000 | 96 |
+| Más de 240.000 | 95 |
+
+2. Tal porcentaje será de aplicación con los mismos límites y requisitos establecidos en la legislación estatal.
+
+<!-- ART:art-18-bis -->
+# Artículo 18 bis. Reducción de la base imponible por la adquisición mortis causa de explotaciones agrarias y de elementos afectos a las mismas.
+
+1. Cuando en la base imponible de una adquisición mortis causa esté incluido el valor de explotaciones agrarias o de elementos afectos a explotaciones agrarias situadas en el Principado de Asturias, así como de los derechos de usufructo sobre las mismas, para obtener la base liquidable se aplicará en la base imponible una reducción propia del 99 por ciento del mencionado valor, siempre que concurran las siguientes circunstancias:
+
+a) Que, tratándose de explotaciones agrarias, en la fecha de devengo el causante o su cónyuge tengan la condición de agricultores profesionales.
+
+b) Que, en el supuesto de elementos afectos a explotaciones agrarias, en la fecha de devengo las personas adquirentes o sus cónyuges tengan la condición de agricultores profesionales y sean titulares de una explotación agraria a la cual estén afectos los elementos que se transmiten.
+
+c) Que el domicilio fiscal de la explotación radique en el territorio del Principado de Asturias y la explotación agraria viniese realizando, efectivamente, actividades agrarias durante un período superior a los dos años anteriores a la fecha de devengo del impuesto.
+
+d) Que la adquisición corresponda al cónyuge, descendientes o adoptados, ascendientes o adoptantes y colaterales, por consanguinidad, hasta el tercer grado de la persona fallecida.
+
+e) Que el adquirente mantenga en su patrimonio la adquisición durante los cinco años siguientes a la fecha de devengo del impuesto, salvo que fallezca dentro de este plazo. El adquirente no podrá realizar durante el citado plazo actos de disposición ni operaciones societarias que, directa o indirectamente, puedan dar lugar a una minoración sustancial del valor de la adquisición.
+
+f) Que se mantenga el domicilio fiscal de la explotación en el territorio del Principado de Asturias durante los cinco años siguientes a la fecha de devengo del impuesto.
+
+2. A los efectos de la presente reducción, los términos de «explotación agraria» y «agricultor profesional» son los definidos en la Ley 19/1995, de 4 de julio, de Modernización de las Explotaciones Agrarias.
+
+3. En caso de incumplimiento de los requisitos anteriores, el adquirente beneficiario de esta reducción deberá comunicar tal circunstancia a la oficina liquidadora competente, dentro del plazo de treinta días hábiles desde la fecha en que se produzca el incumplimiento, y pagar la parte del impuesto que se hubiese dejado de ingresar como consecuencia de la reducción practicada, así como los correspondientes intereses de demora.
+
+<!-- ART:art-18-ter -->
+# Artículo 18 ter. Reducción de la base imponible por la adquisición mortis causa de empresas individuales, negocios profesionales y participaciones en entidades por herederos sin grado de parentesco con el causante.
+
+1. Cuando en la base imponible de una adquisición mortis causa esté incluido el valor de una empresa individual, de un negocio profesional o de participaciones en entidades, situados en el Principado de Asturias, para obtener la base liquidable se aplicará en la base imponible una reducción propia del 95 por ciento del mencionado valor, siempre que concurran las siguientes circunstancias:
+
+a) Que sea de aplicación la exención regulada en el artículo 4.Ocho de la Ley del Impuesto sobre el Patrimonio.
+
+b) Que el domicilio fiscal de la empresa individual, negocio profesional o entidad a que corresponda la participación radique en el territorio del Principado de Asturias.
+
+c) Que la adquisición corresponda a personas que, sin tener relación de parentesco con el causante, cumplan las siguientes condiciones:
+
+1.ª Tener una vinculación laboral o de prestación de servicios que esté vigente a la fecha de devengo del impuesto con una antigüedad mínima acreditada de diez años en la empresa individual o negocio profesional.
+
+2.ª Tener encomendadas tareas de responsabilidad en la gestión o dirección de la empresa individual, negocio profesional o entidad a la fecha de devengo del impuesto, con una antigüedad mínima de cinco años. Se entiende que tiene encomendadas estas tareas si acredita una categoría laboral correspondiente a los grupos 1 y 2 de cotización del régimen general de la Seguridad Social o si el causante le había otorgado un apoderamiento especial para llevar a cabo actuaciones habituales de gestión de la empresa.
+
+d) Que el adquirente mantenga en su patrimonio la adquisición durante los cinco años siguientes a la fecha de devengo del impuesto, salvo que fallezca dentro de este plazo. El adquirente no podrá realizar durante el citado plazo actos de disposición ni operaciones societarias que, directa o indirectamente, puedan dar lugar a una minoración sustancial del valor de la adquisición.
+
+e) Que se mantenga el domicilio fiscal de la empresa individual, negocio profesional o entidad en el territorio del Principado de Asturias durante los cinco años siguientes a la fecha de devengo del impuesto.
+
+f) Que se mantenga la plantilla media de trabajadores respecto al año anterior a la adquisición durante un período de cinco años.
+
+2. Esta reducción no será aplicable a las empresas individuales, negocios profesionales o entidades cuya actividad principal sea la gestión de un patrimonio mobiliario o inmobiliario en los términos establecidos en la Ley del Impuesto sobre el Patrimonio. A los efectos de la presente reducción se exigirá el desarrollo efectivo de actividades económicas, sin que resulte suficiente para su acreditación la mera contratación de una persona empleada con contrato laboral y jornada completa.
+
+3. En caso de incumplimiento de los requisitos anteriores, el adquirente beneficiario de esta reducción deberá comunicar tal circunstancia a la oficina liquidadora competente, dentro del plazo de treinta días hábiles desde la fecha en que se produzca el incumplimiento, y pagar la parte del impuesto que se hubiese dejado de ingresar como consecuencia de la reducción practicada, así como los correspondientes intereses de demora.
+
+<!-- ART:art-18-quater -->
+# Artículo 18 quáter. Reducción de la base imponible por la adquisición mortis causa de bienes destinados a la constitución, ampliación o adquisición de una empresa o de un negocio profesional.
+
+1. Cuando en la base imponible de una adquisición mortis causa esté incluido cualquier tipo de bien o bienes que vayan a ser destinados a la constitución, ampliación o adquisición en su totalidad de una empresa o de un negocio profesional, o bien a la participación en su constitución siempre, en este caso, que el número de socios o partícipes no sea superior a cinco, para obtener la base liquidable se aplicará en la base imponible una reducción propia del 95 por ciento del valor de los citados bienes, siempre que concurran las siguientes circunstancias:
+
+a) Que el domicilio fiscal de la empresa o negocio profesional radique en el territorio del Principado de Asturias.
+
+b) Que la aceptación de la transmisión hereditaria se formalice en escritura pública dentro del plazo de autoliquidación del impuesto, en la que se exprese la voluntad de que, si es dinero, se destinará a la constitución, ampliación o adquisición de una empresa o de un negocio profesional, y, si es un bien de otra naturaleza, se afectará a esa actividad.
+
+c) Que la constitución, ampliación o adquisición de la empresa o negocio profesional se lleven a cabo en el plazo de seis meses a contar desde la fecha de formalización de la aceptación de la herencia o legado. En el caso de que existan varias escrituras de aceptación, el plazo se computará desde la fecha de la primera.
+
+d) Que la empresa o el negocio profesional no tengan por actividad principal la gestión de un patrimonio mobiliario o inmobiliario, de acuerdo con lo establecido en el artículo 4.Ocho.Dos.a) de la Ley del Impuesto sobre el Patrimonio. A los efectos de la presente reducción se exigirá el desarrollo efectivo de actividades económicas y que la empresa o negocio profesional constituidos, ampliados o adquiridos contraten, en régimen laboral, a jornada completa y por un año como mínimo, al menos a un trabajador distinto del contribuyente al que se aplique la reducción, sin que resulte suficiente para su acreditación la mera contratación de una persona empleada con contrato laboral y jornada completa.
+
+e) Que la empresa o negocio profesional constituidos, ampliados o adquiridos como consecuencia de la transmisión mortis causa mantengan su domicilio fiscal y el empleo en el territorio del Principado de Asturias durante los cinco años siguientes a la fecha de la escritura pública de aceptación de herencia, salvo que el heredero o legatario falleciera dentro de este plazo.
+
+f) Que el adquirente esté o cause alta en el censo de empresarios, profesionales y retenedores previsto en la normativa estatal y que su patrimonio no sea superior a 402.678,11 euros, a la fecha de aceptación de la herencia o legado.
+
+2. La base máxima de la reducción será de 120.000 euros. No obstante, cuando el adquirente tenga la consideración legal de persona con discapacidad en grado igual o superior al 33 por ciento, la base máxima de la reducción no podrá exceder de 180.000 euros. Este límite es único y se aplica en el caso de una o varias adquisiciones mortis causa, siempre que sean a favor de la misma persona, provengan de uno o de distintos causantes.
+
+3. En caso de incumplimiento de los requisitos anteriores, el adquirente beneficiario de esta reducción deberá comunicar tal circunstancia a la oficina liquidadora competente, dentro del plazo de treinta días hábiles desde la fecha en que se produzca el incumplimiento, y pagar la parte del impuesto que se hubiese dejado de ingresar como consecuencia de la reducción practicada, así como los correspondientes intereses de demora.
+
+<!-- ART:art-19 -->
+# Artículo 19. Reducción de la base imponible por la adquisición inter vivos de empresas individuales, negocios profesionales y participaciones en entidades por donatarios con grado de parentesco con el donante.
+
+1. Sin perjuicio de las reducciones establecidas en el artículo 20.2 de la Ley del Impuesto sobre Sucesiones y Donaciones, cuando en la base imponible de una adquisición inter vivos esté incluido el valor de una empresa individual, de un negocio profesional o de participaciones en entidades situadas en el Principado de Asturias, para obtener la base liquidable se aplicará en la base imponible una reducción propia del 4 por ciento del mencionado valor, siempre que concurran las siguientes circunstancias:
+
+a) Que sea de aplicación la exención regulada en el artículo 4 Ocho de la Ley del Impuesto sobre el Patrimonio.
+
+b) Que el domicilio fiscal de la empresa individual, negocio profesional o entidad a la que corresponda la participación radique en el Principado de Asturias y se mantenga durante los cinco años siguientes a la fecha de devengo del impuesto.
+
+c) Que el donante tuviese 65 o más años, o se encontrase en situación de incapacidad permanente en grado de absoluta o total, o de gran invalidez.
+
+d) Que, si el donante viniera ejerciendo funciones de dirección, dejara de ejercer estas funciones y de percibir remuneraciones por el ejercicio de éstas desde el momento de la transmisión. A estos efectos, no se entenderá comprendida entre las funciones de dirección la mera pertenencia al Consejo de Administración.
+
+e) Que la adquisición corresponda al cónyuge, descendientes o adoptados, ascendientes o adoptantes y colaterales, por consanguinidad, hasta el cuarto grado.
+
+f) Que el adquirente mantenga en su patrimonio la adquisición durante los cinco años siguientes a la fecha de devengo del impuesto, salvo que fallezca dentro de este plazo. El adquirente no podrá realizar durante el citado plazo actos de disposición ni operaciones societarias que, directa o indirectamente, puedan dar lugar a una minoración sustancial del valor de la adquisición.
+
+2. Esta reducción no será aplicable a las empresas individuales, negocios profesionales o participación en entidades cuya actividad principal sea la gestión de un patrimonio mobiliario o inmobiliario, en los términos establecidos en la citada Ley del Impuesto sobre el Patrimonio. En el supuesto de participaciones en entidades, la reducción solo alcanzará al valor de las mismas, determinado conforme a las reglas que se establecen en el artículo 16.Uno de la Ley del Impuesto sobre el Patrimonio, en la parte que corresponda a la proporción existente entre los activos necesarios para el ejercicio de la actividad empresarial o profesional, minorados en el importe de las deudas derivadas de la misma, y el valor del patrimonio neto de la entidad.
+
+3. La reducción prevista en este artículo será compatible, para una misma adquisición, con la aplicación de las reducciones previstas en el artículo 20.6 de la Ley del Impuesto sobre Sucesiones y Donaciones y se aplicará con posterioridad a las mismas.
+
+4. En caso de incumplimiento de los requisitos anteriores, el adquirente beneficiario de esta reducción deberá comunicar tal circunstancia a la oficina liquidadora competente, dentro del plazo de treinta días hábiles desde la fecha en que se produzca el incumplimiento, y pagar la parte del impuesto que se hubiese dejado de ingresar como consecuencia de la reducción practicada, así como los correspondientes intereses de demora.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2025-01-01 — en vigor desde 2017-07-13 | redacción BOE-A-2017-9804 | Redacción anterior:)
+
+# Artículo 19. Reducción de la base imponible por la adquisición inter vivos de empresas individuales, negocios profesionales y participaciones en entidades por donatarios con grado de parentesco con el donante.
+
+1. Sin perjuicio de las reducciones establecidas en el artículo 20.2 de la Ley del Impuesto sobre Sucesiones y Donaciones, cuando en la base imponible de una adquisición inter vivos esté incluido el valor de una empresa individual, de un negocio profesional o de participaciones en entidades situados en el Principado de Asturias, para obtener la base liquidable se aplicará en la base imponible una reducción propia del 4 por ciento del mencionado valor, siempre que concurran las siguientes circunstancias:
+
+a) Que sea de aplicación la exención regulada en el artículo 4.Ocho de la Ley del Impuesto sobre el Patrimonio.
+
+b) Que el domicilio fiscal de la empresa individual, negocio profesional o entidad a la que corresponda la participación radique en el Principado de Asturias y se mantenga durante los cinco años siguientes a la fecha de devengo del impuesto.
+
+c) Que el donante tuviese 65 o más años, o se encontrase en situación de incapacidad permanente en grado de absoluta o total, o de gran invalidez.
+
+d) Que, si el donante viniera ejerciendo funciones de dirección, dejara de ejercer y de percibir remuneraciones por el ejercicio de estas funciones desde el momento de la transmisión. A estos efectos, no se entenderá comprendida entre las funciones de dirección la mera pertenencia al Consejo de Administración.
+
+e) Que la adquisición corresponda al cónyuge, descendientes o adoptados, ascendientes o adoptantes y colaterales, por consanguinidad, hasta el tercer grado.
+
+f) Que el adquirente mantenga en su patrimonio la adquisición durante los cinco años siguientes a la fecha de devengo del impuesto, salvo que fallezca dentro de este plazo. El adquirente no podrá realizar durante el citado plazo actos de disposición ni operaciones societarias que, directa o indirectamente, puedan dar lugar a una minoración sustancial del valor de la adquisición.
+
+2. Esta reducción no será aplicable a las empresas individuales, negocios profesionales o participación en entidades cuya actividad principal sea la gestión de un patrimonio mobiliario o inmobiliario, en los términos establecidos en la citada Ley del Impuesto sobre el Patrimonio. En el supuesto de participaciones en entidades, la reducción solo alcanzará al valor de las mismas, determinado conforme a las reglas que se establecen en el artículo 16.Uno de la Ley del Impuesto sobre el Patrimonio, en la parte que corresponda a la proporción existente entre los activos necesarios para el ejercicio de la actividad empresarial o profesional, minorados en el importe de las deudas derivadas de la misma, y el valor del patrimonio neto de la entidad.
+
+3. La reducción prevista en este artículo será compatible, para una misma adquisición, con la aplicación de las reducciones previstas en el artículo 20.6 de la Ley del Impuesto sobre Sucesiones y Donaciones y se aplicará con posterioridad a las mismas.
+
+4. En caso de incumplimiento de los requisitos anteriores, el adquirente beneficiario de esta reducción deberá comunicar tal circunstancia a la oficina liquidadora competente, dentro del plazo de treinta días hábiles desde la fecha en que se produzca el incumplimiento, y pagar la parte del impuesto que se hubiese dejado de ingresar como consecuencia de la reducción practicada, así como los correspondientes intereses de demora.
+
+---
+
+### Anterior (vigente hasta el 2017-07-13 — en vigor desde 2014-10-30 | redacción BOE-A-2015-945)
+
+# Artículo 19. Reducción de la base imponible por la adquisición «inter vivos» de empresas individuales, negocios profesionales y participaciones en entidades.
+
+1. Sin perjuicio de las reducciones establecidas en el artículo 20.2 de la Ley del Impuesto sobre Sucesiones y Donaciones, cuando en la base imponible de una adquisición «inter vivos» esté incluido el valor de una empresa individual, de un negocio profesional o de participaciones en entidades, situados en el Principado de Asturias, para obtener la base liquidable se aplicará en la base imponible una reducción propia del 4 por ciento del mencionado valor, siempre que concurran las siguientes circunstancias:
+
+a) Que sea de aplicación la exención regulada en el apartado ocho del artículo 4 de la Ley del Impuesto sobre el Patrimonio.
+
+b) Que la actividad se ejerza en el territorio del Principado de Asturias.
+
+c) Que el donante tuviese 65 o más años, o se encontrase en situación de incapacidad permanente, en grado de absoluta o gran invalidez.
+
+d) Que si el donante viniera ejerciendo funciones de dirección, dejara de ejercer y de percibir remuneraciones por el ejercicio de dichas funciones desde el momento de la transmisión. A estos efectos, no se entenderá comprendida entre las funciones de dirección la mera pertenencia al Consejo de Administración.
+
+e) Que la adquisición corresponda al cónyuge, descendientes o adoptados, ascendientes o adoptantes y colaterales, por consanguinidad, hasta el tercer grado.
+
+f) Que el adquirente mantenga en su patrimonio la adquisición durante los diez años siguientes a la fecha de transmisión, salvo que éste fallezca dentro de este plazo. El adquirente no podrá realizar en el mismo plazo actos de disposición ni operaciones societarias que directa o indirectamente puedan dar lugar a una minoración sustancial del valor de la adquisición.
+
+g) Que se mantenga el domicilio fiscal o social de la empresa, negocio o entidad a que corresponda la participación en el territorio del Principado de Asturias durante los diez años siguientes a la transmisión.
+
+h) Que el valor de la empresa individual, negocio profesional o participación en entidades no exceda de cinco millones de euros.
+
+2. Esta reducción no será aplicable a las empresas individuales, negocios profesionales o participación en entidades cuya actividad principal sea la gestión de un patrimonio mobiliario o inmobiliario en los términos establecidos en la Ley del Impuesto sobre el Patrimonio. En el supuesto de participaciones en entidades, la reducción sólo alcanzará al valor de las mismas, determinado conforme a las reglas que se establecen en el artículo 16.uno de la citada Ley del Impuesto sobre el Patrimonio, en la parte que corresponda a la proporción existente entre los activos necesarios para el ejercicio de la actividad empresarial o profesional, minorados en el importe de las deudas derivadas de la misma, y el valor del patrimonio neto de la entidad.
+
+3. La reducción prevista en este artículo será compatible, para una misma adquisición, con la aplicación de las reducciones previstas en el artículo 20.6 de la Ley del Impuesto sobre Sucesiones y Donaciones y se aplicará con posterioridad a las mismas.
+
+4. En caso de incumplimiento del requisito de permanencia, el adquirente beneficiario de esta reducción deberá comunicar tal circunstancia a la oficina liquidadora competente, dentro del plazo de 30 días hábiles desde la fecha en que se produzca el incumplimiento, y pagar la parte del impuesto que se hubiese dejado de ingresar como consecuencia de la reducción practicada, así como los correspondientes intereses de demora.
+
+<!-- ART:art-19-bis -->
+# Artículo 19 bis. Reducción de la base imponible por la adquisición inter vivos de explotaciones agrarias y de elementos afectos a las mismas.
+
+1. Cuando en la base imponible de una adquisición inter vivos esté incluido el valor de explotaciones agrarias o de elementos afectos a explotaciones agrarias situadas en el Principado de Asturias, así como de los derechos de usufructo sobre las mismas, para obtener la base liquidable se aplicará en la base imponible una reducción propia del 99 por ciento del mencionado valor, siempre que concurran las siguientes circunstancias:
+
+a) Que, tratándose de explotaciones agrarias, en la fecha de devengo del impuesto el donante tenga la condición de agricultor profesional.
+
+b) Que, en el supuesto de elementos afectos a explotaciones agrarias, en la fecha de devengo del impuesto las personas adquirentes o sus cónyuges tengan la condición de agricultores profesionales y sean titulares de una explotación agraria a la cual estén afectos los elementos que se transmiten.
+
+c) Que el domicilio fiscal de la explotación radique en el territorio del Principado de Asturias y la explotación agraria viniese realizando, efectivamente, actividades agrarias durante un período superior a los dos años anteriores a la fecha de devengo del impuesto.
+
+d) Que la adquisición corresponda al cónyuge, descendientes o adoptados, ascendientes o adoptantes y colaterales, por consanguinidad, hasta el tercer grado del donante.
+
+e) Que el adquirente mantenga en su patrimonio la adquisición durante los cinco años siguientes a la fecha de devengo del impuesto, salvo que fallezca dentro de este plazo. El adquirente no podrá realizar durante el citado plazo actos de disposición ni operaciones societarias que, directa o indirectamente, puedan dar lugar a una minoración sustancial del valor de la adquisición.
+
+f) Que se mantenga el domicilio fiscal de la explotación en el territorio del Principado de Asturias durante los cinco años siguientes a la donación.
+
+2. A los efectos de la presente reducción, los términos de “explotación agraria” y “agricultor profesional” son los definidos en la Ley de Modernización de las Explotaciones Agrarias.
+
+3. En caso de incumplimiento de los requisitos anteriores, el adquirente beneficiario de esta reducción deberá comunicar tal circunstancia a la oficina liquidadora competente, dentro del plazo de treinta días hábiles desde la fecha en que se produzca el incumplimiento, y pagar la parte del impuesto que se hubiese dejado de ingresar como consecuencia de la reducción practicada, así como los correspondientes intereses de demora.
+
+<!-- ART:art-19-ter -->
+# Artículo 19 ter. Reducción de la base imponible por la adquisición inter vivos de empresas individuales, negocios profesionales y participaciones en entidades por donatarios sin grado de parentesco con el donante.
+
+1. Cuando en la base imponible de una adquisición inter vivos esté incluido el valor de una empresa individual, de un negocio profesional o de participaciones en entidades, situados en el Principado de Asturias, para obtener la base liquidable se aplicará en la base imponible una reducción propia del 95 por ciento del mencionado valor, siempre que concurran las siguientes circunstancias:
+
+a) Que sea de aplicación la exención regulada en el artículo 4.Ocho de la Ley del Impuesto sobre el Patrimonio.
+
+b) Que el domicilio fiscal de la empresa individual, negocio profesional o entidad a que corresponda la participación radique en el territorio del Principado de Asturias.
+
+c) Que el donante tuviese 65 o más años, o se encontrase en situación de incapacidad permanente en grado de absoluta o total, o de gran invalidez.
+
+d) Que, si el donante viniera ejerciendo funciones de dirección, dejara de ejercer y de percibir remuneraciones por el ejercicio de estas funciones desde el momento de la transmisión. A estos efectos, no se entenderá comprendida entre las funciones de dirección la mera pertenencia al Consejo de Administración.
+
+e) Que la adquisición corresponda a personas que, sin tener relación de parentesco con el donante, cumplan las siguientes condiciones:
+
+1.ª Tener una vinculación laboral o de prestación de servicios que esté vigente a la fecha de devengo del impuesto con una antigüedad mínima acreditada de diez años en la empresa individual o negocio profesional.
+
+2.ª Tener encomendadas tareas de responsabilidad en la gestión o dirección de la empresa individual, negocio profesional o entidad a la fecha de devengo del impuesto, con una antigüedad mínima de cinco años. Se entiende que tiene encomendadas estas tareas si acredita una categoría laboral correspondiente a los grupos 1 y 2 de cotización del régimen general de la Seguridad Social o si el donante le había otorgado un apoderamiento especial para llevar a cabo actuaciones habituales de gestión de la empresa.
+
+f) Que el adquirente mantenga en su patrimonio la adquisición durante los cinco años siguientes a la fecha de transmisión, salvo que fallezca dentro de este plazo. El adquirente no podrá realizar durante el citado plazo actos de disposición ni operaciones societarias que, directa o indirectamente, puedan dar lugar a una minoración sustancial del valor de la adquisición.
+
+g) Que se mantenga el domicilio fiscal de la empresa individual, negocio profesional o entidad en el territorio del Principado de Asturias durante los cinco años siguientes a la transmisión.
+
+h) Que se mantenga la plantilla media de trabajadores respecto al año anterior a la transmisión durante un período de cinco años.
+
+2. Esta reducción no será aplicable a las empresas individuales, negocios profesionales o participaciones en entidades cuya actividad principal sea la gestión de un patrimonio mobiliario o inmobiliario en los términos establecidos en la Ley del Impuesto sobre el Patrimonio. A los efectos de la presente reducción se exigirá el desarrollo efectivo de actividades económicas, sin que resulte suficiente para su acreditación la mera contratación de una persona empleada con contrato laboral y jornada completa.
+
+3. En caso de incumplimiento de los requisitos anteriores, el adquirente beneficiario de esta reducción deberá comunicar tal circunstancia a la oficina liquidadora competente, dentro del plazo de treinta días hábiles desde la fecha en que se produzca el incumplimiento, y pagar la parte del impuesto que se hubiese dejado de ingresar como consecuencia de la reducción practicada, así como los correspondientes intereses de demora.
+
+<!-- ART:art-19-quater -->
+# Artículo 19 quáter. Reducción de la base imponible por la adquisición inter vivos de bienes destinados a la constitución, ampliación o adquisición de una empresa o de un negocio profesional.
+
+1. Cuando en la base imponible de una adquisición inter vivos esté incluido cualquier tipo de bien o bienes que vayan a ser destinados íntegramente a la constitución, ampliación o adquisición en su totalidad de una empresa o de un negocio profesional, o bien a la participación en su constitución siempre, en este caso, que el número de socios o partícipes no sea superior a cinco, para obtener la base liquidable se aplicará en la base imponible una reducción propia del 95 por ciento del valor de los citados bienes, siempre que concurran las siguientes circunstancias:
+
+a) Que la empresa o el negocio profesional tengan su domicilio en el Principado de Asturias.
+
+b) Que el importe íntegro de la donación se destine a la constitución, ampliación o adquisición de una empresa o de un negocio profesional.
+
+c) Que la donación esté en todo caso formalizada en documento público antes de que expire el plazo de autoliquidación del impuesto, y se haga constar de manera expresa que, si es dinero, se destinará por parte del donatario exclusivamente a la constitución, ampliación o adquisición de una empresa o de un negocio profesional, y, si es un bien de otra naturaleza, se afecte a esa actividad.
+
+d) Que la constitución, ampliación o adquisición de la empresa o negocio profesional se lleven a cabo en el plazo de seis meses a contar desde la fecha de formalización de la donación. En caso de haber varias escrituras de donación, el plazo se computará desde la fecha de la primera.
+
+e) Que la empresa o el negocio profesional no tengan por actividad principal la gestión de un patrimonio mobiliario o inmobiliario, de acuerdo con lo establecido en el artículo 4.Ocho.Dos.a) de la Ley del Impuesto sobre el Patrimonio. A los efectos de la presente reducción se exigirá el desarrollo efectivo de actividades económicas y que la empresa o negocio profesional constituidos, ampliados o adquiridos contraten, en régimen laboral, a jornada completa y por un año como mínimo, al menos a un trabajador distinto del contribuyente al que se aplique la reducción, sin que resulte suficiente con que se lleve a cabo la mera contratación de una persona empleada con contrato laboral y jornada completa.
+
+f) Que la empresa o el negocio profesional, constituidos, ampliados o adquiridos como consecuencia de la donación mantenga su domicilio fiscal y el empleo en el territorio del Principado de Asturias durante los cinco años siguientes a la fecha de la escritura pública de donación, salvo que el donatario falleciera dentro de este plazo.
+
+g) Que el donatario esté o cause alta en el censo de empresarios, profesionales y retenedores previsto en la normativa estatal y que su patrimonio no sea superior a 402.678,11 euros, con exclusión de la vivienda habitual, a la fecha de la donación.
+
+2. La base máxima de la reducción será de 120.000 euros. No obstante, cuando el donatario tenga la consideración legal de persona con una discapacidad en grado igual o superior al 33 por ciento, la base máxima de la reducción no podrá exceder de 180.000 euros.
+
+3. En el caso de dos o más donaciones, provenientes del mismo o de diferentes donantes relacionados en el apartado 1 de este artículo, la base de la reducción será el resultado de sumar el importe de todas ellas, sin que pueda exceder de los límites anteriormente señalados.
+
+4. En caso de incumplimiento de los requisitos anteriores, el adquirente beneficiario de esta reducción deberá comunicar tal circunstancia a la oficina liquidadora competente, dentro del plazo de treinta días hábiles desde la fecha en que se produzca el incumplimiento, y pagar la parte del impuesto que se hubiese dejado de ingresar como consecuencia de la reducción practicada, así como los correspondientes intereses de demora.
+
+<!-- ART:art-20 -->
+# Artículo 20. Reducción en las donaciones dinerarias de ascendientes a descendientes para la adquisición de la primera vivienda habitual que tenga la consideración de protegida.
+
+1. En las donaciones dinerarias de ascendientes a descendientes para la adquisición de su primera vivienda habitual se aplicará una reducción del 95 por ciento del importe de la donación, sin perjuicio de la aplicación de las reducciones estatales que, en su caso, resulten procedentes.
+
+La aplicación de la reducción estará sujeta al cumplimiento de los siguientes requisitos:
+
+a) La donación deberá formalizarse en escritura pública debiendo constar de forma expresa que el dinero donado se destine íntegramente a la adquisición de la primera vivienda habitual del donatario.
+
+b) La vivienda a cuya adquisición se destine el efectivo donado debe estar situada en el territorio del Principado de Asturias y tener la consideración de protegida, conforme a la normativa estatal o autonómica en la materia.
+
+c) El adquirente ha de ser menor de 35 años o con un grado de discapacidad igual o superior al 65 por ciento; en cualquiera de los supuestos, su renta no debe superar 4,5 veces el Indicador Público de Renta de Efectos Múltiples (IPREM).
+
+d) La adquisición de la vivienda deberá realizarse en un plazo de seis meses a contar desde el devengo del impuesto que grava la donación. En caso de llevarse a cabo sucesivas donaciones con el mismo fin, el plazo se computará desde la fecha de la primera. La reducción no se aplicará a donaciones de dinero posteriores a la compra de la vivienda.
+
+e) El adquirente ha de conservar en su patrimonio la vivienda durante los cinco años siguientes a la donación, salvo que fallezca durante ese plazo.
+
+2. La base máxima de la reducción no podrá exceder de 60.000 euros. En el caso de contribuyentes con un grado de discapacidad igual o superior al 65 por ciento este límite será de 120.000 euros.
+
+3. Para la aplicación de la presente reducción, se atenderá al concepto de vivienda habitual contenido en la normativa reguladora del Impuesto sobre la Renta de las Personas Físicas.
+
+4. A los efectos de este artículo, será de aplicación el régimen de equiparaciones establecido en el artículo 24.1 letras b) y c) del presente texto refundido.
+
+5. En caso de incumplimiento de cualquiera de los requisitos establecidos en el apartado 1, el adquirente beneficiario de esta reducción deberá comunicar tal circunstancia a la oficina liquidadora competente, dentro del plazo de 30 días hábiles desde la fecha en que se produzca el incumplimiento, y pagar la parte del impuesto que se hubiese dejado de ingresar como consecuencia de la reducción practicada, así como los correspondientes intereses de demora.
+
+<!-- ART:art-21 -->
+# Artículo 21. Tarifa del impuesto.
+
+La cuota íntegra del impuesto regulada en el artículo 21.1 de la Ley del Impuesto sobre Sucesiones y Donaciones, se obtendrá aplicando sobre la base liquidable los siguientes tipos de gravamen:
+
+1. Tarifa aplicable con carácter general:
+
+| Base liquidable – Hasta euros | Cuota íntegra – Euros | Resto base liquidable – Hasta euros | Tipo aplicable – Porcentaje |
+| --- | --- | --- | --- |
+| 0,00 | 0,00 | 8.000,00 | 7,65 |
+| 8.000,00 | 612,00 | 8.000,00 | 8,50 |
+| 16.000,00 | 1.292,00 | 8.000,00 | 9,35 |
+| 24.000,00 | 2.040,00 | 8.000,00 | 10,20 |
+| 32.000,00 | 2.856,00 | 8.000,00 | 11,05 |
+| 40.000,00 | 3.740,00 | 8.000,00 | 11,90 |
+| 48.000,00 | 4.692,00 | 8.000,00 | 12,75 |
+| 56.000,00 | 5.712,00 | 8.000,00 | 13,60 |
+| 64.000,00 | 6.800,00 | 8.000,00 | 14,45 |
+| 72.000,00 | 7.956,00 | 8.000,00 | 15,30 |
+| 80.000,00 | 9.180,00 | 40.000,00 | 16,15 |
+| 120.000,00 | 15.640,00 | 40.000,00 | 18,70 |
+| 160.000,00 | 23.120,00 | 80.000,00 | 21,25 |
+| 240.000,00 | 40.120,00 | 160.000,00 | 25,50 |
+| 400.000,00 | 80.920,00 | 400.000,00 | 31,25 |
+| 800.000,00 | 205.920,00 | En adelante | 36,50 |
+
+2. Tarifa aplicable a las sucesiones de contribuyentes de los Grupos I y II de parentesco:
+
+| Base liquidable – Hasta euros | Cuota íntegra – Euros | Resto base liquidable – Hasta euros | Tipo aplicable – Porcentaje |
+| --- | --- | --- | --- |
+| 0,00 | 0,00 | 56.000,00 | 21,25 |
+| 56.000,00 | 11.900,00 | 160.000,00 | 25,50 |
+| 216.000,00 | 52.700,00 | 400.000,00 | 31,25 |
+| 616.000,00 | 177.700,00 | En adelante | 36,50 |
+
+3. Tarifa aplicable a las donaciones a favor de contribuyentes de los grupos I y II de parentesco que estén en todo caso formalizadas en documento público antes de que expire el plazo de autoliquidación del impuesto:
+
+| Base liquidable (Hasta euros) | Cuota íntegra (Euros) | Resto base liquidable (Hasta euros) | Tipo aplicable (Porcentaje) |
+| --- | --- | --- | --- |
+|  |  | 150 000,00 | 2,00 |
+| 150 000,00 | 3 000,00 | 150 000,00 | 15,00 |
+| 300 000,00 | 25 500,00 | 150 000,00 | 25,00 |
+| 450 000,00 | 63 000,00 | 150 000,00 | 30,00 |
+| 600 000,00 | 108 000,00 | En adelante | 36,50 |
+
+La presente tarifa resultará de aplicación siempre que el patrimonio del donatario a la fecha de la donación no sea superior a 402 678,11 euros, con exclusión de la vivienda habitual.
+
+Cuando dentro del plazo de diez años se otorgue más de una donación por parte de un donante a un mismo donatario, se considerarán como una sola transmisión a los efectos de la liquidación del impuesto.
+
+Cuando los bienes donados consistan en metálico o en cualquiera de los contemplados en el artículo 12 de la Ley del Impuesto sobre el Patrimonio, deberá justificarse la procedencia de los bienes que el donante transmite y los medios efectivos en virtud de los cuales se produce la entrega de lo donado.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2024-01-01 — en vigor desde 2017-07-13 | redacción BOE-A-2017-9804 | Se añade el apartado 3 por el art. único.11 de la Ley 7/2017, de 30 de junio. Ref. BOE-A-2017-9804)
+
+# Artículo 21. Tarifa del impuesto.
+
+La cuota íntegra del impuesto regulada en el artículo 21.1 de la Ley del Impuesto sobre Sucesiones y Donaciones, se obtendrá aplicando sobre la base liquidable los siguientes tipos de gravamen:
+
+1. Tarifa aplicable con carácter general:
+
+| Base liquidable – Hasta euros | Cuota íntegra – Euros | Resto base liquidable – Hasta euros | Tipo aplicable – Porcentaje |
+| --- | --- | --- | --- |
+| 0,00 | 0,00 | 8.000,00 | 7,65 |
+| 8.000,00 | 612,00 | 8.000,00 | 8,50 |
+| 16.000,00 | 1.292,00 | 8.000,00 | 9,35 |
+| 24.000,00 | 2.040,00 | 8.000,00 | 10,20 |
+| 32.000,00 | 2.856,00 | 8.000,00 | 11,05 |
+| 40.000,00 | 3.740,00 | 8.000,00 | 11,90 |
+| 48.000,00 | 4.692,00 | 8.000,00 | 12,75 |
+| 56.000,00 | 5.712,00 | 8.000,00 | 13,60 |
+| 64.000,00 | 6.800,00 | 8.000,00 | 14,45 |
+| 72.000,00 | 7.956,00 | 8.000,00 | 15,30 |
+| 80.000,00 | 9.180,00 | 40.000,00 | 16,15 |
+| 120.000,00 | 15.640,00 | 40.000,00 | 18,70 |
+| 160.000,00 | 23.120,00 | 80.000,00 | 21,25 |
+| 240.000,00 | 40.120,00 | 160.000,00 | 25,50 |
+| 400.000,00 | 80.920,00 | 400.000,00 | 31,25 |
+| 800.000,00 | 205.920,00 | En adelante | 36,50 |
+
+2. Tarifa aplicable a las sucesiones de contribuyentes de los Grupos I y II de parentesco:
+
+| Base liquidable – Hasta euros | Cuota íntegra – Euros | Resto base liquidable – Hasta euros | Tipo aplicable – Porcentaje |
+| --- | --- | --- | --- |
+| 0,00 | 0,00 | 56.000,00 | 21,25 |
+| 56.000,00 | 11.900,00 | 160.000,00 | 25,50 |
+| 216.000,00 | 52.700,00 | 400.000,00 | 31,25 |
+| 616.000,00 | 177.700,00 | En adelante | 36,50 |
+
+3. Tarifa aplicable a las donaciones a favor de contribuyentes de los grupos I y II de parentesco que estén en todo caso formalizadas en documento público antes de que expire el plazo de autoliquidación del impuesto:
+
+| Base liquidable – Hasta euros | Cuota íntegra – Euros | Resto base liquidable – Hasta euros | Tipo aplicable – Porcentaje |
+| --- | --- | --- | --- |
+| 0,00 | 0,00 | 10.000,00 | 2,00 |
+| 10.000,00 | 200,00 | 50.000,00 | 5,00 |
+| 60.000,00 | 2.700,00 | 90.000,00 | 10,00 |
+| 150.000,00 | 11.700,00 | 150.000,00 | 15,00 |
+| 300.000,00 | 34.200,00 | 150.000,00 | 25,00 |
+| 450.000,00 | 71.700,00 | 350.000,00 | 30,00 |
+| 800.000,00 | 176.700,00 | En adelante | 36,50 |
+
+La presente tarifa resultará de aplicación siempre que el patrimonio del donatario a la fecha de la donación no sea superior a 402.678,11 euros, con exclusión de la vivienda habitual.
+
+No será aplicable a las segundas o ulteriores donaciones que se otorguen por un mismo donante a un mismo donatario dentro del plazo de diez años a contar desde la fecha de cada una, salvo que se produzca la acumulación de donaciones prevista en el artículo 30 de la Ley del Impuesto sobre Sucesiones y Donaciones.
+
+Cuando los bienes donados consistan en metálico o en cualquiera de los contemplados en el artículo 12 de la Ley del Impuesto sobre el Patrimonio, deberá justificarse la procedencia de los bienes que el donante transmite y los medios efectivos en virtud de los cuales se produce la entrega de lo donado.
+
+---
+
+### Anterior (vigente hasta el 2017-07-13 — en vigor desde 2017-01-01 | redacción BOE-A-2017-1576 | Se modifica por el art. 38.2 de la Ley 6/2016, de 30 de diciembre. Ref. BOE-A-2017-1576.)
+
+# Artículo 21. Tarifa del impuesto.
+
+La cuota íntegra del impuesto regulada en el artículo 21.1 de la Ley del Impuesto sobre Sucesiones y Donaciones, se obtendrá aplicando sobre la base liquidable los siguientes tipos de gravamen:
+
+1. Tarifa aplicable con carácter general:
+
+| Base liquidable – Hasta euros | Cuota íntegra – Euros | Resto base liquidable – Hasta euros | Tipo aplicable – Porcentaje |
+| --- | --- | --- | --- |
+| 0,00 | 0,00 | 8.000,00 | 7,65 |
+| 8.000,00 | 612,00 | 8.000,00 | 8,50 |
+| 16.000,00 | 1.292,00 | 8.000,00 | 9,35 |
+| 24.000,00 | 2.040,00 | 8.000,00 | 10,20 |
+| 32.000,00 | 2.856,00 | 8.000,00 | 11,05 |
+| 40.000,00 | 3.740,00 | 8.000,00 | 11,90 |
+| 48.000,00 | 4.692,00 | 8.000,00 | 12,75 |
+| 56.000,00 | 5.712,00 | 8.000,00 | 13,60 |
+| 64.000,00 | 6.800,00 | 8.000,00 | 14,45 |
+| 72.000,00 | 7.956,00 | 8.000,00 | 15,30 |
+| 80.000,00 | 9.180,00 | 40.000,00 | 16,15 |
+| 120.000,00 | 15.640,00 | 40.000,00 | 18,70 |
+| 160.000,00 | 23.120,00 | 80.000,00 | 21,25 |
+| 240.000,00 | 40.120,00 | 160.000,00 | 25,50 |
+| 400.000,00 | 80.920,00 | 400.000,00 | 31,25 |
+| 800.000,00 | 205.920,00 | En adelante | 36,50 |
+
+2. Tarifa aplicable a las sucesiones de contribuyentes de los Grupos I y II de parentesco:
+
+| Base liquidable – Hasta euros | Cuota íntegra – Euros | Resto base liquidable – Hasta euros | Tipo aplicable – Porcentaje |
+| --- | --- | --- | --- |
+| 0,00 | 0,00 | 56.000,00 | 21,25 |
+| 56.000,00 | 11.900,00 | 160.000,00 | 25,50 |
+| 216.000,00 | 52.700,00 | 400.000,00 | 31,25 |
+| 616.000,00 | 177.700,00 | En adelante | 36,50 |
+
+---
+
+### Anterior (vigente hasta el 2017-01-01 — en vigor desde 2014-10-30 | redacción BOE-A-2015-945)
+
+# Artículo 21. Tarifa del impuesto.
+
+La cuota íntegra del impuesto regulada en el artículo 21.1 de la Ley del Impuesto sobre Sucesiones y Donaciones, se obtendrá aplicando sobre la base liquidable los siguientes tipos de gravamen:
+
+| Base liquidable – Hasta euros | Cuota íntegra – Euros | Resto base liquidable – Hasta euros | Tipo aplicable – Porcentaje |
+| --- | --- | --- | --- |
+| 0,00 | 0,00 | 8.000,00 | 7,65 |
+| 8.000,00 | 612,00 | 8.000,00 | 8,50 |
+| 16.000,00 | 1.292,00 | 8.000,00 | 9,35 |
+| 24.000,00 | 2.040,00 | 8.000,00 | 10,20 |
+| 32.000,00 | 2.856,00 | 8.000,00 | 11,05 |
+| 40.000,00 | 3.740,00 | 8.000,00 | 11,90 |
+| 48.000,00 | 4.692,00 | 8.000,00 | 12,75 |
+| 56.000,00 | 5.712,00 | 8.000,00 | 13,60 |
+| 64.000,00 | 6.800,00 | 8.000,00 | 14,45 |
+| 72.000,00 | 7.956,00 | 8.000,00 | 15,30 |
+| 80.000,00 | 9.180,00 | 40.000,00 | 16,15 |
+| 120.000,00 | 15.640,00 | 40.000,00 | 18,70 |
+| 160.000,00 | 23.120,00 | 80.000,00 | 21,25 |
+| 240.000,00 | 40.120,00 | 160.000,00 | 25,50 |
+| 400.000,00 | 80.920,00 | 400.000,00 | 31,25 |
+| 800.000,00 | 205.920,00 | En adelante | 36,50 |
+
+<!-- ART:art-22 -->
+# Artículo 22. Coeficientes del patrimonio preexistente.
+
+1. En el caso de adquisiciones «mortis causa», los coeficientes multiplicadores aplicables a la cuota íntegra en función de la cuantía del patrimonio preexistente serán los siguientes para el Grupo I:
+
+| Patrimonio preexistente – Euros | Grupo I |
+| --- | --- |
+| De 0 a 402.678,11 | 0,0000 |
+| De más de 402.678,11 a 2.007.380,43 | 0,0200 |
+| De más de 2.007.380,43 a 4.020.770,98 | 0,0300 |
+| Más de 4.020.770,98 | 0,0400 |
+
+2. En lo demás resultará de aplicación lo establecido en el artículo 22 de la Ley del Impuesto sobre Sucesiones y Donaciones.
+
+<!-- ART:art-23 -->
+# Artículo 23. Bonificación para contribuyentes discapacitados aplicable en transmisiones mortis causa.
+
+En las adquisiciones mortis causa por contribuyentes con discapacidad con un grado de minusvalía reconocido igual o superior al 65 %, de acuerdo con el baremo al que se refiere el artículo 148 del Texto Refundido de la Ley General de la Seguridad Social, aprobado por Real Decreto Legislativo 1/1994, de 20 de junio, se aplicará una bonificación del 100 % de la cuota que resulte después de aplicar las deducciones estatales y autonómicas que, en su caso, resulten aplicables, siempre que el patrimonio preexistente del heredero no sea superior a 402.678,11 euros.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2017-01-01 — en vigor desde 2014-10-30 | redacción BOE-A-2015-945)
+
+# Artículo 23. Bonificación para contribuyentes del Grupo II de parentesco y personas discapacitadas aplicable en transmisiones «mortis causa».
+
+1. En las adquisiciones «mortis causa» por sujetos pasivos incluidos en el Grupo II del artículo 20.2.a de la Ley del Impuesto sobre Sucesiones y Donaciones, se aplicará una bonificación del 100 por ciento de la cuota que resulte después de aplicar las deducciones estatales y autonómicas que, en su caso, resulten aplicables siempre que se cumplan las siguientes condiciones:
+
+a) Que la base imponible sea igual o inferior a 150.000 euros.
+
+b) Que el patrimonio preexistente del heredero no sea superior a 402.678,11 euros.
+
+2. La presente bonificación resultará asimismo de aplicación a los contribuyentes con discapacidad con un grado de minusvalía reconocido igual o superior al 65 por ciento, de acuerdo con el baremo a que se refiere el artículo 148 del Texto Refundido de la Ley General de la Seguridad Social, aprobado por Real Decreto Legislativo 1/1994, de 20 de junio, siempre y cuando cumplan el requisito establecido en la letra b del apartado anterior, con independencia de su grado de parentesco con el causante.
+
+<!-- ART:art-24 -->
+# Artículo 24. Régimen de equiparaciones.
+
+1. A los efectos de las reducciones en la base imponible previstas en el artículo 20 de la Ley del Impuesto sobre Sucesiones y Donaciones, se establecen las siguientes equiparaciones:
+
+a) Las parejas estables definidas en los términos de la Ley del Principado de Asturias 4/2002, de 23 de mayo, de Parejas Estables, se equipararán a los cónyuges.
+
+b) Las personas objeto de un acogimiento familiar permanente o preadoptivo se equipararán a los adoptados.
+
+c) Las personas que realicen un acogimiento familiar permanente o preadoptivo se equipararán a los adoptantes.
+
+2. Se entiende por acogimiento familiar permanente o preadoptivo el constituido con arreglo a la Ley 1/1995, de 27 de enero, de Protección del Menor, y a las disposiciones del Código Civil.
+
+3. Las mencionadas equiparaciones regirán también para la aplicación de los coeficientes multiplicadores a que se refiere el artículo 22 de la citada Ley del Impuesto sobre Sucesiones y Donaciones.
+
+<!-- ART:art-25 -->
+# Artículo 25. Tipos de gravamen.
+
+De conformidad con lo dispuesto en el artículo 11.1.a del Texto Refundido de la Ley del Impuesto sobre Transmisiones Patrimoniales y Actos Jurídicos Documentados, aprobado por Real Decreto Legislativo 1/1993, de 24 de septiembre, la cuota tributaria en la modalidad de «Transmisiones patrimoniales onerosas» se obtendrá aplicando sobre la base liquidable los tipos de gravamen establecidos en los artículos siguientes.
+
+<!-- ART:art-26 -->
+# Artículo 26. Tipo de gravamen aplicable a inmuebles.
+
+Con carácter general, en la transmisión de inmuebles, así como en la constitución y en la cesión de derechos reales que recaigan sobre los mismos, excepto en los derechos reales de garantía, la cuota tributaria se obtendrá aplicando sobre la base liquidable el tipo de gravamen que resulte de la siguiente tarifa atendiendo al valor íntegro del bien o derecho, con independencia de que la transmisión, constitución o cesión objeto de gravamen no se realice sobre la totalidad del mismo:
+
+| Valor del bien o derecho | Tipo aplicable – Porcentaje |
+| --- | --- |
+| Entre 0 y 300.000 euros | 8 |
+| Entre 300.000,01 y 500.000 euros | 9 |
+| Más de 500.000 euros | 10 |
+
+<!-- ART:art-27 -->
+# Artículo 27. Tipo de gravamen aplicable a la adquisición de viviendas calificadas de protección pública por el Principado de Asturias, así como a la constitución y cesión de derechos reales sobre los mismos.
+
+1. El tipo de gravamen aplicable a las segundas o ulteriores transmisiones de viviendas calificadas de protección pública por el Principado de Asturias, así como a la constitución y cesión de derechos reales sobre las mismas, con exclusión de los de garantía, será del 3 por ciento siempre que las mismas constituyan o vayan a constituir la vivienda habitual del adquirente y a fecha del devengo del impuesto:
+
+a) No hayan perdido la condición de viviendas protegidas, y se encuentren sujetas a precio máximo de venta.
+
+b) El adquirente, como consecuencia de esta adquisición, no resulte propietario u ostente derechos reales sobre más de una vivienda.
+
+2. Para la aplicación del presente tipo reducido, la vivienda debe ser habitada de manera efectiva y con carácter permanente por el adquirente, en un plazo de seis meses, contados a partir de la fecha de adquisición salvo que medie justa causa y ha de constituir su residencia permanente durante un plazo continuado de al menos tres años.
+
+No obstante, se entenderá que la vivienda no pierde el carácter de habitual cuando se produzcan las siguientes circunstancias:
+
+a) Cuando se produzca el fallecimiento del contribuyente o concurran otras circunstancias que necesariamente impidan la ocupación de la vivienda.
+
+b) Cuando el contribuyente disfrute de vivienda habitual por razón de cargo o empleo y la vivienda adquirida no sea objeto de utilización, en cuyo caso el plazo antes indicado comenzará a contarse a partir de la fecha del cese.
+
+c) Cuando se justifique la realización de obras previas a ser habitada por el adquirente. En este caso el plazo para su ocupación será de 3 meses desde la finalización de las obras, con el límite de un año desde la fecha de adquisición.
+
+<!-- ART:art-28 -->
+# Artículo 28. Tipo de gravamen aplicable a los inmuebles incluidos en la transmisión global de empresas individuales o negocios profesionales.
+
+1. Cuando se transmitan empresas individuales o negocios profesionales se aplicará el 3 por ciento a los inmuebles incluidos en la transmisión global, siempre que concurran las siguientes circunstancias:
+
+a) Que la actividad se ejerza por el transmitente de forma habitual personal y directa en el Principado de Asturias.
+
+b) Que la transmisión se produzca entre empleador y empleado o bien a favor de familiares hasta el tercer grado.
+
+c) Que se adquiera el compromiso de ejercicio de la actividad por el adquirente de forma continuada durante un período de 10 años dentro del territorio de la Comunidad Autónoma.
+
+2. En el caso de incumplimiento del requisito de permanencia, el adquirente deberá comunicar tal circunstancia a la oficina liquidadora competente, dentro del plazo de 30 días hábiles desde la fecha en que se produzca el incumplimiento, y pagar la parte del impuesto que se hubiese dejado de ingresar como consecuencia del tipo reducido, así como los correspondientes intereses de demora.
+
+<!-- ART:art-29 -->
+# Artículo 29. Tipo de gravamen aplicable a las transmisiones en que se haga uso del derecho a exención de IVA.
+
+Se aplicará el tipo de gravamen del 2 por ciento en la transmisión de inmuebles adquiridos por un sujeto pasivo del impuesto sobre el valor añadido siempre que resulte aplicable alguna de las exenciones previstas en el apartado Uno del artículo 20, números 20.º, 21.º y 22.º, de la Ley 37/1992, de 28 de diciembre, del Impuesto sobre el Valor Añadido y que no se haya renunciado a la misma.
+
+<!-- ART:art-30 -->
+# Artículo 30. Tipo de gravamen aplicable a las transmisiones onerosas de determinadas explotaciones agrarias.
+
+Se fija el tipo de gravamen del 3 por ciento en aquellas transmisiones onerosas de una explotación agraria prioritaria familiar o asociativa situada en el Principado de Asturias, por la parte de la base imponible no sujeta a reducción de conformidad con lo dispuesto en la Ley 19/1995, de 4 de julio, de modernización de las explotaciones agrarias, siempre y cuando se cumplan los requisitos formales exigidos en la mencionada ley.
+
+<!-- ART:art-31 -->
+# Artículo 31. Tipo de gravamen aplicable a la segunda o ulterior transmisión de viviendas cuyo destino sea el arrendamiento para vivienda habitual.
+
+(Derogado)
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2026-01-01 — en vigor desde 2014-10-30 | redacción BOE-A-2015-945)
+
+# Artículo 31. Tipo de gravamen aplicable a la segunda o ulterior transmisión de viviendas cuyo destino sea el arrendamiento para vivienda habitual.
+
+1. El tipo de gravamen aplicable a la segunda o ulterior transmisión de una vivienda a una empresa a la que sean de aplicación las Normas de adaptación del Plan general de contabilidad al sector inmobiliario será del 3 por ciento, siempre que el destino del inmueble sea el arrendamiento para vivienda habitual y que, dentro de los diez años siguientes a la adquisición, no se produzca alguna de las siguientes circunstancias:
+
+a) Que la vivienda no estuviera arrendada durante un período continuado de dos años.
+
+b) Que se realizara la transmisión de la vivienda.
+
+c) Que el contrato de arrendamiento se celebrara por menos de seis meses.
+
+d) Que el contrato de arrendamiento tuviera por objeto una vivienda amueblada y el arrendador se obligara a la prestación de alguno de los servicios complementarios propios de la industria hostelera, como restaurante, limpieza, lavado de ropa, etc.
+
+e) Que el contrato de arrendamiento se celebrara a favor de parientes, hasta el tercer grado inclusive, de los empresarios, si éstos fueran personas físicas, o de los socios, consejeros o administradores, si el arrendador fuera una persona jurídica.
+
+2. No se entenderá producida la circunstancia señalada en la letra b) anterior cuando se transmita la vivienda a adquirentes que continúen con su explotación en régimen de arrendamiento para vivienda habitual. Los adquirentes se subrogarán en la posición del transmitente para la consolidación del tipo reducido y para las consecuencias derivadas de su incumplimiento.
+
+3. En caso de producirse cualquiera de las circunstancias recogidas en el apartado 1 deberá abonarse mediante autoliquidación complementaria la parte del impuesto que se hubiese dejado de ingresar como consecuencia de la reducción practicada, así como los intereses de demora.
+
+<!-- ART:art-31-bis -->
+# Artículo 31 bis. Tipo de gravamen aplicable a las transmisiones de inmuebles cuando el adquirente sea una persona física o jurídica que tenga la consideración de gran tenedor.
+
+1. El tipo de gravamen aplicable a las transmisiones de vivienda cuando el adquirente sea una persona física o jurídica que tenga la consideración de gran tenedor será del 20 por ciento.
+
+2. Se consideran grandes tenedores a los efectos de lo previsto en el presente artículo a las personas físicas o jurídicas que sean titulares o que con la adquisición objeto de gravamen se conviertan en titulares de más de diez inmuebles urbanos de uso residencial, o de diez o menos inmuebles urbanos de uso residencial cuando la suma de la superficie construida de todos ellos supere los 1500 metros cuadrados; excluyendo en todo caso garajes y trasteros.
+
+3. Igualmente, tendrán la condición de grandes tenedores a los efectos de lo previsto en el presente artículo las personas físicas o jurídicas que sean titulares o que con la adquisición objeto de gravamen se conviertan en titulares de más de cinco inmuebles urbanos de uso residencial ubicados dentro de la zona de mercado residencial tensionado declarada por el Principado de Asturias, o de cinco o menos inmuebles urbanos de uso residencial ubicados dentro de la zona de mercado residencial tensionado declarada por el Principado de Asturias, cuando la suma de la superficie construida de todos ellos supere los 750 metros cuadrados; excluyendo en todo caso garajes y trasteros.
+
+4. El tipo de gravamen previsto en el presente artículo no resultará de aplicación en los siguientes supuestos:
+
+1) Que el gran tenedor adquirente sea un promotor social de vivienda o una entidad privada sin ánimo de lucro que provea de vivienda a personas o familias en situación de vulnerabilidad residencial.
+
+La condición de promotor social de vivienda o entidad privada sin ánimo de lucro que provea de vivienda a personas o familias en situación de vulnerabilidad residencial deberá ser acreditada mediante certificado emitido por la consejería competente en materia de vivienda.
+
+2) Las adquisiciones de inmuebles destinadas a la sede social o centro de trabajo del adquirente gran tenedor.
+
+5. Igualmente, el tipo de gravamen aplicable a la transmisión de edificios enteros de viviendas cuyo destino vaya a ser el de vivienda de uso turístico será del 20 por ciento.
+
+Si el edificio entero de viviendas se ubica en una zona de mercado residencial tensionado declarada por el Principado de Asturias, el tipo de gravamen será del 20 por ciento cuando se destine a uso turístico.
+
+A los efectos del presente artículo, se equipararán a transmisiones de edificios enteros de viviendas todas las adquisiciones parciales de viviendas en el mismo edificio realizadas por un mismo adquirente dentro del período de los cuatro años anteriores a la última transmisión que complete la propiedad del edificio.
+
+Asimismo, se entenderá que el destino del edificio entero de viviendas es el de viviendas de uso turístico o el de uso turístico cuando al menos el 25 por ciento de las viviendas que lo componen se destinen a vivienda de uso turístico o a uso turístico en el plazo de los cuatro años siguientes a la adquisición del edificio entero de viviendas.
+
+Para la ampliación de este apartado tendrán la consideración de edificios enteros de viviendas aquellos inmuebles urbanos con división horizontal con al menos tres viviendas.
+
+<!-- ART:art-32 -->
+# Artículo 32. Tipos de gravamen aplicables a la transmisión onerosa de bienes muebles.
+
+La cuota tributaria en la modalidad de transmisiones patrimoniales onerosas de bienes muebles se obtendrá aplicando sobre la base liquidable los siguientes tipos de gravamen:
+
+a) El tipo general aplicable a las transmisiones de bienes muebles y semovientes, así como la constitución y cesión de derechos reales sobre los mismos, excepto los derechos reales de garantía, será del 4 por ciento.
+
+b) No obstante lo dispuesto en la letra anterior, el tipo aplicable a las transmisiones de vehículos de turismo y vehículos todo terreno que superen los 15 caballos de potencia fiscal, según la clasificación establecida en las órdenes de precios medios de venta establecidos anualmente en Orden Ministerial, así como de embarcaciones de recreo con más de ocho metros de eslora y de aquellos otros bienes muebles que se puedan considerar como objetos de arte y antigüedades según la definición que de los mismos se realiza en la Ley del Impuesto sobre el Patrimonio, será del 8 por ciento.
+
+<!-- ART:art-32-bis -->
+# Artículo 32 bis. Tipo de gravamen aplicable a la adquisición de vivienda habitual en zonas rurales de concejos en riesgo de despoblamiento o en crisis demográfica, así como a la adquisición de vivienda habitual por jóvenes de hasta 35 años, familias numerosas, familias monoparentales y mujeres víctimas de violencia de género.
+
+1. Siempre que la vivienda constituya o vaya a constituir la vivienda habitual del adquirente, los tipos de gravamen aplicables a las segundas o ulteriores transmisiones de viviendas situadas en zonas rurales de concejos en riesgo de despoblamiento o en crisis demográfica, así clasificados según lo dispuesto en el Decreto 83/2025, de 23 de junio, por el que establece la zonificación demográfica y se regula el Indicador Sintético de Estado Demográfico del Principado de Asturias; y a las adquisiciones de vivienda por jóvenes de hasta 35 años, familias numerosas, familias monoparentales y mujeres víctimas de violencia de género, serán los siguientes:
+
+| Valor del inmueble – Euros | Tipo aplicable – Euros |
+| --- | --- |
+| Hasta 150.000,00. | 4,00 |
+| Más de 150.000,00. | 6,00 |
+
+2. Para la aplicación del presente tipo reducido, la vivienda debe ser habitada de manera efectiva y con carácter permanente por el adquirente, en un plazo de seis meses, contados a partir de la fecha de adquisición salvo que medie justa causa y ha de constituir su residencia permanente durante un plazo continuado de al menos tres años.
+
+No obstante, se entenderá que la vivienda no pierde el carácter de habitual cuando se produzcan las siguientes circunstancias:
+
+a) Cuando se produzca el fallecimiento del contribuyente o concurran otras circunstancias que necesariamente impidan la ocupación de la vivienda.
+
+b) Cuando el contribuyente disfrute de vivienda habitual por razón de cargo o empleo y la vivienda adquirida no sea objeto de utilización, en cuyo caso el plazo antes indicado comenzará a contarse a partir de la fecha del cese.
+
+c) Cuando se justifique la realización de obras previas a ser habitada por el adquirente. En este caso el plazo para su ocupación será de 3 meses desde la finalización de las obras, con el límite de un año desde la fecha de adquisición.
+
+3. Los tipos previstos en el presente artículo resultarán igualmente aplicables a los anexos adquiridos conjuntamente con la vivienda con el límite máximo de un trastero y dos plazas de garaje por vivienda.
+
+4. (Suprimido)
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2026-01-01 — en vigor desde 2025-01-01 | redacción BOE-A-2025-3124 | Se modifica por el 39.11 de la Ley 8/2024, de 27 de diciembre. Ref. BOE-A-2025-3124)
+
+# Artículo 32 bis. Tipo de gravamen aplicable a la adquisición de vivienda habitual en zonas rurales en riesgo de despoblación, así como a la adquisición de vivienda habitual por jóvenes de hasta 35 años, familias numerosas, familias monoparentales y mujeres víctimas de violencia de género.
+
+1. Los tipos de gravamen aplicables a las segundas o ulteriores transmisiones de viviendas situadas en zonas rurales en riesgo de despoblación, así como a las adquisiciones de vivienda por jóvenes de hasta 35 años, familias numerosas, familias monoparentales y mujeres víctimas de violencia de género, siempre que las mismas constituyan o vayan a constituir la vivienda habitual del adquirente, serán los siguientes:
+
+| Valor del inmueble (euros) | Tipo aplicable (porcentaje) |
+| --- | --- |
+| Hasta 150.000,00 | 4,00 |
+| Más de 150.000,00 | 6,00 |
+
+2. Para la aplicación del presente tipo reducido, la vivienda debe ser habitada de manera efectiva y con carácter permanente por el adquirente, en un plazo de seis meses, contados a partir de la fecha de adquisición salvo que medie justa causa y ha de constituir su residencia permanente durante un plazo continuado de al menos tres años.
+
+No obstante, se entenderá que la vivienda no pierde el carácter de habitual cuando se produzcan las siguientes circunstancias:
+
+a) Cuando se produzca el fallecimiento del contribuyente o concurran otras circunstancias que necesariamente impidan la ocupación de la vivienda.
+
+b) Cuando el contribuyente disfrute de vivienda habitual por razón de cargo o empleo y la vivienda adquirida no sea objeto de utilización, en cuyo caso el plazo antes indicado comenzará a contarse a partir de la fecha del cese.
+
+c) Cuando se justifique la realización de obras previas a ser habitada por el adquirente. En este caso el plazo para su ocupación será de 3 meses desde la finalización de las obras, con el límite de un año desde la fecha de adquisición.
+
+3. Los tipos previstos en el presente artículo resultarán igualmente aplicables a los anexos adquiridos conjuntamente con la vivienda con el límite máximo de un trastero y dos plazas de garaje por vivienda.
+
+4. A los efectos de la aplicación del presente tipo de gravamen, tendrán la consideración de concejos en riesgo de despoblamiento, aquellos con una población de hasta 20.000 habitantes, siempre que la población se haya reducido al menos un 10 por ciento desde el año 2000.
+
+---
+
+### Anterior (vigente hasta el 2025-01-01 — en vigor desde 2024-01-01 | redacción BOE-A-2024-1776 | Se modifica por el art. 39.13 de la Ley 4/2023, de 29 de diciembre. Ref. BOE-A-2024-1776)
+
+# Artículo 32 bis. Tipo de gravamen aplicable a la adquisición de vivienda habitual en zonas rurales en riesgo de despoblación, así como a la adquisición de vivienda habitual por jóvenes de hasta 35 años, familias numerosas y mujeres víctimas de violencia de género.
+
+1. El tipo de gravamen aplicable a las segundas o ulteriores transmisiones de viviendas situadas en zonas rurales en riesgo de despoblación, así como a las adquisiciones de vivienda por jóvenes de hasta 35 años, familias numerosas y mujeres víctimas de violencia de género, siempre que las mismas constituyan o vayan a constituir la vivienda habitual del adquirente, serán los siguientes:
+
+| Valor del inmueble (Euros) | Tipo aplicable (Porcentaje) |
+| --- | --- |
+| Hasta 150 000,00. | 4,00 |
+| Más de 150 000,00. | 6,00 |
+
+2. Para la aplicación del presente tipo reducido, la vivienda debe ser habitada de manera efectiva y con carácter permanente por el adquirente, en un plazo de seis meses, contados a partir de la fecha de adquisición salvo que medie justa causa y ha de constituir su residencia permanente durante un plazo continuado de al menos tres años.
+
+No obstante, se entenderá que la vivienda no pierde el carácter de habitual cuando se produzcan las siguientes circunstancias:
+
+a) Cuando se produzca el fallecimiento del contribuyente o concurran otras circunstancias que necesariamente impidan la ocupación de la vivienda.
+
+b) Cuando el contribuyente disfrute de vivienda habitual por razón de cargo o empleo y la vivienda adquirida no sea objeto de utilización, en cuyo caso el plazo antes indicado comenzará a contarse a partir de la fecha del cese.
+
+c) Cuando se justifique la realización de obras previas a ser habitada por el adquirente. En este caso el plazo para su ocupación será de 3 meses desde la finalización de las obras, con el límite de un año desde la fecha de adquisición.
+
+3. A los efectos de la aplicación del presente tipo de gravamen, tendrán la consideración de concejos en riesgo de despoblación aquellos con una población de hasta 20 000 habitantes, siempre que la población se haya reducido al menos un 10 por ciento desde el año 2000.
+
+---
+
+### Anterior (vigente hasta el 2024-01-01 — en vigor desde 2022-01-01 | redacción BOE-A-2022-863 | Se añade por el art. 39.5 de la Ley 6/2021, de 30 de diciembre. Ref. BOE-A-2022-863)
+
+# Artículo 32 bis. Tipo de gravamen aplicable a la adquisición de vivienda habitual en zonas rurales en riesgo de despoblación.
+
+1. El tipo de gravamen aplicable a las segundas o ulteriores transmisiones de viviendas situadas en zonas rurales en riesgo de despoblación será del 6 por ciento, siempre que las mismas constituyan o vayan a constituir la vivienda habitual del adquirente.
+
+2. Para la aplicación del presente tipo reducido, la vivienda debe ser habitada de manera efectiva y con carácter permanente por el adquirente, en un plazo de seis meses, contados a partir de la fecha de adquisición salvo que medie justa causa y ha de constituir su residencia permanente durante un plazo continuado de al menos tres años.
+
+No obstante, se entenderá que la vivienda no pierde el carácter de habitual cuando se produzcan las siguientes circunstancias:
+
+a) Cuando se produzca el fallecimiento del contribuyente o concurran otras circunstancias que necesariamente impidan la ocupación de la vivienda.
+
+b) Cuando el contribuyente disfrute de vivienda habitual por razón de cargo o empleo y la vivienda adquirida no sea objeto de utilización, en cuyo caso el plazo antes indicado comenzará a contarse a partir de la fecha del cese.
+
+c) Cuando se justifique la realización de obras previas a ser habitada por el adquirente. En este caso el plazo para su ocupación será de 3 meses desde la finalización de las obras, con el límite de un año desde la fecha de adquisición.
+
+3. A los efectos de la aplicación del presente tipo de gravamen, tendrán la consideración de zonas rurales en riesgo de despoblación las que se determinen por la resolución de la Consejería de Hacienda a que se refiere el artículo 14 quater.
+
+<!-- ART:art-32-ter -->
+# Artículo 32 ter. Deducción aplicable a las transmisiones de suelo rústico.
+
+A las transmisiones inter vivos de suelo rústico se les aplicará una deducción del 100 por ciento de la cuota salvo en los supuestos en que sobre el suelo rústico exista una construcción que no esté afecta a una explotación agraria o ganadera en funcionamiento.
+
+<!-- ART:art-32-quater -->
+# Artículo 32 quáter. Deducción aplicable a las transmisiones de explotaciones agrarias de carácter prioritario.
+
+Cuando a la base imponible de una transmisión onerosa le sea de aplicación alguna de las reducciones previstas en la Ley 19/1995, de 4 de julio, de modernización de las explotaciones agrarias, se le aplicará una deducción en la cuota por el importe necesario para que dicho beneficio fiscal alcance el 100 por ciento del valor del bien objeto de reducción.
+
+<!-- ART:art-32-quinquies -->
+# Artículo 32 quinquies. Deducción aplicable a adquisiciones de maquinaria agraria por parte de titulares de explotaciones agrarias o ganaderas en funcionamiento.
+
+A las transmisiones inter vivos de tractores, remolques, semirremolques y maquinaria agraria se les aplicará una deducción del 100 por ciento de la cuota en los supuestos en que el adquirente sea titular de una explotación agraria o ganadera en funcionamiento y el bien adquirido se afecte al desarrollo de la citada actividad.
+
+Para la aplicación de la deducción habrá de acreditarse el alta en el Censo de Empresarios, Profesionales y Retenedores en el epígrafe correspondiente a la actividad a desarrollar así como que la citada actividad constituye su principal fuente de renta.
+
+<!-- ART:art-32-sexies -->
+# Artículo 32 sexies. Deducción aplicable a las transmisiones de inmuebles para construcción de vivienda protegida.
+
+1. Se aplicará una deducción del 100 por ciento de la cuota a la transmisión de terrenos y solares y la cesión del derecho de superficie para la construcción de edificios en régimen de vivienda protegida conforme a la normativa estatal y autonómica en la materia.
+
+2. Para la aplicación de la deducción deberá consignarse en el documento que el contrato se otorga con la finalidad de construir viviendas de protección oficial. La calificación de las viviendas como de protección oficial, o la declaración provisional en el mismo sentido, deberá producirse en el plazo de tres años a partir de la fecha de la celebración del contrato. El plazo será de cuatro años si el objeto del contrato es la transmisión de terrenos.
+
+3. La deducción se aplicará con carácter provisional y condicionada al cumplimiento que en cada caso exijan las disposiciones vigentes para esta clase de viviendas. En los supuestos de incumplimiento de los requisitos habrá de presentarse la correspondiente autoliquidación complementaria junto con los correspondientes intereses en el plazo de un mes desde la fecha de incumplimiento.
+
+<!-- ART:art-32-septies -->
+# Artículo 32 septies. Deducción aplicable a las transmisiones patrimoniales onerosas en el desarrollo de políticas públicas.
+
+1. Se aplicará una deducción del 100 por ciento de la cuota en el supuesto de transmisiones patrimoniales onerosas cuando el obligado al pago del impuesto sea una empresa pública del Principado de Asturias y el hecho imponible tenga origen en el desarrollo de políticas públicas.
+
+2. Se entenderán por transmisiones patrimoniales onerosas a estos efectos a cualesquiera hechos imponibles resulten sujetos en virtud de lo previsto en el Título II del Texto refundido de la Ley del Impuesto sobre Transmisiones Patrimoniales y Actos Jurídicos Documentados aprobado por Real Decreto Legislativo 1/1993, de 24 de septiembre.
+
+3. Para que la presente deducción resulte de aplicación deberá aportarse certificado emitido por la consejería a la que esté adscrita la empresa pública acreditativo de que el hecho imponible se ha generado como consecuencia del desarrollo de una política pública.
+
+<!-- ART:art-33 -->
+# Artículo 33. Tipos de gravamen.
+
+De acuerdo con lo dispuesto en el apartado 2 del artículo 31 del Texto Refundido de la Ley del Impuesto sobre Transmisiones Patrimoniales y Actos Jurídicos Documentados, la cuota tributaria en la modalidad de «actos jurídicos documentados» se obtendrá aplicando sobre la base liquidable los tipos de gravamen establecidos en los artículos siguientes.
+
+<!-- ART:art-34 -->
+# Artículo 34. Tipo de gravamen general aplicable a los documentos notariales.
+
+Con carácter general se aplicará el tipo del 1,2 por ciento en las primeras copias de escrituras y actas notariales sujetas como documentos notariales.
+
+<!-- ART:art-34-bis -->
+# Artículo 34 bis. Tipo de gravamen aplicable a las escrituras que documenten préstamos con garantía hipotecaria.
+
+Se aplicará el tipo del 1,5 por ciento a las escrituras que documenten préstamos con garantía hipotecaria.
+
+<!-- ART:art-35 -->
+# Artículo 35. Tipo de gravamen aplicable a las escrituras y actas notariales que contengan actos o contratos por los que se transmitan viviendas de protección pública.
+
+1. Se aplicará el tipo del 0,3 por ciento a la adquisición de viviendas por beneficiarios de ayudas económicas percibidas de la Administración del Estado y de la Administración del Principado de Asturias para la adquisición de vivienda habitual de protección pública que no goce de la exención prevista en la normativa del Impuesto sobre Transmisiones Patrimoniales y Actos Jurídicos Documentados.
+
+2. A los efectos de este artículo, se entenderá por vivienda habitual la que cumpla los requisitos previstos en la Ley 35/2006, de 28 de noviembre, del Impuesto sobre la Renta de las Personas Físicas y de modificación parcial de las leyes de los Impuestos sobre Sociedades, sobre la Renta de no Residentes y sobre el Patrimonio.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2019-01-01 — en vigor desde 2014-10-30 | redacción BOE-A-2015-945)
+
+# Artículo 35. Tipo de gravamen aplicable a las escrituras y actas notariales que contengan actos o contratos por los que se transmitan viviendas de protección pública o se constituyan préstamos hipotecarios sobre las mismas.
+
+1. Se aplicará el tipo del 0,3 por ciento a la adquisición de viviendas y constitución de préstamos hipotecarios efectuados por beneficiarios de ayudas económicas percibidas de la Administración del Estado y de la Administración del Principado de Asturias para la adquisición de vivienda habitual de protección pública que no goce de la exención prevista en la normativa del Impuesto sobre Transmisiones Patrimoniales y Actos Jurídicos Documentados.
+
+2. A los efectos de este artículo, se entenderá por vivienda habitual la que cumpla los requisitos previstos en la Ley 35/2006, de 28 de noviembre, del Impuesto sobre la Renta de las Personas Físicas y de modificación parcial de las leyes de los Impuestos sobre Sociedades, sobre la Renta de no Residentes y sobre el Patrimonio.
+
+<!-- ART:art-36 -->
+# Artículo 36. Tipo de gravamen aplicable a las escrituras que documenten transmisiones en las que se produzca renuncia a la exención del IVA.
+
+Se aplicará el tipo del 1,5 por ciento a las escrituras que documenten transmisiones en las que se produzca la renuncia expresa de la exención del Impuesto sobre el Valor Añadido prevista en el apartado Dos del artículo 20 de la Ley 37/1992, de 28 de diciembre, del Impuesto sobre el Valor Añadido.
+
+<!-- ART:art-37 -->
+# Artículo 37. Tipo de gravamen aplicable a las escrituras y actas notariales en las que se formalice la declaración de obra nueva o la división horizontal de edificios destinados a viviendas en alquiler para vivienda habitual.
+
+1. Se aplicará el tipo del 0,3 por ciento en las escrituras públicas para formalizar la declaración de obra nueva o la división horizontal de edificios destinados a viviendas en alquiler para vivienda habitual.
+
+La aplicación del tipo reducido tendrá carácter provisional y estará condicionada a que, dentro de los diez años siguientes a la finalización de la construcción, no se produzca cualquiera de las siguientes circunstancias:
+
+a) Que alguna vivienda no estuviera arrendada durante un periodo continuado de dos años.
+
+b) Que se realizara la transmisión de alguna de las viviendas.
+
+c) Que alguno de los contratos de arrendamiento se celebrara por menos de seis meses.
+
+d) Que alguno de los contratos de arrendamiento tuviera por objeto una vivienda amueblada y el arrendador se obligara a la prestación de alguno de los servicios complementarios propios de la industria hostelera, como restaurante, limpieza, lavado de ropa, etc.
+
+e) Que alguno de los contratos de arrendamiento se celebrara a favor de parientes, hasta el tercer grado inclusive, de los promotores, si éstos fueran personas físicas, o de los socios, consejeros o administradores, si la promotora fuera persona jurídica.
+
+2. No se entenderá producida la circunstancia señalada en la letra b) anterior cuando se transmita la totalidad de la construcción a uno o varios adquirentes que continúen con la explotación de las viviendas del edificio en régimen de arrendamiento.
+
+Los adquirentes se subrogarán en la posición del transmitente para la consolidación del tipo reducido y para las consecuencias derivadas de su incumplimiento.
+
+3. En caso de producirse cualesquiera de las circunstancias previstas en el apartado 1, deberá abonarse mediante autoliquidación complementaria la parte del impuesto que se hubiese dejado de ingresar como consecuencia de la reducción practicada, así como los intereses de demora.
+
+<!-- ART:art-38 -->
+# Artículo 38. Tipo de gravamen aplicable a las escrituras y actas notariales que contengan actos o contratos por los que se transmitan viviendas destinadas a arrendamiento para vivienda habitual.
+
+1. Se aplicará el tipo del 0,3 por ciento en las escrituras y actas notariales en las que se documente la segunda o ulterior transmisión de una vivienda a una empresa a la que sean de aplicación las Normas de adaptación del Plan general de contabilidad al sector inmobiliario, siempre que el destino del inmueble sea el arrendamiento y que, dentro de los diez años siguientes a la adquisición, no se produzca cualquiera de las siguientes circunstancias:
+
+a) Que la vivienda no estuviera arrendada durante un periodo continuado de dos años.
+
+b) Que se realizara la transmisión de la vivienda.
+
+c) Que el contrato de arrendamiento se celebrara por menos de seis meses.
+
+d) Que el contrato de arrendamiento tuviera por objeto una vivienda amueblada y el arrendador se obligara a la prestación de alguno de los servicios complementarios propios de la industria hostelera, como restaurante, limpieza, lavado de ropa, etc.
+
+e) Que el contrato de arrendamiento se celebrara a favor de parientes, hasta el tercer grado inclusive, de los empresarios, si éstos fueran personas físicas, o de los socios, consejeros o administradores, si el arrendador fuera una persona jurídica.
+
+2. No se entenderá producida la circunstancia señalada en la letra b) anterior cuando se transmita la vivienda a adquirentes que continúen con su explotación en régimen de arrendamiento para vivienda habitual. Los adquirentes se subrogarán en la posición del transmitente para la consolidación del tipo reducido y para las consecuencias derivadas de su incumplimiento.
+
+3. En caso de producirse cualquiera de las circunstancias previstas en el apartado 1, deberá abonarse mediante autoliquidación complementaria la parte del impuesto que se hubiese dejado de ingresar como consecuencia de la reducción practicada, así como los intereses de demora.
+
+<!-- ART:art-39 -->
+# Artículo 39. Tipo de gravamen aplicable a los documentos notariales de constitución y cancelación de derechos reales de garantía cuando el sujeto pasivo sea una Sociedad de Garantía Recíproca.
+
+Se aplicará un tipo de gravamen del 0,1 por ciento en los documentos notariales que formalicen la constitución y cancelación de derechos reales de garantía, cuando el sujeto pasivo sea una Sociedad de Garantía Recíproca con domicilio social en el Principado de Asturias.
+
+<!-- ART:art-39-bis -->
+# Artículo 39 bis. Deducción aplicable a las escrituras y actas notariales que contengan actos o contratos relacionados con la construcción de vivienda protegida.
+
+1. Se aplicará una deducción del 100 por ciento de la cuota en las escrituras y actas notariales cuando se formalicen actos o contratos relacionados con la construcción de edificios en régimen de vivienda protegida, conforme a la normativa estatal y autonómica en la materia, siempre que se hubiera solicitado dicho régimen a la administración competente en esa materia.
+
+2. Para la aplicación de la deducción deberá consignarse en el documento que el contrato se otorga con la finalidad de construir vivienda protegida. La deducción no resultará de aplicación si transcurriesen tres años, a contar desde la fecha de la celebración del contrato, sin que obtenga la calificación o declaración provisional, o cuatro años si se trata de terrenos. En tal supuesto procederá presentar la correspondiente autoliquidación complementaria junto con los intereses de demora generados.
+
+3. La deducción se aplicará con carácter provisional y condicionada al cumplimiento que en cada caso exijan las disposiciones vigentes para esta clase de viviendas. En los supuestos de incumplimiento de los requisitos habrá de presentarse la correspondiente autoliquidación complementaria junto con los correspondientes intereses en el plazo de un mes desde la fecha de incumplimiento.
+
+<!-- ART:art-39-ter -->
+# Artículo 39 ter. Deducción aplicable a las escrituras y actas notariales que contengan actos o contratos relacionados con el desarrollo de políticas públicas.
+
+1. Se aplicará una deducción del 100 por ciento de la cuota en las escrituras y actas notariales cuando se formalicen actos o contratos relacionados con el desarrollo de políticas públicas cuando el obligado al pago del impuesto sea una empresa pública del Principado de Asturias.
+
+2. Para que la presente deducción resulte de aplicación deberá aportarse certificado emitido por la consejería a la que esté adscrita la empresa pública acreditativo de que el hecho imponible se ha generado como consecuencia del desarrollo de una política pública.
+
+<!-- ART:art-40 -->
+# Artículo 40. Tipos de gravamen y cuotas fijas.
+
+1. El tipo de gravamen general de la tasa fiscal sobre los juegos de suerte, envite o azar será del 25 por ciento de la base imponible definida en función de cada concreta modalidad de juego, salvo lo dispuesto en los apartados siguientes.
+
+2. Para los casinos de juego se establece la siguiente tarifa:
+
+| Ingresos (euros) | Tipo de gravamen – Porcentaje |  |
+| --- | --- | --- |
+| De | Hasta |  |
+| 0 | 2.000.000,00 | 22 |
+| 2.000.000,01 | 4.000.000,00 | 38 |
+| 4.000.000,01 | 6.000.000,00 | 49 |
+| Más de 6.000.000 | 60 |  |
+
+3. Los casinos de juego que mantengan su plantilla media durante un mismo año completo como mínimo igual a la plantilla media del primer año de actividad podrán acogerse cada ejercicio a la siguiente tarifa reducida:
+
+| Ingresos (euros) | Tipo de gravamen – Porcentaje |  |
+| --- | --- | --- |
+| De | Hasta |  |
+| 0 | 2.000.000,00 | 15 |
+| 2.000.000,01 | 4.000.000,00 | 25 |
+| 4.000.000,01 | 6.000.000,00 | 35 |
+| Más de 6.000.000 | 45 |  |
+
+Para el cálculo de la plantilla media de la entidad, se tendrá en cuenta el número de empleados en los términos que disponga la legislación laboral, así como la jornada contratada en relación con la jornada completa.
+
+4. Se entenderá por ingresos, a efectos de aplicación de las tarifas establecidas en los apartados 2 y 3 anteriores, el importe total de las cantidades que se dediquen a la participación en el juego, así como cualquier otro ingreso que se pueda obtener, directamente derivado de su organización o celebración, deducidos los premios satisfechos. No se computará en los citados ingresos la cantidad que se abone por la entrada en las salas reservadas para el juego.
+
+5. El tipo de gravamen aplicable al bingo presencial tradicional será del 50 por ciento de la base imponible. A estos efectos, la base imponible estará constituida por las cantidades que se dediquen a la participación en el juego, descontada la cantidad destinada a premios, que, en todo caso, no será inferior al 60 por ciento de lo jugado.
+
+6. El tipo de gravamen aplicable al bingo electrónico será del 20 por ciento de la base imponible. A estos efectos, la base imponible estará constituida por las cantidades que se dediquen a la participación en el juego, descontada la cantidad destinada a premios, que, en todo caso, no será inferior al 60 por ciento de lo jugado.
+
+En el primer ejercicio en que se ponga en práctica esta modalidad de juego, el tipo aplicable será del 10 por ciento, siempre y cuando las salas autorizadas mantengan su plantilla media durante el citado ejercicio.
+
+Para el cálculo de la plantilla media se tendrá en cuenta el número de empleados en los términos que disponga la legislación laboral, así como la jornada contratada en relación con la jornada completa.
+
+7. En las nuevas modalidades de juego que se puedan autorizar y no previstas en los apartados anteriores, se aplicará el tipo de gravamen general del 25 por ciento sobre las cantidades que se dediquen a la participación en el juego, descontada la cantidad destinada a premios.
+
+8. En los casos de explotación de máquinas de juego, la cuota fija aplicable a cada máquina o aparato se determinará en función de la clasificación de máquinas de juego establecida en el artículo 24.2 de la Ley del Principado de Asturias 6/2014, de 13 de junio, de Juego y Apuestas, del número de jugadores y del precio de la partida. De acuerdo con la citada clasificación, son aplicables las siguientes cuotas:
+
+a) Máquinas tipo B o recreativas con premio:
+
+1.º Cuota anual: tres mil quinientos euros.
+
+2.º Cuando se trate de máquinas o aparatos automáticos tipo B en los que puedan jugar dos o más personas de forma simultánea, y siempre que el juego de cada una de ellas sea independiente del realizado por las otras, serán de aplicación las siguientes cuotas:
+
+Máquinas o aparatos en los que puedan jugar dos personas: dos cuotas con arreglo a lo previsto en el apartado 1.º
+
+Máquinas o aparatos en los que puedan jugar tres o más personas: la cuota será la que resulte de incrementar la asignada a dos personas en trescientos cincuenta euros por cada nueva persona.
+
+b) Máquinas tipo C o de azar:
+
+1.º Cuota anual: cuatro mil novecientos euros.
+
+2.º Cuando se trate de máquinas o aparatos automáticos tipo C en los que puedan jugar dos o más personas de forma simultánea, y siempre que el juego de cada una de ellas sea independiente del realizado por las otras, serán de aplicación las siguientes cuotas:
+
+Máquinas o aparatos en los que puedan jugar dos personas: dos cuotas con arreglo a lo previsto en el apartado 1.º
+
+Máquinas o aparatos en los que puedan jugar tres o más personas: la cuota será la que resulte de incrementar la asignada a dos personas quinientos cuarenta euros por cada nueva persona.
+
+9. Para las máquinas tipo B o recreativas con premio y tipo C o de azar en situación administrativa de baja temporal, se aplicará una reducción del 100 por cien sobre las cuotas definidas en el apartado anterior. La duración máxima de la baja temporal será de un año.
+
+Para acogerse a la presente reducción deberá comunicarse la baja temporal antes del inicio de cada trimestre y surtirá efectos para las cuotas a satisfacer por los trimestres siguientes, en tanto se mantenga dicha situación por no haberse comunicado la reactivación de la máquina y por el tiempo máximo establecido en el párrafo anterior.
+
+<!-- ART:art-41 -->
+# Artículo 41. Devengo.
+
+1. El devengo de la tasa fiscal sobre los juegos de suerte, envite o azar se producirá, con carácter general, por la autorización, y, en su defecto, por la organización y/o por la celebración del juego. Para aquellas autorizaciones que permitan el desarrollo del juego de un modo continuado a lo largo del tiempo, el devengo coincidirá el primer año con la fecha de la autorización y los años subsiguientes con el 1 de enero. En estos casos, el período impositivo coincidirá con el año natural.
+
+2. En el juego del bingo, el devengo de la tasa se producirá en el momento de suministro de los cartones de juego al sujeto pasivo. En la modalidad del bingo electrónico, el devengo se producirá de acuerdo a lo dispuesto en el apartado anterior.
+
+3. Cuando se trate de máquinas o aparatos automáticos, las cuotas serán exigibles por años naturales, produciéndose el devengo el 1 de enero para las autorizadas en años anteriores y en la fecha de la autorización para las nuevas autorizaciones.
+
+<!-- ART:art-42 -->
+# Artículo 42. Liquidación y pago.
+
+1. La liquidación y pago de la tasa fiscal sobre los juegos de suerte, envite o azar, en la modalidad de bingo, se efectuará en los siguientes términos:
+
+a) En la modalidad de bingo presencial tradicional, los obligados tributarios deberán presentar e ingresar la autoliquidación mensual de la tasa en los veinte primeros días del mes posterior al de recogida de los cartones.
+
+b) En la modalidad de bingo electrónico, los obligados tributarios deberán presentar e ingresar una autoliquidación de la tasa con periodicidad trimestral, en los primeros veinte días de los meses de abril, julio, octubre y enero. Se presentará una autoliquidación por cada sala autorizada, que incluya todos los terminales instalados en esa sala que desarrollen las modalidades electrónicas de bingo.
+
+En dichas modalidades, el sujeto pasivo deberá disponer de un sistema informático que permita al Ente Público de Servicios Tributarios del Principado de Asturias el control telemático de la gestión y pago de la tasa correspondiente.
+
+2. La liquidación y pago de la tasa fiscal sobre los juegos de suerte, envite o azar, en la modalidad de máquinas, se efectuará en los siguientes términos:
+
+a) En los casos de explotación de máquinas de los tipos B, o recreativas con premio, y C, o de azar, la tasa se gestionará a partir de la matrícula de las mismas. El Ente Público de Servicios Tributarios del Principado de Asturias formará anualmente dicha matrícula, que estará constituida por censos comprensivos de las máquinas de juego de tipo B y tipo C con autorización de explotación vigente a la fecha de devengo, los sujetos pasivos y las cuotas exigibles.
+
+b) La matrícula para cada ejercicio se cerrará el 31 de diciembre del año anterior e incorporará las máquinas de los tipos B y C con autorización de explotación vigente, así como las altas y bajas de autorizaciones de explotación producidas durante dicho año.
+
+c) La matrícula se pondrá a disposición del público en la sede del centro gestor desde el 20 de enero al 20 febrero, publicándose el anuncio de su exposición en el Boletín Oficial del Principado de Asturias.
+
+d) Las cuotas de la tasa se recaudarán mediante recibo. En el plazo de exposición al público del padrón, el sujeto pasivo podrá optar por abonar la cuota correspondiente en un único plazo dentro de los veinte primeros días del mes de marzo, o por el fraccionamiento automático en cuatro pagos trimestrales a efectuar en los veinte primeros días de los meses de marzo, junio, septiembre y diciembre. En caso de no manifestar ninguna opción, se entenderá solicitado el fraccionamiento automático. El fraccionamiento automático se hará efectivo por domiciliación bancaria y no precisará garantía ni devengará intereses de demora.
+
+e) En el caso de nueva autorización, las cuotas se calcularán proporcionalmente al número de meses naturales que restan para finalizar el año, incluido aquel en que se produzca la autorización. En el ejercicio en el que se conceda la autorización, el sujeto pasivo tendrá que autoliquidar la tasa exigible por el mes en que se haya producido la autorización y los que resten hasta la finalización del trimestre, en el supuesto en que haya optado por el fraccionamiento automático, o hasta la finalización del ejercicio, si se optó por el pago único. En el supuesto en que resulte aplicable el fraccionamiento automático, los meses restantes se liquidarán trimestralmente según lo previsto en el apartado anterior.
+
+f) Para acogerse a la reducción del 100 por ciento aplicable a las máquinas en situación de baja temporal, tal situación habrá de ser comunicada antes del inicio de cada mes y surtirá efectos para las cuotas a satisfacer por los meses siguientes, en tanto se mantenga dicha situación por no haberse comunicado la reactivación de la máquina y por el tiempo máximo de un año. En caso de reactivación de máquinas que se encuentren en situación de baja temporal, el contribuyente deberá abonar la cuota correspondiente al mes de reactivación y los que resten hasta la finalización del trimestre, en el supuesto en que haya optado por el fraccionamiento automático, o hasta la finalización del ejercicio, si se optó por el pago único. En el supuesto en que resulte aplicable el fraccionamiento automático, los meses restantes se liquidarán trimestralmente en la forma prevista en la letra d) anterior.
+
+g) Los deudores podrán domiciliar el pago de los recibos en cuentas de las que sean titulares, abiertas en entidades de depósito colaboradoras en la gestión recaudatoria de los tributos. Para ello, dirigirán comunicación al Ente Público de Servicios Tributarios un mes antes del inicio del periodo de pago en que haya de surtir efectos.
+
+h) El consejero competente en materia tributaria podrá disponer que las declaraciones y/o autoliquidaciones del tributo se efectúen mediante los programas informáticos de ayuda que, en su caso, se aprueben. Asimismo, podrá disponer la obligatoriedad de su presentación mediante medios telemáticos.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2024-01-01 — en vigor desde 2023-01-01 | redacción BOE-A-2023-3293 | Téngase en cuenta sobre la liquidación y pago de la tasa fiscal sobre los juegos de suerte, envite o azar, en la modalidad de máquinas, durante el ejercicio 2023, lo establecido en la disposición adicional 9 de la Ley 10/2022, de 30 de diciembre. Ref. BOE-A-2023-3293)
+
+# Artículo 42. Liquidación y pago.
+
+1. La liquidación y pago de la tasa fiscal sobre los juegos de suerte, envite o azar, en la modalidad de bingo, se efectuará en los siguientes términos:
+
+a) En la modalidad de bingo presencial tradicional, los obligados tributarios deberán presentar e ingresar la autoliquidación mensual de la tasa en los veinte primeros días del mes posterior al de recogida de los cartones.
+
+b) En la modalidad de bingo electrónico, los obligados tributarios deberán presentar e ingresar una autoliquidación de la tasa con periodicidad trimestral, en los primeros veinte días de los meses de abril, julio, octubre y enero. Se presentará una autoliquidación por cada sala autorizada, que incluya todos los terminales instalados en esa sala que desarrollen las modalidades electrónicas de bingo.
+
+En dichas modalidades, el sujeto pasivo deberá disponer de un sistema informático que permita al Ente Público de Servicios Tributarios del Principado de Asturias el control telemático de la gestión y pago de la tasa correspondiente.
+
+2. La liquidación y pago de la tasa fiscal sobre los juegos de suerte, envite o azar, en la modalidad de máquinas, se efectuará en los siguientes términos:
+
+a) En los casos de explotación de máquinas de los tipos B o recreativas con premio y C o de azar, la tasa se gestionará a partir de la matrícula de las mismas. El Ente Público de Servicios Tributarios del Principado de Asturias formará anualmente dicha matrícula, que estará constituida por censos comprensivos de las máquinas de juego de tipo B y tipo C con autorización de explotación vigente a la fecha de devengo, los sujetos pasivos y las cuotas exigibles.
+
+b) La matrícula para cada ejercicio se cerrará el 31 de diciembre del año anterior e incorporará las máquinas de los tipos B y C con autorización de explotación vigente, así como las altas y bajas de autorizaciones de explotación producidas durante dicho año.
+
+c) La matrícula se pondrá a disposición del público en la sede del centro gestor desde el 20 de enero al 20 febrero, publicándose el anuncio de su exposición en el Boletín Oficial del Principado de Asturias.
+
+d) Las cuotas de la tasa se recaudarán mediante recibo. En el plazo de exposición al público del padrón, el sujeto pasivo podrá optar por abonar la cuota correspondiente en un único plazo dentro de los veinte primeros días del mes de marzo, o por el fraccionamiento automático en cuatro pagos trimestrales iguales a efectuar en los veinte primeros días de marzo, junio, septiembre y diciembre. En caso de no manifestar ninguna opción, se entenderá solicitado el fraccionamiento automático. El fraccionamiento automático no precisará garantía ni devengará intereses de demora.
+
+e) El importe de la cuota se prorrateará por trimestres naturales en los casos de nueva autorización o cese de actividad a lo largo del período impositivo.
+
+En el caso de autorización, las cuotas se calcularán proporcionalmente al número de trimestres naturales que restan para finalizar el año, incluido aquel en que se produzca la autorización. En el caso de baja por cese, las cuotas se calcularán proporcionalmente al número de trimestres naturales en que se haya ejercido la actividad, incluido aquel en que se produzca dicho cese.
+
+En el ejercicio de autorización de instalación de una máquina recreativa, el sujeto pasivo tendrá que autoliquidar la tasa exigible por el trimestre en que se haya producido la autorización. Los trimestres restantes se liquidarán en la forma prevista en la letra d).
+
+f) En caso de reactivación de máquinas que se encuentren en situación de baja temporal, el contribuyente deberá abonar la cuota correspondiente al trimestre de reactivación. Los trimestres restantes se liquidarán en la forma prevista en la letra d).
+
+g) Los deudores podrán domiciliar el pago de los recibos en cuentas de las que sean titulares abiertas en entidades de depósito colaboradoras en la gestión recaudatoria de los tributos. Para ello, dirigirán comunicación al Ente Público de Servicios Tributarios un mes antes del inicio del periodo de pago en que haya de surtir efectos.
+
+h) El Consejero competente en materia tributaria podrá disponer que las declaraciones y/o autoliquidaciones del tributo se efectúen mediante los programas informáticos de ayuda que, en su caso, se aprueben. Asimismo, podrá disponer la obligatoriedad de su presentación mediante medios telemáticos.
+
+<!-- ART:art-43 -->
+# Artículo 43. Base imponible.
+
+1. Con carácter general, la base imponible de la tasa sobre rifas, tómbolas, apuesta y combinaciones aleatorias estará constituida por el importe total de las cantidades que los jugadores dediquen a su participación en los juegos, sin perjuicio de lo establecido en las letras siguientes:
+
+a) En las rifas y tómbolas, la base imponible vendrá constituida por el importe total de los boletos o billetes ofrecidos.
+
+b) En las combinaciones aleatorias, la base imponible estará constituida por el valor de mercado de los premios ofrecidos, incluyéndose el total de los gastos necesarios para la puesta a disposición del premio.
+
+c) En las apuestas, con carácter general, la base imponible vendrá constituida por el importe total de los billetes, boletos o resguardos de participación vendidos, sea cual fuere el medio a través del cual se hayan realizado.
+
+d) En las apuestas de contrapartida y cruzadas, la base imponible vendrá determinada por los ingresos netos, definidos como el importe total de las cantidades que se dediquen a la participación en el juego, así como cualquier otro ingreso que puedan obtener, directamente derivado de su organización o celebración, deducidos los premios satisfechos por la empresa operadora a los participantes.
+
+e) Cuando se trate de apuestas cruzadas o de juegos en los que los sujetos pasivos no obtengan como ingresos propios los importes jugados, sino que, simplemente, efectúen su traslado a quienes lo hubieran ganado, la base imponible se integrará por las comisiones, así como por cualesquiera cantidades por servicios relacionados con las actividades de juego, cualquiera que sea su denominación, pagadas por quienes juegan al sujeto pasivo.
+
+f) En las apuestas sobre acontecimientos deportivos, de competición, hípicas o sobre eventos especiales de interés general la base imponible vendrá determinada por la diferencia total entre las cantidades apostadas y el importe de los premios obtenidos por los participantes en el juego.
+
+2. La base imponible se determinará en régimen de estimación directa u objetiva.
+
+3. En los supuestos de participación a través de medios técnicos, telemáticos, interactivos o de comunicación a distancia, cuando la base debiera determinarse en función de dicha participación, estos medios deberán contener el procedimiento o los elementos de control necesarios que garanticen su completa exactitud en la determinación de la base imponible.
+
+<!-- ART:art-44 -->
+# Artículo 44. Exenciones.
+
+Sin perjuicio de las exenciones establecidas en el artículo 39 del texto refundido de Tasas Fiscales, aprobado por Decreto 3059/1966, de 1 de diciembre, estarán exentas de la tasa sobre rifas, tómbolas, apuestas y combinaciones aleatorias:
+
+a) Las actividades sujetas cuando se organicen por la Administración del Principado de Asturias, por las entidades locales de su ámbito territorial o por el sector público de ambas administraciones.
+
+b) La celebración de rifas y tómbolas siempre que el importe de los boletos o billetes ofrecidos no exceda de mil euros.
+
+c) Las combinaciones aleatorias siempre que el valor de mercado de los premios ofrecidos no exceda de mil euros.
+
+d) La celebración de rifas y tómbolas por entidades sin fines lucrativos cuando el importe de los boletos o billetes ofrecidos no exceda de diez mil euros. Cuando el importe de los boletos o billetes ofrecidos exceda de la citada cuantía, quedarán exentos los tres mil primeros euros de la base imponible.
+
+e) Las combinaciones aleatorias organizadas por entidades sin fines lucrativos cuando el valor de mercado de los premios ofrecidos no exceda de 10.000 euros. Si el premio fuese mayor al citado importe, quedarán exentos los tres mil primeros euros de la base imponible.
+
+f) Las apuestas hípicas mutuas que sean organizadas o celebradas por operadores públicos.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2021-01-01 — en vigor desde 2014-10-30 | redacción BOE-A-2015-945)
+
+# Artículo 44. Exenciones.
+
+1. Sin perjuicio de las exenciones establecidas en el artículo 39 del Texto Refundido de Tasas Fiscales, aprobado por Decreto 3059/1966, de 1 de diciembre, quedará exenta del pago de la tasa la celebración de rifas, tómbolas y combinaciones aleatorias por entidades sin fines lucrativos cuando el valor conjunto de los premios ofrecidos no exceda de diez mil euros. Si el premio fuese mayor al citado importe, quedarán exentos los tres mil primeros euros de la base imponible.
+
+2. Asimismo, estarán exentas de la tasa fiscal sobre los juegos de suerte envite o azar, las apuestas hípicas mutuas que sean organizadas o celebradas por operadores públicos.
+
+<!-- ART:art-45 -->
+# Artículo 45. Tipos de gravamen.
+
+Los tipos de gravamen de la tasa sobre rifas, tómbolas, apuestas y combinaciones aleatorias serán:
+
+1. Rifas y tómbolas.
+
+a) Un tipo general del 15 por ciento.
+
+b) Las rifas y tómbolas declaradas de utilidad pública o benéfica tributarán a un tipo reducido del 5 por ciento.
+
+2. Apuestas.
+
+a) Un tipo general del 10 por ciento.
+
+b) El tipo aplicable a las apuestas de contrapartida y cruzadas será del 12 por ciento.
+
+c) El tipo aplicable a las apuestas sobre acontecimientos deportivos, de competición o hípicas será del 15 por ciento.
+
+3. Combinaciones aleatorias.
+
+Un tipo del 10 por ciento.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2020-01-01 — en vigor desde 2014-10-30 | redacción BOE-A-2015-945)
+
+# Artículo 45. Tipos de gravamen.
+
+Los tipos de gravamen de la tasa sobre rifas, tómbolas, apuestas y combinaciones aleatorias serán:
+
+1. Rifas y tómbolas.
+
+a) Un tipo general del 15 por ciento.
+
+b) Las rifas y tómbolas declaradas de utilidad pública o benéfica tributarán a un tipo reducido del 5 por ciento.
+
+2. Apuestas.
+
+a) Un tipo general del 10 por ciento.
+
+b) El tipo aplicable a las apuestas de contrapartida y cruzadas será del 12 por ciento.
+
+c) El tipo aplicable a las apuestas sobre acontecimientos deportivos, de competición o hípicas será del 10 por ciento.
+
+3. Combinaciones aleatorias.
+
+Un tipo del 10 por ciento.
+
+<!-- ART:art-46 -->
+# Artículo 46. Devengo.
+
+1. La tasa sobre rifas, tómbolas y combinaciones aleatorias se devengará con carácter general por la autorización y, en su defecto, por la organización o celebración del juego.
+
+2. En las apuestas, la tasa se devengará cuando se celebren u organicen.
+
+<!-- ART:art-47 -->
+# Artículo 47. Pago.
+
+En las rifas, tómbolas, apuestas y combinaciones aleatorias, los sujetos pasivos vendrán obligados a presentar autoliquidación en el plazo de los veinte primeros días naturales del mes siguiente a aquél en que se produzca el devengo. Dicha autoliquidación podrá llevarse a cabo por vía telemática.
+
+<!-- ART:art-48 -->
+# Artículo 48. Tipo de gravamen autonómico.
+
+Se establecen los siguientes tipos de gravamen autonómico en el Impuesto sobre Hidrocarburos:
+
+a) Productos comprendidos en los epígrafes 1.1, 1.2.1, 1.2.2, 1.11, 1.13 y 1.14 del artículo 50 de la Ley 38/1992, de 28 de diciembre, de Impuestos Especiales: 48 euros por 1.000 litros.
+
+b) Producto comprendido en el epígrafe 1.3 del artículo 50 de la Ley de Impuestos Especiales: 40 euros por 1.000 litros.
+
+c) Productos comprendidos en los epígrafes 1.4 y 1.15 del artículo 50 de la Ley de Impuestos Especiales: 6 euros por 1.000 litros.
+
+d) Productos comprendidos en el epígrafe 1.5 del artículo 50 de la Ley de Impuestos Especiales: 2 euros por tonelada.
+
+<!-- ART:art-49 -->
+# Artículo 49. Tipo autonómico de devolución del impuesto.
+
+1. De conformidad con lo previsto en el apartado 6.a) del artículo 52 bis de la Ley de Impuestos Especiales, se establece el tipo de devolución de las cuotas autonómicas del Impuesto sobre Hidrocarburos correspondientes a la letra b del artículo anterior en un importe de 40 euros por 1.000 litros.
+
+2. De conformidad con lo previsto en el apartado 7 del artículo 52 bis de la Ley de Impuestos Especiales, el procedimiento aplicable para la práctica de la devolución será el establecido por el órgano competente de la Administración General del Estado.
+
+<!-- ART:art-50 -->
+# Artículo 50. Tipos de gravamen.
+
+El tipo de gravamen aplicable a los medios de transporte definidos en los epígrafes 4.º y 9.º del artículo 70.1 de la Ley de Impuestos Especiales, será del 16 por ciento.

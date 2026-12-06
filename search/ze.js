@@ -420,5 +420,13 @@ window.BOE_SEARCH_SHARDS["ze"] = {
       "art-56",
       "Artículo 56. Declaraciones de zona de especial necesida"
     ]
+  ],
+  "zeeman": [
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-179",
+      "Artículo 179. Cuota."
+    ]
   ]
 };

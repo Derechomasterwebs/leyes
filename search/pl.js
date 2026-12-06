@@ -20489,6 +20489,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-97",
       "Artículo 97. Régimen jurídico de las actuaciones del Co"
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title6",
+      "art-72",
+      "Artículo 72. Seguimiento de los procesos de participaci"
     ]
   ],
   "planteara": [
@@ -23613,6 +23619,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-94",
       "Artículo 94. Consultas tributarias."
+    ],
+    [
+      "BOE-A-2016-8345",
+      "title4",
+      "art-15",
+      "Artículo 15. Resolución."
     ]
   ],
   "pluralidad": [
@@ -27141,6 +27153,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-11",
       "Artículo 11. Comisión Técnica de la Memoria Histórica."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title2",
+      "art-26",
+      "Artículo 26. Procedimiento para la asunción por parte d"
     ]
   ],
   "plenas": [
@@ -27551,6 +27569,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-11",
       "Artículo 11. Suministro único de datos."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title4",
+      "art-54",
+      "Artículo 54. Principios de actuación."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "pluralismo": [
@@ -28057,6 +28087,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-4",
       "Artículo 4. Fines y principios de actuación."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title4",
+      "art-98",
+      "Artículo 98. Fomento de la creación."
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores del régimen local y de "
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title6",
+      "art-81",
+      "Artículo 81. Consultas sectoriales o de ámbito territor"
     ]
   ],
   "plen": [
@@ -36137,6 +36185,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-51",
       "Artículo 51. Tasa por la gestión técnico-facultativa de"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-122",
+      "Artículo 122. Tarifas."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-179",
+      "Artículo 179. Cuota."
     ]
   ],
   "plantacion": [
@@ -39649,6 +39709,60 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-51",
       "Artículo 51. Formulación y contenido."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title1",
+      "art-4",
+      "Artículo 4. Principio de subordinación al interés públi"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-25",
+      "Artículo 25. Contenido urbanístico de la propiedad del "
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-27",
+      "Artículo 27. Participación de la comunidad en las plusv"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title4",
+      "art-113",
+      "Artículo 113. Bienes y recursos integrantes de los patr"
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title3",
+      "art-11",
+      "Artículo 11. Incentivos en edificabilidad."
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title3",
+      "art-18",
+      "Artículo 18. Incentivos por implantación, sustitución y"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title7",
+      "art-49",
+      "Artículo 49. Intervención en comunidades vecinales."
+    ],
+    [
+      "BOE-A-2015-8272",
+      "title6",
+      "art-43",
+      "Artículo 43. Personas físicas o jurídicas obligadas a a"
+    ],
+    [
+      "BOE-A-2015-8272",
+      "title7",
+      "art-50",
+      "Artículo 50. Ayudas económicas."
     ]
   ],
   "planchas": [
@@ -40965,6 +41079,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-85",
       "Artículo 85. Periodicidad y efectos."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-14-septies",
+      "Artículo 14 septies. Deducción por gastos de formación "
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-70",
+      "Artículo 70. Liquidación de ingreso."
     ]
   ],
   "pluripatologias": [
@@ -44327,6 +44453,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-83-bis",
       "Artículo 83 bis. Rectificación de errores de los instru"
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title4",
+      "art-29",
+      "Artículo 29. Organización complementaria."
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title4",
+      "art-32",
+      "Artículo 32. Derechos económicos y régimen de dedicació"
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title6",
+      "art-80",
+      "Artículo 80. Consultas populares."
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title6",
+      "art-82",
+      "Artículo 82. Consultas ciudadanas abiertas de carácter "
     ]
   ],
   "plural": [
@@ -45147,6 +45297,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-21",
       "Artículo 21. Publicidad de los plenos de las entidades "
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title4",
+      "art-25",
+      "Artículo 25. Principios generales."
     ]
   ],
   "plenarios": [
@@ -45287,6 +45443,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-165",
       "Artículo 165. Asistencia a las sesiones."
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title6",
+      "art-71",
+      "Artículo 71. Regulación sobre el registro de entidades "
     ]
   ],
   "plurianualidad": [
@@ -47301,6 +47463,72 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-65",
       "Artículo 65. Liquidaciones y autoliquidaciones."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title2",
+      "art-12",
+      "Artículo 12. Medidas para mejorar la gestión de las agu"
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title2",
+      "art-17",
+      "Artículo 17. Objetivos en la prestación de los servicio"
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title2",
+      "art-20",
+      "Artículo 20. De la calidad de los servicios."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-33",
+      "Artículo 33. Hecho imponible."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-51",
+      "Artículo 51. Hecho imponible."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-66",
+      "Artículo 66. Liquidaciones."
+    ],
+    [
+      "BOE-A-1985-2431",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-11",
+      "Artículo 11. Clasificación del suelo urbano."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-12",
+      "Artículo 12. Condición de solar. Adquisición y pérdida."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-147",
+      "Artículo 147. Cargas de urbanización. Concepto."
+    ],
+    [
+      "BOE-A-2016-4171",
+      "title3",
+      "art-17",
+      "Artículo 17. Competencias propias de los municipios."
     ]
   ],
   "planificaciones": [
@@ -48437,6 +48665,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-101",
       "Artículo 101. Imposición de condiciones, cargas y gravá"
+    ],
+    [
+      "BOE-A-2020-615",
+      "title1",
+      "art-64",
+      "Artículo 64. Actualización de las aportaciones."
     ]
   ],
   "playa": [
@@ -48973,6 +49207,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-35",
       "Artículo 35. Usos y actividades en suelo rústico."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-38",
+      "Artículo 38. Tipos de establecimientos de alojamiento."
     ]
   ],
   "plastica": [
@@ -50093,6 +50333,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
     ]
   ],
   "planificarse": [
@@ -50669,6 +50915,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 3/2013, de 4 de juni"
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-24",
+      "Artículo 24. Información relativa a ordenación del terr"
     ]
   ],
   "planeada": [
@@ -51519,6 +51771,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-546-5",
       "Artículo 546-5. Distancia de plantaciones."
+    ],
+    [
+      "BOE-A-1989-15374",
+      "title2",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "plaga": [
@@ -52041,6 +52299,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-7",
       "Artículo 7. Inversiones y gastos elegibles."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-29",
+      "Articulo 29. Financiación de las ayudas."
     ]
   ],
   "planteare": [
@@ -52237,6 +52501,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-29",
       "Artículo 29. Objeto, ámbito y funciones de los planes t"
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de conceptos"
     ]
   ],
   "platica": [
@@ -53109,6 +53379,36 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-42",
       "Artículo 42. Tasa por inspecciones y controles sanitari"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-62",
+      "Artículo 62. Hecho imponible."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-67",
+      "Artículo 67. Cuota tributaria de la tasa por inspeccion"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-165",
+      "Artículo 165. Hecho imponible."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-170",
+      "Artículo 170. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-231",
+      "Artículo 231. Tasa T-6. Servicios de elevación."
     ]
   ],
   "planifique": [
@@ -53739,6 +54039,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-65",
       "Artículo 65. Régimen de autorización en los bienes inmu"
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "pliegues": [
@@ -53947,6 +54253,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-25",
       "Artículo 25. Margarinas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "plegem": [
@@ -54645,6 +54957,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-3",
       "Artículo 3. Declaración de emergencia en materia de viv"
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-53",
+      "Artículo 53. Las viviendas para uso turístico: concepto"
     ]
   ],
   "plurilinguismo": [
@@ -55565,6 +55883,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-29",
       "Artículo 29. Fincas de reemplazo."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-40",
+      "Artículo 40. Apertura de datos."
     ]
   ],
   "pluviometrico": [
@@ -55845,6 +56169,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-29",
       "Artículo 29. Presentación de solicitudes de autorizació"
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-24",
+      "Artículo 24. Información relativa a ordenación del terr"
     ]
   ],
   "pluriinsular": [
@@ -55967,6 +56297,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-2020-615",
+      "title2",
+      "art-140",
+      "Artículo 140. Órganos sociales."
     ]
   ],
   "platercaex": [
@@ -56195,6 +56531,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-87",
       "Artículo 87. Especialidades del proyecto de actuación."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-167",
+      "Artículo 167. Tramitación del concurso para la adjudica"
     ]
   ],
   "plicas": [
@@ -56209,6 +56551,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-87",
       "Artículo 87. Especialidades del proyecto de actuación."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-167",
+      "Artículo 167. Tramitación del concurso para la adjudica"
     ]
   ],
   "pleural": [
@@ -56373,6 +56721,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-235",
+      "Artículo 235. Tasa por ocupación privativa y utilizació"
     ]
   ],
   "pluralistas": [
@@ -56481,6 +56835,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
     ]
   ],
   "pladiga": [
@@ -56489,6 +56849,22 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-48",
       "Artículo 48. Extinción, remate, vigilancia, investigaci"
+    ]
+  ],
+  "plantearsele": [
+    [
+      "BOE-A-2003-11271",
+      "title6",
+      "art-19",
+      "Artículo 19. De la red de Centros Públicos."
+    ]
+  ],
+  "planeidad": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
     ]
   ]
 };

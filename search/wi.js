@@ -47,6 +47,18 @@ window.BOE_SEARCH_SHARDS["wi"] = {
       "title2",
       "art-4",
       "Artículo 4. Especializaciones de los títulos Técnico De"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-156-4",
+      "Artículo 156 sexto. Hecho imponible."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-119",
+      "Artículo 119. Hecho imponible."
     ]
   ],
   "wijs": [
@@ -127,6 +139,14 @@ window.BOE_SEARCH_SHARDS["wi"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "widia": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ]
 };

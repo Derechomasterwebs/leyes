@@ -91,6 +91,12 @@ window.BOE_SEARCH_SHARDS["mr"] = {
       "title1",
       "art-6",
       "Artículo 6. Vinculación de los créditos."
+    ],
+    [
+      "BOE-A-2002-7771",
+      "title4",
+      "art-20",
+      "Artículo 20. Autorización de gastos."
     ]
   ],
   "mrem": [
@@ -205,6 +211,14 @@ window.BOE_SEARCH_SHARDS["mr"] = {
       "title13",
       "art-169",
       "Artículo 169. Cuota tributaria."
+    ]
+  ],
+  "mrsid": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-109-3",
+      "Artículo 109 quinto. Tarifas."
     ]
   ]
 };

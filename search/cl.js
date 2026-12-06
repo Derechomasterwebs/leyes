@@ -697,6 +697,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-27",
       "Artículo 27. Eficacia de las Directrices de ordenación "
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title1",
+      "art-4",
+      "Artículo 4. Principio de subordinación al interés públi"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-50",
+      "Artículo 50. Ordenación urbanística."
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title3",
+      "art-7",
+      "Artículo 7. Planes de modernización, mejora e increment"
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines de la ley."
     ]
   ],
   "clasificacion": [
@@ -2869,6 +2893,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-23",
       "Artículo 23. Coordinación con el planeamiento urbanísti"
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title2",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "clausulas": [
@@ -6685,6 +6715,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-15",
       "Artículo 15. Dignificación de fosas comunes."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title6",
+      "art-42",
+      "Artículo 42. Inspección."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-52",
+      "Artículo 52. Homologación de material de juego."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title4",
+      "art-56",
+      "Artículo 56. Funciones y facultades de la inspección."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title6",
+      "art-235",
+      "Artículo 235. Infracciones en materia de urbanización y"
     ]
   ],
   "cliente": [
@@ -19581,6 +19635,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-6",
       "Artículo 6. Secreto estadístico."
+    ],
+    [
+      "BOE-A-2025-590",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title3",
+      "art-63",
+      "Artículo 63. Solicitudes y plazo de presentación."
+    ],
+    [
+      "BOE-A-2010-14848",
+      "title7",
+      "art-55",
+      "Artículo 55. De la calidad."
     ]
   ],
   "clave": [
@@ -21009,6 +21081,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-82",
       "Artículo 82. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-4",
+      "Artículo 4. Políticas de juego responsable y seguro."
     ]
   ],
   "clasificaciones": [
@@ -24291,6 +24369,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-34",
       "Artículo 34. Suelo rústico de especial protección."
+    ],
+    [
+      "BOE-A-1998-23234",
+      "title3",
+      "art-21",
+      "Artículo 21. Estructura."
     ]
   ],
   "claros": [
@@ -25007,6 +25091,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-18",
       "Artículo 18. Especificidades de la contratación de proy"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title8",
+      "art-96",
+      "Artículo 96. Adopción."
+    ],
+    [
+      "BOE-A-2010-14848",
+      "title10",
+      "art-68",
+      "Artículo 68. Medidas de control sanitario."
     ]
   ],
   "claro": [
@@ -27281,6 +27377,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-39",
+      "Artículo 39. Tarifas."
     ]
   ],
   "clinicas": [
@@ -31775,6 +31877,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-6",
       "Artículo 6. Ahorro energético y fomento de materiales y"
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title3",
+      "art-23",
+      "Artículo 23. Investigación, educación ambiental y sensi"
+    ],
+    [
+      "BOE-A-2022-951",
+      "title2",
+      "art-11",
+      "Artículo 11. Consejo Asesor de Medio Ambiente."
+    ],
+    [
+      "BOE-A-2020-2113",
+      "title1",
+      "art-12",
+      "Artículo 12. Créditos ampliables."
     ]
   ],
   "climaticamente": [
@@ -32977,6 +33097,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title5",
+      "art-88",
+      "Artículo 88."
     ]
   ],
   "clasifiquen": [
@@ -33273,6 +33399,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-52-bis",
       "Artículo 52 bis. Trámite ambiental."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-83",
+      "Artículo 83. Mantenimiento de densidades y estándares."
     ]
   ],
   "clasifique": [
@@ -33527,6 +33659,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-90",
       "Artículo 90. Suelo urbano."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title4",
+      "art-113",
+      "Artículo 113. Bienes y recursos integrantes de los patr"
     ]
   ],
   "climaticos": [
@@ -34219,6 +34357,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-5",
       "Artículo 5. Directrices para los instrumentos de protec"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title4",
+      "art-29",
+      "Artículo 29. Ámbito."
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title3",
+      "art-22",
+      "Artículo 22. Presupuestos climáticos sectoriales."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-75",
+      "Artículo 75. Ordenanzas municipales complementarias de "
     ]
   ],
   "cloro": [
@@ -34961,6 +35117,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-40",
       "Artículo 40. Creación, fines y objetivos."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title2",
+      "art-12",
+      "Artículo 12. Consejo Alimentario de Galicia."
     ]
   ],
   "clasica": [
@@ -35299,6 +35461,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-68",
       "Artículo 68. Procedimiento de adopción de medidas defin"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title6",
+      "art-66",
+      "Artículo 66. Fomento de la calidad diferenciada."
     ]
   ],
   "clerigos": [
@@ -35529,6 +35697,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-5",
       "Artículo 5. Agentes del sistema de investigación, desar"
+    ],
+    [
+      "BOE-A-2022-951",
+      "title2",
+      "art-9",
+      "Artículo 9. Órgano de Coordinación de Residuos."
     ]
   ],
   "clinometrico": [
@@ -35767,6 +35941,42 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-18",
       "Artículo 18. Prohibición de acceso al voluntariado a pe"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title6",
+      "art-220",
+      "Artículo 220. Suspensión previa."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title6",
+      "art-221",
+      "Artículo 221. Régimen de legalización de las actuacione"
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines de la ley."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-27",
+      "Artículo 27. Actividad clandestina, oferta ilegal e int"
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-53",
+      "Artículo 53. Las viviendas para uso turístico: concepto"
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title7",
+      "art-94",
+      "Artículo 94. Infracciones graves."
     ]
   ],
   "clausurar": [
@@ -35975,6 +36185,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-54",
       "Artículo 54. Gestión forestal sostenible."
+    ],
+    [
+      "BOE-A-2026-943",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de actuación."
     ]
   ],
   "cl2020m": [
@@ -36155,6 +36371,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-14848",
+      "title4",
+      "art-15",
+      "Artículo 15. Zonas Básicas de Salud."
     ]
   ],
   "climatizado": [
@@ -36201,6 +36423,54 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title7",
       "art-108",
       "Artículo 108. Funciones de la inspección de turismo."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title8",
+      "art-91",
+      "Artículo 91. Funciones de la inspección."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-39",
+      "Artículo 39. Tarifas."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-106",
+      "Artículo 106. Límite específico en caso de actuaciones "
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title6",
+      "art-219",
+      "Artículo 219. Actuaciones clandestinas."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title6",
+      "art-221",
+      "Artículo 221. Régimen de legalización de las actuacione"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title6",
+      "art-223",
+      "Artículo 223. Límites de la legalización."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title6",
+      "art-224",
+      "Artículo 224. Operaciones de restauración de la ordenac"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title6",
+      "art-225",
+      "Artículo 225. Infracciones urbanísticas."
     ]
   ],
   "clasificandolas": [
@@ -36345,6 +36615,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-46",
       "Artículo 46. Reglas de aplicación a las transmisiones i"
+    ],
+    [
+      "BOE-A-2002-977",
+      "title3",
+      "art-30",
+      "Artículo 30. Limitación al derecho de transmisión."
     ]
   ],
   "climatologico": [
@@ -36423,6 +36699,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "cl50": [
@@ -36573,6 +36855,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por la prestación de servicios de aná"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-75",
+      "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "clausure": [
@@ -36925,6 +37219,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "clonacion": [
@@ -37313,6 +37613,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-46",
       "Artículo 46. Infracciones."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title6",
+      "art-220",
+      "Artículo 220. Suspensión previa."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title7",
+      "art-94",
+      "Artículo 94. Infracciones graves."
     ]
   ],
   "cl2006m": [
@@ -37553,6 +37865,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-22",
       "Artículo 22. Modificación de la tasa de gestión final d"
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title5",
+      "art-65",
+      "Artículo 65. Sanciones accesorias."
     ]
   ],
   "climate": [
@@ -37667,6 +37985,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-25",
       "Artículo 25. Comunicaciones."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title8",
+      "art-107",
+      "Artículo 107. Infracciones leves."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title8",
+      "art-108",
+      "Artículo 108. Infracciones graves."
     ]
   ],
   "cloratos": [
@@ -38155,6 +38485,22 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ]
+  ],
+  "cleveland": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
+    ]
+  ],
+  "cloradas": [
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-179",
+      "Artículo 179. Cuota."
     ]
   ]
 };

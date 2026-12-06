@@ -4414,5 +4414,13 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "art-15",
       "Artículo 15. Jóvenes emprendedores."
     ]
+  ],
+  "jomada": [
+    [
+      "BOE-A-2020-615",
+      "title2",
+      "art-138",
+      "Artículo 138. Límites a la contratación de personas tra"
+    ]
   ]
 };

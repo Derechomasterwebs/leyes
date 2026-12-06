@@ -5799,6 +5799,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-12",
       "Artículo 12. Exhumaciones."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title2",
+      "art-5",
+      "Artículo 5. Atribuciones de la consejería competente en"
+    ],
+    [
+      "BOE-A-2025-2146",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios estadísticos."
     ]
   ],
   "etnologico": [
@@ -6395,6 +6407,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-590",
+      "title1",
+      "art-2",
+      "Artículo 2. Factores de riesgo de exclusión cultural."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-72",
+      "Artículo 72. Expresiones no materiales."
     ]
   ],
   "eticos": [
@@ -9549,6 +9573,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 5/1986, de 28 de jul"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones generales."
     ]
   ],
   "etnografico": [
@@ -9965,6 +9995,72 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title6",
       "art-65",
       "Artículo 65. Pesca continental de carácter etnográfico."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title2",
+      "art-9",
+      "Artículo 9. Categorías de bienes."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title2",
+      "art-11",
+      "Artículo 11. Bienes inmuebles: Tipos."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title2",
+      "art-27",
+      "Artículo 27. Catálogos urbanísticos de protección de bi"
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-69",
+      "Artículo 69. Patrimonio Etnográfico."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-70",
+      "Artículo 70. Regímenes de protección."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-71",
+      "Artículo 71. Principios de protección."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-74",
+      "Artículo 74. Protección de elementos de interés etnográ"
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-75",
+      "Artículo 75. Protección de hórreos, paneras y cabazos."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title4",
+      "art-97",
+      "Artículo 97. Enseñanza y formación."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title3",
+      "art-9",
+      "Artículo 9. Deber de preservación y respeto medioambien"
     ]
   ],
   "etias": [
@@ -11189,6 +11285,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-63",
       "Artículo 63. Práctica de la toma de muestras."
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title3",
+      "art-18",
+      "Artículo 18. Fomento de la etiqueta ecológica comunitar"
+    ],
+    [
+      "BOE-A-2022-951",
+      "title6",
+      "art-82",
+      "Artículo 82. Fomento de la utilización de la etiqueta e"
     ]
   ],
   "etnica": [
@@ -11335,6 +11443,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2025-590",
+      "title1",
+      "art-2",
+      "Artículo 2. Factores de riesgo de exclusión cultural."
+    ],
+    [
+      "BOE-A-2010-14848",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
     ]
   ],
   "etnicidad": [
@@ -11591,6 +11711,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-150",
       "Artículo 150. Denuncia."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-43",
+      "Artículo 43. Tarifas."
     ]
   ],
   "etanol": [
@@ -11777,6 +11903,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title5",
       "art-40",
       "Artículo 40. Obligaciones de los gestores de los residu"
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title3",
+      "art-16",
+      "Artículo 16. Obligaciones generales de las personas ope"
     ]
   ],
   "etnia": [
@@ -13305,6 +13437,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-81",
       "Artículo 81. Catálogos."
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-73",
+      "Artículo 73. Centros de investigación y museos etnográf"
     ]
   ],
   "etcs": [
@@ -13377,6 +13515,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-23",
       "Artículo 23. Regulación relativa a los productos de un "
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title7",
+      "art-72",
+      "Artículo 72. Acondicionamiento de las muestras."
     ]
   ],
   "etu": [
@@ -13689,6 +13833,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-4-16",
       "Artículo 4.2-5 Afectación de los ingresos de la tasa po"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-179",
+      "Artículo 179. Cuota."
     ]
   ],
   "etilvainillina": [
@@ -13821,6 +13971,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-6",
       "Artículo 6. Inversiones prioritarias."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title4",
+      "art-28",
+      "Artículo 28. Clasificación de las figuras de promoción "
     ]
   ],
   "etnozootecnia": [

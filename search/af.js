@@ -12603,6 +12603,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-36",
       "Artículo 36. Contenido de los planes sectoriales."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-44",
+      "Artículo 44. Concepto."
     ]
   ],
   "afinidad": [
@@ -15923,6 +15929,36 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-46",
       "Artículo 46. Fondo de Recuperación del Territorio Afect"
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title3",
+      "art-20",
+      "Artículo 20. Suspensión del procedimiento de apremio."
+    ],
+    [
+      "BOE-A-1998-23234",
+      "title5",
+      "art-57",
+      "Artículo 57. Reparos de la Intervención General."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-92",
+      "Artículo 92. Formulación, tramitación y aprobación del "
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title3",
+      "art-27",
+      "Artículo 27. Reclamaciones y recursos."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-23",
+      "Artículo 23. Comunicación previa de cambios no esencial"
     ]
   ],
   "afiliado": [
@@ -16213,6 +16249,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-33",
       "Artículo 33. Elección, nombramiento, incompatibilidades"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-31",
+      "Artículo 31. Otorgamiento de licencias y documentación "
     ]
   ],
   "afianzado": [
@@ -16305,6 +16347,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-20",
       "Artículo 20. Correcciones de valor: pérdida por deterio"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title2",
+      "art-5",
+      "Artículo 5. Sujetos pasivos y responsables."
     ]
   ],
   "afiliadas": [
@@ -16619,6 +16667,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-45",
       "Artículo 45. De la condición de los municipios mineros."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-16",
+      "Artículo 16. Requisitos específicos de las personas ben"
     ]
   ],
   "afirmativo": [
@@ -17071,6 +17125,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title7",
       "art-135",
       "Artículo 135. Forma de expresión del voto."
+    ],
+    [
+      "BOE-A-2022-951",
+      "title4",
+      "art-47",
+      "Artículo 47. Procedimiento de modificación no sustancia"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-93",
+      "Artículo 93. Autorización previa a la formulación del p"
     ]
   ],
   "afectarse": [
@@ -17253,6 +17319,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-30",
       "Artículo 30. Adscripción y mutación demanial."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title5",
+      "art-81",
+      "Artículo 81. Remanentes de Tesorería."
     ]
   ],
   "afiliados": [
@@ -18223,6 +18295,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title7",
       "art-90",
       "Artículo 90. Trámites previos a la investigación de la "
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-30",
+      "Artículo 30. Derechos de las empresas turísticas."
     ]
   ],
   "afronta": [
@@ -19141,6 +19219,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-48",
       "Artículo 48. Aportaciones privadas al Fondo de Recupera"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title3",
+      "art-50",
+      "Artículo 50. Ordenación urbanística."
     ]
   ],
   "afectaran": [
@@ -20363,6 +20447,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-6",
       "Artículo 6. Las prestaciones en materia de salud públic"
+    ],
+    [
+      "BOE-A-2003-13618",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2017-490",
+      "title3",
+      "art-17",
+      "Artículo 17. Definición de situación de vulnerabilidad "
     ]
   ],
   "afloren": [
@@ -20969,6 +21065,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-590",
+      "title2",
+      "art-7",
+      "Artículo 7. Participación activa y autonomía profesiona"
     ]
   ],
   "aforamiento": [
@@ -22591,6 +22693,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-10",
       "Artículo 10. Régimen tarifario del Consorcio de Transpo"
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-70",
+      "Artículo 70. Acampada provisional para eventos."
     ]
   ],
   "afirmada": [
@@ -24709,6 +24817,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title9",
       "art-154",
       "Artículo 154. Declaraciones de alto riesgo de los acont"
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-124",
+      "Artículo 124. Hecho imponible."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title7",
+      "art-127",
+      "Artículo 127. Cuota."
     ]
   ],
   "aficionadas": [
@@ -25489,6 +25609,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-53",
       "Artículo 53. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title8",
+      "art-92",
+      "Artículo 92. Actuación de la inspección."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-43",
+      "Artículo 43. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-60",
+      "Artículo 60. Tipo de gravamen."
     ]
   ],
   "afecciones": [
@@ -26805,6 +26943,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-12",
       "Artículo 12. Incumplimiento de las normas de convivenci"
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title2",
+      "art-10",
+      "Artículo 10. Medidas para el cumplimiento de las obliga"
     ]
   ],
   "afirmativas": [
@@ -27055,6 +27199,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-70",
       "Artículo 70. Afianzamiento de los vínculos con la pobla"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-26",
+      "Artículo 26. Contenido urbanístico de la propiedad del "
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title3",
+      "art-23",
+      "Artículo 23. Consignación y afianzamiento."
     ]
   ],
   "afirma": [
@@ -27797,6 +27953,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title7",
       "art-73",
       "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-1986-23734",
+      "title1",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-171",
+      "Artículo 171. Resolución del convenio del programa de a"
     ]
   ],
   "afianzar": [
@@ -28063,6 +28231,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos generales."
+    ],
+    [
+      "BOE-A-1999-23410",
+      "title4",
+      "art-40",
+      "Artículo 40. Garantía por aval."
+    ],
+    [
+      "BOE-A-1998-23234",
+      "title4",
+      "art-53",
+      "Artículo 53. Los avales. Régimen."
     ]
   ],
   "afinidades": [
@@ -28697,6 +28877,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-10",
       "Artículo 10. Medidas de prevención en el ámbito educati"
+    ],
+    [
+      "BOE-A-2003-13618",
+      "title1",
+      "art-4",
+      "Artículo 4. Situaciones de violencia de género."
     ]
   ],
   "afectivas": [
@@ -29545,6 +29731,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title7",
       "art-75",
       "Artículo 75. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2013-6584",
+      "title3",
+      "art-10",
+      "Artículo 10. Incentivos a la renovación."
     ]
   ],
   "afiliada": [
@@ -30089,6 +30281,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title5",
+      "art-147",
+      "Artículo 147. Cargas de urbanización. Concepto."
     ]
   ],
   "aforaran": [
@@ -30439,6 +30637,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-101",
       "Artículo 101. Responsabilidad social territorial."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-36",
+      "Artículo 36. Clasificación de las empresas turísticas d"
     ]
   ],
   "afianzaren": [
@@ -30737,6 +30941,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title7",
       "art-87",
       "Artículo 87. Supuestos previos."
+    ],
+    [
+      "BOE-A-1985-2431",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "aficionada": [
@@ -30745,6 +30955,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-11-2",
       "Artículo 11. AUT con carácter retroactivo."
+    ],
+    [
+      "BOE-A-2025-590",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2025-590",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
     ]
   ],
   "afrontara": [
@@ -30933,6 +31155,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2026-943",
+      "title1",
+      "art-2",
+      "Artículo 2. Organizaciones del Tercer Sector de Acción "
+    ],
+    [
+      "BOE-A-2026-943",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de actuación."
     ]
   ],
   "afd614": [
@@ -31807,6 +32041,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-80",
       "Artículo 80. Información al Parlamento."
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-22",
+      "Artículo 22. Contenido urbanístico legal de la propieda"
+    ],
+    [
+      "BOE-A-2011-17400",
+      "title2",
+      "art-23",
+      "Artículo 23. Contenido urbanístico legal de la propieda"
     ]
   ],
   "aflorada": [
@@ -31847,6 +32093,14 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-62",
       "Artículo 62. Registros Públicos Municipales de Demandan"
+    ]
+  ],
+  "afluya": [
+    [
+      "BOE-A-2022-18599",
+      "title3",
+      "art-41",
+      "Artículo 41. Devengo."
     ]
   ]
 };

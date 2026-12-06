@@ -6495,6 +6495,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-11",
       "Artículo 11. Adscripción a ramas de conocimiento de las"
+    ],
+    [
+      "BOE-A-2001-10676",
+      "title3",
+      "art-39",
+      "Artículo 39. Expropiación."
     ]
   ],
   "beneficas": [
@@ -6959,6 +6965,30 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-8",
       "Artículo 8. Cuantía."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación de la ley."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title6",
+      "art-72",
+      "Artículo 72. Exenciones."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title4",
+      "art-32",
+      "Artículo 32. Cuantía."
+    ],
+    [
+      "BOE-A-2015-7802",
+      "title10",
+      "art-84",
+      "Artículo 84. Infracciones graves."
     ]
   ],
   "benefico": [
@@ -7279,6 +7309,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title6",
       "art-81",
       "Artículo 81. Decomisos."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title3",
+      "art-26",
+      "Artículo 26. Requisitos de constitución de las empresas"
     ]
   ],
   "becas": [
@@ -10239,6 +10281,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-79",
       "Artículo 79. Prestación de servicios en áreas empresari"
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-21",
+      "Artículo 21. Hecho imponible."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title2",
+      "art-5",
+      "Artículo 5. Sujetos pasivos y responsables."
     ]
   ],
   "beneficiarse": [
@@ -11791,6 +11845,24 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-34",
       "Artículo 34. Deducción por doble imposición."
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title7",
+      "art-105",
+      "Artículo 105. Sanciones."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title5",
+      "art-63",
+      "Artículo 63. Sanciones administrativas."
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-16",
+      "Artículo 16. Requisitos específicos de las personas ben"
     ]
   ],
   "beneficencia": [
@@ -13105,6 +13177,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-4",
       "Artículo 4. Fines y personas beneficiarias."
+    ],
+    [
+      "BOE-A-2022-8187",
+      "title2",
+      "art-40",
+      "Artículo 40. Apertura de datos."
     ]
   ],
   "benefician": [
@@ -13457,6 +13535,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title7",
       "art-95",
       "Artículo 95. Efectos del reconocimiento voluntario de r"
+    ],
+    [
+      "BOE-A-2020-5250",
+      "title5",
+      "art-101",
+      "Artículo 101. Incumplimientos, revocación y reintegro d"
     ]
   ],
   "beber": [
@@ -13851,6 +13935,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-24",
       "Artículo 24. Tasa por publicación de anuncios en el «Bo"
+    ],
+    [
+      "BOE-A-2004-741",
+      "title2",
+      "art-26",
+      "Artículo 26. Hecho imponible."
     ]
   ],
   "beneficiadas": [
@@ -14069,6 +14159,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-32",
       "Artículo 32. Contribuciones especiales."
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title2",
+      "art-25",
+      "Artículo 25. Informe previo a la gestión de las infraes"
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-156-5",
+      "Artículo 156 séptimo. Sujetos pasivos."
     ]
   ],
   "benefactores": [
@@ -14185,6 +14287,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-17",
       "Artículo 17. Deducciones y bonificaciones en la cuota í"
+    ],
+    [
+      "BOE-A-2022-18599",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "beneficos": [
@@ -14265,6 +14373,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2020-11046",
+      "title6",
+      "art-72",
+      "Artículo 72. Exenciones."
     ]
   ],
   "beca": [
@@ -15083,6 +15197,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title9",
       "art-124",
       "Artículo 124. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2017-490",
+      "title2",
+      "art-16",
+      "Artículo 16. Comedores escolares."
     ]
   ],
   "becarios": [
@@ -15471,6 +15591,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2015-945",
+      "title3",
+      "art-45",
+      "Artículo 45. Tipos de gravamen."
     ]
   ],
   "belicismo": [
@@ -15867,6 +15993,24 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-91",
       "Artículo 91. Imposición de las sanciones."
+    ],
+    [
+      "BOE-A-2024-2778",
+      "title8",
+      "art-112",
+      "Artículo 112. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2023-19355",
+      "title6",
+      "art-49",
+      "Artículo 49. Sanciones administrativas."
+    ],
+    [
+      "BOE-A-2016-8346",
+      "title7",
+      "art-99",
+      "Artículo 99. Criterios para la graduación de las sancio"
     ]
   ],
   "beneficiosas": [
@@ -17083,6 +17227,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-7",
       "Artículo 7. Tipos de gravamen en la modalidad de Actos "
+    ],
+    [
+      "BOE-A-2023-10347",
+      "title3",
+      "art-20",
+      "Artículo 20. Compra y contratación pública verde."
     ]
   ],
   "beneficiase": [
@@ -17601,6 +17751,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title9",
+      "art-179",
+      "Artículo 179. Cuota."
     ]
   ],
   "beneficiaros": [
@@ -17839,6 +17995,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
     ]
   ],
   "berd": [
@@ -19031,6 +19193,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2025-8489",
+      "title12",
+      "art-232",
+      "Artículo 232. Tasa T-7. Aparcamiento."
     ]
   ],
   "benalup": [
@@ -19727,6 +19895,46 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-38",
       "Artículo 38. Necesidad de título habilitante."
+    ]
+  ],
+  "betunes": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
+    ]
+  ],
+  "benkelman": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
+    ]
+  ],
+  "bernard": [
+    [
+      "BOE-A-1998-23233",
+      "title3",
+      "art-99",
+      "Artículo 99. Tarifas."
+    ]
+  ],
+  "bene": [
+    [
+      "BOE-A-2020-5250",
+      "title2",
+      "art-9",
+      "Artículo 9. Justificación y pago de las subvenciones."
+    ]
+  ],
+  "bed": [
+    [
+      "BOE-A-2016-8346",
+      "title5",
+      "art-54",
+      "Artículo 54. El alojamiento en habitaciones de vivienda"
     ]
   ]
 };
