@@ -25701,6 +25701,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-7",
       "Artículo 7. Diálogo civil."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title2",
+      "art-16",
+      "Artículo 16. Principios generales."
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title2",
+      "art-22",
+      "Artículo 22. Medidas en materia de consumo."
     ]
   ],
   "ejercerla": [
@@ -26141,6 +26153,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-64",
       "Artículo 64. Iniciativa para el establecimiento de esta"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title6",
+      "art-93",
+      "Artículo 93. Procedimiento."
     ]
   ],
   "ejecutarse": [
@@ -32669,6 +32687,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-70",
+      "Artículo 70. Infraestructuras, obras públicas y servici"
+    ],
+    [
+      "BOE-A-2015-1114",
+      "title2",
+      "art-27",
+      "Artículo 27. Información de las obras públicas."
     ]
   ],
   "ejercerse": [
@@ -37421,6 +37451,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-24",
       "Artículo 24. Funciones."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title5",
+      "art-74",
+      "Artículo 74. Modificación sustancial de actividades."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title7",
+      "art-102",
+      "Artículo 102. Ejecución subsidiaria de medidas preventi"
     ]
   ],
   "ejecutando": [
@@ -37747,6 +37789,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-88",
       "Artículo 88. Órganos de gobierno y representación."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-6",
+      "Artículo 6. Modificaciones sobre régimen de suelo."
     ]
   ],
   "ejecutase": [
@@ -38983,6 +39031,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-6",
       "Artículo 6. Estrategia catalana para el empleo."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
     ]
   ],
   "ejecute": [
@@ -41869,6 +41923,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-61",
       "Artículo 61. Acciones de responsabilidad."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title7",
+      "art-73",
+      "Artículo 73."
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "ejerciten": [
@@ -42675,6 +42741,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title10",
       "art-135",
       "Artículo 135. Servicios especiales."
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title4",
+      "art-28",
+      "Artículo 28. Consulta a los Comités de Ética Asistencia"
     ]
   ],
   "ejercerlo": [
@@ -43015,6 +43087,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-1",
       "Artículo 1. Ley 7/2007, de 9 de julio, de Gestión Integ"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title2",
+      "art-21",
+      "Artículo 21. Definiciones."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title2",
+      "art-41",
+      "Artículo 41. Relación entre la evaluación ambiental est"
     ]
   ],
   "ejecutoria": [
@@ -43791,6 +43881,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-47",
       "Artículo 47. Derechos individuales ejercidos colectivam"
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title5",
+      "art-52",
+      "Artículo 52. Creación del artículo 19 ter de la Ley 5/2"
     ]
   ],
   "ejemplaridad": [
@@ -44111,6 +44207,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-67",
       "Artículo 67. Deberes. Código de conducta."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title4",
+      "art-46",
+      "Artículo 46. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2015-184",
+      "title6",
+      "art-52",
+      "Artículo 52. Principios éticos y de actuación."
     ]
   ],
   "ejercientes": [
@@ -45811,6 +45919,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-5",
       "Artículo 5. Derechos de los usuarios."
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title4",
+      "art-28",
+      "Artículo 28. Derechos de las personas usuarias."
     ]
   ],
   "ejercitarlo": [
@@ -45927,6 +46041,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-79",
       "Artículo 79. Coordinación de los procedimientos de auto"
+    ],
+    [
+      "BOE-A-2015-683",
+      "title4",
+      "art-26",
+      "Artículo 26. Derechos de adquisición preferente."
     ]
   ],
   "ejercitase": [
@@ -46457,6 +46577,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title8",
       "art-161",
       "Artículo 161. Procedimiento."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-28",
+      "Artículo 28. Otras medidas de simplificación administra"
     ]
   ],
   "ejecutaba": [
@@ -48423,6 +48549,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-54",
       "Artículo 54. Responsables."
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title2",
+      "art-14",
+      "Artículo 14. Promoción de las obras e interpretaciones "
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title2",
+      "art-19",
+      "Artículo 19. Promoción y protección de artistas, intérp"
     ]
   ],
   "ejecutorio": [
@@ -48661,6 +48799,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-32",
       "Artículo 32. Listado de Hábitats Naturales de Interés d"
+    ],
+    [
+      "BOE-A-2015-682",
+      "title3",
+      "art-12",
+      "Artículo 12. Paisajes relevantes."
     ]
   ],
   "ejercerian": [
@@ -48929,6 +49073,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-10",
       "Artículo 10. Otros órganos competentes en materia de fu"
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-21",
+      "Artículo 21. Protección de la legalidad."
     ]
   ],
   "ejecutor": [
@@ -51933,6 +52083,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-53-ter",
       "Artículo 53 ter. Cesión de los derechos de adquisición "
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title2",
+      "art-16",
+      "Artículo 16. Principios generales."
     ]
   ],
   "ejercitante": [
@@ -52163,6 +52319,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-224",
       "Artículo 224. Sociedad mercantil."
+    ],
+    [
+      "BOE-A-2015-683",
+      "title4",
+      "art-26",
+      "Artículo 26. Derechos de adquisición preferente."
     ]
   ],
   "ejercieran": [
@@ -52347,6 +52509,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-58",
       "Artículo 58. Derechos de participación y colaboración e"
+    ],
+    [
+      "BOE-A-2015-682",
+      "title3",
+      "art-18",
+      "Artículo 18. Proyectos de actuación paisajística."
     ]
   ],
   "ejercitan": [

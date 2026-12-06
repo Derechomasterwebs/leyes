@@ -235,6 +235,12 @@ window.BOE_SEARCH_SHARDS["oj"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "ojiva": [

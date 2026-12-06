@@ -439,6 +439,18 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title2",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-5",
+      "Artículo 5. Contenido de los planes insulares de ordena"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificaciones al régimen de suelos rústic"
     ]
   ],
   "eolicidad": [
@@ -943,6 +955,12 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title2",
       "art-19",
       "Artículo 19. Criterios para la conservación del paisaje"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title10",
+      "art-93",
+      "Artículo 93."
     ]
   ],
   "eolicas": [
@@ -1101,6 +1119,12 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title2",
       "art-20",
       "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title10",
+      "art-93",
+      "Artículo 93."
     ]
   ],
   "eod": [
@@ -1573,6 +1597,12 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title2",
       "art-35",
       "Artículo 35. Modificación de la Ley 8/2009, de 22 de di"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title10",
+      "art-93",
+      "Artículo 93."
     ]
   ],
   "eot": [

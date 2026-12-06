@@ -19359,6 +19359,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title5",
       "art-78",
       "Artículo 78. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title2",
+      "art-41",
+      "Artículo 41. Suspensión de las actuaciones."
     ]
   ],
   "efectuadas": [
@@ -23883,6 +23889,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title5",
       "art-39",
       "Artículo 39. Elementos conmemorativos y actos contrario"
+    ],
+    [
+      "BOE-A-2014-13185",
+      "title2",
+      "art-8",
+      "Artículo 8. El Consejo de Dirección."
     ]
   ],
   "eficazmente": [
@@ -24731,6 +24743,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-10",
       "Artículo 10. Medidas contra la transfobia."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos para la creación."
     ]
   ],
   "eficientes": [
@@ -26581,6 +26599,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-19",
       "Artículo 19. Derechos de los miembros del Consejo de Ca"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-2",
+      "Artículo 2. Impuesto sobre la renta de las personas fís"
     ]
   ],
   "efectuo": [
@@ -27449,6 +27473,24 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-29",
       "Artículo 29. Fijación singular de la base imponible y d"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title5",
+      "art-32",
+      "Artículo 32. Municipios."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title6",
+      "art-47",
+      "Artículo 47. Infracciones."
     ]
   ],
   "efluentes": [
@@ -27895,6 +27937,24 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-8",
       "Artículo 8. Competencias de los Municipios."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title10",
+      "art-74",
+      "Artículo 74. Protección de instalaciones."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title4",
+      "art-17",
+      "Artículo 17. Garantía en relación con las aguas residua"
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title4",
+      "art-18",
+      "Artículo 18. Sustitución de los municipios por la Comun"
     ]
   ],
   "efectuarle": [

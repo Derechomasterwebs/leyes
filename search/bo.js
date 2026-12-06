@@ -10975,6 +10975,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-30",
       "Artículo 30. Causas de inadmisión."
+    ],
+    [
+      "BOE-A-2015-1114",
+      "title3",
+      "art-43",
+      "Artículo 43. Inadmisión de solicitudes."
     ]
   ],
   "borrara": [
@@ -13195,6 +13201,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title8",
       "art-131",
       "Artículo 131. Objeto."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title28",
+      "art-173",
+      "Artículo 173."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title28",
+      "art-174",
+      "Artículo 174."
     ]
   ],
   "bocas": [
@@ -13383,6 +13401,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-32",
       "Artículo 32. Área industrial consolidada."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-25",
+      "Artículo 25. Supuestos de no sujeción y exenciones."
     ]
   ],
   "bonificada": [
@@ -16247,6 +16271,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "bombeos": [
@@ -17103,6 +17133,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-11",
+      "Artículo 11. Exenciones y bonificaciones en tasas auton"
     ]
   ],
   "bonn": [
@@ -17529,6 +17565,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-22",
       "Artículo 22. Limitaciones a la promoción de bebidas alc"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificaciones al régimen de suelos rústic"
     ]
   ],
   "bolsos": [
@@ -17853,6 +17895,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-56",
       "Artículo 56. Equipaje de mano."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-11",
+      "Artículo 11. Exenciones y bonificaciones en tasas auton"
     ]
   ],
   "boyas": [
@@ -18783,6 +18831,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-28",
+      "Artículo 28. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-43",
+      "Artículo 43. Cuota tributaria y tipos de gravamen."
     ]
   ],
   "bolonia": [
@@ -19995,6 +20055,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-11",
       "Artículo 11. Tipo de gravamen aplicable en los juegos d"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-4",
+      "Artículo 4. Tasa fiscal sobre el juego."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title14",
+      "art-124",
+      "Artículo 124."
     ]
   ],
   "bocadillos": [
@@ -20297,6 +20369,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-59",
       "Artículo 59. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-4",
+      "Artículo 4. Territorio."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-16",
+      "Artículo 16. Sistemas territoriales ambientales vincula"
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-5",
+      "Artículo 5. Actuaciones de rehabilitación, regeneración"
     ]
   ],
   "bordillo": [
@@ -21527,6 +21617,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title9",
       "art-148",
       "Artículo 148. Equipamientos deportivos."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title28",
+      "art-170",
+      "Artículo 170."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title28",
+      "art-172",
+      "Artículo 172."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title28",
+      "art-173",
+      "Artículo 173."
     ]
   ],
   "borrado": [
@@ -24233,6 +24341,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-9",
       "Artículo 9. Funciones."
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title3",
+      "art-25",
+      "Artículo 25. Reconocimiento como gran mecenas."
     ]
   ],
   "bondadosa": [
@@ -24651,6 +24765,14 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title9",
       "art-49",
       "Artículo 49. Medios de transporte público."
+    ]
+  ],
+  "bossost": [
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-4",
+      "Artículo 4. Territorio."
     ]
   ]
 };

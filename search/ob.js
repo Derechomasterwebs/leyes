@@ -17967,6 +17967,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-25",
       "Artículo 25. Acceso a la información."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title4",
+      "art-42",
+      "Artículo 42. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title4",
+      "art-59",
+      "Artículo 59. Clasificación de ilícitos urbanísticos."
     ]
   ],
   "obstaculizar": [
@@ -29341,6 +29353,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-1114",
+      "title1",
+      "art-8",
+      "Artículo 8. Derechos y obligaciones."
+    ],
+    [
+      "BOE-A-2015-184",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-9898",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "obstaculos": [
@@ -37173,6 +37203,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-21",
       "Artículo 21. Denegación de la licencia comercial."
+    ],
+    [
+      "BOE-A-2015-472",
+      "title5",
+      "art-37",
+      "Artículo 37. Graduación de las sanciones."
     ]
   ],
   "objetividad": [
@@ -43747,6 +43783,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-15",
       "Artículo 15. Departamentos de la Administración general"
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos de las personas en situaciones de"
     ]
   ],
   "objetiva": [
@@ -48927,6 +48969,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-12",
       "Artículo 12. Productos o servicios accesorios."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title4",
+      "art-18",
+      "Artículo 18. Naturaleza."
     ]
   ],
   "objeciones": [
@@ -54241,6 +54289,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-24",
       "Artículo 24. Funciones."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title13",
+      "art-94",
+      "Artículo 94. Inspección en materia de aguas."
     ]
   ],
   "obli": [
@@ -55885,6 +55939,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-19",
       "Artículo 19. Obligaciones de las personas profesionales"
+    ],
+    [
+      "BOE-A-2015-186",
+      "title7",
+      "art-99",
+      "Artículo 99. Denuncia de deficiencias en funcionamiento"
     ]
   ],
   "obre": [
@@ -59407,6 +59467,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-38",
       "Artículo 38. Estatuto general de las personas usuarias:"
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title4",
+      "art-49",
+      "Artículo 49. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-13629",
+      "title9",
+      "art-29",
+      "Artículo 29. Infracciones."
     ]
   ],
   "obrase": [
@@ -61303,6 +61375,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-4",
       "Artículo 4. Reconocimiento de los órganos de gestión."
+    ],
+    [
+      "BOE-A-2015-184",
+      "title2",
+      "art-17",
+      "Artículo 17. Información sobre contratos y convenios."
     ]
   ],
   "observaren": [
@@ -61635,6 +61713,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-70",
       "Artículo 70. Código ético."
+    ],
+    [
+      "BOE-A-2015-184",
+      "title6",
+      "art-52",
+      "Artículo 52. Principios éticos y de actuación."
     ]
   ],
   "obligandose": [
@@ -62359,6 +62443,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-38",
       "Artículo 38. Ventas de saldo."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-4",
+      "Artículo 4. Objetivos de la actividad urbanística públi"
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-5",
+      "Artículo 5. Actuaciones de rehabilitación, regeneración"
     ]
   ],
   "obliterados": [
@@ -63441,6 +63537,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-126",
       "Artículo 126. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-11",
+      "Artículo 11. Señales y elementos verticales."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-13",
+      "Artículo 13. Otros elementos de mobiliario urbano."
     ]
   ],
   "obtuvo": [
@@ -66335,6 +66443,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title14",
       "art-53",
       "Artículo 53."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title5",
+      "art-50",
+      "Artículo 50. Votación por medios electrónicos de forma "
     ]
   ],
   "obligacionistas": [
@@ -67521,6 +67635,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-4",
       "Artículo 4. Pactos en previsión de ruptura de la conviv"
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title3",
+      "art-26",
+      "Artículo 26. Derechos de adquisición preferente: tanteo"
     ]
   ],
   "obtienen": [
@@ -68929,6 +69049,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-33",
       "Artículo 33. Espectáculos y actividades en espacios abi"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title2",
+      "art-42",
+      "Artículo 42. Procedimiento voluntario de evaluación de "
+    ],
+    [
+      "BOE-A-2015-186",
+      "title7",
+      "art-96",
+      "Artículo 96. Facultades del personal inspector."
+    ],
+    [
+      "BOE-A-2014-9898",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
     ]
   ],
   "objetivadas": [
@@ -70425,6 +70563,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-321",
       "Artículo 321. Título de inscripción."
+    ],
+    [
+      "BOE-A-2015-184",
+      "title2",
+      "art-21",
+      "Artículo 21. Apertura de datos y condiciones de reutili"
     ]
   ],
   "obligacional": [
@@ -70517,6 +70661,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-161",
       "Artículo 161. Tipología y denominación."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title4",
+      "art-31",
+      "Artículo 31. Procedimiento sancionador."
     ]
   ],
   "obviar": [
@@ -71535,6 +71685,30 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-35",
       "Artículo 35. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2015-472",
+      "title5",
+      "art-33",
+      "Artículo 33. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title8",
+      "art-105",
+      "Artículo 105. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-8899",
+      "title4",
+      "art-26",
+      "Artículo 26. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title5",
+      "art-51",
+      "Artículo 51. Infracciones administrativas."
     ]
   ],
   "observadora": [
@@ -72669,6 +72843,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-5",
       "Artículo 5. Entidades locales autónomas beneficiarias."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title4",
+      "art-43",
+      "Artículo 43. Intervención de la Sindicatura de Cuentas."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-32",
+      "Artículo 32. Cuota tributaria."
     ]
   ],
   "obstativo": [
@@ -73649,6 +73835,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-8",
       "Artículo 8. Contraposición de intereses."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title3",
+      "art-18",
+      "Artículo 18. Pérdida de la condición de perro de asiste"
     ]
   ],
   "obtenerlo": [
@@ -74265,6 +74457,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-123",
       "Artículo 123. Funciones de los liquidadores."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificaciones al régimen de suelos rústic"
     ]
   ],
   "observo": [
@@ -74385,6 +74583,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-58",
       "Artículo 58. Prestaciones complementarias."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-9",
+      "Artículo 9. Planeamiento general municipal. Objeto, det"
     ]
   ],
   "observarsen": [
@@ -76609,6 +76813,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-54",
       "Artículo 54. Deberes."
+    ],
+    [
+      "BOE-A-2015-1114",
+      "title3",
+      "art-44",
+      "Artículo 44. Remisión de la solicitud al órgano compete"
     ]
   ],
   "observable": [
@@ -77473,6 +77683,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "obstruyese": [
@@ -77615,6 +77831,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-18",
       "Artículo 18. Deberes con respecto a la limitación del e"
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title3",
+      "art-21",
+      "Artículo 21. Deberes respecto a la adecuación del esfue"
     ]
   ],
   "obte": [

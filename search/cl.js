@@ -20091,6 +20091,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos de la política de servicios socia"
+    ],
+    [
+      "BOE-A-2015-468",
+      "title2",
+      "art-8",
+      "Artículo 8. Junta Electoral."
     ]
   ],
   "clave": [
@@ -21229,6 +21235,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-102",
       "Artículo 102. Medidas de discriminación positiva."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "claras": [
@@ -21651,6 +21663,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-6",
       "Artículo 6. Obligaciones de transparencia."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-12",
+      "Artículo 12. Tasa por prestaciones de servicios faculta"
+    ],
+    [
+      "BOE-A-2015-1114",
+      "title1",
+      "art-7",
+      "Artículo 7. Obligación de transparencia."
+    ],
+    [
+      "BOE-A-2015-184",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones de publicidad activa."
     ]
   ],
   "clasificaciones": [
@@ -25865,6 +25895,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-10",
       "Artículo 10. Derecho al rechazo y a la retirada de una "
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title2",
+      "art-13",
+      "Artículo 13. Limitaciones al derecho de acceso."
     ]
   ],
   "claro": [
@@ -28205,6 +28241,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-2",
+      "Artículo 2. Impuesto sobre la renta de las personas fís"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-78",
+      "Artículo 78. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-11",
+      "Artículo 11. Exenciones y bonificaciones en tasas auton"
     ]
   ],
   "clinicas": [
@@ -34611,6 +34665,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-72",
       "Artículo 72. Zonificación de los espacios naturales pro"
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title5",
+      "art-61",
+      "Artículo 61. Modificación del artículo 120 de la Ley 5/"
     ]
   ],
   "clasifique": [
@@ -35689,6 +35749,36 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-1",
       "Artículo 1. Ley 7/2007, de 9 de julio, de Gestión Integ"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title2",
+      "art-24",
+      "Artículo 24. Estudio ambiental estratégico."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title2",
+      "art-32",
+      "Artículo 32. Estudio de impacto ambiental."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title2",
+      "art-15",
+      "Artículo 15. Estudio ambiental estratégico."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title2",
+      "art-27",
+      "Artículo 27. Estudio de impacto ambiental."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title2",
+      "art-37",
+      "Artículo 37. Evaluación de impacto ambiental simplifica"
     ]
   ],
   "cloro": [
@@ -36503,6 +36593,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-24",
+      "Artículo 24. Composición."
     ]
   ],
   "clasica": [
@@ -37011,6 +37107,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-11",
       "Artículo 11. Derecho de acceso a lugares y espacios pri"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-57",
+      "Artículo 57. Deportes y ocio."
     ]
   ],
   "clasificando": [
@@ -37061,6 +37163,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-18",
       "Artículo 18. Plan de Zona de Protección Agraria."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title11",
+      "art-95",
+      "Artículo 95."
     ]
   ],
   "clon": [
@@ -37251,6 +37359,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-21",
       "Artículo 21. Medidas de consolidación de la actividad e"
+    ],
+    [
+      "BOE-A-2014-9960",
+      "title3",
+      "art-28",
+      "Artículo 28. Contenido del Plan Director de Promoción I"
     ]
   ],
   "clinometrico": [
@@ -38801,6 +38915,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title18",
       "art-46-5",
       "Artículo 46. Condiciones para la realización de captaci"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-13",
+      "Artículo 13. Período impositivo y devengo."
     ]
   ],
   "clienta": [
@@ -39153,6 +39273,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-13",
       "Artículo 13. Deberes de los profesionales sanitarios en"
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title3",
+      "art-18",
+      "Artículo 18. Deberes respecto a la toma de decisiones c"
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title3",
+      "art-20",
+      "Artículo 20. Deberes respecto a las personas que puedan"
     ]
   ],
   "cloracion": [
@@ -39923,6 +40055,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-61",
       "Artículo 61. Depósito de documentos."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-12",
+      "Artículo 12. Hecho imponible."
     ]
   ],
   "climate": [
@@ -40295,6 +40433,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-20",
       "Artículo 20. Infracciones."
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title4",
+      "art-27",
+      "Artículo 27. Clasificación de las infracciones."
     ]
   ],
   "cl2008m": [
@@ -40683,6 +40827,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-27",
       "Artículo 27. Apoyo a la familia y personas cuidadoras."
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title4",
+      "art-25",
+      "Artículo 25. Apoyo a la familia y personas cuidadoras."
     ]
   ],
   "clientelismo": [

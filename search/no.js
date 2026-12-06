@@ -13429,6 +13429,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-89",
       "Artículo 89. Árboles notables."
+    ],
+    [
+      "BOE-A-2014-13367",
+      "title2",
+      "art-17",
+      "Artículo 17. Consejo de Acción Exterior y de Relaciones"
     ]
   ],
   "notorio": [
@@ -25777,6 +25783,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-99",
       "Artículo 99. Reglas generales para las adquisiciones a "
+    ],
+    [
+      "BOE-A-2015-186",
+      "title7",
+      "art-99",
+      "Artículo 99. Denuncia de deficiencias en funcionamiento"
     ]
   ],
   "notaria": [
@@ -30097,6 +30109,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-42",
       "Artículo 42. De las armas, municiones, calibres y dispo"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title17",
+      "art-137",
+      "Artículo 137. Periodo nocturno, personal nocturno y sus"
     ]
   ],
   "noche": [
@@ -30603,6 +30621,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-83",
       "Artículo 83. Autorización de centros y servicios."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-44",
+      "Artículo 44."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title2",
+      "art-18",
+      "Artículo 18. Duración de la campaña electoral."
+    ],
+    [
+      "BOE-A-2014-13369",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Orden de la Consejería d"
     ]
   ],
   "normalmente": [
@@ -42481,6 +42523,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-16",
       "Artículo 16. Derechos de las personas consumidoras y us"
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title2",
+      "art-5",
+      "Artículo 5. Documentos de titularidad pública."
     ]
   ],
   "nombren": [
@@ -47995,6 +48043,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-39",
       "Artículo 39. Viviendas para la promoción de la autonomí"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-6",
+      "Artículo 6. Impuesto sobre la contaminación atmosférica"
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-41",
+      "Artículo 41. Actividades deportivas."
     ]
   ],
   "nominados": [
@@ -49127,6 +49187,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-97",
       "Artículo 97. Propuestas no decisorias."
+    ],
+    [
+      "BOE-A-2015-472",
+      "title5",
+      "art-23",
+      "Artículo 23. Alcance y contenido de la potestad inspect"
+    ],
+    [
+      "BOE-A-2015-472",
+      "title5",
+      "art-34",
+      "Artículo 34. Infracciones graves."
     ]
   ],
   "notifican": [
@@ -53033,6 +53105,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-2",
+      "Artículo 2. Impuesto sobre la renta de las personas fís"
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title4",
+      "art-32",
+      "Artículo 32. Requisitos de las entregas de importes din"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title2",
+      "art-50",
+      "Artículo 50."
     ]
   ],
   "noniesdecies": [
@@ -54281,6 +54371,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-14-2",
       "Artículo 14 nonies. Deducción por la obtención de subve"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-2014-13369",
+      "title2",
+      "art-10-2",
+      "Articulo 10 nonies. Acto de seguimiento e impulso de lo"
     ]
   ],
   "novovicies": [
@@ -54527,6 +54629,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "articulo-ciento-doce",
       "Artículo ciento doce."
+    ],
+    [
+      "BOE-A-2015-472",
+      "title5",
+      "art-37",
+      "Artículo 37. Graduación de las sanciones."
     ]
   ],
   "nominativa": [
@@ -54811,6 +54919,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-35",
       "Artículo 35. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-73",
+      "Artículo 73. Sección comerciantes ambulantes."
+    ],
+    [
+      "BOE-A-2015-1112",
+      "title3",
+      "art-11",
+      "Artículo 11. Medios económicos."
     ]
   ],
   "notoria": [
@@ -57579,6 +57699,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-56",
       "Artículo 56. Intervención administrativa."
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-7",
+      "Artículo 7. Cooperación."
     ]
   ],
   "nombro": [
@@ -61269,6 +61395,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title10",
       "art-183",
       "Artículo 183. Procedimiento arbitral en vía de recurso."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title2",
+      "art-32",
+      "Artículo 32. Instrucción y análisis técnico del expedie"
     ]
   ],
   "notificarla": [
@@ -61559,6 +61691,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-27",
       "Artículo 27. De los cotos privados de caza."
+    ],
+    [
+      "BOE-A-2015-683",
+      "title2",
+      "art-12",
+      "Artículo 12. Calificación de las viviendas protegidas."
     ]
   ],
   "nocivos": [
@@ -65467,6 +65605,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-83",
       "Artículo 83. Cese en la situación de riesgo."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title4",
+      "art-68",
+      "Artículo 68. Cese definitivo de la actividad y cierre d"
     ]
   ],
   "notarialmente": [
@@ -66103,6 +66247,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-24",
       "Artículo 24. Funciones de las escalas."
+    ],
+    [
+      "BOE-A-2015-1114",
+      "title3",
+      "art-39",
+      "Artículo 39. Acceso parcial."
     ]
   ],
   "notificarle": [
@@ -67467,6 +67617,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-44",
       "Artículo 44. Competencias de inspección y sanción."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title4",
+      "art-42",
+      "Artículo 42. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title5",
+      "art-71",
+      "Artículo 71. Actividades sometidas a licencia ambiental"
     ]
   ],
   "novedad": [
@@ -67861,6 +68023,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores del Sistema Público de "
+    ],
+    [
+      "BOE-A-2014-13629",
+      "title6",
+      "art-16",
+      "Artículo 16. Observatorio Extremeño de la Accesibilidad"
     ]
   ],
   "nociones": [
@@ -68141,6 +68309,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición de Punto de Encuentro Familiar."
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title2",
+      "art-18",
+      "Artículo 18. Medidas en materia de servicios sociales."
     ]
   ],
   "notificarselo": [
@@ -68563,6 +68737,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-43",
       "Artículo 43. De las prohibiciones y limitaciones en ben"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title17",
+      "art-137",
+      "Artículo 137. Periodo nocturno, personal nocturno y sus"
     ]
   ],
   "novatorios": [
@@ -68779,6 +68959,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-5",
       "Artículo 5. Valores límite de emisión y Plan nacional d"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-6",
+      "Artículo 6. Impuesto sobre la contaminación atmosférica"
     ]
   ],
   "noroeste": [
@@ -70671,6 +70857,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-5",
       "Artículo 5. Delimitación de funciones y colaboración."
+    ],
+    [
+      "BOE-A-2014-9960",
+      "title3",
+      "art-26",
+      "Artículo 26. Objetivos de la política de promoción indu"
     ]
   ],
   "notificadores": [
@@ -71241,6 +71433,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-12",
+      "Artículo 12. Tasa por prestaciones de servicios faculta"
     ]
   ],
   "normalizadamente": [
@@ -72863,6 +73061,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-62",
+      "Artículo 62. Patrimonio y recursos naturales."
     ]
   ],
   "noge": [

@@ -241,6 +241,18 @@ window.BOE_SEARCH_SHARDS["hm"] = {
       "title4",
       "art-4-8",
       "Artículo 4.1-8 Determinación del precio básico (Pb) de "
+    ],
+    [
+      "BOE-A-2015-185",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho de los aragoneses a una política a"
     ]
   ],
   "hmpao": [

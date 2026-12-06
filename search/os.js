@@ -7355,6 +7355,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title3",
+      "art-47",
+      "Artículo 47. Colaborador con el medio físico."
     ]
   ],
   "ostentaria": [
@@ -7499,6 +7505,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-10",
       "Artículo 10. Pérdida de la condición de miembro del ple"
+    ],
+    [
+      "BOE-A-2014-13629",
+      "title8",
+      "art-23",
+      "Artículo 23. Composición del Consejo Extremeño para la "
     ]
   ],
   "ostentadas": [
@@ -9727,6 +9739,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "oseo": [
@@ -10363,6 +10381,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "osakidetza": [
@@ -10565,6 +10589,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "osteocalcina": [

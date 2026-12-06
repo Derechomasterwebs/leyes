@@ -6567,6 +6567,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-7",
       "Artículo 7. El pleno."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title8",
+      "art-83",
+      "Artículo 83."
     ]
   ],
   "elaborando": [
@@ -7205,6 +7211,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-32",
       "Artículo 32. Suspensión y disolución de los órganos de "
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title3",
+      "art-18",
+      "Artículo 18. Deberes respecto a la toma de decisiones c"
+    ],
+    [
+      "BOE-A-2015-184",
+      "title2",
+      "art-26",
+      "Artículo 26. Procedimiento de acceso."
+    ],
+    [
+      "BOE-A-2015-184",
+      "title6",
+      "art-56",
+      "Artículo 56. Gobierno en funciones."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-5",
+      "Artículo 5. Actuaciones de rehabilitación, regeneración"
     ]
   ],
   "elaboracion": [
@@ -29157,6 +29187,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-7",
       "Artículo 7. El pleno."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-57",
+      "Artículo 57. Pleno de las cámaras."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title8",
+      "art-83",
+      "Artículo 83."
     ]
   ],
   "electorales": [
@@ -35659,6 +35701,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title12",
       "art-181",
       "Artículo 181. Vacantes."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-41",
+      "Artículo 41. Elección del síndico."
     ]
   ],
   "electos": [
@@ -38443,6 +38491,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-40",
       "Artículo 40. Consumo de tabaco."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-11",
+      "Artículo 11. Exenciones y bonificaciones en tasas auton"
     ]
   ],
   "elabora": [
@@ -39045,6 +39099,36 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-7",
       "Artículo 7. Plan de desarrollo de las políticas de empl"
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title6",
+      "art-81",
+      "Artículo 81. Información sobre discapacidad."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title2",
+      "art-21",
+      "Artículo 21. Definiciones."
+    ],
+    [
+      "BOE-A-2015-1114",
+      "title3",
+      "art-43",
+      "Artículo 43. Inadmisión de solicitudes."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title2",
+      "art-6",
+      "Artículo 6. Censo electoral."
+    ],
+    [
+      "BOE-A-2014-13367",
+      "title2",
+      "art-15",
+      "Artículo 15. Plan estratégico de acción exterior y de r"
     ]
   ],
   "elevada": [
@@ -41275,6 +41359,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-68",
       "Artículo 68. Composición."
+    ],
+    [
+      "BOE-A-2015-2743",
+      "title2",
+      "art-14",
+      "Artículo 14. Definición y composición de la Comisión de"
     ]
   ],
   "electricidad": [
@@ -43369,6 +43459,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-12",
       "Artículo 12. Comisión de Dirección."
+    ],
+    [
+      "BOE-A-2015-472",
+      "title4",
+      "art-20",
+      "Artículo 20. Colaboración con el Protectorado y con el "
+    ],
+    [
+      "BOE-A-2015-679",
+      "title1",
+      "art-10",
+      "Artículo 10. Comisiones de estudio."
     ]
   ],
   "elegible": [
@@ -44999,6 +45101,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-24",
       "Artículo 24. Modificación de la Ley 8/2006, de 16 de no"
+    ],
+    [
+      "BOE-A-2015-1112",
+      "title2",
+      "art-10",
+      "Artículo 10. Evaluación."
     ]
   ],
   "elevado": [
@@ -47365,6 +47473,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-3-bis",
       "Artículo 3 bis. Vocales electivos."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title3",
+      "art-59",
+      "Artículo 59. El Consejo Rector."
     ]
   ],
   "elaborarlo": [
@@ -52203,6 +52317,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-17",
       "Artículo 17. Instrumentos participativos."
+    ],
+    [
+      "BOE-A-2015-683",
+      "title4",
+      "art-22",
+      "Artículo 22. Control de la transmisión y ocupación de v"
     ]
   ],
   "elevando": [
@@ -52589,6 +52709,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-12",
       "Artículo 12. Órgano de administración."
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-25",
+      "Artículo 25. Funciones."
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-26",
+      "Artículo 26. El Consejo de Informativos."
     ]
   ],
   "electas": [
@@ -53301,6 +53433,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-12",
       "Artículo 12. Pérdida de la condición de miembro del Ple"
+    ],
+    [
+      "BOE-A-2015-184",
+      "title6",
+      "art-54",
+      "Artículo 54. Imputados por delitos de corrupción."
     ]
   ],
   "eliminatorias": [
@@ -56147,6 +56285,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title3",
+      "art-34",
+      "Artículo 34. Duración de las medidas."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title5",
+      "art-71",
+      "Artículo 71. Actividades sometidas a licencia ambiental"
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificaciones sobre planeamiento urbanísti"
     ]
   ],
   "eliminando": [
@@ -56707,6 +56863,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-4",
       "Artículo 4. Líneas de actuación de los poderes públicos"
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title4",
+      "art-60",
+      "Artículo 60. Garantías del derecho."
     ]
   ],
   "elegibilidad": [
@@ -57665,6 +57827,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-4",
       "Artículo 4. Información empresarial."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title5",
+      "art-51",
+      "Artículo 51. Modificación del artículo 19 bis de la Ley"
     ]
   ],
   "elevadas": [
@@ -58297,6 +58465,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-17",
       "Artículo 17. Grandes superficies comerciales."
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-9",
+      "Artículo 9. Pluralismo y derecho de acceso."
     ]
   ],
   "eliminarse": [
@@ -58485,6 +58659,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-20",
       "Artículo 20. Medición y análisis normativo de cargas ad"
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title3",
+      "art-19",
+      "Artículo 19. La evaluación, selección y eliminación de "
     ]
   ],
   "elevandose": [
@@ -58625,6 +58805,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-8",
       "Artículo 8. Documentación."
+    ],
+    [
+      "BOE-A-2014-10745",
+      "title4",
+      "art-13",
+      "Artículo 13. Revisión del modelo de financiación."
     ]
   ],
   "elcano": [
@@ -58863,6 +59049,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-81",
       "Artículo 81. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title2",
+      "art-12",
+      "Artículo 12. Actuaciones de protección."
     ]
   ],
   "electroliticos": [
@@ -62489,6 +62681,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-46",
       "Artículo 46. Modificación de la Ley 6/2002, de 18 de oc"
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-11",
+      "Artículo 11. Exenciones y bonificaciones en tasas auton"
     ]
   ],
   "elprimer": [
@@ -65285,6 +65483,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-27",
       "Artículo 27. Derecho de sufragio pasivo."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title2",
+      "art-8",
+      "Artículo 8. Junta Electoral."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title5",
+      "art-45",
+      "Artículo 45. Votación electrónica."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title5",
+      "art-49",
+      "Artículo 49. Votación por medios electrónicos de forma "
+    ],
+    [
+      "BOE-A-2015-468",
+      "title5",
+      "art-50",
+      "Artículo 50. Votación por medios electrónicos de forma "
     ]
   ],
   "elisa": [
@@ -65495,6 +65717,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-35",
       "Artículo 35. Subvenciones electorales."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-56",
+      "Artículo 56. Demarcaciones territoriales de las cámaras"
     ]
   ],
   "elimina": [
@@ -65755,6 +65983,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-3",
       "Artículo 3. Impuesto sobre transmisiones patrimoniales "
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title5",
+      "art-46",
+      "Artículo 46. Garantías del sistema de voto electrónico."
     ]
   ],
   "eligio": [
@@ -66369,6 +66609,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-44",
       "Artículo 44. Líneas de transporte y distribución de ene"
+    ],
+    [
+      "BOE-A-2014-9960",
+      "title2",
+      "art-5",
+      "Artículo 5. Finalidad."
     ]
   ],
   "eleva": [
@@ -67453,6 +67699,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title5",
+      "art-46",
+      "Artículo 46. Garantías del sistema de voto electrónico."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title5",
+      "art-50",
+      "Artículo 50. Votación por medios electrónicos de forma "
     ]
   ],
   "elaboraren": [
@@ -68829,6 +69087,14 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ]
+  ],
+  "eleccio": [
+    [
+      "BOE-A-2015-1114",
+      "title4",
+      "art-59",
+      "Artículo 59. Elección y nombramiento del comisionado o "
     ]
   ]
 };

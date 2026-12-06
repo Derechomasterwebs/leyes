@@ -15217,6 +15217,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-61",
       "Artículo 61. Obligaciones de los ciudadanos en las actu"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title7",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "alimenticios": [
@@ -17511,6 +17517,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-cuarto",
       "Artículo cuarto."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-19",
+      "Artículo 19. Comunicación horizontal."
     ]
   ],
   "alimenticias": [
@@ -17819,6 +17831,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4. Naturaleza."
+    ],
+    [
+      "BOE-A-2015-683",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de los usuarios de viviendas pro"
     ]
   ],
   "alejado": [
@@ -23273,6 +23291,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title9",
       "art-117",
       "Artículo 117. Méritos valorables."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title17",
+      "art-137",
+      "Artículo 137. Periodo nocturno, personal nocturno y sus"
     ]
   ],
   "altas": [
@@ -31107,6 +31131,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title9",
       "art-46",
       "Artículo 46. Sanciones."
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title7",
+      "art-39",
+      "Artículo 39. Sanciones."
     ]
   ],
   "alertas": [
@@ -31967,6 +31997,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-5-bis",
       "Artículo 5 bis. Consultas y solicitudes de información."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title2",
+      "art-10",
+      "Artículo 10. Actuaciones administrativas."
     ]
   ],
   "alteren": [
@@ -35323,6 +35359,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-45",
       "Artículo 45. Transformación de otras entidades en funda"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-16",
+      "Artículo 16. Sistemas territoriales ambientales vincula"
     ]
   ],
   "alegar": [
@@ -38883,6 +38925,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-10",
       "Artículo 10. Acceso a los establecimientos públicos."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-15",
+      "Artículo 15. Obligados tributarios."
     ]
   ],
   "almacenaran": [
@@ -43113,6 +43161,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-14",
       "Artículo 14. Información sobre planificación."
+    ],
+    [
+      "BOE-A-2015-1114",
+      "title2",
+      "art-26",
+      "Artículo 26. Información de la planificación y programa"
     ]
   ],
   "alijen": [
@@ -47849,6 +47903,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-17",
       "Artículo 17. Jefatura del Cuerpo de Policía Local."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-10",
+      "Artículo 10. Planeamiento general municipal. Formulació"
     ]
   ],
   "alcalde": [
@@ -50141,6 +50201,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-92",
       "Artículo 92. Transformación de otras sociedades en soci"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title2",
+      "art-39",
+      "Artículo 39. Resolución de discrepancias en los procedi"
     ]
   ],
   "alterado": [
@@ -51007,6 +51073,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-3281",
+      "title2",
+      "art-9",
+      "Artículo 9. Reutilización de la información pública."
+    ],
+    [
+      "BOE-A-2015-682",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-184",
+      "title2",
+      "art-21",
+      "Artículo 21. Apertura de datos y condiciones de reutili"
     ]
   ],
   "alentara": [
@@ -51975,6 +52059,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-19",
       "Artículo 19. Sucesión universal y particular."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "alternativamente": [
@@ -53589,6 +53679,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-38",
       "Artículo 38. Acceso a los Cuerpos de policía local."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title4",
+      "art-52",
+      "Artículo 52. Instrucción de los procedimientos sanciona"
     ]
   ],
   "alusiones": [
@@ -53705,6 +53801,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-91",
       "Artículo 91. Uso de palabra."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title2",
+      "art-17",
+      "Artículo 17. Campaña electoral."
     ]
   ],
   "alcanzara": [
@@ -57469,6 +57571,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-36",
       "Artículo 36. Reclamación en materia de acceso a la info"
+    ],
+    [
+      "BOE-A-2015-1114",
+      "title3",
+      "art-54",
+      "Artículo 54. Tramitación de la reclamación."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title2",
+      "art-7",
+      "Artículo 7. Régimen jurídico de las infraestructuras de"
     ]
   ],
   "alzara": [
@@ -57741,6 +57855,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-15",
       "Artículo 15. Fraccionamiento, suspensión, reducción o s"
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title5",
+      "art-56",
+      "Artículo 56. Creación del artículo 23 bis de la Ley 5/2"
     ]
   ],
   "alcanzan": [
@@ -58277,6 +58397,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-121",
       "Artículo 121. Alcance de las reservas."
+    ],
+    [
+      "BOE-A-2015-2743",
+      "title2",
+      "art-38",
+      "Artículo 38. Aceptación o denegación de la solicitud de"
+    ],
+    [
+      "BOE-A-2015-468",
+      "title2",
+      "art-9",
+      "Artículo 9. Mesas electorales."
     ]
   ],
   "alimentario": [
@@ -59887,6 +60019,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-88",
       "Artículo 88. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title3",
+      "art-21",
+      "Artículo 21. Colección estable."
     ]
   ],
   "alojada": [
@@ -61387,6 +61525,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-40",
       "Artículo 40. Activación de la demanda."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-31",
+      "Artículo 31. Base imponible."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-33",
+      "Artículo 33. Tipo de gravamen."
     ]
   ],
   "alcanza": [
@@ -64259,6 +64409,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-21",
       "Artículo 21. Obligaciones de las entidades que forman p"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-4",
+      "Artículo 4. Tasa fiscal sobre el juego."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-5",
+      "Artículo 5. Disposiciones formales y procedimentales."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-17",
+      "Artículo 17. Tasa por servicios administrativos inheren"
     ]
   ],
   "alcohol": [
@@ -65783,6 +65951,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-36",
       "Artículo 36. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "alcoholicas": [
@@ -66711,6 +66885,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "alquilados": [
@@ -68301,6 +68481,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-19",
       "Artículo 19. Medidas en el ámbito del empleo."
+    ],
+    [
+      "BOE-A-2015-682",
+      "title3",
+      "art-13",
+      "Artículo 13. Instrumentos para la protección, gestión y"
     ]
   ],
   "aliviar": [
@@ -68555,6 +68741,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones"
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "alcantarillados": [
@@ -72271,6 +72469,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title9",
       "art-38",
       "Artículo 38. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title3",
+      "art-58",
+      "Artículo 58. Puntos de lactancia."
     ]
   ],
   "alumno": [
@@ -74461,6 +74665,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-30",
       "Artículo 30. Salud y seguridad laboral."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-28",
+      "Artículo 28. Salud y seguridad en el trabajo."
     ]
   ],
   "alcanzando": [
@@ -74811,6 +75021,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title12",
       "art-108",
       "Artículo 108. Potestad disciplinaria."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title4",
+      "art-40",
+      "Artículo 40. Concepto."
     ]
   ],
   "alegasen": [
@@ -76397,6 +76613,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-11",
       "Artículo 11. Obligaciones y derechos."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title3",
+      "art-31",
+      "Artículo 31. Infracciones con abuso del cargo."
     ]
   ],
   "alcanzarla": [
@@ -76973,6 +77195,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-7",
       "Artículo 7. Medidas judiciales."
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title4",
+      "art-27",
+      "Artículo 27. Estancia en habitación individual para per"
     ]
   ],
   "alcaldes": [
@@ -77869,6 +78097,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title8",
       "art-124",
       "Artículo 124. Actos nulos."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-85",
+      "Artículo 85. Las relaciones del Consejo General de Arán"
     ]
   ],
   "alterados": [
@@ -78515,6 +78749,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-56",
       "Artículo 56. Permuta de puestos."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-77",
+      "Artículo 77. Órganos con competencias sancionadoras."
+    ],
+    [
+      "BOE-A-2014-13185",
+      "title2",
+      "art-8",
+      "Artículo 8. El Consejo de Dirección."
     ]
   ],
   "aldeas": [
@@ -84105,6 +84351,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-7",
       "Artículo 7. Corporación de Reservas Estratégicas de Mat"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-16",
+      "Artículo 16. Base imponible."
     ]
   ],
   "alivio": [
@@ -84431,6 +84683,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-12",
       "Artículo 12. Derecho de los pacientes a recibir cuidado"
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "almacenada": [
@@ -85715,6 +85979,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "alimentan": [
@@ -85983,6 +86253,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title5",
+      "art-32",
+      "Artículo 32. Municipios."
     ]
   ],
   "alegare": [
@@ -86743,6 +87025,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-46",
       "Artículo 46. De las zonas de seguridad."
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title2",
+      "art-11",
+      "Artículo 11. Especificidades del ejercicio del derecho "
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-7",
+      "Artículo 7. Ejercicio de los derechos de las personas u"
     ]
   ],
   "almagro": [
@@ -88963,6 +89257,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-63",
       "Artículo 63. Tipos de actividades."
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title2",
+      "art-8",
+      "Artículo 8. Determinación de los espacios, transportes "
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-5",
+      "Artículo 5. Determinación de los lugares, locales, esta"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-58",
+      "Artículo 58. Juventud."
     ]
   ],
   "aljibes": [
@@ -89301,6 +89613,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-25",
       "Artículo 25. Colonias felinas"
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title4",
+      "art-29",
+      "Artículo 29. Modificación de la legislación sobre ruido"
     ]
   ],
   "almacenarse": [
@@ -90943,6 +91261,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-40",
       "Artículo 40. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title7",
+      "art-101",
+      "Artículo 101. Suspensión de actividades."
     ]
   ],
   "alegaren": [
@@ -91241,6 +91565,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-61",
       "Artículo 61. Deberes del/de la cazador/a."
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "allanare": [
@@ -91529,6 +91859,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-16",
+      "Artículo 16. Base imponible."
     ]
   ],
   "alienables": [
@@ -93317,6 +93653,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-72",
       "Artículo 72. Zonificación de los espacios naturales pro"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title10",
+      "art-93",
+      "Artículo 93."
     ]
   ],
   "alimentarias": [
@@ -95175,6 +95517,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-37",
       "Artículo 37. Voto por correo postal o electrónico."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-16",
+      "Artículo 16. Base imponible."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-17",
+      "Artículo 17. Tipo de gravamen y cuota tributaria."
     ]
   ],
   "alteradores": [
@@ -95637,6 +95991,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-11",
       "Artículo 11. Régimen de comunicación y estancia."
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title3",
+      "art-19",
+      "Artículo 19. Deberes respecto a la manifestación antici"
     ]
   ],
   "alzarse": [
@@ -99435,6 +99795,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-63",
       "Artículo 63. Normas de aplicación directa que mejoran l"
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-12",
+      "Artículo 12. Tasa por prestaciones de servicios faculta"
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title4",
+      "art-62",
+      "Artículo 62. Accesibilidad en el entorno y utilización "
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificaciones sobre planeamiento urbanísti"
     ]
   ],
   "alfabeto": [
@@ -99877,6 +100255,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-10",
       "Artículo 10. Regulación aplicable a los concursos de tr"
+    ],
+    [
+      "BOE-A-2014-13305",
+      "title1",
+      "articulo-unico-declaracion-de-areas-funcionales-estables",
+      "Artículo único. Declaración de áreas funcionales establ"
     ]
   ],
   "albacea": [
@@ -103799,6 +104183,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-8",
       "Artículo 8. Modificación del Decreto 60/2009, de 26 de "
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "aluden": [
@@ -103975,6 +104365,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title2",
+      "art-10",
+      "Artículo 10. Actuaciones administrativas."
     ]
   ],
   "alergenos": [
@@ -104873,6 +105269,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-21",
       "Artículo 21. Elección."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title4",
+      "art-41",
+      "Artículo 41. Iniciación."
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-14",
+      "Artículo 14. Elección y nombramiento del Consejo de Adm"
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-20",
+      "Artículo 20. Elección y nombramiento."
     ]
   ],
   "alfabeticamente": [
@@ -104923,6 +105337,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title9",
       "art-304",
       "Artículo 304. Mesas electorales."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title2",
+      "art-16",
+      "Artículo 16. Organización de las elecciones"
     ]
   ],
   "alzamientos": [
@@ -105023,6 +105443,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title21",
       "art-76",
       "Artículo 76."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "alambre": [
@@ -106009,6 +106435,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen de protección, uso y gestión."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title5",
+      "art-50",
+      "Artículo 50. Votación por medios electrónicos de forma "
     ]
   ],
   "alba": [
@@ -106757,6 +107189,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-57",
       "Artículo 57. Tipos de instalaciones juveniles."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title3",
+      "art-44",
+      "Artículo 44. Evaluación estratégica de planes y program"
     ]
   ],
   "alcoholemia": [
@@ -109437,6 +109875,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-3",
       "Artículo 3. Beneficios fiscales aplicables a las tasas "
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-11",
+      "Artículo 11. Exenciones y bonificaciones en tasas auton"
     ]
   ],
   "aluminios": [
@@ -110715,6 +111159,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-4-16",
       "Artículo 4.2-5 Afectación de los ingresos de la tasa po"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-43",
+      "Artículo 43."
     ]
   ],
   "alarcon": [
@@ -110881,6 +111337,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-105-bis",
       "Artículo 105 bis. Actos sujetos a declaración responsab"
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-26",
+      "Artículo 26. Declaración responsable."
     ]
   ],
   "alimentaran": [
@@ -116687,6 +117149,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-quinto",
       "Artículo quinto."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-9",
+      "Artículo 9. Planeamiento general municipal. Objeto, det"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-10",
+      "Artículo 10. Planeamiento general municipal. Formulació"
+    ],
+    [
+      "BOE-A-2014-13369",
+      "title2",
+      "art-10-octies",
+      "Artículo 10 octies. Subcomisión Técnica de Inversiones "
     ]
   ],
   "alumbrada": [
@@ -116871,6 +117351,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-quinto",
       "Artículo quinto."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-10",
+      "Artículo 10. Planeamiento general municipal. Formulació"
     ]
   ],
   "alineando": [
@@ -119997,6 +120483,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-27",
       "Artículo 27. Declaración de montes de utilidad pública."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-62",
+      "Artículo 62. Patrimonio y recursos naturales."
     ]
   ],
   "albergados": [
@@ -120629,6 +121121,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-12",
+      "Artículo 12. Tasa por prestaciones de servicios faculta"
     ]
   ],
   "alcanar": [
@@ -122013,6 +122511,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-70",
+      "Artículo 70. Infraestructuras, obras públicas y servici"
     ]
   ],
   "altipuerto": [
@@ -122143,6 +122647,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-13",
+      "Artículo 13. Tasa por prestación de servicios facultati"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "alcanzarlas": [
@@ -122809,6 +123325,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-9",
       "Artículo 9. Limitaciones del derecho de acceso al entor"
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-9",
+      "Artículo 9. Limitaciones del derecho de acceso al entor"
     ]
   ],
   "alberguismo": [
@@ -122899,6 +123421,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-11",
       "Artículo 11. Derecho del paciente a recibir cuidados pa"
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho de los pacientes al tratamiento de"
     ]
   ],
   "alud": [
@@ -123231,6 +123759,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-19",
       "Artículo 19. Tallas mínimas de captura de las distintas"
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title2",
+      "art-8",
+      "Artículo 8. Cuota líquida y bonificación."
     ]
   ],
   "alineandose": [
@@ -123467,6 +124001,14 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-28",
       "Artículo 28. De los cotos intensivos de caza menor."
+    ]
+  ],
+  "alcornoque": [
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-12",
+      "Artículo 12. Tasa por prestaciones de servicios faculta"
     ]
   ]
 };

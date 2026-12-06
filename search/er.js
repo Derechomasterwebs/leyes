@@ -4805,6 +4805,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title6",
       "art-122",
       "Artículo 122. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-2014-13369",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del Texto Refundido de las Dis"
     ]
   ],
   "erupciones": [
@@ -5139,6 +5145,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-33",
       "Artículo 33. Formalización del acceso."
+    ],
+    [
+      "BOE-A-2015-184",
+      "title2",
+      "art-27",
+      "Artículo 27. Formalización del acceso a la información "
     ]
   ],
   "erroneas": [
@@ -6305,6 +6317,24 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-15",
+      "Artículo 15. Tasa para el levantamiento de acta o infor"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title2",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-2015-472",
+      "title5",
+      "art-31",
+      "Artículo 31. Sujetos responsables."
     ]
   ],
   "erasmus": [
@@ -8699,6 +8729,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title5",
       "art-38",
       "Artículo 38. Prevención de la erosión y conservación de"
+    ],
+    [
+      "BOE-A-2014-13369",
+      "title2",
+      "art-8",
+      "Artículo 8. Cambio de uso forestal y modificaciones de "
     ]
   ],
   "erosiva": [

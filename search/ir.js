@@ -4341,6 +4341,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title13",
       "art-141",
       "Artículo 141. Composición."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title4",
+      "art-43",
+      "Artículo 43. Intervención de la Sindicatura de Cuentas."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title6",
+      "art-53",
+      "Artículo 53. Medidas frente a vertidos irregulares."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-20",
+      "Artículo 20. Asentamientos irregulares."
     ]
   ],
   "irregularidades": [
@@ -7561,6 +7579,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title13",
       "art-152",
       "Artículo 152. Tramitación de los expedientes."
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title5",
+      "art-51",
+      "Artículo 51. Infracciones administrativas."
     ]
   ],
   "irrelevante": [
@@ -8197,6 +8221,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
+    ],
+    [
+      "BOE-A-2015-468",
+      "title4",
+      "art-43",
+      "Artículo 43. Intervención de la Sindicatura de Cuentas."
     ]
   ],
   "irrecurribles": [
@@ -9033,6 +9063,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "art-54",
       "Artículo 54. Régimen económico."
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "irrogarian": [
@@ -9145,6 +9181,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-3",
       "Artículo 3. Irrenunciabilidad de derechos."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title2",
+      "articulo-6-irrenunciabilidad-de-los-derechos-reconocidos-a-l",
+      "Artículo. 6. Irrenunciabilidad de los derechos reconoci"
     ]
   ],
   "irreducibles": [
@@ -10437,6 +10479,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-15",
       "Artículo 15. Actuaciones en el ámbito de los servicios "
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-2",
+      "Artículo 2. Impuesto sobre la renta de las personas fís"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "irrogase": [
@@ -10687,6 +10741,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-14",
       "Artículo 14. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2015-186",
+      "title7",
+      "art-101",
+      "Artículo 101. Suspensión de actividades."
     ]
   ],
   "irrecuperable": [
@@ -11037,6 +11097,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "irav": [
@@ -11855,6 +11921,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-80",
       "Artículo 80. Modificación de la disposición adicional 6"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "irlanda": [
@@ -12553,6 +12625,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "irrecuperables": [
@@ -12713,6 +12791,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-19",
       "Artículo 19. Pérdida de la condición de perro de asiste"
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title3",
+      "art-18",
+      "Artículo 18. Pérdida de la condición de perro de asiste"
     ]
   ],
   "iriaf": [

@@ -2091,6 +2091,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title3",
       "art-17",
       "Artículo 17. Elementos de urbanización."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-9",
+      "Artículo 9. Elementos de urbanización."
     ]
   ],
   "jaen": [
@@ -3083,6 +3089,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title8",
       "art-66",
       "Artículo 66. Tenencia de trofeos de caza."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "jarras": [
@@ -3333,6 +3345,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title6",
       "art-43",
       "Artículo 43. De las prohibiciones y limitaciones en ben"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "jamas": [
@@ -3679,6 +3697,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2015-948",
+      "title1",
+      "articulo-unico-integracion-del-consorcio-aragones-sanitario-",
+      "Artículo único. Integración del Consorcio Aragonés Sani"
     ]
   ],
   "jaume": [

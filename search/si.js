@@ -17271,6 +17271,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-20",
       "Artículo 20. Medidas de control de la venta, suministro"
+    ],
+    [
+      "BOE-A-2014-13367",
+      "title2",
+      "art-12",
+      "Artículo 12. Ámbitos de actuación."
     ]
   ],
   "significar": [
@@ -21095,6 +21101,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-21",
       "Artículo 21. Limitaciones a la publicidad de bebidas al"
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title4",
+      "art-62",
+      "Artículo 62. Accesibilidad en el entorno y utilización "
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificaciones al régimen de suelos rústic"
     ]
   ],
   "sitio": [
@@ -23621,6 +23639,96 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-67",
       "Artículo 67. Pleno."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-27",
+      "Artículo 27. Órganos del Consejo General de Arán."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-28",
+      "Artículo 28. El Pleno."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-29",
+      "Artículo 29. El síndico."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-30",
+      "Artículo 30. La vicesindicatura."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-31",
+      "Artículo 31. El Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-35",
+      "Artículo 35. Normas generales de funcionamiento."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-36",
+      "Artículo 36. Funcionamiento del Pleno."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-41",
+      "Artículo 41. Elección del síndico."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-42",
+      "Artículo 42. Estatuto del síndico."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-43",
+      "Artículo 43. Cese del síndico."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-44",
+      "Artículo 44. Moción de censura."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-45",
+      "Artículo 45. Cuestión de confianza."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-80",
+      "Artículo 80. Participación del Consejo General de Arán "
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-82",
+      "Artículo 82. Singularidad de las relaciones del Consejo"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-84",
+      "Artículo 84. La Comisión Bilateral Gobierno de la Gener"
     ]
   ],
   "silvestre": [
@@ -37231,6 +37339,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-121",
       "Artículo 121. Intervención de la liquidación."
+    ],
+    [
+      "BOE-A-2015-1114",
+      "title2",
+      "art-20",
+      "Artículo 20. Información en materia de empleo en el sec"
+    ],
+    [
+      "BOE-A-2015-1114",
+      "title4",
+      "art-60",
+      "Artículo 60. Incompatibilidades del comisionado o comis"
+    ],
+    [
+      "BOE-A-2015-184",
+      "title4",
+      "art-38",
+      "Artículo 38. Comisionado de Transparencia de la Región "
     ]
   ],
   "sindicacion": [
@@ -38569,6 +38695,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-88",
       "Artículo 88. Órganos de gobierno y representación."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del artículo 8 del Texto Refun"
     ]
   ],
   "singularmente": [
@@ -44891,6 +45023,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2015-184",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "siendole": [
@@ -47971,6 +48109,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-54",
       "Artículo 54. Régimen económico."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title4",
+      "art-31",
+      "Artículo 31. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2015-682",
+      "title3",
+      "art-12",
+      "Artículo 12. Paisajes relevantes."
     ]
   ],
   "situa": [
@@ -48321,6 +48471,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-13",
       "Artículo 13. Trámite de audiencia e información pública"
+    ],
+    [
+      "BOE-A-2015-468",
+      "title2",
+      "art-5",
+      "Artículo 5. Electores."
     ]
   ],
   "singularidad": [
@@ -53387,6 +53543,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-26",
       "Artículo 26. Concepto, naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-36",
+      "Artículo 36. Símbolo internacional de accesibilidad."
     ]
   ],
   "simple": [
@@ -55405,6 +55567,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-29",
       "Artículo 29. Patrimonio histórico."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-1",
+      "Artículo 1. Arán."
     ]
   ],
   "silvicolas": [
@@ -55761,6 +55929,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title2",
+      "art-21",
+      "Artículo 21. Medio ambiente, desarrollo sostenible y eq"
+    ],
+    [
+      "BOE-A-2015-468",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-13369",
+      "title2",
+      "art-7",
+      "Artículo 7. Uso energético sostenible de la biomasa for"
     ]
   ],
   "sindic": [
@@ -56495,6 +56681,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-33",
+      "Artículo 33. El Proòm d´Aran."
+    ],
+    [
+      "BOE-A-2014-13367",
+      "title2",
+      "art-9",
+      "Artículo 9. Otras instituciones de la Generalidad."
     ]
   ],
   "sindica": [
@@ -58915,6 +59113,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-1",
       "Artículo 1. Ley 7/2007, de 9 de julio, de Gestión Integ"
+    ],
+    [
+      "BOE-A-2015-186",
+      "title2",
+      "art-11",
+      "Artículo 11. Planes y programas sometidos a evaluación "
+    ],
+    [
+      "BOE-A-2015-186",
+      "title2",
+      "art-12",
+      "Artículo 12. Procedimiento de evaluación ambiental estr"
     ]
   ],
   "siquiera": [
@@ -59939,6 +60149,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-7",
       "Artículo 7. Acceso a servicios de la Administración."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-27",
+      "Artículo 27. Justificación de las subvenciones."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-12",
+      "Artículo 12. Tasa por prestaciones de servicios faculta"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificaciones al régimen de suelos rústic"
     ]
   ],
   "significativos": [
@@ -69749,6 +69977,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-7",
       "Artículo 7. Uso de medios electrónicos, informáticos y "
+    ],
+    [
+      "BOE-A-2015-186",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
     ]
   ],
   "signifiquen": [
@@ -69913,6 +70147,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-31",
       "Artículo 31. Ventas a pérdida."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "sistemicos": [
@@ -70241,6 +70481,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-19",
       "Artículo 19. Informe sobre las medidas de promoción del"
+    ],
+    [
+      "BOE-A-2015-186",
+      "title1",
+      "art-9",
+      "Artículo 9. Información ambiental, participación públic"
+    ],
+    [
+      "BOE-A-2015-186",
+      "title4",
+      "art-49",
+      "Artículo 49. Información y acceso a la misma."
     ]
   ],
   "sintetizarse": [
@@ -71521,6 +71773,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-18",
       "Artículo 18. Objeto de los Planes de Movilidad."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title4",
+      "art-68",
+      "Artículo 68. Transporte público de viajeros."
     ]
   ],
   "silla": [
@@ -71883,6 +72141,48 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-27",
       "Artículo 27. Medidas de acción positiva en la edificaci"
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-19",
+      "Artículo 19. Comunicación horizontal."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-20",
+      "Artículo 20. Movilidad vertical."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-22",
+      "Artículo 22. Reserva de espacios."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title4",
+      "art-68",
+      "Artículo 68. Transporte público de viajeros."
+    ],
+    [
+      "BOE-A-2014-13629",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas de acción positiva en la edificació"
+    ],
+    [
+      "BOE-A-2014-13629",
+      "title3",
+      "art-9",
+      "Artículo 9. Medidas de acción positiva en el transporte"
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title3",
+      "art-22",
+      "Artículo 22. Taxis adaptados."
     ]
   ],
   "sintetizar": [
@@ -72733,6 +73033,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-1",
       "Artículo 1. Nombramiento y cese."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title4",
+      "art-28",
+      "Artículo 28. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2015-682",
+      "title2",
+      "art-5",
+      "Artículo 5. Objetivos."
     ]
   ],
   "simbologia": [
@@ -72915,6 +73227,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-11",
       "Artículo 11. Período electoral."
+    ],
+    [
+      "BOE-A-2014-13185",
+      "title1",
+      "art-2",
+      "Artículo 2. Sede."
     ]
   ],
   "signo": [
@@ -75093,6 +75411,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-60",
       "Artículo 60. Organización de Unidades administrativas."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-36",
+      "Artículo 36. Servicios de capacitación sociolaboral."
     ]
   ],
   "singularizada": [
@@ -76569,6 +76893,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-32",
       "Artículo 32. Licencias federativas e inscripción de clu"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-9",
+      "Artículo 9. Planeamiento general municipal. Objeto, det"
     ]
   ],
   "simplificada": [
@@ -78203,6 +78533,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-10",
       "Artículo 10. Entidades colaboradoras."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-7",
+      "Artículo 7. Bandera, escudo, fiesta e himno."
     ]
   ],
   "siendoles": [
@@ -78829,6 +79165,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title10",
       "art-144",
       "Artículo 144. Excedencia forzosa."
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title2",
+      "art-10",
+      "Artículo 10. Especificidades del derecho de acceso en e"
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title4",
+      "art-21",
+      "Artículo 21. Regímenes aplicables."
     ]
   ],
   "significa": [
@@ -79823,6 +80171,42 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-10",
       "Artículo 10. Derecho al rechazo y a la retirada de una "
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title2",
+      "art-13",
+      "Artículo 13. Limitaciones al derecho de acceso."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-9",
+      "Artículo 9. Limitaciones del derecho de acceso al entor"
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title4",
+      "art-24",
+      "Artículo 24. Acompañamiento asistencial."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title14",
+      "art-122",
+      "Artículo 122."
     ]
   ],
   "sistemica": [
@@ -80901,6 +81285,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-25",
       "Artículo 25. Oficina de defensa de las personas usuaria"
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-33",
+      "Artículo 33. Control interno."
     ]
   ],
   "simplificara": [
@@ -81551,6 +81941,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-32",
       "Artículo 32. Modificación de la Ley 8/2014, de 21 de no"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title13",
+      "art-97",
+      "Artículo 97. Infracciones leves sobre el dominio públic"
     ]
   ],
   "sitges": [
@@ -82367,6 +82763,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-36",
       "Artículo 36. Condiciones de accesibilidad a la comunica"
+    ],
+    [
+      "BOE-A-2014-13629",
+      "title4",
+      "art-10",
+      "Artículo 10. Condiciones de accesibilidad a la comunica"
     ]
   ],
   "siguio": [
@@ -83079,6 +83481,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-16",
       "Artículo 16. Financiación de la capitalidad."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title13",
+      "art-109",
+      "Artículo 109."
     ]
   ],
   "simultaneas": [
@@ -84771,6 +85179,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-10",
       "Artículo 10. Derecho al rechazo y a la retirada de una "
+    ],
+    [
+      "BOE-A-2015-186",
+      "title2",
+      "art-34",
+      "Artículo 34. Efectos de la declaración de impacto ambie"
     ]
   ],
   "sinteticos": [
@@ -86101,6 +86515,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-50",
       "Artículo 50. Objetivos de la RANP."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-4",
+      "Artículo 4. Tasa fiscal sobre el juego."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title3",
+      "art-14",
+      "Artículo 14. Adquisición y reconocimiento de la condici"
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title2",
+      "art-7",
+      "Artículo 7. Régimen jurídico de las infraestructuras de"
     ]
   ],
   "simulaciones": [
@@ -86973,6 +87405,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-36",
       "Artículo 36. Verificación de los instrumentos de regist"
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title3",
+      "art-25",
+      "Artículo 25. Materiales arqueológicos y/o paleontológic"
     ]
   ],
   "signatura": [
@@ -87437,6 +87875,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-72",
       "Artículo 72. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-30",
+      "Artículo 30. Objetivos y finalidad."
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title2",
+      "art-43",
+      "Artículo 43. Concepto."
     ]
   ],
   "sida": [
@@ -88711,6 +89161,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "sigla": [
@@ -90581,6 +91037,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-25",
       "Artículo 25. Condiciones de accesibilidad en los espaci"
+    ],
+    [
+      "BOE-A-2014-13629",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones de accesibilidad en los espacio"
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-11",
+      "Artículo 11. Fomento del crecimiento compacto."
     ]
   ],
   "sistematizar": [
@@ -90697,6 +91165,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-14",
       "Artículo 14. Observatorio de la Accesibilidad en la Reg"
+    ],
+    [
+      "BOE-A-2014-13629",
+      "title6",
+      "art-16",
+      "Artículo 16. Observatorio Extremeño de la Accesibilidad"
     ]
   ],
   "simultanee": [
@@ -92187,6 +92661,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title9",
       "art-71",
       "Artículo 71. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-36",
+      "Artículo 36. Infracciones leves."
     ]
   ],
   "sidere": [
@@ -94969,6 +95449,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-38",
       "Artículo 38. Criterios específicos de intervención en b"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-16",
+      "Artículo 16. Sistemas territoriales ambientales vincula"
     ]
   ],
   "sinergistas": [
@@ -95347,6 +95833,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
+    ],
+    [
+      "BOE-A-2015-468",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "sistematizadas": [
@@ -95747,6 +96239,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "signataria": [
@@ -96125,6 +96623,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones"
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "sintomatico": [
@@ -96553,6 +97057,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-14",
+      "Artículo 14. Supuestos de no sujeción."
     ]
   ],
   "siliceas": [
@@ -96875,6 +97385,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-1",
       "Artículo 1. Ley 7/2007, de 9 de julio, de Gestión Integ"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title2",
+      "art-24",
+      "Artículo 24. Estudio ambiental estratégico."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title2",
+      "art-15",
+      "Artículo 15. Estudio ambiental estratégico."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title2",
+      "art-27",
+      "Artículo 27. Estudio de impacto ambiental."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title2",
+      "art-37",
+      "Artículo 37. Evaluación de impacto ambiental simplifica"
     ]
   ],
   "simule": [
@@ -97249,6 +97783,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-23",
       "Artículo 23. Centros de formación."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-5",
+      "Artículo 5. Disposiciones formales y procedimentales."
     ]
   ],
   "sidenor": [
@@ -99351,6 +99891,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "simpatica": [
@@ -100181,6 +100727,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-27",
       "Artículo 27. Comprobación de valores."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-5",
+      "Artículo 5. Disposiciones formales y procedimentales."
     ]
   ],
   "siones": [
@@ -100481,6 +101033,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-33",
       "Artículo 33. Seguridad en caso de incendio."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-26",
+      "Artículo 26. Seguridad en caso de incendio."
     ]
   ],
   "sincero": [

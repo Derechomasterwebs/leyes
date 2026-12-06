@@ -8437,6 +8437,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-15",
       "Artículo 15. Prevención en el ámbito familiar."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-1",
+      "Artículo 1. Disposiciones generales."
     ]
   ],
   "historica": [
@@ -11113,6 +11119,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones y clasificaciones."
+    ],
+    [
+      "BOE-A-2015-682",
+      "title3",
+      "art-11",
+      "Artículo 11. Unidades de paisaje."
+    ],
+    [
+      "BOE-A-2014-13185",
+      "title1",
+      "art-2",
+      "Artículo 2. Sede."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title2",
+      "art-13",
+      "Artículo 13. Clasificación de las instituciones museíst"
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title3",
+      "art-23",
+      "Artículo 23. Colecciones históricas de centros docentes"
     ]
   ],
   "hidraulicos": [
@@ -12401,6 +12431,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-51",
       "Artículo 51. Limitaciones adicionales relativas al cicl"
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-11",
+      "Artículo 11. Exenciones y bonificaciones en tasas auton"
     ]
   ],
   "higiene": [
@@ -13725,6 +13761,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title9",
       "art-96",
       "Artículo 96. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-7",
+      "Artículo 7. Bandera, escudo, fiesta e himno."
     ]
   ],
   "historia": [
@@ -24791,6 +24833,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title7",
       "art-43",
       "Artículo 43. Cooperación en la ejecución de tratados."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-6",
+      "Artículo 6. Impuesto sobre la contaminación atmosférica"
     ]
   ],
   "hipotecados": [
@@ -27527,6 +27575,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-51",
       "Artículo 51. Nombramiento y cese."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title2",
+      "art-41",
+      "Artículo 41. Suspensión de las actuaciones."
     ]
   ],
   "hipotecarias": [
@@ -29719,6 +29773,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-109",
       "Artículo 109. Reintroducción de especies extinguidas."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title4",
+      "art-41",
+      "Artículo 41. Iniciación."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title5",
+      "art-51",
+      "Artículo 51. Modificación del artículo 19 bis de la Ley"
     ]
   ],
   "hitos": [
@@ -30947,6 +31013,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-25",
       "Artículo 25. Competencias del Consejo Rector de Augas d"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title7",
+      "art-36",
+      "Artículo 36. Composición de la Comisión del Agua de Ara"
     ]
   ],
   "hiciese": [
@@ -31735,6 +31807,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-39",
       "Artículo 39. Tutela."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-87",
+      "Artículo 87. Silencio administrativo."
     ]
   ],
   "hipocarbonicos": [
@@ -32293,6 +32371,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-19",
       "Artículo 19. Modificación de la Ley 13/1989, de 10 de o"
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title2",
+      "art-14",
+      "Artículo 14. Deberes de las instituciones museísticas o"
     ]
   ],
   "higienicas": [
@@ -33057,6 +33141,54 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-18",
       "Artículo 18. Limitaciones y prohibiciones del derecho d"
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title3",
+      "art-17",
+      "Artículo 17. Condiciones sanitarias de los perros de as"
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title3",
+      "art-18",
+      "Artículo 18. Pérdida de la condición de perro de asiste"
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-9",
+      "Artículo 9. Limitaciones del derecho de acceso al entor"
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title3",
+      "art-14",
+      "Artículo 14. Adquisición y reconocimiento de la condici"
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title3",
+      "art-16",
+      "Artículo 16. Condiciones higiénicas y sanitarias de los"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title6",
+      "art-69",
+      "Artículo 69."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title6",
+      "art-70",
+      "Artículo 70."
     ]
   ],
   "hidrologico": [
@@ -35715,6 +35847,66 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-25",
       "Artículo 25. Planificación hidrológica."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title2",
+      "art-13",
+      "Artículo 13. Derechos de los usuarios del agua."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title2",
+      "art-14",
+      "Artículo 14. Obligaciones de los usuarios del agua."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title3",
+      "art-15",
+      "Artículo 15. Competencias de la Comunidad Autónoma de A"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title7",
+      "art-39",
+      "Artículo 39. Información ambiental sobre el medio hídri"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title8",
+      "art-43",
+      "Artículo 43. Objetivos."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title9",
+      "art-55",
+      "Artículo 55. Obras de interés de la Comunidad Autónoma."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title10",
+      "art-74",
+      "Artículo 74. Protección de instalaciones."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title13",
+      "art-95",
+      "Artículo 95. Entidades colaboradoras."
     ]
   ],
   "hidrogeologicas": [
@@ -36363,6 +36555,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-45",
       "Artículo 45. Recursos hídricos y gestión de sequías e i"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title10",
+      "art-67",
+      "Artículo 67. Ordenación territorial y urbanística."
     ]
   ],
   "hidroelectricas": [
@@ -39513,6 +39711,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-107",
       "Artículo 107. De la cría de las especies de la fauna si"
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "hibridaciones": [
@@ -42063,6 +42267,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos de la economía circular."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos ambientales en materia de agua."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title8",
+      "art-50",
+      "Artículo 50. Planes de regadíos y usos agrarios del agu"
     ]
   ],
   "hidromorfologicas": [
@@ -42823,6 +43045,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-65",
       "Artículo 65. Bonificaciones en tasas por ocupación priv"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "hibridado": [
@@ -45211,6 +45439,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-25",
       "Artículo 25. Planificación hidrológica."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title7",
+      "art-36",
+      "Artículo 36. Composición de la Comisión del Agua de Ara"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title8",
+      "art-45",
+      "Artículo 45. Zonas de planificación."
     ]
   ],
   "hidronivel": [
@@ -46211,6 +46451,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title7",
       "art-72",
       "Artículo 72. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "hidrotrineo": [
@@ -46809,6 +47055,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-45",
       "Artículo 45. Nomenclátor geográfico valenciano."
+    ],
+    [
+      "BOE-A-2015-682",
+      "title3",
+      "art-11",
+      "Artículo 11. Unidades de paisaje."
     ]
   ],
   "hinchables": [
@@ -46955,6 +47207,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "hidraulicidad": [
@@ -48321,6 +48579,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "histerotomia": [
@@ -48335,6 +48599,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "hipovolemicos": [
@@ -48399,6 +48669,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "histologica": [
@@ -48909,6 +49185,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-23",
       "Artículo 23. Testamento en peligro de muerte o «hilburu"
+    ]
+  ],
+  "hipertensiva": [
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
+    ]
+  ],
+  "hiv": [
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
+    ]
+  ],
+  "hipema": [
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ]
 };

@@ -15793,6 +15793,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-42",
       "Artículo 42. Normativa en instalaciones deportivas."
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones en materia educativa."
     ]
   ],
   "lectiva": [
@@ -17457,6 +17463,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2015-472",
+      "title5",
+      "art-33",
+      "Artículo 33. Infracciones muy graves."
     ]
   ],
   "legitimados": [
@@ -20735,6 +20747,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-66",
       "Artículo 66. Potestades y competencias de las Áreas met"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title4",
+      "art-58",
+      "Artículo 58. Determinación de los sujetos responsables "
     ]
   ],
   "legitimacion": [
@@ -26039,6 +26057,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-15",
       "Artículo 15. Información de relevancia jurídica."
+    ],
+    [
+      "BOE-A-2015-184",
+      "title2",
+      "art-16",
+      "Artículo 16. Información de relevancia jurídica."
+    ],
+    [
+      "BOE-A-2014-13367",
+      "title2",
+      "art-5",
+      "Artículo 5. Parlamento."
+    ],
+    [
+      "BOE-A-2014-9898",
+      "title2",
+      "art-9",
+      "Artículo 9. Información de relevancia jurídica."
     ]
   ],
   "legislador": [
@@ -27755,6 +27791,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title5",
+      "art-31",
+      "Artículo 31. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title4",
+      "art-31",
+      "Artículo 31. Funciones del Consejo de Dirección."
     ]
   ],
   "legados": [
@@ -31329,6 +31377,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-10",
       "Artículo 10. Régimen de funcionamiento del Consejo de l"
+    ],
+    [
+      "BOE-A-2015-2743",
+      "title2",
+      "art-14",
+      "Artículo 14. Definición y composición de la Comisión de"
     ]
   ],
   "legitimos": [
@@ -32973,6 +33027,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-65",
       "Artículo 65. Tenencia de ejemplares vivos de especies d"
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title4",
+      "art-35",
+      "Artículo 35. Restauración de fondos museísticos."
     ]
   ],
   "leve": [
@@ -35871,6 +35937,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-138",
       "Artículo 138. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2015-472",
+      "title5",
+      "art-29",
+      "Artículo 29. Procedimiento de inspección."
     ]
   ],
   "levantandose": [
@@ -36247,6 +36319,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-98",
       "Artículo 98. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-12",
+      "Artículo 12. Tasa por prestaciones de servicios faculta"
     ]
   ],
   "legitimado": [
@@ -37119,6 +37197,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-43",
       "Artículo 43. Ejercicio del poder testatorio y cautelas "
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-26",
+      "Artículo 26. Declaración responsable."
     ]
   ],
   "leyendas": [
@@ -38687,6 +38771,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-20",
       "Artículo 20. Señalización e información accesibles."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-14",
+      "Artículo 14. Señalización e información accesibles."
     ]
   ],
   "lectora": [
@@ -40539,6 +40629,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-14",
       "Artículo 14. Apoyo."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title28",
+      "art-173",
+      "Artículo 173."
     ]
   ],
   "lesa": [
@@ -43803,6 +43899,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-18",
       "Artículo 18. Horario."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title2",
+      "art-11",
+      "Artículo 11. Principios generales."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "lesionen": [
@@ -44303,6 +44411,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-4",
       "Artículo 4. Legitimación procesal."
+    ],
+    [
+      "BOE-A-2015-472",
+      "title2",
+      "art-10",
+      "Artículo 10. Funciones de supervisión."
     ]
   ],
   "legitime": [
@@ -44515,6 +44629,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title3",
+      "art-47",
+      "Artículo 47. Colaborador con el medio físico."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-5",
+      "Artículo 5. Actuaciones de rehabilitación, regeneración"
     ]
   ],
   "legado": [
@@ -47947,6 +48073,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-73",
       "Artículo 73. Actas de inspección."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title4",
+      "art-52",
+      "Artículo 52. Instrucción de los procedimientos sanciona"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title4",
+      "art-53",
+      "Artículo 53. Cumplimiento forzoso del restablecimiento "
     ]
   ],
   "legatarios": [
@@ -48441,6 +48579,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-43",
       "Artículo 43. Ejercicio del poder testatorio y cautelas "
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title5",
+      "art-54",
+      "Artículo 54. Creación del artículo 19 quinquies de la L"
     ]
   ],
   "leasing": [
@@ -49431,6 +49575,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-21",
       "Artículo 21. Clasificación del suelo."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title13",
+      "art-97",
+      "Artículo 97. Infracciones leves sobre el dominio públic"
     ]
   ],
   "levantarla": [
@@ -51671,6 +51821,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-96",
       "Artículo 96. Excepciones al régimen general de protecci"
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title7",
+      "art-36",
+      "Artículo 36. Infracciones graves."
     ]
   ],
   "lento": [
@@ -53973,6 +54129,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-34",
       "Artículo 34. Obligación de facturación con base en cons"
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-26",
+      "Artículo 26. Base imponible."
     ]
   ],
   "leyenda": [
@@ -56589,6 +56751,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-9",
       "Artículo 9. Plan de Ordenación con Incidencia Territori"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-16",
+      "Artículo 16. Sistemas territoriales ambientales vincula"
     ]
   ],
   "lejano": [
@@ -57401,6 +57569,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-65",
       "Artículo 65. Adopción excepcional de medidas cautelares"
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-23",
+      "Artículo 23. Autorización de usos provisionales."
     ]
   ],
   "leyendo": [
@@ -57959,6 +58133,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-221",
       "Artículo 221. Régimen de legalización de las actuacione"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title4",
+      "art-59",
+      "Artículo 59. Clasificación de ilícitos urbanísticos."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title4",
+      "art-60",
+      "Artículo 60. Proporcionalidad y cuantía de las sancione"
     ]
   ],
   "legalizables": [
@@ -58159,6 +58345,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-13",
       "Artículo 13. Modificación de la Ley 2/2016, de 10 de fe"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title2",
+      "art-32",
+      "Artículo 32. Estudio de impacto ambiental."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title4",
+      "art-60",
+      "Artículo 60. Proporcionalidad y cuantía de las sancione"
     ]
   ],
   "legalizarse": [
@@ -58759,6 +58957,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-72",
       "Artículo 72. Inspección."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title18",
+      "art-145",
+      "Artículo 145."
     ]
   ],
   "legalizan": [
@@ -59867,6 +60071,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-113",
       "Artículo 113. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "legionelosis": [
@@ -60439,6 +60649,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-10",
       "Artículo 10. De los instrumentos de planificación singu"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificaciones al régimen de suelos rústic"
+    ],
+    [
+      "BOE-A-2015-184",
+      "title3",
+      "art-33",
+      "Artículo 33. Instrumentos de participación ciudadana."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-26",
+      "Artículo 26. Declaración responsable."
     ]
   ],
   "legitimando": [
@@ -61741,6 +61969,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-21",
       "Artículo 21. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title4",
+      "art-59",
+      "Artículo 59. Clasificación de ilícitos urbanísticos."
     ]
   ],
   "legitimador": [
@@ -63737,6 +63971,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-4",
       "Artículo 4. Reconocimiento de la condición de perro de "
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title3",
+      "art-16",
+      "Artículo 16. Condiciones higiénicas y sanitarias de los"
     ]
   ],
   "leb": [
@@ -64273,6 +64513,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por la prestación de servicios de aná"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "lechoso": [
@@ -65243,6 +65489,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-229",
       "Artículo 229. Obras y usos realizados sin la cobertura "
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title4",
+      "art-59",
+      "Artículo 59. Clasificación de ilícitos urbanísticos."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title4",
+      "art-60",
+      "Artículo 60. Proporcionalidad y cuantía de las sancione"
     ]
   ],
   "leguina": [
@@ -65423,6 +65681,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-5",
       "Artículo 5. Reconocimiento de las condiciones de perro "
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title3",
+      "art-16",
+      "Artículo 16. Condiciones higiénicas y sanitarias de los"
     ]
   ],
   "legislen": [
@@ -65515,6 +65779,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-46",
       "Artículo 46. Infracciones."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title4",
+      "art-50",
+      "Artículo 50. Restablecimiento de la legalidad urbanísti"
     ]
   ],
   "lesbofobia": [
@@ -65861,6 +66131,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "legrado": [
@@ -65875,6 +66151,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "leiomioma": [
@@ -65943,6 +66225,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "leucorreducidas": [
@@ -65951,6 +66239,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "leucorreducido": [
@@ -65965,6 +66259,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "leucorreducidos": [
@@ -65989,6 +66289,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-76",
       "Artículo 76. Previstos en el planeamiento."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title4",
+      "art-59",
+      "Artículo 59. Clasificación de ilícitos urbanísticos."
     ]
   ],
   "legalizando": [
@@ -66013,6 +66319,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-6",
       "Artículo 6. Tramitación simplificada de actuaciones de "
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-6",
+      "Artículo 6. Elaboración, aprobación y efectos de los pl"
     ]
   ],
   "legislativamente": [

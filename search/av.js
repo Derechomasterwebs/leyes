@@ -5109,6 +5109,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-86",
       "Artículo 86. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title5",
+      "art-72",
+      "Artículo 72. Declaración responsable."
     ]
   ],
   "avalados": [
@@ -6045,6 +6051,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-18",
       "Artículo 18. Presentación y proclamación de candidatos."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-37",
+      "Artículo 37. Candidaturas al Consejo General de Arán."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "avalar": [
@@ -6823,6 +6841,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-41",
       "Artículo 41. Promoción exterior de las áreas industrial"
+    ],
+    [
+      "BOE-A-2015-184",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "avalista": [
@@ -12793,6 +12817,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-10",
       "Artículo 10. Límites a las obligaciones de transparenci"
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title4",
+      "art-59",
+      "Artículo 59. Iniciación del procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title4",
+      "art-61",
+      "Artículo 61. Actuaciones previas."
     ]
   ],
   "avenidas": [
@@ -13215,6 +13251,36 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title11",
       "art-137",
       "Artículo 137. Fomento de los desplazamientos peatonales"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title9",
+      "art-55",
+      "Artículo 55. Obras de interés de la Comunidad Autónoma."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title9",
+      "art-57",
+      "Artículo 57. Obras de interés general."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title10",
+      "art-66",
+      "Artículo 66. Zona de policía."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title11",
+      "art-78",
+      "Artículo 78. Planes especiales de actuación en situacio"
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-15",
+      "Artículo 15. Consideración de los riesgos."
     ]
   ],
   "avance": [
@@ -14683,6 +14749,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title9",
       "art-31",
       "Artículo 31. Formación del profesorado."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title5",
+      "art-89",
+      "Artículo 89. El Fondo para la financiación del Consejo "
     ]
   ],
   "avisar": [
@@ -14931,6 +15003,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de perros de asistencia."
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title1",
+      "art-4",
+      "Artículo 4. Tipología."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title3",
+      "art-13",
+      "Artículo 13. Clasificación de los perros de asistencia."
     ]
   ],
   "avenencia": [
@@ -20331,6 +20415,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-32",
       "Artículo 32. Entrega de los envíos postales. Normas gen"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title10",
+      "art-67",
+      "Artículo 67. Ordenación territorial y urbanística."
     ]
   ],
   "averiados": [
@@ -21437,6 +21527,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-5",
       "Artículo 5. Sustitución del régimen de autorización adm"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "avant": [
@@ -22953,6 +23049,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-19",
       "Artículo 19. Evaluación por parte de la Agència Valenci"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title16",
+      "art-134",
+      "Artículo 134."
     ]
   ],
   "avsre": [
@@ -23155,6 +23257,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-2",
       "Artículo 2. Créditos iniciales."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title16",
+      "art-134",
+      "Artículo 134."
     ]
   ],
   "avsf": [

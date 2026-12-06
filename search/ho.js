@@ -1797,6 +1797,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-37",
       "Artículo 37. Presupuestos."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-5",
+      "Artículo 5. Actuaciones de rehabilitación, regeneración"
     ]
   ],
   "homologaciones": [
@@ -8425,6 +8431,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-36",
       "Artículo 36. Creación de Cámaras Oficiales de Comercio,"
+    ],
+    [
+      "BOE-A-2015-682",
+      "title3",
+      "art-11",
+      "Artículo 11. Unidades de paisaje."
+    ],
+    [
+      "BOE-A-2014-10666",
+      "title1",
+      "art-5",
+      "Artículo 5. Sistema de garantías."
     ]
   ],
   "homogeneidad": [
@@ -18313,6 +18331,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-53",
       "Artículo 53. Otros permisos."
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title4",
+      "art-27",
+      "Artículo 27. Estancia en habitación individual para per"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "hospitalizados": [
@@ -22497,6 +22527,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-40",
       "Artículo 40. Consumo de tabaco."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-5",
+      "Artículo 5. Determinación de los lugares, locales, esta"
     ]
   ],
   "hostales": [
@@ -22613,6 +22649,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-12-2013-de-20-de-dic",
       "Artículo segundo. Modificación de la Ley 12/2013, de 20"
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-5",
+      "Artículo 5. Determinación de los lugares, locales, esta"
     ]
   ],
   "hosteleria": [
@@ -23841,6 +23883,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-24",
       "Artículo 24. Universidad."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title2",
+      "art-16",
+      "Artículo 16. Protección de las personas y de las famili"
     ]
   ],
   "hogares": [
@@ -30929,6 +30977,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2014-9899",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "hotelera": [
@@ -35293,6 +35347,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-19",
       "Artículo 19. Del transporte a la demanda."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title17",
+      "art-137",
+      "Artículo 137. Periodo nocturno, personal nocturno y sus"
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title2",
+      "art-11",
+      "Artículo 11. Sector público."
     ]
   ],
   "honorifica": [
@@ -38599,6 +38665,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-6",
       "Artículo 6. Títulos honoríficos de la ciudad de Zaragoz"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title13",
+      "art-102",
+      "Artículo 102."
     ]
   ],
   "homologo": [
@@ -39415,6 +39487,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-115",
       "Artículo 115. Homologación de procedimientos de captura"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title13",
+      "art-103",
+      "Artículo 103."
     ]
   ],
   "homologarse": [
@@ -40939,6 +41017,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title8",
       "art-75",
       "Artículo 75. Requisitos generales para la prestación de"
+    ],
+    [
+      "BOE-A-2014-13367",
+      "title2",
+      "art-9",
+      "Artículo 9. Otras instituciones de la Generalidad."
     ]
   ],
   "homofobico": [
@@ -41297,6 +41381,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "hostiles": [
@@ -41941,6 +42031,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title9",
       "art-56",
       "Artículo 56. Carrera profesional."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-8",
+      "Artículo 8. Instrumentos de ordenación de los recursos "
     ]
   ],
   "honestamente": [
@@ -42685,6 +42781,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-12",
       "Artículo 12. Derecho de acceso a lugares públicos o de "
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title2",
+      "art-8",
+      "Artículo 8. Determinación de los espacios, transportes "
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-5",
+      "Artículo 5. Determinación de los lugares, locales, esta"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title11",
+      "art-95",
+      "Artículo 95."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title11",
+      "art-96",
+      "Artículo 96."
     ]
   ],
   "homogeneizados": [
@@ -43645,6 +43765,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title12",
       "art-115",
       "Artículo 115. Órganos de selección."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title4",
+      "art-22",
+      "Artículo 22. Personal."
     ]
   ],
   "hoy": [
@@ -43719,6 +43845,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones"
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-5",
+      "Artículo 5. Determinación de los lugares, locales, esta"
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-7",
+      "Artículo 7. Ejercicio de los derechos de las personas u"
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title3",
+      "art-23",
+      "Artículo 23. Requisitos para la autorización de instala"
     ]
   ],
   "homenajes": [
@@ -46607,6 +46757,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-4",
       "Artículo 4. Reconocimiento de la condición de perro de "
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title3",
+      "art-16",
+      "Artículo 16. Condiciones higiénicas y sanitarias de los"
     ]
   ],
   "honorificamente": [
@@ -47167,6 +47323,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-125",
       "Artículo 125. Aprovechamiento objetivo y subjetivo."
+    ],
+    [
+      "BOE-A-2015-184",
+      "title2",
+      "art-21",
+      "Artículo 21. Apertura de datos y condiciones de reutili"
     ]
   ],
   "homogenizada": [
@@ -47697,6 +47859,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-108",
       "Artículo 108. Los bienes inmuebles del patrimonio etnol"
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-13",
+      "Artículo 13. Otros elementos de mobiliario urbano."
     ]
   ],
   "hoscos": [
@@ -48077,6 +48245,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-12",
       "Artículo 12. Elección y proclamación de los consejeros."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-38",
+      "Artículo 38. Elección de los consejeros generales."
     ]
   ],
   "honorem": [

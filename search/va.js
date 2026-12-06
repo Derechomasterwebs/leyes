@@ -15971,6 +15971,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-21",
       "Artículo 21. Limitaciones a la publicidad de bebidas al"
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-26",
+      "Artículo 26. Declaración responsable."
     ]
   ],
   "valores": [
@@ -17007,6 +17013,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-13",
       "Artículo 13. Cuota líquida. Bonificaciones."
+    ],
+    [
+      "BOE-A-2015-2743",
+      "title2",
+      "art-38",
+      "Artículo 38. Aceptación o denegación de la solicitud de"
     ]
   ],
   "validez": [
@@ -33199,6 +33211,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-9",
       "Artículo 9. Información precontractual."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title8",
+      "art-45",
+      "Artículo 45. Zonas de planificación."
     ]
   ],
   "valorativas": [
@@ -34875,6 +34893,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-23",
       "Artículo 23. Vigencia."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-6",
+      "Artículo 6. Impuesto sobre la contaminación atmosférica"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-19",
+      "Artículo 19. Presentación de declaraciones y autoliquid"
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title3",
+      "art-14",
+      "Artículo 14. Vigencia, modificación, y revisión."
     ]
   ],
   "validas": [
@@ -36559,6 +36595,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-1412",
+      "title1",
+      "art-2",
+      "Artículo 2. Constitución."
     ]
   ],
   "variaran": [
@@ -36663,6 +36705,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-9",
       "Artículo 9. Modificación de la Ley 5/2007, de 19 de abr"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title4",
+      "art-24",
+      "Artículo 24. Patrimonio."
     ]
   ],
   "valorarse": [
@@ -43221,6 +43269,36 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-47",
       "Artículo 47. Carnet Jove y otras credenciales."
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title2",
+      "art-11",
+      "Artículo 11. Tutela del derecho de acceso a la cultura "
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title2",
+      "art-13",
+      "Artículo 13. Promoción del libro y del sector editorial"
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title2",
+      "art-14",
+      "Artículo 14. Promoción de las obras e interpretaciones "
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title2",
+      "art-18",
+      "Artículo 18. Financiación privada y fomento del cine y "
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title2",
+      "art-19",
+      "Artículo 19. Promoción y protección de artistas, intérp"
     ]
   ],
   "valencianidad": [
@@ -44935,6 +45013,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-12-2013-de-20-de-dic",
       "Artículo segundo. Modificación de la Ley 12/2013, de 20"
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title2",
+      "art-17",
+      "Artículo 17. Medidas en materia de cultura, deporte, oc"
     ]
   ],
   "valorarlo": [
@@ -46887,6 +46971,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-31",
       "Artículo 31. Observatorio de la Muerte Digna."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-5",
+      "Artículo 5. Disposiciones formales y procedimentales."
     ]
   ],
   "valuable": [
@@ -48115,6 +48205,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones de las entidades gestoras de las "
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificaciones sobre planeamiento urbanísti"
     ]
   ],
   "variado": [
@@ -48549,6 +48645,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-37",
       "Artículo 37. Modificación de los estatutos."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-12",
+      "Artículo 12. Tasa por prestaciones de servicios faculta"
+    ],
+    [
+      "BOE-A-2015-186",
+      "title2",
+      "art-34",
+      "Artículo 34. Efectos de la declaración de impacto ambie"
     ]
   ],
   "variedades": [
@@ -50763,6 +50871,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-36",
       "Artículo 36. Consideraciones generales."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-16",
+      "Artículo 16. Sistemas territoriales ambientales vincula"
+    ],
+    [
+      "BOE-A-2015-682",
+      "title3",
+      "art-16",
+      "Artículo 16. Estudios de paisaje."
     ]
   ],
   "valle": [
@@ -51083,6 +51203,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-89",
       "Artículo 89. Libertad de testar en el valle de Ayala."
+    ],
+    [
+      "BOE-A-2015-682",
+      "title3",
+      "art-10",
+      "Artículo 10. Ámbitos paisajísticos."
     ]
   ],
   "vallado": [
@@ -54815,6 +54941,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title3",
+      "art-17",
+      "Artículo 17. Condiciones sanitarias de los perros de as"
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "variados": [
@@ -56371,6 +56509,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-12",
+      "Artículo 12. Promoción de la salud y prevención de las "
     ]
   ],
   "varsovia": [
@@ -59707,6 +59857,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-67",
       "Artículo 67. La prevención comunitaria."
+    ],
+    [
+      "BOE-A-2015-682",
+      "title3",
+      "art-10",
+      "Artículo 10. Ámbitos paisajísticos."
     ]
   ],
   "valijas": [
@@ -60023,6 +60179,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "valverde": [
@@ -63803,6 +63965,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-41",
       "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-16",
+      "Artículo 16. Sistemas territoriales ambientales vincula"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificaciones al régimen de suelos rústic"
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-26",
+      "Artículo 26. Declaración responsable."
     ]
   ],
   "valiosa": [
@@ -64873,6 +65053,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-11",
       "Artículo 11. Itinerarios."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-6",
+      "Artículo 6. Itinerarios."
     ]
   ],
   "valla": [
@@ -65617,6 +65803,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-5",
       "Artículo 5. Reconocimiento de las condiciones de perro "
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title3",
+      "art-16",
+      "Artículo 16. Condiciones higiénicas y sanitarias de los"
     ]
   ],
   "vacunadas": [
@@ -66465,6 +66657,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "varamiento": [
@@ -67699,6 +67897,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title2",
+      "art-8",
+      "Artículo 8. Difusión de la cultura y la lengua valencia"
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title3",
+      "art-23",
+      "Artículo 23. Plan de Mecenazgo Cultural de la Generalit"
     ]
   ],
   "valorizaran": [
@@ -67797,6 +68007,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "vandellos": [
@@ -68483,6 +68699,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-15",
       "Artículo 15. Quejas."
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title2",
+      "art-5",
+      "Artículo 5. Documentos de titularidad pública."
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title4",
+      "art-47",
+      "Artículo 47. Los archivos de los órganos estatutarios y"
     ]
   ],
   "valedera": [
@@ -68631,6 +68859,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "valedora": [
@@ -68723,6 +68957,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "vasopresina": [
@@ -69197,6 +69437,22 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-106",
       "Artículo 106. Entrada en vigor de normas reglamentarias"
+    ]
+  ],
+  "valvular": [
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
+    ]
+  ],
+  "vagina": [
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ]
 };

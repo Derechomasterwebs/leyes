@@ -15701,6 +15701,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-6",
       "Artículo 6. Profesiones reguladas en el ámbito del depo"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-73",
+      "Artículo 73. Asociaciones, fundaciones, corporaciones d"
     ]
   ],
   "tipificacion": [
@@ -16935,6 +16941,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title11",
       "art-150",
       "Artículo 150. Ejercicio de la potestad disciplinaria."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title14",
+      "art-125",
+      "Artículo 125."
     ]
   ],
   "tipificar": [
@@ -17267,6 +17279,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title12",
       "art-110",
       "Artículo 110. Clases de infracciones y tipificación."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title13",
+      "art-107",
+      "Artículo 107. Potestad sancionadora de los entes locale"
     ]
   ],
   "tir": [
@@ -21601,6 +21619,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-8",
       "Artículo 8. Dictámenes de carácter preceptivo."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title4",
+      "art-49",
+      "Artículo 49. Prescripción de infracciones y sanciones."
     ]
   ],
   "tipicos": [
@@ -26393,6 +26417,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-7",
+      "Artículo 7. Bandera, escudo, fiesta e himno."
     ]
   ],
   "timbrar": [
@@ -26849,6 +26879,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-59",
       "Artículo 59. Funciones de las Escalas y Subescalas del "
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title15",
+      "art-129",
+      "Artículo 129."
     ]
   ],
   "tintas": [
@@ -28495,6 +28531,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-43",
       "Artículo 43. De las prohibiciones y limitaciones en ben"
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-11",
+      "Artículo 11. Exenciones y bonificaciones en tasas auton"
     ]
   ],
   "tipologicas": [
@@ -28653,6 +28695,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-57",
       "Artículo 57. Criterios de intervención."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-14",
+      "Artículo 14. Tipología y régimen jurídico de los suelos"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-16",
+      "Artículo 16. Sistemas territoriales ambientales vincula"
     ]
   ],
   "tipifican": [
@@ -29237,6 +29291,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-31",
       "Artículo 31. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title5",
+      "art-31",
+      "Artículo 31. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title5",
+      "art-32",
+      "Artículo 32. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title7",
+      "art-85",
+      "Artículo 85. Infracciones."
     ]
   ],
   "titularidades": [
@@ -30021,6 +30093,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-7",
       "Artículo 7. Información para la selección consciente de"
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title7",
+      "art-37",
+      "Artículo 37. Infracciones leves."
     ]
   ],
   "tigre": [
@@ -33037,6 +33115,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title9",
       "art-118",
       "Artículo 118. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title5",
+      "art-30",
+      "Artículo 30. Infracciones leves."
     ]
   ],
   "tirfaa": [

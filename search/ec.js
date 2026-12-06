@@ -9573,6 +9573,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-50",
       "Artículo 50. Objetivos de la RANP."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-8",
+      "Artículo 8. Instrumentos de ordenación de los recursos "
     ]
   ],
   "ecologicos": [
@@ -12909,6 +12915,30 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-6",
       "Artículo 6. Uso del gallego en las comunicaciones."
+    ],
+    [
+      "BOE-A-2014-9899",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2014-9899",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2014-9899",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2014-9899",
+      "title1",
+      "art-4",
+      "Artículo 4. Relaciones con la Administración de la Comu"
     ]
   ],
   "ecosistemicos": [

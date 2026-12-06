@@ -487,6 +487,24 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title2",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-2",
+      "Artículo 2. Impuesto sobre la renta de las personas fís"
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title4",
+      "art-32",
+      "Artículo 32. Requisitos de las entregas de importes din"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title2",
+      "art-50",
+      "Artículo 50."
     ]
   ],
   "cheques": [
@@ -2691,6 +2709,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title3",
       "art-103",
       "Artículo 103. Tarifas."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "chera": [
@@ -5131,6 +5155,14 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title3",
       "art-28",
       "Artículo 28. De los cotos intensivos de caza menor."
+    ]
+  ],
+  "chopos": [
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-12",
+      "Artículo 12. Tasa por prestaciones de servicios faculta"
     ]
   ]
 };

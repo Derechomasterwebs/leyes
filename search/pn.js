@@ -429,6 +429,12 @@ window.BOE_SEARCH_SHARDS["pn"] = {
       "title29",
       "art-29-23",
       "Artículo 29.3-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "pnir": [

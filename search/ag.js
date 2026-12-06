@@ -3175,6 +3175,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-123",
       "Artículo 123. Sistema de recursos administrativos."
+    ],
+    [
+      "BOE-A-2014-13185",
+      "title4",
+      "art-16",
+      "Artículo 16. Régimen jurídico."
     ]
   ],
   "agrupar": [
@@ -10701,6 +10707,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-32",
       "Artículo 32. Agrupación de puestos de trabajo. Áreas fu"
+    ],
+    [
+      "BOE-A-2015-468",
+      "title2",
+      "art-9",
+      "Artículo 9. Mesas electorales."
     ]
   ],
   "agroalimentaria": [
@@ -12001,6 +12013,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-30",
       "Artículo 30. La actividad agropecuaria."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificaciones al régimen de suelos rústic"
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-19",
+      "Artículo 19. Actuaciones en suelo rústico."
     ]
   ],
   "agregados": [
@@ -12705,6 +12729,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-53",
       "Artículo 53. Evaluación del sistema."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-56",
+      "Artículo 56. Demarcaciones territoriales de las cámaras"
     ]
   ],
   "agroalimentario": [
@@ -23509,6 +23539,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title11",
       "art-195",
       "Artículo 195. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title2",
+      "art-6",
+      "Artículo 6. Censo electoral."
+    ],
+    [
+      "BOE-A-2014-13629",
+      "title9",
+      "art-32",
+      "Artículo 32. Administración y órganos competentes."
     ]
   ],
   "agrupadas": [
@@ -26399,6 +26441,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-31",
       "Artículo 31. Prestaciones Garantizadas en los Servicios"
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "agrupados": [
@@ -27651,6 +27699,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-96",
       "Artículo 96. Selección del personal funcionario interin"
+    ],
+    [
+      "BOE-A-2014-9960",
+      "title2",
+      "art-14",
+      "Artículo 14. Controles administrativos."
     ]
   ],
   "agregadas": [
@@ -32795,6 +32849,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-16",
       "Artículo 16. Establecimiento comercial no permanente."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title5",
+      "art-74",
+      "Artículo 74. Derecho de participación en la vida públic"
     ]
   ],
   "agricultores": [
@@ -37585,6 +37645,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-65",
       "Artículo 65. Constitución."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title4",
+      "art-19",
+      "Artículo 19. Funciones del Instituto Aragonés del Agua."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title2",
+      "art-6",
+      "Artículo 6. Infraestructuras de abastecimiento y saneam"
     ]
   ],
   "agregar": [
@@ -42575,6 +42647,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title10",
       "art-180",
       "Artículo 180. Revisión administrativa especial con fórm"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title4",
+      "art-52",
+      "Artículo 52. Instrucción de los procedimientos sanciona"
+    ],
+    [
+      "BOE-A-2015-472",
+      "title4",
+      "art-16",
+      "Artículo 16. Recursos."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title4",
+      "art-23",
+      "Artículo 23. Recursos."
     ]
   ],
   "agruparan": [
@@ -46325,6 +46415,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-8",
       "Artículo 8. Circulación por espacios públicos."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title3",
+      "art-11",
+      "Artículo 11. Contenido del Plan General."
     ]
   ],
   "agilizarlos": [
@@ -49573,6 +49675,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-13",
       "Artículo 13. Transparencia política."
+    ],
+    [
+      "BOE-A-2015-184",
+      "title2",
+      "art-14",
+      "Artículo 14. Información sobre altos cargos y sobre el "
     ]
   ],
   "agregando": [
@@ -50771,6 +50879,36 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title10",
       "art-163",
       "Artículo 163. Circunstancias modificativas."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title4",
+      "art-47",
+      "Artículo 47. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title14",
+      "art-125",
+      "Artículo 125."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title4",
+      "art-60",
+      "Artículo 60. Proporcionalidad y cuantía de las sancione"
+    ],
+    [
+      "BOE-A-2015-472",
+      "title5",
+      "art-37",
+      "Artículo 37. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title9",
+      "art-63",
+      "Artículo 63. Atenuantes y agravantes."
     ]
   ],
   "agonistas": [
@@ -51685,6 +51823,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-53",
       "Artículo 53. Prioridad en subvenciones y bonificaciones"
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-11",
+      "Artículo 11. Exenciones y bonificaciones en tasas auton"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-14",
+      "Artículo 14. Tipología y régimen jurídico de los suelos"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificaciones al régimen de suelos rústic"
     ]
   ],
   "agotando": [
@@ -52389,6 +52545,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-46",
       "Artículo 46. Operadores agroambientales."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title13",
+      "art-103",
+      "Artículo 103. Sanciones accesorias."
     ]
   ],
   "agravan": [
@@ -52917,6 +53079,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-15",
       "Artículo 15. Autorizaciones y órgano sustantivo en mate"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "aguantarse": [
@@ -53861,6 +54029,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "agroclimatologicas": [
@@ -54665,6 +54839,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-73",
       "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title4",
+      "art-42",
+      "Artículo 42. Clasificación de las infracciones."
     ]
   ],
   "aglutine": [
@@ -55131,6 +55311,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-11",
       "Artículo 11. Titularidad y funciones de la oficina de f"
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "agotaron": [
@@ -56021,6 +56207,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "agoncillo": [
@@ -56099,6 +56291,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title13",
+      "art-114",
+      "Artículo 114."
     ]
   ],
   "agraviados": [
@@ -56815,6 +57013,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-16",
       "Artículo 16. Animales potencialmente peligrosos."
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title3",
+      "art-18",
+      "Artículo 18. Pérdida de la condición de perro de asiste"
     ]
   ],
   "agency": [
@@ -58671,6 +58875,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title9",
       "art-40",
       "Artículo 40. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title14",
+      "art-124",
+      "Artículo 124."
     ]
   ],
   "agave": [
@@ -58967,6 +59177,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-12",
       "Artículo 12. Derecho de los pacientes a recibir cuidado"
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho de los pacientes a recibir cuidado"
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho de los pacientes a la administraci"
     ]
   ],
   "aglo": [
@@ -59295,6 +59523,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-16",
       "Artículo 16. Seguimiento y publicidad."
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title2",
+      "art-20",
+      "Artículo 20. Colaboración sociosanitaria."
     ]
   ],
   "agrariamente": [
@@ -59429,6 +59663,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-27",
       "Artículo 27. Funcionamiento coordinado y colaborativo."
+    ],
+    [
+      "BOE-A-2014-13369",
+      "title2",
+      "art-10-sexies",
+      "Artículo 10 sexies. Efectos vinculados a la gestión de "
     ]
   ],
   "aguino": [
@@ -59713,6 +59953,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-19",
       "Artículo 19. Derecho a la protección de la salud."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "agi": [

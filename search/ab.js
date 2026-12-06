@@ -343,6 +343,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "abanderamiento": [
@@ -10271,6 +10277,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores de la política deportiv"
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title4",
+      "art-27",
+      "Artículo 27. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title5",
+      "art-51",
+      "Artículo 51. Modificación del artículo 19 bis de la Ley"
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title7",
+      "art-85",
+      "Artículo 85. Infracciones."
     ]
   ],
   "abono": [
@@ -14365,6 +14389,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-9",
       "Artículo 9. Discriminación múltiple."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-5",
+      "Artículo 5. Actuaciones de rehabilitación, regeneración"
     ]
   ],
   "abandona": [
@@ -20627,6 +20657,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-17",
       "Articulo 17. Modificación de la Ley de Cantabria 2/2007"
+    ],
+    [
+      "BOE-A-2014-13629",
+      "title5",
+      "art-14",
+      "Artículo 14. Medidas de acción positiva para el acceso "
     ]
   ],
   "abandonar": [
@@ -22835,6 +22871,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-13",
       "Artículo 13. Actuaciones en el ámbito familiar."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-16",
+      "Artículo 16. Prevención del absentismo y abandono escol"
     ]
   ],
   "abarca": [
@@ -28539,6 +28581,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-4",
       "Artículo 4. Denominación social."
+    ],
+    [
+      "BOE-A-2015-1412",
+      "title1",
+      "art-2",
+      "Artículo 2. Constitución."
     ]
   ],
   "absorbido": [
@@ -31539,6 +31587,30 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-16",
       "Artículo 16. Derechos de las personas consumidoras y us"
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title2",
+      "art-5",
+      "Artículo 5. Derechos básicos de los consumidores y usua"
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title2",
+      "art-12",
+      "Artículo 12. Actuaciones de protección."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title4",
+      "art-42",
+      "Artículo 42. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-35",
+      "Artículo 35. Infracciones graves."
     ]
   ],
   "absolutos": [
@@ -31817,6 +31889,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title4",
+      "art-43",
+      "Artículo 43. Intervención de la Sindicatura de Cuentas."
     ]
   ],
   "abarcar": [
@@ -37691,6 +37769,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición de aprendizaje a lo largo de la "
+    ],
+    [
+      "BOE-A-2015-184",
+      "title3",
+      "art-30",
+      "Artículo 30. Finalidad y articulación de la participaci"
+    ],
+    [
+      "BOE-A-2014-9898",
+      "title2",
+      "art-17",
+      "Artículo 17. Derecho de participación ciudadana."
     ]
   ],
   "abone": [
@@ -38533,6 +38623,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title7",
       "art-133",
       "Artículo 133. Reducción de la sanción."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title18",
+      "art-145",
+      "Artículo 145."
     ]
   ],
   "abstractas": [
@@ -39783,6 +39879,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-3",
       "Artículo 3. Cálculo del valor estimado de las concesion"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title7",
+      "art-39",
+      "Artículo 39. Sanciones."
     ]
   ],
   "abonables": [
@@ -40057,6 +40171,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-177",
       "Artículo 177. Acción administrativa e interés público."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-56",
+      "Artículo 56. Ente Público de Radio-Televisión de Castil"
     ]
   ],
   "abstenciones": [
@@ -40251,6 +40371,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-26",
       "Artículo 26. Asamblea de las personas y entidades socia"
+    ],
+    [
+      "BOE-A-2015-1412",
+      "title1",
+      "art-5",
+      "Artículo 5. Órganos sociales."
     ]
   ],
   "abandonados": [
@@ -41391,6 +41517,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-28",
       "Artículo 28. Los Concejales no adscritos."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title3",
+      "art-32",
+      "Artículo 32. Infracciones de los miembros de las mesas "
     ]
   ],
   "abancalamiento": [
@@ -43305,6 +43437,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-22",
       "Artículo 22. Limitaciones a la promoción de bebidas alc"
+    ],
+    [
+      "BOE-A-2015-1114",
+      "title3",
+      "art-43",
+      "Artículo 43. Inadmisión de solicitudes."
     ]
   ],
   "absolucion": [
@@ -43987,6 +44125,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "abusos": [
@@ -47399,6 +47543,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-24",
       "Artículo 24. Órganos de gobierno en funciones."
+    ],
+    [
+      "BOE-A-2015-184",
+      "title6",
+      "art-52",
+      "Artículo 52. Principios éticos y de actuación."
     ]
   ],
   "abstracta": [
@@ -47565,6 +47715,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-31",
       "Artículo 31. Comercio, ferias y mercados."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-5",
+      "Artículo 5. Determinación de los lugares, locales, esta"
     ]
   ],
   "abona": [
@@ -47855,6 +48011,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-10",
       "Artículo 10. Pago."
+    ],
+    [
+      "BOE-A-2015-683",
+      "title1",
+      "art-7",
+      "Artículo 7. Precio de las viviendas protegidas."
     ]
   ],
   "abonandose": [
@@ -51343,6 +51505,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-13",
       "Artículo 13. Actuaciones en el ámbito familiar."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title2",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "abastecimientos": [
@@ -51921,6 +52089,30 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-35",
       "Artículo 35. Liquidaciones periódicas del impuesto."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title2",
+      "art-14",
+      "Artículo 14. Obligaciones de los usuarios del agua."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title10",
+      "art-69",
+      "Artículo 69. Asignación de recursos."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title13",
+      "art-96",
+      "Artículo 96. Infracciones en materia de abastecimiento,"
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-26",
+      "Artículo 26. Base imponible."
     ]
   ],
   "absolviendo": [
@@ -52273,6 +52465,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-19",
       "Artículo 19. Clases de prestaciones asistenciales."
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "abogadas": [
@@ -53303,6 +53501,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-7",
       "Artículo 7. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2014-9960",
+      "title5",
+      "art-38",
+      "Artículo 38. Deber de información."
     ]
   ],
   "abastecera": [
@@ -55137,6 +55341,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-48",
       "Artículo 48. Medicamentos."
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title6",
+      "art-30-bis",
+      "Artículo 30 bis. Títulos habilitantes y prestación del "
     ]
   ],
   "abanico": [
@@ -57317,6 +57527,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos generales de las políticas de des"
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "abonaron": [
@@ -57399,6 +57615,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-73",
       "Artículo 73. Competiciones cinegéticas."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title20",
+      "art-150",
+      "Artículo 150."
     ]
   ],
   "abonarle": [
@@ -59383,6 +59605,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "abdomen": [
@@ -59485,6 +59713,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-52",
       "Artículo 52. Contenido."
+    ],
+    [
+      "BOE-A-2015-682",
+      "title3",
+      "art-18",
+      "Artículo 18. Proyectos de actuación paisajística."
     ]
   ],
   "abasto": [
@@ -60551,6 +60785,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title9",
       "art-124",
       "Artículo 124. Comisión de servicios forzosa."
+    ],
+    [
+      "BOE-A-2014-10706",
+      "title3",
+      "art-8",
+      "Artículo 8. Recursos humanos."
     ]
   ],
   "abocadas": [
@@ -61501,6 +61741,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
       "Artículo primero. Modificación de la Ley Orgánica 10/19"
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title4",
+      "art-42",
+      "Artículo 42. Clasificación de las infracciones."
     ]
   ],
   "abonarlos": [
@@ -61647,6 +61893,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-24",
       "Artículo 24. Socios inactivos o no usuarios."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "aboca": [
@@ -62399,6 +62651,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-10",
       "Artículo 10. Órganos de la Administración Andaluza del "
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title4",
+      "art-15",
+      "Artículo 15. Garantía de la cantidad y de la calidad de"
     ]
   ],
   "abraham": [
@@ -62981,6 +63239,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-35",
       "Artículo 35. Usos y actividades en suelo rústico."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title4",
+      "art-59",
+      "Artículo 59. Clasificación de ilícitos urbanísticos."
     ]
   ],
   "abocados": [
@@ -64799,6 +65063,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-64",
       "Artículo 64. Adición de un capítulo XIX al título XII d"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "abriria": [
@@ -64837,6 +65107,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-311-4",
       "Artículo 311-4. Denominación."
+    ],
+    [
+      "BOE-A-2014-13305",
+      "title1",
+      "articulo-unico-declaracion-de-areas-funcionales-estables",
+      "Artículo único. Declaración de áreas funcionales establ"
     ]
   ],
   "abaratamiento": [
@@ -65461,6 +65737,14 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-39",
       "Artículo 39. Del plan general de caza."
+    ]
+  ],
+  "abastecedoras": [
+    [
+      "BOE-A-2015-1116",
+      "title4",
+      "art-59",
+      "Artículo 59. Clasificación de ilícitos urbanísticos."
     ]
   ]
 };

@@ -23355,6 +23355,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-61",
       "Artículo 61. Formación para la iniciación deportiva."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title4",
+      "art-38",
+      "Artículo 38. Copias y reproducciones."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-11",
+      "Artículo 11. Fomento del crecimiento compacto."
     ]
   ],
   "ordenadora": [
@@ -33787,6 +33799,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-19",
       "Artículo 19. Servicios Sociales de Atención Especializa"
+    ],
+    [
+      "BOE-A-2015-2743",
+      "title3",
+      "art-55",
+      "Artículo 55. Foros de participación."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-57",
+      "Artículo 57. Deportes y ocio."
+    ],
+    [
+      "BOE-A-2014-9898",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios generales."
     ]
   ],
   "ordenando": [
@@ -39145,6 +39175,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-24",
       "Artículo 24. Planes y programas de desarrollo rural."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title4",
+      "art-61",
+      "Artículo 61. Actuaciones previas."
     ]
   ],
   "originado": [
@@ -42351,6 +42387,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title7",
       "art-28",
       "Artículo 28. Objeto de los servicios."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title2",
+      "art-8",
+      "Artículo 8. Junta Electoral."
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title3",
+      "art-25",
+      "Artículo 25. Objeto del servicio."
     ]
   ],
   "ordenarle": [
@@ -43767,6 +43815,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-55",
       "Artículo 55. Extinción de las federaciones deportivas a"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-93",
+      "Artículo 93. Cumplimiento del objetivo de estabilidad p"
     ]
   ],
   "organiza": [
@@ -52663,6 +52717,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-28",
       "Artículo 28. Condecoraciones y distinciones."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-7",
+      "Artículo 7. Bandera, escudo, fiesta e himno."
     ]
   ],
   "originen": [
@@ -53861,6 +53921,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-11",
       "Artículo 11. Preparador Físico."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "oralmente": [
@@ -54343,6 +54409,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-71",
       "Artículo 71. Iniciación."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-9",
+      "Artículo 9. Derechos lingüísticos."
     ]
   ],
   "oral": [
@@ -57603,6 +57675,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-18",
       "Artículo 18. Participación en el sector público."
+    ],
+    [
+      "BOE-A-2014-13185",
+      "title4",
+      "art-16",
+      "Artículo 16. Régimen jurídico."
     ]
   ],
   "originar": [
@@ -62059,6 +62137,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2-2",
       "Artículo 2.bis. Procedimiento de Emergencia Ciudadana."
+    ],
+    [
+      "BOE-A-2014-13629",
+      "title4",
+      "art-11",
+      "Artículo 11. Condiciones de accesibilidad en la socieda"
     ]
   ],
   "ordenandose": [
@@ -62211,6 +62295,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-87",
       "Artículo 87. Plazos de resolución y efectos de la falta"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title4",
+      "art-50",
+      "Artículo 50. Restablecimiento de la legalidad urbanísti"
     ]
   ],
   "originalidad": [
@@ -63009,6 +63099,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2015-186",
+      "title4",
+      "art-62",
+      "Artículo 62. Modificación sustancial y no sustancial, c"
     ]
   ],
   "ordenaran": [
@@ -63743,6 +63839,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-8",
+      "Artículo 8. Instrumentos de ordenación de los recursos "
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-20",
+      "Artículo 20. Asentamientos irregulares."
     ]
   ],
   "ornamentacion": [
@@ -65297,6 +65405,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores del Sistema Público de "
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title6",
+      "art-53",
+      "Artículo 53. Medidas frente a vertidos irregulares."
+    ],
+    [
+      "BOE-A-2014-10666",
+      "title1",
+      "art-3",
+      "Artículo 3. Plazos máximos de respuesta."
+    ],
+    [
+      "BOE-A-2014-9960",
+      "title2",
+      "art-5",
+      "Artículo 5. Finalidad."
     ]
   ],
   "ortopedias": [
@@ -65787,6 +65913,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-7",
       "Artículo 7. Compromisos del Ayuntamiento de Mérida deri"
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-6",
+      "Artículo 6. Modificaciones sobre régimen de suelo."
     ]
   ],
   "ornamental": [
@@ -68609,6 +68741,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-3",
       "Artículo 3. Registro de vacunación de Cataluña."
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title3",
+      "art-18",
+      "Artículo 18. Pérdida de la condición de perro de asiste"
     ]
   ],
   "originadas": [
@@ -71121,6 +71259,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-18",
       "Artículo 18. Modificación de la Ley de Cantabria 3/2009"
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-11",
+      "Artículo 11. Fomento del crecimiento compacto."
     ]
   ],
   "ordinal": [
@@ -72977,6 +73121,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title9",
       "art-93",
       "Artículo 93. Sujetos responsables, procedimiento y obli"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title14",
+      "art-122",
+      "Artículo 122."
     ]
   ],
   "organizadora": [
@@ -75489,6 +75639,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-38",
       "Artículo 38. Estatuto general de las personas usuarias:"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "originaron": [
@@ -75935,6 +76091,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title11",
       "art-203",
       "Artículo 203. Criterios para la graduación."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title28",
+      "art-171",
+      "Artículo 171."
     ]
   ],
   "ordeno": [
@@ -77345,6 +77507,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-88",
       "Artículo 88. Órdenes del día."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificaciones al régimen de suelos rústic"
+    ],
+    [
+      "BOE-A-2015-683",
+      "title3",
+      "art-17",
+      "Artículo 17. Promoción de viviendas protegidas."
     ]
   ],
   "ordenare": [
@@ -78575,6 +78749,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-60",
       "Artículo 60. Información."
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title2",
+      "art-10",
+      "Artículo 10. Sector privado."
     ]
   ],
   "originando": [
@@ -79583,6 +79763,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-19",
       "Artículo 19. Sucesión universal y particular."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title2",
+      "art-41",
+      "Artículo 41. Suspensión de las actuaciones."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title4",
+      "art-52",
+      "Artículo 52. Instrucción de los procedimientos sanciona"
     ]
   ],
   "orientativo": [
@@ -80299,6 +80491,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-52",
       "Artículo 52. Instrumentos de participación ciudadana."
+    ],
+    [
+      "BOE-A-2015-1412",
+      "title1",
+      "art-2",
+      "Artículo 2. Constitución."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-5",
+      "Artículo 5. Contenido de los planes insulares de ordena"
     ]
   ],
   "ornamentales": [
@@ -80787,6 +80991,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-53",
       "Artículo 53. Modificación de la Ley 7/2004, de 18 de oc"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-14",
+      "Artículo 14. Supuestos de no sujeción."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title2",
+      "art-14",
+      "Artículo 14. Obligaciones de los usuarios del agua."
     ]
   ],
   "orientarse": [
@@ -81739,6 +81955,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-52",
       "Artículo 52. Prórroga de plazo por causa de fuerza mayo"
+    ],
+    [
+      "BOE-A-2015-186",
+      "title4",
+      "art-62",
+      "Artículo 62. Modificación sustancial y no sustancial, c"
     ]
   ],
   "oriente": [
@@ -82549,6 +82771,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-72",
       "Artículo 72. Código de Ética Profesional."
+    ],
+    [
+      "BOE-A-2015-1112",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "orientadora": [
@@ -82641,6 +82869,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-26",
       "Artículo 26. Actuaciones de los centros educativos."
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title2",
+      "art-16",
+      "Artículo 16. Medidas en materia de educación."
     ]
   ],
   "organigrama": [
@@ -82973,6 +83207,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-12",
       "Artículo 12. Información institucional y organizativa."
+    ],
+    [
+      "BOE-A-2015-184",
+      "title2",
+      "art-13",
+      "Artículo 13. Información institucional, organizativa y "
     ]
   ],
   "orquestas": [
@@ -84809,6 +85049,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-25",
       "Artículo 25. Principios rectores."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "ordenamientos": [
@@ -84907,6 +85153,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-9",
       "Artículo 9. Normas de conflicto."
+    ],
+    [
+      "BOE-A-2015-472",
+      "title4",
+      "art-20",
+      "Artículo 20. Colaboración con el Protectorado y con el "
     ]
   ],
   "originador": [
@@ -85273,6 +85525,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-25",
       "Artículo 25. Condiciones de accesibilidad en los espaci"
+    ],
+    [
+      "BOE-A-2014-13629",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones de accesibilidad en los espacio"
     ]
   ],
   "originaren": [
@@ -86455,6 +86713,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "orbitales": [
@@ -86781,6 +87045,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-8",
       "Artículo 8. Expresión territorial y coordinación."
+    ],
+    [
+      "BOE-A-2015-682",
+      "title3",
+      "art-10",
+      "Artículo 10. Ámbitos paisajísticos."
     ]
   ],
   "organizativamente": [
@@ -87573,6 +87843,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-12",
       "Artículo 12. Ayudas extraordinarias de apoyo social par"
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-13",
+      "Artículo 13. Asistencia sanitaria."
     ]
   ],
   "ordenantes": [
@@ -88057,6 +88333,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title10",
       "art-152",
       "Artículo 152. Ámbito disciplinario."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-9",
+      "Artículo 9. Planeamiento general municipal. Objeto, det"
     ]
   ],
   "ordenarlo": [
@@ -90563,6 +90845,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "orientandolos": [
@@ -90781,6 +91069,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-9",
       "Artículo 9. Funciones."
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title3",
+      "art-25",
+      "Artículo 25. Reconocimiento como gran mecenas."
     ]
   ],
   "ornitologicas": [

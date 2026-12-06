@@ -8397,6 +8397,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-7",
       "Artículo 7. Determinación de los lugares y espacios a l"
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-5",
+      "Artículo 5. Determinación de los lugares, locales, esta"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title4",
+      "art-67",
+      "Artículo 67."
     ]
   ],
   "balizadas": [
@@ -23285,6 +23297,30 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title2",
+      "art-8",
+      "Artículo 8. Determinación de los espacios, transportes "
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title2",
+      "art-13",
+      "Artículo 13. Limitaciones al derecho de acceso."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-12",
+      "Artículo 12. Elementos vinculados a actividades comerci"
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-9",
+      "Artículo 9. Limitaciones del derecho de acceso al entor"
     ]
   ],
   "bancaria": [
@@ -26865,6 +26901,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "basa": [
@@ -29501,6 +29543,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-54",
       "Artículo 54. Órganos especiales de administración."
+    ],
+    [
+      "BOE-A-2015-472",
+      "title4",
+      "art-21",
+      "Artículo 21. Colaboración entre administraciones públic"
     ]
   ],
   "bancarias": [
@@ -32159,6 +32207,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-27",
       "Artículo 27. Criterios de prestación de la asistencia."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title4",
+      "art-59",
+      "Artículo 59. Contenido de la autorización ambiental int"
     ]
   ],
   "bastantes": [
@@ -33919,6 +33973,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-14",
       "Artículo 14. Información sobre planificación."
+    ],
+    [
+      "BOE-A-2014-9898",
+      "title2",
+      "art-18",
+      "Artículo 18. Garantías para la participación de la ciud"
     ]
   ],
   "bandas": [
@@ -40125,6 +40185,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-38",
       "Artículo 38. Promoción cultural."
+    ],
+    [
+      "BOE-A-2015-2743",
+      "title2",
+      "art-35",
+      "Artículo 35. Firmas de apoyo."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-5",
+      "Artículo 5. Actuaciones de rehabilitación, regeneración"
     ]
   ],
   "barrio": [
@@ -42081,6 +42153,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-73",
       "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title13",
+      "art-97",
+      "Artículo 97. Infracciones leves sobre el dominio públic"
     ]
   ],
   "banos": [
@@ -43465,6 +43543,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-67",
       "Artículo 67. Condiciones que deben cumplir las repoblac"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "bacteriologicos": [
@@ -43917,6 +44001,36 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-12",
       "Artículo 12. Derecho de acceso a lugares públicos o de "
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title2",
+      "art-8",
+      "Artículo 8. Determinación de los espacios, transportes "
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-14",
+      "Artículo 14. Supuestos de no sujeción."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-78",
+      "Artículo 78. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-5",
+      "Artículo 5. Determinación de los lugares, locales, esta"
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-28",
+      "Artículo 28. Tipo de gravamen."
     ]
   ],
   "barracas": [
@@ -45981,6 +46095,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-5",
       "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-62",
+      "Artículo 62. Patrimonio y recursos naturales."
     ]
   ],
   "basilea": [
@@ -46351,6 +46471,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-6",
       "Artículo 6. Deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title4",
+      "art-28",
+      "Artículo 28. Derechos de las personas usuarias."
     ]
   ],
   "basando": [
@@ -46583,6 +46709,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-32",
       "Artículo 32. Comisiones de evaluación."
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title2",
+      "art-10",
+      "Artículo 10. Sector privado."
     ]
   ],
   "barrera": [
@@ -48217,6 +48349,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "baremada": [
@@ -48735,6 +48873,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "bajura": [
@@ -52503,6 +52647,30 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-5",
       "Artículo 5. Otros elementos patrimoniales propios."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title1",
+      "art-8",
+      "Artículo 8. Registro de seguridad de presas, embalses y"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title4",
+      "art-19",
+      "Artículo 19. Funciones del Instituto Aragonés del Agua."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-25",
+      "Artículo 25. Licencia urbanística."
     ]
   ],
   "banistas": [
@@ -52611,6 +52779,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "bacteriano": [
@@ -52751,6 +52925,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title8",
       "art-113",
       "Artículo 113. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "bable": [
@@ -52777,6 +52957,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-16",
       "Artículo 16. Cultura."
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-8",
+      "Artículo 8. Principios de producción y programación."
     ]
   ],
   "banderolas": [
@@ -52797,6 +52983,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-73",
       "Artículo 73."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title2",
+      "art-21",
+      "Artículo 21. Propaganda electoral."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title2",
+      "art-22",
+      "Artículo 22. Distribución de lugares para la campaña el"
     ]
   ],
   "barreno": [
@@ -53359,6 +53557,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-18",
       "Artículo 18. Técnicos profesionales."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title4",
+      "art-59",
+      "Artículo 59. Clasificación de ilícitos urbanísticos."
     ]
   ],
   "barias": [
@@ -53803,6 +54007,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-29",
       "Art. 29."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-5",
+      "Artículo 5. Determinación de los lugares, locales, esta"
     ]
   ],
   "bastaria": [
@@ -55001,6 +55211,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-9",
       "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "balizas": [
@@ -55979,6 +56195,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "bacteriostaticos": [
@@ -57045,6 +57267,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title9",
       "art-70",
       "Artículo 70. Responsabilidad en accidentes de tráfico o"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "bario": [
@@ -57851,6 +58079,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "baluarte": [
@@ -57909,6 +58143,22 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen de protección, uso y gestión."
+    ]
+  ],
+  "bausen": [
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-4",
+      "Artículo 4. Territorio."
+    ]
+  ],
+  "bagergue": [
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-4",
+      "Artículo 4. Territorio."
     ]
   ]
 };

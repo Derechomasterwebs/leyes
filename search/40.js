@@ -24,5 +24,13 @@ window.BOE_SEARCH_SHARDS["40"] = {
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
     ]
+  ],
+  "40por": [
+    [
+      "BOE-A-2014-13624",
+      "title6",
+      "art-54",
+      "Artículo 54. Régimen sancionador."
+    ]
   ]
 };

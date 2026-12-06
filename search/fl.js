@@ -1257,6 +1257,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-93",
       "Artículo 93. Gestión en el consumo del agua."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title7",
+      "art-74",
+      "Artículo 74."
     ]
   ],
   "fletes": [
@@ -1957,6 +1963,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "flote": [
@@ -7253,6 +7265,30 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-38",
       "Artículo 38. Actuaciones de embalse, corrección y encau"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title2",
+      "art-14",
+      "Artículo 14. Obligaciones de los usuarios del agua."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title3",
+      "art-15",
+      "Artículo 15. Competencias de la Comunidad Autónoma de A"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title13",
+      "art-106",
+      "Artículo 106. Denuncias."
+    ],
+    [
+      "BOE-A-2014-13629",
+      "title3",
+      "art-7",
+      "Artículo 7. Condiciones de accesibilidad en el transpor"
     ]
   ],
   "flujo": [
@@ -8811,6 +8847,36 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title6",
       "art-124",
       "Artículo 124. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-62",
+      "Artículo 62. Patrimonio y recursos naturales."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title4",
+      "art-19",
+      "Artículo 19. Funciones del Instituto Aragonés del Agua."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-5",
+      "Artículo 5. Actuaciones de rehabilitación, regeneración"
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-12",
+      "Artículo 12. Protección del medio ambiente."
     ]
   ],
   "fletamento": [
@@ -9523,6 +9589,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "fletamiento": [
@@ -10861,6 +10933,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-36",
       "Artículo 36. Formación profesional dual."
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title2",
+      "art-11",
+      "Artículo 11. Sector público."
     ]
   ],
   "flexibles": [
@@ -11457,6 +11535,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title2",
+      "art-10",
+      "Artículo 10. Sector privado."
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title2",
+      "art-11",
+      "Artículo 11. Sector público."
     ]
   ],
   "fluye": [
@@ -11501,6 +11591,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "flotacion": [
@@ -11797,6 +11893,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-10",
       "Artículo 10. Pesca desde embarcación u otros sistemas d"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title13",
+      "art-97",
+      "Artículo 97. Infracciones leves sobre el dominio públic"
     ]
   ],
   "fluido": [
@@ -12255,6 +12357,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-2",
       "Artículo 2. Conceptos."
+    ],
+    [
+      "BOE-A-2014-13367",
+      "title5",
+      "art-37",
+      "Artículo 37. Comunicación exterior del Gobierno."
     ]
   ],
   "flexibilizarse": [
@@ -12773,6 +12881,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title9",
       "art-179",
       "Artículo 179. Cuota."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-14",
+      "Artículo 14. Supuestos de no sujeción."
     ]
   ],
   "fluyentes": [
@@ -13509,6 +13623,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title7",
       "art-33",
       "Artículo 33. Concertación en la vía pública."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-72",
+      "Artículo 72. Autorización comercial autonómica."
     ]
   ],
   "flamenco": [
@@ -14015,6 +14135,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-20",
       "Artículo 20. Competencias de la Administración de la Ju"
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title2",
+      "art-42",
+      "Artículo 42. Asociacionismo familiar."
     ]
   ],
   "flexibilizada": [
@@ -14929,6 +15055,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-15",
       "Art. 15. Mercancías que por su especial peligrosidad ex"
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-31",
+      "Artículo 31. Base imponible."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-33",
+      "Artículo 33. Tipo de gravamen."
     ]
   ],
   "flexion": [
@@ -16625,6 +16763,14 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-6",
       "Artículo 6. Características del sistema de apoyos."
+    ]
+  ],
+  "fletan": [
+    [
+      "BOE-A-2014-11991",
+      "title2",
+      "art-5",
+      "Artículo 5. Sujeto pasivo."
     ]
   ]
 };

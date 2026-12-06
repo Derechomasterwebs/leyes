@@ -4191,6 +4191,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title4",
+      "art-67",
+      "Artículo 67."
     ]
   ],
   "trabajo": [
@@ -8643,6 +8655,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-28",
       "Artículo 28. Horario de los establecimientos públicos."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-19",
+      "Artículo 19. Coordinación y colaboración entre los ámbi"
     ]
   ],
   "tramos": [
@@ -28737,6 +28755,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-61",
       "Artículo 61. Preservación de la actividad de los puerto"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "transito": [
@@ -42825,6 +42849,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-12",
       "Artículo 12. Mesa de Diálogo Social de la Comunitat Val"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title12",
+      "art-99",
+      "Artículo 99."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title12",
+      "art-100",
+      "Artículo 100."
     ]
   ],
   "trazabilidad": [
@@ -44841,6 +44877,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2015-1112",
+      "title2",
+      "art-6",
+      "Artículo 6. Composición de los órganos colegiados de pa"
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title2",
+      "art-10",
+      "Artículo 10. Sector privado."
     ]
   ],
   "trabajadoras": [
@@ -47331,6 +47379,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-14",
       "Artículo 14. Competencias municipales."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title5",
+      "art-40",
+      "Artículo 40. Composición."
     ]
   ],
   "tratamiento": [
@@ -52897,6 +52957,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title5",
+      "art-89",
+      "Artículo 89. El Fondo para la financiación del Consejo "
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-43",
+      "Artículo 43. Cuota tributaria y tipos de gravamen."
     ]
   ],
   "trimestralmente": [
@@ -61035,6 +61113,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-43",
       "Artículo 43. De las prohibiciones y limitaciones en ben"
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title6",
+      "art-30-bis",
+      "Artículo 30 bis. Títulos habilitantes y prestación del "
     ]
   ],
   "transferir": [
@@ -72565,6 +72649,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title11",
       "art-106",
       "Artículo 106. Infracciones constitutivas de delito o fa"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title4",
+      "art-53",
+      "Artículo 53. Cumplimiento forzoso del restablecimiento "
+    ],
+    [
+      "BOE-A-2015-186",
+      "title8",
+      "art-109",
+      "Artículo 109. Sanciones."
     ]
   ],
   "trabajasen": [
@@ -73273,6 +73369,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-77",
       "Artículo 77. Procedimiento."
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title3",
+      "art-21",
+      "Artículo 21. Transferencias documentales."
     ]
   ],
   "trasladen": [
@@ -74489,6 +74591,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Símbolos."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-26",
+      "Artículo 26. El Consejo General de Arán."
     ]
   ],
   "transitar": [
@@ -76391,6 +76499,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-36",
       "Artículo 36. Clases de sanciones."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title14",
+      "art-125",
+      "Artículo 125."
     ]
   ],
   "transmisiones": [
@@ -78141,6 +78255,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-42",
       "Artículo 42. Registro de Instalaciones Deportivas de la"
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "tramitado": [
@@ -80241,6 +80361,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-35",
       "Artículo 35. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title4",
+      "art-42",
+      "Artículo 42. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title2",
+      "art-41",
+      "Artículo 41. Suspensión de las actuaciones."
     ]
   ],
   "trabajan": [
@@ -81793,6 +81925,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-57",
       "Artículo 57. Eficacia del Registro de Fundaciones del P"
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title4",
+      "art-42",
+      "Artículo 42. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "tramitaran": [
@@ -84213,6 +84357,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-8",
       "Artículo 8. Ámbito del aprendizaje en emprendimiento."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-71",
+      "Artículo 71. Seguridad pública."
     ]
   ],
   "trabajarse": [
@@ -85347,6 +85497,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-7",
       "Artículo 7. Relaciones interadministrativas."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-7",
+      "Artículo 7. Planes territoriales de ordenación."
     ]
   ],
   "transcripcion": [
@@ -91069,6 +91225,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-76",
       "Artículo 76. Clubes de práctica deportiva."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title5",
+      "art-62",
+      "Artículo 62. Modificación de la Ley 5/2001, de 10 de ma"
     ]
   ],
   "transformaciones": [
@@ -95095,6 +95257,30 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-67",
       "Artículo 67. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones de las personas usuarias, per"
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title3",
+      "art-18",
+      "Artículo 18. Pérdida de la condición de perro de asiste"
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title4",
+      "art-26",
+      "Artículo 26. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title4",
+      "art-27",
+      "Artículo 27. Sanciones."
     ]
   ],
   "transborden": [
@@ -97059,6 +97245,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-40",
       "Artículo 40. Consumo de tabaco."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title4",
+      "art-59",
+      "Artículo 59. Clasificación de ilícitos urbanísticos."
     ]
   ],
   "transfiera": [
@@ -108221,6 +108413,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-9",
       "Artículo 9. Nuevos traspasos de funciones y servicios d"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-50",
+      "Artículo 50. Transferencia de competencias y dotación e"
+    ],
+    [
+      "BOE-A-2014-10706",
+      "title3",
+      "art-8",
+      "Artículo 8. Recursos humanos."
     ]
   ],
   "tramitarse": [
@@ -118859,6 +119063,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-55",
       "Artículo 55. Intervención del servicio."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title2",
+      "art-10",
+      "Artículo 10. Actuaciones administrativas."
     ]
   ],
   "trayectorias": [
@@ -119981,6 +120191,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-16",
       "Artículo 16. Servicios ocupacionales."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "transmitido": [
@@ -123317,6 +123533,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-21",
       "Artículo 21. Concesión de la autorización."
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title2",
+      "art-12",
+      "Artículo 12. Extinción de las licencias de taxi."
     ]
   ],
   "trazado": [
@@ -126417,6 +126639,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-49",
       "Artículo 49. Autorizaciones."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title28",
+      "art-171",
+      "Artículo 171."
     ]
   ],
   "tributacion": [
@@ -130085,6 +130313,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-2014-8899",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "transeuntes": [
@@ -133321,6 +133555,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-7",
       "Artículo 7. Determinación de los lugares y espacios a l"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-5",
+      "Artículo 5. Determinación de los lugares, locales, esta"
     ]
   ],
   "trayectos": [
@@ -133857,6 +134103,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-8",
       "Artículo 8. Ejercicio del derecho de acceso en los tran"
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-7",
+      "Artículo 7. Ejercicio de los derechos de las personas u"
     ]
   ],
   "transmite": [
@@ -134555,6 +134807,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-106",
       "Artículo 106. Disposición de los derechos del instituid"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title2",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title4",
+      "art-69",
+      "Artículo 69. Transmisión."
     ]
   ],
   "trapos": [
@@ -136287,6 +136551,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title8",
       "art-61",
       "Artículo 61. Comercio en el mercado interior."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title1",
+      "art-8",
+      "Artículo 8. Efectos transfronterizos y entre Comunidade"
+    ],
+    [
+      "BOE-A-2014-13367",
+      "title2",
+      "art-12",
+      "Artículo 12. Ámbitos de actuación."
+    ],
+    [
+      "BOE-A-2014-13367",
+      "title3",
+      "art-28",
+      "Artículo 28. Participación en redes de cooperación terr"
     ]
   ],
   "transfronterizo": [
@@ -138005,6 +138287,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-4",
       "Artículo 4. Reconocimiento de los órganos de gestión."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-38",
+      "Artículo 38. Puesta en marcha de las emisiones del serv"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-40",
+      "Artículo 40. Pago de la tasa por la prestación del serv"
     ]
   ],
   "transportistas": [
@@ -139035,6 +139329,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title8",
       "art-97",
       "Artículo 97. Decretos de traspasos."
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title3",
+      "art-21",
+      "Artículo 21. Transferencias documentales."
     ]
   ],
   "traspasado": [
@@ -139211,6 +139511,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-13",
       "Artículo 13. Traspaso de funciones entre administracion"
+    ],
+    [
+      "BOE-A-2014-10706",
+      "title3",
+      "art-8",
+      "Artículo 8. Recursos humanos."
     ]
   ],
   "tributaran": [
@@ -140017,6 +140323,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación del Decreto Legislativo 62/08,"
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-13369",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del Texto Refundido de las Dis"
     ]
   ],
   "tradiciones": [
@@ -142743,6 +143061,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-8",
       "Artículo 8. Procedimiento de tramitación y concesión."
+    ],
+    [
+      "BOE-A-2015-1114",
+      "title2",
+      "art-32",
+      "Artículo 32. Información en materia de ordenación del t"
     ]
   ],
   "trabajando": [
@@ -145067,6 +145391,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-18",
       "Artículo 18. Vigencia."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificaciones al régimen de suelos rústic"
     ]
   ],
   "traspasadas": [
@@ -145123,6 +145453,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-25",
       "Artículo 25. La Junta Interinsular de Archivos."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-56",
+      "Artículo 56. Sanidad y salud pública."
     ]
   ],
   "traspasada": [
@@ -146025,6 +146361,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-15",
       "Artículo 15. Funcionamiento del Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-2015-679",
+      "title1",
+      "art-11",
+      "Artículo 11. Régimen de sesiones."
     ]
   ],
   "transcribirse": [
@@ -150051,6 +150393,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title13",
       "art-146",
       "Artículo 146. Funciones de la vicepresidencia."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-28",
+      "Artículo 28. Otras medidas de simplificación administra"
     ]
   ],
   "trebep": [
@@ -150661,6 +151009,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title11",
       "art-92",
       "Artículo 92. De los decomisos."
+    ],
+    [
+      "BOE-A-2014-9960",
+      "title3",
+      "art-34",
+      "Artículo 34. Calidad industrial."
     ]
   ],
   "traigan": [
@@ -151329,6 +151683,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-25",
       "Artículo 25. Contenido del testamento mancomunado."
+    ],
+    [
+      "BOE-A-2014-10706",
+      "title3",
+      "art-9",
+      "Artículo 9. Subrogación en los contratos suscritos por "
     ]
   ],
   "tranquilidad": [
@@ -155457,6 +155817,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-15",
       "Artículo 15. Prevención en el ámbito familiar."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title4",
+      "art-41",
+      "Artículo 41. Principios generales."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-76",
+      "Artículo 76. Calificación de las sanciones."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title14",
+      "art-125",
+      "Artículo 125."
     ]
   ],
   "transforman": [
@@ -159145,6 +159523,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-36",
+      "Artículo 36. Servicios de capacitación sociolaboral."
     ]
   ],
   "traslacion": [
@@ -159501,6 +159885,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-32",
       "Artículo 32. Medidas de actuación desarrolladas con las"
+    ],
+    [
+      "BOE-A-2015-679",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "trabajaran": [
@@ -160639,6 +161029,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-11",
       "Artículo 11. Excepciones."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "tropa": [
@@ -165399,6 +165801,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-23",
       "Artículo 23. Promoción de infraestructuras."
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title2",
+      "art-8",
+      "Artículo 8. Determinación de los espacios, transportes "
     ]
   ],
   "troquelado": [
@@ -165845,6 +166253,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-15",
       "Artículo 15. Normas para el ejercicio del derecho de ac"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-67",
+      "Artículo 67. Determinación del inventario y relación de"
     ]
   ],
   "transcurren": [
@@ -166195,6 +166609,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title9",
       "art-46",
       "Artículo 46. Sanciones."
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title7",
+      "art-39",
+      "Artículo 39. Sanciones."
     ]
   ],
   "tratare": [
@@ -166783,6 +167209,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-18",
       "Artículo 18. Modo de ejercicio."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificaciones al régimen de suelos rústic"
     ]
   ],
   "transcurriera": [
@@ -167097,6 +167529,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-26",
       "Artículo 26. Régimen general de protección y conservaci"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-88",
+      "Artículo 88. Racionalización de los contratos de transp"
     ]
   ],
   "trascender": [
@@ -167573,6 +168011,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-124",
       "Artículo 124. Permiso del progenitor diferente de la ma"
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-14",
+      "Artículo 14. Elección y nombramiento del Consejo de Adm"
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-20",
+      "Artículo 20. Elección y nombramiento."
     ]
   ],
   "transferira": [
@@ -168139,6 +168589,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-14",
       "Artículo 14. Privatización de entidades públicas."
+    ],
+    [
+      "BOE-A-2015-1112",
+      "title3",
+      "art-11",
+      "Artículo 11. Medios económicos."
     ]
   ],
   "trabara": [
@@ -169405,6 +169861,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-8",
       "Artículo 8. Ejercicio del derecho de acceso en los tran"
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-7",
+      "Artículo 7. Ejercicio de los derechos de las personas u"
     ]
   ],
   "transgresiones": [
@@ -169551,6 +170013,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-34",
       "Artículo 34. Suspensión y disolución de la actividad de"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-64",
+      "Artículo 64. Suspensión y disolución de los órganos de "
     ]
   ],
   "trazados": [
@@ -169811,6 +170279,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-44",
       "Artículo 44. Líneas de transporte y distribución de ene"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-88",
+      "Artículo 88. Racionalización de los contratos de transp"
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-18",
+      "Artículo 18. Áreas destinadas a actividades productivas"
     ]
   ],
   "trenes": [
@@ -170885,6 +171365,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title8",
       "art-97",
       "Artículo 97. Tipos de medidas cautelares."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title7",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "transbordando": [
@@ -172167,6 +172653,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-62",
       "Artículo 62. Garantía de compatibilidad y clasificación"
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones específicas para la protección"
     ]
   ],
   "transmitirlas": [
@@ -172199,6 +172691,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title9",
       "art-61",
       "Artículo 61. Enfermedades y epizootias."
+    ],
+    [
+      "BOE-A-2015-683",
+      "title4",
+      "art-26",
+      "Artículo 26. Derechos de adquisición preferente."
     ]
   ],
   "trn": [
@@ -173039,6 +173537,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-4",
       "Artículo 4. Reconocimiento de los órganos de gestión."
+    ],
+    [
+      "BOE-A-2014-8899",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "traumatologia": [
@@ -173193,6 +173697,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-86",
       "Artículo 86. Entidades locales beneficiarias e iniciaci"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title10",
+      "art-69",
+      "Artículo 69. Asignación de recursos."
     ]
   ],
   "transnacionales": [
@@ -174045,6 +174555,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title8",
+      "art-41",
+      "Artículo 41. Tramitación."
     ]
   ],
   "trasversal": [
@@ -175099,6 +175615,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-5",
       "Artículo 5. Corresponsabilidad de las administraciones "
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title2",
+      "art-16",
+      "Artículo 16. Medidas en materia de educación."
     ]
   ],
   "trasteros": [
@@ -175467,6 +175989,36 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones con respecto a los animales d"
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-24",
+      "Artículo 24. Accesibilidad en edificios de titularidad "
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-27",
+      "Artículo 27. Reserva de viviendas accesibles."
+    ],
+    [
+      "BOE-A-2015-683",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de vivienda protegida."
+    ],
+    [
+      "BOE-A-2015-683",
+      "title1",
+      "art-10",
+      "Artículo 10. Superficie."
+    ],
+    [
+      "BOE-A-2015-683",
+      "title2",
+      "art-13",
+      "Artículo 13. Calificación provisional."
     ]
   ],
   "traen": [
@@ -179683,6 +180235,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-16",
       "Artículo 16 Comisiones Técnicas Consultivas."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "transfusional": [
@@ -181931,6 +182489,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-21",
       "Artículo 21. Clasificación del suelo."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-16",
+      "Artículo 16. Sistemas territoriales ambientales vincula"
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificaciones sobre planeamiento urbanísti"
     ]
   ],
   "transhumacion": [
@@ -181983,6 +182553,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-45",
       "Artículo 45. Relación con la conselleria competente en "
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title3",
+      "art-55",
+      "Artículo 55. Relación con la conselleria competente en "
     ]
   ],
   "transcrita": [
@@ -183481,6 +184057,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-43",
       "Artículo 43. Financiación incondicionada y excepciones."
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title4",
+      "art-37",
+      "Artículo 37. Archivos de gestión."
     ]
   ],
   "transformara": [
@@ -183939,6 +184521,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-102",
       "Artículo 102. Negocios jurídicos de enajenación."
+    ],
+    [
+      "BOE-A-2015-683",
+      "title4",
+      "art-22",
+      "Artículo 22. Control de la transmisión y ocupación de v"
     ]
   ],
   "transparencias": [
@@ -185123,6 +185711,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-38",
       "Artículo 38. Estabilidad presupuestaria y sostenibilida"
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-32",
+      "Artículo 32. Estabilidad presupuestaria y sostenibilida"
     ]
   ],
   "triangular": [
@@ -189255,6 +189849,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-52",
       "Artículo 52. Obligaciones de las empresas energéticas."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificaciones al régimen de suelos rústic"
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-12",
+      "Artículo 12. Protección del medio ambiente."
     ]
   ],
   "trashumantes": [
@@ -189801,6 +190407,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title13",
       "art-128",
       "Artículo 128. Procedimiento."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-48",
+      "Artículo 48. Competencias."
     ]
   ],
   "transitoriedad": [
@@ -189989,6 +190601,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-15",
       "Artículo 15. Procedimiento para la aprobación de Conven"
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title4",
+      "art-56",
+      "Artículo 56. Graduación de las sanciones."
     ]
   ],
   "trla": [
@@ -190973,6 +191591,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title8",
       "art-243",
       "Artículo 243. Tanteo y retracto sobre suelo o terrenos "
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title2",
+      "art-25",
+      "Artículo 25. Impuestos cedidos a la Comunidad Autónoma "
     ]
   ],
   "triasico": [
@@ -191169,6 +191793,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title8",
       "art-66",
       "Artículo 66. Tenencia de trofeos de caza."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "transportara": [
@@ -191561,6 +192191,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-7",
       "Artículo 7. Etiquetado de estuches y embalajes de huevo"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title7",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "trasiegos": [
@@ -192865,6 +193501,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "traducira": [
@@ -194161,6 +194803,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-46",
       "Artículo 46. Derecho al honor, a la intimidad personal "
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "troposfera": [
@@ -195283,6 +195931,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-14",
       "Artículo 14. Estatuto de la persona denunciante."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title5",
+      "art-47",
+      "Artículo 47. Puntos presenciales de asistencia en el vo"
     ]
   ],
   "transgenicas": [
@@ -198867,6 +199521,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title9",
       "art-154",
       "Artículo 154. Ámbito."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-5",
+      "Artículo 5. Actuaciones de rehabilitación, regeneración"
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-11",
+      "Artículo 11. Fomento del crecimiento compacto."
     ]
   ],
   "tripular": [
@@ -199697,6 +200363,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "transregionales": [
@@ -200479,6 +201151,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "tri001": [
@@ -200521,6 +201199,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "trombectomia": [
@@ -200867,6 +201551,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title29",
       "art-29-11",
       "Artículo 29.1-11 Cuota íntegra por trasplantes, explant"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "tr0007": [
@@ -200883,6 +201573,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title29",
       "art-29-11",
       "Artículo 29.1-11 Cuota íntegra por trasplantes, explant"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "tr0008": [
@@ -200899,6 +201595,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title29",
       "art-29-11",
       "Artículo 29.1-11 Cuota íntegra por trasplantes, explant"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "tr0011": [
@@ -200907,6 +201609,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title29",
       "art-29-11",
       "Artículo 29.1-11 Cuota íntegra por trasplantes, explant"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "tr0009": [
@@ -200915,6 +201623,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title29",
       "art-29-11",
       "Artículo 29.1-11 Cuota íntegra por trasplantes, explant"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "tr0004": [
@@ -200931,6 +201645,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title29",
       "art-29-11",
       "Artículo 29.1-11 Cuota íntegra por trasplantes, explant"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "tr0006": [
@@ -200939,6 +201659,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title29",
       "art-29-11",
       "Artículo 29.1-11 Cuota íntegra por trasplantes, explant"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "tr0003": [
@@ -200971,6 +201697,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title29",
       "art-29-11",
       "Artículo 29.1-11 Cuota íntegra por trasplantes, explant"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "trombopenia": [
@@ -200995,6 +201727,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title29",
       "art-29-23",
       "Artículo 29.3-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "trillar": [
@@ -202711,6 +203449,30 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-86",
       "Artículo 86. Ejercicio de los derechos de adquisición p"
+    ]
+  ],
+  "transcurriria": [
+    [
+      "BOE-A-2015-3281",
+      "title4",
+      "art-18",
+      "Artículo 18. Participación."
+    ]
+  ],
+  "tredos": [
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-4",
+      "Artículo 4. Territorio."
+    ]
+  ],
+  "trasforman": [
+    [
+      "BOE-A-2015-682",
+      "title2",
+      "art-5",
+      "Artículo 5. Objetivos."
     ]
   ]
 };

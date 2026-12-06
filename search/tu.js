@@ -7477,6 +7477,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-17",
       "Artículo 17. Prevención en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title3",
+      "art-16",
+      "Artículo 16. Condiciones higiénicas y sanitarias de los"
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title3",
+      "art-18",
+      "Artículo 18. Pérdida de la condición de perro de asiste"
     ]
   ],
   "tutora": [
@@ -17487,6 +17505,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-44",
       "Artículo 44. Competencias de inspección y sanción."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-5",
+      "Artículo 5. Determinación de los lugares, locales, esta"
+    ],
+    [
+      "BOE-A-2015-683",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de vivienda protegida."
     ]
   ],
   "turistico": [
@@ -21079,6 +21109,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title13",
       "art-46",
       "Artículo 46."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-53",
+      "Artículo 53. Medidas de defensa y protección."
     ]
   ],
   "tuteladas": [
@@ -21585,6 +21621,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-42",
       "Artículo 42. Requisitos para ser beneficiarias de las s"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "tutelando": [
@@ -23043,6 +23085,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-14",
       "Artículo 14. Determinación del consumo en los supuestos"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "tutorias": [
@@ -23861,6 +23909,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title6",
       "art-124",
       "Artículo 124. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title3",
+      "art-14",
+      "Artículo 14. Base imponible."
     ]
   ],
   "turnados": [
@@ -24317,6 +24371,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-42",
       "Artículo 42. Disolución."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title18",
+      "art-142",
+      "Artículo 142."
     ]
   ],
   "tutelante": [
@@ -25159,6 +25219,66 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-55",
+      "Artículo 55. Requisitos de creación de cámaras."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-56",
+      "Artículo 56. Demarcaciones territoriales de las cámaras"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-57",
+      "Artículo 57. Pleno de las cámaras."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-59",
+      "Artículo 59. Censo electoral de las cámaras."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-60",
+      "Artículo 60. Ingresos de las cámaras."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-63",
+      "Artículo 63. Tutela de las cámaras."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-64",
+      "Artículo 64. Suspensión y disolución de los órganos de "
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-66",
+      "Artículo 66. Iniciación del procedimiento de disolución"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-68",
+      "Artículo 68. Fase de liquidación de las cámaras."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-69",
+      "Artículo 69. Fase de extinción de las cámaras."
     ]
   ],
   "tutelantes": [
@@ -25759,6 +25879,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-27",
       "Artículo 27. Planes y contenidos educativos."
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title2",
+      "art-16",
+      "Artículo 16. Medidas en materia de educación."
     ]
   ],
   "tutoras": [
@@ -27149,6 +27275,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-59",
       "Artículo 59. La promoción y protección del deporte de l"
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho de acceso a la cultura."
     ]
   ],
   "turones": [
@@ -27485,6 +27617,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-18",
       "Artículo 18. De la asistencia sanitaria pública."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "tuberosum": [
@@ -28121,6 +28265,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "tupidos": [
@@ -28391,6 +28541,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-2",
       "Artículo 2. Actualización de precios."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title2",
+      "art-15",
+      "Artículo 15. Tutela de una institución museística."
     ]
   ],
   "turnada": [
@@ -30595,6 +30757,14 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-6",
       "Artículo 6. Objetivos sectoriales de las políticas inst"
+    ]
+  ],
+  "tubarica": [
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ]
 };

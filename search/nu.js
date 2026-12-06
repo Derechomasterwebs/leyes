@@ -20659,6 +20659,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación y régimen jurídico."
+    ],
+    [
+      "BOE-A-2015-184",
+      "title2",
+      "art-18",
+      "Artículo 18. Información sobre subvenciones."
+    ],
+    [
+      "BOE-A-2014-8899",
+      "title3",
+      "art-16",
+      "Artículo 16. Requisitos de los organismos de control."
     ]
   ],
   "nutren": [
@@ -20995,6 +21007,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "number": [
@@ -21341,6 +21359,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-9",
       "Artículo 9. Financiación de la ayuda de los pagos de la"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title10",
+      "art-93",
+      "Artículo 93."
     ]
   ],
   "nuda": [
@@ -22797,6 +22821,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-53",
       "Artículo 53. Conmutación del usufructo viudal o del mie"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title4",
+      "art-67",
+      "Artículo 67."
     ]
   ],
   "numericamente": [
@@ -25201,6 +25231,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-9",
       "Artículo 9. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2014-13369",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del Texto Refundido de las Dis"
     ]
   ],
   "numerarios": [
@@ -26661,6 +26697,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "nutritivas": [
@@ -27773,6 +27815,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-12",
       "Artículo 12. Colaboración por razones interés general e"
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-14",
+      "Artículo 14. Elección y nombramiento del Consejo de Adm"
     ]
   ],
   "nutridos": [
@@ -27891,6 +27939,14 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-24",
       "Artículo 24. Finalidad, objeto y naturaleza."
+    ]
+  ],
+  "nutra": [
+    [
+      "BOE-A-2015-472",
+      "title5",
+      "art-37",
+      "Artículo 37. Graduación de las sanciones."
     ]
   ]
 };

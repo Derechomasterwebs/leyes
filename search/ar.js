@@ -1703,6 +1703,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title10",
       "art-110",
       "Artículo 110. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title7",
+      "art-74",
+      "Artículo 74."
     ]
   ],
   "arsenales": [
@@ -10359,6 +10365,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title10",
       "art-103",
       "Artículo 103. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "armas": [
@@ -11317,6 +11329,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title5",
+      "art-51",
+      "Artículo 51. Infracciones administrativas."
     ]
   ],
   "articulacion": [
@@ -13663,6 +13681,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title10",
       "art-152",
       "Artículo 152. Ámbito disciplinario."
+    ],
+    [
+      "BOE-A-2014-10745",
+      "title3",
+      "art-8",
+      "Artículo 8. Naturaleza."
     ]
   ],
   "articule": [
@@ -15747,6 +15771,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-31",
       "Artículo 31. Concentración parcelaria."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-12",
+      "Artículo 12. Tasa por prestaciones de servicios faculta"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-16",
+      "Artículo 16. Sistemas territoriales ambientales vincula"
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-25",
+      "Artículo 25. Licencia urbanística."
     ]
   ],
   "area": [
@@ -17775,6 +17817,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-56",
       "Artículo 56. Asignaciones derivadas de la aplicación de"
+    ],
+    [
+      "BOE-A-2015-1114",
+      "title2",
+      "art-21",
+      "Artículo 21. Información en materia de retribuciones."
     ]
   ],
   "articularan": [
@@ -18659,6 +18707,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-47",
       "Artículo 47. Garantía de suficiencia financiera."
+    ],
+    [
+      "BOE-A-2015-184",
+      "title3",
+      "art-33",
+      "Artículo 33. Instrumentos de participación ciudadana."
+    ],
+    [
+      "BOE-A-2015-184",
+      "title4",
+      "art-39",
+      "Artículo 39. Integración y fomento de la transparencia "
+    ],
+    [
+      "BOE-A-2015-185",
+      "title8",
+      "art-42",
+      "Artículo 42. Participación en la planificación."
     ]
   ],
   "arbitral": [
@@ -27113,6 +27179,36 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-13",
       "Artículo 13. Plan Estratégico de Servicios Sociales."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2015-2743",
+      "title3",
+      "art-53",
+      "Artículo 53. Encuestas."
+    ],
+    [
+      "BOE-A-2015-184",
+      "title2",
+      "art-11",
+      "Artículo 11. Portal de Transparencia de la Comunidad Au"
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title4",
+      "art-46",
+      "Artículo 46. Los archivos de los ayuntamientos."
+    ],
+    [
+      "BOE-A-2014-9960",
+      "title2",
+      "art-11",
+      "Artículo 11. Proyectistas y directores de obra."
     ]
   ],
   "aras": [
@@ -30919,6 +31015,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-6",
       "Artículo 6. Áreas y líneas de actuación para la promoci"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-67",
+      "Artículo 67. Promoción de la economía."
     ]
   ],
   "arquitectonico": [
@@ -32989,6 +33091,522 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-4",
       "Artículo 4. Criterios de distribución del Fondo extraor"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-1",
+      "Artículo 1. Arán."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-3",
+      "Artículo 3. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-5",
+      "Artículo 5. Integración singular de Arán en la división"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-6",
+      "Artículo 6. Autonomía y posición institucional."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-7",
+      "Artículo 7. Bandera, escudo, fiesta e himno."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-8",
+      "Artículo 8. Lengua propia."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-9",
+      "Artículo 9. Derechos lingüísticos."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-10",
+      "Artículo 10. Cultura."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-11",
+      "Artículo 11. Capitalidad."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title2",
+      "art-12",
+      "Artículo 12. Derechos y deberes."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho de participación."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title2",
+      "art-15",
+      "Artículo 15. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title2",
+      "art-16",
+      "Artículo 16. Protección de las personas y de las famili"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title2",
+      "art-17",
+      "Artículo 17. Perspectiva de género."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title2",
+      "art-18",
+      "Artículo 18. Cohesión y bienestar sociales."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title2",
+      "art-19",
+      "Artículo 19. Fomento de la participación."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title2",
+      "art-20",
+      "Artículo 20. Ámbito socioeconómico."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title2",
+      "art-21",
+      "Artículo 21. Medio ambiente, desarrollo sostenible y eq"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title2",
+      "art-22",
+      "Artículo 22. Movilidad y seguridad vial."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title2",
+      "art-23",
+      "Artículo 23. Protección de los consumidores y usuarios."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title2",
+      "art-24",
+      "Artículo 24. Cooperación al fomento de la paz y coopera"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title2",
+      "art-25",
+      "Artículo 25. Acceso a las tecnologías de la información"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-26",
+      "Artículo 26. El Consejo General de Arán."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-27",
+      "Artículo 27. Órganos del Consejo General de Arán."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-28",
+      "Artículo 28. El Pleno."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-29",
+      "Artículo 29. El síndico."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-31",
+      "Artículo 31. El Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-32",
+      "Artículo 32. La Auditoría de Cuentas."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-33",
+      "Artículo 33. El Proòm d´Aran."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-34",
+      "Artículo 34. La Comisión de Patrimonio."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-36",
+      "Artículo 36. Funcionamiento del Pleno."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-37",
+      "Artículo 37. Candidaturas al Consejo General de Arán."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-38",
+      "Artículo 38. Elección de los consejeros generales."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-39",
+      "Artículo 39. Constitución del Consejo General de Arán."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-41",
+      "Artículo 41. Elección del síndico."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-43",
+      "Artículo 43. Cese del síndico."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-44",
+      "Artículo 44. Moción de censura."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-47",
+      "Artículo 47. Potestades."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-48",
+      "Artículo 48. Competencias."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-49",
+      "Artículo 49. Régimen de competencias."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-50",
+      "Artículo 50. Transferencia de competencias y dotación e"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-51",
+      "Artículo 51. Lengua y cultura."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-52",
+      "Artículo 52. Derecho civil aranés."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-53",
+      "Artículo 53. Régimen local."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-54",
+      "Artículo 54. Ordenación del territorio y urbanismo."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-55",
+      "Artículo 55. Enseñanza."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-56",
+      "Artículo 56. Sanidad y salud pública."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-57",
+      "Artículo 57. Deportes y ocio."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-58",
+      "Artículo 58. Juventud."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-59",
+      "Artículo 59. Servicios sociales."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-60",
+      "Artículo 60. Vivienda."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-61",
+      "Artículo 61. Medio ambiente."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-62",
+      "Artículo 62. Patrimonio y recursos naturales."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-63",
+      "Artículo 63. Energía y minas."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-64",
+      "Artículo 64. Actividades rurales."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-65",
+      "Artículo 65. Turismo."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-66",
+      "Artículo 66. Comercio y consumo."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-67",
+      "Artículo 67. Promoción de la economía."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-68",
+      "Artículo 68. Universidades e investigación."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-69",
+      "Artículo 69. Tecnologías de la información y de la comu"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-70",
+      "Artículo 70. Infraestructuras, obras públicas y servici"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-71",
+      "Artículo 71. Seguridad pública."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-72",
+      "Artículo 72. Prevención y extinción de incendios, emerg"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-73",
+      "Artículo 73. Asociaciones, fundaciones, corporaciones d"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-74",
+      "Artículo 74. Denominaciones e indicaciones geográficas "
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-75",
+      "Artículo 75. Estadística."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-76",
+      "Artículo 76. Toponimia de Arán."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-77",
+      "Artículo 77. Trabajo y relaciones laborales."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-78",
+      "Artículo 78. Medios de comunicación social y servicios "
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-79",
+      "Artículo 79. Capacidad de iniciativa legislativa."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-80",
+      "Artículo 80. Participación del Consejo General de Arán "
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-81",
+      "Artículo 81. De la proyección exterior de Arán."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-82",
+      "Artículo 82. Singularidad de las relaciones del Consejo"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-83",
+      "Artículo 83. Participación en las decisiones y coordina"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-84",
+      "Artículo 84. La Comisión Bilateral Gobierno de la Gener"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-85",
+      "Artículo 85. Las relaciones del Consejo General de Arán"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-86",
+      "Artículo 86. Arán y las nuevas divisiones territoriales"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-87",
+      "Artículo 87. Relaciones de cooperación."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-88",
+      "Artículo 88. Participación ciudadana."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title5",
+      "art-89",
+      "Artículo 89. El Fondo para la financiación del Consejo "
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title5",
+      "art-90",
+      "Artículo 90. Otras asignaciones o participaciones en la"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title5",
+      "art-91",
+      "Artículo 91. Tributación propia."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title5",
+      "art-92",
+      "Artículo 92. Otros ingresos."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title6",
+      "art-93",
+      "Artículo 93. Procedimiento."
+    ],
+    [
+      "BOE-A-2014-13367",
+      "title2",
+      "art-12",
+      "Artículo 12. Ámbitos de actuación."
     ]
   ],
   "aranes": [
@@ -33111,6 +33729,66 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-8",
       "Artículo 8. Derechos de los catalanes en el exterior."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-8",
+      "Artículo 8. Lengua propia."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-9",
+      "Artículo 9. Derechos lingüísticos."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-27",
+      "Artículo 27. Órganos del Consejo General de Arán."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-51",
+      "Artículo 51. Lengua y cultura."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-52",
+      "Artículo 52. Derecho civil aranés."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-59",
+      "Artículo 59. Servicios sociales."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-62",
+      "Artículo 62. Patrimonio y recursos naturales."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-81",
+      "Artículo 81. De la proyección exterior de Arán."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-84",
+      "Artículo 84. La Comisión Bilateral Gobierno de la Gener"
+    ],
+    [
+      "BOE-A-2014-13367",
+      "title2",
+      "art-12",
+      "Artículo 12. Ámbitos de actuación."
     ]
   ],
   "araneses": [
@@ -33131,6 +33809,48 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-140",
       "Artículo 140. Modificación de la Ley 21/2005 en relació"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-1",
+      "Artículo 1. Arán."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-7",
+      "Artículo 7. Bandera, escudo, fiesta e himno."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-46",
+      "Artículo 46. Naturaleza."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-53",
+      "Artículo 53. Régimen local."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-62",
+      "Artículo 62. Patrimonio y recursos naturales."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-85",
+      "Artículo 85. Las relaciones del Consejo General de Arán"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title5",
+      "art-92",
+      "Artículo 92. Otros ingresos."
     ]
   ],
   "artistica": [
@@ -35827,6 +36547,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-27",
       "Artículo 27. La Comisión Interinsular Calificadora de D"
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title4",
+      "art-46",
+      "Artículo 46. Los archivos de los ayuntamientos."
     ]
   ],
   "arrendatario": [
@@ -39411,6 +40137,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-58",
       "Artículo 58. Coordinación entre los servicios sociales "
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title4",
+      "art-22",
+      "Artículo 22. Garantía de los derechos de los pacientes."
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title2",
+      "art-8",
+      "Artículo 8. Adjudicación de licencias de taxi."
     ]
   ],
   "armonizada": [
@@ -42859,6 +43597,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-cuarto-tipo-impositivo-del-impuesto-sobre-el-valor-",
       "Artículo cuarto. Tipo impositivo del Impuesto sobre el "
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title10",
+      "art-93",
+      "Artículo 93."
     ]
   ],
   "arbitraran": [
@@ -43377,6 +44121,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-17",
       "Artículo 17. Prevención en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title2",
+      "art-10",
+      "Artículo 10. Actuaciones administrativas."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title7",
+      "art-37",
+      "Artículo 37. Funciones de la Comisión del Agua de Aragó"
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title2",
+      "art-12",
+      "Artículo 12. Extinción de las licencias de taxi."
     ]
   ],
   "arquitectura": [
@@ -47353,6 +48115,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-cuarto",
       "Artículo cuarto."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title4",
+      "art-62",
+      "Artículo 62. Accesibilidad en el entorno y utilización "
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-5",
+      "Artículo 5. Actuaciones de rehabilitación, regeneración"
     ]
   ],
   "arruina": [
@@ -49877,6 +50651,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-24",
       "Artículo 24. Recursos humanos del sistema de I+D+i de C"
+    ],
+    [
+      "BOE-A-2014-13369",
+      "title3",
+      "art-11",
+      "Artículo 11. Modificación del texto refundido de la Ley"
     ]
   ],
   "arrendamientos": [
@@ -51033,6 +51813,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title8",
       "art-81",
       "Artículo 81. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-30",
+      "Artículo 30. Adquisiciones a título gratuito."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title5",
+      "art-30",
+      "Artículo 30. Modificación de la Ley 9/2010, de 30 de ag"
     ]
   ],
   "arrendados": [
@@ -51533,6 +52325,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. De la titularidad de los derechos cinegétic"
+    ],
+    [
+      "BOE-A-2015-1114",
+      "title2",
+      "art-25",
+      "Artículo 25. Información del patrimonio."
     ]
   ],
   "arquitectonicas": [
@@ -54255,6 +55053,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-65",
       "Artículo 65. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-4",
+      "Artículo 4. Territorio."
     ]
   ],
   "arquitectos": [
@@ -54827,6 +55631,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title9",
       "art-115",
       "Artículo 115. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2014-13629",
+      "title8",
+      "art-23",
+      "Artículo 23. Composición del Consejo Extremeño para la "
     ]
   ],
   "arrendatarios": [
@@ -60845,6 +61655,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-82",
       "Artículo 82. Ayudas para las zonas de influencia socioe"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-64",
+      "Artículo 64. Actividades rurales."
     ]
   ],
   "artesanas": [
@@ -62869,6 +63691,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title13",
+      "art-120",
+      "Artículo 120."
+    ],
+    [
+      "BOE-A-2015-682",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-17",
+      "Artículo 17. Ámbitos de Coordinación urbanística."
     ]
   ],
   "aragones": [
@@ -65107,6 +65947,96 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-16",
       "Artículo 16. Funciones."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title1",
+      "art-7",
+      "Artículo 7. Registro de Aguas de Aragón."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a disponer de abastecimiento de agu"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho y deber a la conservación y mejora"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title2",
+      "art-11",
+      "Artículo 11. Derecho a evitar transferencias de aguas."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho de los aragoneses a una política a"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title3",
+      "art-15",
+      "Artículo 15. Competencias de la Comunidad Autónoma de A"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title4",
+      "art-19",
+      "Artículo 19. Funciones del Instituto Aragonés del Agua."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title8",
+      "art-42",
+      "Artículo 42. Participación en la planificación."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title8",
+      "art-43",
+      "Artículo 43. Objetivos."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title8",
+      "art-44",
+      "Artículo 44. Los planes aragoneses y su naturaleza."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title8",
+      "art-50",
+      "Artículo 50. Planes de regadíos y usos agrarios del agu"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title10",
+      "art-70",
+      "Artículo 70. Concesiones de uso de aguas."
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "aragonesas": [
@@ -68003,6 +68933,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-11",
       "Artículo 11. Funciones del Consejo de la Capitalidad."
+    ],
+    [
+      "BOE-A-2015-184",
+      "title2",
+      "art-18",
+      "Artículo 18. Información sobre subvenciones."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-5",
+      "Artículo 5. Actuaciones de rehabilitación, regeneración"
     ]
   ],
   "armonico": [
@@ -69161,6 +70103,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "arrastren": [
@@ -69807,6 +70755,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Medidas excepcionales en materia de revisió"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-63",
+      "Artículo 63. Energía y minas."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title13",
+      "art-97",
+      "Artículo 97. Infracciones leves sobre el dominio públic"
     ]
   ],
   "arborea": [
@@ -69983,6 +70943,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
+    ],
+    [
+      "BOE-A-2014-13369",
+      "title2",
+      "art-8",
+      "Artículo 8. Cambio de uso forestal y modificaciones de "
     ]
   ],
   "arbustiva": [
@@ -70171,6 +71137,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-27",
       "Artículo 27. Planificación de la conectividad ecológica"
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-25",
+      "Artículo 25. Licencia urbanística."
     ]
   ],
   "armada": [
@@ -76125,6 +77097,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-88",
       "Artículo 88. Escrutinio final y proclamación del result"
+    ],
+    [
+      "BOE-A-2015-186",
+      "title4",
+      "art-53",
+      "Artículo 53. Informe urbanístico del ayuntamiento."
     ]
   ],
   "argumentar": [
@@ -77927,6 +78905,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title8",
       "art-93",
       "Artículo 93. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-2",
+      "Artículo 2. Impuesto sobre la renta de las personas fís"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title18",
+      "art-145",
+      "Artículo 145."
     ]
   ],
   "arrojan": [
@@ -80323,6 +81313,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title9",
       "art-51",
       "Artículo 51. Relaciones con las Administraciones Públic"
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "armonica": [
@@ -80487,6 +81483,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-16",
       "Artículo 16. Principios generales."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-9",
+      "Artículo 9. Planeamiento general municipal. Objeto, det"
     ]
   ],
   "archivandose": [
@@ -82081,6 +83083,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-51",
+      "Artículo 51. Lengua y cultura."
     ]
   ],
   "armonicos": [
@@ -82301,6 +83309,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-4",
+      "Artículo 4. Planes insulares de ordenación."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-6",
+      "Artículo 6. Elaboración, aprobación y efectos de los pl"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-10",
+      "Artículo 10. Planeamiento general municipal. Formulació"
+    ],
+    [
+      "BOE-A-2014-9898",
+      "title2",
+      "art-17",
+      "Artículo 17. Derecho de participación ciudadana."
     ]
   ],
   "articuladas": [
@@ -84001,6 +85033,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-29",
       "Artículo 29. Intervención del Consejo de Política Local"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-14",
+      "Artículo 14. Tipología y régimen jurídico de los suelos"
     ]
   ],
   "articulandose": [
@@ -85487,6 +86525,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title13",
+      "art-97",
+      "Artículo 97. Infracciones leves sobre el dominio públic"
     ]
   ],
   "arada": [
@@ -86261,6 +87305,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-1",
       "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title4",
+      "art-29",
+      "Artículo 29. Deducciones en la cuota autonómica del Imp"
     ]
   ],
   "arrojen": [
@@ -87895,6 +88945,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-5",
       "Artículo 5. Integrantes obligatorias de las entidades d"
+    ],
+    [
+      "BOE-A-2015-468",
+      "title2",
+      "art-6",
+      "Artículo 6. Censo electoral."
     ]
   ],
   "archivistas": [
@@ -89601,6 +90657,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-12",
       "Artículo 12. Archivos y Patrimonio Documental."
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title4",
+      "art-36",
+      "Artículo 36. Órgano de dirección, coordinación y cooper"
     ]
   ],
   "arrecife": [
@@ -92515,6 +93577,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-21",
       "Artículo 21. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title4",
+      "art-23",
+      "Artículo 23. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title3",
+      "art-15",
+      "Artículo 15. Acreditación e identificación de los perro"
+    ],
+    [
+      "BOE-A-2015-184",
+      "title5",
+      "art-43",
+      "Artículo 43. Faltas disciplinarias."
     ]
   ],
   "articulo102": [
@@ -93065,6 +94145,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
     ]
   ],
   "arbitra": [
@@ -93637,6 +94723,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-70",
       "Artículo 70. Información relativa a los instrumentos ar"
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title4",
+      "art-42",
+      "Artículo 42. El Archivo de Galicia."
     ]
   ],
   "archivistica": [
@@ -93885,6 +94977,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title4",
+      "art-33",
+      "Artículo 33. El Consejo de Archivos de Galicia."
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title4",
+      "art-36",
+      "Artículo 36. Órgano de dirección, coordinación y cooper"
     ]
   ],
   "archivisticos": [
@@ -94175,6 +95279,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-40",
       "Artículo 40. Instrumentos de acceso."
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title3",
+      "art-18",
+      "Artículo 18. Procesos y funciones que comprende la gest"
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title4",
+      "art-32",
+      "Artículo 32. Órgano de dirección, coordinación y cooper"
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title4",
+      "art-46",
+      "Artículo 46. Los archivos de los ayuntamientos."
     ]
   ],
   "arias": [
@@ -95823,6 +96945,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-63",
       "Artículo 63. Obligaciones exigibles a los concesionario"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title13",
+      "art-96",
+      "Artículo 96. Infracciones en materia de abastecimiento,"
     ]
   ],
   "aromaticos": [
@@ -96255,6 +97389,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-3-8",
       "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-31",
+      "Artículo 31. Base imponible."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-33",
+      "Artículo 33. Tipo de gravamen."
     ]
   ],
   "arm": [
@@ -100681,6 +101827,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-66",
       "Artículo 66. Personal de los archivos que integran el S"
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title3",
+      "art-14",
+      "Artículo 14. Personal."
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title4",
+      "art-45",
+      "Artículo 45. Los archivos de las diputaciones provincia"
     ]
   ],
   "arriesgados": [
@@ -101047,6 +102205,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-17",
       "Artículo 17. Obligaciones."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones de las personas usuarias, per"
     ]
   ],
   "articulo26": [
@@ -103733,6 +104897,54 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-36",
       "Artículo 36. Criterios para el otorgamiento de ayudas."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-10",
+      "Artículo 10. Cultura."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-46",
+      "Artículo 46. Naturaleza."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-51",
+      "Artículo 51. Lengua y cultura."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-55",
+      "Artículo 55. Enseñanza."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-67",
+      "Artículo 67. Promoción de la economía."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-68",
+      "Artículo 68. Universidades e investigación."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-69",
+      "Artículo 69. Tecnologías de la información y de la comu"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-78",
+      "Artículo 78. Medios de comunicación social y servicios "
     ]
   ],
   "arterial": [
@@ -103933,6 +105145,48 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-3",
+      "Artículo 3. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-7",
+      "Artículo 7. Bandera, escudo, fiesta e himno."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-52",
+      "Artículo 52. Derecho civil aranés."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-57",
+      "Artículo 57. Deportes y ocio."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-67",
+      "Artículo 67. Promoción de la economía."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-74",
+      "Artículo 74. Denominaciones e indicaciones geográficas "
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-84",
+      "Artículo 84. La Comisión Bilateral Gobierno de la Gener"
     ]
   ],
   "armonioso": [
@@ -104237,6 +105491,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "arterioesclerosis": [
@@ -104265,6 +105525,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "array": [
@@ -104559,6 +105825,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-49",
       "Artículo 49. Otras entidades locales."
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title3",
+      "art-14",
+      "Artículo 14. Personal."
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title4",
+      "art-45",
+      "Artículo 45. Los archivos de las diputaciones provincia"
     ]
   ],
   "armonizable": [
@@ -104621,6 +105899,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-14",
+      "Artículo 14. Supuestos de no sujeción."
     ]
   ],
   "arribados": [
@@ -104673,6 +105957,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title5",
+      "art-32",
+      "Artículo 32. Municipios."
     ]
   ],
   "artekaria": [
@@ -105267,6 +106563,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-51",
       "Artículo 51. Paisaje natural protegido."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-16",
+      "Artículo 16. Sistemas territoriales ambientales vincula"
     ]
   ],
   "armintza": [
@@ -105393,6 +106695,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-32",
       "Artículo 32. Profesionalización de los sectores cultura"
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title4",
+      "art-46",
+      "Artículo 46. Los archivos de los ayuntamientos."
     ]
   ],
   "argentino": [
@@ -105425,6 +106733,92 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-88",
       "Artículo 88. Ámbito territorial."
+    ]
+  ],
+  "arro": [
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-4",
+      "Artículo 4. Territorio."
+    ]
+  ],
+  "arres": [
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-4",
+      "Artículo 4. Territorio."
+    ]
+  ],
+  "arties": [
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-4",
+      "Artículo 4. Territorio."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-26",
+      "Artículo 26. El Consejo General de Arán."
+    ]
+  ],
+  "aron": [
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-4",
+      "Artículo 4. Territorio."
+    ]
+  ],
+  "artroscopia": [
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
+    ]
+  ],
+  "artropatias": [
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
+    ]
+  ],
+  "arritmia": [
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
+    ]
+  ],
+  "arterosclerosis": [
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
+    ]
+  ],
+  "arrui": [
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-28",
+      "Artículo 28."
+    ]
+  ],
+  "arabigo": [
+    [
+      "BOE-A-2014-13305",
+      "title1",
+      "articulo-unico-declaracion-de-areas-funcionales-estables",
+      "Artículo único. Declaración de áreas funcionales establ"
     ]
   ]
 };

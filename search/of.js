@@ -4407,6 +4407,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title9",
       "art-147",
       "Artículo 147. Información en las instalaciones deportiv"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title18",
+      "art-142",
+      "Artículo 142."
     ]
   ],
   "ofrecer": [
@@ -5413,6 +5419,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-12",
       "Artículo 12. Director Deportivo."
+    ],
+    [
+      "BOE-A-2014-13367",
+      "title3",
+      "art-24",
+      "Artículo 24. Estatus jurídico del catalán en la Unión E"
     ]
   ],
   "oficinas": [
@@ -16235,6 +16247,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-26",
       "Artículo 26. Formación de técnicos, árbitros y jueces d"
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-28",
+      "Artículo 28. Garantías para la realización de obras de "
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-22",
+      "Artículo 22. Enseñanzas de formación profesional."
+    ],
+    [
+      "BOE-A-2014-13629",
+      "title5",
+      "art-14",
+      "Artículo 14. Medidas de acción positiva para el acceso "
+    ],
+    [
+      "BOE-A-2014-10666",
+      "title1",
+      "art-4",
+      "Artículo 4. Ejercicio de la libre elección."
     ]
   ],
   "ofrecido": [
@@ -21813,6 +21849,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-10",
       "Artículo 10. Información personalizada."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title4",
+      "art-42",
+      "Artículo 42. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2014-9960",
+      "title3",
+      "art-27",
+      "Artículo 27. El Plan Director de Promoción Industrial d"
     ]
   ],
   "ofreceran": [
@@ -22637,6 +22685,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-27",
       "Artículo 27. Mapa de Servicios Sociales de Extremadura."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-34",
+      "Artículo 34. Información y orientación."
+    ],
+    [
+      "BOE-A-2015-1114",
+      "title1",
+      "art-9",
+      "Artículo 9. Medios de acceso a la información."
     ]
   ],
   "ofreciera": [
@@ -27155,6 +27215,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-del-estatuto-de-los-",
       "Artículo segundo. Modificación de la Ley del Estatuto d"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title4",
+      "art-53",
+      "Artículo 53. Cumplimiento forzoso del restablecimiento "
     ]
   ],
   "ofrecio": [
@@ -28449,6 +28515,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-21",
       "Artículo 21. Acompañamiento a las personas enfermas ter"
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title3",
+      "art-21",
+      "Artículo 21. Deberes respecto a la adecuación del esfue"
+    ],
+    [
+      "BOE-A-2014-13367",
+      "title5",
+      "art-35",
+      "Artículo 35. Proyección internacional de la ciudadanía "
     ]
   ],
   "ofenda": [
@@ -28877,6 +28955,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-46",
       "Artículo 46. Infracciones."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "off": [
@@ -28945,6 +29029,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title2",
+      "art-2",
+      "Artículo 2. Objeto."
     ]
   ],
   "ofertantes": [

@@ -7879,6 +7879,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "ultravioletas": [
@@ -8731,6 +8737,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "ultrafino": [

@@ -16037,6 +16037,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title9",
       "art-124",
       "Artículo 124. Comisión de servicios forzosa."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title4",
+      "art-40",
+      "Artículo 40. Suspensión de la ejecución del acto impugn"
+    ],
+    [
+      "BOE-A-2015-184",
+      "title2",
+      "art-25",
+      "Artículo 25. Límites al derecho de acceso a la informac"
     ]
   ],
   "afiliado": [
@@ -16823,6 +16835,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-24",
       "Artículo 24. Entidades que conformarán el Consejo Arago"
+    ],
+    [
+      "BOE-A-2015-468",
+      "title2",
+      "art-6",
+      "Artículo 6. Censo electoral."
     ]
   ],
   "afirmativo": [
@@ -17353,6 +17371,30 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-16",
       "Artículo 16. Cumplimientos en torno a las instrucciones"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificaciones al régimen de suelos rústic"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title3",
+      "art-44",
+      "Artículo 44. Evaluación estratégica de planes y program"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title3",
+      "art-45",
+      "Artículo 45. Evaluación de impacto ambiental de proyect"
+    ],
+    [
+      "BOE-A-2015-679",
+      "title1",
+      "art-4",
+      "Artículo 4. Organización y funcionamiento."
     ]
   ],
   "afectarse": [
@@ -17589,6 +17631,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-122",
       "Artículo 122. Exigibilidad de las aportaciones a las pe"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title4",
+      "art-60",
+      "Artículo 60. Proporcionalidad y cuantía de las sancione"
     ]
   ],
   "afiliados": [
@@ -18365,6 +18413,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-15",
       "Artículo 15. Medios de participación juvenil."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title2",
+      "art-6",
+      "Artículo 6. Censo electoral."
     ]
   ],
   "afectarles": [
@@ -19639,6 +19693,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-8",
       "Artículo 8. Derechos y obligaciones de los intervinient"
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la ley for"
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "afectaran": [
@@ -23701,6 +23767,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-87",
       "Artículo 87. Zonas naturales de esparcimiento."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title24",
+      "art-165",
+      "Artículo 165."
     ]
   ],
   "afirmada": [
@@ -26905,6 +26977,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-32",
       "Artículo 32. Requisitos."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificación del artículo 43 de la Ley 2/2"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title3",
+      "art-15",
+      "Artículo 15. Competencias de la Comunidad Autónoma de A"
     ]
   ],
   "afecciones": [
@@ -28663,6 +28747,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-17",
       "Artículo 17. Prevención en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title2",
+      "art-12",
+      "Artículo 12. Actuaciones de protección."
     ]
   ],
   "afirma": [
@@ -29495,6 +29585,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-43",
       "Artículo 43. Objeto y organización."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title2",
+      "art-12",
+      "Artículo 12. Procedimiento de evaluación ambiental estr"
     ]
   ],
   "afianzar": [
@@ -29889,6 +29985,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title11",
       "art-113",
       "Artículo 113. Registro de personas foráneas con interes"
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de cobertura."
     ]
   ],
   "afectivo": [
@@ -32097,6 +32199,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2015-2743",
+      "title2",
+      "art-11",
+      "Artículo 11. Objeto de la consulta."
     ]
   ],
   "afis": [
@@ -32882,6 +32990,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
     ],
     [
       "BOE-A-2015-4332",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2015-2295",
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
@@ -34401,6 +34515,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "afronten": [
@@ -34475,6 +34595,30 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title2",
+      "art-17",
+      "Artículo 17. Perspectiva de género."
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho a la información asistencial."
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho a la toma de decisiones y al consen"
     ]
   ],
   "afec": [
@@ -34669,6 +34813,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-104",
       "Artículo 104. La formación en el empleo público."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title13",
+      "art-103",
+      "Artículo 103."
     ]
   ],
   "afrontarla": [

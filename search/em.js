@@ -16389,6 +16389,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-53",
+      "Artículo 53. Funciones de las cámaras."
+    ],
+    [
+      "BOE-A-2014-13185",
+      "title4",
+      "art-16",
+      "Artículo 16. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2014-9960",
+      "title3",
+      "art-28",
+      "Artículo 28. Contenido del Plan Director de Promoción I"
     ]
   ],
   "emanadas": [
@@ -18987,6 +19005,30 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones"
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title5",
+      "art-45",
+      "Artículo 45. Votación electrónica."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title9",
+      "art-56",
+      "Artículo 56. Régimen jurídico de las obras de interés d"
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title3",
+      "art-14",
+      "Artículo 14. Base imponible."
     ]
   ],
   "empleados": [
@@ -25441,6 +25483,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-41",
       "Artículo 41. Actuación de la Administración pública en "
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title2",
+      "art-15",
+      "Artículo 15. Medidas en materia de empleo."
     ]
   ],
   "emprendimiento": [
@@ -29077,6 +29125,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-32",
       "Artículo 32. Tratamiento igualitario de la información "
+    ],
+    [
+      "BOE-A-2014-13185",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2014-9960",
+      "title2",
+      "art-25",
+      "Artículo 25. Medidas correctoras resultado de las inspe"
     ]
   ],
   "empleen": [
@@ -31411,6 +31471,30 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-15",
       "Artículo 15. Calidad y sostenibilidad ambiental."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-31",
+      "Artículo 31."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title4",
+      "art-59",
+      "Artículo 59. Contenido de la autorización ambiental int"
+    ],
+    [
+      "BOE-A-2015-186",
+      "title7",
+      "art-92",
+      "Artículo 92. Planificación de las inspecciones."
     ]
   ],
   "emitidas": [
@@ -33571,6 +33655,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "empleado": [
@@ -38955,6 +39045,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-21",
       "Artículo 21. Pérdida de la condición de perro de asiste"
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title3",
+      "art-18",
+      "Artículo 18. Pérdida de la condición de perro de asiste"
     ]
   ],
   "emitirse": [
@@ -42739,6 +42835,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-21",
       "Artículo 21. Limitaciones a la publicidad de bebidas al"
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-12",
+      "Artículo 12. Promoción de la salud y prevención de las "
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title3",
+      "art-52",
+      "Artículo 52. Derecho al embarazo y la maternidad."
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title3",
+      "art-54",
+      "Artículo 54. Prioridad de atención a mujeres embarazada"
     ]
   ],
   "embriaguez": [
@@ -42963,6 +43077,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-15",
       "Artículo 15. Prohibiciones generales."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title14",
+      "art-122",
+      "Artículo 122."
     ]
   ],
   "empate": [
@@ -47393,6 +47513,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-17",
       "Articulo 17. Modificación de la Ley de Cantabria 2/2007"
+    ],
+    [
+      "BOE-A-2015-1112",
+      "title2",
+      "art-4",
+      "Artículo 4. Ámbito de participación a través de los órg"
     ]
   ],
   "emitan": [
@@ -48471,6 +48597,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-54",
       "Artículo 54. Reglas de funcionamiento del pleno y de la"
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-7",
+      "Artículo 7. Parques, jardines y espacios libres público"
     ]
   ],
   "emitida": [
@@ -50937,6 +51069,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title2",
+      "art-20",
+      "Artículo 20. Ámbito socioeconómico."
     ]
   ],
   "emprendedores": [
@@ -52983,6 +53121,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-17",
       "Artículo 17. Racionalización, simplificación y mejora d"
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title2",
+      "art-24",
+      "Artículo 24. Principios generales."
     ]
   ],
   "embalajes": [
@@ -55131,6 +55275,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-51",
       "Artículo 51. Modificación de la Ley 8/1998, de 16 de ju"
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title4",
+      "art-49",
+      "Artículo 49. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title2",
+      "art-18",
+      "Artículo 18. Duración de la campaña electoral."
     ]
   ],
   "emiten": [
@@ -57401,6 +57557,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-15",
       "Artículo 15. Límites."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title2",
+      "art-24",
+      "Artículo 24. Publicidad de las candidaturas en prensa y"
+    ],
+    [
+      "BOE-A-2015-468",
+      "title4",
+      "art-43",
+      "Artículo 43. Intervención de la Sindicatura de Cuentas."
     ]
   ],
   "emisor": [
@@ -60927,6 +61095,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-63",
       "Artículo 63."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-52",
+      "Artículo 52. Reserva de contratos a centros especiales "
     ]
   ],
   "embargados": [
@@ -62101,6 +62275,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-25",
       "Artículo 25. Adquisición de la condición de socio."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-87",
+      "Artículo 87. Silencio administrativo."
     ]
   ],
   "emano": [
@@ -62965,6 +63145,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores de la política deportiv"
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title2",
+      "art-15",
+      "Artículo 15. Promoción de las obras teatrales y de repr"
     ]
   ],
   "emprestitos": [
@@ -63111,6 +63297,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-103",
       "Artículo 103. Prescripción."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title4",
+      "art-31",
+      "Artículo 31. Funciones del Consejo de Dirección."
     ]
   ],
   "embarcar": [
@@ -64361,6 +64553,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title11",
       "art-204",
       "Artículo 204. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title4",
+      "art-49",
+      "Artículo 49. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title4",
+      "art-53",
+      "Artículo 53. Prescripción de las infracciones."
     ]
   ],
   "emitiendose": [
@@ -67269,6 +67473,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-21",
       "Artículo 21. Gastos de la sucesión y beneficio de separ"
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title5",
+      "art-55",
+      "Artículo 55. Creación del artículo 22 bis de la Ley 5/2"
     ]
   ],
   "empezando": [
@@ -72541,6 +72751,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-38",
       "Artículo 38. Actuaciones de embalse, corrección y encau"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "embarcaderos": [
@@ -72735,6 +72951,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title13",
+      "art-97",
+      "Artículo 97. Infracciones leves sobre el dominio públic"
     ]
   ],
   "embalsadas": [
@@ -73587,6 +73815,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-49",
       "Artículo 49. Medidas de protección de la mujer embaraza"
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title3",
+      "art-53",
+      "Artículo 53. Asistencia y asesoramiento."
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title3",
+      "art-55",
+      "Artículo 55. Protección a las menores."
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title3",
+      "art-56",
+      "Artículo 56. Confidencialidad."
     ]
   ],
   "empadronado": [
@@ -74335,6 +74581,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-primero-ley-foral-general-tributaria",
       "Artículo primero. Ley Foral General Tributaria."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title5",
+      "art-56",
+      "Artículo 56. Creación del artículo 23 bis de la Ley 5/2"
     ]
   ],
   "embarguen": [
@@ -74509,6 +74761,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-92",
       "Artículo 92. Subvenciones a entidades prestadoras de se"
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title4",
+      "art-45",
+      "Artículo 45. Extensión de la revisión."
     ]
   ],
   "emplazandoles": [
@@ -75555,6 +75813,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-68",
       "Artículo 68. Otras financiaciones."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title5",
+      "art-56",
+      "Artículo 56. Creación del artículo 23 bis de la Ley 5/2"
     ]
   ],
   "embargada": [
@@ -78193,6 +78457,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-17",
       "Articulo 17. Modificación de la Ley de Cantabria 2/2007"
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "emprendidas": [
@@ -79467,6 +79743,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-13367",
+      "title3",
+      "art-26",
+      "Artículo 26. Relaciones del Gobierno con otros gobierno"
     ]
   ],
   "ema": [
@@ -79725,6 +80007,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-12",
       "Artículo 12. Atribución del uso de la vivienda y del aj"
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-16",
+      "Artículo 16. Cese."
     ]
   ],
   "embajador": [
@@ -80163,6 +80451,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-13",
       "Artículo 13. Consentimiento de las personas menores de "
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title2",
+      "art-11",
+      "Artículo 11. Derechos de los pacientes menores de edad."
     ]
   ],
   "empatica": [
@@ -83519,6 +83813,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-17",
       "Artículo 17. Prevención en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title4",
+      "art-25",
+      "Artículo 25. Apoyo a la familia y personas cuidadoras."
     ]
   ],
   "embaladas": [
@@ -85801,6 +86101,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-52",
       "Artículo 52."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title4",
+      "art-60",
+      "Artículo 60. Proporcionalidad y cuantía de las sancione"
     ]
   ],
   "embaucarle": [
@@ -86407,6 +86713,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title29",
       "art-29-11",
       "Artículo 29.1-11 Cuota íntegra por trasplantes, explant"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "emprenden": [
@@ -86527,6 +86839,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-12",
       "Artículo 12. Mediciones de las concentraciones de amoni"
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title2",
+      "art-6",
+      "Artículo 6. Base imponible."
     ]
   ],
   "emanacion": [
@@ -87689,6 +88007,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-18",
       "Artículo 18. Mención de añada y variedad en vinos sin d"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "empene": [
@@ -88775,6 +89099,14 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "emplearla": [
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ]
 };

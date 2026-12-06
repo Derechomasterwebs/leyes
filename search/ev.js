@@ -14219,6 +14219,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-5",
       "Artículo 5. Limitaciones indemnizables."
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho de acceso, circulación y permanenci"
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-4",
+      "Artículo 4. Derecho de acceso al entorno."
     ]
   ],
   "evidencia": [
@@ -18477,6 +18489,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-13",
       "Artículo 13. Evaluación de la solvencia."
+    ],
+    [
+      "BOE-A-2014-10745",
+      "title2",
+      "art-7",
+      "Artículo 7. Rendición de cuentas."
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "evita": [
@@ -18599,6 +18623,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-6",
       "Artículo 6. Ejercicio de la libertad de elección."
+    ],
+    [
+      "BOE-A-2014-10666",
+      "title1",
+      "art-3",
+      "Artículo 3. Plazos máximos de respuesta."
     ]
   ],
   "evidentes": [
@@ -18805,6 +18835,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-125",
       "Artículo 125. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title2",
+      "art-13",
+      "Artículo 13. Limitaciones al derecho de acceso."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-9",
+      "Artículo 9. Limitaciones del derecho de acceso al entor"
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title4",
+      "art-42",
+      "Artículo 42. Tramitación."
     ]
   ],
   "evaluen": [
@@ -20829,6 +20877,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-72",
       "Artículo 72. Contenido del plan director de infraestruc"
+    ],
+    [
+      "BOE-A-2015-186",
+      "title2",
+      "art-15",
+      "Artículo 15. Estudio ambiental estratégico."
     ]
   ],
   "evaluables": [
@@ -21347,6 +21401,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-63",
       "Artículo 63. Procedimiento de evaluación."
+    ],
+    [
+      "BOE-A-2014-10745",
+      "title2",
+      "art-7",
+      "Artículo 7. Rendición de cuentas."
     ]
   ],
   "evacuados": [
@@ -21769,6 +21829,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-111",
       "Artículo 111. Informes."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-10",
+      "Artículo 10. Planeamiento general municipal. Formulació"
+    ],
+    [
+      "BOE-A-2015-184",
+      "title2",
+      "art-16",
+      "Artículo 16. Información de relevancia jurídica."
     ]
   ],
   "evacuara": [
@@ -22763,6 +22835,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-38",
       "Artículo 38. Estatuto general de las personas usuarias:"
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title3",
+      "art-18",
+      "Artículo 18. Pérdida de la condición de perro de asiste"
     ]
   ],
   "evaporada": [
@@ -23967,6 +24045,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-2",
       "Artículo 2. Modificación de la Ley 7/2006, de 2 de octu"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title3",
+      "art-56",
+      "Artículo 56. Funciones del Instituto Valenciano de Admi"
     ]
   ],
   "eviten": [
@@ -25291,6 +25375,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title2",
+      "art-23",
+      "Artículo 23. Ámbito de aplicación y órgano ambiental co"
     ]
   ],
   "evaluarle": [
@@ -26121,6 +26211,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-92",
       "Artículo 92. Reingreso a servicio activo o segunda acti"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title2",
+      "art-37",
+      "Artículo 37. De la información incluida en el estudio d"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title4",
+      "art-56",
+      "Artículo 56. Sujetos responsables."
     ]
   ],
   "evitable": [
@@ -27341,6 +27443,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-12",
       "Artículo 12. Deportistas del ámbito federado."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title4",
+      "art-48",
+      "Artículo 48. Recurso extraordinario de revisión. Objeto"
     ]
   ],
   "evasivas": [
@@ -28259,6 +28367,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-81",
       "Artículo 81. Sanciones."
+    ],
+    [
+      "BOE-A-2014-9960",
+      "title2",
+      "art-24",
+      "Artículo 24. Medidas correctoras."
     ]
   ],
   "evacuen": [
@@ -28345,6 +28459,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-56",
       "Artículo 56. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-33",
+      "Artículo 33. Tipo de gravamen."
     ]
   ],
   "evaluativas": [
@@ -29255,6 +29375,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-134",
       "Artículo 134. Claustro del profesorado."
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title3",
+      "art-13",
+      "Artículo 13. Clases."
     ]
   ],
   "evacuarlo": [
@@ -29959,6 +30085,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-77",
       "Artículo 77. Actividades autorizables."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title2",
+      "art-20",
+      "Artículo 20. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title2",
+      "art-33",
+      "Artículo 33. Procedimiento de evaluación ordinaria de i"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title2",
+      "art-42",
+      "Artículo 42. Procedimiento voluntario de evaluación de "
+    ],
+    [
+      "BOE-A-2015-186",
+      "title2",
+      "art-15",
+      "Artículo 15. Estudio ambiental estratégico."
     ]
   ],
   "evacue": [
@@ -30697,6 +30847,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-37",
       "Artículo 37. Modificación de la ley 6/2004, de 28 de di"
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-13",
+      "Artículo 13. Movilidad sostenible."
     ]
   ],
   "evaluadoras": [
@@ -31781,6 +31937,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-16",
       "Artículo 16. Sobre las garantías para el efectivo respe"
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title4",
+      "art-22",
+      "Artículo 22. Garantía de los derechos de los pacientes."
     ]
   ],
   "evacuarse": [
@@ -31969,6 +32131,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-43",
       "Artículo 43. Informe sobre planeamiento urbanístico."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title3",
+      "art-44",
+      "Artículo 44. Procedimiento."
     ]
   ],
   "evaluativa": [
@@ -32171,6 +32339,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-9",
       "Artículo 9. Autocontrol."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title7",
+      "art-91",
+      "Artículo 91. Competencias de seguimiento."
     ]
   ],
   "evacuada": [
@@ -33041,6 +33215,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-1",
       "Artículo 1. Ley 7/2007, de 9 de julio, de Gestión Integ"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title2",
+      "art-21",
+      "Artículo 21. Definiciones."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "evisceracion": [
@@ -33121,6 +33307,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-11",
+      "Artículo 11. Exenciones y bonificaciones en tasas auton"
     ]
   ],
   "evaluativos": [
@@ -34825,6 +35017,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-5",
       "Artículo 5. Criterios y requisitos."
+    ],
+    [
+      "BOE-A-2014-10745",
+      "title2",
+      "art-4",
+      "Artículo 4. Financiación genérica."
     ]
   ],
   "evisceren": [
@@ -35487,6 +35685,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "evadido": [
@@ -35923,6 +36127,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-17",
       "Artículo 17. Trámites, documentación y plazos de la eva"
+    ],
+    [
+      "BOE-A-2015-186",
+      "title2",
+      "art-15",
+      "Artículo 15. Estudio ambiental estratégico."
     ]
   ],
   "evitarian": [

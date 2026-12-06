@@ -86,5 +86,27 @@ window.BOE_SEARCH_SHARDS["10"] = {
       "art-54",
       "Artículo 54. Tasa por la prestación de servicios de aná"
     ]
+  ],
+  "10g": [
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-12",
+      "Artículo 12."
+    ]
+  ],
+  "10por": [
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-31",
+      "Artículo 31. Base imponible."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title6",
+      "art-53",
+      "Artículo 53. Medidas frente a vertidos irregulares."
+    ]
   ]
 };

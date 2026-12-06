@@ -3117,6 +3117,24 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title5",
       "art-52",
       "Artículo 52. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-683",
+      "title7",
+      "art-52",
+      "Artículo 52. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title3",
+      "art-31",
+      "Artículo 31. Infracciones con abuso del cargo."
+    ],
+    [
+      "BOE-A-2015-184",
+      "title6",
+      "art-55",
+      "Artículo 55. Publicidad de retribuciones, actividades, "
     ]
   ],
   "omitido": [
@@ -3967,6 +3985,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title3",
       "art-102",
       "Artículo 102. Revisión de los planes de ordenación urba"
+    ],
+    [
+      "BOE-A-2015-1114",
+      "title3",
+      "art-39",
+      "Artículo 39. Acceso parcial."
     ]
   ],
   "omite": [
@@ -4157,6 +4181,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title4",
       "art-13",
       "Artículo 13. Obligaciones derivadas del cese."
+    ],
+    [
+      "BOE-A-2015-184",
+      "title2",
+      "art-25",
+      "Artículo 25. Límites al derecho de acceso a la informac"
     ]
   ],
   "omita": [
@@ -4401,6 +4431,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title6",
       "art-239",
       "Artículo 239. Infracciones en materia de patrimonios pú"
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title2",
+      "art-14",
+      "Artículo 14. Actuaciones administrativas."
     ]
   ],
   "omitirse": [
@@ -5033,6 +5069,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title9",
       "art-341",
       "Artículo 341. Contenido y efectos."
+    ],
+    [
+      "BOE-A-2015-683",
+      "title4",
+      "art-26",
+      "Artículo 26. Derechos de adquisición preferente."
     ]
   ],
   "omitiesen": [
@@ -5165,6 +5207,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title29",
       "art-29-23",
       "Artículo 29.3-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "omitidas": [

@@ -1251,6 +1251,12 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title2",
       "art-34",
       "Artículo 34. Protocolo de atención policial ante delito"
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title7",
+      "art-85",
+      "Artículo 85. Infracciones."
     ]
   ],
   "odontologo": [

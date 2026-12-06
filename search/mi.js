@@ -13141,6 +13141,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-131",
       "Artículo 131. Competencia sancionadora."
+    ],
+    [
+      "BOE-A-2014-13369",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del Texto Refundido de las Dis"
     ]
   ],
   "mientras": [
@@ -16609,6 +16615,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-11",
       "Artículo 11. Vinculación con Cataluña."
+    ],
+    [
+      "BOE-A-2014-13367",
+      "title5",
+      "art-36",
+      "Artículo 36. Asociaciones de la sociedad civil que actú"
     ]
   ],
   "micromodulos": [
@@ -30533,6 +30545,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-13",
       "Artículo 13. Términos en los que se ejercerá la gestión"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "minusvalias": [
@@ -35333,6 +35351,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title11",
       "art-81",
       "Artículo 81. Infracciones."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-17",
+      "Artículo 17. Tipo de gravamen y cuota tributaria."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-83",
+      "Artículo 83. Contenido de la resolución."
     ]
   ],
   "minoraciones": [
@@ -36365,6 +36395,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-53-bis",
       "Artículo 53 bis. Cumplimiento de obligaciones tributari"
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-33",
+      "Artículo 33. Tipo de gravamen."
     ]
   ],
   "mineralogia": [
@@ -38355,6 +38391,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title2",
+      "art-8",
+      "Artículo 8. Difusión de la cultura y la lengua valencia"
     ]
   ],
   "mic": [
@@ -40373,6 +40415,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-77",
       "Artículo 77. Protección de especies en relación con la "
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "minoria": [
@@ -43221,6 +43269,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-8",
       "Artículo 8. Contratación de personas trabajadoras no so"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-31",
+      "Artículo 31."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "miento": [
@@ -52249,6 +52309,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-44",
       "Artículo 44. Líneas de transporte y distribución de ene"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title10",
+      "art-67",
+      "Artículo 67. Ordenación territorial y urbanística."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title8",
+      "art-110",
+      "Artículo 110. Graduación de las sanciones."
     ]
   ],
   "minimizados": [
@@ -52569,6 +52641,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-19",
       "Artículo 19. Tallas mínimas de captura de las distintas"
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-33",
+      "Artículo 33. Tipo de gravamen."
     ]
   ],
   "microfragmentos": [
@@ -55995,6 +56073,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-94",
       "Artículo 94. Funciones."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title7",
+      "art-91",
+      "Artículo 91. Competencias de seguimiento."
     ]
   ],
   "microcreditos": [
@@ -58095,6 +58179,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "microorganismos": [
@@ -58451,6 +58541,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-40",
       "Artículo 40. Limitaciones en el uso de fertilizantes mi"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "migas": [
@@ -59209,6 +59305,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-17",
       "Artículo 17. Obligaciones."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title3",
+      "art-14",
+      "Artículo 14. Adquisición y reconocimiento de la condici"
     ]
   ],
   "mimos": [
@@ -59755,6 +59863,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-13",
       "Artículo 13. Plazo de inicio del aprovechamiento y plan"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-78",
+      "Artículo 78. Ámbito de aplicación."
     ]
   ],
   "microorganismo": [
@@ -59817,6 +59931,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "minimizara": [
@@ -59999,6 +60119,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-24",
       "Artículo 24. Red Valenciana de Vigilancia en Salud Públ"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "microcredencial": [
@@ -60529,6 +60655,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Delimitación del perímetro del Parque."
+    ],
+    [
+      "BOE-A-2015-682",
+      "title3",
+      "art-10",
+      "Artículo 10. Ámbitos paisajísticos."
     ]
   ],
   "mirame": [
@@ -63779,6 +63911,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-38",
       "Artículo 38. Mecenazgo."
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos legales."
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title3",
+      "art-23",
+      "Artículo 23. Plan de Mecenazgo Cultural de la Generalit"
     ]
   ],
   "misoginos": [
@@ -63997,6 +64141,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-39",
       "Artículo 39. Productos objeto de la venta directa."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "miocardiopatia": [
@@ -64039,6 +64189,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "mieloma": [
@@ -64287,6 +64443,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title8",
       "art-113",
       "Artículo 113. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "milicianos": [
@@ -64877,6 +65039,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-83",
+      "Artículo 83. Contenido de la resolución."
     ]
   ],
   "migradora": [
@@ -65085,6 +65253,36 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-164",
       "Artículo 164. Aportaciones sociales."
+    ],
+    [
+      "BOE-A-2015-1412",
+      "title1",
+      "art-1",
+      "Artículo 1. Concepto."
+    ],
+    [
+      "BOE-A-2015-1412",
+      "title1",
+      "art-2",
+      "Artículo 2. Constitución."
+    ],
+    [
+      "BOE-A-2015-1412",
+      "title1",
+      "art-3",
+      "Artículo 3. Límites a la contratación de trabajadores p"
+    ],
+    [
+      "BOE-A-2015-1412",
+      "title1",
+      "art-4",
+      "Artículo 4. Delimitación de las aportaciones de los soc"
+    ],
+    [
+      "BOE-A-2015-1412",
+      "title1",
+      "art-5",
+      "Artículo 5. Órganos sociales."
     ]
   ],
   "microcooperativa": [
@@ -65129,6 +65327,42 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-165",
       "Artículo 165. Límites a la contratación de personal por"
+    ],
+    [
+      "BOE-A-2015-1412",
+      "title1",
+      "art-1",
+      "Artículo 1. Concepto."
+    ],
+    [
+      "BOE-A-2015-1412",
+      "title1",
+      "art-2",
+      "Artículo 2. Constitución."
+    ],
+    [
+      "BOE-A-2015-1412",
+      "title1",
+      "art-3",
+      "Artículo 3. Límites a la contratación de trabajadores p"
+    ],
+    [
+      "BOE-A-2015-1412",
+      "title1",
+      "art-4",
+      "Artículo 4. Delimitación de las aportaciones de los soc"
+    ],
+    [
+      "BOE-A-2015-1412",
+      "title1",
+      "art-5",
+      "Artículo 5. Órganos sociales."
+    ],
+    [
+      "BOE-A-2015-1412",
+      "title1",
+      "art-6",
+      "Artículo 6. Adaptación de estatutos sociales."
     ]
   ],
   "microcoop": [
@@ -65143,6 +65377,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-4",
       "Artículo 4. Denominación social."
+    ],
+    [
+      "BOE-A-2015-1412",
+      "title1",
+      "art-2",
+      "Artículo 2. Constitución."
     ]
   ],
   "minyons": [
@@ -65465,6 +65705,38 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-55",
       "Artículo 55. Imagen corporativa."
+    ]
+  ],
+  "miscelaneos": [
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
+    ]
+  ],
+  "miositis": [
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
+    ]
+  ],
+  "mieloproliferativo": [
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
+    ]
+  ],
+  "mimetizados": [
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificaciones al régimen de suelos rústic"
     ]
   ]
 };

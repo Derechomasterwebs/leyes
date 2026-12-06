@@ -97,6 +97,18 @@ window.BOE_SEARCH_SHARDS["zi"] = {
       "title3",
       "art-23",
       "Artículo 23. Fijación de la carga contaminante."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-31",
+      "Artículo 31. Base imponible."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-33",
+      "Artículo 33. Tipo de gravamen."
     ]
   ],
   "zierbena": [

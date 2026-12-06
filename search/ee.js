@@ -568,5 +568,13 @@ window.BOE_SEARCH_SHARDS["ee"] = {
       "art-5",
       "Artículo 5. Alfabetización y formación en materia de in"
     ]
+  ],
+  "eea": [
+    [
+      "BOE-A-2014-11991",
+      "title2",
+      "art-6",
+      "Artículo 6. Base imponible."
+    ]
   ]
 };

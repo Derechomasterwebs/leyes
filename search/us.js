@@ -9189,6 +9189,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-23",
       "Artículo 23. Modificación del artículo 17 de la Ley 23/"
+    ],
+    [
+      "BOE-A-2014-8899",
+      "title1",
+      "art-7",
+      "Artículo 7. Los agentes de la seguridad industrial."
     ]
   ],
   "usaran": [
@@ -12377,6 +12383,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-10",
       "Artículo 10. Principios."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2014-9898",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "usual": [
@@ -12739,6 +12757,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title9",
       "art-129",
       "Artículo 129. Aplazamiento del pago."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title2",
+      "art-13",
+      "Artículo 13. Principios generales."
     ]
   ],
   "usura": [
@@ -13027,6 +13051,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title5",
       "art-56",
       "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title2",
+      "art-17",
+      "Artículo 17. Campaña electoral."
     ]
   ],
   "usa": [
@@ -14359,6 +14389,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-10",
       "Artículo 10. Ayudas económicas compensatorias."
+    ],
+    [
+      "BOE-A-2015-683",
+      "title1",
+      "art-3",
+      "Artículo 3. Propietarios y usuarios."
     ]
   ],
   "usufructuarias": [

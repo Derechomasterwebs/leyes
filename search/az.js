@@ -2349,6 +2349,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title3",
       "art-28",
       "Artículo 28. Condecoraciones y distinciones."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-36",
+      "Artículo 36. Símbolo internacional de accesibilidad."
     ]
   ],
   "azudes": [
@@ -2955,6 +2961,42 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-14",
+      "Artículo 14. Supuestos de no sujeción."
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title3",
+      "art-12",
+      "Artículo 12. Hecho imponible."
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title3",
+      "art-14",
+      "Artículo 14. Base imponible."
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title3",
+      "art-15",
+      "Artículo 15. Base liquidable."
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title3",
+      "art-16",
+      "Artículo 16. Tipo impositivo y cuota íntegra."
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title3",
+      "art-17",
+      "Artículo 17. Bonificaciones."
     ]
   ],
   "azulejos": [

@@ -6057,6 +6057,18 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-16",
       "Artículo 16. Principios generales."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title3",
+      "art-14",
+      "Artículo 14. Adquisición y reconocimiento de la condici"
+    ],
+    [
+      "BOE-A-2014-9960",
+      "title3",
+      "art-30",
+      "Artículo 30. Proyectos industriales prioritarios."
     ]
   ],
   "ayude": [
@@ -6397,6 +6409,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title4",
       "art-43",
       "Artículo 43. Protección de la imagen."
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title2",
+      "art-19",
+      "Artículo 19. Promoción y protección de artistas, intérp"
     ]
   ],
   "ayudarles": [
@@ -6453,6 +6471,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-5",
       "Artículo 5. Derecho a la información clínica."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-15",
+      "Artículo 15. Objetivos y finalidad."
     ]
   ],
   "ayudando": [
@@ -6849,6 +6873,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-5",
       "Artículo 5. Profesión de Entrenador o Entrenadora."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ayegui": [

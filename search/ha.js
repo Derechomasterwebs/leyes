@@ -27785,6 +27785,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-12",
+      "Artículo 12. Protección del medio ambiente."
     ]
   ],
   "habilitantes": [
@@ -32731,6 +32737,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title10",
       "art-183",
       "Artículo 183. Procedimiento arbitral en vía de recurso."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-72",
+      "Artículo 72. Autorización comercial autonómica."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-88",
+      "Artículo 88. Racionalización de los contratos de transp"
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title2",
+      "art-5",
+      "Artículo 5. Títulos habilitantes."
     ]
   ],
   "habilita": [
@@ -34357,6 +34381,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-71",
       "Artículo 71. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-472",
+      "title5",
+      "art-23",
+      "Artículo 23. Alcance y contenido de la potestad inspect"
+    ],
+    [
+      "BOE-A-2015-472",
+      "title5",
+      "art-33",
+      "Artículo 33. Infracciones muy graves."
     ]
   ],
   "habil": [
@@ -39881,6 +39917,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-73",
       "Artículo 73. Actas de inspección."
+    ],
+    [
+      "BOE-A-2015-472",
+      "title5",
+      "art-31",
+      "Artículo 31. Sujetos responsables."
     ]
   ],
   "habidas": [
@@ -45091,6 +45133,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-41",
       "Artículo 41. Excepciones a las limitaciones de consumo "
+    ],
+    [
+      "BOE-A-2015-2743",
+      "title2",
+      "art-24",
+      "Artículo 24. Votación presencial ordinaria."
     ]
   ],
   "habitaciones": [
@@ -47335,6 +47383,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-30",
       "Artículo 30. Baja obligatoria."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title3",
+      "art-44",
+      "Artículo 44. Evaluación estratégica de planes y program"
     ]
   ],
   "hallarse": [
@@ -55609,6 +55663,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title8",
       "art-91",
       "Artículo 91. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2015-683",
+      "title1",
+      "art-5",
+      "Artículo 5. Destino y ocupación de las viviendas proteg"
     ]
   ],
   "habiendolos": [
@@ -57669,6 +57729,36 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-19",
       "Artículo 19. Información financiera, presupuestaria y e"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-9",
+      "Artículo 9. Planeamiento general municipal. Objeto, det"
+    ],
+    [
+      "BOE-A-2015-1114",
+      "title2",
+      "art-24",
+      "Artículo 24. Información económico-financiera."
+    ],
+    [
+      "BOE-A-2015-184",
+      "title2",
+      "art-19",
+      "Artículo 19. Información presupuestaria, económico-fina"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title9",
+      "art-61",
+      "Artículo 61. Financiación de las obras de saneamiento y"
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title4",
+      "art-16",
+      "Artículo 16. Garantía del abastecimiento por circunstan"
     ]
   ],
   "hallada": [
@@ -58275,6 +58365,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-7",
       "Artículo 7. Actuaciones de las administraciones pública"
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-12",
+      "Artículo 12. Promoción de la salud y prevención de las "
     ]
   ],
   "hallaran": [
@@ -59059,6 +59155,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-53",
       "Artículo 53. De la protección de las especies cinegétic"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title3",
+      "art-47",
+      "Artículo 47. Colaborador con el medio físico."
     ]
   ],
   "habilitando": [
@@ -59397,6 +59499,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-32",
       "Artículo 32. Contratación y régimen patrimonial."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title2",
+      "art-15",
+      "Artículo 15. Actuaciones de protección."
     ]
   ],
   "habilitaran": [
@@ -61581,6 +61689,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title10",
       "art-136",
       "Artículo 136. Servicio en otras Administraciones Públic"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title28",
+      "art-171",
+      "Artículo 171."
     ]
   ],
   "habilitarlos": [
@@ -62971,6 +63085,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-14",
       "Artículo 14. Fomento de la cooperación."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-31",
+      "Artículo 31. Principios generales de la prestación de s"
     ]
   ],
   "hacerla": [
@@ -63825,6 +63945,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-9",
+      "Artículo 9. Limitaciones del derecho de acceso al entor"
     ]
   ],
   "hablantes": [
@@ -66011,6 +66137,48 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-11",
       "Artículo 11. Modificación de la Ley de Cantabria 5/2014"
+    ],
+    [
+      "BOE-A-2015-683",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-683",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de los usuarios de viviendas pro"
+    ],
+    [
+      "BOE-A-2015-683",
+      "title8",
+      "art-57",
+      "Artículo 57. Situaciones de emergencia Habitacional."
+    ],
+    [
+      "BOE-A-2015-683",
+      "title8",
+      "art-58",
+      "Artículo 58. Fondo de Emergencia Habitacional."
+    ],
+    [
+      "BOE-A-2015-683",
+      "title8",
+      "art-59",
+      "Artículo 59. Medidas para hacer frente a las situacione"
+    ],
+    [
+      "BOE-A-2015-683",
+      "title8",
+      "art-60",
+      "Artículo 60. Oficina de Intermediación Hipotecaria y de"
+    ],
+    [
+      "BOE-A-2015-683",
+      "title8",
+      "art-61",
+      "Artículo 61. Ayudas en situación de emergencia habitaci"
     ]
   ],
   "habilitare": [
@@ -66549,6 +66717,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-11",
       "Artículo 11. Modificación de la Ley de Cantabria 5/2014"
+    ],
+    [
+      "BOE-A-2015-683",
+      "title8",
+      "art-57",
+      "Artículo 57. Situaciones de emergencia Habitacional."
     ]
   ],
   "halones": [
@@ -68209,6 +68383,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-6",
       "Artículo 6. Derecho a la información asistencial."
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho a la información asistencial."
     ]
   ],
   "habitada": [
@@ -69135,6 +69315,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title9",
       "art-38",
       "Artículo 38. Tipificación."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-34",
+      "Artículo 34. Accesibilidad de los sistemas de comunicac"
+    ],
+    [
+      "BOE-A-2014-13366",
+      "title2",
+      "art-14",
+      "Artículo 14. Creación del Fondo para el fomento de la d"
     ]
   ],
   "habilitarla": [
@@ -70539,6 +70731,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-9",
       "Artículo 9. Acceso a los transportes públicos."
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title3",
+      "art-17",
+      "Artículo 17. Capacidad de los vehículos."
     ]
   ],
   "halar": [
@@ -72185,6 +72383,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-56-4",
       "Artículo 56 sexto. Hecho imponible."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-20",
+      "Artículo 20. Orientación sociolaboral."
     ]
   ],
   "habilitadora": [
@@ -73489,6 +73693,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title29",
       "art-29-11",
       "Artículo 29.1-11 Cuota íntegra por trasplantes, explant"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "handiensis": [
@@ -73743,6 +73953,14 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-4",
       "Artículo 4. Protección genérica."
+    ]
+  ],
+  "habilidados": [
+    [
+      "BOE-A-2014-8899",
+      "title3",
+      "art-13",
+      "Artículo 13. Inicio de actividades de los organismos de"
     ]
   ]
 };

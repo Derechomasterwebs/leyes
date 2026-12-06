@@ -211,6 +211,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-56",
       "Artículo 56. Planificación económica."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title5",
+      "art-78",
+      "Artículo 78. Calificación ambiental."
     ]
   ],
   "doce": [
@@ -6377,6 +6383,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-10",
       "Artículo 10. Medidas contra la transfobia."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-16",
+      "Artículo 16. Sistemas territoriales ambientales vincula"
+    ],
+    [
+      "BOE-A-2015-472",
+      "title4",
+      "art-19",
+      "Artículo 19. Cuentas de las entidades vinculadas y de l"
     ]
   ],
   "documentos": [
@@ -8711,6 +8729,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-16",
       "Artículo 16. Funciones."
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title4",
+      "art-29",
+      "Artículo 29. Deducciones en la cuota autonómica del Imp"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title2",
+      "art-47",
+      "Artículo 47."
     ]
   ],
   "donaciones": [
@@ -15741,6 +15771,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-49",
       "Artículo 49. Las selecciones deportivas de la Comunidad"
+    ],
+    [
+      "BOE-A-2014-13629",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas de acción positiva en la edificació"
+    ],
+    [
+      "BOE-A-2014-13629",
+      "title3",
+      "art-9",
+      "Artículo 9. Medidas de acción positiva en el transporte"
     ]
   ],
   "doctorado": [
@@ -25245,6 +25287,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-7",
       "Artículo 7. Tenencia y transporte. Condiciones de biene"
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias de los municipios."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title4",
+      "art-16",
+      "Artículo 16. Garantía del abastecimiento por circunstan"
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-39",
+      "Artículo 39. Compatibilidad con otros ingresos tributar"
     ]
   ],
   "dotados": [
@@ -29011,6 +29077,36 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-18",
       "Artículo 18. Deberes con respecto a la limitación del e"
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios básicos."
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho de los pacientes al tratamiento de"
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title4",
+      "art-24",
+      "Artículo 24. Acompañamiento asistencial."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "domestico": [
@@ -41805,6 +41901,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-23",
       "Artículo 23. Presentación de documentación."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title5",
+      "art-74",
+      "Artículo 74. Modificación sustancial de actividades."
     ]
   ],
   "dolosa": [
@@ -42617,6 +42719,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title11",
       "art-200",
       "Artículo 200. Clases de infracciones administrativas."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title2",
+      "art-41",
+      "Artículo 41. Suspensión de las actuaciones."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title4",
+      "art-54",
+      "Artículo 54. Determinación de las infracciones administ"
+    ],
+    [
+      "BOE-A-2014-9960",
+      "title6",
+      "art-42",
+      "Artículo 42. Infracciones graves."
     ]
   ],
   "dotandola": [
@@ -43747,6 +43867,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-24",
       "Artículo 24. Régimen económico."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-2",
+      "Artículo 2. Impuesto sobre la renta de las personas fís"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-60",
+      "Artículo 60. Ingresos de las cámaras."
     ]
   ],
   "documenten": [
@@ -44241,6 +44373,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-65",
       "Artículo 65. Aportaciones sociales."
+    ],
+    [
+      "BOE-A-2015-683",
+      "title2",
+      "art-14",
+      "Artículo 14. Calificación definitiva."
+    ],
+    [
+      "BOE-A-2015-683",
+      "title4",
+      "art-25",
+      "Artículo 25. Limitaciones y prohibiciones a la facultad"
     ]
   ],
   "dominante": [
@@ -46923,6 +47067,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-49",
       "Artículo 49. De la cetrería."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-78",
+      "Artículo 78. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title4",
+      "art-16",
+      "Artículo 16. Garantía del abastecimiento por circunstan"
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-25",
+      "Artículo 25. Supuestos de no sujeción y exenciones."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-26",
+      "Artículo 26. Base imponible."
     ]
   ],
   "domicilios": [
@@ -52995,6 +53163,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-123",
       "Artículo 123. Reversión de los bienes donados."
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title4",
+      "art-29",
+      "Artículo 29. Deducciones en la cuota autonómica del Imp"
+    ],
+    [
+      "BOE-A-2014-13369",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del Texto Refundido de las Dis"
     ]
   ],
   "donativo": [
@@ -53069,6 +53249,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-48",
       "Artículo 48. Requisitos comunes para la aplicación de l"
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title4",
+      "art-29",
+      "Artículo 29. Deducciones en la cuota autonómica del Imp"
     ]
   ],
   "donado": [
@@ -53317,6 +53503,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title4",
+      "art-29",
+      "Artículo 29. Deducciones en la cuota autonómica del Imp"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title2",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-2014-13369",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del Texto Refundido de las Dis"
     ]
   ],
   "donataria": [
@@ -53469,6 +53673,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-14",
       "Artículo 14. Justificación de las donaciones."
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title4",
+      "art-29",
+      "Artículo 29. Deducciones en la cuota autonómica del Imp"
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title4",
+      "art-30",
+      "Artículo 30. Reducción de la base imponible del Impuest"
     ]
   ],
   "doblemente": [
@@ -53989,6 +54205,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "dolencias": [
@@ -54901,6 +55123,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-18",
       "Artículo 18. De las infracciones."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title3",
+      "art-30",
+      "Artículo 30. Infracciones dolosas de autoridades y pers"
     ]
   ],
   "documentandose": [
@@ -57101,6 +57329,42 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-31",
       "Artículo 31. Prestaciones Garantizadas en los Servicios"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-23",
+      "Artículo 23. Hecho imponible."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-24",
+      "Artículo 24. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-32",
+      "Artículo 32. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2014-8899",
+      "title1",
+      "art-6",
+      "Artículo 6. Registro de instalaciones técnicas de segur"
     ]
   ],
   "donantes": [
@@ -57883,6 +58147,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-19",
       "Artículo 19. Servicio de distribución coordinada de ali"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "dote": [
@@ -59637,6 +59907,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-5",
       "Artículo 5. Integrantes obligatorias de las entidades d"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title31",
+      "art-179",
+      "Artículo 179."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 10/1998, de 5 de dic"
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-18",
+      "Artículo 18. Áreas destinadas a actividades productivas"
     ]
   ],
   "doctoradas": [
@@ -60591,6 +60879,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-29",
       "Artículo 29. Obtención y destino de ingresos y rentas."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-17",
+      "Artículo 17. Ámbitos de Coordinación urbanística."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-28",
+      "Artículo 28. Otras medidas de simplificación administra"
     ]
   ],
   "dorado": [
@@ -61209,6 +61509,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-15",
       "Artículo 15. Contabilización de las transferencias inte"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "dotandolas": [
@@ -62105,6 +62411,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-1",
       "Artículo 1. Impuesto sobre la renta de las personas fís"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-2",
+      "Artículo 2. Impuesto sobre la renta de las personas fís"
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title4",
+      "art-29",
+      "Artículo 29. Deducciones en la cuota autonómica del Imp"
     ]
   ],
   "domain": [
@@ -63669,6 +63987,36 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title10",
       "art-106",
       "Artículo 106. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title4",
+      "art-58",
+      "Artículo 58. Determinación de los sujetos responsables "
+    ],
+    [
+      "BOE-A-2015-468",
+      "title3",
+      "art-30",
+      "Artículo 30. Infracciones dolosas de autoridades y pers"
+    ],
+    [
+      "BOE-A-2015-468",
+      "title3",
+      "art-31",
+      "Artículo 31. Infracciones con abuso del cargo."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title3",
+      "art-33",
+      "Artículo 33. Infracciones de particulares."
+    ],
+    [
+      "BOE-A-2014-9960",
+      "title6",
+      "art-42",
+      "Artículo 42. Infracciones graves."
     ]
   ],
   "dominacion": [
@@ -64161,6 +64509,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title26",
+      "art-168",
+      "Artículo 168."
     ]
   ],
   "donasen": [
@@ -67061,6 +67415,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-28",
       "Artículo 28. Revocación o modificación a la muerte del "
+    ],
+    [
+      "BOE-A-2014-13369",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del Texto Refundido de las Dis"
     ]
   ],
   "dona": [
@@ -67311,6 +67671,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-22",
       "Artículo 22. Fomento de las plataformas tecnológicas."
+    ],
+    [
+      "BOE-A-2014-13185",
+      "title2",
+      "art-8",
+      "Artículo 8. El Consejo de Dirección."
     ]
   ],
   "dorados": [
@@ -67865,6 +68231,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-25",
       "Artículo 25. Centros de acogida y mantenimiento de anim"
+    ],
+    [
+      "BOE-A-2014-13369",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del Texto Refundido de las Dis"
     ]
   ],
   "dotales": [
@@ -68631,6 +69003,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-46",
       "Artículo 46. La tecnificación deportiva."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-36",
+      "Artículo 36. Servicios de capacitación sociolaboral."
     ]
   ],
   "dolphin": [

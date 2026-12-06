@@ -7047,6 +7047,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title6",
       "art-61",
       "Artículo 61."
+    ],
+    [
+      "BOE-A-2014-13367",
+      "title5",
+      "art-37",
+      "Artículo 37. Comunicación exterior del Gobierno."
     ]
   ],
   "eurocontrol": [
@@ -7123,6 +7129,18 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title8",
       "art-70",
       "Artículo 70. Internacionalización del Sistema universit"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title2",
+      "art-20",
+      "Artículo 20. Ámbito socioeconómico."
+    ],
+    [
+      "BOE-A-2014-13367",
+      "title3",
+      "art-28",
+      "Artículo 28. Participación en redes de cooperación terr"
     ]
   ],
   "eurorregionales": [
@@ -11123,6 +11141,14 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-4",
       "Artículo 4. Protección genérica."
+    ]
+  ],
+  "europeista": [
+    [
+      "BOE-A-2014-13367",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores de la acción exterior y"
     ]
   ]
 };

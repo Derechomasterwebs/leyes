@@ -701,6 +701,12 @@ window.BOE_SEARCH_SHARDS["pc"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "pcm": [

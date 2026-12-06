@@ -565,6 +565,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "municipal": [
@@ -11705,6 +11711,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-27",
       "Artículo 27. Derecho de información."
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title2",
+      "art-13",
+      "Artículo 13. Limitaciones al derecho de acceso."
     ]
   ],
   "multidisciplinar": [
@@ -13651,6 +13663,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-21",
       "Artículo 21. Red de Servicios Sociales de Atención Espe"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-12",
+      "Artículo 12. Requisitos de los redactores de instrument"
+    ],
+    [
+      "BOE-A-2015-682",
+      "title2",
+      "art-5",
+      "Artículo 5. Objetivos."
     ]
   ],
   "mundial": [
@@ -15377,6 +15401,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-38",
       "Artículo 38. Promoción cultural."
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title2",
+      "art-14",
+      "Artículo 14. Promoción de las obras e interpretaciones "
     ]
   ],
   "mutuo": [
@@ -23659,6 +23689,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title9",
       "art-95",
       "Artículo 95. Acceso a las infraestructuras ferroviarias"
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-5",
+      "Artículo 5. Actuaciones de rehabilitación, regeneración"
     ]
   ],
   "museos": [
@@ -25301,6 +25337,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-16",
+      "Artículo 16. Sistemas territoriales ambientales vincula"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificaciones al régimen de suelos rústic"
     ]
   ],
   "multilaterales": [
@@ -27887,6 +27935,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title9",
       "art-76",
       "Artículo 76. Competencia sancionadora."
+    ],
+    [
+      "BOE-A-2015-2743",
+      "title2",
+      "art-11",
+      "Artículo 11. Objeto de la consulta."
     ]
   ],
   "mutua": [
@@ -33139,6 +33193,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "multiplo": [
@@ -39115,6 +39175,246 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-46",
       "Artículo 46. Participación social."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias de la Administración Regional."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones de las instituciones museísticas."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos para la creación."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento para la creación de instituci"
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title2",
+      "art-7",
+      "Artículo 7. Expropiación de un inmueble para sede de un"
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title2",
+      "art-8",
+      "Artículo 8. Naturaleza oficial de determinadas instituc"
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title2",
+      "art-10",
+      "Artículo 10. Obligación de apertura al público."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title2",
+      "art-11",
+      "Artículo 11. Efectos del reconocimiento oficial."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title2",
+      "art-12",
+      "Artículo 12. Registro de las Instituciones Museísticas "
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title2",
+      "art-13",
+      "Artículo 13. Clasificación de las instituciones museíst"
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title2",
+      "art-14",
+      "Artículo 14. Deberes de las instituciones museísticas o"
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title2",
+      "art-17",
+      "Artículo 17. Cualificación y formación del personal de "
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title2",
+      "art-18",
+      "Artículo 18. Personal técnico e investigación."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title2",
+      "art-19",
+      "Artículo 19. Participación ciudadana."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title2",
+      "art-20",
+      "Artículo 20. Voluntariado."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title3",
+      "art-21",
+      "Artículo 21. Colección estable."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title3",
+      "art-24",
+      "Artículo 24. Donaciones."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title3",
+      "art-27",
+      "Artículo 27. Libros de registro."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title3",
+      "art-29",
+      "Artículo 29. Inventario."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title4",
+      "art-30",
+      "Artículo 30. Formalización de depósitos."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title4",
+      "art-34",
+      "Artículo 34. Salida de fondos de una institución museís"
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title4",
+      "art-35",
+      "Artículo 35. Restauración de fondos museísticos."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title4",
+      "art-36",
+      "Artículo 36. La financiación de restauraciones."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title4",
+      "art-37",
+      "Artículo 37. Centro de Restauración y Conservación de C"
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title5",
+      "art-39",
+      "Artículo 39. Definición."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title5",
+      "art-40",
+      "Artículo 40. Composición."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title5",
+      "art-41",
+      "Artículo 41. Cooperación y colaboración."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title6",
+      "art-42",
+      "Artículo 42. Competencias de la Junta de Comunidades de"
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title6",
+      "art-43",
+      "Artículo 43. Competencias de las Entidades Locales."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title6",
+      "art-44",
+      "Artículo 44. Deber de colaboración entre administracion"
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title7",
+      "art-45",
+      "Artículo 45. Definición."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title7",
+      "art-47",
+      "Artículo 47. Funciones."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title8",
+      "art-51",
+      "Artículo 51. Impulso de iniciativas empresariales."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title8",
+      "art-52",
+      "Artículo 52. Gestión del servicio museístico."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title8",
+      "art-53",
+      "Artículo 53. Patrocinio y mecenazgo."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title9",
+      "art-58",
+      "Artículo 58. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title9",
+      "art-60",
+      "Artículo 60. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title9",
+      "art-61",
+      "Artículo 61. Infracciones muy graves."
     ]
   ],
   "mueble": [
@@ -39861,6 +40161,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-19",
       "Artículo 19. Medidas de salvaguarda de los bienes cultu"
+    ],
+    [
+      "BOE-A-2014-8899",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "mutualista": [
@@ -42247,6 +42553,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-19",
       "Artículo 19. Componente variable de la tarifa en los us"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "mueran": [
@@ -42997,6 +43309,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-21",
       "Artículo 21. Tarifa social."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-5",
+      "Artículo 5. Disposiciones formales y procedimentales."
     ]
   ],
   "multigrupo": [
@@ -44435,6 +44753,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "multiplicacion": [
@@ -45181,6 +45505,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-18",
       "Artículo 18. Portainjertos."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title2",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-43",
+      "Artículo 43. Cuota tributaria y tipos de gravamen."
     ]
   ],
   "multiplicados": [
@@ -46209,6 +46545,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-24",
       "Artículo 24. El personal de las Instituciones Museístic"
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title2",
+      "art-18",
+      "Artículo 18. Personal técnico e investigación."
     ]
   ],
   "museologico": [
@@ -46515,6 +46857,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-22",
       "Artículo 22. Dotación y selección de personal de los ce"
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title2",
+      "art-18",
+      "Artículo 18. Personal técnico e investigación."
     ]
   ],
   "museal": [
@@ -46929,6 +47277,126 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-34",
       "Artículo 34. De la conservación, restauración y otras i"
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title2",
+      "art-7",
+      "Artículo 7. Expropiación de un inmueble para sede de un"
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title2",
+      "art-8",
+      "Artículo 8. Naturaleza oficial de determinadas instituc"
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento de reconocimiento oficial."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title2",
+      "art-11",
+      "Artículo 11. Efectos del reconocimiento oficial."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title2",
+      "art-13",
+      "Artículo 13. Clasificación de las instituciones museíst"
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title2",
+      "art-15",
+      "Artículo 15. Tutela de una institución museística."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title3",
+      "art-21",
+      "Artículo 21. Colección estable."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title3",
+      "art-22",
+      "Artículo 22. Adscripción de fondos."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title3",
+      "art-25",
+      "Artículo 25. Materiales arqueológicos y/o paleontológic"
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title3",
+      "art-26",
+      "Artículo 26. Derechos de adquisición preferente: tanteo"
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title3",
+      "art-27",
+      "Artículo 27. Libros de registro."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title4",
+      "art-30",
+      "Artículo 30. Formalización de depósitos."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title4",
+      "art-31",
+      "Artículo 31. Depósito de fondos museísticos de Castilla"
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title4",
+      "art-32",
+      "Artículo 32. Instrumentos de protección de los fondos m"
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title4",
+      "art-34",
+      "Artículo 34. Salida de fondos de una institución museís"
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title4",
+      "art-38",
+      "Artículo 38. Copias y reproducciones."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title7",
+      "art-47",
+      "Artículo 47. Funciones."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title8",
+      "art-53",
+      "Artículo 53. Patrocinio y mecenazgo."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title8",
+      "art-54",
+      "Artículo 54. Ayudas."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title9",
+      "art-57",
+      "Artículo 57. Reparación."
     ]
   ],
   "museisticos": [
@@ -47489,6 +47957,96 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-6",
       "Artículo 6. Fondos museísticos."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones de las instituciones museísticas."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title3",
+      "art-22",
+      "Artículo 22. Adscripción de fondos."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title3",
+      "art-25",
+      "Artículo 25. Materiales arqueológicos y/o paleontológic"
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title3",
+      "art-27",
+      "Artículo 27. Libros de registro."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title3",
+      "art-28",
+      "Artículo 28. Registro general de fondos."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title3",
+      "art-29",
+      "Artículo 29. Inventario."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title4",
+      "art-31",
+      "Artículo 31. Depósito de fondos museísticos de Castilla"
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title4",
+      "art-32",
+      "Artículo 32. Instrumentos de protección de los fondos m"
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title4",
+      "art-33",
+      "Artículo 33. Movimiento de fondos museísticos."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title4",
+      "art-34",
+      "Artículo 34. Salida de fondos de una institución museís"
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title4",
+      "art-35",
+      "Artículo 35. Restauración de fondos museísticos."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title6",
+      "art-42",
+      "Artículo 42. Competencias de la Junta de Comunidades de"
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title6",
+      "art-44",
+      "Artículo 44. Deber de colaboración entre administracion"
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title7",
+      "art-47",
+      "Artículo 47. Funciones."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title9",
+      "art-60",
+      "Artículo 60. Infracciones graves."
     ]
   ],
   "museistico": [
@@ -47665,6 +48223,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-51",
       "Artículo 51. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title4",
+      "art-35",
+      "Artículo 35. Restauración de fondos museísticos."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title8",
+      "art-52",
+      "Artículo 52. Gestión del servicio museístico."
     ]
   ],
   "museograficos": [
@@ -47715,6 +48285,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-9",
       "Artículo 9. Museo del Flamenco de Andalucía."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title4",
+      "art-36",
+      "Artículo 36. La financiación de restauraciones."
     ]
   ],
   "muchos": [
@@ -47999,6 +48575,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-8",
       "Artículo 8. Gestión integrada del litoral."
+    ],
+    [
+      "BOE-A-2015-2743",
+      "title2",
+      "art-28",
+      "Artículo 28. Utilización de medios electrónicos."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title5",
+      "art-46",
+      "Artículo 46. Garantías del sistema de voto electrónico."
     ]
   ],
   "multidimensional": [
@@ -48079,6 +48667,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-10",
       "Artículo 10. Principios."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
     ]
   ],
   "multiplicaran": [
@@ -50223,6 +50817,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-18",
       "Artículo 18. Centros de I+D privados."
+    ],
+    [
+      "BOE-A-2014-13367",
+      "title5",
+      "art-35",
+      "Artículo 35. Proyección internacional de la ciudadanía "
     ]
   ],
   "muflon": [
@@ -50261,6 +50861,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title11",
       "art-83",
       "Artículo 83. De las infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "mudanzas": [
@@ -51377,6 +51983,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-74",
       "Artículo 74. Aportaciones no integradas en el capital s"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "muchas": [
@@ -51789,6 +52401,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-1",
       "Artículo 1. Nombramiento y cese."
+    ],
+    [
+      "BOE-A-2014-13367",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores de la acción exterior y"
     ]
   ],
   "multisectorial": [
@@ -51923,6 +52541,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-74",
+      "Artículo 74. Ferias de oportunidades."
     ]
   ],
   "musculatura": [
@@ -53887,6 +54511,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-15",
       "Artículo 15.–Deporte para personas mayores."
+    ],
+    [
+      "BOE-A-2015-184",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2015-184",
+      "title3",
+      "art-29",
+      "Artículo 29. Ámbito objetivo y subjetivo de aplicación."
     ]
   ],
   "murcianas": [
@@ -54101,6 +54737,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-80",
       "Artículo 80. Medidas de apoyo y condiciones."
+    ],
+    [
+      "BOE-A-2015-2747",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 4/1994, de 26 de jul"
+    ],
+    [
+      "BOE-A-2015-2747",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 5/2001, de 5 de dici"
     ]
   ],
   "multipantalla": [
@@ -56091,6 +56739,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-184",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "multiprofesional": [
@@ -56979,6 +57633,54 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-13",
       "Artículo 13. Museos y colecciones museográficas permane"
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos para la creación."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento para la creación de instituci"
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento de reconocimiento oficial."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title2",
+      "art-13",
+      "Artículo 13. Clasificación de las instituciones museíst"
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title3",
+      "art-23",
+      "Artículo 23. Colecciones históricas de centros docentes"
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title7",
+      "art-47",
+      "Artículo 47. Funciones."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title8",
+      "art-52",
+      "Artículo 52. Gestión del servicio museístico."
     ]
   ],
   "muera": [
@@ -57717,6 +58419,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-5",
       "Artículo 5. Obligaciones en materia de publicidad activ"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "museografica": [
@@ -57947,6 +58655,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-50",
       "Artículo 50. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title8",
+      "art-52",
+      "Artículo 52. Gestión del servicio museístico."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title9",
+      "art-63",
+      "Artículo 63. Atenuantes y agravantes."
     ]
   ],
   "mutualizar": [
@@ -59075,6 +59795,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "mupiti": [
@@ -60129,6 +60855,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title29",
       "art-29-11",
       "Artículo 29.1-11 Cuota íntegra por trasplantes, explant"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "municipalista": [

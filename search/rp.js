@@ -1705,6 +1705,12 @@ window.BOE_SEARCH_SHARDS["rp"] = {
       "title5",
       "art-5-14",
       "Artículo 5.2-7 Determinación de la capacidad económica "
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "rpca": [

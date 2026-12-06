@@ -3055,6 +3055,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones con respecto a los animales d"
+    ],
+    [
+      "BOE-A-2014-8899",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "media": [
@@ -26781,6 +26787,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-27",
       "Artículo 27. Relaciones intercamerales entre las cámara"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title2",
+      "art-20",
+      "Artículo 20. Ámbito socioeconómico."
+    ],
+    [
+      "BOE-A-2014-13367",
+      "title2",
+      "art-12",
+      "Artículo 12. Ámbitos de actuación."
+    ],
+    [
+      "BOE-A-2014-13367",
+      "title5",
+      "art-37",
+      "Artículo 37. Comunicación exterior del Gobierno."
     ]
   ],
   "mencion": [
@@ -43905,6 +43929,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-22",
       "Artículo 22. Información sobre ordenación del territori"
+    ],
+    [
+      "BOE-A-2015-184",
+      "title2",
+      "art-19",
+      "Artículo 19. Información presupuestaria, económico-fina"
     ]
   ],
   "memorias": [
@@ -45589,6 +45619,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-67",
       "Artículo 67. Faltas leves en el ámbito docente."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title5",
+      "art-71",
+      "Artículo 71. Actividades sometidas a licencia ambiental"
     ]
   ],
   "mediacion": [
@@ -53321,6 +53357,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-10",
       "Artículo 10. Derecho al rechazo y a la retirada de una "
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "medie": [
@@ -57059,6 +57101,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title9",
       "art-40",
       "Artículo 40. Especialidades en materia de evaluación am"
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title3",
+      "art-30",
+      "Artículo 30. Requerimiento de subsanación de deficienci"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-7",
+      "Artículo 7. Planes territoriales de ordenación."
     ]
   ],
   "medirlos": [
@@ -57693,6 +57747,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-29",
       "Artículo 29. Prestación de los servicios."
+    ],
+    [
+      "BOE-A-2015-683",
+      "title3",
+      "art-19",
+      "Artículo 19. Publicidad de viviendas protegidas."
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title7",
+      "art-37",
+      "Artículo 37. Infracciones leves."
     ]
   ],
   "medicion": [
@@ -64733,6 +64799,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-45",
       "Artículo 45. Modificación de la Ley 6/2002, de 18 de oc"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "meteorologica": [
@@ -64903,6 +64975,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-61",
+      "Artículo 61. Medio ambiente."
     ]
   ],
   "meteorologicas": [
@@ -65685,6 +65763,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-49",
       "Artículo 49. Actuaciones de interés regional en materia"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-61",
+      "Artículo 61. Medio ambiente."
     ]
   ],
   "meteorologia": [
@@ -66757,6 +66841,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-8",
       "Artículo 8. Extensión de normas."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificaciones al régimen de suelos rústic"
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-26",
+      "Artículo 26. Base imponible."
     ]
   ],
   "metodologias": [
@@ -71245,6 +71347,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-69",
       "Artículo 69. Régimen de incompatibilidades."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-24",
+      "Artículo 24. Accesibilidad en edificios de titularidad "
+    ],
+    [
+      "BOE-A-2014-13629",
+      "title2",
+      "art-4",
+      "Artículo 4. Condiciones de accesibilidad en la edificac"
+    ],
+    [
+      "BOE-A-2014-13629",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones de accesibilidad en los espacio"
+    ],
+    [
+      "BOE-A-2014-13629",
+      "title3",
+      "art-7",
+      "Artículo 7. Condiciones de accesibilidad en el transpor"
     ]
   ],
   "meramente": [
@@ -77089,6 +77215,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title11",
       "art-152",
       "Artículo 152. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title5",
+      "art-29",
+      "Artículo 29. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title7",
+      "art-32",
+      "Artículo 32. Ejercicio de la función inspectora."
     ]
   ],
   "mencionar": [
@@ -84491,6 +84629,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-86",
       "Artículo 86. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title13",
+      "art-96",
+      "Artículo 96. Infracciones en materia de abastecimiento,"
     ]
   ],
   "mentales": [
@@ -85033,6 +85177,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-10",
       "Artículo 10. Derecho al rechazo y a la retirada de una "
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "mezclados": [
@@ -85955,6 +86111,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-28",
+      "Artículo 28. Tipo de gravamen."
     ]
   ],
   "metodologica": [
@@ -86997,6 +87159,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-16",
       "Artículo 16. Sobre las garantías para el efectivo respe"
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title4",
+      "art-22",
+      "Artículo 22. Garantía de los derechos de los pacientes."
     ]
   ],
   "mensaje": [
@@ -87817,6 +87985,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-17",
       "Artículo 17. Vino de finca o vino de parcela."
+    ],
+    [
+      "BOE-A-2015-3281",
+      "title2",
+      "art-9",
+      "Artículo 9. Reutilización de la información pública."
     ]
   ],
   "mediare": [
@@ -89199,6 +89373,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-24",
       "Artículo 24. Defensa de la competencia."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-62",
+      "Artículo 62. Patrimonio y recursos naturales."
     ]
   ],
   "mensualidad": [
@@ -90781,6 +90961,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-40",
       "Artículo 40. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title2",
+      "art-18",
+      "Artículo 18. Medidas en materia de servicios sociales."
     ]
   ],
   "menorca": [
@@ -92123,6 +92309,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-7-bis",
       "Artículo 7 bis. Compatibilidad con el ejercicio de la d"
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title4",
+      "art-42",
+      "Artículo 42. Clasificación de las infracciones."
     ]
   ],
   "merman": [
@@ -94362,6 +94554,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
     ],
     [
       "BOE-A-2019-3705",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-186",
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
@@ -100367,6 +100565,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-13",
       "Artículo 13. Diseño de la red y capacidad de las instal"
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title3",
+      "art-11",
+      "Artículo 11. Objeto."
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title3",
+      "art-12",
+      "Artículo 12. Hecho imponible."
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title3",
+      "art-14",
+      "Artículo 14. Base imponible."
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title3",
+      "art-17",
+      "Artículo 17. Bonificaciones."
     ]
   ],
   "medicamento": [
@@ -101367,6 +101589,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-17",
       "Artículo 17. Obligaciones con respecto a las personas q"
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho de los pacientes a la administraci"
     ]
   ],
   "mediato": [
@@ -103647,6 +103875,36 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-12",
+      "Artículo 12. Hecho imponible."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-14",
+      "Artículo 14. Supuestos de no sujeción."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-15",
+      "Artículo 15. Obligados tributarios."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-16",
+      "Artículo 16. Base imponible."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-17",
+      "Artículo 17. Tipo de gravamen y cuota tributaria."
     ]
   ],
   "metal": [
@@ -105799,6 +106057,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-16",
       "Artículo 16. Controles de calidad."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-33",
+      "Artículo 33. Casinos de juegos."
     ]
   ],
   "metodologico": [
@@ -106977,6 +107241,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "mec": [
@@ -109407,6 +109689,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-45",
       "Artículo 45. Modificación de la Ley 6/2002, de 18 de oc"
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title3",
+      "art-21",
+      "Artículo 21. Taxímetro e indicadores externos."
     ]
   ],
   "metrologica": [
@@ -112453,6 +112741,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title8",
       "art-74",
       "Artículo 74. Protección del patrimonio cultural del Mar"
+    ],
+    [
+      "BOE-A-2014-13367",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores de la acción exterior y"
     ]
   ],
   "medallones": [
@@ -112541,6 +112835,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title9",
       "art-131",
       "Artículo 131. Violencia derivada de los acontecimientos"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title13",
+      "art-102",
+      "Artículo 102."
     ]
   ],
   "megabit": [
@@ -113005,6 +113305,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-6",
       "Artículo 6. Determinación de los medios de difusión."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-6",
+      "Artículo 6. Impuesto sobre la contaminación atmosférica"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title13",
+      "art-107",
+      "Artículo 107. Potestad sancionadora de los entes locale"
     ]
   ],
   "mejoramiento": [
@@ -113509,6 +113827,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-23",
       "Artículo 23. Fijación de la carga contaminante."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-31",
+      "Artículo 31. Base imponible."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-33",
+      "Artículo 33. Tipo de gravamen."
     ]
   ],
   "membrete": [
@@ -115805,6 +116135,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "menus": [
@@ -116243,6 +116579,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-12",
       "Artículo 12. Base imponible."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-44",
+      "Artículo 44. Moción de censura."
     ]
   ],
   "meriendas": [
@@ -117573,6 +117915,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2014-13185",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "mente": [
@@ -118395,6 +118743,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-63",
       "Artículo 63. Buques de servicios de puerto de la clase "
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "mesofilos": [
@@ -120247,6 +120601,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "articulo-noveno",
       "Artículo noveno."
+    ],
+    [
+      "BOE-A-2014-11446",
+      "title1",
+      "art-4",
+      "Artículo 4. Adaptación de convenios, acuerdos y demás i"
     ]
   ],
   "medicosanitaria": [
@@ -120601,6 +120961,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-19",
       "Artículo 19. Registro especial de licencias de tecnolog"
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-31",
+      "Artículo 31. Base imponible."
     ]
   ],
   "metral": [
@@ -120887,6 +121253,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-14",
       "Artículo 14. Objeto, funciones, contenido y documentaci"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-16",
+      "Artículo 16. Sistemas territoriales ambientales vincula"
     ]
   ],
   "meridianos": [
@@ -121973,6 +122345,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-11",
       "Artículo 11. Asistencia a través de Osakidetza-Servicio"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "mecha": [
@@ -123367,6 +123745,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-38",
       "Artículo 38. Mecenazgo."
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos legales."
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title3",
+      "art-23",
+      "Artículo 23. Plan de Mecenazgo Cultural de la Generalit"
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title3",
+      "art-24",
+      "Artículo 24. Publicidad del mecenazgo cultural."
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title3",
+      "art-25",
+      "Artículo 25. Reconocimiento como gran mecenas."
     ]
   ],
   "meroja": [
@@ -123669,6 +124071,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "metanefrinas": [
@@ -123997,6 +124405,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-21",
       "Artículo 21. Procedimientos negociados."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos ambientales en materia de agua."
     ]
   ],
   "mejillonera": [
@@ -124617,6 +125031,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-11",
       "Artículo 11. Modificación de la Ley de Cantabria 5/2014"
+    ],
+    [
+      "BOE-A-2015-683",
+      "title8",
+      "art-57",
+      "Artículo 57. Situaciones de emergencia Habitacional."
     ]
   ],
   "mendieta": [
@@ -124625,6 +125045,28 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-88",
       "Artículo 88. Ámbito territorial."
+    ]
+  ],
+  "meso": [
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-31",
+      "Artículo 31. Base imponible."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-33",
+      "Artículo 33. Tipo de gravamen."
+    ]
+  ],
+  "medicalizadas": [
+    [
+      "BOE-A-2014-11991",
+      "title2",
+      "art-3",
+      "Artículo 3. Hecho imponible."
     ]
   ]
 };

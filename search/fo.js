@@ -715,6 +715,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "fondeados": [
@@ -46891,6 +46897,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-9",
       "Artículo 9. Vinculación de licencias de taxi y de autor"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title2",
+      "art-43",
+      "Artículo 43. Entidades colaboradoras en materia de cali"
     ]
   ],
   "formadas": [
@@ -50765,6 +50777,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-20",
       "Artículo 20. Inicio del procedimiento de investigación "
+    ],
+    [
+      "BOE-A-2015-2743",
+      "title3",
+      "art-53",
+      "Artículo 53. Encuestas."
     ]
   ],
   "fomente": [
@@ -51523,6 +51541,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-32",
       "Artículo 32. Medidas de protección comunes a todos los "
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-22",
+      "Artículo 22. Enseñanzas de formación profesional."
+    ],
+    [
+      "BOE-A-2015-184",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2014-9960",
+      "title6",
+      "art-42",
+      "Artículo 42. Infracciones graves."
     ]
   ],
   "formalizados": [
@@ -55577,6 +55613,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-3",
       "Artículo 3. Denominación."
+    ],
+    [
+      "BOE-A-2015-2743",
+      "title3",
+      "art-47",
+      "Artículo 47. Información."
     ]
   ],
   "forense": [
@@ -56335,6 +56377,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-5",
       "Artículo 5. Funciones de coordinación."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title13",
+      "art-113",
+      "Artículo 113."
     ]
   ],
   "foros": [
@@ -63899,6 +63947,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title9",
       "art-17",
       "Artículo 17. Entidades de protección de los animales."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fortuitas": [
@@ -64575,6 +64629,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-14",
       "Artículo 14. Inversiones financiables."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-26",
+      "Artículo 26. Declaración responsable."
     ]
   ],
   "formularios": [
@@ -65617,6 +65677,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-12",
       "Artículo 12. Bienestar animal en el medio audiovisual."
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title2",
+      "art-16",
+      "Artículo 16. Promoción y protección de las artes visual"
     ]
   ],
   "formaba": [
@@ -66409,6 +66475,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-2015-683",
+      "title7",
+      "art-37",
+      "Artículo 37. Competencias y actividad inspectora."
     ]
   ],
   "forzoso": [
@@ -77601,6 +77673,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificaciones al régimen de suelos rústic"
     ]
   ],
   "fortuita": [
@@ -78955,6 +79033,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-15",
       "Artículo 15. El cargo de patrono o patrona."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-93",
+      "Artículo 93. Cumplimiento del objetivo de estabilidad p"
     ]
   ],
   "formarlo": [
@@ -79837,6 +79921,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title7",
       "art-61",
       "Artículo 61. Infracciones."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title5",
+      "art-32",
+      "Artículo 32. Municipios."
     ]
   ],
   "fomentandose": [
@@ -79875,6 +79965,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-11",
       "Artículo 11. Fomento de la economía circular en la cont"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-16",
+      "Artículo 16. Sistemas territoriales ambientales vincula"
     ]
   ],
   "forrajes": [
@@ -80857,6 +80953,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-14",
+      "Artículo 14. Eficiencia energética y energías renovable"
     ]
   ],
   "formador": [
@@ -81949,6 +82051,36 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-10",
       "Artículo 10. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-6",
+      "Artículo 6. Impuesto sobre la contaminación atmosférica"
+    ],
+    [
+      "BOE-A-2015-186",
+      "title4",
+      "art-47",
+      "Artículo 47. Alcance de la autorización ambiental integ"
+    ],
+    [
+      "BOE-A-2015-186",
+      "title4",
+      "art-49",
+      "Artículo 49. Información y acceso a la misma."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title4",
+      "art-54",
+      "Artículo 54. Contenido de la solicitud."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title4",
+      "art-59",
+      "Artículo 59. Contenido de la autorización ambiental int"
     ]
   ],
   "foco": [
@@ -82431,6 +82563,30 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-23",
       "Artículo 23. Modificación de la Ley 4/2009, de 14 de ma"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-6",
+      "Artículo 6. Impuesto sobre la contaminación atmosférica"
+    ],
+    [
+      "BOE-A-2015-186",
+      "title4",
+      "art-47",
+      "Artículo 47. Alcance de la autorización ambiental integ"
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title3",
+      "art-14",
+      "Artículo 14. Base imponible."
     ]
   ],
   "fortaleciendo": [
@@ -84337,6 +84493,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title11",
       "art-38",
       "Artículo 38. Negocios conjuntos."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-54",
+      "Artículo 54. Ordenación del territorio y urbanismo."
     ]
   ],
   "fondeen": [
@@ -84853,6 +85015,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title11",
       "art-81",
       "Artículo 81. Infracciones."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-14",
+      "Artículo 14. Supuestos de no sujeción."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-31",
+      "Artículo 31. Base imponible."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-33",
+      "Artículo 33. Tipo de gravamen."
     ]
   ],
   "fonograficas": [
@@ -87295,6 +87475,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-114",
       "Artículo 114. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title18",
+      "art-145",
+      "Artículo 145."
     ]
   ],
   "fosfatasa": [
@@ -87743,6 +87929,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-52",
       "Artículo 52. T1: Tasa al buque."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "foraneas": [
@@ -88171,6 +88363,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-47",
       "Artículo 47. Gastos en actividades de interés general y"
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title2",
+      "art-14",
+      "Artículo 14. Promoción de las obras e interpretaciones "
     ]
   ],
   "fonotecas": [
@@ -88385,6 +88583,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-43",
       "Artículo 43. Requisitos previos a la venta de viviendas"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title2",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "fondeos": [
@@ -88693,6 +88897,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-54",
       "Artículo 54. Adopción de medidas adicionales en el prog"
+    ],
+    [
+      "BOE-A-2014-13369",
+      "title2",
+      "art-8",
+      "Artículo 8. Cambio de uso forestal y modificaciones de "
     ]
   ],
   "forppa": [
@@ -90257,6 +90467,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-40",
       "Artículo 40. Edificios públicos."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-17",
+      "Artículo 17. Ámbitos de Coordinación urbanística."
     ]
   ],
   "forestas": [
@@ -90901,6 +91117,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-45",
       "Artículo 45. Del acceso a los documentos de titularidad"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title2",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "formidad": [
@@ -91257,6 +91479,22 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-15",
       "Artículo 15. Protocolo de atención integral a personas "
+    ]
+  ],
+  "forai": [
+    [
+      "BOE-A-2015-1412",
+      "title1",
+      "art-6",
+      "Artículo 6. Adaptación de estatutos sociales."
+    ]
+  ],
+  "fomap": [
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-23",
+      "Artículo 23. Creación y naturaleza."
     ]
   ]
 };

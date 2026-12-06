@@ -5965,6 +5965,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidad."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-18",
+      "Artículo 18. Formación y capacitación de los profesiona"
     ]
   ],
   "bellas": [
@@ -6609,6 +6615,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-13",
       "Artículo 13. Creación del Consejo Asesor de la Música d"
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title2",
+      "art-13",
+      "Artículo 13. Clasificación de las instituciones museíst"
     ]
   ],
   "beneficas": [
@@ -12205,6 +12217,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title8",
       "art-91",
       "Artículo 91. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title8",
+      "art-109",
+      "Artículo 109. Sanciones."
     ]
   ],
   "beneficencia": [
@@ -14323,6 +14341,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-35",
       "Artículo 35. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title4",
+      "art-29",
+      "Artículo 29. Deberes de las personas usuarias."
     ]
   ],
   "beneficiados": [
@@ -17073,6 +17097,30 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title11",
       "art-203",
       "Artículo 203. Criterios para la graduación."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title2",
+      "art-14",
+      "Artículo 14. Actuaciones administrativas."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title4",
+      "art-44",
+      "Artículo 44. Cuantías."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title4",
+      "art-47",
+      "Artículo 47. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2015-472",
+      "title5",
+      "art-37",
+      "Artículo 37. Graduación de las sanciones."
     ]
   ],
   "beneficiosas": [
@@ -18625,6 +18673,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-73",
       "Artículo 73. Declaración de obras de interés general."
+    ],
+    [
+      "BOE-A-2015-682",
+      "title3",
+      "art-10",
+      "Artículo 10. Ámbitos paisajísticos."
     ]
   ],
   "bembezar": [
@@ -21559,6 +21613,38 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-8",
       "Artículo 8. Plan de medidas de eficiencia energética."
+    ]
+  ],
+  "betren": [
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-4",
+      "Artículo 4. Territorio."
+    ]
+  ],
+  "benos": [
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-4",
+      "Artículo 4. Territorio."
+    ]
+  ],
+  "begos": [
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-4",
+      "Artículo 4. Territorio."
+    ]
+  ],
+  "betlan": [
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-4",
+      "Artículo 4. Territorio."
     ]
   ]
 };

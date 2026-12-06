@@ -127,6 +127,18 @@ window.BOE_SEARCH_SHARDS["ou"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title4",
+      "art-35",
+      "Artículo 35. Estructura del Sistema de Archivos de la X"
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title4",
+      "art-41",
+      "Artículo 41. Los archivos históricos provinciales."
     ]
   ],
   "outes": [

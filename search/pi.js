@@ -4267,6 +4267,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-36",
       "Artículo 36. Recursos humanos."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-36",
+      "Artículo 36. Funcionamiento del Pleno."
     ]
   ],
   "piscicolas": [
@@ -4893,6 +4899,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-43",
       "Artículo 43. Frezaderos."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-62",
+      "Artículo 62. Patrimonio y recursos naturales."
     ]
   ],
   "pisos": [
@@ -5519,6 +5531,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-32",
       "Artículo 32. Incorporación social."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-5",
+      "Artículo 5. Determinación de los lugares, locales, esta"
     ]
   ],
   "pignoraticios": [
@@ -6593,6 +6611,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-68",
       "Artículo 68. Nacimiento y extinción de la troncalidad."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-43",
+      "Artículo 43. Cese del síndico."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title17",
+      "art-138",
+      "Artículo 138. Supuestos de exclusión de las listas de e"
+    ],
+    [
+      "BOE-A-2015-468",
+      "title2",
+      "art-27",
+      "Artículo 27. Escisión, fusión y extinción de las organi"
     ]
   ],
   "pignoracion": [
@@ -7175,6 +7211,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-63",
       "Artículo 63. Obligaciones exigibles a los concesionario"
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title2",
+      "art-16",
+      "Artículo 16. Promoción y protección de las artes visual"
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title4",
+      "art-29",
+      "Artículo 29. Deducciones en la cuota autonómica del Imp"
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title4",
+      "art-31",
+      "Artículo 31. Reducción de la base imponible del Impuest"
     ]
   ],
   "pinturas": [
@@ -7423,6 +7477,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-18",
       "Artículo 18. Objeto de los Planes de Movilidad."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-14",
+      "Artículo 14. Supuestos de no sujeción."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-26",
+      "Artículo 26. Declaración responsable."
     ]
   ],
   "pintados": [
@@ -8281,6 +8347,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-5",
       "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-14",
+      "Artículo 14. Supuestos de no sujeción."
     ]
   ],
   "pinos": [
@@ -9347,6 +9419,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-6",
       "Artículo 6. Ecorregiones y tipos de masas de agua super"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title2",
+      "art-20",
+      "Artículo 20. Ámbito socioeconómico."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-81",
+      "Artículo 81. De la proyección exterior de Arán."
     ]
   ],
   "piscicola": [
@@ -10069,6 +10153,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-107",
       "Artículo 107. De la cría de las especies de la fauna si"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-62",
+      "Artículo 62. Patrimonio y recursos naturales."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificaciones al régimen de suelos rústic"
     ]
   ],
   "piedra": [
@@ -10681,6 +10777,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-9",
       "Artículo 9. El Pleno."
+    ],
+    [
+      "BOE-A-2015-3281",
+      "title2",
+      "art-3",
+      "Artículo 3. Información objeto de publicidad."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title8",
+      "art-83",
+      "Artículo 83."
+    ],
+    [
+      "BOE-A-2015-1114",
+      "title2",
+      "art-24",
+      "Artículo 24. Información económico-financiera."
     ]
   ],
   "piscinas": [
@@ -11295,6 +11409,42 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-18",
       "Artículo 18. Limitaciones y prohibiciones del derecho d"
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title2",
+      "art-8",
+      "Artículo 8. Determinación de los espacios, transportes "
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title2",
+      "art-13",
+      "Artículo 13. Limitaciones al derecho de acceso."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-24",
+      "Artículo 24. Accesibilidad en edificios de titularidad "
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-5",
+      "Artículo 5. Determinación de los lugares, locales, esta"
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-9",
+      "Artículo 9. Limitaciones del derecho de acceso al entor"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title2",
+      "art-50",
+      "Artículo 50."
     ]
   ],
   "pivat": [
@@ -14655,6 +14805,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title13",
       "art-153",
       "Artículo 153. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2015-2743",
+      "title3",
+      "art-53",
+      "Artículo 53. Encuestas."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title2",
+      "art-5",
+      "Artículo 5. Electores."
     ]
   ],
   "pidiera": [
@@ -16133,6 +16295,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-29",
       "Artículo 29. Información, señalización y seguridad."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-11",
+      "Artículo 11. Señales y elementos verticales."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-14",
+      "Artículo 14. Señalización e información accesibles."
     ]
   ],
   "pictograma": [
@@ -17211,6 +17385,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-46",
       "Artículo 46. De las zonas de seguridad."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title4",
+      "art-59",
+      "Artículo 59. Clasificación de ilícitos urbanísticos."
     ]
   ],
   "pignorado": [
@@ -17361,6 +17541,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-56",
       "Artículo 56. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-33",
+      "Artículo 33. Tipo de gravamen."
     ]
   ],
   "pisshiki": [
@@ -18013,6 +18199,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-91",
       "Artículo 91. Adaptación al ambiente y protección del pa"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-16",
+      "Artículo 16. Sistemas territoriales ambientales vincula"
     ]
   ],
   "pidiendo": [
@@ -18775,6 +18967,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "picadas": [
@@ -20503,6 +20701,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-14",
+      "Artículo 14. Supuestos de no sujeción."
     ]
   ],
   "picassent": [
@@ -21329,6 +21533,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-16",
       "Artículo 16. Normas para el ejercicio del derecho de ac"
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title2",
+      "art-11",
+      "Artículo 11. Especificidades del ejercicio del derecho "
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-7",
+      "Artículo 7. Ejercicio de los derechos de las personas u"
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-12",
+      "Artículo 12. Tasa por prestaciones de servicios faculta"
     ]
   ],
   "piezometrica": [
@@ -23077,6 +23299,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-148",
       "Artículo 148. Tarifas."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-15",
+      "Artículo 15. Consideración de los riesgos."
     ]
   ],
   "pizarra": [
@@ -23115,6 +23343,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-8",
       "Artículo 8. Composición."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-14",
+      "Artículo 14. Supuestos de no sujeción."
     ]
   ],
   "piernas": [
@@ -24575,6 +24809,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "picking": [
@@ -26213,6 +26453,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title4",
+      "art-38",
+      "Artículo 38. Copias y reproducciones."
     ]
   ],
   "pirotecnias": [
@@ -26417,6 +26663,22 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-4",
       "Artículo 4. Protección genérica."
+    ]
+  ],
+  "pisuena": [
+    [
+      "BOE-A-2015-682",
+      "title3",
+      "art-10",
+      "Artículo 10. Ámbitos paisajísticos."
+    ]
+  ],
+  "pionero": [
+    [
+      "BOE-A-2014-13367",
+      "title5",
+      "art-37",
+      "Artículo 37. Comunicación exterior del Gobierno."
     ]
   ]
 };

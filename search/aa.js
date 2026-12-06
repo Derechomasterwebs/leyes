@@ -231,6 +231,12 @@ window.BOE_SEARCH_SHARDS["aa"] = {
       "title3",
       "art-60",
       "Artículo 60. Tasas del régimen de autorización ambienta"
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "aarhus": [

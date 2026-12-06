@@ -5889,6 +5889,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-18",
       "Artículo 18. Deberes con respecto a la limitación del e"
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title4",
+      "art-28",
+      "Artículo 28. Consulta a los Comités de Ética Asistencia"
     ]
   ],
   "etnologico": [
@@ -6605,6 +6611,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title5",
       "art-31",
       "Artículo 31. Propuestas e iniciativas."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-10",
+      "Artículo 10. Cultura."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-51",
+      "Artículo 51. Lengua y cultura."
     ]
   ],
   "eticos": [
@@ -10463,6 +10481,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-7",
       "Artículo 7. Modificación de la Ley 8/1999, de 26 de may"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-16",
+      "Artículo 16. Sistemas territoriales ambientales vincula"
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "etias": [
@@ -11753,6 +11783,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-81",
       "Artículo 81. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title4",
+      "art-43",
+      "Artículo 43. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title7",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "etnica": [
@@ -12383,6 +12425,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-16",
+      "Artículo 16. Sistemas territoriales ambientales vincula"
     ]
   ],
   "etanol": [
@@ -13291,6 +13339,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores del Sistema Público de "
+    ],
+    [
+      "BOE-A-2015-2743",
+      "title2",
+      "art-6",
+      "Artículo 6. El Registro de participación en consultas p"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title2",
+      "art-16",
+      "Artículo 16. Protección de las personas y de las famili"
     ]
   ],
   "etnicos": [
@@ -13657,6 +13717,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-36",
       "Artículo 36. Mapa de áreas industriales de la Comunitat"
+    ],
+    [
+      "BOE-A-2014-13369",
+      "title2",
+      "art-8",
+      "Artículo 8. Cambio de uso forestal y modificaciones de "
     ]
   ],
   "ett": [
@@ -14643,6 +14709,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-86",
       "Artículo 86. Vías pecuarias de interés especial."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "etcs": [
@@ -15057,6 +15129,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title9",
       "art-179",
       "Artículo 179. Cuota."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-43",
+      "Artículo 43."
     ]
   ],
   "etilvainillina": [
@@ -15407,6 +15491,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-13",
       "Artículo 13. Obligaciones de las personas usuarias, per"
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones de las personas usuarias, per"
     ]
   ],
   "etologica": [
@@ -16013,6 +16103,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-4",
       "Artículo 4. Definición y funciones de las colecciones m"
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title2",
+      "art-13",
+      "Artículo 13. Clasificación de las instituciones museíst"
     ]
   ],
   "etnografia": [

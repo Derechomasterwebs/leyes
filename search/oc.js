@@ -12721,6 +12721,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-32",
       "Artículo 32. Modificación de la Ley 8/2014, de 21 de no"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-2014-13369",
+      "title2",
+      "art-10-octies",
+      "Artículo 10 octies. Subcomisión Técnica de Inversiones "
     ]
   ],
   "ocupados": [
@@ -15409,6 +15421,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title3",
+      "art-59",
+      "Artículo 59. El Consejo Rector."
     ]
   ],
   "ocupe": [
@@ -26863,6 +26881,42 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-36",
       "Artículo 36. Criterios para el otorgamiento de ayudas."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-1",
+      "Artículo 1. Arán."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-7",
+      "Artículo 7. Bandera, escudo, fiesta e himno."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-8",
+      "Artículo 8. Lengua propia."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-10",
+      "Artículo 10. Cultura."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-46",
+      "Artículo 46. Naturaleza."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-51",
+      "Artículo 51. Lengua y cultura."
     ]
   ],
   "ocupacionales": [
@@ -27447,6 +27501,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-59",
+      "Artículo 59. Servicios sociales."
     ]
   ],
   "occitano": [
@@ -27509,6 +27569,42 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-45",
       "Artículo 45. Difusión de la cultura cinematográfica en "
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-9",
+      "Artículo 9. Derechos lingüísticos."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-51",
+      "Artículo 51. Lengua y cultura."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-55",
+      "Artículo 55. Enseñanza."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-78",
+      "Artículo 78. Medios de comunicación social y servicios "
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-81",
+      "Artículo 81. De la proyección exterior de Arán."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-84",
+      "Artículo 84. La Comisión Bilateral Gobierno de la Gener"
     ]
   ],
   "ocupante": [
@@ -28063,6 +28159,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-11",
       "Artículo 11. Modificación de la Ley de Cantabria 5/2014"
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-7",
+      "Artículo 7. Ejercicio de los derechos de las personas u"
+    ],
+    [
+      "BOE-A-2015-683",
+      "title1",
+      "art-6",
+      "Artículo 6. Autorización para no ocupar temporalmente l"
     ]
   ],
   "ocde": [
@@ -29687,6 +29795,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-10",
       "Artículo 10. Comisión Intersectorial del Ejercicio Físi"
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title4",
+      "art-59",
+      "Artículo 59. Iniciación del procedimiento sancionador."
     ]
   ],
   "octiesdecies": [
@@ -30611,6 +30725,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-30",
       "Artículo 30. Concepto y clasificación."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title13",
+      "art-96",
+      "Artículo 96. Infracciones en materia de abastecimiento,"
     ]
   ],
   "ocasionan": [
@@ -32641,6 +32761,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-116",
       "Artículo 116. Control de plagas ocasionadas por la faun"
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title3",
+      "art-54",
+      "Artículo 54. Prioridad de atención a mujeres embarazada"
     ]
   ],
   "ocasionada": [
@@ -34029,6 +34155,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-89",
       "Artículo 89. Procedimiento."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title4",
+      "art-50",
+      "Artículo 50. Régimen jurídico."
     ]
   ],
   "ocurridos": [
@@ -36545,6 +36677,36 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title4",
+      "art-42",
+      "Artículo 42. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2015-683",
+      "title7",
+      "art-52",
+      "Artículo 52. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title3",
+      "art-31",
+      "Artículo 31. Infracciones con abuso del cargo."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title8",
+      "art-105",
+      "Artículo 105. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-8899",
+      "title4",
+      "art-26",
+      "Artículo 26. Clasificación de las infracciones."
     ]
   ],
   "ocasionara": [
@@ -38793,6 +38955,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-8",
       "Artículo 8. Expresión territorial y coordinación."
+    ],
+    [
+      "BOE-A-2015-682",
+      "title3",
+      "art-10",
+      "Artículo 10. Ámbitos paisajísticos."
     ]
   ],
   "ocupo": [
@@ -40573,6 +40741,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title25",
+      "art-167",
+      "Artículo 167."
     ]
   ],
   "ocuparia": [
@@ -40587,6 +40767,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "ocr": [
@@ -40825,6 +41011,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "ocpp": [
@@ -41257,6 +41449,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-44",
       "Artículo 44. Xarxa Valenciana d’Oci Educatiu."
+    ]
+  ],
+  "occitanos": [
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-51",
+      "Artículo 51. Lengua y cultura."
+    ]
+  ],
+  "occitania": [
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-83",
+      "Artículo 83. Participación en las decisiones y coordina"
+    ]
+  ],
+  "oclusion": [
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ]
 };

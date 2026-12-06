@@ -517,6 +517,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title3",
       "art-7",
       "Artículo 7. Cuantías."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "iprem": [
@@ -1395,6 +1401,30 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title2",
       "art-11",
       "Artículo 11. Modificación de la Ley de Cantabria 5/2014"
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del artículo 7 del Texto Refun"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title4",
+      "art-16",
+      "Artículo 16. Garantía del abastecimiento por circunstan"
     ]
   ],
   "ipeem": [

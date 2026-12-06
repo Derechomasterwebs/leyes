@@ -3447,6 +3447,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "localizacion": [
@@ -8753,6 +8759,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title8",
       "art-117",
       "Artículo 117. Registro de datos sanitarios."
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title3",
+      "art-20",
+      "Artículo 20. Deberes respecto a las personas que puedan"
     ]
   ],
   "logicos": [
@@ -11909,6 +11921,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-38",
       "Artículo 38. Centro de Coordinación de Emergencias de E"
+    ],
+    [
+      "BOE-A-2014-13367",
+      "title2",
+      "art-12",
+      "Artículo 12. Ámbitos de actuación."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-18",
+      "Artículo 18. Áreas destinadas a actividades productivas"
     ]
   ],
   "localizarse": [
@@ -12103,6 +12127,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-6",
       "Artículo 6. Mapas de localización."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-16",
+      "Artículo 16. Sistemas territoriales ambientales vincula"
+    ],
+    [
+      "BOE-A-2015-186",
+      "title4",
+      "art-59",
+      "Artículo 59. Contenido de la autorización ambiental int"
     ]
   ],
   "lonjas": [
@@ -12657,6 +12693,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-53",
+      "Artículo 53. Funciones de las cámaras."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-5",
+      "Artículo 5. Determinación de los lugares, locales, esta"
     ]
   ],
   "localizados": [
@@ -13181,6 +13235,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-9",
+      "Artículo 9. Planeamiento general municipal. Objeto, det"
     ]
   ],
   "localizadas": [
@@ -13737,6 +13797,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-17",
       "Artículo 17. Obligaciones con respecto a las personas q"
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title3",
+      "art-20",
+      "Artículo 20. Deberes respecto a las personas que puedan"
     ]
   ],
   "lograrse": [
@@ -13949,6 +14015,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-18",
       "Artículo 18. Tramitación de urgencia y utilización del "
+    ],
+    [
+      "BOE-A-2015-679",
+      "title1",
+      "art-4",
+      "Artículo 4. Organización y funcionamiento."
     ]
   ],
   "logisticas": [
@@ -14509,6 +14581,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-6",
       "Artículo 6. Competencias de la Comunidad Autónoma."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-18",
+      "Artículo 18. Áreas destinadas a actividades productivas"
     ]
   ],
   "logren": [
@@ -17517,6 +17601,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-38",
       "Artículo 38. Actuaciones de embalse, corrección y encau"
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-6",
+      "Artículo 6. Itinerarios."
     ]
   ],
   "logros": [
@@ -17867,6 +17957,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales de la acción concertad"
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-15",
+      "Artículo 15. Objetivos y finalidad."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title2",
+      "art-17",
+      "Artículo 17. Campaña electoral."
     ]
   ],
   "locomocion": [
@@ -19871,6 +19973,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-15",
       "Artículo 15. Exacción del Impuesto sobre las actividade"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificaciones al régimen de suelos rústic"
     ]
   ],
   "losas": [
@@ -20443,6 +20551,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "logran": [
@@ -20741,6 +20855,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-13",
       "Artículo 13. Protocolo de puesta en conocimientopor ind"
+    ],
+    [
+      "BOE-A-2014-13185",
+      "title1",
+      "art-2",
+      "Artículo 2. Sede."
     ]
   ],
   "lo3": [
@@ -20811,6 +20931,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-18",
       "Artículo 18. Información sobre subvenciones."
+    ],
+    [
+      "BOE-A-2014-13629",
+      "title5",
+      "art-13",
+      "Artículo 13. Condiciones de accesibilidad para el acces"
     ]
   ],
   "longevidad": [
@@ -22165,6 +22291,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-40",
       "Artículo 40. Bonificaciones y exenciones."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "lonja": [
@@ -22551,6 +22683,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "logrono": [
@@ -24289,6 +24427,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-50",
       "Artículo 50. Limitaciones sobre la actividad de juego."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-4",
+      "Artículo 4. Tasa fiscal sobre el juego."
     ]
   ],
   "locuciones": [
@@ -24459,6 +24603,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-5",
       "Artículo 5. Gestión y prestación de los servicios de as"
+    ],
+    [
+      "BOE-A-2015-472",
+      "title1",
+      "art-5",
+      "Artículo 5. Alcance de la transparencia."
     ]
   ],
   "lonas": [
@@ -24553,6 +24703,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-18",
       "Artículo 18. Mobiliario urbano y parques infantiles."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-10",
+      "Artículo 10. Normas generales."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-11",
+      "Artículo 11. Señales y elementos verticales."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-13",
+      "Artículo 13. Otros elementos de mobiliario urbano."
     ]
   ],
   "logias": [
@@ -24859,6 +25027,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-26",
       "Artículo 26. Reserva de espacios."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-18",
+      "Artículo 18. Accesos al interior de los edificios."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-22",
+      "Artículo 22. Reserva de espacios."
     ]
   ],
   "lobon": [
@@ -25067,6 +25247,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title13",
+      "art-114",
+      "Artículo 114."
     ]
   ],
   "lorenzo": [
@@ -27197,6 +27383,14 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-37",
       "Artículo 37. Régimen jurídico del Registro."
+    ]
+  ],
+  "locs": [
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-4",
+      "Artículo 4. Territorio."
     ]
   ]
 };

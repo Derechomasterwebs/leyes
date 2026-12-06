@@ -4497,6 +4497,12 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title9",
       "art-71",
       "Artículo 71. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-35",
+      "Artículo 35. Infracciones graves."
     ]
   ],
   "jove": [
@@ -4589,6 +4595,12 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title5",
       "art-59",
       "Artículo 59. Competencias sancionadoras."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "jocs": [

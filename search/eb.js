@@ -345,6 +345,60 @@ window.BOE_SEARCH_SHARDS["eb"] = {
       "title3",
       "art-10",
       "Artículo 10. Organización comarcal. Órganos."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-62",
+      "Artículo 62. Patrimonio y recursos naturales."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho de los aragoneses a una política a"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title3",
+      "art-15",
+      "Artículo 15. Competencias de la Comunidad Autónoma de A"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title4",
+      "art-19",
+      "Artículo 19. Funciones del Instituto Aragonés del Agua."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title7",
+      "art-36",
+      "Artículo 36. Composición de la Comisión del Agua de Ara"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title8",
+      "art-42",
+      "Artículo 42. Participación en la planificación."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title8",
+      "art-44",
+      "Artículo 44. Los planes aragoneses y su naturaleza."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title8",
+      "art-51",
+      "Artículo 51. Actualización del Plan Medioambiental del "
     ]
   ],
   "ebu": [

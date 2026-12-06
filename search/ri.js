@@ -685,6 +685,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-32",
       "Artículo 32. La gestión forestal."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-12",
+      "Artículo 12. Tasa por prestaciones de servicios faculta"
     ]
   ],
   "rias": [
@@ -1421,6 +1427,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title10",
       "art-126",
       "Artículo 126. Objeto."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "rios": [
@@ -4165,6 +4177,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title12",
       "art-120",
       "Artículo 120. Garantías de los procedimientos disciplin"
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title5",
+      "art-31",
+      "Artículo 31. Modificación de la Ley 10/2013, de 16 de d"
     ]
   ],
   "rinones": [
@@ -10611,6 +10629,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title5",
+      "art-51",
+      "Artículo 51. Modificación del artículo 19 bis de la Ley"
     ]
   ],
   "rite": [
@@ -11753,6 +11777,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-39",
       "Artículo 39. Modelo de evaluación."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-15",
+      "Artículo 15. Obras e intervenciones en la vía pública."
     ]
   ],
   "riqueza": [
@@ -13317,6 +13347,30 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-38",
       "Artículo 38. Actuaciones de embalse, corrección y encau"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title9",
+      "art-55",
+      "Artículo 55. Obras de interés de la Comunidad Autónoma."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title13",
+      "art-97",
+      "Artículo 97. Infracciones leves sobre el dominio públic"
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-5",
+      "Artículo 5. Actuaciones de rehabilitación, regeneración"
     ]
   ],
   "rio": [
@@ -14599,6 +14653,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-37",
       "Artículo 37. Aprovechamiento urbanístico."
+    ],
+    [
+      "BOE-A-2014-10706",
+      "title2",
+      "art-6",
+      "Artículo 6. Ejercicio, por las Entidades Locales, de co"
     ]
   ],
   "rigido": [
@@ -15597,6 +15657,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-13",
       "Artículo 13. Determinaciones prohibidas a los instrumen"
+    ],
+    [
+      "BOE-A-2014-9960",
+      "title2",
+      "art-21",
+      "Artículo 21. Personal inspector administrativo."
     ]
   ],
   "rindan": [
@@ -16737,6 +16803,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-45",
       "Artículo 45. Otras formas de publicidad."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-4",
+      "Artículo 4. Tasa fiscal sobre el juego."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-5",
+      "Artículo 5. Disposiciones formales y procedimentales."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-17",
+      "Artículo 17. Tasa por servicios administrativos inheren"
     ]
   ],
   "rinda": [
@@ -18307,6 +18391,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-20",
       "Artículo 20. Obras e intervenciones en la vía pública."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-15",
+      "Artículo 15. Obras e intervenciones en la vía pública."
     ]
   ],
   "rifa": [
@@ -20277,6 +20367,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2014-9898",
+      "title2",
+      "art-7",
+      "Artículo 7. Portal de la Transparencia."
     ]
   ],
   "riojana": [
@@ -20885,6 +20981,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-9",
       "Artículo 9. El Pleno."
+    ],
+    [
+      "BOE-A-2014-9898",
+      "title2",
+      "art-17",
+      "Artículo 17. Derecho de participación ciudadana."
+    ],
+    [
+      "BOE-A-2014-9898",
+      "title2",
+      "art-18",
+      "Artículo 18. Garantías para la participación de la ciud"
+    ],
+    [
+      "BOE-A-2014-9898",
+      "title2",
+      "art-19",
+      "Artículo 19. Procedimientos de elaboración de disposici"
     ]
   ],
   "riojano": [
@@ -21757,6 +21871,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-33",
       "Artículo 33. Colaboración con la Comunidad Autónoma y l"
+    ],
+    [
+      "BOE-A-2014-9898",
+      "title2",
+      "art-15",
+      "Artículo 15. Órganos competentes para la resolución del"
     ]
   ],
   "rivadedeva": [
@@ -22539,6 +22659,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "rizolisis": [
@@ -22631,6 +22757,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title7",
       "art-85",
       "Artículo 85. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title13",
+      "art-97",
+      "Artículo 97. Infracciones leves sobre el dominio públic"
     ]
   ],
   "riza": [
@@ -22875,6 +23007,14 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-49",
       "Artículo 49. Informe preceptivo de la Agencia Gallega d"
+    ]
+  ],
+  "ribagorzana": [
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-62",
+      "Artículo 62. Patrimonio y recursos naturales."
     ]
   ]
 };

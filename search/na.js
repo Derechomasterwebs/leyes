@@ -4727,6 +4727,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title11",
       "art-91",
       "Artículo 91. Planes de inspección deportiva."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "navegaciones": [
@@ -8055,6 +8061,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title12",
       "art-229",
       "Artículo 229. Tasa T-4. Pesca fresca."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "naturaleza": [
@@ -9223,6 +9235,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-43",
       "Artículo 43. Organización y funcionamiento."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "naviero": [
@@ -11385,6 +11403,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-34",
+      "Artículo 34."
     ]
   ],
   "naval": [
@@ -12517,6 +12547,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-9",
       "Artículo 9. Fusión, integración y disolución."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-55",
+      "Artículo 55. Requisitos de creación de cámaras."
     ]
   ],
   "nacida": [
@@ -12849,6 +12885,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-11",
       "Artículo 11. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-1",
+      "Artículo 1. Disposiciones generales."
     ]
   ],
   "naufragados": [
@@ -20171,6 +20213,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title6",
       "art-87",
       "Artículo 87. Convocatorias."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title3",
+      "art-59",
+      "Artículo 59. El Consejo Rector."
     ]
   ],
   "nauticos": [
@@ -20659,6 +20707,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-18",
       "Artículo 18. Programa de actividad física y deporte en "
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "naciones": [
@@ -25127,6 +25181,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-132",
       "Artículo 132. La consolidación de la comunicación foral"
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-12",
+      "Artículo 12. Tasa por prestaciones de servicios faculta"
     ]
   ],
   "navegado": [
@@ -26827,6 +26887,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-11",
       "Artículo 11. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title2",
+      "art-31",
+      "Artículo 31. Ayudas por parto o adopción múltiple."
     ]
   ],
   "nacionalizado": [
@@ -30009,6 +30075,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-27",
       "Artículo 27. Recursos económicos de las entidades de ge"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "nazantini": [
@@ -30911,6 +30983,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-2-2",
       "Artículo 2. Definición de los sistemas de explotación d"
+    ],
+    [
+      "BOE-A-2015-682",
+      "title3",
+      "art-10",
+      "Artículo 10. Ámbitos paisajísticos."
     ]
   ],
   "naturalidad": [
@@ -31567,6 +31645,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "naufragada": [
@@ -32091,6 +32175,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos estratégicos."
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title2",
+      "art-25",
+      "Artículo 25. Impuestos cedidos a la Comunidad Autónoma "
     ]
   ],
   "naoh": [
@@ -33489,6 +33579,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-27",
       "Artículo 27. Ejercicio de la pesca marítima recreativa."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title7",
+      "art-73",
+      "Artículo 73."
     ]
   ],
   "nacra": [
@@ -33597,6 +33693,14 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-57",
       "Artículo 57. Actividades asociadas a la locomoción."
+    ]
+  ],
+  "nateros": [
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificaciones al régimen de suelos rústic"
     ]
   ]
 };

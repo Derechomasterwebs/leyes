@@ -201,6 +201,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "ico": [
@@ -3279,6 +3285,82 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title4",
       "art-41",
       "Artículo 41. Promoción exterior de las áreas industrial"
+    ]
+  ],
+  "icam": [
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-9",
+      "Artículo 9. Creación, naturaleza, objeto y ámbito de ap"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-10",
+      "Artículo 10. Afectación de los ingresos generados por e"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-11",
+      "Artículo 11. Normativa de aplicación."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-12",
+      "Artículo 12. Hecho imponible."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-14",
+      "Artículo 14. Supuestos de no sujeción."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-15",
+      "Artículo 15. Obligados tributarios."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-18",
+      "Artículo 18. Aplicación del ICAM."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-19",
+      "Artículo 19. Presentación de declaraciones y autoliquid"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-23",
+      "Artículo 23. Creación y naturaleza."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-24",
+      "Artículo 24. Financiación."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-25",
+      "Artículo 25. Destino."
+    ]
+  ],
+  "ictus": [
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ]
 };

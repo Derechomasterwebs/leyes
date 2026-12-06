@@ -1937,6 +1937,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "atraque": [
@@ -2791,6 +2797,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "atribuido": [
@@ -9697,6 +9709,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-54",
       "Artículo 54. Modificación en la graduación de las sanci"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title14",
+      "art-125",
+      "Artículo 125."
     ]
   ],
   "atender": [
@@ -18011,6 +18029,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-21",
       "Artículo 21. Limitaciones a la publicidad de bebidas al"
+    ],
+    [
+      "BOE-A-2015-184",
+      "title4",
+      "art-37",
+      "Artículo 37. Adecuación de la estructura a las obligaci"
     ]
   ],
   "atribuira": [
@@ -24905,6 +24929,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title12",
       "art-112",
       "Artículo 112. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title2",
+      "art-16",
+      "Artículo 16. Protección de las personas y de las famili"
     ]
   ],
   "atmosferico": [
@@ -25183,6 +25213,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-45",
       "Artículo 45. De la seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title2",
+      "art-3",
+      "Artículo 3. Hecho imponible."
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title3",
+      "art-11",
+      "Artículo 11. Objeto."
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title3",
+      "art-20",
+      "Artículo 20. Afectación."
     ]
   ],
   "atestigua": [
@@ -27775,6 +27823,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "atribuibles": [
@@ -28431,6 +28485,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-59",
       "Artículo 59. Áreas y criterios de actuación aplicables "
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-9",
+      "Artículo 9. Planeamiento general municipal. Objeto, det"
     ]
   ],
   "atenuantes": [
@@ -29195,6 +29255,36 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title10",
       "art-163",
       "Artículo 163. Circunstancias modificativas."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title4",
+      "art-47",
+      "Artículo 47. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title4",
+      "art-56",
+      "Artículo 56. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title4",
+      "art-60",
+      "Artículo 60. Proporcionalidad y cuantía de las sancione"
+    ],
+    [
+      "BOE-A-2015-472",
+      "title5",
+      "art-37",
+      "Artículo 37. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title9",
+      "art-63",
+      "Artículo 63. Atenuantes y agravantes."
     ]
   ],
   "atribuible": [
@@ -31803,6 +31893,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-13",
       "Artículo 13. Plan Estratégico de Servicios Sociales."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title2",
+      "art-12",
+      "Artículo 12. Actuaciones de protección."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title4",
+      "art-22",
+      "Artículo 22. Personal."
     ]
   ],
   "atribuyendola": [
@@ -37153,6 +37255,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title9",
       "art-17",
       "Artículo 17. Entidades de protección de los animales."
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title4",
+      "art-47",
+      "Artículo 47. Los archivos de los órganos estatutarios y"
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title4",
+      "art-48",
+      "Artículo 48. Los archivos de las universidades públicas"
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title2",
+      "art-10",
+      "Artículo 10. Obligación de apertura al público."
     ]
   ],
   "atenuando": [
@@ -38339,6 +38459,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-37",
       "Artículo 37. Derechos económicos y régimen presupuestar"
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones de las instituciones museísticas."
     ]
   ],
   "atmosferas": [
@@ -40241,6 +40367,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-46",
       "Artículo 46. Infracciones."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "atane": [
@@ -41783,6 +41915,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-18",
       "Artículo 18. Limitaciones y prohibiciones del derecho d"
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title2",
+      "art-8",
+      "Artículo 8. Determinación de los espacios, transportes "
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title2",
+      "art-13",
+      "Artículo 13. Limitaciones al derecho de acceso."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-5",
+      "Artículo 5. Determinación de los lugares, locales, esta"
     ]
   ],
   "atarjeas": [
@@ -42027,6 +42177,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title14",
       "art-47",
       "Artículo 47."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title27",
+      "art-169",
+      "Artículo 169."
+    ],
+    [
+      "BOE-A-2014-10706",
+      "title3",
+      "art-8",
+      "Artículo 8. Recursos humanos."
     ]
   ],
   "atipicas": [
@@ -42177,6 +42339,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "atribuirla": [
@@ -43201,6 +43369,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-3",
       "Artículo 3. Plan estratégico de la utilización de la fr"
+    ],
+    [
+      "BOE-A-2015-186",
+      "title4",
+      "art-47",
+      "Artículo 47. Alcance de la autorización ambiental integ"
+    ],
+    [
+      "BOE-A-2015-186",
+      "title4",
+      "art-54",
+      "Artículo 54. Contenido de la solicitud."
     ]
   ],
   "atenderlo": [
@@ -43583,6 +43763,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-16",
       "Artículo 16. Medidas y objetivos de emprendimiento en e"
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-17",
+      "Artículo 17. Ámbitos de Coordinación urbanística."
     ]
   ],
   "atraer": [
@@ -44203,6 +44389,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-25",
       "Artículo 25. Control de otras sustancias adictivas o no"
+    ],
+    [
+      "BOE-A-2014-13367",
+      "title3",
+      "art-26",
+      "Artículo 26. Relaciones del Gobierno con otros gobierno"
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-5",
+      "Artículo 5. Actuaciones de rehabilitación, regeneración"
     ]
   ],
   "atenuacion": [
@@ -44753,6 +44951,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-3",
       "Artículo 3. Objeto."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title2",
+      "art-23",
+      "Artículo 23. Actos electorales."
     ]
   ],
   "atraiga": [
@@ -46291,6 +46495,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title10",
       "art-114",
       "Artículo 114. Objeto."
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title2",
+      "art-2",
+      "Artículo 2. Objeto."
     ]
   ],
   "atacar": [
@@ -46929,6 +47139,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "atracaderos": [
@@ -47047,6 +47263,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "atracada": [
@@ -47831,6 +48053,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-59",
       "Artículo 59. Sujeción y cuantía del gravamen."
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title2",
+      "art-4",
+      "Artículo 4. Exenciones."
     ]
   ],
   "aterrice": [
@@ -49795,6 +50023,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-58",
       "Artículo 58. Funciones de la inspección de consumo."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title3",
+      "art-29",
+      "Artículo 29. Los inspectores de consumo."
     ]
   ],
   "atractivos": [
@@ -51703,6 +51937,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-97",
       "Artículo 97. Actos sujetos a licencia."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-25",
+      "Artículo 25. Licencia urbanística."
     ]
   ],
   "atestiguara": [
@@ -53483,6 +53723,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-45",
       "Artículo 45. Zonas geográficas de UAS particulares por "
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-28",
+      "Artículo 28. El Pleno."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-29",
+      "Artículo 29. El síndico."
     ]
   ],
   "atenuado": [
@@ -54883,6 +55135,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-42",
       "Artículo 42. Derechos de las personas usuarias."
+    ],
+    [
+      "BOE-A-2015-1114",
+      "title1",
+      "art-11",
+      "Artículo 11. Registro de solicitudes de acceso."
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title4",
+      "art-28",
+      "Artículo 28. Derechos de las personas usuarias."
     ]
   ],
   "atxondo": [
@@ -55137,6 +55401,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "atrocinerea": [
@@ -55153,6 +55423,30 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-61",
       "Artículo 61. Reconocimiento oficial."
+    ]
+  ],
+  "atendian": [
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-88",
+      "Artículo 88. Racionalización de los contratos de transp"
+    ]
+  ],
+  "atrancos": [
+    [
+      "BOE-A-2015-2604",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "atribuyendolos": [
+    [
+      "BOE-A-2015-468",
+      "title2",
+      "art-22",
+      "Artículo 22. Distribución de lugares para la campaña el"
     ]
   ]
 };

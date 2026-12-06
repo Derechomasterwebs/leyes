@@ -7213,6 +7213,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-8",
       "Artículo 8. Requisito y límite de las indemnizaciones y"
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title6",
+      "art-51",
+      "Artículo 51. Procedimiento."
     ]
   ],
   "dato": [
@@ -13113,6 +13119,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-16",
       "Artículo 16. Inspección y órganos competentes en materi"
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title3",
+      "art-22",
+      "Artículo 22. Mecenazgo cultural de iniciativa privada e"
     ]
   ],
   "danoso": [
@@ -13199,6 +13211,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-5",
       "Artículo 5. Convenio regulador."
+    ],
+    [
+      "BOE-A-2014-8899",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "danza": [
@@ -14443,6 +14461,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-41",
       "Artículo 41. Compatibilidad con el ejercicio de la doce"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "dandosele": [
@@ -16011,6 +16035,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-2",
       "Artículo 2. De la acción de cazar."
+    ],
+    [
+      "BOE-A-2015-1114",
+      "title3",
+      "art-43",
+      "Artículo 43. Inadmisión de solicitudes."
     ]
   ],
   "dacion": [
@@ -16523,6 +16553,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-88",
       "Artículo 88. Órdenes del día."
+    ],
+    [
+      "BOE-A-2015-683",
+      "title8",
+      "art-60",
+      "Artículo 60. Oficina de Intermediación Hipotecaria y de"
     ]
   ],
   "danosa": [
@@ -16591,6 +16627,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2015-679",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "danosas": [
@@ -17533,6 +17575,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-1",
       "Artículo 1. Nombramiento y cese."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title4",
+      "art-26",
+      "Artículo 26. Clasificación de las infracciones."
     ]
   ],
   "danando": [
@@ -18431,6 +18479,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-12",
       "Artículo 12. Modificación de la Ley 3/2016, de 5 de may"
+    ],
+    [
+      "BOE-A-2015-682",
+      "title3",
+      "art-20",
+      "Artículo 20. Integración paisajística."
     ]
   ],
   "dandoseles": [
@@ -18843,6 +18897,282 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title10",
       "art-183",
       "Artículo 183. Procedimiento arbitral en vía de recurso."
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title4",
+      "art-29",
+      "Artículo 29. Deducciones en la cuota autonómica del Imp"
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title4",
+      "art-32",
+      "Artículo 32. Requisitos de las entregas de importes din"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-31",
+      "Artículo 31."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-37",
+      "Artículo 37."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-39",
+      "Artículo 39."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title2",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title2",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title2",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title2",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title2",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title2",
+      "art-50",
+      "Artículo 50."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title2",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title4",
+      "art-66",
+      "Artículo 66."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title4",
+      "art-67",
+      "Artículo 67."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title33",
+      "art-181",
+      "Artículo 181."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title33",
+      "art-182",
+      "Artículo 182."
+    ],
+    [
+      "BOE-A-2015-1114",
+      "title3",
+      "art-42",
+      "Artículo 42. Solicitudes imprecisas."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title2",
+      "art-37",
+      "Artículo 37. Evaluación de impacto ambiental simplifica"
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title4",
+      "art-18",
+      "Artículo 18. Sustitución de los municipios por la Comun"
     ]
   ],
   "danen": [
@@ -19389,6 +19719,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-128",
       "Artículo 128. Restauración del medio natural dañado."
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title3",
+      "art-18",
+      "Artículo 18. Pérdida de la condición de perro de asiste"
     ]
   ],
   "damasquinados": [
@@ -19883,6 +20219,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-5",
       "Artículo 5. Excepciones."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title2",
+      "art-24",
+      "Artículo 24. Supuestos excluidos de evaluación de impac"
     ]
   ],
   "data": [
@@ -22453,6 +22795,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-132",
       "Artículo 132. Sustitución del sistema de compensación."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "datacion": [

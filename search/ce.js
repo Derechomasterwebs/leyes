@@ -499,6 +499,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-64",
+      "Artículo 64. Actividades rurales."
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title2",
+      "art-13",
+      "Artículo 13. Promoción del libro y del sector editorial"
     ]
   ],
   "ceuta": [
@@ -14533,6 +14545,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2015-186",
+      "title4",
+      "art-59",
+      "Artículo 59. Contenido de la autorización ambiental int"
     ]
   ],
   "certificacion": [
@@ -19501,6 +19519,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-18",
       "Artículo 18. Participación en el Pleno."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title22",
+      "art-162",
+      "Artículo 162."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title5",
+      "art-51",
+      "Artículo 51. Finalización de la votación."
     ]
   ],
   "certificara": [
@@ -21757,6 +21787,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-96",
       "Artículo 96. Diario de sesiones."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-74",
+      "Artículo 74. Ferias de oportunidades."
+    ],
+    [
+      "BOE-A-2015-184",
+      "title2",
+      "art-14",
+      "Artículo 14. Información sobre altos cargos y sobre el "
     ]
   ],
   "cedidas": [
@@ -29311,6 +29353,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-59",
       "Artículo 59. Transmisión de los contratos de gestión de"
+    ],
+    [
+      "BOE-A-2015-3281",
+      "title2",
+      "art-3",
+      "Artículo 3. Información objeto de publicidad."
     ]
   ],
   "cedente": [
@@ -36927,6 +36975,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title13",
       "art-141",
       "Artículo 141. Composición."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title13",
+      "art-119",
+      "Artículo 119."
     ]
   ],
   "cesado": [
@@ -39407,6 +39461,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title12",
       "art-114",
       "Artículo 114. Sanciones."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-37",
+      "Artículo 37. Candidaturas al Consejo General de Arán."
     ]
   ],
   "celebra": [
@@ -39757,6 +39817,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-23",
       "Artículo 23. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-7",
+      "Artículo 7. Bandera, escudo, fiesta e himno."
     ]
   ],
   "celebrarlo": [
@@ -42317,6 +42383,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-16",
       "Artículo 16. Cese."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-45",
+      "Artículo 45. Cuestión de confianza."
+    ],
+    [
+      "BOE-A-2015-1114",
+      "title4",
+      "art-59",
+      "Artículo 59. Elección y nombramiento del comisionado o "
     ]
   ],
   "cesa": [
@@ -43183,6 +43261,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-17",
       "Artículo 17. Cese del personal funcionario interino."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-57",
+      "Artículo 57. Pleno de las cámaras."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-43",
+      "Artículo 43. Cese del síndico."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-45",
+      "Artículo 45. Cuestión de confianza."
     ]
   ],
   "cedido": [
@@ -50061,6 +50157,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-14",
       "Artículo 14. Facultades de la Oficina de Control Económ"
+    ],
+    [
+      "BOE-A-2015-1114",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "centralizacion": [
@@ -50597,6 +50699,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias de la Junta de Comunidades de "
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-5",
+      "Artículo 5. Actuaciones de rehabilitación, regeneración"
     ]
   ],
   "celebro": [
@@ -50701,6 +50809,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-84",
       "Artículo 84. Ejercicio de los derechos de adquisición p"
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title2",
+      "art-14",
+      "Artículo 14. Actuaciones administrativas."
     ]
   ],
   "ceda": [
@@ -51273,6 +51387,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-11",
       "Artículo 11. Modificación de la Ley de Cantabria 5/2014"
+    ],
+    [
+      "BOE-A-2015-683",
+      "title1",
+      "art-6",
+      "Artículo 6. Autorización para no ocupar temporalmente l"
+    ],
+    [
+      "BOE-A-2015-683",
+      "title7",
+      "art-45",
+      "Artículo 45. Responsabilidad de las personas infractora"
     ]
   ],
   "cedulas": [
@@ -51815,6 +51941,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-7",
       "Artículo 7. Vigencia de las cédulas de habitabilidad y "
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-60",
+      "Artículo 60. Vivienda."
     ]
   ],
   "cedula": [
@@ -54353,6 +54485,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-8",
       "Artículo 8. Plan de medidas de eficiencia energética."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-16",
+      "Artículo 16. Sistemas territoriales ambientales vincula"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificaciones al régimen de suelos rústic"
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-26",
+      "Artículo 26. Declaración responsable."
     ]
   ],
   "cerveza": [
@@ -56783,6 +56933,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Pagos parciales."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title4",
+      "art-59",
+      "Artículo 59. Contenido de la autorización ambiental int"
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title3",
+      "art-17",
+      "Artículo 17. Bonificaciones."
     ]
   ],
   "cesionarios": [
@@ -57427,6 +57595,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2015-683",
+      "title1",
+      "art-3",
+      "Artículo 3. Propietarios y usuarios."
+    ],
+    [
+      "BOE-A-2015-683",
+      "title4",
+      "art-23",
+      "Artículo 23. Percepción de cantidades anticipadas."
+    ],
+    [
+      "BOE-A-2015-683",
+      "title7",
+      "art-46",
+      "Artículo 46. Reposición de la situación alterada."
     ]
   ],
   "cedan": [
@@ -57843,6 +58029,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-18",
       "Artículo 18. De la constitución, reducción y ampliación"
+    ],
+    [
+      "BOE-A-2015-683",
+      "title6",
+      "art-36",
+      "Artículo 36. Parque público de vivienda en alquiler."
     ]
   ],
   "cero": [
@@ -58975,6 +59167,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-10",
       "Artículo 10. Modificación de la Ley 9/2012, de 29 de no"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-14",
+      "Artículo 14. Supuestos de no sujeción."
     ]
   ],
   "certifiquen": [
@@ -61895,6 +62099,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-3",
       "Artículo 3. Beneficios fiscales aplicables a las tasas "
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-11",
+      "Artículo 11. Exenciones y bonificaciones en tasas auton"
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title3",
+      "art-32",
+      "Artículo 32. Censo de instalaciones y contribuyentes de"
     ]
   ],
   "centrara": [
@@ -66233,6 +66449,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-37",
       "Artículo 37. Cese."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-40",
+      "Artículo 40. Mandato y estatuto de los consejeros gener"
     ]
   ],
   "centralizara": [
@@ -67443,6 +67665,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-11",
       "Artículo 11. Dirección General."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title3",
+      "art-60",
+      "Artículo 60. La Dirección General."
     ]
   ],
   "centraran": [
@@ -68207,6 +68435,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-16",
       "Artículo 16. Prevención en el ámbito comunitario."
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "cederse": [
@@ -68797,6 +69031,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-9",
       "Artículo 9. Protección y cesión de datos."
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title3",
+      "art-56",
+      "Artículo 56. Confidencialidad."
     ]
   ],
   "cercanas": [
@@ -70013,6 +70253,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-33",
       "Artículo 33. Terrenos excluidos."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificaciones al régimen de suelos rústic"
     ]
   ],
   "centimetros": [
@@ -72309,6 +72555,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-66",
       "Artículo 66. Competencias del Gobierno Vasco."
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "celestes": [
@@ -72661,6 +72913,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-41",
       "Artículo 41. Límites de sostenibilidad."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title2",
+      "art-6",
+      "Artículo 6. Censo electoral."
     ]
   ],
   "centrada": [
@@ -73065,6 +73323,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-59",
       "Artículo 59. Profesionales y servicios sociales."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-36",
+      "Artículo 36. Servicios de capacitación sociolaboral."
     ]
   ],
   "cercanos": [
@@ -74041,6 +74305,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title9",
       "art-70",
       "Artículo 70. Responsabilidad en accidentes de tráfico o"
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-5",
+      "Artículo 5. Actuaciones de rehabilitación, regeneración"
     ]
   ],
   "certificadoras": [
@@ -75063,6 +75333,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-28",
       "Artículo 28. De los cotos intensivos de caza menor."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del artículo 7 del Texto Refun"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title2",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "certificable": [
@@ -75303,6 +75585,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-74",
       "Artículo 74. Métodos de análisis y laboratorios."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-6",
+      "Artículo 6. Impuesto sobre la contaminación atmosférica"
     ]
   ],
   "centralidad": [
@@ -77649,6 +77937,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "cebos": [
@@ -78955,6 +79249,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title2",
+      "art-9",
+      "Artículo 9. Mesas electorales."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-25",
+      "Artículo 25. Supuestos de no sujeción y exenciones."
     ]
   ],
   "cerqueros": [
@@ -80085,6 +80391,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-19",
       "Artículo 19. Medidas del sistema educativo público de A"
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "celular": [
@@ -83237,6 +83549,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-16",
       "Artículo 16. Censo de entidades juveniles de Aragón."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title2",
+      "art-6",
+      "Artículo 6. Censo electoral."
     ]
   ],
   "cerradura": [
@@ -83539,6 +83857,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-21",
       "Artículo 21. Control por la Junta Electoral de Galicia."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title4",
+      "art-41",
+      "Artículo 41. Gastos electorales."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title4",
+      "art-42",
+      "Artículo 42. Presentación de la contabilidad electoral."
     ]
   ],
   "censuradas": [
@@ -83969,6 +84299,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-41",
       "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "cenira": [
@@ -84037,6 +84373,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title10",
       "art-117",
       "Artículo 117. Publicidad de las sanciones."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title2",
+      "art-7",
+      "Artículo 7. Régimen jurídico de las infraestructuras de"
     ]
   ],
   "ceee": [
@@ -85027,6 +85369,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "cerezas": [
@@ -88867,6 +89215,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "cervicales": [
@@ -88925,6 +89279,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-36",
       "Artículo 36. Clases de sanciones."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title14",
+      "art-125",
+      "Artículo 125."
     ]
   ],
   "centralizan": [
@@ -90543,6 +90903,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-44",
       "Artículo 44. Fomento de la actividad investigadora e in"
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title2",
+      "art-18",
+      "Artículo 18. Medidas en materia de servicios sociales."
     ]
   ],
   "cehopu": [
@@ -91129,6 +91495,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. El Sistema Universitario Valenciano."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "cerebrovascular": [
@@ -91157,6 +91529,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "cefaleas": [
@@ -91203,6 +91581,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "cervix": [
@@ -91211,6 +91595,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "cefaloraquideo": [
@@ -91547,6 +91937,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title12",
       "art-117",
       "Artículo 117. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "cefire": [
@@ -91991,6 +92387,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "celica": [
@@ -92023,6 +92425,20 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Cantabria 2/2014,"
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-25",
+      "Artículo 25. Supuestos de no sujeción y exenciones."
+    ]
+  ],
+  "cefalea": [
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ]
 };

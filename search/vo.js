@@ -12893,6 +12893,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-43",
       "Artículo 43. Prescripción."
+    ],
+    [
+      "BOE-A-2014-13629",
+      "title9",
+      "art-33",
+      "Artículo 33. Prescripción de las infracciones y sancion"
     ]
   ],
   "votado": [
@@ -13953,6 +13959,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title8",
       "art-124",
       "Artículo 124. Actos nulos."
+    ],
+    [
+      "BOE-A-2015-2743",
+      "title2",
+      "art-11",
+      "Artículo 11. Objeto de la consulta."
     ]
   ],
   "votada": [
@@ -16897,6 +16909,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-16",
       "Artículo 16. Establecimiento comercial no permanente."
+    ],
+    [
+      "BOE-A-2014-13367",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores de la acción exterior y"
     ]
   ],
   "volcanicas": [
@@ -17789,6 +17807,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales de actuación."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-76",
+      "Artículo 76. Calificación de las sanciones."
     ]
   ],
   "volado": [
@@ -18659,6 +18683,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title11",
       "art-204",
       "Artículo 204. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2014-9960",
+      "title2",
+      "art-25",
+      "Artículo 25. Medidas correctoras resultado de las inspe"
     ]
   ],
   "voluntarios": [
@@ -20567,6 +20597,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title13",
       "art-154",
       "Artículo 154. Resoluciones."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title2",
+      "art-17",
+      "Artículo 17. Campaña electoral."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title5",
+      "art-50",
+      "Artículo 50. Votación por medios electrónicos de forma "
     ]
   ],
   "votarse": [
@@ -21527,6 +21569,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-19",
       "Artículo 19. Ejercicio del voto."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title2",
+      "art-9",
+      "Artículo 9. Mesas electorales."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title3",
+      "art-31",
+      "Artículo 31. Infracciones con abuso del cargo."
     ]
   ],
   "volantes": [
@@ -24239,6 +24293,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-10",
       "Artículo 10. El Comité Ejecutivo."
+    ],
+    [
+      "BOE-A-2015-679",
+      "title1",
+      "art-9",
+      "Artículo 9. Comisión Permanente."
     ]
   ],
   "voluminosos": [
@@ -24733,6 +24793,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title8",
       "art-86",
       "Artículo 86. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title4",
+      "art-48",
+      "Artículo 48. Finalidad de la autorización ambiental int"
     ]
   ],
   "voltio": [
@@ -25195,6 +25267,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-16",
       "Artículo 16. Cumplimientos en torno a las instrucciones"
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title3",
+      "art-21",
+      "Artículo 21. Deberes respecto a la adecuación del esfue"
     ]
   ],
   "volviesen": [
@@ -26337,6 +26415,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-61",
       "Artículo 61. Evaluación de la calidad."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "voladizos": [

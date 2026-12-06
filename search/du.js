@@ -1927,6 +1927,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-22",
       "Artículo 22. Apoyo a la familia y a las personas cuidad"
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title4",
+      "art-25",
+      "Artículo 25. Apoyo a la familia y personas cuidadoras."
     ]
   ],
   "dure": [
@@ -3161,6 +3167,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-7",
       "Artículo 7. Organización administrativa."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title2",
+      "art-23",
+      "Artículo 23. Ámbito de aplicación y órgano ambiental co"
     ]
   ],
   "duplicidad": [
@@ -3949,6 +3961,48 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title6",
       "art-28",
       "Artículo 28. Relaciones con organizaciones e institucio"
+    ],
+    [
+      "BOE-A-2015-2743",
+      "title2",
+      "art-28",
+      "Artículo 28. Utilización de medios electrónicos."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-38",
+      "Artículo 38. La atención temprana."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title2",
+      "art-22",
+      "Artículo 22. Ámbito de aplicación y órgano ambiental co"
+    ],
+    [
+      "BOE-A-2015-468",
+      "title5",
+      "art-46",
+      "Artículo 46. Garantías del sistema de voto electrónico."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title3",
+      "art-15",
+      "Artículo 15. Competencias de la Comunidad Autónoma de A"
+    ],
+    [
+      "BOE-A-2014-11446",
+      "title1",
+      "art-3",
+      "Artículo 3. Informe de inexistencia de duplicidades."
+    ],
+    [
+      "BOE-A-2014-10706",
+      "title2",
+      "art-6",
+      "Artículo 6. Ejercicio, por las Entidades Locales, de co"
     ]
   ],
   "duplicidades": [
@@ -6363,6 +6417,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-13",
       "Artículo 13. Composición y elección."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-57",
+      "Artículo 57. Pleno de las cámaras."
+    ],
+    [
+      "BOE-A-2015-683",
+      "title1",
+      "art-11",
+      "Artículo 11. Duración del régimen de protección."
     ]
   ],
   "duradero": [
@@ -10385,6 +10451,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-14-duodecies",
       "Artículo 14 duodecies. Deducción por el cuidado de desc"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "duotricies": [
@@ -11599,6 +11671,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-10",
       "Artículo 10. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-12",
+      "Artículo 12. Tasa por prestaciones de servicios faculta"
     ]
   ],
   "duraran": [
@@ -12425,6 +12503,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-11",
       "Artículo 11. Modificación de la Ley de Cantabria 5/2014"
+    ],
+    [
+      "BOE-A-2015-2747",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 5/2001, de 5 de dici"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-44",
+      "Artículo 44."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title2",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "duplicadas": [
@@ -13145,6 +13241,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-73",
       "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title2",
+      "art-11",
+      "Artículo 11. Principios generales."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title4",
+      "art-42",
+      "Artículo 42. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2015-184",
+      "title3",
+      "art-30",
+      "Artículo 30. Finalidad y articulación de la participaci"
     ]
   ],
   "dudar": [
@@ -13721,6 +13835,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-32",
       "Artículo 32. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "duenos": [
@@ -14409,6 +14529,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title7",
       "art-193",
       "Artículo 193. Plazos para la solicitud de licencias."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-2",
+      "Artículo 2. Impuesto sobre la renta de las personas fís"
     ]
   ],
   "dudosos": [
@@ -15107,6 +15233,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title6",
       "art-89",
       "Artículo 89. Movilidad por razón del servicio."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title5",
+      "art-50",
+      "Artículo 50. Votación por medios electrónicos de forma "
     ]
   ],
   "dura": [
@@ -16897,6 +17029,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-5",
       "Artículo 5. Objetivos específicos."
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title6",
+      "art-30-bis",
+      "Artículo 30 bis. Títulos habilitantes y prestación del "
     ]
   ],
   "duque": [
@@ -17739,6 +17877,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title6",
       "art-28",
       "Artículo 28. Infracciones."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title13",
+      "art-96",
+      "Artículo 96. Infracciones en materia de abastecimiento,"
     ]
   ],
   "duraste": [

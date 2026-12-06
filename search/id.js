@@ -19651,6 +19651,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-42",
       "Artículo 42. Definición, contenido y aprobación."
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title3",
+      "art-16",
+      "Artículo 16. Identificación como perro de asistencia."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "idoneo": [
@@ -23893,6 +23905,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-11",
       "Artículo 11. Normas generales."
+    ],
+    [
+      "BOE-A-2015-682",
+      "title3",
+      "art-11",
+      "Artículo 11. Unidades de paisaje."
     ]
   ],
   "idiomas": [
@@ -26049,6 +26067,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title6",
       "art-125",
       "Artículo 125. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-11",
+      "Artículo 11. Exenciones y bonificaciones en tasas auton"
+    ],
+    [
+      "BOE-A-2015-472",
+      "title5",
+      "art-29",
+      "Artículo 29. Procedimiento de inspección."
     ]
   ],
   "identificador": [
@@ -29619,6 +29649,36 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-78",
       "Artículo 78. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-4",
+      "Artículo 4. Derecho de acceso al entorno."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title3",
+      "art-15",
+      "Artículo 15. Acreditación e identificación de los perro"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title2",
+      "art-21",
+      "Artículo 21. Definiciones."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title4",
+      "art-58",
+      "Artículo 58. Determinación de los sujetos responsables "
+    ],
+    [
+      "BOE-A-2015-186",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "identificandose": [
@@ -30633,6 +30693,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-73",
       "Artículo 73. Derecho a la protección eficaz en materia "
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho de los pacientes al tratamiento de"
     ]
   ],
   "ideales": [
@@ -31381,6 +31447,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-8",
       "Artículo 8. Competencias de la Administración autonómic"
+    ],
+    [
+      "BOE-A-2015-682",
+      "title3",
+      "art-16",
+      "Artículo 16. Estudios de paisaje."
     ]
   ],
   "identification": [
@@ -31891,6 +31963,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-32",
       "Artículo 32. Pluralismo democrático y derecho de acceso"
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-9",
+      "Artículo 9. Pluralismo y derecho de acceso."
     ]
   ],
   "ideologia": [
@@ -32619,6 +32697,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores del Sistema Público de "
+    ],
+    [
+      "BOE-A-2015-2743",
+      "title2",
+      "art-6",
+      "Artículo 6. El Registro de participación en consultas p"
     ]
   ],
   "identificarlas": [
@@ -32737,6 +32821,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "articulo-cuarto-puesta-en-servicio-de-instalaciones-y-establ",
       "Artículo cuarto. Puesta en servicio de instalaciones y "
+    ],
+    [
+      "BOE-A-2014-8899",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones generales de la seguridad indus"
     ]
   ],
   "identificarlos": [
@@ -33235,6 +33325,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-16",
       "Artículo 16. Identificación de los perros de asistencia"
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title3",
+      "art-16",
+      "Artículo 16. Identificación como perro de asistencia."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title3",
+      "art-15",
+      "Artículo 15. Acreditación e identificación de los perro"
     ]
   ],
   "idem": [
@@ -33621,6 +33723,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-7",
       "Artículo 7. Banco de Datos de la Naturaleza."
+    ],
+    [
+      "BOE-A-2015-1114",
+      "title2",
+      "art-32",
+      "Artículo 32. Información en materia de ordenación del t"
     ]
   ],
   "idechg": [
@@ -34215,6 +34323,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-33",
       "Artículo 33. Deber de intervención."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "identificarles": [
@@ -34321,6 +34435,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title7",
       "art-85",
       "Artículo 85. Propuesta de adopción de medidas provision"
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title4",
+      "art-62",
+      "Artículo 62. Archivo de actuaciones previas."
     ]
   ],
   "idos": [

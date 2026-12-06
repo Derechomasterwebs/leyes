@@ -32,5 +32,21 @@ window.BOE_SEARCH_SHARDS["j0"] = {
       "art-5",
       "Artículo 5. Características de la receta médica oficial"
     ]
+  ],
+  "j09": [
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ]
+  ],
+  "j05": [
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ]
   ]
 };

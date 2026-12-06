@@ -4271,6 +4271,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title3",
       "art-12",
       "Artículo 12. Seguimiento de los planes de inversión y c"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "onr": [
@@ -5077,6 +5083,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de cobertura."
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de cobertura."
     ]
   ],
   "ondeara": [
@@ -5717,6 +5729,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title5",
       "art-121",
       "Artículo 121. Modificación de la Ley 15/2002, de 1 de j"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-1",
+      "Artículo 1. Arán."
     ]
   ],
   "onza": [

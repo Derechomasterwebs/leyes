@@ -1269,6 +1269,12 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title6",
       "art-72",
       "Artículo 72. Responsabilidad."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title5",
+      "art-51",
+      "Artículo 51. Modificación del artículo 19 bis de la Ley"
     ]
   ],
   "yacente": [
@@ -1391,6 +1397,12 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title4",
       "art-150",
       "Artículo 150. Denuncia."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title5",
+      "art-54",
+      "Artículo 54. Creación del artículo 19 quinquies de la L"
     ]
   ],
   "yacimiento": [

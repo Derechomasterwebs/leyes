@@ -117,6 +117,12 @@ window.BOE_SEARCH_SHARDS["vt"] = {
       "title1",
       "art-3",
       "Artículo 3. Identificación de los vehículos que prestan"
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title6",
+      "art-30-bis",
+      "Artículo 30 bis. Títulos habilitantes y prestación del "
     ]
   ]
 };

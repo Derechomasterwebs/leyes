@@ -1529,6 +1529,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "ambiente": [
@@ -13173,6 +13179,48 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-6",
+      "Artículo 6. Autonomía y posición institucional."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificaciones al régimen de suelos rústic"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title2",
+      "art-36",
+      "Artículo 36. Consultas previas y documentos de referenc"
+    ],
+    [
+      "BOE-A-2015-186",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title2",
+      "art-14",
+      "Artículo 14. Consultas previas y elaboración del docume"
+    ],
+    [
+      "BOE-A-2015-186",
+      "title2",
+      "art-15",
+      "Artículo 15. Estudio ambiental estratégico."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title2",
+      "art-25",
+      "Artículo 25. Consultas previas de carácter potestativo."
     ]
   ],
   "ampliando": [
@@ -13463,6 +13511,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-1",
       "Artículo 1. Ley 7/2007, de 9 de julio, de Gestión Integ"
+    ],
+    [
+      "BOE-A-2015-186",
+      "title2",
+      "art-20",
+      "Artículo 20. Vigencia de la declaración ambiental estra"
     ]
   ],
   "amistad": [
@@ -15197,6 +15251,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-2",
       "Artículo 2. Registro electrónico de comunicaciones de l"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "ampliaciones": [
@@ -16263,6 +16323,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-25",
       "Artículo 25. Investigación en salud mental."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-11",
+      "Artículo 11. Fomento del crecimiento compacto."
     ]
   ],
   "ambulancias": [
@@ -17121,6 +17187,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-40",
       "Artículo 40. Igualdad de oportunidades en el acceso al "
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-9",
+      "Artículo 9. Bonificación del 50 % en la cuota de los im"
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-11",
+      "Artículo 11. Exenciones y bonificaciones en tasas auton"
+    ],
+    [
+      "BOE-A-2015-184",
+      "title4",
+      "art-34",
+      "Artículo 34. Funciones del titular de la consejería com"
     ]
   ],
   "amarillo": [
@@ -17447,6 +17531,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-45",
       "Artículo 45. De la seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-7",
+      "Artículo 7. Bandera, escudo, fiesta e himno."
     ]
   ],
   "ampara": [
@@ -18097,6 +18187,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-25",
       "Artículo 25. Título habilitante."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-4",
+      "Artículo 4. Derecho de acceso al entorno."
     ]
   ],
   "ampliarse": [
@@ -21849,6 +21945,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-2",
       "Artículo 2. Modificación de la Ley 7/2006, de 2 de octu"
+    ],
+    [
+      "BOE-A-2014-13369",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del Texto Refundido de las Dis"
     ]
   ],
   "amortizaciones": [
@@ -25935,6 +26037,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-1",
       "Artículo 1. Ley 7/2007, de 9 de julio, de Gestión Integ"
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title5",
+      "art-55",
+      "Artículo 55. Creación del artículo 22 bis de la Ley 5/2"
+    ],
+    [
+      "BOE-A-2015-184",
+      "title3",
+      "art-30",
+      "Artículo 30. Finalidad y articulación de la participaci"
+    ],
+    [
+      "BOE-A-2014-9898",
+      "title2",
+      "art-18",
+      "Artículo 18. Garantías para la participación de la ciud"
     ]
   ],
   "amortizada": [
@@ -26403,6 +26523,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-24",
       "Artículo 24. Fianza en arrendamientos urbanos."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-37",
+      "Artículo 37. Viviendas de uso turístico."
     ]
   ],
   "ambulatoria": [
@@ -26681,6 +26807,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "amparado": [
@@ -27535,6 +27667,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-21",
       "Artículo 21. Establecimientos de venta. Criadores."
+    ],
+    [
+      "BOE-A-2014-9898",
+      "title2",
+      "art-12",
+      "Artículo 12. Protección de datos personales."
     ]
   ],
   "amparara": [
@@ -30085,6 +30223,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-54",
       "Artículo 54. Señalización de la RANP."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-12",
+      "Artículo 12. Tasa por prestaciones de servicios faculta"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-8",
+      "Artículo 8. Instrumentos de ordenación de los recursos "
     ]
   ],
   "amarres": [
@@ -30225,6 +30375,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-32",
       "Artículo 32. Servicios portuarios."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "ambulante": [
@@ -32057,6 +32213,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title10",
       "art-64",
       "Artículo 64. Medidas de promoción y protección."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-45",
+      "Artículo 45. Medidas de promoción y protección."
     ]
   ],
   "amateur": [
@@ -35459,6 +35621,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-9",
       "Artículo 9. Educación para la salud."
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title2",
+      "art-11",
+      "Artículo 11. Sector público."
     ]
   ],
   "ambulatorio": [
@@ -35755,6 +35923,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-21",
       "Artículo 21. Actuaciones de asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title2",
+      "art-19",
+      "Artículo 19. Medidas en materia de servicios sanitarios"
     ]
   ],
   "amistosos": [
@@ -36259,6 +36433,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-39",
       "Artículo 39. Requisitos para realizar ventas de saldos."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-73",
+      "Artículo 73. Sección comerciantes ambulantes."
     ]
   ],
   "amparar": [
@@ -37477,6 +37657,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-9",
       "Artículo 9. Reuniones sociales."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title2",
+      "art-19",
+      "Artículo 19. Participación ciudadana."
     ]
   ],
   "amiotrofica": [
@@ -41853,6 +42039,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title9",
       "art-113",
       "Artículo 113. Sanciones."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title4",
+      "art-47",
+      "Artículo 47. Graduación de las sanciones."
     ]
   ],
   "ampliarlas": [
@@ -42137,6 +42329,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "amarra": [
@@ -43149,6 +43347,78 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-1",
       "Artículo 1. Ley 7/2007, de 9 de julio, de Gestión Integ"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title2",
+      "art-21",
+      "Artículo 21. Definiciones."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title2",
+      "art-26",
+      "Artículo 26. Documento ambiental estratégico."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title3",
+      "art-47",
+      "Artículo 47. Colaborador con el medio físico."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title1",
+      "art-5",
+      "Artículo 5. Regímenes de intervención administrativa am"
+    ],
+    [
+      "BOE-A-2015-186",
+      "title2",
+      "art-15",
+      "Artículo 15. Estudio ambiental estratégico."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title2",
+      "art-37",
+      "Artículo 37. Evaluación de impacto ambiental simplifica"
+    ],
+    [
+      "BOE-A-2015-186",
+      "title3",
+      "art-42",
+      "Artículo 42. Proyectos sometidos a evaluación ambiental"
+    ],
+    [
+      "BOE-A-2015-186",
+      "title3",
+      "art-43",
+      "Artículo 43. Órgano ambiental competente."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title5",
+      "art-78",
+      "Artículo 78. Calificación ambiental."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title8",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title8",
+      "art-105",
+      "Artículo 105. Infracciones graves."
     ]
   ],
   "amplificacion": [
@@ -45709,6 +45979,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-16",
       "Artículo 16. Investigación sobre la Dehesa."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title3",
+      "art-21",
+      "Artículo 21. Fomento de las asociaciones de consumidore"
     ]
   ],
   "amansado": [
@@ -46061,6 +46337,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-15",
       "Artículo 15. Relación entre las personas voluntarias y "
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title3",
+      "art-18",
+      "Artículo 18. Principios generales."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title3",
+      "art-27",
+      "Artículo 27. Fomento del Sistema Arbitral de Consumo."
     ]
   ],
   "amputaciones": [
@@ -46101,6 +46389,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "ampliarla": [
@@ -46201,6 +46495,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-19",
       "Artículo 19. Pérdida de la condición de perro de asiste"
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title3",
+      "art-18",
+      "Artículo 18. Pérdida de la condición de perro de asiste"
     ]
   ],
   "amortiguamiento": [
@@ -46389,6 +46689,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-9",
       "Artículo 9. Integración y calidad paisajísticas."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title3",
+      "art-42",
+      "Artículo 42. Proyectos sometidos a evaluación ambiental"
     ]
   ],
   "americanos": [
@@ -47069,6 +47381,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-150",
       "Artículo 150. Cuotas."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-12",
+      "Artículo 12. Tasa por prestaciones de servicios faculta"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-62",
+      "Artículo 62. Patrimonio y recursos naturales."
     ]
   ],
   "amoldarlo": [
@@ -47345,6 +47669,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "am0409": [
@@ -47417,6 +47747,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title29",
       "art-29-9",
       "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "am0403": [
@@ -47439,6 +47775,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title29",
       "art-29-12",
       "Artículo 29.1-12 Cuota íntegra por otros conceptos."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "am0301": [
@@ -47461,6 +47803,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title29",
       "art-29-9",
       "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "am0402": [
@@ -47507,6 +47855,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title29",
       "art-29-12",
       "Artículo 29.1-12 Cuota íntegra por otros conceptos."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "am0421": [
@@ -47531,6 +47885,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title29",
       "art-29-9",
       "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "am0405": [
@@ -47587,6 +47947,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title29",
       "art-29-9",
       "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "am0413": [
@@ -47667,6 +48033,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "amniocentesis": [
@@ -47697,6 +48069,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "amniotica": [
@@ -47875,6 +48253,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title9",
       "art-71",
       "Artículo 71. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-35",
+      "Artículo 35. Infracciones graves."
     ]
   ],
   "ampararle": [
@@ -48103,6 +48487,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-22",
       "Artículo 22. Procedimiento para la gestión de la biomas"
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title4",
+      "art-46",
+      "Artículo 46. Los archivos de los ayuntamientos."
     ]
   ],
   "amontonados": [
@@ -48367,6 +48757,70 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ]
+  ],
+  "am402": [
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-11",
+      "Artículo 11."
+    ]
+  ],
+  "am0419": [
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-11",
+      "Artículo 11."
+    ]
+  ],
+  "am403": [
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-11",
+      "Artículo 11."
+    ]
+  ],
+  "am407": [
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-11",
+      "Artículo 11."
+    ]
+  ],
+  "am406": [
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-11",
+      "Artículo 11."
+    ]
+  ],
+  "am0416": [
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-11",
+      "Artículo 11."
+    ]
+  ],
+  "am0417": [
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-11",
+      "Artículo 11."
+    ]
+  ],
+  "am0420": [
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ]
 };

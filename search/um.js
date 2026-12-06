@@ -2061,6 +2061,12 @@ window.BOE_SEARCH_SHARDS["um"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "umbilicales": [

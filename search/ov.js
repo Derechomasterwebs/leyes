@@ -915,6 +915,12 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-11",
+      "Artículo 11. Exenciones y bonificaciones en tasas auton"
     ]
   ],
   "ovalos": [
@@ -1111,6 +1117,12 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "oviductos": [
@@ -1517,6 +1529,12 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title5",
       "art-18",
       "Artículo 18. Composición del Consejo de Comunidades Ast"
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-24",
+      "Artículo 24. Composición."
     ]
   ],
   "overa": [
@@ -2227,6 +2245,12 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title3",
       "art-5",
       "Artículo 5. Deducciones en la cuota íntegra autonómica "
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-2",
+      "Artículo 2. Impuesto sobre la renta de las personas fís"
     ]
   ],
   "overnight": [
@@ -2423,6 +2447,12 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "ovulares": [

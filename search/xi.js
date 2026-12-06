@@ -1467,6 +1467,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title13",
       "art-133",
       "Artículo 133. Concurrencia de responsabilidades discipl"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-7",
+      "Artículo 7. Bandera, escudo, fiesta e himno."
     ]
   ],
   "xiii": [

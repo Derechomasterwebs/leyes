@@ -17259,6 +17259,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-19",
       "Artículo 19. Control de las condiciones de accesibilida"
+    ],
+    [
+      "BOE-A-2014-13629",
+      "title7",
+      "art-22",
+      "Artículo 22. Control de las condiciones de accesibilida"
     ]
   ],
   "ajo": [

@@ -307,6 +307,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-66",
+      "Artículo 66. Comercio y consumo."
     ]
   ],
   "ferroviarias": [
@@ -9085,6 +9091,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title10",
       "art-152",
       "Artículo 152. Ámbito disciplinario."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title7",
+      "art-82",
+      "Artículo 82."
     ]
   ],
   "federacion": [
@@ -14817,6 +14829,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2015-2743",
+      "title2",
+      "art-36",
+      "Artículo 36. Recogida de firmas."
     ]
   ],
   "ferial": [
@@ -15241,6 +15259,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-74",
+      "Artículo 74. Ferias de oportunidades."
     ]
   ],
   "ferroviarios": [
@@ -18253,6 +18277,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title2",
+      "art-6",
+      "Artículo 6. Base imponible."
     ]
   ],
   "fecundado": [
@@ -19177,6 +19207,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones generales."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-14",
+      "Artículo 14. Supuestos de no sujeción."
     ]
   ],
   "fermentada": [
@@ -21817,6 +21853,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-74",
       "Artículo 74. Actividad física y deportes."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-21",
+      "Artículo 21. Aseos."
     ]
   ],
   "federativa": [
@@ -23689,6 +23731,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title10",
       "art-158",
       "Artículo 158. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title7",
+      "art-82",
+      "Artículo 82."
     ]
   ],
   "federativo": [
@@ -25739,6 +25787,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "fehacientes": [
@@ -30059,6 +30113,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-44",
       "Artículo 44. Gestión de los créditos correspondientes a"
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-16",
+      "Artículo 16. Tasa por levantamiento de acta de no inici"
     ]
   ],
   "feaga": [
@@ -36217,6 +36277,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "fevi": [
@@ -36406,6 +36472,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
     ],
     [
       "BOE-A-2017-11508",
+      "title2",
+      "art-9",
+      "Artículo 9. Limitaciones del derecho de acceso al entor"
+    ],
+    [
+      "BOE-A-2015-2339",
       "title2",
       "art-9",
       "Artículo 9. Limitaciones del derecho de acceso al entor"

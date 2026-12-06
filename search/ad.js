@@ -29499,6 +29499,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title7",
       "art-91",
       "Artículo 91. Promoción del acceso a la función pública "
+    ],
+    [
+      "BOE-A-2014-13185",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y naturaleza."
     ]
   ],
   "adscritos": [
@@ -43061,6 +43067,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-35",
       "Artículo 35. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "adicion": [
@@ -44727,6 +44739,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-55",
+      "Artículo 55. Enseñanza."
     ]
   ],
   "admisible": [
@@ -55761,6 +55779,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-11",
       "Artículo 11. Coordinación en los transportes urbanos."
+    ],
+    [
+      "BOE-A-2015-472",
+      "title3",
+      "art-14",
+      "Artículo 14. Funciones de supervisión."
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-32",
+      "Artículo 32. Estabilidad presupuestaria y sostenibilida"
     ]
   ],
   "adquiere": [
@@ -65847,6 +65877,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-3",
       "Artículo 3. Conflictos objeto de mediación social y fam"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title2",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "adquirido": [
@@ -71581,6 +71617,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-34",
       "Artículo 34. Ordenación."
+    ],
+    [
+      "BOE-A-2014-8899",
+      "title1",
+      "art-7",
+      "Artículo 7. Los agentes de la seguridad industrial."
     ]
   ],
   "adjudicara": [
@@ -74661,6 +74703,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-18",
       "Artículo 18. Técnicos profesionales."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title8",
+      "art-54",
+      "Artículo 54. Modificación, actualización y revisión de "
     ]
   ],
   "adaptarlos": [
@@ -79323,6 +79371,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-61",
       "Artículo 61. Identificación de las funciones y tareas c"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title4",
+      "art-24",
+      "Artículo 24. Patrimonio."
     ]
   ],
   "adjudicador": [
@@ -83907,6 +83961,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title9",
       "art-128",
       "Artículo 128. Adscripción provisional."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title15",
+      "art-129",
+      "Artículo 129."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title16",
+      "art-134",
+      "Artículo 134."
     ]
   ],
   "aduaneras": [
@@ -84413,6 +84479,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title2",
+      "art-10",
+      "Artículo 10. Actuaciones administrativas."
     ]
   ],
   "adicionados": [
@@ -93625,6 +93697,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-14",
       "Artículo 14. Sistemas de adjudicación de viviendas."
+    ],
+    [
+      "BOE-A-2015-683",
+      "title4",
+      "art-20",
+      "Artículo 20. Adjudicación de viviendas protegidas."
+    ],
+    [
+      "BOE-A-2014-8899",
+      "title4",
+      "art-20",
+      "Artículo 20. Actividad de verificación de instalaciones"
     ]
   ],
   "adjudicatario": [
@@ -99143,6 +99227,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-47",
       "Artículo 47. Creación de la Red Cultural de Salas de Ci"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-57",
+      "Artículo 57. Pleno de las cámaras."
     ]
   ],
   "adecue": [
@@ -99849,6 +99939,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-1",
       "Artículo 1. Concepto."
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "administren": [
@@ -100295,6 +100391,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-9",
       "Artículo 9. Modificación de la Ley 5/2007, de 19 de abr"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-29",
+      "Artículo 29. Tasaciones, valoraciones e informes técnic"
     ]
   ],
   "admitir": [
@@ -102131,6 +102233,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-43",
       "Artículo 43. Colaboración con la Comunidad Autónoma en "
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title13",
+      "art-105",
+      "Artículo 105."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-9",
+      "Artículo 9. Planeamiento general municipal. Objeto, det"
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title2",
+      "art-8",
+      "Artículo 8. Adjudicación de licencias de taxi."
     ]
   ],
   "admitirse": [
@@ -103785,6 +103905,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-17",
       "Artículo 17. Arbitraje, mediación y acciones de cesació"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-57",
+      "Artículo 57. Pleno de las cámaras."
     ]
   ],
   "admisibles": [
@@ -108917,6 +109043,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-14",
       "Artículo 14. De la creación, modificación y extinción d"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-5",
+      "Artículo 5. Disposiciones formales y procedimentales."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-22",
+      "Artículo 22. Colaboración de los profesionales."
     ]
   ],
   "adaptan": [
@@ -110407,6 +110545,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2015-1114",
+      "title2",
+      "art-27",
+      "Artículo 27. Información de las obras públicas."
     ]
   ],
   "adjudiquen": [
@@ -110841,6 +110985,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title7",
       "art-38",
       "Artículo 38. Objeto y funciones."
+    ],
+    [
+      "BOE-A-2014-13369",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del Texto Refundido de las Dis"
     ]
   ],
   "adjudicar": [
@@ -112621,6 +112771,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-142",
       "Artículo 142. Autoadjudicación de bienes por el cónyuge"
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-27",
+      "Artículo 27. Reserva de viviendas accesibles."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title4",
+      "art-65",
+      "Artículo 65. Reserva adicional de viviendas para person"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title18",
+      "art-139",
+      "Artículo 139."
     ]
   ],
   "adquirente": [
@@ -117893,6 +118061,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-21",
       "Artículo 21. Competencia sancionadora y procedimiento."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-31",
+      "Artículo 31. Vinculación a los fines de los bienes y de"
     ]
   ],
   "adjuntara": [
@@ -122015,6 +122189,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-44",
       "Artículo 44. Advertencia previa."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title4",
+      "art-58",
+      "Artículo 58. Determinación de los sujetos responsables "
+    ],
+    [
+      "BOE-A-2015-1114",
+      "title3",
+      "art-39",
+      "Artículo 39. Acceso parcial."
+    ],
+    [
+      "BOE-A-2014-13629",
+      "title9",
+      "art-32",
+      "Artículo 32. Administración y órganos competentes."
     ]
   ],
   "admitieran": [
@@ -123597,6 +123789,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-10",
       "Artículo 10. Calendario y horario."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title9",
+      "art-56",
+      "Artículo 56. Régimen jurídico de las obras de interés d"
     ]
   ],
   "adecuan": [
@@ -125219,6 +125417,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-31",
       "Artículo 31. De las zonas no cinegéticas."
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title2",
+      "art-11",
+      "Artículo 11. Especificidades del ejercicio del derecho "
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-7",
+      "Artículo 7. Ejercicio de los derechos de las personas u"
     ]
   ],
   "adaptadores": [
@@ -126809,6 +127019,30 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title8",
       "art-86",
       "Artículo 86. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title2",
+      "art-7",
+      "Artículo 7. Deber general de seguridad."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-6",
+      "Artículo 6. Elaboración, aprobación y efectos de los pl"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-10",
+      "Artículo 10. Planeamiento general municipal. Formulació"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-11",
+      "Artículo 11. Elaboración y aprobación de los planes par"
     ]
   ],
   "administracionespublicas": [
@@ -130537,6 +130771,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title13",
       "art-151",
       "Artículo 151. Sesiones y demás actuaciones del Pleno y "
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title2",
+      "art-14",
+      "Artículo 14. Actuaciones administrativas."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-52",
+      "Artículo 52. Reserva de contratos a centros especiales "
     ]
   ],
   "adultas": [
@@ -136829,6 +137075,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-11",
       "Artículo 11. Coordinación en los transportes urbanos."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title7",
+      "art-99",
+      "Artículo 99. Denuncia de deficiencias en funcionamiento"
+    ],
+    [
+      "BOE-A-2014-9960",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de los titulares."
+    ],
+    [
+      "BOE-A-2014-9960",
+      "title2",
+      "art-25",
+      "Artículo 25. Medidas correctoras resultado de las inspe"
     ]
   ],
   "advirtiere": [
@@ -137903,6 +138167,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-34",
       "Artículo 34. Criterios generales de intervención sobre "
+    ],
+    [
+      "BOE-A-2015-468",
+      "title5",
+      "art-46",
+      "Artículo 46. Garantías del sistema de voto electrónico."
     ]
   ],
   "adolezcan": [
@@ -139257,6 +139527,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-6",
       "Artículo 6. Modificación de la Ley 2/2015, de 29 de abr"
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title4",
+      "art-49",
+      "Artículo 49. Tramitación y resolución del recurso extra"
     ]
   ],
   "adjudico": [
@@ -139915,6 +140191,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-68",
       "Artículo 68. Creación y estatutos."
+    ],
+    [
+      "BOE-A-2014-13367",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-13367",
+      "title4",
+      "art-31",
+      "Artículo 31. Delegaciones del Gobierno en el exterior."
+    ],
+    [
+      "BOE-A-2014-13367",
+      "title4",
+      "art-32",
+      "Artículo 32. Oficinas sectoriales del Gobierno en el ex"
     ]
   ],
   "adoptarla": [
@@ -141159,6 +141453,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title8",
       "art-86",
       "Artículo 86. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2014-9960",
+      "title2",
+      "art-18",
+      "Artículo 18. Deber de información."
     ]
   ],
   "aducidas": [
@@ -143843,6 +144143,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title13",
       "art-147",
       "Artículo 147. Funciones de la secretaría."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title18",
+      "art-145",
+      "Artículo 145."
     ]
   ],
   "admisiones": [
@@ -144899,6 +145205,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-11",
       "Artículo 11. Fundaciones en proceso de inscripción."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-9",
+      "Artículo 9. Planeamiento general municipal. Objeto, det"
+    ],
+    [
+      "BOE-A-2015-184",
+      "title2",
+      "art-15",
+      "Artículo 15. Información sobre relaciones con los ciuda"
     ]
   ],
   "administradas": [
@@ -145273,6 +145591,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-35",
       "Artículo 35. Régimen jurídico del servicio público."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title13",
+      "art-106",
+      "Artículo 106. Denuncias."
     ]
   ],
   "adhiera": [
@@ -148973,6 +149303,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-71",
       "Artículo 71. Transmisión de aportaciones."
+    ],
+    [
+      "BOE-A-2014-13629",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas de acción positiva en la edificació"
     ]
   ],
   "adeude": [
@@ -150157,6 +150493,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios y criterios de la rehabilitación"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-16",
+      "Artículo 16. Sistemas territoriales ambientales vincula"
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-5",
+      "Artículo 5. Actuaciones de rehabilitación, regeneración"
     ]
   ],
   "adicionen": [
@@ -150247,6 +150595,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-39",
       "Artículo 39. Reconocimiento de obligaciones."
+    ],
+    [
+      "BOE-A-2014-11446",
+      "title1",
+      "art-3",
+      "Artículo 3. Informe de inexistencia de duplicidades."
     ]
   ],
   "aduzca": [
@@ -151421,6 +151775,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-40",
       "Artículo 40. Liquidación de los presupuestos."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-73",
+      "Artículo 73. Sección comerciantes ambulantes."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-74",
+      "Artículo 74. Ferias de oportunidades."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title2",
+      "art-16",
+      "Artículo 16. Organización de las elecciones"
     ]
   ],
   "aditivo": [
@@ -152001,6 +152373,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-52",
       "Artículo 52. Observatorio sobre Drogas y adicción a las"
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title4",
+      "art-42",
+      "Artículo 42. Clasificación de las infracciones."
     ]
   ],
   "adictivo": [
@@ -154939,6 +155317,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-15",
       "Artículo 15. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-34",
+      "Artículo 34. Información y orientación."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title9",
+      "art-62",
+      "Artículo 62. Sistemas de gestión comarcal del agua de u"
     ]
   ],
   "aditividad": [
@@ -155015,6 +155405,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "adheriran": [
@@ -156181,6 +156577,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title7",
       "art-91",
       "Artículo 91. Promoción del acceso a la función pública "
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-25",
+      "Artículo 25. Información y señalización."
+    ],
+    [
+      "BOE-A-2014-13629",
+      "title4",
+      "art-10",
+      "Artículo 10. Condiciones de accesibilidad a la comunica"
     ]
   ],
   "adaptandolas": [
@@ -156899,6 +157307,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-21",
       "Artículo 21. Integrantes."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-12",
+      "Artículo 12. Promoción de la salud y prevención de las "
     ]
   ],
   "adverbios": [
@@ -157357,6 +157771,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-39",
       "Artículo 39. Elementos conmemorativos y actos contrario"
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-5",
+      "Artículo 5. Actuaciones de rehabilitación, regeneración"
     ]
   ],
   "adeudarseles": [
@@ -158301,6 +158721,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-33",
       "Artículo 33. Medidas de protección a los deportistas en"
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title4",
+      "art-42",
+      "Artículo 42. Clasificación de las infracciones."
     ]
   ],
   "adelantado": [
@@ -158669,6 +159095,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "adiciona": [
@@ -159313,6 +159745,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-11",
       "Artículo 11. Modificación de la Ley 9/2014, de 1 de oct"
+    ],
+    [
+      "BOE-A-2014-13369",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del Texto Refundido de las Dis"
     ]
   ],
   "adenda": [
@@ -159447,6 +159885,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-8",
       "Artículo 8. Adaptación de convenios, acuerdos y demás i"
+    ],
+    [
+      "BOE-A-2014-10706",
+      "title4",
+      "art-10",
+      "Artículo 10. Convenios y consorcios."
     ]
   ],
   "adolecen": [
@@ -159691,6 +160135,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-23",
       "Artículo 23. Información de los convenios, encomiendas "
+    ],
+    [
+      "BOE-A-2015-1114",
+      "title2",
+      "art-29",
+      "Artículo 29. Información de los convenios y encomiendas"
     ]
   ],
   "adopciones": [
@@ -160191,6 +160641,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title7",
       "art-32",
       "Artículo 32. Divulgación, educación y formación."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "administrada": [
@@ -160557,6 +161013,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "advirtiendoseles": [
@@ -162703,6 +163165,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-31",
       "Artículo 31. De las zonas no cinegéticas."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-7",
+      "Artículo 7. Ejercicio de los derechos de las personas u"
     ]
   ],
   "adeudables": [
@@ -162899,6 +163367,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de perros de asistencia."
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de perro de asistencia."
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title1",
+      "art-4",
+      "Artículo 4. Tipología."
     ]
   ],
   "adriana": [
@@ -163831,6 +164311,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-68",
+      "Artículo 68. Fase de liquidación de las cámaras."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title14",
+      "art-125",
+      "Artículo 125."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title10",
+      "art-70",
+      "Artículo 70. Concesiones de uso de aguas."
     ]
   ],
   "adic": [
@@ -164631,6 +165129,54 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-17",
       "Artículo 17. Obligaciones."
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title2",
+      "art-14",
+      "Artículo 14. Obligaciones."
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title3",
+      "art-15",
+      "Artículo 15. Reconocimiento."
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title3",
+      "art-18",
+      "Artículo 18. Pérdida de la condición de perro de asiste"
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title3",
+      "art-13",
+      "Artículo 13. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title3",
+      "art-14",
+      "Artículo 14. Adquisición y reconocimiento de la condici"
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title3",
+      "art-18",
+      "Artículo 18. Pérdida de la condición de perro de asiste"
     ]
   ],
   "adelgazantes": [
@@ -164889,6 +165435,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-37",
       "Artículo 37. Autorización de usos provisionales."
+    ],
+    [
+      "BOE-A-2015-683",
+      "title7",
+      "art-46",
+      "Artículo 46. Reposición de la situación alterada."
     ]
   ],
   "advertirles": [
@@ -165003,6 +165555,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-8",
       "Artículo 8. Objetivo de las actuaciones edificatorias."
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title2",
+      "art-18",
+      "Artículo 18. Medidas en materia de servicios sociales."
     ]
   ],
   "adsorber": [
@@ -165117,6 +165675,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-79",
       "Artículo 79. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title4",
+      "art-46",
+      "Artículo 46. Sanciones accesorias."
     ]
   ],
   "admitirla": [
@@ -166495,6 +167059,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-9-2010-de-23-de-diciem",
       "Artículo único. Modificación de la Ley 9/2010, de 23 de"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-16",
+      "Artículo 16. Sistemas territoriales ambientales vincula"
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos para la creación."
     ]
   ],
   "adherir": [
@@ -166937,6 +167513,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-63",
       "Artículo 63. Tasa por ocupación privativa."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title4",
+      "art-29",
+      "Artículo 29. Modificación de la legislación sobre ruido"
     ]
   ],
   "adscricpion": [
@@ -167271,6 +167853,48 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-3",
       "Artículo 3. Ley 9/2010, de 30 de julio, de Aguas de And"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title4",
+      "art-19",
+      "Artículo 19. Funciones del Instituto Aragonés del Agua."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title5",
+      "art-32",
+      "Artículo 32. Municipios."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title5",
+      "art-33",
+      "Artículo 33. Comarcas."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title9",
+      "art-62",
+      "Artículo 62. Sistemas de gestión comarcal del agua de u"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title9",
+      "art-64",
+      "Artículo 64. Garantía para la prestación de los servici"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title13",
+      "art-96",
+      "Artículo 96. Infracciones en materia de abastecimiento,"
     ]
   ],
   "adiposos": [
@@ -168909,6 +169533,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-30",
       "Artículo 30. Anotaciones de los asientos."
+    ],
+    [
+      "BOE-A-2015-2743",
+      "title2",
+      "art-36",
+      "Artículo 36. Recogida de firmas."
     ]
   ],
   "adscribirsele": [
@@ -169729,6 +170359,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones de las personas usuarias, per"
     ]
   ],
   "admitirlas": [
@@ -169907,6 +170543,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-13",
       "Artículo 13. Obligaciones de las personas usuarias, per"
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones de las personas usuarias, per"
     ]
   ],
   "adsg": [
@@ -171061,6 +171703,54 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-17",
       "Artículo 17. Obligaciones."
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho de acceso de los adiestradores y a"
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title2",
+      "art-14",
+      "Artículo 14. Obligaciones."
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title3",
+      "art-16",
+      "Artículo 16. Identificación como perro de asistencia."
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title4",
+      "art-27",
+      "Artículo 27. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho de acceso al entorno de los adiest"
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones de las personas usuarias, per"
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title4",
+      "art-26",
+      "Artículo 26. Clasificación de las infracciones."
     ]
   ],
   "administrarlos": [
@@ -171355,6 +172045,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-11",
       "Artículo 11. Capacitación profesional de adiestrador o "
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title1",
+      "art-6",
+      "Artículo 6. Centros de adiestramiento."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title4",
+      "art-26",
+      "Artículo 26. Clasificación de las infracciones."
     ]
   ],
   "adjudicandolos": [
@@ -171671,6 +172379,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-11",
       "Artículo 11. Capacitación profesional de adiestrador o "
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title4",
+      "art-26",
+      "Artículo 26. Clasificación de las infracciones."
     ]
   ],
   "adultez": [
@@ -171849,6 +172569,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "adrenal": [
@@ -171879,6 +172605,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "adenosina": [
@@ -172098,6 +172830,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
     ],
     [
       "BOE-A-2017-11508",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-2339",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -172397,6 +173135,14 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-32",
       "Artículo 32. Incorporación social."
+    ]
+  ],
+  "adjuntarsela": [
+    [
+      "BOE-A-2015-184",
+      "title2",
+      "art-27",
+      "Artículo 27. Formalización del acceso a la información "
     ]
   ]
 };

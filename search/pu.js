@@ -26469,6 +26469,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-27",
       "Artículo 27. Disposición general"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-60",
+      "Artículo 60. Ingresos de las cámaras."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title5",
+      "art-55",
+      "Artículo 55. Creación del artículo 22 bis de la Ley 5/2"
     ]
   ],
   "publicado": [
@@ -30035,6 +30047,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-37",
       "Artículo 37. Personas responsables."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title9",
+      "art-91",
+      "Artículo 91."
     ]
   ],
   "pura": [
@@ -37121,6 +37139,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2014-13367",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores de la acción exterior y"
     ]
   ],
   "pueblo": [
@@ -39693,6 +39717,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-16",
       "Artículo 16. Información sobre contratos."
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title3",
+      "art-23",
+      "Artículo 23. Plan de Mecenazgo Cultural de la Generalit"
+    ],
+    [
+      "BOE-A-2015-1114",
+      "title2",
+      "art-28",
+      "Artículo 28. Información de los contratos."
+    ],
+    [
+      "BOE-A-2015-184",
+      "title2",
+      "art-17",
+      "Artículo 17. Información sobre contratos y convenios."
+    ],
+    [
+      "BOE-A-2014-9898",
+      "title2",
+      "art-10",
+      "Artículo 10. Información económica, presupuestaria y es"
     ]
   ],
   "puja": [
@@ -41531,6 +41579,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title13",
       "art-153",
       "Artículo 153. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-15",
+      "Artículo 15. Tasa para el levantamiento de acta o infor"
+    ],
+    [
+      "BOE-A-2015-683",
+      "title1",
+      "art-6",
+      "Artículo 6. Autorización para no ocupar temporalmente l"
+    ],
+    [
+      "BOE-A-2015-186",
+      "title2",
+      "art-21",
+      "Artículo 21. Modificación de la declaración ambiental e"
     ]
   ],
   "publicandolos": [
@@ -46441,6 +46507,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-12",
       "Artículo 12. Principios de actuación de la Comisión de "
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title4",
+      "art-48",
+      "Artículo 48. Recurso extraordinario de revisión. Objeto"
     ]
   ],
   "pudiesen": [
@@ -48955,6 +49027,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-22",
       "Artículo 22. Uso integrador y no sexista del lenguaje y"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-5",
+      "Artículo 5. Disposiciones formales y procedimentales."
     ]
   ],
   "pudo": [
@@ -50241,6 +50319,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title12",
       "art-114",
       "Artículo 114. Sanciones."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-20",
+      "Artículo 20. Movilidad vertical."
+    ],
+    [
+      "BOE-A-2015-683",
+      "title3",
+      "art-19",
+      "Artículo 19. Publicidad de viviendas protegidas."
     ]
   ],
   "publicitadas": [
@@ -51451,6 +51541,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-7",
+      "Artículo 7. Bandera, escudo, fiesta e himno."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-33",
+      "Artículo 33. Tipo de gravamen."
     ]
   ],
   "publiciten": [
@@ -52169,6 +52277,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-13",
       "Artículo 13. Requisitos de las donaciones."
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title4",
+      "art-29",
+      "Artículo 29. Deducciones en la cuota autonómica del Imp"
     ]
   ],
   "puntualmente": [
@@ -52831,6 +52945,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-23",
       "Artículo 23. Funciones."
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title4",
+      "art-23",
+      "Artículo 23. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title4",
+      "art-64",
+      "Artículo 64. Procedimiento de modificación puntual de l"
     ]
   ],
   "puntuaciones": [
@@ -54503,6 +54629,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-11",
       "Artículo 11. Definición."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title7",
+      "art-73",
+      "Artículo 73."
     ]
   ],
   "puntilleros": [
@@ -56701,6 +56833,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-18",
       "Artículo 18. Mobiliario urbano y parques infantiles."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-11",
+      "Artículo 11. Señales y elementos verticales."
     ]
   ],
   "pulsacion": [
@@ -56973,6 +57111,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "pua": [
@@ -58489,6 +58633,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-14",
       "Artículo 14. Inversiones financiables."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title22",
+      "art-153",
+      "Artículo 153."
+    ],
+    [
+      "BOE-A-2015-683",
+      "title3",
+      "art-19",
+      "Artículo 19. Publicidad de viviendas protegidas."
     ]
   ],
   "puz": [
@@ -58597,6 +58753,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-59",
       "Artículo 59. La imputación de pérdidas."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title3",
+      "art-31",
+      "Artículo 31. Infracciones con abuso del cargo."
     ]
   ],
   "punibilidad": [
@@ -58721,6 +58883,28 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-27",
       "Artículo 27. Modalidades."
+    ]
+  ],
+  "pujolo": [
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-4",
+      "Artículo 4. Territorio."
+    ]
+  ],
+  "puj": [
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-4",
+      "Artículo 4. Territorio."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-26",
+      "Artículo 26. El Consejo General de Arán."
     ]
   ]
 };

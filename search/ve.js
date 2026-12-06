@@ -3223,6 +3223,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-9898",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
     ]
   ],
   "velar": [
@@ -20967,6 +20973,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-4",
       "Artículo 4. Autorización para la puesta en funcionamien"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-6",
+      "Artículo 6. Impuesto sobre la contaminación atmosférica"
+    ],
+    [
+      "BOE-A-2015-472",
+      "title5",
+      "art-25",
+      "Artículo 25. Facultades inspectoras."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title2",
+      "art-13",
+      "Artículo 13. Derechos de los usuarios del agua."
     ]
   ],
   "veracidad": [
@@ -22687,6 +22711,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-11",
       "Artículo 11. Modificación de la Ley 9/2014, de 1 de oct"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-6",
+      "Artículo 6. Impuesto sobre la contaminación atmosférica"
     ]
   ],
   "velaran": [
@@ -27291,6 +27321,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title10",
       "art-142",
       "Artículo 142. Excedencia voluntaria por razón de violen"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-55",
+      "Artículo 55. Requisitos de creación de cámaras."
     ]
   ],
   "versar": [
@@ -27893,6 +27929,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-23",
       "Artículo 23. Documentación de los acuerdos alcanzados."
+    ],
+    [
+      "BOE-A-2015-184",
+      "title3",
+      "art-33",
+      "Artículo 33. Instrumentos de participación ciudadana."
     ]
   ],
   "vendra": [
@@ -31393,6 +31435,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title7",
       "art-60",
       "Artículo 60. Participación de la Diputación Provincial "
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-8",
+      "Artículo 8. Aparcamientos."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-17",
+      "Artículo 17. Reserva de plazas de aparcamiento."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-32",
+      "Artículo 32. Tarjetas de accesibilidad."
     ]
   ],
   "veintidos": [
@@ -34641,6 +34701,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-47",
       "Artículo 47. De los perros y la caza."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title4",
+      "art-26",
+      "Artículo 26. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2015-679",
+      "title1",
+      "art-11",
+      "Artículo 11. Régimen de sesiones."
     ]
   ],
   "veintiuno": [
@@ -38165,6 +38237,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-35",
       "Artículo 35. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title4",
+      "art-43",
+      "Artículo 43. Sujetos responsables."
     ]
   ],
   "veintisiete": [
@@ -41763,6 +41841,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-91",
       "Artículo 91. El Consejo de veguería."
+    ],
+    [
+      "BOE-A-2015-2743",
+      "title2",
+      "art-35",
+      "Artículo 35. Firmas de apoyo."
     ]
   ],
   "vehicular": [
@@ -41969,6 +42053,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title8",
       "art-28",
       "Artículo 28. El plurilingüismo en los procesos de forma"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-8",
+      "Artículo 8. Lengua propia."
     ]
   ],
   "veraz": [
@@ -45609,6 +45699,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-5",
       "Artículo 5. Creación de la Mesa de Diálogo Social de la"
+    ],
+    [
+      "BOE-A-2015-2743",
+      "title2",
+      "art-4",
+      "Artículo 4. Promotores."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-48",
+      "Artículo 48. Competencias."
     ]
   ],
   "vegetal": [
@@ -46917,6 +47019,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-1",
       "Artículo 1. Inversiones financieramente sostenibles."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title2",
+      "art-13",
+      "Artículo 13. Derechos de los usuarios del agua."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title2",
+      "art-14",
+      "Artículo 14. Obligaciones de los usuarios del agua."
     ]
   ],
   "vendedor": [
@@ -49359,6 +49473,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-41",
       "Artículo 41. Medidas y actuaciones."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title4",
+      "art-42",
+      "Artículo 42. Clasificación de las infracciones."
     ]
   ],
   "vencimientos": [
@@ -49925,6 +50045,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-12",
       "Artículo 12. Suspensión de plazos en el ámbito tributar"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title4",
+      "art-66",
+      "Artículo 66."
     ]
   ],
   "veran": [
@@ -51273,6 +51399,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-32",
       "Artículo 32. Competencias en materia de servicios socia"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-76",
+      "Artículo 76. Calificación de las sanciones."
     ]
   ],
   "versen": [
@@ -52603,6 +52735,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-6",
       "Artículo 6. Mantenimiento del régimen de intervención a"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-73",
+      "Artículo 73. Sección comerciantes ambulantes."
+    ],
+    [
+      "BOE-A-2014-9960",
+      "title6",
+      "art-45",
+      "Artículo 45. Responsabilidad."
     ]
   ],
   "ventajosa": [
@@ -53193,6 +53337,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-6",
       "Artículo 6. Valoración de las proposiciones."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-52",
+      "Artículo 52. Reserva de contratos a centros especiales "
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title2",
+      "art-7",
+      "Artículo 7. Contratación."
     ]
   ],
   "venga": [
@@ -59651,6 +59807,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-52",
       "Artículo 52. Innovación y formación permanente."
+    ],
+    [
+      "BOE-A-2015-2743",
+      "title3",
+      "art-41",
+      "Artículo 41. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2015-682",
+      "title3",
+      "art-16",
+      "Artículo 16. Estudios de paisaje."
     ]
   ],
   "verificarse": [
@@ -60903,6 +61071,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-30",
       "Artículo 30. Ventas promocionales."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-74",
+      "Artículo 74. Ferias de oportunidades."
     ]
   ],
   "verbal": [
@@ -65611,6 +65785,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-32",
       "Artículo 32. Limitaciones a la entrada y permanencia en"
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title4",
+      "art-43",
+      "Artículo 43. Sujetos responsables."
     ]
   ],
   "vendidos": [
@@ -66507,6 +66687,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-4",
+      "Artículo 4. Tasa fiscal sobre el juego."
     ]
   ],
   "veterinario": [
@@ -68877,6 +69063,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-95",
       "Artículo 95. Concepto."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-43",
+      "Artículo 43. Cuota tributaria y tipos de gravamen."
     ]
   ],
   "versan": [
@@ -69925,6 +70117,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-8",
       "Artículo 8. Autonomía municipal."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-72",
+      "Artículo 72. Prevención y extinción de incendios, emerg"
     ]
   ],
   "vertederos": [
@@ -70809,6 +71007,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-4",
       "Artículo 4. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-12",
+      "Artículo 12. Hecho imponible."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title5",
+      "art-72",
+      "Artículo 72. Declaración responsable."
     ]
   ],
   "veintinueve": [
@@ -73685,6 +73895,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-22",
       "Artículo 22. Designación y cese del personal directivo "
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title15",
+      "art-128",
+      "Artículo 128."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title4",
+      "art-53",
+      "Artículo 53. Informe urbanístico del ayuntamiento."
+    ],
+    [
+      "BOE-A-2014-13185",
+      "title2",
+      "art-11",
+      "Artículo 11. Convocatoria y desarrollo de las sesiones "
     ]
   ],
   "versado": [
@@ -74529,6 +74757,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title10",
       "art-157",
       "Artículo 157. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title7",
+      "art-85",
+      "Artículo 85. Infracciones."
     ]
   ],
   "veintiun": [
@@ -78467,6 +78701,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title7",
       "art-32",
       "Artículo 32. Funciones."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a disponer de abastecimiento de agu"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho de los aragoneses a una política a"
     ]
   ],
   "velando": [
@@ -79985,6 +80243,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-10",
       "Artículo 10. Competencias de los municipios."
+    ],
+    [
+      "BOE-A-2015-2743",
+      "title2",
+      "art-26",
+      "Artículo 26. Reglas aplicables a las diferentes modalid"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title2",
+      "art-43",
+      "Artículo 43. Entidades colaboradoras en materia de cali"
     ]
   ],
   "veraces": [
@@ -82293,6 +82563,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-10",
       "Artículo 10. Derechos y deberes de las personas destina"
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "vestirse": [
@@ -84015,6 +84291,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-primero-ley-foral-general-tributaria",
       "Artículo primero. Ley Foral General Tributaria."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title5",
+      "art-55",
+      "Artículo 55. Creación del artículo 22 bis de la Ley 5/2"
     ]
   ],
   "verdaderos": [
@@ -85483,6 +85765,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-23",
       "Artículo 23. Fijación de la carga contaminante."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title4",
+      "art-19",
+      "Artículo 19. Inspección e información."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-23",
+      "Artículo 23. Hecho imponible."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-31",
+      "Artículo 31. Base imponible."
     ]
   ],
   "vende": [
@@ -89005,6 +89305,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title3",
+      "art-21",
+      "Artículo 21. Deberes respecto a la adecuación del esfue"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-15",
+      "Artículo 15. Ordenación de los suelos rústicos de asent"
     ]
   ],
   "vegetativa": [
@@ -90141,6 +90453,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-41",
       "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-11",
+      "Artículo 11. Señales y elementos verticales."
     ]
   ],
   "venideras": [
@@ -92097,6 +92415,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "veri": [
@@ -92565,6 +92889,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-33",
+      "Artículo 33. Tipo de gravamen."
     ]
   ],
   "vedas": [
@@ -92855,6 +93191,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "vestigios": [
@@ -93401,6 +93743,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Uso y aprendizaje de las lenguas oficiales."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-6",
+      "Artículo 6. Impuesto sobre la contaminación atmosférica"
     ]
   ],
   "venciendo": [
@@ -94097,6 +94445,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-46",
       "Artículo 46. Suministro y venta."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-73",
+      "Artículo 73. Sección comerciantes ambulantes."
     ]
   ],
   "venceran": [
@@ -95933,6 +96287,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-20",
       "Artículo 20. Plan integral sobre educación y diversidad"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "velocipedos": [
@@ -96105,6 +96465,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-11",
       "Articulo 11. Deportistas."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title7",
+      "art-85",
+      "Artículo 85. Infracciones."
     ]
   ],
   "velez": [
@@ -97381,6 +97747,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-46",
       "Artículo 46. Modificación de la Ley 6/2002, de 18 de oc"
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title3",
+      "art-16",
+      "Artículo 16. Condiciones higiénicas y sanitarias de los"
     ]
   ],
   "vertebrado": [
@@ -97761,6 +98133,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-89",
       "Artículo 89. Condiciones."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-73",
+      "Artículo 73. Sección comerciantes ambulantes."
     ]
   ],
   "ventilados": [
@@ -98037,6 +98415,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-39",
       "Artículo 39. Principios que han de regir la información"
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title5",
+      "art-76",
+      "Artículo 76. La Comisión de las Políticas de Discapacid"
     ]
   ],
   "velan": [
@@ -99173,6 +99557,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-40",
       "Artículo 40. Consumo de tabaco."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-5",
+      "Artículo 5. Actuaciones de rehabilitación, regeneración"
     ]
   ],
   "verbenas": [
@@ -99435,6 +99825,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación de la Ley 12/2013, de 20 de di"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title11",
+      "art-96",
+      "Artículo 96."
     ]
   ],
   "veinteavos": [
@@ -100395,6 +100791,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-21",
       "Artículo 21. Apertura y convocatoria del proceso electo"
+    ],
+    [
+      "BOE-A-2015-468",
+      "title5",
+      "art-46",
+      "Artículo 46. Garantías del sistema de voto electrónico."
     ]
   ],
   "vedados": [
@@ -101237,6 +101639,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "verificarlas": [
@@ -102373,6 +102781,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-31",
       "Artículo 31. Suministro y venta de bebidas alcohólicas."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "vehicule": [
@@ -102901,6 +103315,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title9",
       "art-70",
       "Artículo 70. Responsabilidad en accidentes de tráfico o"
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-5",
+      "Artículo 5. Determinación de los lugares, locales, esta"
     ]
   ],
   "veci": [
@@ -103131,6 +103551,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-34",
       "Artículo 34. Vinculación de los botiquines."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title28",
+      "art-174",
+      "Artículo 174."
     ]
   ],
   "venatorias": [
@@ -103449,6 +103875,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-4",
       "Artículo 4. Formulación del derecho a la información ep"
+    ],
+    [
+      "BOE-A-2014-13185",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "verificaria": [

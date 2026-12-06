@@ -18991,6 +18991,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-24",
       "Artículo 24. Finalidad, objeto y naturaleza."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title8",
+      "art-48",
+      "Artículo 48. Plan Aragonés de Abastecimiento Urbano."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title8",
+      "art-49",
+      "Artículo 49. Plan Aragonés de Saneamiento y Depuración."
     ]
   ],
   "gestionan": [
@@ -20995,6 +21007,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-113",
       "Artículo 113. Inventario Regional de Bancos de Material"
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-12",
+      "Artículo 12. Promoción de la salud y prevención de las "
     ]
   ],
   "genetica": [
@@ -24581,6 +24599,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-16",
       "Artículo 16. Actividad deportiva en el medio natural."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "generalista": [
@@ -27399,6 +27423,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-8",
       "Artículo 8. Obligación de transparencia."
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title3",
+      "art-20",
+      "Artículo 20. Incorporación de innovaciones tecnológicas"
     ]
   ],
   "generasen": [
@@ -29657,6 +29687,42 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-26",
       "Artículo 26. Publicidad en materia de bebidas alcohólic"
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title2",
+      "art-8",
+      "Artículo 8. Adjudicación de licencias de taxi."
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title4",
+      "art-28",
+      "Artículo 28. Derechos de las personas usuarias."
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title3",
+      "art-52",
+      "Artículo 52. Derecho al embarazo y la maternidad."
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title3",
+      "art-53",
+      "Artículo 53. Asistencia y asesoramiento."
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title3",
+      "art-56",
+      "Artículo 56. Confidencialidad."
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title3",
+      "art-57",
+      "Artículo 57. Colaboración."
     ]
   ],
   "generalizada": [
@@ -30633,6 +30699,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-71",
       "Artículo 71. La sede electrónica."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title1",
+      "art-4",
+      "Artículo 4. Supuestos especiales."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title2",
+      "art-12",
+      "Artículo 12. Actuaciones de protección."
     ]
   ],
   "generada": [
@@ -32215,6 +32293,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-5",
       "Artículo 5. Objeto del servicio público de comunicación"
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-4",
+      "Artículo 4. Contrato-programa."
     ]
   ],
   "geotermicos": [
@@ -32349,6 +32433,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-14",
+      "Artículo 14. Supuestos de no sujeción."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-78",
+      "Artículo 78. Ámbito de aplicación."
     ]
   ],
   "generalitat": [
@@ -42991,6 +43087,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-43",
       "Artículo 43. Delimitación, alteración y mejora geométri"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title3",
+      "art-49",
+      "Artículo 49. Procedimiento de declaración de zonas y lu"
     ]
   ],
   "generalizar": [
@@ -46665,6 +46767,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-8",
       "Artículo 8. Extensión de normas."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-9",
+      "Artículo 9. Planeamiento general municipal. Objeto, det"
     ]
   ],
   "gestacion": [
@@ -47165,6 +47273,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-17",
       "Artículo 17. Protección de la diversidad familiar."
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title3",
+      "art-55",
+      "Artículo 55. Protección a las menores."
     ]
   ],
   "gestiona": [
@@ -48827,6 +48941,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-10",
       "Artículo 10. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "genocidio": [
@@ -50363,6 +50483,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-14",
       "Artículo 14. Modificación de la Ley 4/2011, de 10 de ma"
+    ],
+    [
+      "BOE-A-2015-2747",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 5/2001, de 5 de dici"
     ]
   ],
   "gestionaran": [
@@ -51115,6 +51241,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-51",
       "Artículo 51. Entidades locales."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho de los aragoneses a una política a"
     ]
   ],
   "gestoria": [
@@ -51713,6 +51845,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2015-184",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "generaria": [
@@ -52149,6 +52287,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "genericamente": [
@@ -53123,6 +53267,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-39",
       "Artículo 39. Otras iniciativas educativas sobre memoria"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title13",
+      "art-114",
+      "Artículo 114."
     ]
   ],
   "geofisicos": [
@@ -54189,6 +54339,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-50",
       "Artículo 50. Objetivos de la RANP."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-14",
+      "Artículo 14. Supuestos de no sujeción."
     ]
   ],
   "geologicos": [
@@ -55025,6 +55181,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-92",
       "Artículo 92. Acuerdos de gestión."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2014-9960",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "geologico": [
@@ -55837,6 +56005,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-55",
       "Artículo 55. Imagen corporativa."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-10",
+      "Artículo 10. Cultura."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-51",
+      "Artículo 51. Lengua y cultura."
     ]
   ],
   "generaran": [
@@ -56427,6 +56607,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-55",
       "Artículo 55. Compromisos presupuestarios."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title9",
+      "art-64",
+      "Artículo 64. Garantía para la prestación de los servici"
+    ],
+    [
+      "BOE-A-2014-11446",
+      "title1",
+      "art-3",
+      "Artículo 3. Informe de inexistencia de duplicidades."
     ]
   ],
   "generarse": [
@@ -56807,6 +56999,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-21",
       "Artículo 21. De la suspensión de la actividad cinegétic"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title3",
+      "art-44",
+      "Artículo 44. Evaluación estratégica de planes y program"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title3",
+      "art-45",
+      "Artículo 45. Evaluación de impacto ambiental de proyect"
     ]
   ],
   "generaron": [
@@ -58313,6 +58517,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-79",
       "Artículo 79. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "geometricos": [
@@ -58737,6 +58947,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-9",
       "Artículo 9. Gestión de recursos."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-6",
+      "Artículo 6. Autonomía y posición institucional."
+    ],
+    [
+      "BOE-A-2014-10706",
+      "title3",
+      "art-9",
+      "Artículo 9. Subrogación en los contratos suscritos por "
     ]
   ],
   "generalist": [
@@ -59383,6 +59605,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-17",
       "Artículo 17. Atención sanitaria en el ámbito reproducti"
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title3",
+      "art-51",
+      "Artículo 51. Principios."
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title3",
+      "art-57",
+      "Artículo 57. Colaboración."
     ]
   ],
   "generalistas": [
@@ -59897,6 +60137,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-32",
       "Artículo 32. Plan Director de Instalaciones y Equipamie"
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title3",
+      "art-28",
+      "Artículo 28. Registro general de fondos."
     ]
   ],
   "generalizaran": [
@@ -60169,6 +60415,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-5",
       "Artículo 5. Procedimiento para la declaración de PIER."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title13",
+      "art-114",
+      "Artículo 114."
     ]
   ],
   "ged": [
@@ -64731,6 +64983,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title2",
+      "art-32",
+      "Artículo 32. Estudio de impacto ambiental."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title2",
+      "art-27",
+      "Artículo 27. Estudio de impacto ambiental."
     ]
   ],
   "gea": [
@@ -65045,6 +65309,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-50",
       "Artículo 50. Objetivos de la RANP."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-14",
+      "Artículo 14. Tipología y régimen jurídico de los suelos"
     ]
   ],
   "gerencial": [
@@ -66585,6 +66855,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-21",
       "Artículo 21. Estudios de Evaluación de la Movilidad Gen"
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-5",
+      "Artículo 5. Determinación de los lugares, locales, esta"
     ]
   ],
   "geode": [
@@ -67383,6 +67659,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-26",
       "Artículo 26. Incentivos fiscales."
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title2",
+      "art-15",
+      "Artículo 15. Medidas en materia de empleo."
     ]
   ],
   "genica": [
@@ -70305,6 +70587,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-16",
       "Artículo 16. Derechos de las personas consumidoras y us"
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title4",
+      "art-62",
+      "Artículo 62. Accesibilidad en el entorno y utilización "
     ]
   ],
   "generativas": [
@@ -70313,6 +70601,22 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-31",
       "Artículo 31. Prestaciones Garantizadas en los Servicios"
+    ]
+  ],
+  "gessa": [
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-4",
+      "Artículo 4. Territorio."
+    ]
+  ],
+  "generaliat": [
+    [
+      "BOE-A-2015-1236",
+      "title6",
+      "art-70",
+      "Artículo 70."
     ]
   ]
 };

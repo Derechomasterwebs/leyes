@@ -5011,6 +5011,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title5",
       "art-26",
       "Artículo 26. Actas de la inspección del juego."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title7",
+      "art-102",
+      "Artículo 102. Ejecución subsidiaria de medidas preventi"
     ]
   ],
   "ninos": [
@@ -7401,6 +7407,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title3",
       "art-23",
       "Artículo 23. Fijación de la carga contaminante."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-31",
+      "Artículo 31. Base imponible."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-33",
+      "Artículo 33. Tipo de gravamen."
     ]
   ],
   "nif": [
@@ -8797,6 +8815,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title3",
       "art-85",
       "Artículo 85. Escrutinio provisional."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title5",
+      "art-50",
+      "Artículo 50. Votación por medios electrónicos de forma "
     ]
   ],
   "nietos": [
@@ -9075,6 +9099,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title3",
       "art-113",
       "Artículo 113. Sucesores por derecho propio o por derech"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title2",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "ninas": [
@@ -10971,6 +11001,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title4",
       "art-37",
       "Artículo 37. Universidades."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title3",
+      "art-31",
+      "Artículo 31. Práctica de las pruebas analíticas."
     ]
   ],
   "nitratos": [
@@ -11543,6 +11579,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title11",
       "art-83",
       "Artículo 83. Sanciones."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos ambientales en materia de agua."
     ]
   ],
   "nieve": [
@@ -14173,6 +14215,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title5",
+      "art-71",
+      "Artículo 71. Actividades sometidas a licencia ambiental"
     ]
   ],
   "nitritos": [
@@ -15303,6 +15351,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-52",
+      "Artículo 52. Derecho civil aranés."
     ]
   ],
   "nigran": [

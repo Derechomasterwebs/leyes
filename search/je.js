@@ -6951,6 +6951,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title5",
       "art-46",
       "Artículo 46. Derechos individuales."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title2",
+      "art-22",
+      "Artículo 22. Ámbito de aplicación y órgano ambiental co"
     ]
   ],
   "jefa": [
@@ -8305,6 +8311,36 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title4",
       "art-58",
       "Artículo 58. Funciones de Unidades administrativas rese"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-48",
+      "Artículo 48. Órganos autonómicos competentes en materia"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-77",
+      "Artículo 77. Órganos con competencias sancionadoras."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-78",
+      "Artículo 78. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title4",
+      "art-36",
+      "Artículo 36. Órgano de dirección, coordinación y cooper"
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title4",
+      "art-41",
+      "Artículo 41. Los archivos históricos provinciales."
     ]
   ],
   "jerez": [

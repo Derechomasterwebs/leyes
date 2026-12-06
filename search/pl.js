@@ -21603,6 +21603,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-28",
       "Artículo 28. Naturaleza y funciones del Pleno del Conse"
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title3",
+      "art-18",
+      "Artículo 18. Principios generales."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title4",
+      "art-55",
+      "Artículo 55. Información y participación pública e info"
     ]
   ],
   "plantearse": [
@@ -22487,6 +22499,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-5-bis",
       "Artículo 5 bis. Consultas y solicitudes de información."
+    ],
+    [
+      "BOE-A-2015-679",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-5",
+      "Artículo 5. Actuaciones de rehabilitación, regeneración"
     ]
   ],
   "planteamiento": [
@@ -24165,6 +24189,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-99",
       "Artículo 99. Cuestión de confianza."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title7",
+      "art-47",
+      "Artículo 47. Funciones."
     ]
   ],
   "pluralidad": [
@@ -27981,6 +28011,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-1",
       "Artículo 1. Nombramiento y cese."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-45",
+      "Artículo 45. Cuestión de confianza."
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-15",
+      "Artículo 15. Duración del mandato."
     ]
   ],
   "plenas": [
@@ -28571,6 +28613,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-7",
       "Artículo 7. Apoyo y protección a colectivos vulnerables"
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios informadores."
     ]
   ],
   "pluralismo": [
@@ -29347,6 +29395,36 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-15",
       "Artículo 15. Medios de participación juvenil."
+    ],
+    [
+      "BOE-A-2015-2743",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2015-2743",
+      "title2",
+      "art-12",
+      "Artículo 12. Decreto de convocatoria."
+    ],
+    [
+      "BOE-A-2015-2743",
+      "title2",
+      "art-22",
+      "Artículo 22. Espacios públicos para la campaña y espaci"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title2",
+      "art-19",
+      "Artículo 19. Fomento de la participación."
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-9",
+      "Artículo 9. Pluralismo y derecho de acceso."
     ]
   ],
   "plen": [
@@ -34105,6 +34183,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-28",
       "Artículo 28. Condecoraciones y distinciones."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-7",
+      "Artículo 7. Bandera, escudo, fiesta e himno."
     ]
   ],
   "platino": [
@@ -34757,6 +34841,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-23",
       "Artículo 23. Fijación de la carga contaminante."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-31",
+      "Artículo 31. Base imponible."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-33",
+      "Artículo 33. Tipo de gravamen."
     ]
   ],
   "plasticos": [
@@ -35451,6 +35547,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "plasmaticas": [
@@ -37745,6 +37847,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-46",
       "Artículo 46. Modificación de la Ley 6/2002, de 18 de oc"
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-11",
+      "Artículo 11. Exenciones y bonificaciones en tasas auton"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "plantacion": [
@@ -46463,6 +46577,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-1",
       "Artículo 1. Nombramiento y cese."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title7",
+      "art-80",
+      "Artículo 80."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title7",
+      "art-81",
+      "Artículo 81."
     ]
   ],
   "plural": [
@@ -47317,6 +47443,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-9",
       "Artículo 9. Del Consejo Asesor Regional de la Actividad"
+    ],
+    [
+      "BOE-A-2015-2743",
+      "title3",
+      "art-53",
+      "Artículo 53. Encuestas."
+    ],
+    [
+      "BOE-A-2015-2743",
+      "title3",
+      "art-55",
+      "Artículo 55. Foros de participación."
     ]
   ],
   "plenarias": [
@@ -47945,6 +48083,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title8",
       "art-125",
       "Artículo 125. Actos anulables."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title7",
+      "art-79",
+      "Artículo 79."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title7",
+      "art-82",
+      "Artículo 82."
     ]
   ],
   "plurianualidad": [
@@ -49717,6 +49867,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-4",
       "Artículo 4. Fundamentos básicos del modelo de prevenció"
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-5",
+      "Artículo 5. Actuaciones de rehabilitación, regeneración"
     ]
   ],
   "pluviales": [
@@ -50379,6 +50535,48 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-33",
       "Artículo 33. Área industrial avanzada."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title5",
+      "art-32",
+      "Artículo 32. Municipios."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title13",
+      "art-97",
+      "Artículo 97. Infracciones leves sobre el dominio públic"
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-25",
+      "Artículo 25. Supuestos de no sujeción y exenciones."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-26",
+      "Artículo 26. Base imponible."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-30",
+      "Artículo 30. Liquidación."
     ]
   ],
   "planificaciones": [
@@ -50633,6 +50831,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-65",
       "Artículo 65. Implantación de sistemas de gestión públic"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title10",
+      "art-67",
+      "Artículo 67. Ordenación territorial y urbanística."
     ]
   ],
   "planificador": [
@@ -53127,6 +53331,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-20",
       "Artículo 20. Sesión inicial."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-25",
+      "Artículo 25. Apoyo para la actividad profesional."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-38",
+      "Artículo 38. La atención temprana."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-5",
+      "Artículo 5. Actuaciones de rehabilitación, regeneración"
     ]
   ],
   "plurinacionales": [
@@ -54883,6 +55105,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-93",
       "Artículo 93. Retribuciones."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-5",
+      "Artículo 5. Contenido de los planes insulares de ordena"
+    ],
+    [
+      "BOE-A-2015-184",
+      "title3",
+      "art-33",
+      "Artículo 33. Instrumentos de participación ciudadana."
     ]
   ],
   "pleamar": [
@@ -56179,6 +56413,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-6",
       "Artículo 6. Derechos de las personas drogodependientes."
+    ],
+    [
+      "BOE-A-2015-2743",
+      "title3",
+      "art-47",
+      "Artículo 47. Información."
     ]
   ],
   "platica": [
@@ -56959,6 +57199,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-55",
       "Artículo 55. Concepto y objeto."
+    ],
+    [
+      "BOE-A-2015-1114",
+      "title2",
+      "art-26",
+      "Artículo 26. Información de la planificación y programa"
     ]
   ],
   "plasencia": [
@@ -57745,6 +57991,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificaciones sobre planeamiento urbanísti"
     ]
   ],
   "placards": [
@@ -57933,6 +58185,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-5",
       "Artículo 5. Hecho imponible."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "pliegues": [
@@ -59079,6 +59337,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-28",
       "Artículo 28. Accesibilidad en edificios de titularidad "
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-24",
+      "Artículo 24. Accesibilidad en edificios de titularidad "
     ]
   ],
   "plurilinguismo": [
@@ -59491,6 +59755,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-77",
       "Artículo 77. Planeamiento urbanístico y vivienda."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-54",
+      "Artículo 54. Ordenación del territorio y urbanismo."
     ]
   ],
   "plantearen": [
@@ -60073,6 +60343,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento de reconocimiento oficial."
     ]
   ],
   "pluralista": [
@@ -60293,6 +60569,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "plantes": [
@@ -60683,6 +60965,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-140",
       "Artículo 140. Órganos sociales."
+    ],
+    [
+      "BOE-A-2015-1412",
+      "title1",
+      "art-5",
+      "Artículo 5. Órganos sociales."
     ]
   ],
   "platercaex": [
@@ -60827,6 +61115,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-17",
       "Artículo 17. Apoyo económico y financiación pública."
+    ],
+    [
+      "BOE-A-2014-13367",
+      "title2",
+      "art-13",
+      "Artículo 13. Cooperación y ayuda al desarrollo, fomento"
     ]
   ],
   "plurinuclearidad": [
@@ -61489,6 +61783,22 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-121",
       "Artículo 121. Alcance de las reservas."
+    ]
+  ],
+  "pleuritis": [
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
+    ]
+  ],
+  "planteandolos": [
+    [
+      "BOE-A-2015-682",
+      "title3",
+      "art-16",
+      "Artículo 16. Estudios de paisaje."
     ]
   ]
 };

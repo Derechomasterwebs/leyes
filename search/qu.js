@@ -9043,6 +9043,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-9",
       "Artículo 9. Información precontractual."
+    ],
+    [
+      "BOE-A-2015-2743",
+      "title3",
+      "art-55",
+      "Artículo 55. Foros de participación."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "quality": [
@@ -9473,6 +9485,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2014-10666",
+      "title1",
+      "art-3",
+      "Artículo 3. Plazos máximos de respuesta."
+    ],
+    [
+      "BOE-A-2014-10666",
+      "title1",
+      "art-5",
+      "Artículo 5. Sistema de garantías."
     ]
   ],
   "quinientos": [
@@ -14665,6 +14695,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-39",
       "Artículo 39. Limitaciones al suministro y venta de prod"
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-12",
+      "Artículo 12. Elementos vinculados a actividades comerci"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "quintas": [
@@ -15189,6 +15231,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-42",
       "Artículo 42. Disolución."
+    ],
+    [
+      "BOE-A-2015-2743",
+      "title2",
+      "art-4",
+      "Artículo 4. Promotores."
+    ],
+    [
+      "BOE-A-2015-2743",
+      "title2",
+      "art-14",
+      "Artículo 14. Definición y composición de la Comisión de"
+    ],
+    [
+      "BOE-A-2015-1114",
+      "title4",
+      "art-59",
+      "Artículo 59. Elección y nombramiento del comisionado o "
+    ],
+    [
+      "BOE-A-2015-1114",
+      "title4",
+      "art-61",
+      "Artículo 61. Cese del comisionado o comisionada."
     ]
   ],
   "queja": [
@@ -29169,6 +29235,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-9",
       "Artículo 9. Régimen sancionador derivado de plantacione"
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title4",
+      "art-44",
+      "Artículo 44. Cuantías."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-8",
+      "Artículo 8. Canon del agua."
     ]
   ],
   "quincena": [
@@ -29893,6 +29971,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-11",
       "Artículo 11. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "quirurgicas": [
@@ -30887,6 +30971,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-22",
       "Artículo 22. Apoyo a la familia y a las personas cuidad"
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title4",
+      "art-25",
+      "Artículo 25. Apoyo a la familia y personas cuidadoras."
     ]
   ],
   "quedare": [
@@ -31321,6 +31411,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-18",
       "Artículo 18. Limitaciones y prohibiciones del derecho d"
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title2",
+      "art-13",
+      "Artículo 13. Limitaciones al derecho de acceso."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-9",
+      "Artículo 9. Limitaciones del derecho de acceso al entor"
     ]
   ],
   "qualifications": [
@@ -32285,6 +32387,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-14",
       "Artículo 14. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-13",
+      "Artículo 13. Asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "quedaria": [
@@ -34753,6 +34867,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-9960",
+      "title2",
+      "art-5",
+      "Artículo 5. Finalidad."
     ]
   ],
   "quitarle": [
@@ -34907,6 +35033,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-49",
       "Artículo 49. Mantenimiento y restauración de los terren"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "quitar": [
@@ -36673,6 +36805,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "quistica": [
@@ -36991,6 +37129,28 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-21",
       "Artículo 21. Integrantes."
+    ]
+  ],
+  "quate": [
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-4",
+      "Artículo 4. Territorio."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-26",
+      "Artículo 26. El Consejo General de Arán."
+    ]
+  ],
+  "querim": [
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-52",
+      "Artículo 52. Derecho civil aranés."
     ]
   ]
 };

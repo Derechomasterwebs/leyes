@@ -541,6 +541,18 @@ window.BOE_SEARCH_SHARDS["rt"] = {
       "title1",
       "art-4",
       "Artículo 4. El control parlamentario."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title15",
+      "art-129",
+      "Artículo 129."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title15",
+      "art-130",
+      "Artículo 130."
     ]
   ],
   "rtva": [

@@ -249,6 +249,12 @@ window.BOE_SEARCH_SHARDS["ug"] = {
       "title6",
       "art-55",
       "Artículo 55. Restricción de nuevas explotaciones porcin"
+    ],
+    [
+      "BOE-A-2015-186",
+      "title4",
+      "art-47",
+      "Artículo 47. Alcance de la autorización ambiental integ"
     ]
   ],
   "ugms": [

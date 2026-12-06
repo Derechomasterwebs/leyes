@@ -24743,6 +24743,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-11",
       "Artículo 11. Gastos preparatorios del préstamo hipoteca"
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title4",
+      "art-28",
+      "Artículo 28. Derechos de las personas usuarias."
     ]
   ],
   "capaces": [
@@ -36963,6 +36969,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-17",
       "Artículo 17. Obligaciones con respecto a las personas q"
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "caducados": [
@@ -37511,6 +37523,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-11",
       "Artículo 11. De las personas voluntarias."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-84",
+      "Artículo 84. Régimen transitorio."
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title7",
+      "art-35",
+      "Artículo 35. Infracciones muy graves."
     ]
   ],
   "causen": [
@@ -39713,6 +39737,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones de implantación de los grandes "
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-16",
+      "Artículo 16. Sistemas territoriales ambientales vincula"
     ]
   ],
   "cargadas": [
@@ -52171,6 +52201,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-45",
       "Artículo 45. De la seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "canas": [
@@ -61643,6 +61679,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title11",
       "art-162",
       "Artículo 162. Cancelación de sanciones."
+    ],
+    [
+      "BOE-A-2015-472",
+      "title5",
+      "art-33",
+      "Artículo 33. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-472",
+      "title5",
+      "art-34",
+      "Artículo 34. Infracciones graves."
     ]
   ],
   "campos": [
@@ -64269,6 +64317,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-7",
       "Artículo 7. Definiciones."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-36",
+      "Artículo 36. Servicios de capacitación sociolaboral."
     ]
   ],
   "calificaciones": [
@@ -90399,6 +90453,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2015-184",
+      "title2",
+      "art-25",
+      "Artículo 25. Límites al derecho de acceso a la informac"
     ]
   ],
   "carentes": [
@@ -91981,6 +92047,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-62",
       "Artículo 62. Garantía de compatibilidad y clasificación"
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title4",
+      "art-39",
+      "Artículo 39. Plazo."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title3",
+      "art-44",
+      "Artículo 44. Evaluación estratégica de planes y program"
     ]
   ],
   "carpetas": [
@@ -95871,6 +95949,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-40",
       "Artículo 40. Consumo de tabaco."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-7",
+      "Artículo 7. Parques, jardines y espacios libres público"
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-13",
+      "Artículo 13. Otros elementos de mobiliario urbano."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-36",
+      "Artículo 36. Símbolo internacional de accesibilidad."
     ]
   ],
   "carteles": [
@@ -97045,6 +97147,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-40",
       "Artículo 40. Consumo de tabaco."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-13",
+      "Artículo 13. Otros elementos de mobiliario urbano."
     ]
   ],
   "canje": [
@@ -102013,6 +102121,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-24",
       "Artículo 24. Entidades que conformarán el Consejo Arago"
+    ],
+    [
+      "BOE-A-2015-468",
+      "title2",
+      "art-16",
+      "Artículo 16. Organización de las elecciones"
     ]
   ],
   "casinos": [
@@ -111647,6 +111761,42 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-21",
       "Artículo 21. El Consejo de la Cataluña Exterior."
+    ],
+    [
+      "BOE-A-2015-2743",
+      "title2",
+      "art-5",
+      "Artículo 5. Personas legitimadas."
+    ],
+    [
+      "BOE-A-2015-2743",
+      "title2",
+      "art-6",
+      "Artículo 6. El Registro de participación en consultas p"
+    ],
+    [
+      "BOE-A-2015-2743",
+      "title2",
+      "art-15",
+      "Artículo 15. Funciones de la Comisión de Control"
+    ],
+    [
+      "BOE-A-2014-13367",
+      "title1",
+      "art-4",
+      "Artículo 4. Finalidades de la acción exterior y de las "
+    ],
+    [
+      "BOE-A-2014-13367",
+      "title5",
+      "art-35",
+      "Artículo 35. Proyección internacional de la ciudadanía "
+    ],
+    [
+      "BOE-A-2014-13367",
+      "title5",
+      "art-39",
+      "Artículo 39. Relaciones con los catalanes residentes en"
     ]
   ],
   "catalanas": [
@@ -112375,6 +112525,60 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-7",
       "Artículo 7. Acuerdos."
+    ],
+    [
+      "BOE-A-2015-2743",
+      "title2",
+      "art-6",
+      "Artículo 6. El Registro de participación en consultas p"
+    ],
+    [
+      "BOE-A-2015-2743",
+      "title2",
+      "art-31",
+      "Artículo 31. Comisión promotora."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-3",
+      "Artículo 3. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-83",
+      "Artículo 83. Participación en las decisiones y coordina"
+    ],
+    [
+      "BOE-A-2014-13367",
+      "title1",
+      "art-4",
+      "Artículo 4. Finalidades de la acción exterior y de las "
+    ],
+    [
+      "BOE-A-2014-13367",
+      "title2",
+      "art-11",
+      "Artículo 11. Consorcios, fundaciones y otros entes públ"
+    ],
+    [
+      "BOE-A-2014-13367",
+      "title2",
+      "art-17",
+      "Artículo 17. Consejo de Acción Exterior y de Relaciones"
+    ],
+    [
+      "BOE-A-2014-13367",
+      "title3",
+      "art-26",
+      "Artículo 26. Relaciones del Gobierno con otros gobierno"
+    ],
+    [
+      "BOE-A-2014-13367",
+      "title4",
+      "art-32",
+      "Artículo 32. Oficinas sectoriales del Gobierno en el ex"
     ]
   ],
   "catalunya": [
@@ -113549,6 +113753,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-42",
       "Artículo 42. Transparencia."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-64",
+      "Artículo 64. Suspensión y disolución de los órganos de "
     ]
   ],
   "cartografia": [
@@ -132109,6 +132319,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-21",
       "Artículo 21. Clasificación del suelo."
+    ],
+    [
+      "BOE-A-2014-9960",
+      "title6",
+      "art-44",
+      "Artículo 44. Sanciones."
     ]
   ],
   "cautelares": [
@@ -135931,6 +136147,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-5",
       "Artículo 5. Excepciones."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title2",
+      "art-23",
+      "Artículo 23. Ámbito de aplicación y órgano ambiental co"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title9",
+      "art-55",
+      "Artículo 55. Obras de interés de la Comunidad Autónoma."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title2",
+      "art-24",
+      "Artículo 24. Supuestos excluidos de evaluación de impac"
     ]
   ],
   "calidades": [
@@ -140445,6 +140679,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-38",
       "Artículo 38. Actuaciones de embalse, corrección y encau"
+    ],
+    [
+      "BOE-A-2014-9960",
+      "title3",
+      "art-30",
+      "Artículo 30. Proyectos industriales prioritarios."
     ]
   ],
   "cableado": [
@@ -142059,6 +142299,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-38",
       "Artículo 38. Sanciones."
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title2",
+      "art-14",
+      "Artículo 14. Medidas en materia de vivienda."
     ]
   ],
   "cancelen": [
@@ -142821,6 +143073,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "articulo-quinto-nombramiento-de-directores-facultativos-en-a",
       "Artículo quinto. Nombramiento de directores facultativo"
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-11",
+      "Artículo 11. Exenciones y bonificaciones en tasas auton"
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-25",
+      "Artículo 25. Licencia urbanística."
     ]
   ],
   "calles": [
@@ -143591,6 +143855,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-25",
+      "Artículo 25. Supuestos de no sujeción y exenciones."
     ]
   ],
   "cargaderos": [
@@ -149327,6 +149597,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-63",
       "Artículo 63. Tipos de actividades."
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title2",
+      "art-8",
+      "Artículo 8. Determinación de los espacios, transportes "
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-5",
+      "Artículo 5. Determinación de los lugares, locales, esta"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title11",
+      "art-95",
+      "Artículo 95."
     ]
   ],
   "carpinteria": [
@@ -149437,6 +149725,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-40",
       "Artículo 40. Activación de la demanda."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-26",
+      "Artículo 26. Declaración responsable."
     ]
   ],
   "caritativas": [
@@ -157649,6 +157943,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-5",
       "Artículo 5. Devengo."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-4",
+      "Artículo 4. Tasa fiscal sobre el juego."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title2",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title2",
+      "art-52",
+      "Artículo 52."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title14",
+      "art-124",
+      "Artículo 124."
     ]
   ],
   "calcularse": [
@@ -158287,6 +158605,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones de los conciertos."
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title3",
+      "art-14",
+      "Artículo 14. Base imponible."
     ]
   ],
   "cargada": [
@@ -159059,6 +159383,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-53",
       "Artículo 53. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-14",
+      "Artículo 14. Señalización e información accesibles."
     ]
   ],
   "caldera": [
@@ -159611,6 +159941,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-40",
       "Artículo 40. Activación de la demanda."
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title3",
+      "art-14",
+      "Artículo 14. Base imponible."
     ]
   ],
   "cafeterias": [
@@ -159979,6 +160315,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-18",
       "Artículo 18. Limitaciones y prohibiciones del derecho d"
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title2",
+      "art-8",
+      "Artículo 8. Determinación de los espacios, transportes "
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title2",
+      "art-13",
+      "Artículo 13. Limitaciones al derecho de acceso."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-9",
+      "Artículo 9. Limitaciones del derecho de acceso al entor"
     ]
   ],
   "cadiz": [
@@ -163025,6 +163379,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-38",
       "Artículo 38. Estatuto general de las personas usuarias:"
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title2",
+      "art-15",
+      "Artículo 15. Actuaciones de protección."
     ]
   ],
   "calificador": [
@@ -167683,6 +168043,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-11",
       "Artículo 11. Modificación de la Ley de Cantabria 5/2014"
+    ],
+    [
+      "BOE-A-2015-683",
+      "title1",
+      "art-7",
+      "Artículo 7. Precio de las viviendas protegidas."
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title2",
+      "art-50",
+      "Artículo 50. Familias en situación de vulnerabilidad."
     ]
   ],
   "castigado": [
@@ -172935,6 +173307,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-11",
       "Artículo 11. La Biblioteca de Aragón."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title5",
+      "art-32",
+      "Artículo 32. Municipios."
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title4",
+      "art-42",
+      "Artículo 42. El Archivo de Galicia."
     ]
   ],
   "cautelas": [
@@ -173417,6 +173807,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-43",
       "Artículo 43. Ejercicio del poder testatorio y cautelas "
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-51",
+      "Artículo 51. Funciones del Consejo Gallego de Economía "
     ]
   ],
   "carecera": [
@@ -173695,6 +174091,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-55",
       "Artículo 55. Extinción de la legítima viudal o del miem"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title2",
+      "art-38",
+      "Artículo 38. Efectos de la declaración de impacto ambie"
     ]
   ],
   "caserios": [
@@ -176479,6 +176881,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-35",
       "Artículo 35. Comisión para el Impulso de la Actividad E"
+    ],
+    [
+      "BOE-A-2014-13369",
+      "title2",
+      "art-10-decies",
+      "Articulo 10 decies. Carpeta Digital UNAI"
     ]
   ],
   "cabrera": [
@@ -178091,6 +178499,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-18",
       "Artículo 18. Pérdida de la condición de perro de asiste"
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-33",
+      "Artículo 33. Tipo de gravamen."
     ]
   ],
   "caudal": [
@@ -185473,6 +185887,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-37",
       "Artículo 37. Del plan técnico de caza."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title4",
+      "art-70",
+      "Artículo 70. Caducidad."
     ]
   ],
   "campeonato": [
@@ -188371,6 +188791,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-18",
       "Artículo 18. Desarrollo local participativo."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title10",
+      "art-93",
+      "Artículo 93."
     ]
   ],
   "capitalizara": [
@@ -189245,6 +189671,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-51",
       "Artículo 51. Limitaciones adicionales relativas al cicl"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "captaciones": [
@@ -195497,6 +195929,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificaciones sobre planeamiento urbanísti"
     ]
   ],
   "catalogada": [
@@ -196319,6 +196757,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-23",
       "Artículo 23. Excedencias."
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title2",
+      "art-12",
+      "Artículo 12. Extinción de las licencias de taxi."
     ]
   ],
   "capitalistas": [
@@ -199593,6 +200037,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "camiones": [
@@ -201599,6 +202049,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-48",
       "Artículo 48. La legítima."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-43",
+      "Artículo 43. Cuota tributaria y tipos de gravamen."
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title2",
+      "art-6",
+      "Artículo 6. Base imponible."
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title2",
+      "art-8",
+      "Artículo 8. Cuota líquida y bonificación."
     ]
   ],
   "calentamiento": [
@@ -202047,6 +202515,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-117",
       "Artículo 117. Recaudación en periodo ejecutivo."
+    ],
+    [
+      "BOE-A-2015-2743",
+      "title3",
+      "art-45",
+      "Artículo 45. Normas especiales sobre la iniciativa ciud"
     ]
   ],
   "carecia": [
@@ -202147,6 +202621,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-41",
       "Artículo 41. Incorporación de remanentes."
+    ],
+    [
+      "BOE-A-2015-472",
+      "title5",
+      "art-39",
+      "Artículo 39. Inscripción de las sanciones."
     ]
   ],
   "cambiasen": [
@@ -204647,6 +205127,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title11",
       "art-92",
       "Artículo 92. De los decomisos."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title2",
+      "art-23",
+      "Artículo 23. Ámbito de aplicación y órgano ambiental co"
     ]
   ],
   "cargoso": [
@@ -204971,6 +205457,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito material."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title3",
+      "art-44",
+      "Artículo 44. Evaluación estratégica de planes y program"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title3",
+      "art-45",
+      "Artículo 45. Evaluación de impacto ambiental de proyect"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios."
     ]
   ],
   "calentadas": [
@@ -205913,6 +206417,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-18",
       "Artículo 18. Catálogo de Paisajes Sobresalientes de Cas"
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-9",
+      "Artículo 9. Planeamiento general municipal. Objeto, det"
+    ],
+    [
+      "BOE-A-2015-682",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "cajetilla": [
@@ -206679,6 +207201,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-2",
+      "Artículo 2. Impuesto sobre la renta de las personas fís"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-78",
+      "Artículo 78. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-11",
+      "Artículo 11. Exenciones y bonificaciones en tasas auton"
     ]
   ],
   "cannabidiol": [
@@ -206991,6 +207531,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-41",
       "Artículo 41. Planes camerales de internacionalización y"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-61",
+      "Artículo 61. Recurso cameral."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-68",
+      "Artículo 68. Fase de liquidación de las cámaras."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title8",
+      "art-89",
+      "Artículo 89."
     ]
   ],
   "causarles": [
@@ -207845,6 +208403,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "cambiadores": [
@@ -209255,6 +209819,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos generales."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title2",
+      "art-16",
+      "Artículo 16. Principios generales."
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title2",
+      "art-18",
+      "Artículo 18. Medidas en materia de servicios sociales."
     ]
   ],
   "cac": [
@@ -211323,6 +211899,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-11",
+      "Artículo 11. Exenciones y bonificaciones en tasas auton"
     ]
   ],
   "captara": [
@@ -213941,6 +214523,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-36",
       "Artículo 36. Sostenibilidad financiera de la garantía d"
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title3",
+      "art-12",
+      "Artículo 12. Hecho imponible."
     ]
   ],
   "calibrar": [
@@ -215563,6 +216151,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-28",
       "Artículo 28. Relación análoga a la conyugal."
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "cardiovasculares": [
@@ -215583,6 +216177,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "causal": [
@@ -216797,6 +217397,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-25",
       "Artículo 25. Principios rectores."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-23",
+      "Artículo 23. Creación y naturaleza."
     ]
   ],
   "cartucheria": [
@@ -221099,6 +221705,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-35",
       "Artículo 35. Actualización de los servicios para su cat"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-5",
+      "Artículo 5. Contenido de los planes insulares de ordena"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title3",
+      "art-47",
+      "Artículo 47. Colaborador con el medio físico."
     ]
   ],
   "canamo": [
@@ -221847,6 +222465,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-7",
       "Artículo 7. Tipo de gravamen aplicable a los juegos de "
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-33",
+      "Artículo 33. Casinos de juegos."
     ]
   ],
   "cabia": [
@@ -221917,6 +222541,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-11",
       "Artículo 11. Pluralidad de responsables de un mismo dañ"
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title4",
+      "art-28",
+      "Artículo 28. Graduación de las sanciones."
     ]
   ],
   "cabria": [
@@ -222633,6 +223263,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-46",
       "Artículo 46. Infracciones."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title4",
+      "art-41",
+      "Artículo 41. Principios generales."
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title2",
+      "art-17",
+      "Artículo 17. Medidas en materia de cultura, deporte, oc"
     ]
   ],
   "canalizan": [
@@ -223087,6 +223729,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-25",
       "Artículo 25. Regla general y reglas especiales de valor"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title10",
+      "art-93",
+      "Artículo 93."
     ]
   ],
   "capitalizables": [
@@ -223609,6 +224257,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-14",
       "Artículo 14. Transferencias o aportaciones a determinad"
+    ],
+    [
+      "BOE-A-2015-186",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "canada": [
@@ -226131,6 +226785,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-37",
       "Artículo 37. Puntos limpios de recogida separada de res"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-82",
+      "Artículo 82. Singularidad de las relaciones del Consejo"
     ]
   ],
   "cantil": [
@@ -226281,6 +226941,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "cautivos": [
@@ -226585,6 +227251,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-9898",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios generales."
     ]
   ],
   "calzadas": [
@@ -227893,6 +228565,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-34",
       "Artículo 34. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-683",
+      "title3",
+      "art-19",
+      "Artículo 19. Publicidad de viviendas protegidas."
     ]
   ],
   "carcel": [
@@ -228161,6 +228839,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-32",
       "Artículo 32. Registros de actividades de las Illes Bale"
+    ],
+    [
+      "BOE-A-2015-472",
+      "title5",
+      "art-39",
+      "Artículo 39. Inscripción de las sanciones."
     ]
   ],
   "cancelan": [
@@ -228243,6 +228927,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-31",
       "Artículo 31. Supervisión y seguimiento del Documento de"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title10",
+      "art-93",
+      "Artículo 93."
     ]
   ],
   "cargara": [
@@ -236155,6 +236845,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-17",
       "Artículo 17. Obligaciones."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-1",
+      "Artículo 1. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title5",
+      "art-50",
+      "Artículo 50. Votación por medios electrónicos de forma "
     ]
   ],
   "cajitas": [
@@ -237639,6 +238347,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title4",
+      "art-27",
+      "Artículo 27. Sanciones."
     ]
   ],
   "castigaran": [
@@ -239699,6 +240413,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-118",
       "Artículo 118. Adecuación de vivienda."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title10",
+      "art-93",
+      "Artículo 93."
     ]
   ],
   "caprinos": [
@@ -240981,6 +241701,36 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-5",
       "Artículo 5. Reconocimiento de las condiciones de perro "
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title3",
+      "art-16",
+      "Artículo 16. Identificación como perro de asistencia."
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title3",
+      "art-17",
+      "Artículo 17. Condiciones sanitarias de los perros de as"
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title3",
+      "art-15",
+      "Artículo 15. Acreditación e identificación de los perro"
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title3",
+      "art-16",
+      "Artículo 16. Condiciones higiénicas y sanitarias de los"
     ]
   ],
   "carruseles": [
@@ -242769,6 +243519,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 9/2012, de 29 de nov"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "calders": [
@@ -245897,6 +246659,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-23",
       "Artículo 23. Fijación de la carga contaminante."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-31",
+      "Artículo 31. Base imponible."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-33",
+      "Artículo 33. Tipo de gravamen."
     ]
   ],
   "catas": [
@@ -245995,6 +246769,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title9",
       "art-64",
       "Artículo 64. Actividades arqueológicas y paleontológica"
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-26",
+      "Artículo 26. Declaración responsable."
     ]
   ],
   "campings": [
@@ -246303,6 +247083,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 4/1998, de 24 de jun"
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title2",
+      "art-8",
+      "Artículo 8. Determinación de los espacios, transportes "
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-5",
+      "Artículo 5. Determinación de los lugares, locales, esta"
     ]
   ],
   "cascos": [
@@ -246589,6 +247381,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-69",
       "Artículo 69. Apoyo a los sectores agrícola, ganadero, p"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title4",
+      "art-59",
+      "Artículo 59. Clasificación de ilícitos urbanísticos."
     ]
   ],
   "caninas": [
@@ -246775,6 +247573,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "carmen": [
@@ -248993,6 +249797,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title11",
       "art-93",
       "Artículo 93. De la retirada de las armas."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "caceria": [
@@ -249579,6 +250395,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-13",
       "Artículo 13. Efectos de la delimitación espacial de un "
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-5",
+      "Artículo 5. Actuaciones de rehabilitación, regeneración"
     ]
   ],
   "cabales": [
@@ -250013,6 +250835,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-71",
       "Artículo 71. Cuotas."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-14",
+      "Artículo 14. Supuestos de no sujeción."
     ]
   ],
   "cashback": [
@@ -251841,6 +252669,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2015-682",
+      "title3",
+      "art-10",
+      "Artículo 10. Ámbitos paisajísticos."
     ]
   ],
   "castell": [
@@ -252971,6 +253805,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-19",
       "Artículo 19. Esterilización de animales potencialmente "
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title3",
+      "art-17",
+      "Artículo 17. Condiciones sanitarias de los perros de as"
     ]
   ],
   "caquexia": [
@@ -254071,6 +254911,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-60",
       "Artículo 60. Frezaderos."
+    ],
+    [
+      "BOE-A-2015-682",
+      "title3",
+      "art-12",
+      "Artículo 12. Paisajes relevantes."
     ]
   ],
   "canalizadora": [
@@ -256221,6 +257067,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-5",
       "Artículo 5. Reconocimiento de las condiciones de perro "
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title1",
+      "art-6",
+      "Artículo 6. Centros de adiestramiento."
     ]
   ],
   "canadienses": [
@@ -256311,6 +257163,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-16",
       "Artículo 16. Establecimientos de pequeña y mediana dime"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-16",
+      "Artículo 16. Sistemas territoriales ambientales vincula"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificaciones al régimen de suelos rústic"
     ]
   ],
   "camuflaje": [
@@ -256713,6 +257577,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title29",
       "art-29-23",
       "Artículo 29.3-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "caph": [
@@ -256759,6 +257629,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title9",
       "art-33",
       "Artículo 33. Tarjeta de implantación."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "calibradores": [
@@ -257435,6 +258311,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-18",
       "Artículo 18. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificaciones al régimen de suelos rústic"
     ]
   ],
   "campea": [
@@ -257985,6 +258867,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "canaricultura": [
@@ -258051,6 +258939,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "cadavericas": [
@@ -260643,6 +261537,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Cantabria 2/2014,"
+    ],
+    [
+      "BOE-A-2015-682",
+      "title2",
+      "art-9",
+      "Artículo 9. Educación ambiental."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-25",
+      "Artículo 25. Supuestos de no sujeción y exenciones."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-46",
+      "Artículo 46. Gestión tributaria."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title6",
+      "art-55",
+      "Artículo 55. Órganos competentes."
     ]
   ],
   "causaban": [
@@ -261105,6 +262023,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title1",
+      "art-6",
+      "Artículo 6. Centros de adiestramiento."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "caulerpa": [
@@ -261191,6 +262121,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-55",
       "Artículo 55. Determinación de la base imponible mediant"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title10",
+      "art-70",
+      "Artículo 70. Concesiones de uso de aguas."
     ]
   ],
   "cariogenicos": [
@@ -261433,6 +262369,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "calificandolas": [
@@ -261721,6 +262663,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "cateterismo": [
@@ -261741,6 +262689,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "cardiotoracica": [
@@ -261769,6 +262723,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "cardiacas": [
@@ -261789,6 +262749,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "carcinoembrionario": [
@@ -264939,6 +265905,60 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title9",
       "art-136",
       "Artículo 136. Conceptos básicos."
+    ]
+  ],
+  "casau": [
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-4",
+      "Artículo 4. Territorio."
+    ]
+  ],
+  "casarilh": [
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-4",
+      "Artículo 4. Territorio."
+    ]
+  ],
+  "canejan": [
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-4",
+      "Artículo 4. Territorio."
+    ]
+  ],
+  "castioro": [
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-4",
+      "Artículo 4. Territorio."
+    ]
+  ],
+  "casti": [
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-4",
+      "Artículo 4. Territorio."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-26",
+      "Artículo 26. El Consejo General de Arán."
+    ]
+  ],
+  "cardio": [
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ]
 };

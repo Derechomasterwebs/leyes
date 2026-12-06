@@ -13445,6 +13445,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "art-108",
       "Artículo 108. Adjudicación directa."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title4",
+      "art-60",
+      "Artículo 60. Proporcionalidad y cuantía de las sancione"
     ]
   ],
   "editores": [
@@ -13627,6 +13633,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "art-35",
       "Artículo 35. Pacto social por la lectura."
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title2",
+      "art-13",
+      "Artículo 13. Promoción del libro y del sector editorial"
     ]
   ],
   "editorial": [
@@ -14391,6 +14403,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-13",
       "Artículo 13. Funciones."
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title2",
+      "art-13",
+      "Artículo 13. Promoción del libro y del sector editorial"
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-26",
+      "Artículo 26. El Consejo de Informativos."
     ]
   ],
   "editor": [
@@ -18535,6 +18559,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación de la Ley 12/2013, de 20 de di"
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificaciones sobre planeamiento urbanísti"
     ]
   ],
   "editando": [
@@ -19205,6 +19235,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-69",
       "Artículo 69. Del suelo para edificar."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-4",
+      "Artículo 4. Objetivos de la actividad urbanística públi"
     ]
   ],
   "edificatorio": [
@@ -19825,6 +19861,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones y clasificaciones."
+    ],
+    [
+      "BOE-A-2014-13629",
+      "title3",
+      "art-8",
+      "Artículo 8. Condiciones de accesibilidad en el transpor"
     ]
   ],
   "educador": [
@@ -20121,6 +20163,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-18",
       "Artículo 18. Técnicos profesionales."
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
     ]
   ],
   "educadores": [
@@ -21333,6 +21381,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "articulo-quinto",
       "Artículo quinto."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title2",
+      "art-50",
+      "Artículo 50."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-4",
+      "Artículo 4. Objetivos de la actividad urbanística públi"
     ]
   ],
   "editen": [
@@ -21635,6 +21695,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-24",
       "Artículo 24. Obtención de suelo para la construcción de"
+    ],
+    [
+      "BOE-A-2014-8899",
+      "title2",
+      "art-11",
+      "Artículo 11. Planeamiento urbanístico y prevención de r"
     ]
   ],
   "edificaren": [
@@ -22137,6 +22203,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-28",
       "Artículo 28. Medidas de conectividad ecológica."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "edifica": [
@@ -23589,6 +23661,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-7",
       "Artículo 7. Actuaciones edificatorias."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-5",
+      "Artículo 5. Actuaciones de rehabilitación, regeneración"
     ]
   ],
   "edafologia": [
@@ -24869,6 +24947,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "edi": [
@@ -25261,6 +25345,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title2",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "edulcorado": [
@@ -25665,6 +25755,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-21",
       "Artículo 21. Derechos de los alumnos."
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de perro de asistencia."
     ]
   ],
   "edadismo": [

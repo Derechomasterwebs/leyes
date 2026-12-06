@@ -8973,6 +8973,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-29",
       "Artículo 29. Del nombramiento, principios, incompatibil"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title3",
+      "art-47",
+      "Artículo 47. Colaborador con el medio físico."
     ]
   ],
   "equivalentes": [
@@ -10279,6 +10285,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-34",
       "Artículo 34. Sistema de alerta para la detección tempra"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-81",
+      "Artículo 81. Informe autonómico."
     ]
   ],
   "equipajes": [
@@ -11091,6 +11103,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title7",
       "art-28",
       "Artículo 28. Objeto de los servicios."
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title3",
+      "art-24",
+      "Artículo 24. Contratación del servicio."
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title3",
+      "art-25",
+      "Artículo 25. Objeto del servicio."
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title4",
+      "art-28",
+      "Artículo 28. Derechos de las personas usuarias."
     ]
   ],
   "equipamiento": [
@@ -17285,6 +17315,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title2",
+      "art-6",
+      "Artículo 6. Base imponible."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-25",
+      "Artículo 25. Licencia urbanística."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-26",
+      "Artículo 26. Declaración responsable."
     ]
   ],
   "equiparado": [
@@ -19919,6 +19967,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-17",
       "Artículo 17. Capacidad de los vehículos."
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title3",
+      "art-17",
+      "Artículo 17. Capacidad de los vehículos."
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title4",
+      "art-28",
+      "Artículo 28. Derechos de las personas usuarias."
     ]
   ],
   "equipan": [
@@ -20299,6 +20359,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
     [
       "BOE-A-2018-7155",
       "title4",
+      "art-21",
+      "Artículo 21. Taxímetro e indicadores externos."
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title3",
       "art-21",
       "Artículo 21. Taxímetro e indicadores externos."
     ]
@@ -22241,6 +22307,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "equipada": [
@@ -22715,6 +22787,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-61",
       "Artículo 61. Embarcaciones de pesca profesional."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-37",
+      "Artículo 37. Viviendas de uso turístico."
     ]
   ],
   "equiparse": [
@@ -24211,6 +24289,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-11",
       "Artículo 11. Modificación de la Ley de Cantabria 5/2014"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-16",
+      "Artículo 16. Sistemas territoriales ambientales vincula"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-17",
+      "Artículo 17. Sistemas generales en asentamientos rurale"
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-5",
+      "Artículo 5. Actuaciones de rehabilitación, regeneración"
     ]
   ],
   "equitativamente": [

@@ -4097,6 +4097,30 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-62",
       "Artículo 62. Formato de los pliegos de recogida de firm"
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 10/1998, de 5 de dic"
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-23",
+      "Artículo 23. Autorización de usos provisionales."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-25",
+      "Artículo 25. Licencia urbanística."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title5",
+      "art-30",
+      "Artículo 30. Modificación de la Ley 9/2010, de 30 de ag"
     ]
   ],
   "rurales": [
@@ -6719,6 +6743,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-11",
       "Artículo 11. Modificación de la Ley de Cantabria 5/2014"
+    ],
+    [
+      "BOE-A-2015-683",
+      "title8",
+      "art-57",
+      "Artículo 57. Situaciones de emergencia Habitacional."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificaciones sobre intervención en el uso"
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-25",
+      "Artículo 25. Licencia urbanística."
     ]
   ],
   "ruptura": [
@@ -10471,6 +10513,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title2",
+      "art-8",
+      "Artículo 8. Derecho al rechazo y a la retirada de una i"
     ]
   ],
   "rubricado": [
@@ -13317,6 +13365,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-21",
       "Artículo 21. Denegación de la licencia comercial."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title5",
+      "art-71",
+      "Artículo 71. Actividades sometidas a licencia ambiental"
+    ],
+    [
+      "BOE-A-2015-186",
+      "title5",
+      "art-76",
+      "Artículo 76. Solicitud."
     ]
   ],
   "rumania": [

@@ -6311,6 +6311,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-21",
       "Artículo 21. Prevención en el ámbito de los medios de c"
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title3",
+      "art-21",
+      "Artículo 21. Fomento de las asociaciones de consumidore"
     ]
   ],
   "lugano": [
@@ -7449,6 +7455,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title4",
+      "art-35",
+      "Artículo 35. Estructura del Sistema de Archivos de la X"
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title4",
+      "art-41",
+      "Artículo 41. Los archivos históricos provinciales."
     ]
   ],
   "luz": [
@@ -9037,6 +9055,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title7",
       "art-66",
       "Artículo 66. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title4",
+      "art-31",
+      "Artículo 31. Reducción de la base imponible del Impuest"
     ]
   ],
   "luminica": [
@@ -10079,6 +10103,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title9",
       "art-58",
       "Artículo 58. Viviendas reservadas."
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title3",
+      "art-21",
+      "Artículo 21. Taxímetro e indicadores externos."
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title7",
+      "art-37",
+      "Artículo 37. Infracciones leves."
     ]
   ],
   "luminiscencia": [
@@ -10279,6 +10315,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-14",
       "Artículo 14. Actuaciones en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ludicas": [
@@ -13419,6 +13461,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "luteinizante": [

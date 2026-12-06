@@ -11413,6 +11413,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones con respecto a los animales d"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title13",
+      "art-107",
+      "Artículo 107. Potestad sancionadora de los entes locale"
+    ],
+    [
+      "BOE-A-2015-186",
+      "title7",
+      "art-95",
+      "Artículo 95. Autorización y régimen de actuación de los"
+    ],
+    [
+      "BOE-A-2014-9960",
+      "title6",
+      "art-45",
+      "Artículo 45. Responsabilidad."
     ]
   ],
   "negarse": [
@@ -12811,6 +12829,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-5",
       "Artículo 5. Uso de la bandera de Navarra."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-7",
+      "Artículo 7. Bandera, escudo, fiesta e himno."
     ]
   ],
   "negociaciones": [
@@ -16575,6 +16599,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-10",
       "Artículo 10. Comisiones especializadas y comisiones neg"
+    ],
+    [
+      "BOE-A-2014-13367",
+      "title2",
+      "art-7",
+      "Artículo 7. Gobierno."
+    ],
+    [
+      "BOE-A-2014-13367",
+      "title2",
+      "art-18",
+      "Artículo 18. Participación en la negociación de tratado"
     ]
   ],
   "negociacion": [
@@ -24923,6 +24959,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title8",
       "art-61",
       "Artículo 61. Del transporte de especies cinegéticas viv"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title15",
+      "art-128",
+      "Artículo 128."
     ]
   ],
   "negociadores": [
@@ -25385,6 +25427,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-73",
       "Artículo 73. Actas de inspección."
+    ],
+    [
+      "BOE-A-2015-683",
+      "title7",
+      "art-39",
+      "Artículo 39. Actas de inspección."
     ]
   ],
   "necesitados": [
@@ -25705,6 +25753,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title2",
+      "art-18",
+      "Artículo 18. Cohesión y bienestar sociales."
     ]
   ],
   "negociara": [
@@ -26191,6 +26245,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-13",
       "Artículo 13. Obligaciones de la persona mediadora."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title2",
+      "art-19",
+      "Artículo 19. Fomento de la participación."
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title2",
+      "art-18",
+      "Artículo 18. Medidas en materia de servicios sociales."
     ]
   ],
   "negocian": [
@@ -26319,6 +26385,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title11",
       "art-186",
       "Artículo 186. Mesas de negociación."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title13",
+      "art-108",
+      "Artículo 108."
     ]
   ],
   "negocien": [
@@ -34349,6 +34421,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-15",
       "Artículo 15. Proyecto de escritura pública del préstamo"
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title2",
+      "art-12",
+      "Artículo 12. Actuaciones de protección."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title4",
+      "art-42",
+      "Artículo 42. Clasificación de las infracciones."
     ]
   ],
   "neutralizacion": [
@@ -37103,6 +37187,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "neonatal": [
@@ -37213,6 +37303,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-13",
       "Artículo 13. Medidas en el ámbito de la salud."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-12",
+      "Artículo 12. Promoción de la salud y prevención de las "
     ]
   ],
   "neurodegenerativos": [
@@ -38959,6 +39055,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2015-2743",
+      "title2",
+      "art-11",
+      "Artículo 11. Objeto de la consulta."
     ]
   ],
   "neutrales": [
@@ -39111,6 +39213,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2015-184",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "necesitado": [
@@ -39721,6 +39829,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-9",
       "Artículo 9. Banco de ADN."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-12",
+      "Artículo 12. Promoción de la salud y prevención de las "
     ]
   ],
   "negarla": [
@@ -40635,6 +40749,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "nematodos": [
@@ -40667,6 +40787,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por la prestación de servicios de aná"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "neutralicen": [
@@ -41789,6 +41915,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "necrologicas": [
@@ -42057,6 +42189,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "neuromuscular": [
@@ -42213,6 +42351,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "nefelometrica": [
@@ -42765,6 +42909,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "neurosis": [
@@ -42779,6 +42929,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "nefritis": [
@@ -42829,6 +42985,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "neoplasmas": [
@@ -42887,6 +43049,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-9",
       "Artículo 9. Competencias de la atención temprana."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "neu": [
@@ -43421,6 +43589,22 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title11",
       "art-82",
       "Artículo 82. De las infracciones graves."
+    ]
+  ],
+  "neo": [
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
+    ]
+  ],
+  "neutralizada": [
+    [
+      "BOE-A-2014-10706",
+      "title2",
+      "art-6",
+      "Artículo 6. Ejercicio, por las Entidades Locales, de co"
     ]
   ]
 };

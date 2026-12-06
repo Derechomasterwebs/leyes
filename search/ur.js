@@ -12587,6 +12587,60 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title10",
       "art-44",
       "Artículo 44. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-5",
+      "Artículo 5. Accesibilidad en espacios públicos urbaniza"
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title4",
+      "art-62",
+      "Artículo 62. Accesibilidad en el entorno y utilización "
+    ],
+    [
+      "BOE-A-2014-13629",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-13629",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones de accesibilidad en los espacio"
+    ],
+    [
+      "BOE-A-2014-13629",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas de acción positiva en la edificació"
+    ],
+    [
+      "BOE-A-2014-13629",
+      "title3",
+      "art-9",
+      "Artículo 9. Medidas de acción positiva en el transporte"
+    ],
+    [
+      "BOE-A-2014-13629",
+      "title8",
+      "art-23",
+      "Artículo 23. Composición del Consejo Extremeño para la "
     ]
   ],
   "url": [
@@ -13497,6 +13551,24 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title4",
       "art-13",
       "Artículo 13. Derecho de acceso a lugares y espacios pri"
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title2",
+      "art-10",
+      "Artículo 10. Especificidades del derecho de acceso en e"
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-8",
+      "Artículo 8. Derecho de acceso de las personas usuarias "
+    ],
+    [
+      "BOE-A-2015-185",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "urbanas": [
@@ -14731,6 +14803,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-82",
       "Artículo 82. Cierre de la mesa de consulta."
+    ],
+    [
+      "BOE-A-2015-2743",
+      "title2",
+      "art-24",
+      "Artículo 24. Votación presencial ordinaria."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title2",
+      "art-8",
+      "Artículo 8. Junta Electoral."
     ]
   ],
   "urgencias": [
@@ -16361,6 +16445,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title5",
       "art-68",
       "Artículo 68. Del suelo para urbanizar."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-9",
+      "Artículo 9. Elementos de urbanización."
     ]
   ],
   "urbanizables": [
@@ -16993,6 +17083,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-9",
+      "Artículo 9. Planeamiento general municipal. Objeto, det"
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-14",
+      "Artículo 14. Eficiencia energética y energías renovable"
     ]
   ],
   "urbanisticamente": [
@@ -17169,6 +17271,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-7",
       "Artículo 7. Consecuencias de la declaración de PIER."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title31",
+      "art-179",
+      "Artículo 179."
     ]
   ],
   "urbanizadas": [
@@ -17351,6 +17459,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title5",
       "art-44",
       "Artículo 44. Protección del medio acuático continental,"
+    ],
+    [
+      "BOE-A-2014-8899",
+      "title2",
+      "art-11",
+      "Artículo 11. Planeamiento urbanístico y prevención de r"
     ]
   ],
   "urbanizada": [
@@ -17853,6 +17967,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-158",
       "Artículo 158. Objeto, actividades y ámbito."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-5",
+      "Artículo 5. Actuaciones de rehabilitación, regeneración"
     ]
   ],
   "urbanizador": [
@@ -20259,6 +20379,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "urinario": [
@@ -20285,6 +20411,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "urea": [
@@ -20713,6 +20845,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "uroporfirinas": [
@@ -20753,6 +20891,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "ureteral": [

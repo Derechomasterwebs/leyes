@@ -7311,6 +7311,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-4",
       "Artículo 4. Protección genérica."
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title2",
+      "art-7",
+      "Artículo 7. Contratación."
     ]
   ],
   "igd": [
@@ -8127,6 +8133,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-26",
       "Artículo 26. Titularidad de los bienes protegidos."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-11",
+      "Artículo 11. Exenciones y bonificaciones en tasas auton"
     ]
   ],
   "igualase": [

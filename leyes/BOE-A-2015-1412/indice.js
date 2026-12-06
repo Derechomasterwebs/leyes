@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2015-1412 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2015-1412"] = {
+  "idBoe": "BOE-A-2015-1412",
+  "titulo": "Ley Foral 2/2015, de 22 de enero, de microcooperativas de trabajo asociado.",
+  "rango": "Ley Foral",
+  "ambito": "Autonómico",
+  "fechaDisposicion": "20150122",
+  "fechaPublicacion": "20150213",
+  "fechaVigencia": "20150222",
+  "fechaActualizacionBoe": "20251219T183733Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es-nc/lf/2015/01/22/2",
+  "actualizadoLocal": "2026-12-06",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Concepto.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2015-1412/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Constitución.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2015-1412/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Límites a la contratación de trabajadores por cuenta ajena y de socios trabajadores de duración determinada.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2015-1412/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Delimitación de las aportaciones de los socios.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2015-1412/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Órganos sociales.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2015-1412/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Adaptación de estatutos sociales.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2015-1412/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

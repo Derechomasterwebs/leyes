@@ -10465,6 +10465,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-11",
       "Artículo 11. Modificación de la Ley 11/2013, de 26 de d"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "facultativo": [
@@ -23569,6 +23575,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-11",
+      "Artículo 11. Exenciones y bonificaciones en tasas auton"
     ]
   ],
   "fase": [
@@ -28019,6 +28031,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-27",
       "Artículo 27. Fases de mediación."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title29",
+      "art-175",
+      "Artículo 175."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title13",
+      "art-107",
+      "Artículo 107. Potestad sancionadora de los entes locale"
     ]
   ],
   "factores": [
@@ -37173,6 +37197,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-57",
       "Artículo 57. Actividades asociadas a la locomoción."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
     ]
   ],
   "falsa": [
@@ -41225,6 +41255,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-11",
       "Artículo 11. Competencias del Instituto Aragonés de la "
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title3",
+      "art-28",
+      "Artículo 28. Reclamaciones."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title2",
+      "art-16",
+      "Artículo 16. Protección de las personas y de las famili"
+    ],
+    [
+      "BOE-A-2014-9960",
+      "title2",
+      "art-22",
+      "Artículo 22. Inspección por organismos de control."
     ]
   ],
   "facilmente": [
@@ -45931,6 +45979,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-121",
       "Artículo 121. Vigilancia e inspección."
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title3",
+      "art-17",
+      "Artículo 17. Deberes respecto a la información clínica."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-34",
+      "Artículo 34. Información y orientación."
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title3",
+      "art-13",
+      "Artículo 13. Clases."
     ]
   ],
   "favoreceran": [
@@ -52763,6 +52829,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-5",
       "Artículo 5. Derecho a la información pública."
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title2",
+      "art-18",
+      "Artículo 18. Medidas en materia de servicios sociales."
+    ],
+    [
+      "BOE-A-2014-9898",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "facilitadas": [
@@ -58249,6 +58327,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-6",
       "Artículo 6. Obligaciones con respecto a los animales de"
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title4",
+      "art-62",
+      "Artículo 62. Accesibilidad en el entorno y utilización "
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-5",
+      "Artículo 5. Actuaciones de rehabilitación, regeneración"
     ]
   ],
   "fachada": [
@@ -58707,6 +58797,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-49",
       "Artículo 49. El Libro del Edificio."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-5",
+      "Artículo 5. Actuaciones de rehabilitación, regeneración"
     ]
   ],
   "facial": [
@@ -59003,6 +59099,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-4",
+      "Artículo 4. Tasa fiscal sobre el juego."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title2",
+      "art-49",
+      "Artículo 49."
     ]
   ],
   "falte": [
@@ -63421,6 +63529,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-61",
       "Artículo 61. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title4",
+      "art-43",
+      "Artículo 43. Sujetos responsables."
     ]
   ],
   "factico": [
@@ -67285,6 +67399,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-23",
       "Artículo 23. Vertidos de aguas freáticas y vertido fort"
+    ],
+    [
+      "BOE-A-2015-186",
+      "title4",
+      "art-54",
+      "Artículo 54. Contenido de la solicitud."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title4",
+      "art-59",
+      "Artículo 59. Contenido de la autorización ambiental int"
     ]
   ],
   "facilitados": [
@@ -71165,6 +71291,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-38",
       "Artículo 38. Estatuto general de las personas usuarias:"
+    ],
+    [
+      "BOE-A-2014-10706",
+      "title4",
+      "art-10",
+      "Artículo 10. Convenios y consorcios."
     ]
   ],
   "facilitan": [
@@ -71659,6 +71791,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-29",
       "Artículo 29. Las bibliotecas escolares."
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title3",
+      "art-16",
+      "Artículo 16. La gestión documental y la información."
     ]
   ],
   "favorecen": [
@@ -74165,6 +74303,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito temporal y subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-85",
+      "Artículo 85. Silencio administrativo."
     ]
   ],
   "fair": [
@@ -74543,6 +74687,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-20",
       "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "farmacias": [
@@ -74803,6 +74953,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-32",
       "Artículo 32. Requisitos básicos de los botiquines farma"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title28",
+      "art-174",
+      "Artículo 174."
     ]
   ],
   "fallecimientos": [
@@ -76873,6 +77029,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-46",
       "Artículo 46. Modificación de la Ley 6/2002, de 18 de oc"
+    ],
+    [
+      "BOE-A-2015-186",
+      "title5",
+      "art-71",
+      "Artículo 71. Actividades sometidas a licencia ambiental"
+    ],
+    [
+      "BOE-A-2014-8899",
+      "title4",
+      "art-26",
+      "Artículo 26. Clasificación de las infracciones."
     ]
   ],
   "fabricarse": [
@@ -77007,6 +77175,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-25",
       "Artículo 25. Servicio técnico y suministro de repuesto."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title2",
+      "art-11",
+      "Artículo 11. Principios generales."
     ]
   ],
   "fabricados": [
@@ -78315,6 +78489,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-25",
       "Artículo 25. Procedimiento de otorgamiento."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title5",
+      "art-51",
+      "Artículo 51. Modificación del artículo 19 bis de la Ley"
     ]
   ],
   "fallidos": [
@@ -78545,6 +78725,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-87",
       "Artículo 87. Procedimiento de adjudicación."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title5",
+      "art-53",
+      "Artículo 53. Creación del artículo 19 quáter de la Ley "
     ]
   ],
   "falso": [
@@ -78877,6 +79063,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-14",
       "Artículo 14. Estatuto de la persona denunciante."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "fallezca": [
@@ -79245,6 +79437,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2014-13369",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del Texto Refundido de las Dis"
     ]
   ],
   "fallarse": [
@@ -80477,6 +80675,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "facturadas": [
@@ -81087,6 +81291,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-142",
       "Artículo 142. Operaciones con terceros."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-8",
+      "Artículo 8. Canon del agua."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "faltan": [
@@ -81567,6 +81783,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-14",
       "Artículo 14. Atención sanitaria de menores."
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title4",
+      "art-24",
+      "Artículo 24. Acompañamiento asistencial."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-13",
+      "Artículo 13. Asistencia sanitaria."
     ]
   ],
   "farmacopea": [
@@ -86065,6 +86293,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-20",
       "Artículo 20. Señalización e información accesibles."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-14",
+      "Artículo 14. Señalización e información accesibles."
     ]
   ],
   "farmacos": [
@@ -86301,6 +86535,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones"
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "favorecedora": [
@@ -86607,6 +86847,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-65",
       "Artículo 65. Repercusión del canon de gestión de depura"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "favorecedores": [
@@ -87071,6 +87317,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-27",
       "Artículo 27. Medidas aplicables en nivel de alerta 4."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones en materia de documentación."
     ]
   ],
   "facilitarle": [
@@ -87523,6 +87775,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-25",
       "Artículo 25. Acceso a la información."
+    ],
+    [
+      "BOE-A-2015-1114",
+      "title4",
+      "art-64",
+      "Artículo 64. Colaboración con el comisionado o comision"
+    ],
+    [
+      "BOE-A-2014-8899",
+      "title1",
+      "art-7",
+      "Artículo 7. Los agentes de la seguridad industrial."
+    ],
+    [
+      "BOE-A-2014-8899",
+      "title3",
+      "art-17",
+      "Artículo 17. Obligaciones de los organismos de control."
     ]
   ],
   "facilitarlos": [
@@ -88969,6 +89239,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title9",
       "art-124",
       "Artículo 124. Comisión de servicios forzosa."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-32",
+      "Artículo 32. Tarjetas de accesibilidad."
     ]
   ],
   "facto": [
@@ -89729,6 +90005,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-20",
       "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-7",
+      "Artículo 7. Bandera, escudo, fiesta e himno."
     ]
   ],
   "faenas": [
@@ -91219,6 +91501,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-79",
       "Artículo 79. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title4",
+      "art-46",
+      "Artículo 46. Sanciones accesorias."
     ]
   ],
   "farolas": [
@@ -91233,6 +91521,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-73",
       "Artículo 73."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title2",
+      "art-21",
+      "Artículo 21. Propaganda electoral."
     ]
   ],
   "faltase": [
@@ -91377,6 +91671,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-126",
       "Artículo 126. Procedimiento y fases previas en el acogi"
+    ],
+    [
+      "BOE-A-2015-472",
+      "title5",
+      "art-33",
+      "Artículo 33. Infracciones muy graves."
     ]
   ],
   "fallecieron": [
@@ -91603,6 +91903,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2014-13369",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del Texto Refundido de las Dis"
     ]
   ],
   "fallezcan": [
@@ -92029,6 +92335,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-29",
       "Artículo 29. Plan de Protección Civil de Euskadi."
+    ],
+    [
+      "BOE-A-2015-683",
+      "title7",
+      "art-39",
+      "Artículo 39. Actas de inspección."
     ]
   ],
   "factica": [
@@ -92709,6 +93021,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-7",
       "Artículo 7. Ámbito del aprendizaje en innovación aplica"
+    ],
+    [
+      "BOE-A-2015-186",
+      "title4",
+      "art-54",
+      "Artículo 54. Contenido de la solicitud."
     ]
   ],
   "farmacologos": [
@@ -93891,6 +94209,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-54",
       "Artículo 54. Principios de actuación."
+    ],
+    [
+      "BOE-A-2015-184",
+      "title6",
+      "art-52",
+      "Artículo 52. Principios éticos y de actuación."
     ]
   ],
   "favoritismos": [
@@ -94869,6 +95193,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-8",
       "Artículo 8. Actuaciones de la Administración sanitaria."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "fas": [
@@ -96006,6 +96336,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
   "falla": [
     [
       "BOE-A-2015-4332",
+      "title3",
+      "art-20",
+      "Artículo 20. Deberes respecto a las personas que puedan"
+    ],
+    [
+      "BOE-A-2015-2295",
       "title3",
       "art-20",
       "Artículo 20. Deberes respecto a las personas que puedan"

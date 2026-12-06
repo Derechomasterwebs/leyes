@@ -5869,6 +5869,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-55",
       "Artículo 55. Extinción de la legítima viudal o del miem"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a disponer de abastecimiento de agu"
     ]
   ],
   "libremente": [
@@ -31467,6 +31473,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title13",
       "art-141",
       "Artículo 141. Composición."
+    ],
+    [
+      "BOE-A-2014-9899",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "limiten": [
@@ -32851,6 +32863,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-28",
       "Artículo 28. Disolución."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-5",
+      "Artículo 5. Disposiciones formales y procedimentales."
     ]
   ],
   "liquidables": [
@@ -38737,6 +38755,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-8",
       "Artículo 8. Derechos de los catalanes en el exterior."
+    ],
+    [
+      "BOE-A-2014-13367",
+      "title2",
+      "art-12",
+      "Artículo 12. Ámbitos de actuación."
+    ],
+    [
+      "BOE-A-2014-13367",
+      "title3",
+      "art-27",
+      "Artículo 27. Relación y colaboración con organizaciones"
     ]
   ],
   "linguistica": [
@@ -42129,6 +42159,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-34",
       "Artículo 34. Ordenación."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-8",
+      "Artículo 8. Lengua propia."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-84",
+      "Artículo 84. La Comisión Bilateral Gobierno de la Gener"
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de cobertura."
     ]
   ],
   "litoral": [
@@ -47245,6 +47293,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-24",
       "Artículo 24. Órganos de gobierno en funciones."
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title2",
+      "art-36",
+      "Artículo 36. Modificación del objeto social de la Socie"
     ]
   ],
   "licitacion": [
@@ -52195,6 +52249,36 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-47",
       "Artículo 47. Evaluación del servicio y emisión de certi"
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title4",
+      "art-72",
+      "Artículo 72. Accesibilidad en el acceso y utilización d"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-12",
+      "Artículo 12. Requisitos de los redactores de instrument"
+    ],
+    [
+      "BOE-A-2015-1114",
+      "title1",
+      "art-4",
+      "Artículo 4. Personas obligadas a suministrar informació"
+    ],
+    [
+      "BOE-A-2015-1114",
+      "title2",
+      "art-28",
+      "Artículo 28. Información de los contratos."
+    ],
+    [
+      "BOE-A-2015-472",
+      "title1",
+      "art-6",
+      "Artículo 6. Información relevante."
     ]
   ],
   "licitadores": [
@@ -53591,6 +53675,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-70",
       "Artículo 70. Planes rectores de uso y gestión."
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title2",
+      "art-13",
+      "Artículo 13. Promoción del libro y del sector editorial"
     ]
   ],
   "litigiosas": [
@@ -55413,6 +55503,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title10",
       "art-173",
       "Artículo 173. Listado de sustancias, grupos farmacológi"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-39",
+      "Artículo 39."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-41",
+      "Artículo 41."
     ]
   ],
   "licitante": [
@@ -56117,6 +56219,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-5",
       "Artículo 5. División del contrato en lotes."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-52",
+      "Artículo 52. Reserva de contratos a centros especiales "
     ]
   ],
   "liberada": [
@@ -57129,6 +57237,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-5",
       "Artículo 5. Adscripción."
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title2",
+      "art-8",
+      "Artículo 8. Determinación de los espacios, transportes "
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-5",
+      "Artículo 5. Determinación de los lugares, locales, esta"
     ]
   ],
   "libranzas": [
@@ -57289,6 +57409,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-10",
       "Artículo 10. Modificación de la Ley 6/2011, de 23 de ma"
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title2",
+      "art-13",
+      "Artículo 13. Promoción del libro y del sector editorial"
     ]
   ],
   "litro": [
@@ -62443,6 +62569,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-27",
+      "Artículo 27. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-30",
+      "Artículo 30. Liquidación."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-36",
+      "Artículo 36. Liquidación."
     ]
   ],
   "liquidadas": [
@@ -63545,6 +63695,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-18",
       "Artículo 18. El Consejo Asesor Dental."
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title2",
+      "art-13",
+      "Artículo 13. Promoción del libro y del sector editorial"
     ]
   ],
   "licitos": [
@@ -70221,6 +70377,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-175",
       "Artículo 175. Liberación de expropiaciones."
+    ],
+    [
+      "BOE-A-2015-1112",
+      "title3",
+      "art-11",
+      "Artículo 11. Medios económicos."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-5",
+      "Artículo 5. Actuaciones de rehabilitación, regeneración"
     ]
   ],
   "libramientos": [
@@ -72195,6 +72363,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2015-2743",
+      "title2",
+      "art-22",
+      "Artículo 22. Espacios públicos para la campaña y espaci"
+    ],
+    [
+      "BOE-A-2015-468",
+      "title2",
+      "art-26",
+      "Artículo 26. Datos de carácter personal."
     ]
   ],
   "limpias": [
@@ -73315,6 +73495,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores de la política deportiv"
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title3",
+      "art-16",
+      "Artículo 16. Condiciones higiénicas y sanitarias de los"
     ]
   ],
   "ligas": [
@@ -74821,6 +75007,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-14",
       "Artículo 14. El director gerente."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title13",
+      "art-113",
+      "Artículo 113."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title13",
+      "art-114",
+      "Artículo 114."
     ]
   ],
   "liquidan": [
@@ -77637,6 +77835,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-38",
       "Artículo 38. Régimen jurídico de los puntos limpios."
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title3",
+      "art-17",
+      "Artículo 17. Bonificaciones."
     ]
   ],
   "lisboa": [
@@ -77725,6 +77929,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-568-18",
       "Artículo 568-18. Requisitos."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "linderos": [
@@ -78255,6 +78465,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title8",
       "art-44",
       "Artículo 44. Espacios públicos urbanizados y edificacio"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title4",
+      "art-60",
+      "Artículo 60. Proporcionalidad y cuantía de las sancione"
     ]
   ],
   "limitativos": [
@@ -79175,6 +79391,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-128",
       "Artículo 128. Disolución y liquidación simultánea."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title5",
+      "art-54",
+      "Artículo 54. Creación del artículo 19 quinquies de la L"
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-45",
+      "Artículo 45. Liquidación."
     ]
   ],
   "liquidatorias": [
@@ -80015,6 +80243,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-12",
       "Artículo 12. Información institucional y organizativa."
+    ],
+    [
+      "BOE-A-2015-1112",
+      "title3",
+      "art-11",
+      "Artículo 11. Medios económicos."
+    ],
+    [
+      "BOE-A-2015-1114",
+      "title2",
+      "art-20",
+      "Artículo 20. Información en materia de empleo en el sec"
+    ],
+    [
+      "BOE-A-2015-1114",
+      "title2",
+      "art-24",
+      "Artículo 24. Información económico-financiera."
+    ],
+    [
+      "BOE-A-2014-9898",
+      "title2",
+      "art-10",
+      "Artículo 10. Información económica, presupuestaria y es"
     ]
   ],
   "limito": [
@@ -81467,6 +81719,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-9",
       "Artículo 9. Cuantificación de las ayudas."
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title3",
+      "art-14",
+      "Artículo 14. Base imponible."
     ]
   ],
   "ligeros": [
@@ -82009,6 +82267,36 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-12",
       "Artículo 12. Derecho de acceso a lugares públicos o de "
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title2",
+      "art-8",
+      "Artículo 8. Determinación de los espacios, transportes "
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-8",
+      "Artículo 8. Aparcamientos."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-32",
+      "Artículo 32. Tarjetas de accesibilidad."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-5",
+      "Artículo 5. Determinación de los lugares, locales, esta"
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-7",
+      "Artículo 7. Ejercicio de los derechos de las personas u"
     ]
   ],
   "licuado": [
@@ -82545,6 +82833,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-143",
       "Artículo 143. Cuotas."
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title3",
+      "art-14",
+      "Artículo 14. Base imponible."
     ]
   ],
   "linealmente": [
@@ -84937,6 +85231,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2015-186",
+      "title5",
+      "art-71",
+      "Artículo 71. Actividades sometidas a licencia ambiental"
+    ],
+    [
+      "BOE-A-2014-13369",
+      "title2",
+      "art-9",
+      "Artículo 9. Ámbito de aplicación."
     ]
   ],
   "liberaliza": [
@@ -86077,6 +86383,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-32",
       "Artículo 32. Incorporación social."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "licenciatario": [
@@ -86527,6 +86845,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-8",
       "Artículo 8. Requisitos para el ejercicio de la activida"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title13",
+      "art-110",
+      "Artículo 110."
     ]
   ],
   "limitantes": [
@@ -86571,6 +86895,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-60",
       "Artículo 60. Uso de plaguicidas."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-12",
+      "Artículo 12. Promoción de la salud y prevención de las "
     ]
   ],
   "libreria": [
@@ -86931,6 +87261,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-30",
       "Artículo 30. Ventas promocionales."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title2",
+      "art-17",
+      "Artículo 17. Campaña electoral."
     ]
   ],
   "libranza": [
@@ -87441,6 +87777,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-78",
       "Artículo 78."
+    ],
+    [
+      "BOE-A-2014-8899",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "liciten": [
@@ -88219,6 +88561,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title20",
       "art-20-4",
       "Artículo 20.1-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "liberalizado": [
@@ -88589,6 +88943,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "life": [
@@ -90101,6 +90461,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-8",
       "Artículo 8. Integración de Cámaras."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-55",
+      "Artículo 55. Requisitos de creación de cámaras."
     ]
   ],
   "lince": [
@@ -90785,6 +91157,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-29",
       "Artículo 29. Métodos para la determinación del valor de"
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos legales."
     ]
   ],
   "liberal": [
@@ -93051,6 +93429,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-12",
       "Artículo 12. Información institucional y organizativa."
+    ],
+    [
+      "BOE-A-2015-184",
+      "title2",
+      "art-13",
+      "Artículo 13. Información institucional, organizativa y "
     ]
   ],
   "librilla": [
@@ -94239,6 +94623,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-81",
       "Artículo 81. Modificación de la Ley 24/1998, de 13 de j"
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-7",
+      "Artículo 7. Ejercicio de los derechos de las personas u"
     ]
   ],
   "licenciante": [
@@ -96167,6 +96557,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-8",
       "Artículo 8. Ejercicio del derecho de acceso en los tran"
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-7",
+      "Artículo 7. Ejercicio de los derechos de las personas u"
     ]
   ],
   "lig": [
@@ -96439,6 +96835,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2015-682",
+      "title3",
+      "art-10",
+      "Artículo 10. Ámbitos paisajísticos."
     ]
   ],
   "liendo": [
@@ -96617,6 +97019,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-8",
       "Artículo 8. Ejercicio del derecho de acceso en los tran"
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-7",
+      "Artículo 7. Ejercicio de los derechos de las personas u"
     ]
   ],
   "litigasen": [
@@ -97151,6 +97559,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "linfaticos": [
@@ -97203,6 +97617,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "lipasa": [
@@ -97867,6 +98287,14 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ]
+  ],
+  "liberador": [
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ]
 };

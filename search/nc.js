@@ -557,6 +557,12 @@ window.BOE_SEARCH_SHARDS["nc"] = {
       "title28",
       "art-90",
       "Artículo 90. Creación de la Autoridad de Transporte Met"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title16",
+      "art-134",
+      "Artículo 134."
     ]
   ],
   "nca": [

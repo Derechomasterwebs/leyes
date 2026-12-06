@@ -12099,6 +12099,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-48",
       "Artículo 48. Iniciativa para las consultas participativ"
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title5",
+      "art-57",
+      "Artículo 57. Creación del artículo 23 ter de la Ley 5/2"
     ]
   ],
   "motivo": [
@@ -22633,6 +22639,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-9",
       "Artículo 9. Información sobre el patrimonio natural."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title4",
+      "art-59",
+      "Artículo 59. Contenido de la autorización ambiental int"
     ]
   ],
   "modulos": [
@@ -31055,6 +31067,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Cuentas Abiertas."
+    ],
+    [
+      "BOE-A-2015-184",
+      "title2",
+      "art-18",
+      "Artículo 18. Información sobre subvenciones."
     ]
   ],
   "motivaron": [
@@ -37127,6 +37145,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-9",
       "Artículo 9. El presidente."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-29",
+      "Artículo 29. El síndico."
     ]
   ],
   "motivar": [
@@ -39701,6 +39725,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-5",
       "Artículo 5. Convenio regulador."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title3",
+      "art-40",
+      "Artículo 40. Contratos administrativos."
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title7",
+      "art-36",
+      "Artículo 36. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title7",
+      "art-37",
+      "Artículo 37. Infracciones leves."
     ]
   ],
   "montante": [
@@ -48015,6 +48057,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-15",
       "Artículo 15. Régimen patrimonial y recursos."
+    ],
+    [
+      "BOE-A-2015-1114",
+      "title3",
+      "art-37",
+      "Artículo 37. Límites al derecho de acceso."
     ]
   ],
   "moral": [
@@ -50501,6 +50549,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-53",
       "Artículo 53. Prerrogativas y derechos de la Administrac"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-54",
+      "Artículo 54. Ordenación del territorio y urbanismo."
     ]
   ],
   "movilizarse": [
@@ -54813,6 +54867,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-54",
       "Artículo 54. Procesos de deliberación participativa par"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-83",
+      "Artículo 83. Contenido de la resolución."
     ]
   ],
   "movilizarlo": [
@@ -56863,6 +56923,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-25",
       "Artículo 25. Acreditación e identificación profesional."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-4",
+      "Artículo 4. Derecho de acceso al entorno."
     ]
   ],
   "montadas": [
@@ -64207,6 +64273,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-41",
       "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-6",
+      "Artículo 6. Itinerarios."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title4",
+      "art-58",
+      "Artículo 58. Determinación de los sujetos responsables "
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title4",
+      "art-59",
+      "Artículo 59. Clasificación de ilícitos urbanísticos."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-13",
+      "Artículo 13. Movilidad sostenible."
     ]
   ],
   "moldes": [
@@ -64257,6 +64347,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-27",
       "Artículo 27. Funciones del Bibliotecario y de los Deleg"
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title4",
+      "art-38",
+      "Artículo 38. Copias y reproducciones."
     ]
   ],
   "moleculares": [
@@ -67061,6 +67157,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-19",
       "Artículo 19. Técnicos sin dedicación profesional."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-6",
+      "Artículo 6. Impuesto sobre la contaminación atmosférica"
     ]
   ],
   "monitor": [
@@ -67567,6 +67669,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-19",
       "Artículo 19. Técnicos sin dedicación profesional."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-6",
+      "Artículo 6. Impuesto sobre la contaminación atmosférica"
     ]
   ],
   "monitoras": [
@@ -68091,6 +68199,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Créditos iniciales."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title30",
+      "art-177",
+      "Artículo 177."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title30",
+      "art-178",
+      "Artículo 178."
     ]
   ],
   "modernos": [
@@ -68735,6 +68855,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title9",
       "art-126",
       "Artículo 126. Redistribución de efectivos."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title4",
+      "art-68",
+      "Artículo 68. Cese definitivo de la actividad y cierre d"
     ]
   ],
   "motivaciones": [
@@ -69037,6 +69163,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-54",
       "Artículo 54. Procesos de deliberación participativa par"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title2",
+      "art-22",
+      "Artículo 22. Ámbito de aplicación y órgano ambiental co"
     ]
   ],
   "mojones": [
@@ -69225,6 +69357,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-43",
       "Artículo 43. Delimitación, alteración y mejora geométri"
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-12",
+      "Artículo 12. Tasa por prestaciones de servicios faculta"
     ]
   ],
   "morado": [
@@ -72445,6 +72583,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-7",
       "Artículo 7. Competencias de los municipios."
+    ],
+    [
+      "BOE-A-2014-9960",
+      "title3",
+      "art-27",
+      "Artículo 27. El Plan Director de Promoción Industrial d"
     ]
   ],
   "moratorias": [
@@ -75401,6 +75545,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-85",
       "Artículo 85. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title13",
+      "art-97",
+      "Artículo 97. Infracciones leves sobre el dominio públic"
     ]
   ],
   "monumento": [
@@ -75727,6 +75877,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-78",
       "Artículo 78. Patronatos de los espacios naturales prote"
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos para la creación."
     ]
   ],
   "modularse": [
@@ -81077,6 +81233,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-11",
       "Artículo 11. Plan de viabilidad."
+    ],
+    [
+      "BOE-A-2014-9898",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "modal": [
@@ -81801,6 +81963,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-29",
       "Artículo 29. Publicaciones promovidas por el departamen"
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones de las instituciones museísticas."
     ]
   ],
   "modulares": [
@@ -82783,6 +82951,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-16",
+      "Artículo 16. Sistemas territoriales ambientales vincula"
     ]
   ],
   "motivaria": [
@@ -83555,6 +83729,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-1",
       "Artículo 1. Impuesto sobre la renta de las personas fís"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-2",
+      "Artículo 2. Impuesto sobre la renta de las personas fís"
     ]
   ],
   "monitorizables": [
@@ -84255,6 +84435,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-11",
       "Articulo 11. Deportistas."
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title3",
+      "art-18",
+      "Artículo 18. Deberes respecto a la toma de decisiones c"
     ]
   ],
   "modifico": [
@@ -85063,6 +85249,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-33",
+      "Artículo 33. Tipo de gravamen."
     ]
   ],
   "molido": [
@@ -85325,6 +85517,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-24",
       "Artículo 24. Planes de movilidad."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-5",
+      "Artículo 5. Actuaciones de rehabilitación, regeneración"
     ]
   ],
   "modificandolas": [
@@ -86535,6 +86733,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-23",
       "Artículo 23. Modificación de la Ley 4/2009, de 14 de ma"
+    ],
+    [
+      "BOE-A-2015-186",
+      "title5",
+      "art-71",
+      "Artículo 71. Actividades sometidas a licencia ambiental"
     ]
   ],
   "montadores": [
@@ -87213,6 +87417,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-46",
       "Artículo 46. Medidas provisionales previas inmediatas."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title4",
+      "art-29",
+      "Artículo 29. Modificación de la legislación sobre ruido"
     ]
   ],
   "motorizadas": [
@@ -87375,6 +87585,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-19",
       "Artículo 19. Modulación de los niveles de alerta por la"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-8",
+      "Artículo 8. Instrumentos de ordenación de los recursos "
     ]
   ],
   "movilizada": [
@@ -88863,6 +89079,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-40",
       "Artículo 40. Actualización de la Cartera de prestacione"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title13",
+      "art-114",
+      "Artículo 114."
     ]
   ],
   "mostoles": [
@@ -90949,6 +91171,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-28",
       "Artículo 28. Funciones de las Oficinas de Movilidad Sos"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-62",
+      "Artículo 62. Patrimonio y recursos naturales."
     ]
   ],
   "monitorizado": [
@@ -91395,6 +91623,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-90",
       "Artículo 90. Segunda actividad."
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title1",
+      "art-4",
+      "Artículo 4. Tipología."
     ]
   ],
   "montado": [
@@ -91591,6 +91825,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-12",
       "Artículo 12. Derecho de los pacientes a recibir cuidado"
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "molturan": [
@@ -93163,6 +93403,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-33",
       "Artículo 33. Derechos específicos."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-16",
+      "Artículo 16. Sistemas territoriales ambientales vincula"
+    ],
+    [
+      "BOE-A-2015-682",
+      "title3",
+      "art-19",
+      "Artículo 19. Análisis de impacto e integración paisajís"
     ]
   ],
   "molinos": [
@@ -94261,6 +94513,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title10",
       "art-104",
       "Artículo 104. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title7",
+      "art-85",
+      "Artículo 85. Infracciones."
     ]
   ],
   "molibdeno": [
@@ -94401,6 +94659,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "motocultores": [
@@ -98631,6 +98895,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-4",
+      "Artículo 4. Territorio."
     ]
   ],
   "monterrei": [
@@ -99357,6 +99627,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-61",
       "Artículo 61. Usos de agua en acuicultura y depuradores "
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "monetizaciones": [
@@ -99727,6 +100003,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-54",
       "Artículo 54. Medidas de seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "monteria": [
@@ -99925,6 +100207,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por la prestación de servicios de aná"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "mother": [
@@ -100761,6 +101049,22 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-31",
       "Artículo 31. Prestaciones Garantizadas en los Servicios"
+    ]
+  ],
+  "montcorbau": [
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-4",
+      "Artículo 4. Territorio."
+    ]
+  ],
+  "montanhes": [
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-7",
+      "Artículo 7. Bandera, escudo, fiesta e himno."
     ]
   ]
 };

@@ -1761,6 +1761,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title11",
       "art-82",
       "Artículo 82. De las infracciones graves."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title4",
+      "art-26",
+      "Artículo 26. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2015-1114",
+      "title3",
+      "art-49",
+      "Artículo 49. Obtención de copias."
     ]
   ],
   "vulnerado": [
@@ -4069,6 +4081,30 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title10",
       "art-41",
       "Artículo 41. Objeto de las infracciones."
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title4",
+      "art-23",
+      "Artículo 23. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title4",
+      "art-45",
+      "Artículo 45. Objeto de las infracciones."
+    ],
+    [
+      "BOE-A-2014-13629",
+      "title9",
+      "art-25",
+      "Artículo 25. Objeto de las infracciones."
+    ],
+    [
+      "BOE-A-2014-13185",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "vulnerables": [
@@ -6933,6 +6969,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title17",
       "art-69",
       "Artículo 69."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title4",
+      "art-43",
+      "Artículo 43. Intervención de la Sindicatura de Cuentas."
     ]
   ],
   "vuelta": [
@@ -8881,6 +8923,54 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title7",
       "art-70",
       "Artículo 70. Relación con el planeamiento urbanístico."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-41",
+      "Artículo 41. Protección y conservación del patrimonio c"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-42",
+      "Artículo 42. Coordinación con el planeamiento urbanísti"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-43",
+      "Artículo 43. Informe de Aguas de Galicia sobre los plan"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-44",
+      "Artículo 44. Informes sobre los instrumentos de ordenac"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-45",
+      "Artículo 45. Consejo de Administración del ente público"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-46",
+      "Artículo 46. Suelos contaminados."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-47",
+      "Artículo 47. Cooperación en materia de paisaje."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-49",
+      "Artículo 49. Informe del Consejo Autonómico para la Pro"
     ]
   ],
   "vulcanologica": [
@@ -9407,6 +9497,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-3",
       "Artículo 3. Igualdad de género y composición equilibrad"
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title4",
+      "art-38",
+      "Artículo 38. Interesados."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title9",
+      "art-59",
+      "Artículo 59. Infracciones leves."
     ]
   ],
   "vuelvan": [
@@ -12263,6 +12365,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-25",
       "Artículo 25. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title4",
+      "art-23",
+      "Artículo 23. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title4",
+      "art-26",
+      "Artículo 26. Clasificación de las infracciones."
     ]
   ],
   "vulnerabilizadas": [
@@ -12331,6 +12445,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-17",
       "Artículo 17. Atención sanitaria en el ámbito de la salu"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "vulcanologia": [

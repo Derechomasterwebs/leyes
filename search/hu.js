@@ -9661,6 +9661,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "humedad": [
@@ -12057,6 +12063,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-40",
       "Artículo 40. Consumo de tabaco."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title5",
+      "art-71",
+      "Artículo 71. Actividades sometidas a licencia ambiental"
     ]
   ],
   "humanitaria": [
@@ -13749,6 +13761,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-13",
       "Artículo 13. Garantía de suministros mínimos vitales."
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title2",
+      "art-4",
+      "Artículo 4. Exenciones."
     ]
   ],
   "huevos": [
@@ -14645,6 +14663,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-124",
       "Artículo 124. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "humanidades": [
@@ -16199,6 +16223,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-25",
       "Artículo 25. Las bibliotecas públicas del Estado en Ara"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title4",
+      "art-27",
+      "Artículo 27. Órganos del Instituto Aragonés del Agua."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title7",
+      "art-36",
+      "Artículo 36. Composición de la Comisión del Agua de Ara"
     ]
   ],
   "humedales": [
@@ -16747,6 +16783,30 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-94",
       "Artículo 94. Áreas Ramsar en Castilla y León."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho y deber a la conservación y mejora"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title4",
+      "art-19",
+      "Artículo 19. Funciones del Instituto Aragonés del Agua."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title3",
+      "art-42",
+      "Artículo 42. Proyectos sometidos a evaluación ambiental"
     ]
   ],
   "huerfanos": [
@@ -18419,6 +18479,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-94",
       "Artículo 94. Áreas Ramsar en Castilla y León."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title8",
+      "art-43",
+      "Artículo 43. Objetivos."
     ]
   ],
   "huerfano": [
@@ -19035,6 +19101,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-13",
       "Artículo 13. Garantía de suministros mínimos vitales."
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title2",
+      "art-11",
+      "Artículo 11. Tutela del derecho de acceso a la cultura "
     ]
   ],
   "huertos": [
@@ -19345,6 +19417,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-2",
       "Artículo 2. Conceptos."
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title3",
+      "art-14",
+      "Artículo 14. Base imponible."
     ]
   ],
   "hubo": [
@@ -21233,6 +21311,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title14",
       "art-84",
       "Artículo 84. Infracciones."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title7",
+      "art-85",
+      "Artículo 85. Infracciones."
     ]
   ],
   "hundimientos": [
@@ -21507,6 +21591,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-14",
       "Artículo 14. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "huertas": [

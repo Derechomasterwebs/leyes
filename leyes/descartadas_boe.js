@@ -3555,5 +3555,25 @@ window.BOE_DESCARTADAS = {
   "BOE-A-2015-4031": {
     "fechaAct": "20251219T183740Z",
     "motivo": "sin fecha informada"
+  },
+  "BOE-A-2015-2297": {
+    "fechaAct": "20251219T183724Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2015-1624": {
+    "fechaAct": "20251219T183721Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2014-13626": {
+    "fechaAct": "20251219T181324Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2014-11995": {
+    "fechaAct": "20251219T181307Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2014-9903": {
+    "fechaAct": "20251219T181247Z",
+    "motivo": "sin fecha informada"
   }
 };

@@ -15629,6 +15629,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-54",
       "Artículo 54. Modalidades de enseñanza y titulaciones."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2015-184",
+      "title2",
+      "art-5",
+      "Artículo 5. Ámbito subjetivo de aplicación."
     ]
   ],
   "asegurar": [
@@ -30045,6 +30057,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-10",
       "Artículo 10. Competencias municipales."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title10",
+      "art-69",
+      "Artículo 69. Asignación de recursos."
     ]
   ],
   "aspecto": [
@@ -41755,6 +41773,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-71",
       "Artículo 71. Servicios con licencia."
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title3",
+      "art-14",
+      "Artículo 14. Prestación del servicio."
     ]
   ],
   "asumiendo": [
@@ -63263,6 +63287,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title6",
+      "art-70",
+      "Artículo 70."
     ]
   ],
   "asimilacion": [
@@ -63943,6 +63973,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-1",
+      "Artículo 1. Disposiciones generales."
     ]
   ],
   "ascensores": [
@@ -64749,6 +64785,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-40",
       "Artículo 40. Consumo de tabaco."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-20",
+      "Artículo 20. Movilidad vertical."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-11",
+      "Artículo 11. Exenciones y bonificaciones en tasas auton"
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-16",
+      "Artículo 16. Accesibilidad."
     ]
   ],
   "asesorara": [
@@ -72719,6 +72773,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-45",
       "Artículo 45. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-47",
+      "Artículo 47. Potestades."
     ]
   ],
   "asume": [
@@ -83697,6 +83757,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title9",
       "art-90",
       "Artículo 90. Concepto."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificaciones al régimen de suelos rústic"
     ]
   ],
   "asistidos": [
@@ -84203,6 +84269,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-48",
       "Artículo 48. Consejos de sector."
+    ],
+    [
+      "BOE-A-2015-683",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de vivienda protegida."
+    ],
+    [
+      "BOE-A-2015-184",
+      "title2",
+      "art-4",
+      "Artículo 4. Derechos y obligaciones de los ciudadanos."
+    ],
+    [
+      "BOE-A-2014-13369",
+      "title2",
+      "art-10-2",
+      "Articulo 10 nonies. Acto de seguimiento e impulso de lo"
+    ],
+    [
+      "BOE-A-2014-13369",
+      "title2",
+      "art-10-decies",
+      "Articulo 10 decies. Carpeta Digital UNAI"
     ]
   ],
   "asegurables": [
@@ -86639,6 +86729,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-2",
+      "Artículo 2. Impuesto sobre la renta de las personas fís"
     ]
   ],
   "astillado": [
@@ -88895,6 +88991,60 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-41",
       "Artículo 41. Juventud y medio rural."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-33",
+      "Artículo 33. Casinos de juegos."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-14",
+      "Artículo 14. Tipología y régimen jurídico de los suelos"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-15",
+      "Artículo 15. Ordenación de los suelos rústicos de asent"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-16",
+      "Artículo 16. Sistemas territoriales ambientales vincula"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-17",
+      "Artículo 17. Sistemas generales en asentamientos rurale"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificaciones al régimen de suelos rústic"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title4",
+      "art-51",
+      "Artículo 51. Competencia para incoar, instruir y resolv"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title4",
+      "art-59",
+      "Artículo 59. Clasificación de ilícitos urbanísticos."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-20",
+      "Artículo 20. Asentamientos irregulares."
     ]
   ],
   "asilo": [
@@ -90513,6 +90663,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-118",
       "Artículo 118. Reserva sobre bienes adquiridos de descen"
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del artículo 7 del Texto Refun"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title2",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title2",
+      "art-47",
+      "Artículo 47. Familias con personas mayores a cargo."
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title2",
+      "art-48",
+      "Artículo 48. Familias con personas con discapacidad."
     ]
   ],
   "asegurarles": [
@@ -95243,6 +95417,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-108",
       "Artículo 108. Movilidad voluntaria entre administracion"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title13",
+      "art-118",
+      "Artículo 118."
     ]
   ],
   "asignarles": [
@@ -95365,6 +95545,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title10",
       "art-136",
       "Artículo 136. Servicio en otras Administraciones Públic"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title13",
+      "art-118",
+      "Artículo 118."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title13",
+      "art-119",
+      "Artículo 119."
     ]
   ],
   "asocios": [
@@ -95921,6 +96113,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-10",
       "Artículo 10. Competencias municipales."
+    ],
+    [
+      "BOE-A-2015-682",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-10706",
+      "title2",
+      "art-3",
+      "Artículo 3. Ejercicio de competencias propias de los Mu"
     ]
   ],
   "asumiendolas": [
@@ -96345,6 +96549,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title12",
       "art-121",
       "Artículo 121. Ejecutividad de las sanciones."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "asequible": [
@@ -100943,6 +101153,42 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "articulo-quinto",
       "Artículo quinto."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-5",
+      "Artículo 5. Contenido de los planes insulares de ordena"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-8",
+      "Artículo 8. Instrumentos de ordenación de los recursos "
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-9",
+      "Artículo 9. Planeamiento general municipal. Objeto, det"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-10",
+      "Artículo 10. Planeamiento general municipal. Formulació"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-14",
+      "Artículo 14. Tipología y régimen jurídico de los suelos"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-16",
+      "Artículo 16. Sistemas territoriales ambientales vincula"
     ]
   ],
   "asalariado": [
@@ -101347,6 +101593,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Requisitos para poder ser adjudicatarias de"
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title3",
+      "art-14",
+      "Artículo 14. Prestación del servicio."
     ]
   ],
   "aseguraba": [
@@ -101861,6 +102113,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-12",
       "Artículo 12. Comisión Ejecutiva del Consejo de la Capit"
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-27",
+      "Artículo 27. Reserva de viviendas accesibles."
+    ],
+    [
+      "BOE-A-2015-1114",
+      "title1",
+      "art-8",
+      "Artículo 8. Derechos y obligaciones."
     ]
   ],
   "asignandoseles": [
@@ -102037,6 +102301,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-6",
       "Artículo 6. Obligaciones de transparencia."
+    ],
+    [
+      "BOE-A-2015-1114",
+      "title1",
+      "art-7",
+      "Artículo 7. Obligación de transparencia."
+    ],
+    [
+      "BOE-A-2015-184",
+      "title2",
+      "art-24",
+      "Artículo 24. Obligaciones derivadas del derecho de acce"
     ]
   ],
   "asentimiento": [
@@ -102563,6 +102839,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-20",
       "Artículo 20. Plan integral sobre educación y diversidad"
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-21",
+      "Artículo 21. Aseos."
     ]
   ],
   "asesoras": [
@@ -105647,6 +105929,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-60",
       "Artículo 60. Información."
+    ],
+    [
+      "BOE-A-2015-679",
+      "title1",
+      "art-10",
+      "Artículo 10. Comisiones de estudio."
     ]
   ],
   "asentarse": [
@@ -107065,6 +107353,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-24",
       "Artículo 24. Condiciones de accesibilidad en la edifica"
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-20",
+      "Artículo 20. Movilidad vertical."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-24",
+      "Artículo 24. Accesibilidad en edificios de titularidad "
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-26",
+      "Artículo 26. Seguridad en caso de incendio."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-27",
+      "Artículo 27. Reserva de viviendas accesibles."
     ]
   ],
   "asalariada": [
@@ -107815,6 +108127,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-70",
       "Artículo 70. Recepción de residuos."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "asimetricas": [
@@ -108877,6 +109195,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-12",
       "Artículo 12. Ayudas extraordinarias de apoyo social par"
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title3",
+      "art-18",
+      "Artículo 18. Pérdida de la condición de perro de asiste"
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-7",
+      "Artículo 7. Parques, jardines y espacios libres público"
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-36",
+      "Artículo 36. Símbolo internacional de accesibilidad."
     ]
   ],
   "aspiradoras": [
@@ -110133,6 +110469,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-83",
       "Artículo 83. Entidades de personas consumidoras de cann"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-8",
+      "Artículo 8. Lengua propia."
+    ],
+    [
+      "BOE-A-2015-472",
+      "title5",
+      "art-25",
+      "Artículo 25. Facultades inspectoras."
     ]
   ],
   "aspiracion": [
@@ -110279,6 +110627,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "astorga": [
@@ -110939,6 +111293,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-16",
       "Artículo 16. Cumplimientos en torno a las instrucciones"
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title4",
+      "art-38",
+      "Artículo 38. Archivos centrales."
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title4",
+      "art-39",
+      "Artículo 39. Archivos generales territoriales."
     ]
   ],
   "asignandose": [
@@ -111235,6 +111601,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-69",
       "Artículo 69. Otros instrumentos, medios y procedimiento"
+    ],
+    [
+      "BOE-A-2014-9960",
+      "title2",
+      "art-5",
+      "Artículo 5. Finalidad."
     ]
   ],
   "aserradero": [
@@ -111915,6 +112287,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-8",
+      "Artículo 8. Principios de producción y programación."
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-9",
+      "Artículo 9. Pluralismo y derecho de acceso."
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-24",
+      "Artículo 24. Composición."
     ]
   ],
   "asturianos": [
@@ -113585,6 +113975,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-4",
       "Artículo 4. Reserva de denominación."
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-8",
+      "Artículo 8. Principios de producción y programación."
     ]
   ],
   "asumiere": [
@@ -113941,6 +114337,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-29",
       "Artículo 29. Derechos de los deportistas."
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title4",
+      "art-37",
+      "Artículo 37. Archivos de gestión."
     ]
   ],
   "ason": [
@@ -113967,6 +114369,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Delimitación del perímetro del Parque."
+    ],
+    [
+      "BOE-A-2015-682",
+      "title3",
+      "art-10",
+      "Artículo 10. Ámbitos paisajísticos."
     ]
   ],
   "aspersores": [
@@ -116063,6 +116471,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-6",
       "Artículo 6. De las especies cinegéticas."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title20",
+      "art-150",
+      "Artículo 150."
     ]
   ],
   "associacio": [
@@ -116347,6 +116761,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-15",
       "Artículo 15. Relación entre las personas voluntarias y "
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title3",
+      "art-15",
+      "Artículo 15. Condiciones exigibles."
     ]
   ],
   "asiente": [
@@ -117085,6 +117505,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2014-13185",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "asumiese": [
@@ -118679,6 +119105,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "ascas": [
@@ -119313,6 +119745,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-33",
       "Artículo 33. Secretaría."
+    ],
+    [
+      "BOE-A-2015-679",
+      "title1",
+      "art-10",
+      "Artículo 10. Comisiones de estudio."
     ]
   ],
   "asecla": [
@@ -119345,6 +119783,22 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-27",
       "Artículo 27. Informe de fiscalización."
+    ]
+  ],
+  "asociarlas": [
+    [
+      "BOE-A-2014-13367",
+      "title5",
+      "art-34",
+      "Artículo 34. Apoyo a la internacionalización de la soci"
+    ]
+  ],
+  "asear": [
+    [
+      "BOE-A-2014-11994",
+      "title3",
+      "art-58",
+      "Artículo 58. Puntos de lactancia."
     ]
   ]
 };

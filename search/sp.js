@@ -217,6 +217,12 @@ window.BOE_SEARCH_SHARDS["sp"] = {
       "title4",
       "art-108",
       "Artículo 108. Cuotas."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "spas": [

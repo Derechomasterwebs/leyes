@@ -9547,6 +9547,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-33",
       "Artículo 33. Derechos específicos."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "laborables": [
@@ -10283,6 +10289,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-40",
       "Artículo 40. Horario de los establecimientos públicos e"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-39",
+      "Artículo 39. Constitución del Consejo General de Arán."
     ]
   ],
   "labores": [
@@ -11895,6 +11907,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-21",
       "Artículo 21. Clasificación del suelo."
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title2",
+      "art-8",
+      "Artículo 8. Determinación de los espacios, transportes "
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-5",
+      "Artículo 5. Determinación de los lugares, locales, esta"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "lagunas": [
@@ -12437,6 +12467,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-21",
       "Artículo 21. Clasificación del suelo."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "laboratorio": [
@@ -13605,6 +13641,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen de protección, uso y gestión."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "lactantes": [
@@ -14837,6 +14879,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-11",
       "Artículo 11. Modificación de la Ley de Cantabria 5/2014"
+    ],
+    [
+      "BOE-A-2015-683",
+      "title8",
+      "art-60",
+      "Artículo 60. Oficina de Intermediación Hipotecaria y de"
     ]
   ],
   "laterales": [
@@ -15139,6 +15187,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-32",
       "Artículo 32. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "laicos": [
@@ -15685,6 +15739,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "lateral": [
@@ -18413,6 +18473,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-133",
       "Artículo 133. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title6",
+      "art-53",
+      "Artículo 53. Medidas frente a vertidos irregulares."
     ]
   ],
   "laboratoriales": [
@@ -19683,6 +19749,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-5",
       "Artículo 5. Líneas generales de actuación dentro de la "
+    ],
+    [
+      "BOE-A-2014-13629",
+      "title3",
+      "art-8",
+      "Artículo 8. Condiciones de accesibilidad en el transpor"
     ]
   ],
   "latentes": [
@@ -21019,6 +21091,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-113",
       "Artículo 113. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title8",
+      "art-43",
+      "Artículo 43. Objetivos."
     ]
   ],
   "largado": [
@@ -23895,6 +23973,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "largometraje": [
@@ -24283,6 +24367,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "lavandolos": [
@@ -24483,6 +24573,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-52",
       "Artículo 52. Atención y cuidado de las personas en situ"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "lavable": [
@@ -26123,6 +26219,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "lancaster": [
@@ -26179,6 +26281,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title29",
       "art-29-23",
       "Artículo 29.3-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "laboreos": [
@@ -27195,6 +27303,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-11",
       "Artículo 11. Modificación de la Ley de Cantabria 5/2014"
+    ],
+    [
+      "BOE-A-2015-683",
+      "title8",
+      "art-57",
+      "Artículo 57. Situaciones de emergencia Habitacional."
     ]
   ],
   "lapida": [
@@ -27397,6 +27511,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-38",
       "Artículo 38. Marco de la gobernanza de las tecnologías "
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title2",
+      "art-2",
+      "Artículo 2. Objeto."
     ]
   ],
   "lanzaran": [
@@ -27469,6 +27589,36 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-12",
       "Artículo 12. Sensibilización social: orientación."
+    ]
+  ],
+  "lairissa": [
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-4",
+      "Artículo 4. Territorio."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-26",
+      "Artículo 26. El Consejo General de Arán."
+    ]
+  ],
+  "laparotomia": [
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
+    ]
+  ],
+  "laparoscopia": [
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ]
 };

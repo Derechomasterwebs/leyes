@@ -1337,6 +1337,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title6",
       "art-45",
       "Artículo 45. De la seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-7",
+      "Artículo 7. Bandera, escudo, fiesta e himno."
     ]
   ],
   "brecha": [
@@ -3367,6 +3373,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "bruselas": [
@@ -6869,6 +6887,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title5",
       "art-77",
       "Artículo 77. Programa de personas o familias referentes"
+    ],
+    [
+      "BOE-A-2015-184",
+      "title2",
+      "art-9",
+      "Artículo 9. Características, límites y actualización de"
     ]
   ],
   "brillo": [
@@ -8217,6 +8241,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title2",
       "art-6",
       "Artículo 6. Acreditación e identificación de perros de "
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title2",
+      "art-10",
+      "Artículo 10. Actuaciones administrativas."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title2",
+      "art-17",
+      "Artículo 17. Actuaciones de protección."
     ]
   ],
   "brea": [
@@ -8829,6 +8865,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-17",
       "Artículo 17. Condiciones higiénico-sanitarias de los pe"
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title3",
+      "art-16",
+      "Artículo 16. Condiciones higiénicas y sanitarias de los"
     ]
   ],
   "bromofenol": [
@@ -9187,6 +9229,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title2",
       "art-4",
       "Artículo 4. Reconocimiento de la condición de perro de "
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "brucella": [
@@ -10673,6 +10721,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "broncoalveolar": [

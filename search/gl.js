@@ -4370,5 +4370,13 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "art-4",
       "Artículo 4. Protección genérica."
     ]
+  ],
+  "glaciares": [
+    [
+      "BOE-A-2015-185",
+      "title4",
+      "art-19",
+      "Artículo 19. Funciones del Instituto Aragonés del Agua."
+    ]
   ]
 };

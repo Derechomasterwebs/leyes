@@ -4323,6 +4323,36 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-24",
       "Artículo 24. Grandes infraestructuras."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-9",
+      "Artículo 9. Elementos de urbanización."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title9",
+      "art-59",
+      "Artículo 59. Convenios de colaboración con entidades lo"
+    ],
+    [
+      "BOE-A-2014-13369",
+      "title2",
+      "art-10-quinquies",
+      "Artículo 10 quinquies. Comisión Técnica de Inversiones."
+    ],
+    [
+      "BOE-A-2014-13369",
+      "title2",
+      "art-10-septies",
+      "Artículo 10 septies. Subcomisión Técnica de Inversiones"
+    ],
+    [
+      "BOE-A-2014-13369",
+      "title2",
+      "art-10-octies",
+      "Artículo 10 octies. Subcomisión Técnica de Inversiones "
     ]
   ],
   "ubicaciones": [
@@ -6531,6 +6561,24 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-35",
       "Artículo 35. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-14",
+      "Artículo 14. Tipología y régimen jurídico de los suelos"
+    ],
+    [
+      "BOE-A-2015-682",
+      "title3",
+      "art-20",
+      "Artículo 20. Integración paisajística."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title2",
+      "art-9",
+      "Artículo 9. Mesas electorales."
     ]
   ],
   "ubicada": [
@@ -8965,6 +9013,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title4",
       "art-72",
       "Artículo 72. Zonificación de los espacios naturales pro"
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-32",
+      "Artículo 32. Tarjetas de accesibilidad."
+    ],
+    [
+      "BOE-A-2014-13629",
+      "title4",
+      "art-12",
+      "Artículo 12. Medidas de acción positiva en la comunicac"
     ]
   ],
   "ubicar": [
@@ -9477,6 +9537,42 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-39",
       "Artículo 39. Limitaciones al suministro y venta de prod"
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title4",
+      "art-68",
+      "Artículo 68. Transporte público de viajeros."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificaciones al régimen de suelos rústic"
+    ],
+    [
+      "BOE-A-2015-186",
+      "title3",
+      "art-44",
+      "Artículo 44. Procedimiento."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title4",
+      "art-53",
+      "Artículo 53. Informe urbanístico del ayuntamiento."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title4",
+      "art-55",
+      "Artículo 55. Información y participación pública e info"
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificaciones sobre planeamiento urbanísti"
     ]
   ],
   "ubicara": [
@@ -9725,6 +9821,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-25",
       "Artículo 25. Zonas Básicas de Servicios Sociales."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title4",
+      "art-29",
+      "Artículo 29. Modificación de la legislación sobre ruido"
     ]
   ],
   "ubicuidad": [

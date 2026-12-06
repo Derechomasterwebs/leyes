@@ -2627,6 +2627,60 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title5",
       "art-110",
       "Artículo 110. Parques zoológicos."
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title2",
+      "art-8",
+      "Artículo 8. Determinación de los espacios, transportes "
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title1",
+      "art-3",
+      "Artículo 3. Órganos competentes."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-5",
+      "Artículo 5. Determinación de los lugares, locales, esta"
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title3",
+      "art-23",
+      "Artículo 23. Requisitos para la autorización de instala"
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title4",
+      "art-26",
+      "Artículo 26. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title4",
+      "art-31",
+      "Artículo 31. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-11",
+      "Artículo 11. Exenciones y bonificaciones en tasas auton"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-64",
+      "Artículo 64. Actividades rurales."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title5",
+      "art-77",
+      "Artículo 77. Procedimiento."
     ]
   ],
   "zoologia": [
@@ -4673,6 +4727,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title11",
       "art-82",
       "Artículo 82. De las infracciones graves."
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title3",
+      "art-17",
+      "Artículo 17. Condiciones sanitarias de los perros de as"
     ]
   ],
   "zootecnica": [
@@ -6179,6 +6239,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title3",
       "art-24",
       "Artículo 24. Regímenes de calidad."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "zoosanitario": [
@@ -6367,6 +6433,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title2",
       "art-10",
       "Artículo 10. Clasificación y registro de los núcleos zo"
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title3",
+      "art-23",
+      "Artículo 23. Requisitos para la autorización de instala"
     ]
   ],
   "zoologico": [
@@ -6663,6 +6735,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title3",
       "art-9",
       "Artículo 9. Registros para la protección animal."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "zoo": [
@@ -7519,6 +7597,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title2",
       "art-13",
       "Artículo 13. Régimen tarifario del transporte público."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title11",
+      "art-77",
+      "Artículo 77. Riesgos de inundación."
     ]
   ],
   "zoosafaris": [

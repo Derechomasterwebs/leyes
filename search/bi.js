@@ -8767,6 +8767,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-31",
       "Artículo 31. Garantía de acceso y no discriminación."
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title2",
+      "art-11",
+      "Artículo 11. Especificidades del ejercicio del derecho "
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title2",
+      "art-12",
+      "Artículo 12. Actuaciones de protección."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-7",
+      "Artículo 7. Ejercicio de los derechos de las personas u"
     ]
   ],
   "billetes": [
@@ -16781,6 +16799,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-8",
       "Artículo 8. Tipo de gravamen aplicable al juego del bin"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-4",
+      "Artículo 4. Tasa fiscal sobre el juego."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title2",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title2",
+      "art-52",
+      "Artículo 52."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title14",
+      "art-121",
+      "Artículo 121."
     ]
   ],
   "bisuteria": [
@@ -17439,6 +17481,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos generales de las políticas de des"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title13",
+      "art-114",
+      "Artículo 114."
     ]
   ],
   "bim": [
@@ -21129,6 +21177,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-11",
       "Artículo 11. Jerarquía de prioridades de los agentes."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title5",
+      "art-72",
+      "Artículo 72. Declaración responsable."
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title3",
+      "art-14",
+      "Artículo 14. Base imponible."
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title3",
+      "art-17",
+      "Artículo 17. Bonificaciones."
     ]
   ],
   "biodegradable": [
@@ -25059,6 +25125,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title13",
+      "art-113",
+      "Artículo 113."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title13",
+      "art-114",
+      "Artículo 114."
     ]
   ],
   "biopsicosocial": [
@@ -26081,6 +26159,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-26",
       "Artículo 26. Investigación en cuidados paliativos"
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title4",
+      "art-28",
+      "Artículo 28. Consulta a los Comités de Ética Asistencia"
     ]
   ],
   "bioliquido": [
@@ -28135,6 +28219,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-93",
       "Artículo 93. Las reservas de la biosfera en Castilla y "
+    ],
+    [
+      "BOE-A-2015-186",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title3",
+      "art-42",
+      "Artículo 42. Proyectos sometidos a evaluación ambiental"
     ]
   ],
   "bilbao": [
@@ -29583,6 +29679,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-65",
       "Artículo 65. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "bisemanal": [
@@ -29807,6 +29909,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-32",
       "Artículo 32. Cuota líquida."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title13",
+      "art-114",
+      "Artículo 114."
     ]
   ],
   "bioticos": [
@@ -30447,6 +30555,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-11",
       "Artículo 11. Principios reguladores de la intervención "
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-5",
+      "Artículo 5. Actuaciones de rehabilitación, regeneración"
     ]
   ],
   "bici": [
@@ -33941,6 +34055,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title8",
       "art-126",
       "Artículo 126. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title4",
+      "art-55",
+      "Artículo 55. Régimen sancionador y órganos competentes."
     ]
   ],
   "biodinamica": [
@@ -34265,6 +34385,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "bipolares": [
@@ -34315,6 +34441,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-52",
       "Artículo 52. Derecho a la autonomía de decisión."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "bilirrubina": [

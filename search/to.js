@@ -6859,6 +6859,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "tolerancia": [
@@ -9339,6 +9345,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-34",
       "Artículo 34. Toma de posesión y elecciones de segundo g"
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title3",
+      "art-31",
+      "Artículo 31. Práctica de las pruebas analíticas."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title18",
+      "art-145",
+      "Artículo 145."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title1",
+      "art-10",
+      "Artículo 10. Respeto al secreto industrial y comercial."
     ]
   ],
   "tomo": [
@@ -15311,6 +15335,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-15",
       "Artículo 15. Señalización de los lugares de la memoria "
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-76",
+      "Artículo 76. Toponimia de Arán."
     ]
   ],
   "tomarse": [
@@ -16479,6 +16509,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-20",
       "Artículo 20. Derechos de los usuarios de las biblioteca"
+    ],
+    [
+      "BOE-A-2015-2743",
+      "title3",
+      "art-49",
+      "Artículo 49. Valoración de las propuestas."
     ]
   ],
   "tomadora": [
@@ -20249,6 +20285,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-35",
       "Artículo 35. Líneas límite de los términos municipales."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-16",
+      "Artículo 16. Sistemas territoriales ambientales vincula"
     ]
   ],
   "toneladas": [
@@ -22189,6 +22231,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-6",
       "Artículo 6. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificaciones al régimen de suelos rústic"
     ]
   ],
   "toxico": [
@@ -22359,6 +22407,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "tormentas": [
@@ -23107,6 +23161,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-17",
+      "Artículo 17. Tipo de gravamen y cuota tributaria."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación del artículo 60 del Texto Refu"
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title3",
+      "art-16",
+      "Artículo 16. Tipo impositivo y cuota íntegra."
     ]
   ],
   "toponimia": [
@@ -23313,6 +23385,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbitos del patrimonio cultural inmaterial."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-76",
+      "Artículo 76. Toponimia de Arán."
     ]
   ],
   "topografico": [
@@ -23561,6 +23639,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-23",
       "Artículo 23. Modificación de la Ley 4/2015, de 17 de ju"
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-12",
+      "Artículo 12. Tasa por prestaciones de servicios faculta"
     ]
   ],
   "topograficas": [
@@ -26181,6 +26265,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-18",
       "Artículo 18. Mobiliario urbano y parques infantiles."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-13",
+      "Artículo 13. Otros elementos de mobiliario urbano."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-16",
+      "Artículo 16. Sistemas territoriales ambientales vincula"
     ]
   ],
   "tomarlo": [
@@ -27761,6 +27863,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-41",
       "Artículo 41. Modificación de la Ley 5/2016, de 4 de may"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-16",
+      "Artículo 16. Sistemas territoriales ambientales vincula"
     ]
   ],
   "tocante": [
@@ -27787,6 +27895,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title7",
       "art-111",
       "Artículo 111. Funciones de la Intervención General como"
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title2",
+      "art-10",
+      "Artículo 10. Obligación de apertura al público."
     ]
   ],
   "topografica": [
@@ -28617,6 +28731,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-6",
       "Artículo 6. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-11",
+      "Artículo 11. Exenciones y bonificaciones en tasas auton"
     ]
   ],
   "tomarlos": [
@@ -29485,6 +29605,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-8",
       "Artículo 8. Parques móviles oficiales."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "toleren": [
@@ -32135,6 +32261,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-12",
       "Artículo 12. Tipo de gravamen aplicable en los juegos d"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-4",
+      "Artículo 4. Tasa fiscal sobre el juego."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-5",
+      "Artículo 5. Disposiciones formales y procedimentales."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-17",
+      "Artículo 17. Tasa por servicios administrativos inheren"
     ]
   ],
   "torremolinos": [
@@ -33823,6 +33967,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-53",
       "Artículo 53. Régimen general de usos."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificaciones al régimen de suelos rústic"
     ]
   ],
   "toleradas": [
@@ -34189,6 +34339,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-85",
       "Artículo 85. Silvipasticultura."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title4",
+      "art-59",
+      "Artículo 59. Clasificación de ilícitos urbanísticos."
     ]
   ],
   "torrente": [
@@ -35791,6 +35947,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-7",
+      "Artículo 7. Bandera, escudo, fiesta e himno."
     ]
   ],
   "tossa": [
@@ -36349,6 +36511,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "toracoscopia": [
@@ -36723,6 +36891,14 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-16",
       "Artículo 16. Animales potencialmente peligrosos."
+    ]
+  ],
+  "tocarlo": [
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-7",
+      "Artículo 7. Bandera, escudo, fiesta e himno."
     ]
   ]
 };

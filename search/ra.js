@@ -637,6 +637,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-41",
       "Artículo 41. Colaboración."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones específicas para la protección"
     ]
   ],
   "razon": [
@@ -14033,6 +14039,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-40",
       "Artículo 40. Liquidación de los presupuestos."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title2",
+      "art-40",
+      "Artículo 40. Resolución de discrepancias."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title5",
+      "art-77",
+      "Artículo 77. Procedimiento."
     ]
   ],
   "racionalizacion": [
@@ -20089,6 +20107,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title8",
       "art-124",
       "Artículo 124. Actos nulos."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title3",
+      "art-34",
+      "Artículo 34. Duración de las medidas."
     ]
   ],
   "ratificar": [
@@ -20799,6 +20823,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-85",
       "Artículo 85. Constitución de federaciones deportivas."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-28",
+      "Artículo 28. El Pleno."
     ]
   ],
   "rastrojeras": [
@@ -21005,6 +21035,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-75",
       "Artículo 75. Base y tipo de gravamen."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-11",
+      "Artículo 11. Exenciones y bonificaciones en tasas auton"
     ]
   ],
   "radiodifusion": [
@@ -26003,6 +26039,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-16",
       "Artículo 16. Reglamento de régimen interior y código de"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title30",
+      "art-177",
+      "Artículo 177."
     ]
   ],
   "ratifican": [
@@ -28573,6 +28615,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-60",
       "Artículo 60. Escuela Riojana del Deporte."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2014-8899",
+      "title1",
+      "art-8",
+      "Artículo 8. Registro de agentes de la seguridad industr"
     ]
   ],
   "razonadamente": [
@@ -30691,6 +30745,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-27",
       "Artículo 27. Mapa de Servicios Sociales de Extremadura."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-26",
+      "Artículo 26. Base imponible."
     ]
   ],
   "rangos": [
@@ -32461,6 +32521,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-91",
       "Artículo 91. Racionalización de servicios."
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title3",
+      "art-22",
+      "Artículo 22. Mecenazgo cultural de iniciativa privada e"
+    ],
+    [
+      "BOE-A-2015-186",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title7",
+      "art-92",
+      "Artículo 92. Planificación de las inspecciones."
+    ],
+    [
+      "BOE-A-2014-9960",
+      "title2",
+      "art-20",
+      "Artículo 20. Inspección administrativa."
     ]
   ],
   "ramos": [
@@ -33943,6 +34027,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-45",
       "Artículo 45. De la seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-28",
+      "Artículo 28. Otras medidas de simplificación administra"
     ]
   ],
   "razonamiento": [
@@ -34391,6 +34481,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title8",
       "art-125",
       "Artículo 125. Actos anulables."
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title3",
+      "art-18",
+      "Artículo 18. Pérdida de la condición de perro de asiste"
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title4",
+      "art-38",
+      "Artículo 38. Interesados."
     ]
   ],
   "radiactivas": [
@@ -37685,6 +37787,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-6",
       "Artículo 6. Formas de ejercicio."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title2",
+      "art-22",
+      "Artículo 22. Evaluación ambiental estratégica simplific"
     ]
   ],
   "racionalidad": [
@@ -39461,6 +39569,138 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Reversión de los bienes necesarios para la "
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title15",
+      "art-129",
+      "Artículo 129."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title15",
+      "art-130",
+      "Artículo 130."
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-3",
+      "Artículo 3. Mandato-marco."
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-4",
+      "Artículo 4. Contrato-programa."
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-5",
+      "Artículo 5. Naturaleza jurídica y objeto social."
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-6",
+      "Artículo 6. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-7",
+      "Artículo 7. Cooperación."
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-8",
+      "Artículo 8. Principios de producción y programación."
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-9",
+      "Artículo 9. Pluralismo y derecho de acceso."
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-11",
+      "Artículo 11. Programación en procesos electorales."
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-12",
+      "Artículo 12. Órganos."
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-17",
+      "Artículo 17. Estatuto personal."
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-18",
+      "Artículo 18. Competencias y funciones."
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-21",
+      "Artículo 21. Estatuto personal."
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-26",
+      "Artículo 26. El Consejo de Informativos."
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-28",
+      "Artículo 28. Personal laboral."
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-29",
+      "Artículo 29. Patrimonio."
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-30",
+      "Artículo 30. Financiación."
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-31",
+      "Artículo 31. Contabilidad."
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-32",
+      "Artículo 32. Estabilidad presupuestaria y sostenibilida"
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-34",
+      "Artículo 34. Control por la Junta General del Principad"
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-35",
+      "Artículo 35. Control por la Sindicatura de Cuentas."
     ]
   ],
   "radicado": [
@@ -43989,6 +44229,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-36",
       "Artículo 36. De la oferta de empleo público u otro inst"
+    ],
+    [
+      "BOE-A-2014-13367",
+      "title2",
+      "art-12",
+      "Artículo 12. Ámbitos de actuación."
     ]
   ],
   "race": [
@@ -45047,6 +45293,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-146",
       "Artículo 146. Otras reglas particulares para el caso de"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title13",
+      "art-97",
+      "Artículo 97. Infracciones leves sobre el dominio públic"
     ]
   ],
   "radiactivos": [
@@ -48515,6 +48767,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title9",
       "art-46",
       "Artículo 46. Espacios públicos urbanizados y edificacio"
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-6",
+      "Artículo 6. Itinerarios."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-20",
+      "Artículo 20. Movilidad vertical."
     ]
   ],
   "radios": [
@@ -48861,6 +49125,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-28",
       "Artículo 28. Accesibilidad en edificios de titularidad "
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-20",
+      "Artículo 20. Movilidad vertical."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-24",
+      "Artículo 24. Accesibilidad en edificios de titularidad "
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-27",
+      "Artículo 27. Reserva de viviendas accesibles."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-5",
+      "Artículo 5. Determinación de los lugares, locales, esta"
     ]
   ],
   "radiofarmaceuticas": [
@@ -49421,6 +49709,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title10",
       "art-115",
       "Artículo 115. Tipos de infracciones."
+    ],
+    [
+      "BOE-A-2014-9960",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "ramsar": [
@@ -49513,6 +49807,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-94",
       "Artículo 94. Áreas Ramsar en Castilla y León."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title3",
+      "art-42",
+      "Artículo 42. Proyectos sometidos a evaluación ambiental"
     ]
   ],
   "racista": [
@@ -51843,6 +52149,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-47",
       "Artículo 47. Adecuación del ordenamiento urbanístico, t"
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificaciones sobre planeamiento urbanísti"
     ]
   ],
   "ratificandolo": [
@@ -56493,6 +56805,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-3",
       "Artículo 3. Beneficios fiscales aplicables a las tasas "
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-11",
+      "Artículo 11. Exenciones y bonificaciones en tasas auton"
     ]
   ],
   "rastreos": [
@@ -59911,6 +60229,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-4",
       "Artículo 4. Reconocimiento de la condición de perro de "
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title3",
+      "art-16",
+      "Artículo 16. Condiciones higiénicas y sanitarias de los"
     ]
   ],
   "radiooperador": [
@@ -60273,6 +60597,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "raimundo": [
@@ -60771,6 +61101,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-97",
       "Artículo 97. Propuestas no decisorias."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title5",
+      "art-77",
+      "Artículo 77. Procedimiento."
     ]
   ],
   "raro": [
@@ -65169,6 +65505,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-28",
       "Artículo 28. Otros órganos."
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-25",
+      "Artículo 25. Funciones."
     ]
   ],
   "ranp": [

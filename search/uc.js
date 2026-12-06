@@ -1689,6 +1689,12 @@ window.BOE_SEARCH_SHARDS["uc"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "uc1083": [

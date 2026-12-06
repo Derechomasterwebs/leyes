@@ -453,6 +453,84 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la Ley."
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title2",
+      "art-2",
+      "Artículo 2. Objeto."
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title2",
+      "art-3",
+      "Artículo 3. Hecho imponible."
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title2",
+      "art-4",
+      "Artículo 4. Exenciones."
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title2",
+      "art-5",
+      "Artículo 5. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title2",
+      "art-6",
+      "Artículo 6. Base imponible."
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title2",
+      "art-7",
+      "Artículo 7. Tipo impositivo y cuota íntegra."
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title2",
+      "art-8",
+      "Artículo 8. Cuota líquida y bonificación."
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title2",
+      "art-9",
+      "Artículo 9. Período impositivo y devengo."
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title2",
+      "art-10",
+      "Artículo 10. Autoliquidación."
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title3",
+      "art-12",
+      "Artículo 12. Hecho imponible."
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title3",
+      "art-15",
+      "Artículo 15. Base liquidable."
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title3",
+      "art-16",
+      "Artículo 16. Tipo impositivo y cuota íntegra."
     ]
   ],
   "oxido": [
@@ -1069,6 +1147,18 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title3",
       "art-32",
       "Artículo 32. Cuota líquida."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-31",
+      "Artículo 31. Base imponible."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-33",
+      "Artículo 33. Tipo de gravamen."
     ]
   ],
   "oxidante": [

@@ -6435,6 +6435,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title12",
       "art-147",
       "Artículo 147. Infracciones en los helipuertos."
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title2",
+      "art-8",
+      "Artículo 8. Determinación de los espacios, transportes "
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-70",
+      "Artículo 70. Infraestructuras, obras públicas y servici"
     ]
   ],
   "hemerotecas": [
@@ -12239,6 +12251,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-5",
       "Artículo 5. Reconocimiento de las condiciones de perro "
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title3",
+      "art-16",
+      "Artículo 16. Condiciones higiénicas y sanitarias de los"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "hemofilia": [
@@ -15253,6 +15277,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-115",
       "Artículo 115. Ascendientes."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-32",
+      "Artículo 32. Régimen administrativo de la sucesión inte"
     ]
   ],
   "heredera": [
@@ -17799,6 +17829,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title10",
       "art-116",
       "Artículo 116. Helipuertos permanentes y eventuales."
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title2",
+      "art-3",
+      "Artículo 3. Hecho imponible."
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title2",
+      "art-6",
+      "Artículo 6. Base imponible."
     ]
   ],
   "hemoterapia": [
@@ -18271,6 +18313,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-18",
       "Artículo 18. Limitaciones y prohibiciones del derecho d"
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title2",
+      "art-13",
+      "Artículo 13. Limitaciones al derecho de acceso."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-9",
+      "Artículo 9. Limitaciones del derecho de acceso al entor"
     ]
   ],
   "heladas": [
@@ -18953,6 +19007,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-6",
       "Artículo 6. Obligaciones."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "hertzianas": [
@@ -19177,6 +19237,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de cobertura."
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de cobertura."
     ]
   ],
   "hermeticos": [
@@ -22563,6 +22629,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "hexano": [
@@ -22751,6 +22823,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "hematologia": [
@@ -23391,6 +23475,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "hernia": [
@@ -23485,6 +23575,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "hematoma": [
@@ -23507,6 +23603,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "hepatoesplenico": [
@@ -23625,6 +23727,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "hemolinfangiomas": [
@@ -23667,6 +23775,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "hemosiderina": [

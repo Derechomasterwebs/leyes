@@ -32577,6 +32577,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title11",
       "art-97",
       "Artículo 97. De los delitos o faltas."
+    ],
+    [
+      "BOE-A-2014-9960",
+      "title6",
+      "art-44",
+      "Artículo 44. Sanciones."
     ]
   ],
   "satisfaga": [
@@ -38935,6 +38941,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-33",
       "Artículo 33. Infracciones."
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title5",
+      "art-29",
+      "Artículo 29. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title22",
+      "art-157",
+      "Artículo 157."
+    ],
+    [
+      "BOE-A-2015-472",
+      "title5",
+      "art-36",
+      "Artículo 36. Sanciones."
+    ],
+    [
+      "BOE-A-2015-184",
+      "title5",
+      "art-49",
+      "Artículo 49. Sanciones."
     ]
   ],
   "satisfactoria": [
@@ -39615,6 +39645,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-44",
       "Artículo 44. De las autorizaciones excepcionales."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title2",
+      "art-15",
+      "Artículo 15. Actuaciones de protección."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title4",
+      "art-47",
+      "Artículo 47. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title20",
+      "art-150",
+      "Artículo 150."
+    ],
+    [
+      "BOE-A-2015-184",
+      "title3",
+      "art-30",
+      "Artículo 30. Finalidad y articulación de la participaci"
     ]
   ],
   "sancionaran": [
@@ -43697,6 +43751,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-10",
       "Artículo 10. De los instrumentos de planificación singu"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-55",
+      "Artículo 55. Requisitos de creación de cámaras."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificaciones al régimen de suelos rústic"
     ]
   ],
   "salvaguardando": [
@@ -44221,6 +44287,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-35",
       "Artículo 35. Atención a las urgencias y emergencias soc"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-16",
+      "Artículo 16. Sistemas territoriales ambientales vincula"
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title4",
+      "art-38",
+      "Artículo 38. Copias y reproducciones."
     ]
   ],
   "satisfacerla": [
@@ -50107,6 +50185,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-46",
       "Artículo 46. Solidaridad y cooperación al desarrollo."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-6",
+      "Artículo 6. Itinerarios."
     ]
   ],
   "salgan": [
@@ -51365,6 +51449,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-22",
+      "Artículo 22. Reserva de espacios."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title14",
+      "art-122",
+      "Artículo 122."
     ]
   ],
   "sabia": [
@@ -56411,6 +56507,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-88",
       "Artículo 88. Órganos de gobierno y representación."
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-15",
+      "Artículo 15. Duración del mandato."
     ]
   ],
   "salientes": [
@@ -56665,6 +56767,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-35",
       "Artículo 35. Funcionamiento de los órganos de gobierno "
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-13",
+      "Artículo 13. Otros elementos de mobiliario urbano."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-15",
+      "Artículo 15. Obras e intervenciones en la vía pública."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title4",
+      "art-62",
+      "Artículo 62. Accesibilidad en el entorno y utilización "
     ]
   ],
   "salvaguardia": [
@@ -59007,6 +59127,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-18",
       "Artículo 18. De las infracciones."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title3",
+      "art-18",
+      "Artículo 18. Pérdida de la condición de perro de asiste"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title4",
+      "art-52",
+      "Artículo 52. Instrucción de los procedimientos sanciona"
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title7",
+      "art-34",
+      "Artículo 34. Infracciones."
     ]
   ],
   "salvado": [
@@ -63123,6 +63261,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-8",
       "Artículo 8. Expresión territorial y coordinación."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title4",
+      "art-28",
+      "Artículo 28. Derechos de las personas usuarias."
     ]
   ],
   "saca": [
@@ -63257,6 +63407,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-84",
       "Artículo 84. Ejercicio de los derechos de adquisición p"
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-12",
+      "Artículo 12. Tasa por prestaciones de servicios faculta"
     ]
   ],
   "santander": [
@@ -64403,6 +64559,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-50",
       "Artículo 50. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title2",
+      "art-5",
+      "Artículo 5. Sujeto pasivo."
     ]
   ],
   "sabor": [
@@ -66417,6 +66579,36 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title9",
       "art-73",
       "Artículo 73. Sanciones aplicables."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title4",
+      "art-27",
+      "Artículo 27. Sanciones."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title3",
+      "art-28",
+      "Artículo 28. Prejudicialidad penal."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title3",
+      "art-30",
+      "Artículo 30. Infracciones dolosas de autoridades y pers"
+    ],
+    [
+      "BOE-A-2015-468",
+      "title3",
+      "art-31",
+      "Artículo 31. Infracciones con abuso del cargo."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title3",
+      "art-33",
+      "Artículo 33. Infracciones de particulares."
     ]
   ],
   "sanos": [
@@ -67895,6 +68087,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-13",
       "Artículo 13. Cuota líquida. Bonificaciones."
+    ],
+    [
+      "BOE-A-2015-683",
+      "title2",
+      "art-12",
+      "Artículo 12. Calificación de las viviendas protegidas."
     ]
   ],
   "salvadas": [
@@ -68309,6 +68507,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
       "Artículo único. Modificación de la Ley 8/2012, de 19 de"
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-17",
+      "Artículo 17. Ámbitos de Coordinación urbanística."
     ]
   ],
   "sargento": [
@@ -70379,6 +70583,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-29",
       "Artículo 29. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title4",
+      "art-42",
+      "Artículo 42. El Archivo de Galicia."
     ]
   ],
   "salamanca": [
@@ -70889,6 +71099,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-7",
+      "Artículo 7. Bandera, escudo, fiesta e himno."
     ]
   ],
   "sastreria": [
@@ -72695,6 +72911,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-108",
       "Artículo 108. Cuotas."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "sancionando": [
@@ -73615,6 +73837,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-87",
       "Artículo 87. Modificación del Decreto 66/2014, de 30 de"
+    ],
+    [
+      "BOE-A-2015-682",
+      "title3",
+      "art-10",
+      "Artículo 10. Ámbitos paisajísticos."
     ]
   ],
   "sara": [
@@ -73899,6 +74127,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-48",
       "Artículo 48. Aguas de Pesca Intensiva."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "salinizacion": [
@@ -73997,6 +74231,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-29",
       "Artículo 29. El suelo como función natural."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "salvara": [
@@ -74413,6 +74653,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-71",
       "Artículo 71. Cuotas."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "salobres": [
@@ -76263,6 +76509,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "sazonadores": [
@@ -76575,6 +76827,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-332-11",
       "Artículo 332-11. Responsabilidad."
+    ],
+    [
+      "BOE-A-2015-472",
+      "title5",
+      "art-31",
+      "Artículo 31. Sujetos responsables."
     ]
   ],
   "sabian": [
@@ -76693,6 +76951,150 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-4",
       "Artículo 4. El control parlamentario."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title15",
+      "art-129",
+      "Artículo 129."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title15",
+      "art-130",
+      "Artículo 130."
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-1",
+      "Artículo 1. Servicio público de comunicación audiovisua"
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-3",
+      "Artículo 3. Mandato-marco."
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-4",
+      "Artículo 4. Contrato-programa."
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-5",
+      "Artículo 5. Naturaleza jurídica y objeto social."
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-6",
+      "Artículo 6. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-7",
+      "Artículo 7. Cooperación."
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-8",
+      "Artículo 8. Principios de producción y programación."
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-9",
+      "Artículo 9. Pluralismo y derecho de acceso."
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-11",
+      "Artículo 11. Programación en procesos electorales."
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-12",
+      "Artículo 12. Órganos."
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-16",
+      "Artículo 16. Cese."
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-17",
+      "Artículo 17. Estatuto personal."
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-18",
+      "Artículo 18. Competencias y funciones."
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-21",
+      "Artículo 21. Estatuto personal."
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-26",
+      "Artículo 26. El Consejo de Informativos."
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-28",
+      "Artículo 28. Personal laboral."
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-29",
+      "Artículo 29. Patrimonio."
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-30",
+      "Artículo 30. Financiación."
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-31",
+      "Artículo 31. Contabilidad."
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-32",
+      "Artículo 32. Estabilidad presupuestaria y sostenibilida"
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-34",
+      "Artículo 34. Control por la Junta General del Principad"
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-35",
+      "Artículo 35. Control por la Sindicatura de Cuentas."
     ]
   ],
   "saliendo": [
@@ -76719,6 +77121,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-89",
       "Artículo 89. Definición."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-7",
+      "Artículo 7. Bandera, escudo, fiesta e himno."
     ]
   ],
   "satelital": [
@@ -77573,6 +77981,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-17",
       "Artículo 17. Competencias propias de los municipios."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-24",
+      "Artículo 24. Objetivos y finalidad."
     ]
   ],
   "sagep": [
@@ -81073,6 +81487,14 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title11",
       "art-83",
       "Artículo 83. De las infracciones muy graves."
+    ]
+  ],
+  "salardo": [
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-4",
+      "Artículo 4. Territorio."
     ]
   ]
 };

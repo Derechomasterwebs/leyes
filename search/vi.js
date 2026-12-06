@@ -12359,6 +12359,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-17",
       "Artículo 17. Acompañamiento de los pacientes."
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title2",
+      "art-8",
+      "Artículo 8. Derecho al rechazo y a la retirada de una i"
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title2",
+      "art-7",
+      "Artículo 7. Garantía de derechos."
     ]
   ],
   "vinculado": [
@@ -15813,6 +15825,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-20",
       "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-16",
+      "Artículo 16. Sistemas territoriales ambientales vincula"
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title3",
+      "art-21",
+      "Artículo 21. Taxímetro e indicadores externos."
     ]
   ],
   "violencia": [
@@ -25577,6 +25601,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-31",
       "Artículo 31. Ejercicio profesional de actividades vincu"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-28",
+      "Artículo 28. El Pleno."
     ]
   ],
   "virtuales": [
@@ -28963,6 +28993,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-102",
       "Artículo 102. Planes de manejo."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title2",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "viceversa": [
@@ -29823,6 +29865,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title8",
       "art-112",
       "Artículo 112. Promoción interna cruzada."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title4",
+      "art-46",
+      "Artículo 46. Actuaciones u omisiones infractoras."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-15",
+      "Artículo 15. Objetivos y finalidad."
     ]
   ],
   "vinculos": [
@@ -38991,6 +39045,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-39",
       "Artículo 39. Reconocimiento de obligaciones."
+    ],
+    [
+      "BOE-A-2015-683",
+      "title3",
+      "art-17",
+      "Artículo 17. Promoción de viviendas protegidas."
+    ],
+    [
+      "BOE-A-2015-683",
+      "title7",
+      "art-53",
+      "Artículo 53. Infracciones muy graves."
     ]
   ],
   "videoconferencias": [
@@ -45019,6 +45085,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-17",
       "Articulo 17. Modificación de la Ley de Cantabria 2/2007"
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del artículo 8 del Texto Refun"
     ]
   ],
   "videoconferencia": [
@@ -50605,6 +50677,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title11",
       "art-150",
       "Artículo 150. Ejercicio de la potestad disciplinaria."
+    ],
+    [
+      "BOE-A-2015-472",
+      "title4",
+      "art-19",
+      "Artículo 19. Cuentas de las entidades vinculadas y de l"
     ]
   ],
   "viviendas": [
@@ -55861,6 +55939,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-6",
       "Artículo 6. Cláusula general antidiscriminatoria."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title4",
+      "art-59",
+      "Artículo 59. Iniciación del procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-45",
+      "Artículo 45. Cuestión de confianza."
     ]
   ],
   "vital": [
@@ -61135,6 +61225,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-3",
       "Artículo 3. Sectores de interés concurrente."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-88",
+      "Artículo 88. Racionalización de los contratos de transp"
     ]
   ],
   "visitas": [
@@ -66949,6 +67045,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-7",
       "Artículo 7. Modificación de la Ley 8/1999, de 26 de may"
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title2",
+      "art-11",
+      "Artículo 11. Especificidades del ejercicio del derecho "
     ]
   ],
   "vinos": [
@@ -67821,6 +67923,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "vino": [
@@ -70401,6 +70509,60 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-36",
       "Artículo 36. Condiciones de accesibilidad a la comunica"
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title2",
+      "art-17",
+      "Artículo 17. Actuaciones de protección."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-25",
+      "Artículo 25. Información y señalización."
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title2",
+      "art-16",
+      "Artículo 16. Promoción y protección de las artes visual"
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title4",
+      "art-29",
+      "Artículo 29. Deducciones en la cuota autonómica del Imp"
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title4",
+      "art-31",
+      "Artículo 31. Reducción de la base imponible del Impuest"
+    ],
+    [
+      "BOE-A-2015-682",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-682",
+      "title3",
+      "art-19",
+      "Artículo 19. Análisis de impacto e integración paisajís"
+    ],
+    [
+      "BOE-A-2014-13629",
+      "title4",
+      "art-10",
+      "Artículo 10. Condiciones de accesibilidad a la comunica"
     ]
   ],
   "vistos": [
@@ -71199,6 +71361,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-10",
       "Artículo 10. Modificación de la Ley 9/2012, de 29 de no"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-14",
+      "Artículo 14. Supuestos de no sujeción."
     ]
   ],
   "videomagneticos": [
@@ -74213,6 +74387,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-8",
       "Artículo 8. Ejercicio del derecho de acceso en los tran"
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-7",
+      "Artículo 7. Ejercicio de los derechos de las personas u"
     ]
   ],
   "viajado": [
@@ -78063,6 +78243,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-12",
       "Artículo 12. Asistencia y cooperación de los Cabildos i"
+    ],
+    [
+      "BOE-A-2014-10706",
+      "title3",
+      "art-8",
+      "Artículo 8. Recursos humanos."
     ]
   ],
   "vigesimo": [
@@ -78815,6 +79001,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-20",
       "Artículo 20. Anticipos de las subvenciones para gastos "
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title13",
+      "art-110",
+      "Artículo 110."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title4",
+      "art-42",
+      "Artículo 42. Presentación de la contabilidad electoral."
     ]
   ],
   "vinculaciones": [
@@ -80027,6 +80225,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-1",
       "Artículo 1. Ley 7/2007, de 9 de julio, de Gestión Integ"
+    ],
+    [
+      "BOE-A-2015-186",
+      "title7",
+      "art-92",
+      "Artículo 92. Planificación de las inspecciones."
     ]
   ],
   "viese": [
@@ -80355,6 +80559,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-20",
       "Artículo 20. Apoyo a la familia y a las personas cuidad"
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-27",
+      "Artículo 27. Medidas del sector privado."
     ]
   ],
   "vive": [
@@ -80687,6 +80897,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title4",
+      "art-70",
+      "Artículo 70. Servicios de transporte especial."
     ]
   ],
   "violentos": [
@@ -81927,6 +82143,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley del Principado de As"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "visibilidad": [
@@ -85279,6 +85501,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-38",
       "Artículo 38. Designación de responsables."
+    ],
+    [
+      "BOE-A-2015-184",
+      "title4",
+      "art-37",
+      "Artículo 37. Adecuación de la estructura a las obligaci"
     ]
   ],
   "vitales": [
@@ -86049,6 +86277,42 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-8",
       "Artículo 8. Del acceso y el tránsito por el medio natur"
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a realizar la manifestación anticip"
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-30",
+      "Artículo 30. Objetivos y finalidad."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-36",
+      "Artículo 36. Servicios de capacitación sociolaboral."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a disponer de abastecimiento de agu"
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title2",
+      "art-5",
+      "Artículo 5. Principios."
     ]
   ],
   "videos": [
@@ -86669,6 +86933,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-59",
       "Artículo 59. Acta de inspección."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title13",
+      "art-94",
+      "Artículo 94. Inspección en materia de aguas."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title4",
+      "art-38",
+      "Artículo 38. Copias y reproducciones."
     ]
   ],
   "victimizacion": [
@@ -87929,6 +88205,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-41",
       "Artículo 41. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title4",
+      "art-43",
+      "Artículo 43. Intervención de la Sindicatura de Cuentas."
     ]
   ],
   "viera": [
@@ -88305,6 +88587,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-14",
       "Artículo 14. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title2",
+      "art-8",
+      "Artículo 8. Cooperación interadministrativa."
     ]
   ],
   "vitalicios": [
@@ -89355,6 +89643,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "vierte": [
@@ -90083,6 +90383,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-107",
       "Artículo 107. Pacto de comunidad."
+    ],
+    [
+      "BOE-A-2015-683",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de los usuarios de viviendas pro"
     ]
   ],
   "videollamada": [
@@ -90461,6 +90767,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-30",
       "Artículo 30. Superficie útil de exposición y venta al p"
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title2",
+      "art-12",
+      "Artículo 12. Actuaciones de protección."
     ]
   ],
   "vinagre": [
@@ -93763,6 +94075,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title27",
       "art-89",
       "Artículo 89."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title33",
+      "art-181",
+      "Artículo 181."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title5",
+      "art-71",
+      "Artículo 71. Actividades sometidas a licencia ambiental"
+    ],
+    [
+      "BOE-A-2015-186",
+      "title5",
+      "art-76",
+      "Artículo 76. Solicitud."
     ]
   ],
   "vientos": [
@@ -94023,6 +94359,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-42",
       "Artículo 42. Limitación del uso de materiales orgánicos"
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-14",
+      "Artículo 14. Eficiencia energética y energías renovable"
     ]
   ],
   "vigesimoprimera": [
@@ -94317,6 +94659,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-5",
+      "Artículo 5. Actuaciones de rehabilitación, regeneración"
     ]
   ],
   "vitaminas": [
@@ -96979,6 +97327,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-3",
       "Artículo 3. Beneficios fiscales aplicables a las tasas "
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-11",
+      "Artículo 11. Exenciones y bonificaciones en tasas auton"
     ]
   ],
   "visitan": [
@@ -98199,6 +98559,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-unico-actos-promovidos-por-las-administraciones-pub",
       "Artículo único. Actos promovidos por las administracion"
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-18",
+      "Artículo 18. Áreas destinadas a actividades productivas"
     ]
   ],
   "vigesimocuarta": [
@@ -99985,6 +100351,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-11",
       "Artículo 11. Declaración de viñedo abandonado y efectos"
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-15",
+      "Artículo 15. Tasa para el levantamiento de acta o infor"
     ]
   ],
   "vitivinicola": [
@@ -100653,6 +101025,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines y principios de esta ley."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-15",
+      "Artículo 15. Tasa para el levantamiento de acta o infor"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "vinedos": [
@@ -101275,6 +101659,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-11",
       "Artículo 11. Declaración de viñedo abandonado y efectos"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificaciones al régimen de suelos rústic"
     ]
   ],
   "viticolas": [
@@ -101977,6 +102367,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-27",
       "Artículo 27. Funciones de las entidades de gestión."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificaciones al régimen de suelos rústic"
     ]
   ],
   "vigiladas": [
@@ -102143,6 +102539,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "viceconsules": [
@@ -103821,6 +104223,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-62",
       "Artículo 62. Órganos competentes para el ejercicio de l"
+    ],
+    [
+      "BOE-A-2015-679",
+      "title1",
+      "art-6",
+      "Artículo 6. Composición."
+    ],
+    [
+      "BOE-A-2015-679",
+      "title1",
+      "art-9",
+      "Artículo 9. Comisión Permanente."
     ]
   ],
   "visceras": [
@@ -107087,6 +107501,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "viejos": [
@@ -108199,6 +108619,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-26",
       "Artículo 26. Gobierno y administración municipal."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-4",
+      "Artículo 4. Territorio."
     ]
   ],
   "viguetas": [
@@ -108903,6 +109329,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title29",
       "art-29-23",
       "Artículo 29.3-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "viscosidad": [
@@ -110233,6 +110665,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-32",
       "Artículo 32. Cuota líquida."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-25",
+      "Artículo 25. Supuestos de no sujeción y exenciones."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-32",
+      "Artículo 32. Cuota tributaria."
     ]
   ],
   "visitable": [
@@ -113669,6 +114113,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "vinieron": [
@@ -114153,6 +114603,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title8",
       "art-113",
       "Artículo 113. Consejo de Integridad."
+    ],
+    [
+      "BOE-A-2014-10745",
+      "title3",
+      "art-9",
+      "Artículo 9. Composición."
     ]
   ],
   "vicedecanos": [
@@ -114847,6 +115303,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-241",
       "Artículo 241. Centro de Tecnología de la UNED."
+    ],
+    [
+      "BOE-A-2014-10745",
+      "title3",
+      "art-9",
+      "Artículo 9. Composición."
     ]
   ],
   "vicerrectorados": [
@@ -115151,6 +115613,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-8",
       "Artículo 8. Competencia y procedimiento."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-38",
+      "Artículo 38. Puesta en marcha de las emisiones del serv"
     ]
   ],
   "vitroceramicas": [
@@ -117389,6 +117857,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-4",
+      "Artículo 4. Territorio."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-11",
+      "Artículo 11. Capitalidad."
     ]
   ],
   "villadiego": [
@@ -118295,6 +118775,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title9",
       "art-49",
       "Artículo 49. Medios de transporte público."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-30",
+      "Artículo 30. Normas generales."
     ]
   ],
   "vincularlos": [
@@ -118479,6 +118965,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-24",
       "Artículo 24. Extinción de las obligaciones."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "viceconsejerias": [
@@ -118691,6 +119183,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-3",
       "Artículo 3. Beneficios fiscales aplicables a las tasas "
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-11",
+      "Artículo 11. Exenciones y bonificaciones en tasas auton"
     ]
   ],
   "viriato": [
@@ -119679,6 +120177,78 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-68",
       "Artículo 68. Nacimiento y extinción de la troncalidad."
+    ]
+  ],
+  "vilac": [
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-4",
+      "Artículo 4. Territorio."
+    ]
+  ],
+  "vilamos": [
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-4",
+      "Artículo 4. Territorio."
+    ]
+  ],
+  "vicesindico": [
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-29",
+      "Artículo 29. El síndico."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-30",
+      "Artículo 30. La vicesindicatura."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-31",
+      "Artículo 31. El Consejo de Gobierno."
+    ]
+  ],
+  "vicesindicatura": [
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-29",
+      "Artículo 29. El síndico."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-30",
+      "Artículo 30. La vicesindicatura."
+    ]
+  ],
+  "vicesindicos": [
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-29",
+      "Artículo 29. El síndico."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-31",
+      "Artículo 31. El Consejo de Gobierno."
+    ]
+  ],
+  "vitrectomia": [
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ]
 };

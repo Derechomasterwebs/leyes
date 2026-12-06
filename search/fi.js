@@ -53207,6 +53207,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title13",
       "art-154",
       "Artículo 154. Resoluciones."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title2",
+      "art-7",
+      "Artículo 7. Régimen jurídico de las infraestructuras de"
     ]
   ],
   "fijo": [
@@ -56377,6 +56383,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-19",
       "Artículo 19. Protección a menores de edad."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-7",
+      "Artículo 7. Bandera, escudo, fiesta e himno."
     ]
   ],
   "finalizara": [
@@ -58543,6 +58555,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title7",
+      "art-82",
+      "Artículo 82."
+    ],
+    [
+      "BOE-A-2015-1114",
+      "title2",
+      "art-18",
+      "Artículo 18. Información en materia organizativa."
+    ],
+    [
+      "BOE-A-2015-1114",
+      "title2",
+      "art-27",
+      "Artículo 27. Información de las obras públicas."
     ]
   ],
   "finalizadas": [
@@ -62497,6 +62527,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title11",
       "art-150",
       "Artículo 150. Ejercicio de la potestad disciplinaria."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title2",
+      "art-18",
+      "Artículo 18. Duración de la campaña electoral."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title5",
+      "art-51",
+      "Artículo 51. Finalización de la votación."
     ]
   ],
   "fijando": [
@@ -63899,6 +63941,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-17",
       "Artículo 17. Información sobre convenios, acuerdos de a"
+    ],
+    [
+      "BOE-A-2014-9898",
+      "title2",
+      "art-10",
+      "Artículo 10. Información económica, presupuestaria y es"
     ]
   ],
   "ficheros": [
@@ -67539,6 +67587,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-2015-2743",
+      "title2",
+      "art-32",
+      "Artículo 32. Iniciativa."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title3",
+      "art-47",
+      "Artículo 47. Colaborador con el medio físico."
     ]
   ],
   "fiscalizacion": [
@@ -69839,6 +69899,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-4",
       "Artículo 4. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title9",
+      "art-58",
+      "Artículo 58. Financiación de infraestructuras hidráulic"
     ]
   ],
   "firmara": [
@@ -70567,6 +70633,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-29",
       "Artículo 29. Del libro de registro de las batidas reali"
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title2",
+      "art-8",
+      "Artículo 8. Derecho al rechazo y a la retirada de una i"
     ]
   ],
   "fiscalizador": [
@@ -71261,6 +71333,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title10",
       "art-134",
       "Artículo 134. Reparos de fiscalización."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title4",
+      "art-40",
+      "Artículo 40. Subvenciones electorales."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title4",
+      "art-41",
+      "Artículo 41. Gastos electorales."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title4",
+      "art-43",
+      "Artículo 43. Intervención de la Sindicatura de Cuentas."
     ]
   ],
   "filosoficas": [
@@ -71359,6 +71449,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-17",
       "Artículo 17. Deberes con respecto a las decisiones clín"
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title3",
+      "art-18",
+      "Artículo 18. Deberes respecto a la toma de decisiones c"
     ]
   ],
   "fiscalidad": [
@@ -71805,6 +71901,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-17",
       "Artículo 17. Estrategia de promoción del tercer sector "
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-47",
+      "Artículo 47. Fiscalidad."
     ]
   ],
   "figuras": [
@@ -77239,6 +77341,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-10",
       "Artículo 10. Programas anuales de actuación estadística"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title14",
+      "art-124",
+      "Artículo 124."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title4",
+      "art-54",
+      "Artículo 54. Contenido de la solicitud."
     ]
   ],
   "finalizados": [
@@ -77955,6 +78069,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-12",
       "Artículo 12. Información particular."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title28",
+      "art-171",
+      "Artículo 171."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title8",
+      "art-41",
+      "Artículo 41. Tramitación."
     ]
   ],
   "fiabilidad": [
@@ -83599,6 +83731,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-10",
       "Artículo 10. Derecho al rechazo y a la retirada de una "
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title4",
+      "art-38",
+      "Artículo 38. Interesados."
     ]
   ],
   "fisicamente": [
@@ -84357,6 +84495,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-39",
       "Artículo 39. Requisitos para realizar ventas de saldos."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title4",
+      "art-59",
+      "Artículo 59. Clasificación de ilícitos urbanísticos."
     ]
   ],
   "financien": [
@@ -93281,6 +93425,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-22",
       "Artículo 22. Plan Director de Transportes de la Región "
+    ],
+    [
+      "BOE-A-2015-185",
+      "title4",
+      "art-22",
+      "Artículo 22. Personal."
     ]
   ],
   "finalizada": [
@@ -96457,6 +96607,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-24",
       "Artículo 24. Estatuto personal."
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-17",
+      "Artículo 17. Estatuto personal."
     ]
   ],
   "ficticios": [
@@ -97701,6 +97857,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-44",
       "Artículo 44. Nombramiento y funciones de los intervento"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-28",
+      "Artículo 28. El Pleno."
+    ],
+    [
+      "BOE-A-2015-472",
+      "title4",
+      "art-20",
+      "Artículo 20. Colaboración con el Protectorado y con el "
     ]
   ],
   "finalizaran": [
@@ -97907,6 +98075,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-12",
       "Artículo 12. Cese."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-82",
+      "Artículo 82. Formas de finalización de los procedimient"
     ]
   ],
   "fijase": [
@@ -100213,6 +100387,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones y conceptos."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title5",
+      "art-92",
+      "Artículo 92. Otros ingresos."
     ]
   ],
   "finalizando": [
@@ -105003,6 +105183,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-24",
       "Artículo 24. Régimen económico."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-92",
+      "Artículo 92. Límite del gasto no financiero."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title5",
+      "art-90",
+      "Artículo 90. Otras asignaciones o participaciones en la"
     ]
   ],
   "fisionables": [
@@ -111323,6 +111515,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-7",
       "Artículo 7. Modalidades e instrumentos de la política d"
+    ],
+    [
+      "BOE-A-2014-10745",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "fidedignamente": [
@@ -112951,6 +113149,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-12",
       "Artículo 12. Composición y funciones de las unidades de"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title13",
+      "art-114",
+      "Artículo 114."
     ]
   ],
   "firmarlas": [
@@ -114997,6 +115201,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "figurare": [
@@ -117255,6 +117465,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "fideicomitida": [

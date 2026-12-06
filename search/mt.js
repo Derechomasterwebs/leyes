@@ -187,6 +187,30 @@ window.BOE_SEARCH_SHARDS["mt"] = {
       "title6",
       "art-55",
       "Artículo 55. Restricción de nuevas explotaciones porcin"
+    ],
+    [
+      "BOE-A-2015-186",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title4",
+      "art-59",
+      "Artículo 59. Contenido de la autorización ambiental int"
+    ],
+    [
+      "BOE-A-2015-186",
+      "title4",
+      "art-65",
+      "Artículo 65. Revisión de la autorización ambiental inte"
+    ],
+    [
+      "BOE-A-2015-186",
+      "title4",
+      "art-66",
+      "Artículo 66. Tramitación de la revisión de la autorizac"
     ]
   ],
   "mtds": [

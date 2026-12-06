@@ -41201,6 +41201,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-21",
       "Artículo 21. Tipos de reuniones del Consejo de Casas de"
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title2",
+      "art-12",
+      "Artículo 12. Actuaciones de protección."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title2",
+      "art-14",
+      "Artículo 14. Actuaciones administrativas."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title4",
+      "art-72",
+      "Artículo 72. Accesibilidad en el acceso y utilización d"
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-26",
+      "Artículo 26. Declaración responsable."
     ]
   ],
   "telematico": [
@@ -42675,6 +42699,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-10",
       "Artículo 10. Temporalidad."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title7",
+      "art-75",
+      "Artículo 75."
     ]
   ],
   "teoricas": [
@@ -47329,6 +47359,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-28",
       "Artículo 28. Promoción de una cultura inclusiva."
+    ],
+    [
+      "BOE-A-2015-184",
+      "title3",
+      "art-33",
+      "Artículo 33. Instrumentos de participación ciudadana."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title2",
+      "art-18",
+      "Artículo 18. Personal técnico e investigación."
     ]
   ],
   "tenido": [
@@ -54263,6 +54305,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-26",
       "Artículo 26. Proceso electoral."
+    ],
+    [
+      "BOE-A-2014-8899",
+      "title3",
+      "art-12",
+      "Artículo 12. Régimen de prestación de los servicios de "
     ]
   ],
   "temas": [
@@ -60851,6 +60899,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-25",
       "Artículo 25. Título habilitante."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-40",
+      "Artículo 40. Acceso y participación en la vida cultural"
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title2",
+      "art-15",
+      "Artículo 15. Promoción de las obras teatrales y de repr"
     ]
   ],
   "telefericos": [
@@ -61635,6 +61695,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-40",
       "Artículo 40. Consumo de tabaco."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-13",
+      "Artículo 13. Otros elementos de mobiliario urbano."
     ]
   ],
   "terminando": [
@@ -63021,6 +63087,42 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-14",
+      "Artículo 14. Supuestos de no sujeción."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-78",
+      "Artículo 78. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-63",
+      "Artículo 63. Energía y minas."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-28",
+      "Artículo 28. Tipo de gravamen."
     ]
   ],
   "television": [
@@ -67099,6 +67201,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del anexo de la Ley 3/2017 de "
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title2",
+      "art-15",
+      "Artículo 15. Promoción de las obras teatrales y de repr"
     ]
   ],
   "tecnificacion": [
@@ -68813,6 +68921,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-2015-683",
+      "title7",
+      "art-40",
+      "Artículo 40. Obligación de información y colaboración d"
     ]
   ],
   "tenerse": [
@@ -72811,6 +72925,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-9",
       "Artículo 9. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title4",
+      "art-43",
+      "Artículo 43. Sujetos responsables."
     ]
   ],
   "terminados": [
@@ -73641,6 +73761,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-16",
       "Artículo 16. Control oficial."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title3",
+      "art-49",
+      "Artículo 49. Procedimiento de declaración de zonas y lu"
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title3",
+      "art-23",
+      "Artículo 23. Derecho de acceso."
     ]
   ],
   "tendrian": [
@@ -86665,6 +86797,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-14-ter-2",
       "Artículo 14 terdecies. Deducción por emancipación de jó"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "telefonos": [
@@ -87135,6 +87273,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-12",
       "Artículo 12. Información institucional y organizativa."
+    ],
+    [
+      "BOE-A-2015-184",
+      "title2",
+      "art-13",
+      "Artículo 13. Información institucional, organizativa y "
     ]
   ],
   "teleasistencia": [
@@ -87467,6 +87611,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-31",
       "Artículo 31. Prestaciones Garantizadas en los Servicios"
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title4",
+      "art-72",
+      "Artículo 72. Accesibilidad en el acceso y utilización d"
     ]
   ],
   "teatros": [
@@ -87967,6 +88117,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-38",
       "Artículo 38. Promoción cultural."
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title2",
+      "art-8",
+      "Artículo 8. Determinación de los espacios, transportes "
     ]
   ],
   "tervicies": [
@@ -89619,6 +89775,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-16",
       "Artículo 16. Normas para el ejercicio del derecho de ac"
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title2",
+      "art-11",
+      "Artículo 11. Especificidades del ejercicio del derecho "
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-7",
+      "Artículo 7. Ejercicio de los derechos de las personas u"
     ]
   ],
   "terminal": [
@@ -91151,6 +91319,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-99",
       "Artículo 99. Convocatorias."
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title3",
+      "art-14",
+      "Artículo 14. Personal."
     ]
   ],
   "termalismo": [
@@ -94911,6 +95085,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-101",
       "Artículo 101. Pacto sucesorio y testamento."
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title3",
+      "art-27",
+      "Artículo 27. Promoción de la sucesión testamentaria en "
     ]
   ],
   "terminara": [
@@ -95785,6 +95965,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-25",
       "Artículo 25. Oficina de defensa de las personas usuaria"
+    ],
+    [
+      "BOE-A-2015-682",
+      "title3",
+      "art-16",
+      "Artículo 16. Estudios de paisaje."
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title7",
+      "art-37",
+      "Artículo 37. Infracciones leves."
     ]
   ],
   "ternas": [
@@ -98003,6 +98195,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-50",
       "Artículo 50. Teletrabajo."
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title2",
+      "art-12",
+      "Artículo 12. Teletrabajo."
     ]
   ],
   "terrorista": [
@@ -98955,6 +99153,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-36",
       "Artículo 36. Del fomento de las Artes Escénicas no prof"
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title2",
+      "art-15",
+      "Artículo 15. Promoción de las obras teatrales y de repr"
     ]
   ],
   "tenientes": [
@@ -99601,6 +99805,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-25",
       "Artículo 25. Las bibliotecas públicas del Estado en Ara"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title4",
+      "art-27",
+      "Artículo 27. Órganos del Instituto Aragonés del Agua."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title7",
+      "art-36",
+      "Artículo 36. Composición de la Comisión del Agua de Ara"
     ]
   ],
   "tendente": [
@@ -100473,6 +100689,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-10",
       "Artículo 10. Competencias municipales."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title4",
+      "art-42",
+      "Artículo 42. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2015-184",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "terrenales": [
@@ -100775,6 +101003,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-24",
       "Artículo 24. La reutilización de la información pública"
+    ],
+    [
+      "BOE-A-2015-468",
+      "title5",
+      "art-52",
+      "Artículo 52. Verificación de los resultados por medios "
     ]
   ],
   "temprana": [
@@ -102367,6 +102601,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-5",
       "Artículo 5. Objeto del servicio público de comunicación"
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-5",
+      "Artículo 5. Determinación de los lugares, locales, esta"
     ]
   ],
   "tensiones": [
@@ -103953,6 +104193,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-59",
       "Artículo 59. Valor de las donaciones computables y cola"
+    ],
+    [
+      "BOE-A-2015-468",
+      "title2",
+      "art-27",
+      "Artículo 27. Escisión, fusión y extinción de las organi"
     ]
   ],
   "tenderse": [
@@ -103991,6 +104237,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales de los servicios socia"
+    ],
+    [
+      "BOE-A-2015-468",
+      "title2",
+      "art-11",
+      "Artículo 11. Composición de la Administración electoral"
     ]
   ],
   "tendiendo": [
@@ -108069,6 +108321,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-34",
       "Artículo 34. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-12",
+      "Artículo 12. Elementos vinculados a actividades comerci"
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-5",
+      "Artículo 5. Actuaciones de rehabilitación, regeneración"
     ]
   ],
   "terraplenes": [
@@ -108493,6 +108757,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-88",
       "Artículo 88. Cuotas."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-7",
+      "Artículo 7. Ejercicio de los derechos de las personas u"
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-26",
+      "Artículo 26. Declaración responsable."
     ]
   ],
   "tendria": [
@@ -109125,6 +109401,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-63",
       "Artículo 63. Procedimiento de evaluación."
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a realizar la manifestación anticip"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title2",
+      "art-35",
+      "Artículo 35. Procedimiento de evaluación de impacto amb"
     ]
   ],
   "tensionado": [
@@ -117705,6 +117993,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title3",
+      "art-11",
+      "Artículo 11. Objeto."
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title3",
+      "art-12",
+      "Artículo 12. Hecho imponible."
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title3",
+      "art-14",
+      "Artículo 14. Base imponible."
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title3",
+      "art-17",
+      "Artículo 17. Bonificaciones."
     ]
   ],
   "tenerife": [
@@ -118541,6 +118853,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-71",
       "Artículo 71. Actuaciones de prevención."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-12",
+      "Artículo 12. Promoción de la salud y prevención de las "
     ]
   ],
   "teoricamente": [
@@ -118901,6 +119219,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-19",
       "Artículo 19. Medidas del sistema educativo público de A"
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-16",
+      "Artículo 16. Prevención del absentismo y abandono escol"
+    ],
+    [
+      "BOE-A-2015-184",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "temporalizacion": [
@@ -119011,6 +119341,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Proyectos prioritarios de inversión."
+    ],
+    [
+      "BOE-A-2014-9960",
+      "title3",
+      "art-28",
+      "Artículo 28. Contenido del Plan Director de Promoción I"
     ]
   ],
   "textuales": [
@@ -120299,6 +120635,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-14",
       "Artículo 14. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title3",
+      "art-21",
+      "Artículo 21. Deberes respecto a la adecuación del esfue"
     ]
   ],
   "tecnologos": [
@@ -121051,6 +121393,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-51",
       "Artículo 51. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "teniendola": [
@@ -121143,6 +121491,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-11",
       "Artículo 11. Modificación de la Ley de Cantabria 5/2014"
+    ],
+    [
+      "BOE-A-2015-683",
+      "title8",
+      "art-57",
+      "Artículo 57. Situaciones de emergencia Habitacional."
     ]
   ],
   "terminarse": [
@@ -123311,6 +123665,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-71",
       "Artículo 71. Cuotas."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-16",
+      "Artículo 16. Sistemas territoriales ambientales vincula"
     ]
   ],
   "tenazas": [
@@ -123801,6 +124161,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-42",
       "Artículo 42. Despliegue acelerado de tecnología de ener"
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-26",
+      "Artículo 26. Declaración responsable."
     ]
   ],
   "tecia": [
@@ -124603,6 +124969,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4. Relaciones con las Administraciones Pública"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title13",
+      "art-114",
+      "Artículo 114."
     ]
   ],
   "terremoto": [
@@ -125261,6 +125633,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "televisivos": [
@@ -125747,6 +126125,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-3",
       "Artículo 3. Beneficios fiscales aplicables a las tasas "
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-11",
+      "Artículo 11. Exenciones y bonificaciones en tasas auton"
     ]
   ],
   "telemandos": [
@@ -126127,6 +126511,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-14",
       "Artículo 14. Determinación del consumo en los supuestos"
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-26",
+      "Artículo 26. Base imponible."
     ]
   ],
   "teletexto": [
@@ -127061,6 +127451,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-8",
       "Artículo 8. Composición, designación y funcionamiento d"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title2",
+      "art-18",
+      "Artículo 18. Cohesión y bienestar sociales."
     ]
   ],
   "temporeros": [
@@ -128303,6 +128699,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-13",
       "Artículo 13. Efectos de la delimitación espacial de un "
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-5",
+      "Artículo 5. Actuaciones de rehabilitación, regeneración"
     ]
   ],
   "terradas": [
@@ -128553,6 +128955,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-78",
       "Artículo 78. Responsabilidad en la crianza y formación "
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "terrario": [
@@ -132069,6 +132477,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4. Características técnicas de la señal óptica"
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-25",
+      "Artículo 25. Funciones."
     ]
   ],
   "telediario": [
@@ -132759,6 +133173,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación de la Ley 13/2015, de 30 de m"
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 10/1998, de 5 de dic"
     ]
   ],
   "tecnicojuridicas": [
@@ -134245,6 +134665,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-70",
       "Artículo 70. Concepto."
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "teleconsulta": [
@@ -134319,6 +134745,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-32",
       "Artículo 32. Condiciones de accesibilidad en el transpo"
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-30",
+      "Artículo 30. Normas generales."
     ]
   ],
   "telecabinas": [
@@ -134613,6 +135045,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-29",
       "Artículo 29. Vigencia y adecuación de los PORN."
+    ]
+  ],
+  "teroons": [
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-4",
+      "Artículo 4. Territorio."
+    ]
+  ],
+  "tendinitis": [
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
+    ]
+  ],
+  "tergiversaciones": [
+    [
+      "BOE-A-2015-468",
+      "title5",
+      "art-46",
+      "Artículo 46. Garantías del sistema de voto electrónico."
     ]
   ]
 };

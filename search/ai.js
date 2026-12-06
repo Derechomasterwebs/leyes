@@ -6385,6 +6385,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title8",
       "art-94",
       "Artículo 94. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title4",
+      "art-29",
+      "Artículo 29. Modificación de la legislación sobre ruido"
     ]
   ],
   "aireacion": [

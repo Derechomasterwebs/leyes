@@ -35343,6 +35343,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "manejo": [
@@ -46635,6 +46641,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-24",
       "Artículo 24. Promoción por las administraciones pública"
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-24",
+      "Artículo 24. Composición."
     ]
   ],
   "manifestar": [
@@ -61539,6 +61551,30 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-40",
       "Artículo 40. Consumo de tabaco."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title7",
+      "art-79",
+      "Artículo 79."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title7",
+      "art-80",
+      "Artículo 80."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title3",
+      "art-16",
+      "Artículo 16. Competencias del Gobierno de Aragón."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-4",
+      "Artículo 4. Objetivos de la actividad urbanística públi"
     ]
   ],
   "mandatarios": [
@@ -69029,6 +69065,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-148",
       "Artículo 148. Funciones de las Conferencias Sectoriales"
+    ],
+    [
+      "BOE-A-2014-13185",
+      "title2",
+      "art-12",
+      "Artículo 12. La Dirección del Instituto."
     ]
   ],
   "maquinaria": [
@@ -72975,6 +73017,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-14",
+      "Artículo 14. Tipología y régimen jurídico de los suelos"
     ]
   ],
   "manifestadas": [
@@ -73349,6 +73397,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-47",
       "Artículo 47. Actas de inspección."
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a realizar la manifestación anticip"
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-26",
+      "Artículo 26. Medidas del sector público."
     ]
   ],
   "magistrados": [
@@ -77809,6 +77869,30 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-6",
       "Artículo 6. Derecho a la confidencialidad"
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones de las personas usuarias, per"
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title3",
+      "art-18",
+      "Artículo 18. Pérdida de la condición de perro de asiste"
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title4",
+      "art-26",
+      "Artículo 26. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title4",
+      "art-27",
+      "Artículo 27. Sanciones."
     ]
   ],
   "madres": [
@@ -82357,6 +82441,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-19",
       "Artículo 19. Transparencia."
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title3",
+      "art-15",
+      "Artículo 15. Reconocimiento."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title5",
+      "art-59",
+      "Artículo 59. Modificación del artículo 114 de la Ley 5/"
     ]
   ],
   "mantenidos": [
@@ -84631,6 +84727,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines y objetivos."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title13",
+      "art-114",
+      "Artículo 114."
     ]
   ],
   "marginal": [
@@ -86299,6 +86401,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-124",
       "Artículo 124. Adjudicación del haber social."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-16",
+      "Artículo 16. Sistemas territoriales ambientales vincula"
+    ],
+    [
+      "BOE-A-2014-11446",
+      "title1",
+      "art-4",
+      "Artículo 4. Adaptación de convenios, acuerdos y demás i"
     ]
   ],
   "malversacion": [
@@ -89651,6 +89765,30 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-4",
+      "Artículo 4. Tasa fiscal sobre el juego."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title2",
+      "art-23",
+      "Artículo 23. Ámbito de aplicación y órgano ambiental co"
+    ],
+    [
+      "BOE-A-2015-186",
+      "title1",
+      "art-7",
+      "Artículo 7. Fraccionamiento de proyectos o actividades."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-42",
+      "Artículo 42. Base imponible."
     ]
   ],
   "materializan": [
@@ -89779,6 +89917,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-42",
       "Artículo 42. Agenda Urbana de Extremadura."
+    ],
+    [
+      "BOE-A-2015-184",
+      "title3",
+      "art-33",
+      "Artículo 33. Instrumentos de participación ciudadana."
     ]
   ],
   "materializarse": [
@@ -92859,6 +93003,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-62",
       "Artículo 62. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2015-1412",
+      "title1",
+      "art-5",
+      "Artículo 5. Órganos sociales."
     ]
   ],
   "manifestados": [
@@ -99511,6 +99661,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-65",
       "Artículo 65. Alcance de los proyectos tractores de la i"
+    ],
+    [
+      "BOE-A-2014-8899",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "manufacturados": [
@@ -99705,6 +99861,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-26",
       "Artículo 26. Obsolescencia programada."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones específicas para la protección"
     ]
   ],
   "magneticas": [
@@ -102013,6 +102175,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-32",
       "Artículo 32. Incorporación social."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-19",
+      "Artículo 19. Coordinación y colaboración entre los ámbi"
     ]
   ],
   "maltratadas": [
@@ -102197,6 +102365,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title3",
+      "art-25",
+      "Artículo 25. Reconocimiento como gran mecenas."
     ]
   ],
   "manutencion": [
@@ -105725,6 +105899,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-17",
       "Artículo 17. Elementos de urbanización."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-9",
+      "Artículo 9. Elementos de urbanización."
     ]
   ],
   "magistrado": [
@@ -108855,6 +109035,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-37",
       "Artículo 37. Sanciones."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "mancomunen": [
@@ -113169,6 +113355,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-21",
+      "Artículo 21. Aseos."
     ]
   ],
   "machismo": [
@@ -113377,6 +113569,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-36",
       "Artículo 36. Elementos integrantes."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title5",
+      "art-59",
+      "Artículo 59. Modificación del artículo 114 de la Ley 5/"
     ]
   ],
   "maquinacion": [
@@ -113445,6 +113643,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-159",
       "Artículo 159. Recurso extraordinario de revisión."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title4",
+      "art-48",
+      "Artículo 48. Recurso extraordinario de revisión. Objeto"
     ]
   ],
   "magneticos": [
@@ -114623,6 +114827,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-4",
       "Artículo 4. Obligaciones."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-2",
+      "Artículo 2. Impuesto sobre la renta de las personas fís"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-8",
+      "Artículo 8. Instrumentos de ordenación de los recursos "
     ]
   ],
   "mayoracion": [
@@ -117595,6 +117811,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-56",
       "Artículo 56. Intervención administrativa."
+    ],
+    [
+      "BOE-A-2014-10706",
+      "title2",
+      "art-4",
+      "Artículo 4. Ejercicio de la coordinación de servicios m"
     ]
   ],
   "materializaciones": [
@@ -117885,6 +118107,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title9",
       "art-43",
       "Artículo 43. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title7",
+      "art-35",
+      "Artículo 35. Infracciones muy graves."
     ]
   ],
   "mantuviera": [
@@ -118557,6 +118785,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-7",
       "Artículo 7. Modificación del Texto Refundido de las Ley"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "marquesinas": [
@@ -119985,6 +120219,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-5",
       "Artículo 5. Actuaciones relativas a los bienes objeto d"
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-17",
+      "Artículo 17. Medidas de sensibilización para fomentar l"
     ]
   ],
   "marcadores": [
@@ -122007,6 +122247,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-30",
+      "Artículo 30. Adquisiciones a título gratuito."
     ]
   ],
   "mandara": [
@@ -125639,6 +125885,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-11",
       "Artículo 11. Los derechos de las personas menores."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-18",
+      "Artículo 18. Formación y capacitación de los profesiona"
     ]
   ],
   "mamparas": [
@@ -127215,6 +127467,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title9",
       "art-110",
       "Artículo 110. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title5",
+      "art-46",
+      "Artículo 46. Garantías del sistema de voto electrónico."
     ]
   ],
   "manipular": [
@@ -127859,6 +128117,30 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-6",
       "Artículo 6. Deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title4",
+      "art-42",
+      "Artículo 42. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title14",
+      "art-124",
+      "Artículo 124."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title5",
+      "art-71",
+      "Artículo 71. Actividades sometidas a licencia ambiental"
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title4",
+      "art-29",
+      "Artículo 29. Deberes de las personas usuarias."
     ]
   ],
   "marquista": [
@@ -128201,6 +128483,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-39",
       "Artículo 39. Tarifas."
+    ],
+    [
+      "BOE-A-2014-9960",
+      "title2",
+      "art-12",
+      "Artículo 12. Empresas instaladoras y mantenedoras."
+    ],
+    [
+      "BOE-A-2014-9960",
+      "title2",
+      "art-17",
+      "Artículo 17. Información a los titulares de las instala"
     ]
   ],
   "materializara": [
@@ -128653,6 +128947,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-32",
       "Artículo 32. Licencias federativas e inscripción de clu"
+    ],
+    [
+      "BOE-A-2015-1112",
+      "title3",
+      "art-11",
+      "Artículo 11. Medios económicos."
     ]
   ],
   "marginales": [
@@ -129093,6 +129393,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-11",
       "Artículo 11. Modificación de la Ley de Cantabria 5/2014"
+    ],
+    [
+      "BOE-A-2015-683",
+      "title2",
+      "art-16",
+      "Artículo 16. Descalificación de las viviendas protegida"
     ]
   ],
   "manipuladora": [
@@ -130221,6 +130527,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-21",
       "Artículo 21. Modificación de la Ley 6/2011, de 13 de oc"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title2",
+      "art-14",
+      "Artículo 14. Obligaciones de los usuarios del agua."
     ]
   ],
   "matematico": [
@@ -130453,6 +130765,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-126",
       "Artículo 126. Tarifas."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-12",
+      "Artículo 12. Tasa por prestaciones de servicios faculta"
     ]
   ],
   "matriculada": [
@@ -132825,6 +133143,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones con respecto a los animales d"
+    ],
+    [
+      "BOE-A-2014-8899",
+      "title1",
+      "art-7",
+      "Artículo 7. Los agentes de la seguridad industrial."
+    ],
+    [
+      "BOE-A-2014-9960",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de los titulares."
     ]
   ],
   "manuscritos": [
@@ -133883,6 +134213,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "manifestarse": [
@@ -135647,6 +135983,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-6",
       "Artículo 6. Ejecución de las funciones de la Agencia."
+    ],
+    [
+      "BOE-A-2014-13367",
+      "title5",
+      "art-34",
+      "Artículo 34. Apoyo a la internacionalización de la soci"
     ]
   ],
   "maestras": [
@@ -137235,6 +137577,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-19",
       "Artículo 19. Urbanismo."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-16",
+      "Artículo 16. Sistemas territoriales ambientales vincula"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-17",
+      "Artículo 17. Sistemas generales en asentamientos rurale"
     ]
   ],
   "manipulables": [
@@ -139509,6 +139863,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones de implantación de los grandes "
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-14",
+      "Artículo 14. Tipología y régimen jurídico de los suelos"
     ]
   ],
   "malletas": [
@@ -142539,6 +142899,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-16",
       "Artículo 16. Asignaciones y otras medidas."
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title2",
+      "art-6",
+      "Artículo 6. Documentos de titularidad pública y patrimo"
     ]
   ],
   "manufacturadas": [
@@ -143283,6 +143649,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "manteniendolos": [
@@ -143761,6 +144133,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-134",
       "Artículo 134. Tarifas."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "masticar": [
@@ -145209,6 +145587,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-20",
       "Artículo 20. Actuaciones de salud pública."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-12",
+      "Artículo 12. Promoción de la salud y prevención de las "
     ]
   ],
   "malnutricion": [
@@ -145809,6 +146193,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-35",
       "Artículo 35. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-14",
+      "Artículo 14. Supuestos de no sujeción."
     ]
   ],
   "macromoleculares": [
@@ -147403,6 +147793,30 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-37",
       "Artículo 37. Condiciones de accesibilidad para el acces"
+    ],
+    [
+      "BOE-A-2014-13629",
+      "title2",
+      "art-4",
+      "Artículo 4. Condiciones de accesibilidad en la edificac"
+    ],
+    [
+      "BOE-A-2014-13629",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones de accesibilidad en los espacio"
+    ],
+    [
+      "BOE-A-2014-13629",
+      "title3",
+      "art-7",
+      "Artículo 7. Condiciones de accesibilidad en el transpor"
+    ],
+    [
+      "BOE-A-2014-13629",
+      "title5",
+      "art-13",
+      "Artículo 13. Condiciones de accesibilidad para el acces"
     ]
   ],
   "matricularan": [
@@ -147767,6 +148181,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-49",
       "Artículo 49. Infracciones en materia de licencia ambien"
+    ],
+    [
+      "BOE-A-2015-186",
+      "title7",
+      "art-101",
+      "Artículo 101. Suspensión de actividades."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title8",
+      "art-105",
+      "Artículo 105. Infracciones graves."
     ]
   ],
   "manuscrito": [
@@ -148959,6 +149385,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-23",
       "Artículo 23. Modificación de la Ley 4/2009, de 14 de ma"
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title3",
+      "art-14",
+      "Artículo 14. Base imponible."
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title3",
+      "art-17",
+      "Artículo 17. Bonificaciones."
     ]
   ],
   "may": [
@@ -149301,6 +149739,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title18",
       "art-30-4",
       "Artículo 30. Normas generales sobre las autorizaciones "
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-12",
+      "Artículo 12. Tasa por prestaciones de servicios faculta"
     ]
   ],
   "malecones": [
@@ -150583,6 +151027,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-37",
       "Artículo 37. Tramitación."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "matricularlo": [
@@ -151683,6 +152133,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-17",
       "Artículo 17. Competencias propias de los municipios."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-15",
+      "Artículo 15. Ordenación de los suelos rústicos de asent"
     ]
   ],
   "maquillaje": [
@@ -151927,6 +152383,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "machistas": [
@@ -155191,6 +155653,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "market": [
@@ -157727,6 +158195,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-7",
       "Artículo 7. Cumplimiento de valores límite de emisión y"
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title3",
+      "art-14",
+      "Artículo 14. Base imponible."
     ]
   ],
   "masaje": [
@@ -158849,6 +159323,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-35",
       "Artículo 35. Mancomunidad de medios."
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title4",
+      "art-46",
+      "Artículo 46. Los archivos de los ayuntamientos."
     ]
   ],
   "maltratos": [
@@ -159653,6 +160133,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "malignas": [
@@ -159681,6 +160167,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "malignidad": [
@@ -159689,6 +160181,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "mastoides": [
@@ -159817,6 +160315,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title29",
       "art-29-11",
       "Artículo 29.1-11 Cuota íntegra por trasplantes, explant"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "magna": [
@@ -160589,6 +161093,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-17",
       "Artículo 17. Capacidad de los vehículos."
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title3",
+      "art-17",
+      "Artículo 17. Capacidad de los vehículos."
     ]
   ],
   "manaria": [
@@ -161045,6 +161555,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-20",
       "Artículo 20. Funciones del Consejo Gallego de Economía "
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-51",
+      "Artículo 51. Funciones del Consejo Gallego de Economía "
     ]
   ],
   "madriguera": [
@@ -161673,6 +162189,36 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-45",
       "Artículo 45. De la seguridad en las cacerías."
+    ]
+  ],
+  "maio": [
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-84",
+      "Artículo 84. Régimen transitorio."
+    ]
+  ],
+  "marcatosa": [
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-4",
+      "Artículo 4. Territorio."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-26",
+      "Artículo 26. El Consejo General de Arán."
+    ]
+  ],
+  "matizada": [
+    [
+      "BOE-A-2014-10706",
+      "title2",
+      "art-6",
+      "Artículo 6. Ejercicio, por las Entidades Locales, de co"
     ]
   ]
 };

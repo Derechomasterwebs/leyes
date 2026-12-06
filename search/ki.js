@@ -2511,6 +2511,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title3",
       "art-28",
       "Artículo 28. Tarifa en los usos no domésticos."
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title2",
+      "art-7",
+      "Artículo 7. Tipo impositivo y cuota íntegra."
     ]
   ],
   "kioto": [
@@ -3997,6 +4003,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title3",
       "art-28",
       "Artículo 28. Tarifa en los usos no domésticos."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-33",
+      "Artículo 33. Tipo de gravamen."
     ]
   ],
   "kioscos": [

@@ -16103,6 +16103,30 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title4",
+      "art-60",
+      "Artículo 60. Garantías del derecho."
     ]
   ],
   "utensilios": [
@@ -17285,6 +17309,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title6",
       "art-92",
       "Artículo 92. Obligaciones de buen gobierno."
+    ],
+    [
+      "BOE-A-2014-9960",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de los titulares."
     ]
   ],
   "utiliza": [
@@ -18539,6 +18569,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title7",
       "art-37",
       "Artículo 37. Condiciones de accesibilidad para el acces"
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-26",
+      "Artículo 26. Base imponible."
+    ],
+    [
+      "BOE-A-2014-13629",
+      "title5",
+      "art-14",
+      "Artículo 14. Medidas de acción positiva para el acceso "
     ]
   ],
   "utilidades": [
@@ -18829,6 +18871,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-184",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-184",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "utilizable": [
@@ -19493,6 +19547,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-7",
       "Artículo 7. Desafectación."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "uti": [
@@ -19581,6 +19641,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "utm": [
@@ -19721,6 +19787,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-36",
       "Artículo 36. Mapa de áreas industriales de la Comunitat"
+    ],
+    [
+      "BOE-A-2014-13369",
+      "title2",
+      "art-8",
+      "Artículo 8. Cambio de uso forestal y modificaciones de "
     ]
   ],
   "utillaje": [
@@ -20197,6 +20269,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title5",
       "art-35",
       "Artículo 35. Actuaciones y medidas de reparación y reco"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "utcuts": [

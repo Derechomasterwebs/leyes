@@ -14269,6 +14269,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones con respecto a los animales d"
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title3",
+      "art-14",
+      "Artículo 14. Adquisición y reconocimiento de la condici"
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title7",
+      "art-37",
+      "Artículo 37. Infracciones leves."
     ]
   ],
   "llegasen": [
@@ -15739,6 +15751,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-67",
       "Artículo 67. Extensión de la troncalidad."
+    ],
+    [
+      "BOE-A-2015-2743",
+      "title2",
+      "art-38",
+      "Artículo 38. Aceptación o denegación de la solicitud de"
     ]
   ],
   "llegado": [
@@ -16733,6 +16751,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-2",
       "Artículo 2. Proyectos prioritarios de inversión."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title7",
+      "art-95",
+      "Artículo 95. Autorización y régimen de actuación de los"
     ]
   ],
   "lleguen": [
@@ -18193,6 +18217,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title2",
+      "art-8",
+      "Artículo 8. Difusión de la cultura y la lengua valencia"
     ]
   ],
   "llevarlo": [
@@ -21419,6 +21449,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title6",
       "art-43",
       "Artículo 43. De las prohibiciones y limitaciones en ben"
+    ],
+    [
+      "BOE-A-2015-2743",
+      "title2",
+      "art-5",
+      "Artículo 5. Personas legitimadas."
+    ],
+    [
+      "BOE-A-2015-2743",
+      "title2",
+      "art-32",
+      "Artículo 32. Iniciativa."
+    ],
+    [
+      "BOE-A-2015-2743",
+      "title3",
+      "art-41",
+      "Artículo 41. Ámbito subjetivo."
     ]
   ],
   "llamando": [
@@ -22907,6 +22955,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-47",
       "Artículo 47. Carnet Jove y otras credenciales."
+    ],
+    [
+      "BOE-A-2014-13367",
+      "title2",
+      "art-10",
+      "Artículo 10. Entes locales."
     ]
   ],
   "llevare": [
@@ -23483,6 +23537,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title6",
       "art-25",
       "Artículo 25. Relaciones institucionales e intercamerale"
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title7",
+      "art-37",
+      "Artículo 37. Infracciones leves."
     ]
   ],
   "llenado": [
@@ -24075,6 +24135,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2014-13367",
+      "title2",
+      "art-12",
+      "Artículo 12. Ámbitos de actuación."
     ]
   ],
   "llles": [
@@ -24759,6 +24825,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-29",
       "Artículo 29. Definiciones."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-5",
+      "Artículo 5. Determinación de los lugares, locales, esta"
     ]
   ],
   "llevaria": [
@@ -24943,6 +25015,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-31",
       "Artículo 31. Suministro y venta de bebidas alcohólicas."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-7",
+      "Artículo 7. Bandera, escudo, fiesta e himno."
     ]
   ],
   "llaves": [
@@ -26817,6 +26895,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-40",
       "Artículo 40. Bonificaciones y exenciones."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "llanta": [

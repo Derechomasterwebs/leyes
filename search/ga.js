@@ -6495,6 +6495,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Artículo 2. Conceptos."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-14",
+      "Artículo 14. Supuestos de no sujeción."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title6",
+      "art-88",
+      "Artículo 88. Autorizaciones provisionales de suministro"
     ]
   ],
   "garantizan": [
@@ -26955,6 +26967,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-41",
       "Artículo 41. Intervención del gestor del servicio en el"
+    ],
+    [
+      "BOE-A-2015-683",
+      "title3",
+      "art-19",
+      "Artículo 19. Publicidad de viviendas protegidas."
     ]
   ],
   "garantes": [
@@ -28997,6 +29015,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-30",
       "Artículo 30. Reserva de viviendas accesibles."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-27",
+      "Artículo 27. Reserva de viviendas accesibles."
+    ],
+    [
+      "BOE-A-2015-683",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de vivienda protegida."
+    ],
+    [
+      "BOE-A-2015-683",
+      "title1",
+      "art-10",
+      "Artículo 10. Superficie."
+    ],
+    [
+      "BOE-A-2015-683",
+      "title2",
+      "art-13",
+      "Artículo 13. Calificación provisional."
     ]
   ],
   "galvanicos": [
@@ -30403,6 +30445,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-15",
       "Artículo 15. Autorizaciones interurbanas de taxi con sa"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title2",
+      "art-50",
+      "Artículo 50."
     ]
   ],
   "gaseosas": [
@@ -35815,6 +35863,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Artículo 2. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title7",
+      "art-92",
+      "Artículo 92. Planificación de las inspecciones."
     ]
   ],
   "gananciales": [
@@ -38311,6 +38365,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-3",
+      "Artículo 3. Tipo de gravamen autonómico en el impuesto "
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title2",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title3",
+      "art-14",
+      "Artículo 14. Base imponible."
     ]
   ],
   "gaseoso": [
@@ -43067,6 +43139,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-46",
       "Artículo 46. Modificación de la disposición adicional s"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-62",
+      "Artículo 62. Patrimonio y recursos naturales."
     ]
   ],
   "gallocanta": [
@@ -44055,6 +44133,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "gangrenosa": [
@@ -44771,6 +44855,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "gamma": [
@@ -45179,6 +45269,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title11",
       "art-83",
       "Artículo 83. De las infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "galego": [
@@ -46205,6 +46301,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "gastritis": [
@@ -46815,6 +46917,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-12",
       "Artículo 12. Derechos de naturaleza pública y procesos "
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-4",
+      "Artículo 4. Territorio."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-26",
+      "Artículo 26. El Consejo General de Arán."
     ]
   ],
   "gado": [
@@ -47081,6 +47195,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-6",
       "Artículo 6. Medidas de prevención del juego problemátic"
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title4",
+      "art-30",
+      "Artículo 30. Formalización de depósitos."
     ]
   ],
   "garrotxa": [
@@ -47169,6 +47289,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-28",
       "Artículo 28. De los cotos intensivos de caza menor."
+    ]
+  ],
+  "gausac": [
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-4",
+      "Artículo 4. Territorio."
+    ]
+  ],
+  "garos": [
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-4",
+      "Artículo 4. Territorio."
+    ]
+  ],
+  "gavias": [
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificaciones al régimen de suelos rústic"
     ]
   ]
 };

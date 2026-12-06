@@ -1149,6 +1149,24 @@ window.BOE_SEARCH_SHARDS["we"] = {
       "title2",
       "art-25",
       "Artículo 25. Adición del artículo 22 bis a la Ley 23/19"
+    ],
+    [
+      "BOE-A-2015-3281",
+      "title2",
+      "art-4",
+      "Artículo 4. Órganos competentes y funciones."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-35",
+      "Artículo 35. Sociedad de la información y de las teleco"
+    ],
+    [
+      "BOE-A-2015-184",
+      "title2",
+      "art-15",
+      "Artículo 15. Información sobre relaciones con los ciuda"
     ]
   ],
   "western": [

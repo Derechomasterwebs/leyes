@@ -32,5 +32,13 @@ window.BOE_SEARCH_SHARDS["ue"] = {
       "art-110",
       "Artículo 110. Contenido."
     ]
+  ],
+  "uex": [
+    [
+      "BOE-A-2014-10745",
+      "title3",
+      "art-9",
+      "Artículo 9. Composición."
+    ]
   ]
 };

@@ -1017,6 +1017,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-18",
       "Artículo 18. Objeto de los Planes de Movilidad."
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title2",
+      "art-18",
+      "Artículo 18. Medidas en materia de servicios sociales."
     ]
   ],
   "rojo": [
@@ -1583,6 +1589,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-45",
       "Artículo 45. De la seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-7",
+      "Artículo 7. Bandera, escudo, fiesta e himno."
     ]
   ],
   "rotacion": [
@@ -5615,6 +5627,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-19",
       "Artículo 19. Imagen de los vehículos."
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title3",
+      "art-19",
+      "Artículo 19. Imagen de los vehículos."
     ]
   ],
   "roca": [
@@ -5755,6 +5773,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-2",
       "Artículo 2. Conceptos."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "rotura": [
@@ -6201,6 +6225,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title9",
       "art-95",
       "Artículo 95. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title4",
+      "art-52",
+      "Artículo 52. Instrucción de los procedimientos sanciona"
     ]
   ],
   "rodaje": [
@@ -6413,6 +6443,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-51",
       "Artículo 51. Rodaje de obras cinematográficas y audiovi"
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title2",
+      "art-2",
+      "Artículo 2. Objeto."
     ]
   ],
   "rogado": [
@@ -8677,6 +8713,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-31",
       "Artículo 31. Terrenos no cinegéticos."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-72",
+      "Artículo 72. Autorización comercial autonómica."
     ]
   ],
   "rotulo": [
@@ -9075,6 +9117,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-20",
       "Artículo 20. Señalización e información accesibles."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-14",
+      "Artículo 14. Señalización e información accesibles."
+    ],
+    [
+      "BOE-A-2014-9960",
+      "title5",
+      "art-36",
+      "Artículo 36. Ámbito y contenido."
     ]
   ],
   "rotaciones": [
@@ -9415,6 +9469,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-35",
       "Artículo 35. Competencias de los ayuntamientos."
+    ],
+    [
+      "BOE-A-2015-472",
+      "title5",
+      "art-34",
+      "Artículo 34. Infracciones graves."
     ]
   ],
   "rodea": [
@@ -9513,6 +9573,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-13",
       "Artículo 13. Entorno de protección."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-16",
+      "Artículo 16. Sistemas territoriales ambientales vincula"
     ]
   ],
   "romanos": [
@@ -10489,6 +10555,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-39",
       "Artículo 39. Tarjetas de estacionamiento."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-32",
+      "Artículo 32. Tarjetas de accesibilidad."
     ]
   ],
   "rodantes": [
@@ -14325,6 +14397,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "rotularse": [

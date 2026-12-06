@@ -24457,6 +24457,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title10",
       "art-159",
       "Artículo 159. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-4",
+      "Artículo 4. Tasa fiscal sobre el juego."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title14",
+      "art-122",
+      "Artículo 122."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title14",
+      "art-124",
+      "Artículo 124."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title14",
+      "art-126",
+      "Artículo 126."
     ]
   ],
   "jugada": [
@@ -38957,6 +38981,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-21",
       "Artículo 21. Denegación de la licencia comercial."
+    ],
+    [
+      "BOE-A-2014-10666",
+      "title1",
+      "art-5",
+      "Artículo 5. Sistema de garantías."
     ]
   ],
   "jueces": [
@@ -45537,6 +45567,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title10",
       "art-177",
       "Artículo 177. Composición."
+    ],
+    [
+      "BOE-A-2015-2743",
+      "title2",
+      "art-14",
+      "Artículo 14. Definición y composición de la Comisión de"
     ]
   ],
   "jurisdiccionalmente": [
@@ -49989,6 +50025,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-25",
       "Artículo 25. Modificaciones."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-16",
+      "Artículo 16. Sistemas territoriales ambientales vincula"
     ]
   ],
   "justificara": [
@@ -52721,6 +52763,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-53",
       "Artículo 53. Acción honorífica de la Junta de Andalucía"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "justifica": [
@@ -56391,6 +56439,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-76",
       "Artículo 76. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2014-9898",
+      "title4",
+      "art-25",
+      "Artículo 25. Derechos exclusivos."
     ]
   ],
   "juezas": [
@@ -58999,6 +59053,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-18",
       "Artículo 18. Limitaciones y prohibiciones del derecho d"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "jurista": [
@@ -59275,6 +59335,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-3",
       "Artículo 3. Toma de posesión."
+    ],
+    [
+      "BOE-A-2015-2743",
+      "title2",
+      "art-36",
+      "Artículo 36. Recogida de firmas."
     ]
   ],
   "justificarla": [
@@ -59629,6 +59695,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-18",
       "Artículo 18. Mobiliario urbano y parques infantiles."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title2",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title2",
+      "art-9",
+      "Artículo 9. Mesas electorales."
     ]
   ],
   "juzgar": [
@@ -63509,6 +63587,42 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-20",
       "Artículo 20. Órgano colegiado."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho de los aragoneses a una política a"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title3",
+      "art-15",
+      "Artículo 15. Competencias de la Comunidad Autónoma de A"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title4",
+      "art-19",
+      "Artículo 19. Funciones del Instituto Aragonés del Agua."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title7",
+      "art-36",
+      "Artículo 36. Composición de la Comisión del Agua de Ara"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title8",
+      "art-42",
+      "Artículo 42. Participación en la planificación."
     ]
   ],
   "judicatura": [
@@ -64683,6 +64797,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-6",
       "Artículo 6. Base imponible."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title2",
+      "art-52",
+      "Artículo 52."
     ]
   ],
   "justrficar": [
@@ -64963,6 +65083,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-50",
       "Artículo 50. Limitaciones sobre la actividad de juego."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-4",
+      "Artículo 4. Tasa fiscal sobre el juego."
     ]
   ],
   "judo": [
@@ -65681,6 +65807,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-50",
       "Artículo 50. Objetivos de la RANP."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title2",
+      "art-52",
+      "Artículo 52."
     ]
   ],
   "juegas": [

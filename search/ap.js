@@ -1871,6 +1871,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-18",
       "Artículo 18. Fomento de la igualdad y de la conciliació"
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-36",
+      "Artículo 36. Servicios de capacitación sociolaboral."
     ]
   ],
   "apto": [
@@ -21283,6 +21289,24 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-31",
       "Artículo 31. Aprobaciones."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title3",
+      "art-39",
+      "Artículo 39. Licencias y autorizaciones."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title4",
+      "art-58",
+      "Artículo 58. Determinación de los sujetos responsables "
+    ],
+    [
+      "BOE-A-2015-185",
+      "title3",
+      "art-17",
+      "Artículo 17. Competencias del departamento competente e"
     ]
   ],
   "aprobara": [
@@ -27849,6 +27873,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-9",
       "Artículo 9. Suficiencia financiera y estabilidad presup"
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title5",
+      "art-59",
+      "Artículo 59. Modificación del artículo 114 de la Ley 5/"
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title5",
+      "art-51",
+      "Artículo 51. Infracciones administrativas."
     ]
   ],
   "apoyen": [
@@ -35485,6 +35521,24 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-8",
       "Artículo 8. Competencias de la Administración autonómic"
+    ],
+    [
+      "BOE-A-2014-13367",
+      "title2",
+      "art-10",
+      "Artículo 10. Entes locales."
+    ],
+    [
+      "BOE-A-2014-13367",
+      "title5",
+      "art-37",
+      "Artículo 37. Comunicación exterior del Gobierno."
+    ],
+    [
+      "BOE-A-2014-9960",
+      "title3",
+      "art-27",
+      "Artículo 27. El Plan Director de Promoción Industrial d"
     ]
   ],
   "aparezca": [
@@ -40799,6 +40853,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-50",
       "Artículo 50. Limitaciones sobre la actividad de juego."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title14",
+      "art-122",
+      "Artículo 122."
     ]
   ],
   "apreciara": [
@@ -48371,6 +48431,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-1",
       "Artículo 1. Ley 7/2007, de 9 de julio, de Gestión Integ"
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title3",
+      "art-14",
+      "Artículo 14. Vigencia, modificación, y revisión."
     ]
   ],
   "aprendizajes": [
@@ -51475,6 +51541,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title7",
       "art-110",
       "Artículo 110. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-19",
+      "Artículo 19. Coordinación y colaboración entre los ámbi"
     ]
   ],
   "apropiadas": [
@@ -61451,6 +61523,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-19",
       "Artículo 19. Acceso a redes electrónicas."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title4",
+      "art-41",
+      "Artículo 41. Principios generales."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title4",
+      "art-46",
+      "Artículo 46. Actuaciones u omisiones infractoras."
     ]
   ],
   "aprobatorio": [
@@ -64241,6 +64325,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-5",
       "Artículo 5. Convenio regulador."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-54",
+      "Artículo 54. Ordenación del territorio y urbanismo."
     ]
   ],
   "aportadas": [
@@ -71715,6 +71805,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-18",
       "Artículo 18. Las comunidades catalanas virtuales en el "
+    ],
+    [
+      "BOE-A-2014-13367",
+      "title5",
+      "art-35",
+      "Artículo 35. Proyección internacional de la ciudadanía "
     ]
   ],
   "aportandose": [
@@ -72783,6 +72879,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-67",
       "Artículo 67. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title5",
+      "art-50",
+      "Artículo 50. Votación por medios electrónicos de forma "
     ]
   ],
   "apalancamiento": [
@@ -78667,6 +78769,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "apreciada": [
@@ -83645,6 +83753,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-112",
       "Artículo 112."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title5",
+      "art-50",
+      "Artículo 50. Votación por medios electrónicos de forma "
     ]
   ],
   "aparejados": [
@@ -84939,6 +85053,36 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-12",
       "Artículo 12. Derecho de acceso a lugares públicos o de "
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title2",
+      "art-8",
+      "Artículo 8. Determinación de los espacios, transportes "
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-5",
+      "Artículo 5. Determinación de los lugares, locales, esta"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title11",
+      "art-95",
+      "Artículo 95."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title11",
+      "art-98",
+      "Artículo 98."
+    ],
+    [
+      "BOE-A-2015-683",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de vivienda protegida."
     ]
   ],
   "apartamento": [
@@ -85729,6 +85873,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-11",
       "Artículo 11. Modificación de la Ley de Cantabria 5/2014"
+    ],
+    [
+      "BOE-A-2015-683",
+      "title2",
+      "art-16",
+      "Artículo 16. Descalificación de las viviendas protegida"
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-10",
+      "Artículo 10. Declaraciones y comunicaciones oficiales d"
     ]
   ],
   "aprovisionamiento": [
@@ -86415,6 +86571,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-41",
       "Artículo 41. Actuación de la Administración pública en "
+    ],
+    [
+      "BOE-A-2015-468",
+      "title5",
+      "art-46",
+      "Artículo 46. Garantías del sistema de voto electrónico."
     ]
   ],
   "aperitivos": [
@@ -89613,6 +89775,24 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-62",
       "Artículo 62. Garantía de compatibilidad y clasificación"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-8",
+      "Artículo 8. Instrumentos de ordenación de los recursos "
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title3",
+      "art-44",
+      "Artículo 44. Evaluación estratégica de planes y program"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title3",
+      "art-45",
+      "Artículo 45. Evaluación de impacto ambiental de proyect"
     ]
   ],
   "aporta": [
@@ -91269,6 +91449,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "apatrida": [
@@ -91929,6 +92115,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-50",
       "Artículo 50. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title2",
+      "art-39",
+      "Artículo 39. Resolución de discrepancias en los procedi"
     ]
   ],
   "aparatado": [
@@ -97793,6 +97985,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-3",
       "Artículo 3. Acervo del ejercicio físico y del deporte."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title4",
+      "art-39",
+      "Artículo 39. Aportación de fondos a cuentas abiertas."
     ]
   ],
   "aportaran": [
@@ -99501,6 +99699,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title6",
+      "art-80",
+      "Artículo 80. Fomento de la investigación e innovación."
+    ],
+    [
+      "BOE-A-2014-9960",
+      "title3",
+      "art-29",
+      "Artículo 29. Ejecución del Plan Director de Promoción I"
     ]
   ],
   "aportarlo": [
@@ -101189,6 +101399,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title7",
       "art-78",
       "Artículo 78. Medidas de protección para los deportistas"
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-16",
+      "Artículo 16. Cese."
     ]
   ],
   "aproxime": [
@@ -101985,6 +102207,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores de la política deportiv"
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title4",
+      "art-32",
+      "Artículo 32. Órgano de dirección, coordinación y cooper"
     ]
   ],
   "aporofobia": [
@@ -102983,6 +103211,48 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-62",
       "Artículo 62. Garantía de compatibilidad y clasificación"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title2",
+      "art-23",
+      "Artículo 23. Ámbito de aplicación y órgano ambiental co"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title3",
+      "art-44",
+      "Artículo 44. Evaluación estratégica de planes y program"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title3",
+      "art-45",
+      "Artículo 45. Evaluación de impacto ambiental de proyect"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title3",
+      "art-49",
+      "Artículo 49. Procedimiento de declaración de zonas y lu"
+    ],
+    [
+      "BOE-A-2015-186",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title2",
+      "art-23",
+      "Artículo 23. Proyectos sometidos a evaluación de impact"
+    ],
+    [
+      "BOE-A-2015-186",
+      "title3",
+      "art-42",
+      "Artículo 42. Proyectos sometidos a evaluación ambiental"
     ]
   ],
   "aplazarse": [
@@ -104075,6 +104345,24 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-4",
       "Artículo 4. Medidas para aliviar el endeudamiento deriv"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title3",
+      "art-56",
+      "Artículo 56. Funciones del Instituto Valenciano de Admi"
+    ],
+    [
+      "BOE-A-2015-683",
+      "title6",
+      "art-34",
+      "Artículo 34. Modificación del contrato."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-37",
+      "Artículo 37. Gestión tributaria."
     ]
   ],
   "aplicabilidad": [
@@ -104467,6 +104755,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-1",
       "Artículo 1. Impuesto sobre la renta de las personas fís"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-2",
+      "Artículo 2. Impuesto sobre la renta de las personas fís"
+    ],
+    [
+      "BOE-A-2015-186",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "aprender": [
@@ -105031,6 +105331,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-32",
       "Artículo 32. Presentación, depósito y publicidad de las"
+    ],
+    [
+      "BOE-A-2015-472",
+      "title5",
+      "art-28",
+      "Artículo 28. Suspensión de la publicidad de las cuentas"
     ]
   ],
   "aprovechados": [
@@ -105355,6 +105661,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-27",
       "Artículo 27. Iniciación e instrucción del procedimiento"
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-12",
+      "Artículo 12. Tasa por prestaciones de servicios faculta"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "aprovechadas": [
@@ -106301,6 +106619,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-33",
       "Artículo 33. Acceso y características."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-14",
+      "Artículo 14. Eficiencia energética y energías renovable"
     ]
   ],
   "apresamiento": [
@@ -109605,6 +109929,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-136",
       "Artículo 136."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title4",
+      "art-62",
+      "Artículo 62. Archivo de actuaciones previas."
     ]
   ],
   "apercibiendo": [
@@ -109807,6 +110137,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-63",
       "Artículo 63. Atención policial."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title4",
+      "art-60",
+      "Artículo 60. Proporcionalidad y cuantía de las sancione"
     ]
   ],
   "apercibiendola": [
@@ -110463,6 +110799,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-40",
       "Artículo 40. Responsabilidad y control."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-7",
+      "Artículo 7. Ejercicio de los derechos de las personas u"
     ]
   ],
   "aprehendidos": [
@@ -112083,6 +112425,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-17",
       "Artículo 17. Vino de finca o vino de parcela."
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title3",
+      "art-24",
+      "Artículo 24. Publicidad del mecenazgo cultural."
     ]
   ],
   "apoyan": [
@@ -113347,6 +113695,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-7",
       "Artículo 7. Saber."
+    ],
+    [
+      "BOE-A-2015-682",
+      "title2",
+      "art-7",
+      "Artículo 7. Fomento del paisaje."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-28",
+      "Artículo 28. Otras medidas de simplificación administra"
     ]
   ],
   "apego": [
@@ -114599,6 +114959,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-10",
       "Artículo 10. Ámbito de aplicación personal."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-2",
+      "Artículo 2. Impuesto sobre la renta de las personas fís"
     ]
   ],
   "apuntamiento": [
@@ -121293,6 +121659,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title11",
       "art-100",
       "Artículo 100. De las indemnizaciones por razón de la ca"
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-17",
+      "Artículo 17. Ámbitos de Coordinación urbanística."
     ]
   ],
   "apostadas": [
@@ -121361,6 +121733,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-6",
       "Artículo 6. Base imponible."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-4",
+      "Artículo 4. Tasa fiscal sobre el juego."
     ]
   ],
   "apostantes": [
@@ -121441,6 +121819,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title7",
       "art-57",
       "Artículo 57. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title14",
+      "art-124",
+      "Artículo 124."
     ]
   ],
   "apostante": [
@@ -122315,6 +122699,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-16",
       "Artículo 16. Plan de Movilidad Sostenible del Área Metr"
+    ],
+    [
+      "BOE-A-2014-9960",
+      "title6",
+      "art-42",
+      "Artículo 42. Infracciones graves."
     ]
   ],
   "aporto": [
@@ -122703,6 +123093,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-34",
       "Artículo 34. Comunicaciones y autorizaciones de quemas "
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-12",
+      "Artículo 12. Tasa por prestaciones de servicios faculta"
     ]
   ],
   "apartar": [
@@ -125989,6 +126385,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title7",
       "art-23",
       "Artículo 23. Infracciones."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title4",
+      "art-55",
+      "Artículo 55. Régimen sancionador y órganos competentes."
     ]
   ],
   "apelo": [
@@ -126575,6 +126977,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-36",
       "Artículo 36. Sostenibilidad y protección del medio ambi"
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-12",
+      "Artículo 12. Protección del medio ambiente."
     ]
   ],
   "apartada": [
@@ -127507,6 +127915,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-14",
       "Artículo 14. Variables a utilizar en el cálculo de los "
+    ],
+    [
+      "BOE-A-2014-9898",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "apilada": [
@@ -127719,6 +128133,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "aptt": [
@@ -127859,6 +128279,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title2",
+      "art-6",
+      "Artículo 6. Censo electoral."
     ]
   ],
   "aproba": [
@@ -128019,6 +128445,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-88",
       "Artículo 88. Cuotas."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-12",
+      "Artículo 12. Tasa por prestaciones de servicios faculta"
     ]
   ],
   "aplicativas": [
@@ -128197,6 +128629,14 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-20",
       "Artículo 20. Colaboración con la Comunidad Autónoma par"
+    ]
+  ],
+  "apero": [
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificaciones al régimen de suelos rústic"
     ]
   ]
 };

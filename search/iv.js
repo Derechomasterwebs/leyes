@@ -1019,6 +1019,12 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "title5",
       "art-29",
       "Artículo 29. Del nombramiento, principios, incompatibil"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title13",
+      "art-103",
+      "Artículo 103."
     ]
   ],
   "ivd": [
@@ -1351,6 +1357,12 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title30",
+      "art-178",
+      "Artículo 178."
     ]
   ],
   "ivaspe": [
@@ -1545,6 +1557,12 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "title2",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title10",
+      "art-93",
+      "Artículo 93."
     ]
   ],
   "ivaj": [
@@ -1619,6 +1637,22 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "title4",
       "art-45",
       "Artículo 45. Xarxa Valenciana d’Albergs Juvenils."
+    ]
+  ],
+  "ivadis": [
+    [
+      "BOE-A-2015-1236",
+      "title34",
+      "art-183",
+      "Artículo 183. Creación del Centro Especial de Empleo de"
+    ]
+  ],
+  "ivas": [
+    [
+      "BOE-A-2015-1236",
+      "title34",
+      "art-183",
+      "Artículo 183. Creación del Centro Especial de Empleo de"
     ]
   ]
 };

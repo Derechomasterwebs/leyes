@@ -2521,6 +2521,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title2",
       "art-5",
       "Artículo 5. Derecho a la información clínica."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title3",
+      "art-26",
+      "Artículo 26. Derechos de adquisición preferente: tanteo"
     ]
   ],
   "ibaizabal": [
@@ -3101,6 +3107,14 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title5",
       "art-33",
       "Artículo 33. Instituciones consultivas."
+    ]
+  ],
+  "ibones": [
+    [
+      "BOE-A-2015-185",
+      "title4",
+      "art-19",
+      "Artículo 19. Funciones del Instituto Aragonés del Agua."
     ]
   ]
 };

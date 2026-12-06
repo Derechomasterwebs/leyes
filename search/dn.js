@@ -871,6 +871,18 @@ window.BOE_SEARCH_SHARDS["dn"] = {
       "title6",
       "art-76",
       "Artículo 76. Clubes de práctica deportiva."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-73",
+      "Artículo 73. Sección comerciantes ambulantes."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title5",
+      "art-50",
+      "Artículo 50. Votación por medios electrónicos de forma "
     ]
   ],
   "dnsh": [

@@ -33457,6 +33457,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-106",
       "Artículo 106. Disposición de los derechos del instituid"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2014-13629",
+      "title6",
+      "art-15",
+      "Artículo 15. Disposiciones generales."
     ]
   ],
   "porciones": [
@@ -36485,6 +36497,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "porcinas": [
@@ -36673,6 +36691,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-55",
       "Artículo 55. Restricción de nuevas explotaciones porcin"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "potestativo": [
@@ -42003,6 +42027,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-26",
       "Artículo 26. Instrumentos de consulta popular."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-13",
+      "Artículo 13. Proyecto urbano de gestión directa."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificaciones al régimen de suelos rústic"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "positiva": [
@@ -49165,6 +49207,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-132",
       "Artículo 132. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-6",
+      "Artículo 6. Elaboración, aprobación y efectos de los pl"
     ]
   ],
   "posibilitando": [
@@ -49677,6 +49725,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title8",
       "art-95",
       "Artículo 95. Competencias de inspección y sanción."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-41",
+      "Artículo 41. Actividades deportivas."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-53",
+      "Artículo 53. Medidas de defensa y protección."
     ]
   ],
   "polizas": [
@@ -52753,6 +52813,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-8",
       "Artículo 8. Identificación."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title7",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "potenciara": [
@@ -59931,6 +59997,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-41",
       "Artículo 41. Actuación de la Administración pública en "
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title2",
+      "art-19",
+      "Artículo 19. Fomento de la participación."
     ]
   ],
   "poblaciones": [
@@ -63843,6 +63915,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-48",
       "Artículo 48. Consejos de sector."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-30",
+      "Artículo 30. La vicesindicatura."
+    ],
+    [
+      "BOE-A-2015-1114",
+      "title3",
+      "art-47",
+      "Artículo 47. Resolución."
+    ],
+    [
+      "BOE-A-2015-1114",
+      "title3",
+      "art-53",
+      "Artículo 53. Forma, plazo y presentación de la reclamac"
     ]
   ],
   "ponderara": [
@@ -64415,6 +64505,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title2",
+      "art-50",
+      "Artículo 50."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificaciones al régimen de suelos rústic"
     ]
   ],
   "ponerse": [
@@ -68145,6 +68247,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-54",
       "Artículo 54. Determinación de puntos de parada y utiliz"
+    ],
+    [
+      "BOE-A-2014-10706",
+      "title2",
+      "art-4",
+      "Artículo 4. Ejercicio de la coordinación de servicios m"
     ]
   ],
   "posee": [
@@ -79627,6 +79735,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-7",
       "Artículo 7. Compromisos del Ayuntamiento de Mérida deri"
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-26",
+      "Artículo 26. Seguridad en caso de incendio."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-21",
+      "Artículo 21. Fomento de la utilización de las tecnologí"
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones en materia educativa."
     ]
   ],
   "porcentuales": [
@@ -82409,6 +82535,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-7",
       "Artículo 7. Derecho a la toma de decisiones."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ponencia": [
@@ -84283,6 +84421,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-11",
+      "Artículo 11. Exenciones y bonificaciones en tasas auton"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title13",
+      "art-98",
+      "Artículo 98. Infracciones graves sobre el dominio públi"
     ]
   ],
   "potencia": [
@@ -86765,6 +86921,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title4",
+      "art-59",
+      "Artículo 59. Clasificación de ilícitos urbanísticos."
     ]
   ],
   "porrata": [
@@ -91309,6 +91471,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title4",
+      "art-35",
+      "Artículo 35. Estructura del Sistema de Archivos de la X"
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title4",
+      "art-41",
+      "Artículo 41. Los archivos históricos provinciales."
     ]
   ],
   "potenciaran": [
@@ -91929,6 +92103,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-48",
       "Artículo 48. Usos turísticos y no consuntivos."
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title2",
+      "art-10",
+      "Artículo 10. Sector privado."
     ]
   ],
   "potencialmente": [
@@ -99885,6 +100065,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-196",
       "Artículo 196. Fines."
+    ],
+    [
+      "BOE-A-2014-13367",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2014-13367",
+      "title5",
+      "art-37",
+      "Artículo 37. Comunicación exterior del Gobierno."
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title2",
+      "art-3",
+      "Artículo 3. Hecho imponible."
     ]
   ],
   "potencien": [
@@ -100283,6 +100481,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-21",
       "Articulo 21. Comité de Actividad Física y Deporte en Ed"
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title2",
+      "art-19",
+      "Artículo 19. Promoción y protección de artistas, intérp"
     ]
   ],
   "potencialidades": [
@@ -100699,6 +100903,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-3",
       "Artículo 3. Programas y servicios."
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title2",
+      "art-16",
+      "Artículo 16. Medidas en materia de educación."
     ]
   ],
   "poseidos": [
@@ -101681,6 +101891,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title10",
       "art-163",
       "Artículo 163. Circunstancias modificativas."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title1",
+      "art-10",
+      "Artículo 10. Respeto al secreto industrial y comercial."
     ]
   ],
   "potenciados": [
@@ -101829,6 +102045,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-57",
       "Artículo 57. Deducción para evitar la doble imposición "
+    ],
+    [
+      "BOE-A-2014-9898",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "posposicion": [
@@ -101955,6 +102177,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "pocas": [
@@ -102319,6 +102547,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-8",
       "Artículo 8. Inversiones financiables."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title5",
+      "art-32",
+      "Artículo 32. Municipios."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title9",
+      "art-55",
+      "Artículo 55. Obras de interés de la Comunidad Autónoma."
     ]
   ],
   "poco": [
@@ -103627,6 +103873,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-18",
       "Artículo 18. Mobiliario urbano y parques infantiles."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-11",
+      "Artículo 11. Señales y elementos verticales."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title2",
+      "art-21",
+      "Artículo 21. Propaganda electoral."
     ]
   ],
   "poblados": [
@@ -105563,6 +105821,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-32",
       "Artículo 32. Divulgación, educación y formación."
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title3",
+      "art-27",
+      "Artículo 27. Censo de archivos y del patrimonio documen"
     ]
   ],
   "poseedora": [
@@ -107847,6 +108111,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title9",
       "art-130",
       "Artículo 130. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title4",
+      "art-31",
+      "Artículo 31. Funciones del Consejo de Dirección."
     ]
   ],
   "poseyera": [
@@ -109259,6 +109529,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title15",
       "art-67",
       "Artículo 67."
+    ],
+    [
+      "BOE-A-2015-679",
+      "title1",
+      "art-4",
+      "Artículo 4. Organización y funcionamiento."
     ]
   ],
   "pontificias": [
@@ -110907,6 +111183,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-4",
       "Artículo 4. Obligaciones de los profesionales en el eje"
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-9",
+      "Artículo 9. Pluralismo y derecho de acceso."
     ]
   ],
   "poliuretano": [
@@ -111605,6 +111887,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title8",
       "art-66",
       "Artículo 66. Polo de excelencia hacia el exterior."
+    ],
+    [
+      "BOE-A-2014-13367",
+      "title2",
+      "art-12",
+      "Artículo 12. Ámbitos de actuación."
     ]
   ],
   "posautorizacion": [
@@ -112203,6 +112491,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-91",
       "Artículo 91. Uso de palabra."
+    ],
+    [
+      "BOE-A-2014-10745",
+      "title3",
+      "art-9",
+      "Artículo 9. Composición."
     ]
   ],
   "potencialidad": [
@@ -112499,6 +112793,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito material."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-5",
+      "Artículo 5. Contenido de los planes insulares de ordena"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title3",
+      "art-49",
+      "Artículo 49. Procedimiento de declaración de zonas y lu"
+    ],
+    [
+      "BOE-A-2014-13367",
+      "title5",
+      "art-35",
+      "Artículo 35. Proyección internacional de la ciudadanía "
     ]
   ],
   "postcombustion": [
@@ -112949,6 +113261,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-4",
       "Artículo 4. Acción positiva."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificaciones sobre planeamiento urbanísti"
     ]
   ],
   "posteriori": [
@@ -116881,6 +117199,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-116",
       "Artículo 116. Control de plagas ocasionadas por la faun"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-15",
+      "Artículo 15. Ordenación de los suelos rústicos de asent"
     ]
   ],
   "postergara": [
@@ -117333,6 +117657,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-4",
       "Artículo 4. Cláusulas sociales en la contratación públi"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-13",
+      "Artículo 13. Proyecto urbano de gestión directa."
     ]
   ],
   "poseeran": [
@@ -117705,6 +118035,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "articulo-cuarto-puesta-en-servicio-de-instalaciones-y-establ",
       "Artículo cuarto. Puesta en servicio de instalaciones y "
+    ],
+    [
+      "BOE-A-2014-8899",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones generales de la seguridad indus"
     ]
   ],
   "pollen": [
@@ -120565,6 +120901,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "pon": [
@@ -121803,6 +122145,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2015-186",
+      "title5",
+      "art-71",
+      "Artículo 71. Actividades sometidas a licencia ambiental"
     ]
   ],
   "pondera": [
@@ -122711,6 +123059,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-26",
       "Artículo 26. Distribución de espacios de propaganda ele"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title4",
+      "art-60",
+      "Artículo 60. Proporcionalidad y cuantía de las sancione"
     ]
   ],
   "pospone": [
@@ -122865,6 +123219,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-50",
       "Artículo 50. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title14",
+      "art-122",
+      "Artículo 122."
     ]
   ],
   "podian": [
@@ -123629,6 +123989,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title29",
       "art-29-23",
       "Artículo 29.3-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "polimerizacion": [
@@ -125283,6 +125649,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-42",
       "Artículo 42. Limitación del uso de materiales orgánicos"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-14",
+      "Artículo 14. Supuestos de no sujeción."
     ]
   ],
   "postmortem": [
@@ -129961,6 +130333,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-56",
       "Artículo 56. Ordenación urbanística pormenorizada."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-9",
+      "Artículo 9. Planeamiento general municipal. Objeto, det"
     ]
   ],
   "posologicas": [
@@ -131191,6 +131569,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-36",
       "Artículo 36. Sostenibilidad y protección del medio ambi"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificaciones al régimen de suelos rústic"
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-11",
+      "Artículo 11. Fomento del crecimiento compacto."
     ]
   ],
   "poyos": [
@@ -131627,6 +132017,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "postoperatorias": [
@@ -131641,6 +132037,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "porfirinas": [
@@ -132379,6 +132781,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-83",
+      "Artículo 83. Contenido de la resolución."
     ]
   ],
   "pobo": [
@@ -132415,6 +132823,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-12",
       "Artículo 12. Competencias de las entidades instrumental"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-45",
+      "Artículo 45. Consejo de Administración del ente público"
     ]
   ],
   "ponderales": [
@@ -132949,6 +133369,30 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-88",
       "Artículo 88. Órganos de gobierno y representación."
+    ]
+  ],
+  "politologos": [
+    [
+      "BOE-A-2015-2743",
+      "title2",
+      "art-14",
+      "Artículo 14. Definición y composición de la Comisión de"
+    ]
+  ],
+  "potabilizar": [
+    [
+      "BOE-A-2014-13624",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "potabilizada": [
+    [
+      "BOE-A-2014-13624",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

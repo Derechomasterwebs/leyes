@@ -4679,6 +4679,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-22",
       "Artículo 22. Plan Director de Transportes de la Región "
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title10",
+      "art-76",
+      "Artículo 76. Reutilización de aguas regeneradas."
     ]
   ],
   "tasa": [
@@ -10839,6 +10851,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title12",
       "art-134",
       "Artículo 134. Proposición y práctica de prueba."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title3",
+      "art-31",
+      "Artículo 31. Práctica de las pruebas analíticas."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title4",
+      "art-60",
+      "Artículo 60. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2014-13629",
+      "title9",
+      "art-26",
+      "Artículo 26. Legitimación activa."
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title7",
+      "art-35",
+      "Artículo 35. Infracciones muy graves."
     ]
   ],
   "tablon": [
@@ -12157,6 +12193,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-89",
       "Artículo 89. Exposición pública de convocatorias."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title2",
+      "art-6",
+      "Artículo 6. Censo electoral."
     ]
   ],
   "tasacion": [
@@ -14607,6 +14649,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-16",
       "Artículo 16. Normas para el ejercicio del derecho de ac"
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-7",
+      "Artículo 7. Ejercicio de los derechos de las personas u"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title3",
+      "art-21",
+      "Artículo 21. Taxímetro e indicadores externos."
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title3",
+      "art-22",
+      "Artículo 22. Taxis adaptados."
     ]
   ],
   "tabaquica": [
@@ -15825,6 +15891,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-50",
       "Artículo 50. Tráficos e itinerarios."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-70",
+      "Artículo 70. Infraestructuras, obras públicas y servici"
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title4",
+      "art-68",
+      "Artículo 68. Transporte público de viajeros."
     ]
   ],
   "tardar": [
@@ -18255,6 +18339,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-86",
       "Artículo 86. Tasaciones periciales."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-29",
+      "Artículo 29. Tasaciones, valoraciones e informes técnic"
     ]
   ],
   "tarifa": [
@@ -30273,6 +30363,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title9",
       "art-44",
       "Artículo 44. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title3",
+      "art-21",
+      "Artículo 21. Taxímetro e indicadores externos."
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title7",
+      "art-35",
+      "Artículo 35. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title7",
+      "art-36",
+      "Artículo 36. Infracciones graves."
     ]
   ],
   "taxi": [
@@ -34481,6 +34589,42 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-26",
       "Artículo 26. Cadena de valor del agua."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho de los aragoneses a una política a"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title3",
+      "art-15",
+      "Artículo 15. Competencias de la Comunidad Autónoma de A"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title4",
+      "art-19",
+      "Artículo 19. Funciones del Instituto Aragonés del Agua."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title7",
+      "art-36",
+      "Artículo 36. Composición de la Comisión del Agua de Ara"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title8",
+      "art-42",
+      "Artículo 42. Participación en la planificación."
     ]
   ],
   "taibilla": [
@@ -35699,6 +35843,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-48",
       "Artículo 48. Base imponible."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-4",
+      "Artículo 4. Tasa fiscal sobre el juego."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title3",
+      "art-15",
+      "Artículo 15. Competencias de la Comunidad Autónoma de A"
     ]
   ],
   "tasarse": [
@@ -36913,6 +37069,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title20",
       "art-19-3",
       "Artículo 19. Generalidades."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title3",
+      "art-42",
+      "Artículo 42. Proyectos sometidos a evaluación ambiental"
     ]
   ],
   "tarifican": [
@@ -38779,6 +38947,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "taludes": [
@@ -39379,6 +39553,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-26",
+      "Artículo 26. Seguridad en caso de incendio."
     ]
   ],
   "tactica": [
@@ -40397,6 +40577,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-36",
       "Artículo 36. Condiciones de accesibilidad a la comunica"
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-25",
+      "Artículo 25. Información y señalización."
+    ],
+    [
+      "BOE-A-2014-13629",
+      "title4",
+      "art-10",
+      "Artículo 10. Condiciones de accesibilidad a la comunica"
     ]
   ],
   "tanatopraxis": [
@@ -41731,6 +41923,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-9",
       "Artículo 9. Características del Censo de Víctimas y de "
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title2",
+      "art-15",
+      "Artículo 15. Tutela de una institución museística."
     ]
   ],
   "tac": [
@@ -41857,6 +42055,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title2",
+      "art-2",
+      "Artículo 2. Objeto."
     ]
   ],
   "takeoff": [
@@ -42071,6 +42275,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-71",
       "Artículo 71. Servicios con licencia."
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title3",
+      "art-21",
+      "Artículo 21. Taxímetro e indicadores externos."
     ]
   ],
   "taradas": [
@@ -42745,6 +42955,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-34",
       "Artículo 34. Sanciones."
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title3",
+      "art-22",
+      "Artículo 22. Taxis adaptados."
     ]
   ],
   "tados": [
@@ -43273,6 +43489,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title9",
       "art-43",
       "Artículo 43. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title2",
+      "art-10",
+      "Artículo 10. Transmisión de títulos habilitantes."
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title3",
+      "art-25",
+      "Artículo 25. Objeto del servicio."
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title7",
+      "art-35",
+      "Artículo 35. Infracciones muy graves."
     ]
   ],
   "talarse": [

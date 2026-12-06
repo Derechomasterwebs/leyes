@@ -2597,6 +2597,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title3",
       "art-4",
       "Artículo 4. Políticas de vivienda con protección públic"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title11",
+      "art-95",
+      "Artículo 95."
     ]
   ],
   "bloqueada": [
@@ -5235,6 +5241,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title6",
       "art-46",
       "Artículo 46. De las zonas de seguridad."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "blandas": [
@@ -6453,6 +6465,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title3",
       "art-43",
       "Artículo 43. Símbolo de accesibilidad para la movilidad"
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-36",
+      "Artículo 36. Símbolo internacional de accesibilidad."
     ]
   ],
   "blicas": [

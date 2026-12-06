@@ -1485,6 +1485,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title6",
       "art-43",
       "Artículo 43. De las prohibiciones y limitaciones en ben"
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title4",
+      "art-27",
+      "Artículo 27. Clasificación de las infracciones."
     ]
   ],
   "ilegal": [
@@ -4597,6 +4603,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-3",
       "Artículo 3. Principios del control económico interno."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title4",
+      "art-50",
+      "Artículo 50. Restablecimiento de la legalidad urbanísti"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title4",
+      "art-58",
+      "Artículo 58. Determinación de los sujetos responsables "
     ]
   ],
   "ilimitada": [
@@ -4839,6 +4857,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-15",
       "Artículo 15. Normas para el ejercicio del derecho de ac"
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho de acceso, circulación y permanenci"
     ]
   ],
   "ilegalidades": [
@@ -5263,6 +5287,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title6",
       "art-134",
       "Artículo 134. Decomisos."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title4",
+      "art-50",
+      "Artículo 50. Restablecimiento de la legalidad urbanísti"
     ]
   ],
   "ilicitos": [
@@ -6003,6 +6033,36 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-65",
       "Artículo 65. Adopción excepcional de medidas cautelares"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title14",
+      "art-125",
+      "Artículo 125."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title4",
+      "art-59",
+      "Artículo 59. Clasificación de ilícitos urbanísticos."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title4",
+      "art-60",
+      "Artículo 60. Proporcionalidad y cuantía de las sancione"
+    ],
+    [
+      "BOE-A-2015-1114",
+      "title3",
+      "art-37",
+      "Artículo 37. Límites al derecho de acceso."
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title3",
+      "art-26",
+      "Artículo 26. Prestación del servicio."
     ]
   ],
   "ilustrisima": [
@@ -9661,6 +9721,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title10",
       "art-157",
       "Artículo 157. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title2",
+      "art-7",
+      "Artículo 7. Garantía de derechos."
     ]
   ],
   "ilmo": [
@@ -10681,6 +10747,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-41",
       "Artículo 41. Taxímetro e indicadores externos."
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title3",
+      "art-21",
+      "Artículo 21. Taxímetro e indicadores externos."
     ]
   ],
   "iluminarlos": [

@@ -10327,6 +10327,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title13",
+      "art-97",
+      "Artículo 97. Infracciones leves sobre el dominio públic"
     ]
   ],
   "cruces": [
@@ -22577,6 +22589,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones con respecto a los animales d"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title2",
+      "art-16",
+      "Artículo 16. Protección de las personas y de las famili"
     ]
   ],
   "creencias": [
@@ -26977,6 +26995,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-5",
       "Artículo 5. Exclusiones."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "crudos": [
@@ -27359,6 +27383,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-5",
       "Artículo 5. Comité de Expertos Multidisciplinar."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "crisis": [
@@ -28707,6 +28737,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title8",
       "art-35",
       "Artículo 35. Inspecciones."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "crmf": [
@@ -30475,6 +30511,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-51",
       "Artículo 51. Facultades de inspección."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title5",
+      "art-46",
+      "Artículo 46. Garantías del sistema de voto electrónico."
     ]
   ],
   "creaciones": [
@@ -30819,6 +30867,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-9",
       "Artículo 9. Otros derechos y deberes de las Casas de Ca"
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title1",
+      "art-4",
+      "Artículo 4. Promoción de asociaciones, fundaciones y ot"
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title2",
+      "art-12",
+      "Artículo 12. Acceso y utilización de creaciones intelec"
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title2",
+      "art-13",
+      "Artículo 13. Promoción del libro y del sector editorial"
     ]
   ],
   "creibles": [
@@ -31407,6 +31473,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-7",
       "Artículo 7. Funciones de la Presidencia."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title3",
+      "art-27",
+      "Artículo 27. Libros de registro."
     ]
   ],
   "creciente": [
@@ -31757,6 +31829,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-17-bis",
       "Artículo 17 bis. Ayudas para familias afectadas por eje"
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-18",
+      "Artículo 18. Áreas destinadas a actividades productivas"
     ]
   ],
   "cruzadas": [
@@ -31987,6 +32065,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-6",
       "Artículo 6. Base imponible."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la letra b) del apartado 2 "
     ]
   ],
   "creadores": [
@@ -32229,6 +32313,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-14",
       "Artículo 14. Libro y bibliotecas."
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title2",
+      "art-11",
+      "Artículo 11. Tutela del derecho de acceso a la cultura "
     ]
   ],
   "critica": [
@@ -33301,6 +33391,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-45",
       "Artículo 45. Recursos hídricos y gestión de sequías e i"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title3",
+      "art-15",
+      "Artículo 15. Competencias de la Comunidad Autónoma de A"
     ]
   ],
   "croquis": [
@@ -33549,6 +33651,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-27",
       "Artículo 27. Inspección."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title13",
+      "art-94",
+      "Artículo 94. Inspección en materia de aguas."
     ]
   ],
   "crediticio": [
@@ -34011,6 +34119,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "criaderos": [
@@ -35591,6 +35705,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-21",
       "Artículo 21. Estudios de Evaluación de la Movilidad Gen"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-15",
+      "Artículo 15. Ordenación de los suelos rústicos de asent"
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title3",
+      "art-13",
+      "Artículo 13. Efectos de la aprobación."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-20",
+      "Artículo 20. Principios generales."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-17",
+      "Artículo 17. Ámbitos de Coordinación urbanística."
     ]
   ],
   "crecimientoyalamejora": [
@@ -36195,6 +36333,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores de la política deportiv"
+    ],
+    [
+      "BOE-A-2015-184",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "creativa": [
@@ -37251,6 +37395,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-40",
+      "Artículo 40. Acceso y participación en la vida cultural"
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title2",
+      "art-15",
+      "Artículo 15. Promoción de las obras teatrales y de repr"
     ]
   ],
   "cruzamientos": [
@@ -40737,6 +40893,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-13",
       "Artículo 13. Plan Estratégico de Servicios Sociales."
+    ],
+    [
+      "BOE-A-2014-13629",
+      "title6",
+      "art-17",
+      "Artículo 17. Planes de accesibilidad."
     ]
   ],
   "creador": [
@@ -43947,6 +44109,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-31",
       "Artículo 31. Limitaciones a la circulación."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "cremoso": [
@@ -44517,6 +44685,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title8",
       "art-61",
       "Artículo 61. Del transporte de especies cinegéticas viv"
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-11",
+      "Artículo 11. Exenciones y bonificaciones en tasas auton"
     ]
   ],
   "crotal": [
@@ -45599,6 +45773,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-23",
       "Artículo 23. Fijación de la carga contaminante."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-31",
+      "Artículo 31. Base imponible."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-33",
+      "Artículo 33. Tipo de gravamen."
     ]
   ],
   "cruza": [
@@ -45897,6 +46083,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-1",
       "Artículo 1. Ley 7/2007, de 9 de julio, de Gestión Integ"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title2",
+      "art-21",
+      "Artículo 21. Definiciones."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "crt": [
@@ -45991,6 +46189,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-19",
       "Artículo 19. Programa de Protección Radiológica."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "criptohumedales": [
@@ -46859,6 +47063,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "craneal": [
@@ -46887,6 +47097,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "creening": [
@@ -47443,6 +47659,14 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-106",
       "Artículo 106. La Red de centros de recuperación de anim"
+    ]
+  ],
+  "cronologias": [
+    [
+      "BOE-A-2014-10706",
+      "title2",
+      "art-6",
+      "Artículo 6. Ejercicio, por las Entidades Locales, de co"
     ]
   ]
 };

@@ -451,6 +451,12 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title1",
       "art-3",
       "Artículo 3. Regulación de la actividad."
+    ],
+    [
+      "BOE-A-2014-8899",
+      "title3",
+      "art-16",
+      "Artículo 16. Requisitos de los organismos de control."
     ]
   ],
   "iet": [

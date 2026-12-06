@@ -1290,5 +1290,13 @@ window.BOE_SEARCH_SHARDS["ei"] = {
       "art-54",
       "Artículo 54. Tasa por la prestación de servicios de aná"
     ]
+  ],
+  "eige": [
+    [
+      "BOE-A-2015-1236",
+      "title15",
+      "art-129",
+      "Artículo 129."
+    ]
   ]
 };

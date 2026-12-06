@@ -3537,6 +3537,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title3",
+      "art-17",
+      "Artículo 17. Condiciones sanitarias de los perros de as"
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title4",
+      "art-28",
+      "Artículo 28. Derechos de las personas usuarias."
     ]
   ],
   "optimizacion": [
@@ -12119,6 +12131,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones"
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title3",
+      "art-25",
+      "Artículo 25. Objeto del servicio."
     ]
   ],
   "operadores": [
@@ -22871,6 +22889,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-27",
       "Artículo 27. Derecho de sufragio pasivo."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-59",
+      "Artículo 59. Censo electoral de las cámaras."
     ]
   ],
   "opte": [
@@ -32365,6 +32389,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-9",
       "Artículo 9. Plan de Ordenación con Incidencia Territori"
+    ],
+    [
+      "BOE-A-2015-1412",
+      "title1",
+      "art-2",
+      "Artículo 2. Constitución."
     ]
   ],
   "opera": [
@@ -33519,6 +33549,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación de la Ley 13/2015, de 30 de m"
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title4",
+      "art-38",
+      "Artículo 38. Archivos centrales."
     ]
   ],
   "oponer": [
@@ -41069,6 +41105,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-15",
       "Artículo 15. Exacción del Impuesto sobre las actividade"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "operadora": [
@@ -42967,6 +43009,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios de actuación."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title9",
+      "art-61",
+      "Artículo 61. Financiación de las obras de saneamiento y"
     ]
   ],
   "operante": [
@@ -44025,6 +44073,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-22",
       "Artículo 22. Alcance y extensión."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "opusieron": [
@@ -45127,6 +45181,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-1114",
+      "title3",
+      "art-48",
+      "Artículo 48. Acceso a la información."
+    ],
+    [
+      "BOE-A-2015-472",
+      "title5",
+      "art-31",
+      "Artículo 31. Sujetos responsables."
     ]
   ],
   "opuestas": [
@@ -46229,6 +46295,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-10",
       "Artículo 10. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-26",
+      "Artículo 26. Seguridad en caso de incendio."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title3",
+      "art-45",
+      "Artículo 45. Medidas de promoción y protección."
     ]
   ],
   "opcionales": [
@@ -48225,6 +48303,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-49",
       "Artículo 49. Centros y servicios de tratamiento con opi"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "optimiza": [
@@ -49663,6 +49747,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-23",
       "Artículo 23. Apertura de datos."
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title2",
+      "art-10",
+      "Artículo 10. Promoción de sistemas de acceso libre (ope"
     ]
   ],
   "operator": [

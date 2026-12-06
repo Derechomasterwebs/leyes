@@ -4865,6 +4865,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-23",
       "Artículo 23. Cese."
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-16",
+      "Artículo 16. Cese."
     ]
   ],
   "ciudadano": [
@@ -32321,6 +32327,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios de actuación."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title2",
+      "art-19",
+      "Artículo 19. Fomento de la participación."
+    ],
+    [
+      "BOE-A-2015-184",
+      "title3",
+      "art-29",
+      "Artículo 29. Ámbito objetivo y subjetivo de aplicación."
     ]
   ],
   "civica": [
@@ -34475,6 +34493,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-62",
       "Artículo 62. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title2",
+      "art-18",
+      "Artículo 18. Financiación privada y fomento del cine y "
     ]
   ],
   "circo": [
@@ -34681,6 +34705,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title2",
+      "art-15",
+      "Artículo 15. Promoción de las obras teatrales y de repr"
     ]
   ],
   "cibir": [
@@ -36357,6 +36387,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2014-10666",
+      "title1",
+      "art-3",
+      "Artículo 3. Plazos máximos de respuesta."
     ]
   ],
   "circulares": [
@@ -46939,6 +46981,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title2",
+      "art-8",
+      "Artículo 8. Determinación de los espacios, transportes "
     ]
   ],
   "cif": [
@@ -47289,6 +47337,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-14",
       "Artículo 14. Plazo y forma de presentación de las solic"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-73",
+      "Artículo 73. Sección comerciantes ambulantes."
     ]
   ],
   "cios": [
@@ -47665,6 +47719,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-63",
       "Artículo 63. Tipos de actividades."
+    ],
+    [
+      "BOE-A-2015-184",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "circuito": [
@@ -48447,6 +48507,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-37",
       "Artículo 37. Inicio de los servicios interurbanos de ta"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-78",
+      "Artículo 78. Ámbito de aplicación."
     ]
   ],
   "circunstanciada": [
@@ -50865,6 +50931,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-36",
       "Artículo 36. Cartera de recursos."
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title4",
+      "art-29",
+      "Artículo 29. Deducciones en la cuota autonómica del Imp"
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title4",
+      "art-31",
+      "Artículo 31. Reducción de la base imponible del Impuest"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title30",
+      "art-177",
+      "Artículo 177."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title30",
+      "art-178",
+      "Artículo 178."
     ]
   ],
   "circunscriban": [
@@ -51145,6 +51235,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-56",
       "Artículo 56. Contenido de los planes de movilidad soste"
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-5",
+      "Artículo 5. Actuaciones de rehabilitación, regeneración"
     ]
   ],
   "ciberneticos": [
@@ -51721,6 +51817,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title9",
       "art-113",
       "Artículo 113. Ámbito subjetivo y principios aplicables."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title4",
+      "art-19",
+      "Artículo 19. Funciones del Instituto Aragonés del Agua."
     ]
   ],
   "circulen": [
@@ -55313,6 +55415,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-21",
       "Artículo 21. Condiciones para la reutilización."
+    ],
+    [
+      "BOE-A-2015-3281",
+      "title2",
+      "art-9",
+      "Artículo 9. Reutilización de la información pública."
+    ],
+    [
+      "BOE-A-2015-184",
+      "title2",
+      "art-21",
+      "Artículo 21. Apertura de datos y condiciones de reutili"
     ]
   ],
   "cinendose": [
@@ -57259,6 +57373,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-41",
       "Artículo 41. Régimen jurídico de las subvenciones."
+    ],
+    [
+      "BOE-A-2015-3281",
+      "title2",
+      "art-8",
+      "Artículo 8. Reclamación ante la Comisión de Transparenc"
+    ],
+    [
+      "BOE-A-2015-3281",
+      "title3",
+      "art-13",
+      "Artículo 13. Funciones."
+    ],
+    [
+      "BOE-A-2015-3281",
+      "title3",
+      "art-14",
+      "Artículo 14. Colaboración con el Comisionado de Transpa"
     ]
   ],
   "circulados": [
@@ -59275,6 +59407,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Composición y ámbito territorial."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title13",
+      "art-120",
+      "Artículo 120."
     ]
   ],
   "cierres": [
@@ -60651,6 +60789,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-12",
       "Artículo 12. Estructura organizativa."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title3",
+      "art-61",
+      "Artículo 61. Estructura de la Agencia Tributaria Valenc"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title31",
+      "art-179",
+      "Artículo 179."
     ]
   ],
   "ciomc": [
@@ -60817,6 +60967,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title3",
+      "art-13",
+      "Artículo 13. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2014-13629",
+      "title6",
+      "art-15",
+      "Artículo 15. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title4",
+      "art-28",
+      "Artículo 28. Derechos de las personas usuarias."
     ]
   ],
   "cibelina": [
@@ -61055,6 +61223,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-8",
       "Artículo 8. Consejo Asesor de Medio Ambiente de la Comu"
+    ],
+    [
+      "BOE-A-2015-2743",
+      "title3",
+      "art-52",
+      "Artículo 52. Medios de apoyo."
+    ],
+    [
+      "BOE-A-2015-2743",
+      "title3",
+      "art-53",
+      "Artículo 53. Encuestas."
+    ],
+    [
+      "BOE-A-2015-2743",
+      "title3",
+      "art-55",
+      "Artículo 55. Foros de participación."
+    ],
+    [
+      "BOE-A-2014-13185",
+      "title2",
+      "art-8",
+      "Artículo 8. El Consejo de Dirección."
     ]
   ],
   "ciclistas": [
@@ -61555,6 +61747,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-73",
       "Artículo 73. Clasificación de las competiciones."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-13",
+      "Artículo 13. Movilidad sostenible."
     ]
   ],
   "circunstanciales": [
@@ -62751,6 +62949,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificaciones al régimen de suelos rústic"
     ]
   ],
   "cinematograficos": [
@@ -64393,6 +64597,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-36",
       "Artículo 36. Taxis adaptados."
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title3",
+      "art-22",
+      "Artículo 22. Taxis adaptados."
     ]
   ],
   "circulara": [
@@ -66645,6 +66855,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-10",
       "Artículo 10. Medidas para el cumplimiento de las obliga"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title4",
+      "art-19",
+      "Artículo 19. Funciones del Instituto Aragonés del Agua."
     ]
   ],
   "ciberresiliencia": [
@@ -67189,6 +67405,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title8",
+      "art-44",
+      "Artículo 44. Los planes aragoneses y su naturaleza."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title8",
+      "art-51",
+      "Artículo 51. Actualización del Plan Medioambiental del "
     ]
   ],
   "citricos": [
@@ -68807,6 +69035,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-5",
       "Artículo 5. Objeto del contrato."
+    ],
+    [
+      "BOE-A-2015-2743",
+      "title2",
+      "art-32",
+      "Artículo 32. Iniciativa."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-27",
+      "Artículo 27. Órganos del Consejo General de Arán."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-6",
+      "Artículo 6. Elaboración, aprobación y efectos de los pl"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-10",
+      "Artículo 10. Planeamiento general municipal. Formulació"
     ]
   ],
   "cicera": [
@@ -70129,6 +70381,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "ciberamenazas": [
@@ -70261,6 +70519,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title11",
       "art-83",
       "Artículo 83. De las infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "cibernetica": [
@@ -70673,6 +70937,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "circulatoria": [
@@ -71111,6 +71381,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-40",
       "Artículo 40. Zonificación de las aguas a efectos pesque"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "ciri": [
@@ -72249,6 +72525,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "citocromo": [
@@ -72273,6 +72555,22 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-19",
       "Artículo 19. Protección a menores de edad."
+    ]
+  ],
+  "cive": [
+    [
+      "BOE-A-2015-1236",
+      "title13",
+      "art-105",
+      "Artículo 105."
+    ]
+  ],
+  "civilizacion": [
+    [
+      "BOE-A-2014-10825",
+      "title3",
+      "art-13",
+      "Artículo 13. Clases."
     ]
   ]
 };

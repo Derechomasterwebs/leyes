@@ -23591,6 +23591,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-19",
       "Artículo 19. Certificaciones."
+    ],
+    [
+      "BOE-A-2015-1114",
+      "title4",
+      "art-65",
+      "Artículo 65. Informes del comisionado o comisionada de "
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title7",
+      "art-36",
+      "Artículo 36. Infracciones graves."
     ]
   ],
   "fundamentada": [
@@ -24319,6 +24331,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores del Sistema Público de "
+    ],
+    [
+      "BOE-A-2015-2743",
+      "title2",
+      "art-28",
+      "Artículo 28. Utilización de medios electrónicos."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-9",
+      "Artículo 9. Limitaciones del derecho de acceso al entor"
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-43",
+      "Artículo 43. Cuota tributaria y tipos de gravamen."
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "fundamento": [
@@ -28775,6 +28811,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title9",
       "art-136",
       "Artículo 136. Conceptos básicos."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-35",
+      "Artículo 35. Normas generales de funcionamiento."
     ]
   ],
   "fundacion": [
@@ -31245,6 +31287,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-15",
       "Artículo 15. Procedimiento para la aprobación de Conven"
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title5",
+      "art-62",
+      "Artículo 62. Modificación de la Ley 5/2001, de 10 de ma"
     ]
   ],
   "futuros": [
@@ -36025,6 +36073,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-9",
       "Artículo 9. Deberes de las personas espectadoras y usua"
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title4",
+      "art-29",
+      "Artículo 29. Deberes de las personas usuarias."
     ]
   ],
   "funiculares": [
@@ -38789,6 +38843,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-32",
       "Artículo 32. Suspensión y disolución de los órganos de "
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-29",
+      "Artículo 29. Tasaciones, valoraciones e informes técnic"
     ]
   ],
   "funciona": [
@@ -44075,6 +44135,36 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-36",
       "Artículo 36. Reclamación en materia de acceso a la info"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-82",
+      "Artículo 82. Formas de finalización de los procedimient"
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title4",
+      "art-41",
+      "Artículo 41. Iniciación."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title4",
+      "art-47",
+      "Artículo 47. Otras formas de terminación."
+    ],
+    [
+      "BOE-A-2015-1114",
+      "title3",
+      "art-54",
+      "Artículo 54. Tramitación de la reclamación."
+    ],
+    [
+      "BOE-A-2015-184",
+      "title2",
+      "art-26",
+      "Artículo 26. Procedimiento de acceso."
     ]
   ],
   "fundacionales": [
@@ -47367,6 +47457,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-116",
       "Artículo 116. Principios de la financiación."
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title4",
+      "art-60",
+      "Artículo 60. Garantías del derecho."
     ]
   ],
   "funerales": [
@@ -53371,6 +53467,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-10",
       "Artículo 10. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title3",
+      "art-44",
+      "Artículo 44. Evaluación estratégica de planes y program"
+    ],
+    [
+      "BOE-A-2015-184",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "fusionado": [
@@ -54401,6 +54509,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title8",
       "art-112",
       "Artículo 112. Promoción interna cruzada."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title13",
+      "art-115",
+      "Artículo 115."
     ]
   ],
   "fundamentaron": [
@@ -56941,6 +57055,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-9",
       "Artículo 9. Tipos impositivos."
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title3",
+      "art-14",
+      "Artículo 14. Base imponible."
     ]
   ],
   "fumado": [
@@ -57795,6 +57915,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-19",
       "Artículo 19. Selección."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title4",
+      "art-43",
+      "Artículo 43. Intervención de la Sindicatura de Cuentas."
     ]
   ],
   "funerarios": [
@@ -58989,6 +59115,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title4",
+      "art-54",
+      "Artículo 54. Contenido de la solicitud."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title4",
+      "art-59",
+      "Artículo 59. Contenido de la autorización ambiental int"
     ]
   ],
   "fungible": [
@@ -60749,6 +60887,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-17",
       "Artículo 17. Reglas especiales para los supuestos de co"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-8",
+      "Artículo 8. Canon del agua."
     ]
   ],
   "fuerte": [
@@ -61221,6 +61365,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-3",
       "Artículo 3. Denominación."
+    ],
+    [
+      "BOE-A-2015-472",
+      "title2",
+      "art-11",
+      "Artículo 11. Funciones de suplencia y de nombramiento d"
     ]
   ],
   "futbolisticas": [
@@ -61665,6 +61815,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-35",
       "Artículo 35. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title22",
+      "art-153",
+      "Artículo 153."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title22",
+      "art-154",
+      "Artículo 154."
+    ],
+    [
+      "BOE-A-2015-184",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fusiona": [
@@ -63671,6 +63839,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-18",
       "Artículo 18."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificaciones al régimen de suelos rústic"
     ]
   ],
   "fuertemente": [
@@ -65199,6 +65373,14 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ]
+  ],
+  "futil": [
+    [
+      "BOE-A-2015-2295",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ]
 };

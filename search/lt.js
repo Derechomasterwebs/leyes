@@ -72,5 +72,31 @@ window.BOE_SEARCH_SHARDS["lt"] = {
       "art-52",
       "Artículo 52. Igualdad de derechos y oportunidades de pe"
     ]
+  ],
+  "lto": [
+    [
+      "BOE-A-2014-11991",
+      "title2",
+      "art-2",
+      "Artículo 2. Objeto."
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title2",
+      "art-3",
+      "Artículo 3. Hecho imponible."
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title2",
+      "art-4",
+      "Artículo 4. Exenciones."
+    ],
+    [
+      "BOE-A-2014-11991",
+      "title2",
+      "art-6",
+      "Artículo 6. Base imponible."
+    ]
   ]
 };

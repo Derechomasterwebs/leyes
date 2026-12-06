@@ -3085,6 +3085,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-24",
       "Artículo 24. Uniformidad."
+    ],
+    [
+      "BOE-A-2015-1114",
+      "title4",
+      "art-63",
+      "Artículo 63. Funciones del comisionado o comisionada de"
     ]
   ],
   "unicamente": [
@@ -14981,6 +14987,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-29",
       "Artículo 29. Contabilidad."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title5",
+      "art-51",
+      "Artículo 51. Modificación del artículo 19 bis de la Ley"
+    ],
+    [
+      "BOE-A-2015-468",
+      "title5",
+      "art-46",
+      "Artículo 46. Garantías del sistema de voto electrónico."
     ]
   ],
   "unilateral": [
@@ -19687,6 +19705,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-81",
       "Artículo 81. Enajenación a terceros no tronqueros."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title6",
+      "art-93",
+      "Artículo 93. Procedimiento."
+    ],
+    [
+      "BOE-A-2014-13185",
+      "title2",
+      "art-11",
+      "Artículo 11. Convocatoria y desarrollo de las sesiones "
+    ],
+    [
+      "BOE-A-2014-10745",
+      "title3",
+      "art-10",
+      "Artículo 10. Funcionamiento de la Comisión Mixta de Fin"
     ]
   ],
   "unidas": [
@@ -22303,6 +22339,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-7",
       "Artículo 7. Derechos."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title2",
+      "art-25",
+      "Artículo 25. Acceso a las tecnologías de la información"
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2014-8899",
+      "title3",
+      "art-12",
+      "Artículo 12. Régimen de prestación de los servicios de "
+    ],
+    [
+      "BOE-A-2014-8899",
+      "title4",
+      "art-18",
+      "Artículo 18. Principios que debe garantizar la Administ"
     ]
   ],
   "unificacion": [
@@ -31555,6 +31615,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-24",
       "Artículo 24. Condiciones de accesibilidad en la edifica"
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-24",
+      "Artículo 24. Accesibilidad en edificios de titularidad "
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title4",
+      "art-29",
+      "Artículo 29. Modificación de la legislación sobre ruido"
     ]
   ],
   "unir": [
@@ -31937,6 +32009,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-14-undecies",
       "Artículo 14 undecies. Deducción por adquisición de vehí"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "unvicies": [
@@ -36873,6 +36951,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-23",
       "Artículo 23. La Junta Electoral."
+    ],
+    [
+      "BOE-A-2014-9898",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios generales."
     ]
   ],
   "unira": [
@@ -38489,6 +38573,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-7",
       "Artículo 7. Competencias y funciones atribuidas a la Co"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-70",
+      "Artículo 70. Asunción de funciones de las cámaras."
     ]
   ],
   "unicameral": [
@@ -39631,6 +39721,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2014-9899",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "unirse": [
@@ -40587,6 +40683,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbitos del patrimonio cultural inmaterial."
+    ],
+    [
+      "BOE-A-2015-2743",
+      "title3",
+      "art-53",
+      "Artículo 53. Encuestas."
     ]
   ],
   "unificador": [
@@ -41249,6 +41351,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-49",
       "Artículo 49. El Libro del Edificio."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-2",
+      "Artículo 2. Impuesto sobre la renta de las personas fís"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-2014-9961",
+      "title3",
+      "art-19",
+      "Artículo 19. Actuaciones en suelo rústico."
     ]
   ],
   "uniformados": [
@@ -42001,6 +42121,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "univoco": [
@@ -42897,6 +43023,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-32",
       "Artículo 32. Modificación de la Ley 8/2014, de 21 de no"
+    ],
+    [
+      "BOE-A-2014-13369",
+      "title2",
+      "art-10-septies",
+      "Artículo 10 septies. Subcomisión Técnica de Inversiones"
+    ],
+    [
+      "BOE-A-2014-13369",
+      "title2",
+      "art-10-octies",
+      "Artículo 10 octies. Subcomisión Técnica de Inversiones "
+    ],
+    [
+      "BOE-A-2014-13369",
+      "title2",
+      "art-10-decies",
+      "Articulo 10 decies. Carpeta Digital UNAI"
     ]
   ],
   "unedo": [
@@ -42913,6 +43057,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-4",
+      "Artículo 4. Territorio."
     ]
   ],
   "unideportivas": [

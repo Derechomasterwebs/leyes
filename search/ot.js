@@ -7171,6 +7171,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title7",
       "art-126",
       "Artículo 126. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-48",
+      "Artículo 48. Competencias."
+    ],
+    [
+      "BOE-A-2015-1112",
+      "title3",
+      "art-11",
+      "Artículo 11. Medios económicos."
     ]
   ],
   "otorgue": [
@@ -9073,6 +9085,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-1",
       "Artículo 1. Impuesto sobre la renta de las personas fís"
+    ],
+    [
+      "BOE-A-2015-186",
+      "title7",
+      "art-96",
+      "Artículo 96. Facultades del personal inspector."
     ]
   ],
   "otorgara": [
@@ -10763,6 +10781,30 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-18",
       "Artículo 18. Limitaciones y prohibiciones del derecho d"
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title3",
+      "art-18",
+      "Artículo 18. Pérdida de la condición de perro de asiste"
+    ],
+    [
+      "BOE-A-2015-186",
+      "title4",
+      "art-67",
+      "Artículo 67. Cese temporal de la actividad."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title4",
+      "art-68",
+      "Artículo 68. Cese definitivo de la actividad y cierre d"
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title3",
+      "art-15",
+      "Artículo 15. Condiciones exigibles."
     ]
   ],
   "otorgaron": [
@@ -11631,6 +11673,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones de seguridad."
+    ],
+    [
+      "BOE-A-2015-472",
+      "title5",
+      "art-25",
+      "Artículo 25. Facultades inspectoras."
     ]
   ],
   "otorgandole": [
@@ -15625,6 +15673,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title10",
       "art-179",
       "Artículo 179. Procedimiento de instancia."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title4",
+      "art-58",
+      "Artículo 58. Resolución."
     ]
   ],
   "otorgaren": [
@@ -16129,6 +16183,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-7",
       "Artículo 7. Procedimiento de declaración e inscripción."
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title2",
+      "art-15",
+      "Artículo 15. Medidas en materia de empleo."
     ]
   ],
   "otc": [
@@ -17079,6 +17139,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-30",
       "Artículo 30. Atención integral a personas transexuales "
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "otorgacion": [
@@ -17103,6 +17169,14 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-28",
       "Artículo 28. De los cotos intensivos de caza menor."
+    ]
+  ],
+  "otitis": [
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ]
 };

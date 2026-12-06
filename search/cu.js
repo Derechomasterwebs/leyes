@@ -27277,6 +27277,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-22",
       "Artículo 22. Alcance y extensión."
+    ],
+    [
+      "BOE-A-2015-2743",
+      "title3",
+      "art-50",
+      "Artículo 50. Evaluación del proceso de participación ci"
     ]
   ],
   "cultura": [
@@ -29785,6 +29791,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-3",
       "Artículo 3. Acervo del ejercicio físico y del deporte."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title2",
+      "art-14",
+      "Artículo 14. Actuaciones administrativas."
+    ],
+    [
+      "BOE-A-2015-682",
+      "title3",
+      "art-12",
+      "Artículo 12. Paisajes relevantes."
     ]
   ],
   "cubierto": [
@@ -37595,6 +37613,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-90",
       "Artículo 90. Segunda actividad."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title14",
+      "art-122",
+      "Artículo 122."
     ]
   ],
   "cuarta": [
@@ -48131,6 +48155,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-116",
       "Artículo 116. Comunicaciones electrónicas internas."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title4",
+      "art-67",
+      "Artículo 67."
     ]
   ],
   "cursados": [
@@ -52787,6 +52817,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-56",
       "Artículo 56. De los censos y estadísticas."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title7",
+      "art-75",
+      "Artículo 75."
     ]
   ],
   "culminara": [
@@ -52867,6 +52903,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-4",
       "Artículo 4. Comisiones liquidadoras."
+    ],
+    [
+      "BOE-A-2014-10706",
+      "title3",
+      "art-8",
+      "Artículo 8. Recursos humanos."
     ]
   ],
   "cursando": [
@@ -53397,6 +53439,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-9",
       "Artículo 9. Financiación y aplicación de las posibles d"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title28",
+      "art-171",
+      "Artículo 171."
     ]
   ],
   "cumplimentaran": [
@@ -56949,6 +56997,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-51",
       "Artículo 51. Delegación de funciones públicas."
+    ],
+    [
+      "BOE-A-2014-10745",
+      "title2",
+      "art-7",
+      "Artículo 7. Rendición de cuentas."
     ]
   ],
   "curriculo": [
@@ -64413,6 +64467,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-17",
       "Artículo 17. Jefatura del Cuerpo de Policía Local."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-12",
+      "Artículo 12. Responsabilidad de las personas usuarias."
     ]
   ],
   "cualificados": [
@@ -66969,6 +67029,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-119",
       "Artículo 119. Condiciones para la práctica de los asien"
+    ],
+    [
+      "BOE-A-2015-1412",
+      "title1",
+      "art-1",
+      "Artículo 1. Concepto."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title17",
+      "art-137",
+      "Artículo 137. Periodo nocturno, personal nocturno y sus"
+    ],
+    [
+      "BOE-A-2015-682",
+      "title3",
+      "art-12",
+      "Artículo 12. Paisajes relevantes."
+    ],
+    [
+      "BOE-A-2014-9898",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "culpa": [
@@ -75445,6 +75529,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-38",
       "Artículo 38. Sanciones."
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title5",
+      "art-52",
+      "Artículo 52. Sanciones."
     ]
   ],
   "cubiertos": [
@@ -77641,6 +77731,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-63",
       "Artículo 63. Procedimiento de constitución de las Manco"
+    ],
+    [
+      "BOE-A-2014-13185",
+      "title2",
+      "art-8",
+      "Artículo 8. El Consejo de Dirección."
     ]
   ],
   "cualitativos": [
@@ -82635,6 +82731,42 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title3",
+      "art-14",
+      "Artículo 14. Personal."
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title3",
+      "art-17",
+      "Artículo 17. Protección y promoción del patrimonio docu"
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title3",
+      "art-23",
+      "Artículo 23. Derecho de acceso."
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title3",
+      "art-26",
+      "Artículo 26. Obligaciones de las personas titulares de "
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title4",
+      "art-30",
+      "Artículo 30. Archivos del Sistema de Archivos de Galici"
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title4",
+      "art-41",
+      "Artículo 41. Los archivos históricos provinciales."
     ]
   ],
   "cuartas": [
@@ -89683,6 +89815,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-8",
       "Artículo 8. Principios generales de las actuaciones de "
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title9",
+      "art-91",
+      "Artículo 91."
     ]
   ],
   "cumplimente": [
@@ -90485,6 +90623,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-12",
       "Artículo 12. Pérdida de la condición de miembro del Ple"
+    ],
+    [
+      "BOE-A-2015-2743",
+      "title2",
+      "art-19",
+      "Artículo 19. Definición y composición de las mesas de c"
     ]
   ],
   "cumpliria": [
@@ -94233,6 +94377,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-61",
       "Artículo 61. Ejecución subsidiaria y vía de apremio."
+    ],
+    [
+      "BOE-A-2015-186",
+      "title8",
+      "art-113",
+      "Artículo 113. Medidas restauradoras de la legalidad."
     ]
   ],
   "cuantificandolos": [
@@ -96501,6 +96651,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-7",
       "Artículo 7. Plan de desarrollo de las políticas de empl"
+    ],
+    [
+      "BOE-A-2015-682",
+      "title3",
+      "art-19",
+      "Artículo 19. Análisis de impacto e integración paisajís"
+    ],
+    [
+      "BOE-A-2014-10577",
+      "title1",
+      "art-31",
+      "Artículo 31. Contabilidad."
     ]
   ],
   "cuadernos": [
@@ -100607,6 +100769,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-7",
       "Artículo 7. Determinación de los lugares y espacios a l"
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title2",
+      "art-8",
+      "Artículo 8. Determinación de los espacios, transportes "
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-5",
+      "Artículo 5. Determinación de los lugares, locales, esta"
     ]
   ],
   "cumplidamente": [
@@ -102035,6 +102209,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-12",
       "Artículo 12. Pérdida de la condición de miembro del Ple"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-57",
+      "Artículo 57. Pleno de las cámaras."
     ]
   ],
   "cubre": [
@@ -102637,6 +102817,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-31",
       "Artículo 31. Prestaciones Garantizadas en los Servicios"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title3",
+      "art-40",
+      "Artículo 40. Mandato y estatuto de los consejeros gener"
     ]
   ],
   "custodiaran": [
@@ -103355,6 +103541,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-21",
       "Artículo 21. Actuaciones de asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title4",
+      "art-26",
+      "Artículo 26. Clasificación de las infracciones."
     ]
   ],
   "cultiven": [
@@ -107533,6 +107725,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-53",
       "Artículo 53. Canon de saneamiento."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-16",
+      "Artículo 16. Base imponible."
     ]
   ],
   "cubico": [
@@ -108009,6 +108207,36 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Cantabria 2/2014,"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-17",
+      "Artículo 17. Tipo de gravamen y cuota tributaria."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-28",
+      "Artículo 28. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-43",
+      "Artículo 43. Cuota tributaria y tipos de gravamen."
     ]
   ],
   "cup": [
@@ -110097,6 +110325,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-42",
       "Artículo 42. Plan estratégico de memoria democrática de"
+    ],
+    [
+      "BOE-A-2015-1626",
+      "title6",
+      "art-79",
+      "Artículo 79. Estrategia Regional."
+    ],
+    [
+      "BOE-A-2014-13367",
+      "title2",
+      "art-15",
+      "Artículo 15. Plan estratégico de acción exterior y de r"
     ]
   ],
   "cuadriciclos": [
@@ -110453,6 +110693,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-58",
       "Artículo 58. Proyectos y metodologías del sistema de ce"
+    ],
+    [
+      "BOE-A-2014-8899",
+      "title2",
+      "art-9",
+      "Artículo 9. Régimen jurídico de los establecimientos en"
     ]
   ],
   "culposas": [
@@ -110583,6 +110829,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-14",
       "Artículo 14. Modificación de la Ley 13/2007, de 17 de m"
+    ],
+    [
+      "BOE-A-2015-468",
+      "title5",
+      "art-46",
+      "Artículo 46. Garantías del sistema de voto electrónico."
     ]
   ],
   "cumplimentarlo": [
@@ -110793,6 +111045,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-14",
       "Artículo 14. Creación y calificación de centros de inte"
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title4",
+      "art-40",
+      "Artículo 40. El Archivo del Reino de Galicia."
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title4",
+      "art-42",
+      "Artículo 42. El Archivo de Galicia."
     ]
   ],
   "cuestionada": [
@@ -111739,6 +112003,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-9",
       "Artículo 9. Limitaciones del derecho de acceso al entor"
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title2",
+      "art-13",
+      "Artículo 13. Limitaciones al derecho de acceso."
     ]
   ],
   "cuanticas": [
@@ -112315,6 +112585,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-11",
       "Artículo 11. Modificación de la Ley 9/2014, de 1 de oct"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title11",
+      "art-95",
+      "Artículo 95."
     ]
   ],
   "curativos": [
@@ -112473,6 +112749,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-10",
       "Artículo 10. Tratamientos obligatorios."
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "cuali": [
@@ -114225,6 +114507,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificaciones al régimen de suelos rústic"
     ]
   ],
   "cuestionarios": [
@@ -115733,6 +116021,36 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones con respecto a los animales d"
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title3",
+      "art-12",
+      "Artículo 12. Definición."
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title3",
+      "art-13",
+      "Artículo 13. Clases."
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title5",
+      "art-51",
+      "Artículo 51. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2014-10665",
+      "title2",
+      "art-12",
+      "Artículo 12. Registro de las Instituciones Museísticas "
     ]
   ],
   "cumplirlo": [
@@ -115927,6 +116245,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-79-bis",
       "Artículo 79 bis. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-2",
+      "Artículo 2. Impuesto sobre la renta de las personas fís"
     ]
   ],
   "curiosidad": [
@@ -117519,6 +117843,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-58",
       "Artículo 58. T7: Tasa por ocupación de superficie."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificaciones al régimen de suelos rústic"
     ]
   ],
   "cuestan": [
@@ -118099,6 +118429,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-50",
       "Artículo 50. De la formación en los servicios sociales."
+    ],
+    [
+      "BOE-A-2014-11994",
+      "title2",
+      "art-19",
+      "Artículo 19. Medidas en materia de servicios sanitarios"
     ]
   ],
   "cundo": [
@@ -118773,6 +119109,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title11",
       "art-43",
       "Artículo 43. Planes de actuación."
+    ],
+    [
+      "BOE-A-2014-13367",
+      "title2",
+      "art-15",
+      "Artículo 15. Plan estratégico de acción exterior y de r"
     ]
   ],
   "cumplimentando": [
@@ -119045,6 +119387,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title9",
       "art-141",
       "Artículo 141. Régimen contable."
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificaciones al régimen de suelos rústic"
     ]
   ],
   "cumpliesen": [
@@ -119179,6 +119527,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-25",
       "Artículo 25. Promoción interna."
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title2",
+      "art-8",
+      "Artículo 8. Adjudicación de licencias de taxi."
     ]
   ],
   "cuchara": [
@@ -120987,6 +121341,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-126",
       "Artículo 126. Tarifas."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-12",
+      "Artículo 12. Tasa por prestaciones de servicios faculta"
     ]
   ],
   "custodiadas": [
@@ -121749,6 +122109,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-11",
       "Artículo 11. Seguimiento y evaluación del Plan."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "cuatrocientos": [
@@ -121987,6 +122353,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-65",
       "Artículo 65. Régimen de autorización en los bienes inmu"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-14",
+      "Artículo 14. Supuestos de no sujeción."
     ]
   ],
   "cum": [
@@ -122227,6 +122599,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-8",
       "Artículo 8. Catálogo de Árboles Monumentales y Singular"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "cura": [
@@ -122295,6 +122673,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "cuarentenas": [
@@ -122975,6 +123359,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-22",
       "Artículo 22. Apoyo a la familia y a las personas cuidad"
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title4",
+      "art-25",
+      "Artículo 25. Apoyo a la familia y personas cuidadoras."
     ]
   ],
   "cuasi": [
@@ -123559,6 +123949,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-7",
       "Artículo 7. Subvenciones para seguros agrarios combinad"
+    ],
+    [
+      "BOE-A-2015-468",
+      "title2",
+      "art-18",
+      "Artículo 18. Duración de la campaña electoral."
     ]
   ],
   "cuneta": [
@@ -123621,6 +124017,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "cud": [
@@ -124063,6 +124465,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-9",
+      "Artículo 9. Limitaciones del derecho de acceso al entor"
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "cubrirlas": [
@@ -127583,6 +127997,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-55",
       "Artículo 55. Gestión de la tesorería de los organismos "
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-6",
+      "Artículo 6. Elaboración, aprobación y efectos de los pl"
     ]
   ],
   "cuidada": [
@@ -127985,6 +128405,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-4",
       "Artículo 4. Aprobación de la propuesta de ampliación de"
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title1",
+      "art-6",
+      "Artículo 6. Elaboración, aprobación y efectos de los pl"
     ]
   ],
   "cupiera": [
@@ -128159,6 +128585,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title8",
       "art-35",
       "Artículo 35. Promoción del voluntariado en contenidos e"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-55",
+      "Artículo 55. Enseñanza."
     ]
   ],
   "culminado": [
@@ -128885,6 +129317,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-13",
       "Artículo 13. Funciones de los sistemas de archivo públi"
+    ],
+    [
+      "BOE-A-2014-10825",
+      "title3",
+      "art-26",
+      "Artículo 26. Obligaciones de las personas titulares de "
     ]
   ],
   "cuorums": [
@@ -129369,6 +129807,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "culturarts": [
@@ -129383,6 +129827,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title15",
+      "art-129",
+      "Artículo 129."
     ]
   ],
   "curadora": [
@@ -129649,6 +130099,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-55",
       "Artículo 55. Revisión de croquis de montes vecinales en"
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title4",
+      "art-38",
+      "Artículo 38. Interesados."
     ]
   ],
   "cubriendoles": [
@@ -129673,6 +130129,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-75",
       "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "cuarcitas": [
@@ -129837,6 +130299,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-22",
       "Artículo 22. Creación, fusión y disolución de cofradías"
+    ]
+  ],
+  "cuniculas": [
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
+    ]
+  ],
+  "cuarzo": [
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-14",
+      "Artículo 14. Supuestos de no sujeción."
+    ]
+  ],
+  "cuadrilonga": [
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-7",
+      "Artículo 7. Bandera, escudo, fiesta e himno."
     ]
   ]
 };

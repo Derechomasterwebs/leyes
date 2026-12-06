@@ -24,5 +24,13 @@ window.BOE_SEARCH_SHARDS["60"] = {
       "art-33",
       "Artículo 33. Tasa por expedición de licencias de caza y"
     ]
+  ],
+  "60por": [
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-27",
+      "Artículo 27. Cuota tributaria."
+    ]
   ]
 };

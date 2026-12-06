@@ -8039,6 +8039,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title7",
       "art-67",
       "Artículo 67. Formación deportiva."
+    ],
+    [
+      "BOE-A-2015-184",
+      "title3",
+      "art-30",
+      "Artículo 30. Finalidad y articulación de la participaci"
     ]
   ],
   "buscador": [
@@ -9317,6 +9323,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-14",
       "Artículo 14. Igualdad."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title4",
+      "art-19",
+      "Artículo 19. Funciones del Instituto Aragonés del Agua."
     ]
   ],
   "butlleti": [
@@ -11915,6 +11927,30 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-31",
       "Artículo 31. Concentración parcelaria."
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a realizar la manifestación anticip"
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos de las personas en situaciones de"
+    ],
+    [
+      "BOE-A-2015-185",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios."
+    ],
+    [
+      "BOE-A-2015-185",
+      "title8",
+      "art-43",
+      "Artículo 43. Objetivos."
     ]
   ],
   "buscaran": [
@@ -12557,6 +12593,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-21",
       "Articulo 21. Comité de Actividad Física y Deporte en Ed"
+    ],
+    [
+      "BOE-A-2015-186",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "burgos": [
@@ -12895,6 +12937,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-41",
       "Artículo 41. Definición."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title7",
+      "art-73",
+      "Artículo 73."
     ]
   ],
   "buceador": [
@@ -13331,6 +13379,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-26",
       "Artículo 26. Reserva de espacios."
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-22",
+      "Artículo 22. Reserva de espacios."
     ]
   ],
   "burocraticos": [
@@ -14085,6 +14139,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title2",
+      "art-8",
+      "Artículo 8. Difusión de la cultura y la lengua valencia"
     ]
   ],
   "bullying": [
@@ -14189,6 +14249,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-8",
       "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "bucodentales": [
@@ -15267,6 +15333,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-28",
       "Artículo 28. Publicidad exterior e interior en materia "
+    ],
+    [
+      "BOE-A-2015-2604",
+      "title2",
+      "art-13",
+      "Artículo 13. Otros elementos de mobiliario urbano."
     ]
   ],
   "bubalus": [
@@ -15321,6 +15393,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-12",
       "Artículo 12. Derecho de acceso a lugares públicos o de "
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title2",
+      "art-5",
+      "Artículo 5. Determinación de los lugares, locales, esta"
     ]
   ],
   "buteno": [
@@ -16243,6 +16321,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-16",
       "Artículo 16. Animales potencialmente peligrosos."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-7",
+      "Artículo 7. Bandera, escudo, fiesta e himno."
     ]
   ],
   "bullmastif": [
@@ -16267,6 +16351,14 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-2",
       "Artículo 2. Funciones."
+    ]
+  ],
+  "bursitis": [
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ]
 };

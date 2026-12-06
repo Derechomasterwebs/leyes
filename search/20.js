@@ -172,5 +172,13 @@ window.BOE_SEARCH_SHARDS["20"] = {
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
     ]
+  ],
+  "20por": [
+    [
+      "BOE-A-2014-13624",
+      "title6",
+      "art-54",
+      "Artículo 54. Régimen sancionador."
+    ]
   ]
 };

@@ -8425,6 +8425,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-3",
       "Artículo 3. Autonomía."
+    ],
+    [
+      "BOE-A-2015-472",
+      "title5",
+      "art-26",
+      "Artículo 26. Obligaciones y prerrogativas del personal "
+    ],
+    [
+      "BOE-A-2015-186",
+      "title1",
+      "art-10",
+      "Artículo 10. Respeto al secreto industrial y comercial."
     ]
   ],
   "gocen": [
@@ -13403,6 +13415,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-27",
       "Artículo 27. Gobierno de los datos."
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto."
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "gotas": [

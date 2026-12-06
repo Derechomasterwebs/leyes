@@ -445,6 +445,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "frecuencias": [
@@ -3405,6 +3411,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-43",
       "Artículo 43. Desembarque."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "frondosas": [
@@ -3503,6 +3521,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-12",
+      "Artículo 12. Tasa por prestaciones de servicios faculta"
     ]
   ],
   "fraccion": [
@@ -4851,6 +4875,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-17",
       "Artículo 17. De la provisión de alimentación."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title7",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "frontera": [
@@ -12227,6 +12257,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-20",
       "Artículo 20. Guías de Recomendaciones."
+    ],
+    [
+      "BOE-A-2015-1114",
+      "title2",
+      "art-28",
+      "Artículo 28. Información de los contratos."
     ]
   ],
   "francesa": [
@@ -12585,6 +12621,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-71",
       "Artículo 71. Con otras Administraciones Territoriales l"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-87",
+      "Artículo 87. Relaciones de cooperación."
     ]
   ],
   "franceses": [
@@ -13135,6 +13177,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title2",
+      "art-53",
+      "Artículo 53. Funciones de las cámaras."
     ]
   ],
   "frio": [
@@ -13767,6 +13815,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2015-2606",
+      "title1",
+      "art-7",
+      "Artículo 7. Tasas."
     ]
   ],
   "fronteriza": [
@@ -15659,6 +15713,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-27",
       "Artículo 27. Planificación de la conectividad ecológica"
+    ],
+    [
+      "BOE-A-2015-682",
+      "title3",
+      "art-11",
+      "Artículo 11. Unidades de paisaje."
     ]
   ],
   "frutas": [
@@ -17311,6 +17371,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de la disposición adicional oc"
+    ],
+    [
+      "BOE-A-2015-2294",
+      "title4",
+      "art-72",
+      "Artículo 72. Prevención y extinción de incendios, emerg"
     ]
   ],
   "fronteras": [
@@ -19811,6 +19877,36 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-21",
       "Artículo 21. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2015-3276",
+      "title4",
+      "art-27",
+      "Artículo 27. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2015-3280",
+      "title4",
+      "art-46",
+      "Artículo 46. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2015-2339",
+      "title4",
+      "art-26",
+      "Artículo 26. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title4",
+      "art-48",
+      "Artículo 48. Recurso extraordinario de revisión. Objeto"
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title5",
+      "art-51",
+      "Artículo 51. Modificación del artículo 19 bis de la Ley"
     ]
   ],
   "fraccionados": [
@@ -20847,6 +20943,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-primero-ley-foral-general-tributaria",
       "Artículo primero. Ley Foral General Tributaria."
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title5",
+      "art-55",
+      "Artículo 55. Creación del artículo 22 bis de la Ley 5/2"
     ]
   ],
   "fraccionado": [
@@ -21641,6 +21743,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-23",
       "Artículo 23. Prestación económica frente a situaciones "
+    ],
+    [
+      "BOE-A-2015-1116",
+      "title4",
+      "art-60",
+      "Artículo 60. Proporcionalidad y cuantía de las sancione"
+    ],
+    [
+      "BOE-A-2014-13371",
+      "title5",
+      "art-30",
+      "Artículo 30. Tarifas."
     ]
   ],
   "franjas": [
@@ -23755,6 +23869,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-22",
       "Artículo 22. Pago."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title4",
+      "art-66",
+      "Artículo 66."
     ]
   ],
   "fraccionamientos": [
@@ -24111,6 +24231,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-4",
       "Artículo 4. Medidas para aliviar el endeudamiento deriv"
+    ],
+    [
+      "BOE-A-2015-683",
+      "title6",
+      "art-34",
+      "Artículo 34. Modificación del contrato."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-37",
+      "Artículo 37. Gestión tributaria."
     ]
   ],
   "fraudulento": [
@@ -25143,6 +25275,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-3",
       "Artículo 3. Beneficios fiscales aplicables a las tasas "
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title2",
+      "art-11",
+      "Artículo 11. Exenciones y bonificaciones en tasas auton"
     ]
   ],
   "frenado": [
@@ -26613,6 +26751,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-19",
       "Artículo 19. Prevención en el medio laboral."
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho de los pacientes a la administraci"
+    ],
+    [
+      "BOE-A-2015-682",
+      "title3",
+      "art-12",
+      "Artículo 12. Paisajes relevantes."
     ]
   ],
   "fracturacion": [
@@ -26721,6 +26871,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-92",
       "Artículo 92. Aplicación de los ingresos y gastos proven"
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title5",
+      "art-59",
+      "Artículo 59. Modificación del artículo 114 de la Ley 5/"
     ]
   ],
   "fraccionario": [
@@ -26771,6 +26927,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-92",
       "Artículo 92. Aplicación de los ingresos y gastos proven"
+    ],
+    [
+      "BOE-A-2015-2340",
+      "title5",
+      "art-59",
+      "Artículo 59. Modificación del artículo 114 de la Ley 5/"
     ]
   ],
   "fragmentarse": [
@@ -28499,6 +28661,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-17",
       "Artículo 17. Integración de la conservación del paisaje"
+    ],
+    [
+      "BOE-A-2015-2295",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2015-682",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-682",
+      "title2",
+      "art-5",
+      "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2015-682",
+      "title3",
+      "art-16",
+      "Artículo 16. Estudios de paisaje."
     ]
   ],
   "franquicias": [
@@ -29011,6 +29197,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-14",
       "Artículo 14. Concepto."
+    ],
+    [
+      "BOE-A-2015-468",
+      "title4",
+      "art-41",
+      "Artículo 41. Gastos electorales."
     ]
   ],
   "fregeneda": [
@@ -29503,6 +29695,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "fruta": [
@@ -31679,6 +31883,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title10",
       "art-76",
       "Artículo 76. Preferencia en la tramitación."
+    ],
+    [
+      "BOE-A-2014-13624",
+      "title5",
+      "art-25",
+      "Artículo 25. Supuestos de no sujeción y exenciones."
     ]
   ],
   "fresno": [
@@ -33141,6 +33351,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "fraganti": [
@@ -33287,6 +33503,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-1236",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "franquiciador": [
@@ -33437,6 +33659,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-6",
       "Artículo 6. Venta de bebidas alcohólicas."
+    ],
+    [
+      "BOE-A-2015-1238",
+      "title2",
+      "art-10",
+      "Artículo 10. Promoción de sistemas de acceso libre (ope"
     ]
   ],
   "fra": [
