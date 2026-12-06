@@ -649,6 +649,84 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title5",
       "art-66",
       "Artículo 66. Infracciones."
+    ],
+    [
+      "BOE-A-2011-6650",
+      "title7",
+      "art-52",
+      "Artículo 52. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-22",
+      "Artículo 22. Prospecciones y excavaciones arqueológicas"
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title4",
+      "art-58",
+      "Artículo 58. Actuaciones arqueológicas y paleontológica"
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title4",
+      "art-62",
+      "Artículo 62. Carta arqueológica y paleontológica."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title1",
+      "art-2",
+      "Artículo 2. Bienes que integran el patrimonio cultural "
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title3",
+      "art-27",
+      "Artículo 27. Procedimiento de declaración de los Bienes"
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title5",
+      "art-36",
+      "Artículo 36. Planes, programas, instrumentos y proyecto"
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-56",
+      "Artículo 56. Definición del patrimonio arqueológico y p"
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-57",
+      "Artículo 57. Definición y clasificación de las activida"
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-59",
+      "Artículo 59. Red de yacimientos arqueológicos visitable"
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-60",
+      "Artículo 60. Colaboración entre Administraciones Públic"
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-61",
+      "Artículo 61. Autorización de obras o actuaciones en yac"
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-62",
+      "Artículo 62. Hallazgos casuales."
     ]
   ],
   "yacentes": [
@@ -801,6 +879,12 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title9",
       "art-164",
       "Artículo 164. Personas responsables."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title1",
+      "art-1-13",
+      "Artículo 1.3-4 Sujetos pasivos."
     ]
   ],
   "yacente": [
@@ -1129,6 +1213,48 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title10",
       "art-140",
       "Artículo 140. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title4",
+      "art-58",
+      "Artículo 58. Actuaciones arqueológicas y paleontológica"
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-58",
+      "Artículo 58. Régimen de protección."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-61",
+      "Artículo 61. Autorización de obras o actuaciones en yac"
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-65",
+      "Artículo 65. Resolución de autorización de actividades "
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-68",
+      "Artículo 68. Conservación de las estructuras arqueológi"
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title2",
+      "art-10",
+      "Artículo 10. Procedimiento para las actividades de loca"
+    ],
+    [
+      "BOE-A-2025-21454",
+      "title3",
+      "art-11",
+      "Artículo 11. Solicitud, procedimiento administrativo y "
     ]
   ],
   "yacijas": [
@@ -1303,6 +1429,18 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title11",
+      "art-11-7",
+      "Artículo 11.2-1 Hecho imponible."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title11",
+      "art-11-11",
+      "Artículo 11.2-5 Cuota íntegra."
     ]
   ],
   "yan": [
@@ -1359,6 +1497,14 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title1",
       "art-4",
       "Artículo 4. Producción de patata de siembra."
+    ]
+  ],
+  "yag": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ]
 };

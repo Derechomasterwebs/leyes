@@ -3975,6 +3975,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title5",
       "art-29",
       "Artículo 29. Principio general."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-30",
+      "Artículo 30. Régimen urbanístico."
     ]
   ],
   "iguale": [
@@ -4285,6 +4291,30 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-97",
       "Artículo 97. Cooperativas de viviendas. Concepto y cara"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-98",
+      "Artículo 98. Actuaciones preventivas de la Generalitat "
+    ],
+    [
+      "BOE-A-2018-16341",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y naturaleza jurídica de las manco"
+    ],
+    [
+      "BOE-A-2022-13726",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos de las personas usuarias de servic"
+    ],
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-36",
+      "Artículo 36. Tratamiento igualitario de la información "
     ]
   ],
   "iglesia": [
@@ -4779,6 +4809,18 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-4",
       "Artículo 4. Instituciones consultivas y órganos asesore"
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title1",
+      "art-7",
+      "Artículo 7. Colaboración con la Iglesia Católica y otra"
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title1",
+      "art-10",
+      "Artículo 10. Colaboración con la Iglesia Católica y otr"
     ]
   ],
   "ignorancia": [
@@ -4889,6 +4931,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-14",
       "Artículo 14. Efectos de la inscripción."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title2",
+      "art-97",
+      "Artículo 97. Características y competencia."
     ]
   ],
   "igualitaria": [
@@ -5095,6 +5143,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-86",
       "Artículo 86. Igualdad de trato y no discriminación en l"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-45",
+      "Artículo 45. Educación infantil de primer ciclo."
     ]
   ],
   "igc": [
@@ -5799,6 +5853,24 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title4",
       "art-33",
       "Artículo 33. Constitución y renovación de Cotos de Caza"
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos básicos."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title5",
+      "art-41",
+      "Artículo 41. Reconocimiento del papel y la relevancia d"
     ]
   ],
   "ignorarse": [
@@ -6123,6 +6195,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title4",
       "art-33",
       "Artículo 33. Educación."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-21",
+      "Artículo 21. Acciones en materia de diversidad sexual, "
     ]
   ],
   "igps": [
@@ -6647,6 +6725,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones relativas a los instrumentos i"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "ignifugos": [
@@ -7345,6 +7429,54 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-622-2",
       "Artículo 622-22. Actuación extralimitada."
+    ]
+  ],
+  "ige": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "igrt": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "igg": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "iga": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "igm": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "igf1": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ]
 };

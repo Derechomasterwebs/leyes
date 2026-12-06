@@ -26,5 +26,13 @@ window.BOE_SEARCH_SHARDS["bs"] = {
       "art-24",
       "Artículo 24. Disolución del Consorcio BSC-CNS y entrada"
     ]
+  ],
+  "bscu": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-9",
+      "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
+    ]
   ]
 };

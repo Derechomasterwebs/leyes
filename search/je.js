@@ -2513,6 +2513,30 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title4",
       "art-112",
       "Artículo 112. Obligatoriedad."
+    ],
+    [
+      "BOE-A-2009-7196",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title6",
+      "art-78",
+      "Artículo 78. Derechos."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title8",
+      "art-92",
+      "Artículo 92. Responsabilidad disciplinaria."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title11",
+      "art-188",
+      "Artículo 188. Pactos y acuerdos."
     ]
   ],
   "jerarquicamente": [
@@ -3193,6 +3217,42 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title10",
       "art-146",
       "Artículo 146. Definición y naturaleza."
+    ],
+    [
+      "BOE-A-2022-7004",
+      "title9",
+      "art-38",
+      "Artículo 38. Principio de jerarquía de los reglamentos."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-21",
+      "Artículo 21. Plan Territorial."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-36",
+      "Artículo 36. Vinculación."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title3",
+      "art-37",
+      "Artículo 37. Escalas, categorías y grupos de clasificac"
+    ],
+    [
+      "BOE-A-2018-98",
+      "title8",
+      "art-98",
+      "Artículo 98. Faltas graves."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title2",
+      "art-24",
+      "Artículo 24. Departamentos de servicios sociales."
     ]
   ],
   "jerarquico": [
@@ -6261,6 +6321,24 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title2",
       "art-64",
       "Artículo 64. Faltas graves."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title6",
+      "art-84",
+      "Artículo 84. Deberes."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title6",
+      "art-100",
+      "Artículo 100. Responsabilidad por la gestión de los ser"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title10",
+      "art-171",
+      "Artículo 171. Faltas graves."
     ]
   ],
   "jefa": [
@@ -6401,6 +6479,24 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title4",
       "art-17",
       "Artículo 17. Cargos de mando."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title5",
+      "art-94",
+      "Artículo 94. Comisiones territoriales de pastos."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title9",
+      "art-160",
+      "Artículo 160. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title3",
+      "art-42",
+      "Artículo 42. Jefatura del cuerpo de Policía Local."
     ]
   ],
   "jergas": [
@@ -6471,6 +6567,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title2",
       "art-11",
       "Artículo 11. Naturaleza y estructura."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title3",
+      "art-29",
+      "Artículo 29. Naturaleza jurídica."
     ]
   ],
   "jeep": [
@@ -7027,6 +7129,42 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title6",
       "art-70",
       "Artículo 70. Libre designación con convocatoria pública"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title5",
+      "art-139",
+      "Artículo 139. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2017-2423",
+      "title2",
+      "art-11",
+      "Artículo 11. Atribuciones de la Presidencia y de la Dir"
+    ],
+    [
+      "BOE-A-2018-98",
+      "title2",
+      "art-8",
+      "Artículo 8. Composición."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title2",
+      "art-12",
+      "Artículo 12. Composición."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title3",
+      "art-37",
+      "Artículo 37. Escalas, categorías y grupos de clasificac"
+    ],
+    [
+      "BOE-A-2018-98",
+      "title5",
+      "art-74",
+      "Artículo 74. Altos estudios profesionales."
     ]
   ],
   "jerez": [
@@ -7533,6 +7671,20 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-9",
       "Artículo 9. Sistema jerárquico."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title6",
+      "art-104",
+      "Artículo 104. La formación en el empleo público."
+    ]
+  ],
+  "jeria": [
+    [
+      "BOE-A-2004-19175",
+      "title7",
+      "art-81",
+      "Artículo 81. Aceptación de herencias, legados y donacio"
     ]
   ]
 };

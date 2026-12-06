@@ -10135,6 +10135,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title13",
+      "art-13-7",
+      "Artículo 13.1-7 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title3",
+      "art-72",
+      "Artículo 72. Paradas de transporte público."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title3",
+      "art-77",
+      "Artículo 77. Limitaciones de uso."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title3",
+      "art-79",
+      "Artículo 79. Integración de las infraestructuras de tra"
     ]
   ],
   "cruces": [
@@ -10989,6 +11013,42 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-74",
+      "Artículo 74. Bienes del patrimonio etnográfico."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title3",
+      "art-26",
+      "Artículo 26. Ayudas y subvenciones."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title3",
+      "art-60",
+      "Artículo 60. Objeto."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title3",
+      "art-61",
+      "Artículo 61. Infraestructuras de transporte."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title3",
+      "art-71",
+      "Artículo 71. Adecuación del viario para su uso por el t"
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title3",
+      "art-79",
+      "Artículo 79. Integración de las infraestructuras de tra"
     ]
   ],
   "cria": [
@@ -12469,6 +12529,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-19",
       "Artículo 19. Derecho al desarrollo de la competencia di"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-16",
+      "Artículo 16. Derecho a la participación."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-75",
+      "Artículo 75. Derecho a una protección especial como per"
     ]
   ],
   "criticos": [
@@ -13071,6 +13143,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-217",
       "Artículo 217. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title4",
+      "art-61",
+      "Artículo 61. Control de calidad."
     ]
   ],
   "creadas": [
@@ -16241,6 +16319,36 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-62",
       "Artículo 62. Atención sanitaria a las personas trans."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title4",
+      "art-24",
+      "Artículo 24. Red Valenciana de Vigilancia en Salud Públ"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-51",
+      "Artículo 51. Órganos garantes de los derechos."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-35",
+      "Artículo 35. Deporte, actividad física, ocio y tiempo l"
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-16",
+      "Artículo 16. Asistencia sanitaria."
     ]
   ],
   "crearse": [
@@ -18755,6 +18863,36 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-39",
       "Artículo 39. Otros órganos de gestión."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title3",
+      "art-27",
+      "Artículo 27. Destino de los elementos que ensalcen la D"
+    ],
+    [
+      "BOE-A-2017-2423",
+      "title2",
+      "art-5",
+      "Artículo 5. Órganos."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-76",
+      "Artículo 76. Protección frente a sustancias perjudicial"
+    ],
+    [
+      "BOE-A-2018-16341",
+      "title6",
+      "art-32",
+      "Artículo 32. Funcionarios con habilitación de carácter "
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title4",
+      "art-31",
+      "Artículo 31. Grupos de clasificación profesional."
     ]
   ],
   "creados": [
@@ -20943,6 +21081,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-77",
       "Artículo 77. Memoria histórica y democrática y visibili"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-71",
+      "Artículo 71. Derecho a participar en la vida cultural."
     ]
   ],
   "crueldad": [
@@ -20981,6 +21125,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-5",
       "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones específicas."
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title5",
+      "art-32",
+      "Artículo 32. Infracciones."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones."
     ]
   ],
   "creencias": [
@@ -21553,6 +21721,36 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title7",
       "art-97",
       "Artículo 97. Clasificación."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title1",
+      "art-2",
+      "Artículo 2. Patrimonio cultural histórico y artístico d"
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title5",
+      "art-63",
+      "Artículo 63. Concepto."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-74",
+      "Artículo 74. Bienes del patrimonio etnográfico."
+    ],
+    [
+      "BOE-A-2009-442",
+      "title4",
+      "art-28",
+      "Artículo 28. Educación e integración."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title7",
+      "art-108",
+      "Artículo 108. Infracciones muy graves."
     ]
   ],
   "creatividad": [
@@ -22077,6 +22275,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title8",
       "art-83",
       "Artículo 83. La acción de estímulo."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title7",
+      "art-78",
+      "Artículo 78. Inversiones culturales."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-43",
+      "Artículo 43. Derecho a la educación."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title8",
+      "art-117",
+      "Artículo 117. Calidad en recursos humanos."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title8",
+      "art-119",
+      "Artículo 119. Investigación e innovación."
     ]
   ],
   "crimen": [
@@ -24343,6 +24565,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title2",
+      "art-13",
+      "Artículo 13. Empresa integradora."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title3",
+      "art-39",
+      "Artículo 39. Obligatoriedad."
     ]
   ],
   "crudos": [
@@ -24605,6 +24839,48 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-105",
       "Artículo 105. Prevención y detección de trastornos del "
+    ],
+    [
+      "BOE-A-2011-6650",
+      "title4",
+      "art-28",
+      "Artículo 28. De la prevención de enfermedades, de las d"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-30",
+      "Artículo 3.7-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-12",
+      "Artículo 29.1-12 Cuota íntegra por otros conceptos."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-23",
+      "Artículo 29.3-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title4",
+      "art-36",
+      "Artículo 36. Prevención de los problemas de salud y sus"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-56",
+      "Artículo 56. Derecho a la promoción de la salud y a la "
     ]
   ],
   "crisis": [
@@ -25827,6 +26103,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-38",
       "Artículo 38. Financiación de las universidades públicas"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title14",
+      "art-14-14",
+      "Artículo 14.2-7 Especialidades."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title26",
+      "art-26-5",
+      "Artículo 26.1-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title8",
+      "art-101",
+      "Artículo 101. Suspensión de funciones."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title8",
+      "art-106",
+      "Artículo 106. Medidas cautelares."
     ]
   ],
   "crmf": [
@@ -25903,6 +26203,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-5",
       "Artículo 5. Promoción de los autores."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-71",
+      "Artículo 71. Derecho a participar en la vida cultural."
     ]
   ],
   "cruzar": [
@@ -26451,6 +26757,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-32",
       "Artículo 32. Programas de atención."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title3",
+      "art-8",
+      "Artículo 8. Actuaciones del Sistema Valenciano de Salud"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-91",
+      "Artículo 91. Principios de actuación."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-95",
+      "Artículo 95. Evaluación y planificación."
     ]
   ],
   "criminalidad": [
@@ -26831,6 +27155,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-21",
       "Artículo 21. Investigación."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title10",
+      "art-168",
+      "Artículo 168. Principios de la potestad disciplinaria."
     ]
   ],
   "credenciales": [
@@ -27157,6 +27487,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-64",
       "Artículo 64. Faltas graves."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title26",
+      "art-26-5",
+      "Artículo 26.1-5 Cuota íntegra."
     ]
   ],
   "creaciones": [
@@ -27315,6 +27651,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-60",
       "Artículo 60. Protección de los bienes intangibles."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title1",
+      "art-2",
+      "Artículo 2. Patrimonio cultural histórico y artístico d"
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title2",
+      "art-12",
+      "Artículo 12. Clasificación."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title5",
+      "art-63",
+      "Artículo 63. Concepto."
     ]
   ],
   "creibles": [
@@ -27995,6 +28349,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-15",
       "Artículo 15. Zonas rurales periurbanas."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title9",
+      "art-97",
+      "Artículo 97. Índice de protección."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-9",
+      "Artículo 9. Concepto y tipos."
     ]
   ],
   "cruzadas": [
@@ -28159,6 +28525,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-61",
       "Artículo 61. Tipos tributarios."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
     ]
   ],
   "creadores": [
@@ -28889,6 +29261,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-132",
       "Artículo 132. Educación en materia de consumo."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title7",
+      "art-80",
+      "Artículo 80. Investigación e innovación."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-43",
+      "Artículo 43. Derecho a la educación."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title6",
+      "art-98",
+      "Artículo 98. Principios de actuación."
     ]
   ],
   "crecidas": [
@@ -29583,6 +29973,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-83",
       "Artículo 83. Acogimiento familiar especializado."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
     ]
   ],
   "criaderos": [
@@ -29627,6 +30023,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-4",
       "Artículo 4. Comercio."
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title2",
+      "art-20",
+      "Artículo 20. Criaderos y establecimientos de venta."
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title5",
+      "art-32",
+      "Artículo 32. Infracciones."
     ]
   ],
   "crie": [
@@ -30105,6 +30513,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title7",
       "art-129",
       "Artículo 129."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "criar": [
@@ -30809,6 +31223,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-37",
       "Artículo 37. Determinaciones del plan general."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-10",
+      "Artículo 10. Planes municipales de movilidad."
     ]
   ],
   "crecimientoyalamejora": [
@@ -31047,6 +31467,42 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-8",
       "Artículo 8. Deporte para personas mayores."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title8",
+      "art-91",
+      "Artículo 91. Acciones de difusión y educación patrimoni"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-62",
+      "Artículo 62. Niños, niñas y adolescentes con conductas "
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title4",
+      "art-51",
+      "Artículo 51. Coordinación, colaboración y cooperación e"
+    ],
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-19",
+      "Artículo 19. Campañas de prevención de infecciones de t"
+    ],
+    [
+      "BOE-A-2019-281",
+      "title5",
+      "art-60",
+      "Artículo 60. Infracciones."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title1",
+      "art-3",
+      "Artículo 3. Líneas generales de actuación."
     ]
   ],
   "creativa": [
@@ -31287,6 +31743,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-23",
       "Artículo 23. Protección de los consumidores en materia "
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title2",
+      "art-40",
+      "Artículo 40. Compromisos de gasto de carácter plurianua"
     ]
   ],
   "cronicas": [
@@ -31391,6 +31853,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-3",
       "Artículo 3. Titulares."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-58",
+      "Artículo 58. Derechos en situación de vulnerabilidad."
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title1",
+      "art-4",
+      "Artículo 4. Deducciones autonómicas."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title4",
+      "art-51",
+      "Artículo 51. Coordinación, colaboración y cooperación e"
     ]
   ],
   "crece": [
@@ -31643,6 +32129,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-5",
       "Artículo 5. Plantaciones y replantaciones de viñedo de "
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title3",
+      "art-50",
+      "Artículo 50. Programas de selección e hibridación."
     ]
   ],
   "crianza": [
@@ -31987,6 +32479,54 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-61",
       "Artículo 61. Iniciación y tramitación del procedimiento"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title2",
+      "art-4",
+      "Artículo 4. Líneas de actuación."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-23",
+      "Artículo 23. Derecho de relación y convivencia."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-29",
+      "Artículo 29. Apoyo en el ejercicio de las responsabilid"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-45",
+      "Artículo 45. Educación infantil de primer ciclo."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-49",
+      "Artículo 49. No escolarización, absentismo y abandono e"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-98",
+      "Artículo 98. Actuaciones preventivas de la Generalitat "
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-99",
+      "Artículo 99. Acciones de prevención secundaria."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-101",
+      "Artículo 101. Intervención en la situación de riesgo."
     ]
   ],
   "criminalizacion": [
@@ -32047,6 +32587,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-4",
       "Artículo 4. Tipologías del Sello de Inclusión Social."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas."
     ]
   ],
   "creyentes": [
@@ -32277,6 +32823,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
     ]
   ],
   "cronologica": [
@@ -32309,6 +32867,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-51",
       "Artículo 51. Criterios para la catalogación de bienes i"
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title4",
+      "art-58",
+      "Artículo 58. Actuaciones arqueológicas y paleontológica"
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-66",
+      "Artículo 66. Resultados de la actividad arqueológica y "
     ]
   ],
   "cre": [
@@ -32385,6 +32955,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-44",
       "Artículo 44. Derecho a la prevención, la protección y l"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "cruda": [
@@ -33657,6 +34233,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-46",
       "Artículo 46. Suministro de información por las autorida"
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title2",
+      "art-21",
+      "Artículo 21. Zonas de gran afluencia turística."
     ]
   ],
   "creo": [
@@ -33829,6 +34411,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title2",
+      "art-29",
+      "Artículo 29. Competencias de los municipios."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title3",
+      "art-36",
+      "Artículo 36. Prestaciones profesionales."
     ]
   ],
   "cronograma": [
@@ -34053,6 +34653,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-44",
       "Artículo 44. Plan Estratégico de Servicios Sociales."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title4",
+      "art-44",
+      "Artículo 44. Plan estratégico de servicios sociales de "
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title4",
+      "art-53",
+      "Artículo 53. Plan estratégico de recursos humanos."
     ]
   ],
   "creador": [
@@ -34207,6 +34819,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-183",
       "Artículo 183. Supuestos de no sujeción."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title2",
+      "art-21",
+      "Artículo 21. Zonas de gran afluencia turística."
     ]
   ],
   "creativos": [
@@ -34391,6 +35009,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title2",
+      "art-11",
+      "Artículo 11. Explotación ganadera."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title2",
+      "art-12",
+      "Artículo 12. Unidad de producción."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title2",
+      "art-27",
+      "Artículo 27. Explotaciones no registradas."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title6",
+      "art-119",
+      "Artículo 119. Visita, comprobación y medidas provisiona"
     ]
   ],
   "crowdfunding": [
@@ -34873,6 +35515,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-66",
       "Artículo 66. Infracciones."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title5",
+      "art-98",
+      "Artículo 98. Contenido de las ordenanzas."
     ]
   ],
   "criadora": [
@@ -35077,6 +35725,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title8",
       "art-293",
       "Artículo 293. Derechos y deberes de las personas menore"
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2025-21454",
+      "title3",
+      "art-7",
+      "Artículo 7. Acción de la Administración Autonómica."
+    ],
+    [
+      "BOE-A-2009-442",
+      "title4",
+      "art-20",
+      "Artículo 20. Servicios que comprende la acogida."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title1",
+      "art-5",
+      "Artículo 5. Cláusula general antidiscriminatoria."
     ]
   ],
   "criador": [
@@ -35389,6 +36061,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title12",
       "art-184",
       "Artículo 184. Principios."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title6",
+      "art-78",
+      "Artículo 78. Régimen del derecho a la protección del pe"
     ]
   ],
   "cromatografico": [
@@ -35505,6 +36183,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-124",
       "Artículo 124. Tasa por la realización de análisis de la"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
     ]
   ],
   "cruzaron": [
@@ -35813,6 +36497,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-54",
       "Artículo 54. Valle de los Caídos."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-23",
+      "Artículo 29.3-5 Cuota íntegra."
     ]
   ],
   "cromosoma": [
@@ -36171,6 +36861,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title10",
       "art-124",
       "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title13",
+      "art-13",
+      "Artículo 13. 1-1 Hecho imponible."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title13",
+      "art-13-7",
+      "Artículo 13.1-7 Cuota íntegra."
     ]
   ],
   "cremoso": [
@@ -36347,6 +37049,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "cristalizada": [
@@ -36515,6 +37223,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-112",
       "Artículo 112. Medidas de prevención y detección."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-8",
+      "Artículo 29.1-8 Cuota íntegra por actividad hospitalari"
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title2",
+      "art-18",
+      "Artículo 18. Servicios de atención primaria."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title3",
+      "art-34",
+      "Artículo 34. Formas de provisión de las prestaciones de"
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-37",
+      "Artículo 37. Centros de atención diurna o ambulatoria."
     ]
   ],
   "cristianas": [
@@ -36675,6 +37407,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "criarlos": [
@@ -36721,6 +37459,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-26",
       "Artículo 26. Garantía del derecho a la alimentación ade"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-23",
+      "Artículo 23. Derecho de relación y convivencia."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-63",
+      "Artículo 63. Derecho a una vivienda digna."
     ]
   ],
   "crustacea": [
@@ -36809,6 +37559,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title3",
+      "art-25",
+      "Artículo 25. Animal doméstico de renta."
     ]
   ],
   "crc": [
@@ -36939,6 +37695,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-39",
       "Artículo 39. Salud."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
     ]
   ],
   "criopreservado": [
@@ -36947,6 +37709,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-17",
       "Artículo 17. Red Española de Bancos de Germoplasma y ot"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
     ]
   ],
   "creencial": [
@@ -37361,6 +38129,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-22",
       "Artículo 22. Funciones."
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title2",
+      "art-16",
+      "Artículo 16. Planificación de las oficinas de farmacia."
     ]
   ],
   "cremallera": [
@@ -37457,6 +38231,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title10",
       "art-195",
       "Artículo 195. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
     ]
   ],
   "cruza": [
@@ -37665,6 +38445,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title4",
+      "art-58",
+      "Artículo 58. Actuaciones arqueológicas y paleontológica"
     ]
   ],
   "crt": [
@@ -37701,6 +38487,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title7",
       "art-29",
       "Artículo 29. Colaboración con las universidades y otras"
+    ],
+    [
+      "BOE-A-2018-98",
+      "title2",
+      "art-19",
+      "Artículo 19. Composición."
     ]
   ],
   "cromotropicas": [
@@ -37831,6 +38623,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-6",
       "Artículo 6. Obligaciones de transparencia."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title4",
+      "art-58",
+      "Artículo 58. Actuaciones arqueológicas y paleontológica"
     ]
   ],
   "criosfericas": [
@@ -38127,6 +38925,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-12",
       "Artículo 12. Componentes sanguíneos."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
     ]
   ],
   "criptana": [
@@ -38263,6 +39067,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-38",
       "Artículo 38. Entorno de los monumentos."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-43",
+      "Artículo 43. Criterios generales de intervención sobre "
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title6",
+      "art-42",
+      "Artículo 42. Criterios específicos de intervención en e"
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title6",
+      "art-47",
+      "Artículo 47. Normas específicas de intervención en bien"
     ]
   ],
   "credios": [
@@ -38375,6 +39197,196 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. Ejercicio de la caza."
+    ]
+  ],
+  "cruceristas": [
+    [
+      "BOE-A-2011-6875",
+      "title2",
+      "art-21",
+      "Artículo 21. Zonas de gran afluencia turística."
+    ]
+  ],
+  "critos": [
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-48",
+      "Artículo 48. Infracciones graves."
+    ]
+  ],
+  "craneotomia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ]
+  ],
+  "craneal": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ]
+  ],
+  "craneales": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ]
+  ],
+  "creening": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "crioaglutininas": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "criopreservados": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
+    ]
+  ],
+  "creatincinasa": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "crioablacion": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "cromogranina": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "crioglobulinas": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "cromosomicas": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "criocirugia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "creatinina": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "crioterapia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "cruzi": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
+    ]
+  ],
+  "criopreservadas": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
+    ]
+  ],
+  "criopreservada": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
+    ]
+  ],
+  "cripta": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-23",
+      "Artículo 29.3-5 Cuota íntegra."
+    ]
+  ],
+  "cromaticas": [
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-65",
+      "Artículo 65. Deberes y limitaciones de las personas pro"
+    ]
+  ],
+  "cronicidades": [
+    [
+      "BOE-A-2022-13726",
+      "title2",
+      "art-9",
+      "Artículo 9. Preparador físico o preparadora física."
+    ]
+  ],
+  "cris": [
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-37",
+      "Artículo 37. Centros de atención diurna o ambulatoria."
     ]
   ]
 };

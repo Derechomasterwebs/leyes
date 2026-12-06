@@ -5913,6 +5913,18 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title6",
       "art-141",
       "Artículo 141. Posibilidad de concesión de la gestión ur"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-76",
+      "Artículo 76. Coeficientes de homogeneización de usos y "
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title3",
+      "art-62",
+      "Artículo 62. Estudios de planeamiento de infraestructur"
     ]
   ],
   "ultimacion": [
@@ -6089,6 +6101,18 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title4",
       "art-120",
       "Artículo 120. Ejecución de la urbanización en el sistem"
+    ],
+    [
+      "BOE-A-1986-24334",
+      "title1",
+      "art-9-bis",
+      "Artículo 9 bis. Régimen especial del gasóleo industrial"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-139",
+      "Artículo 139. Edificación de parcelas y solares."
     ]
   ],
   "ultimen": [
@@ -6625,6 +6649,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title5",
       "art-98",
       "Artículo 98. Plan General de Transformación."
+    ],
+    [
+      "BOE-A-1986-24334",
+      "title1",
+      "art-9-bis",
+      "Artículo 9 bis. Régimen especial del gasóleo industrial"
     ]
   ],
   "ultraperiferica": [
@@ -7477,6 +7507,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title2",
       "art-124",
       "Artículo 124. Tasa por la realización de análisis de la"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
     ]
   ],
   "ultrarrapidas": [
@@ -7513,6 +7549,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title4",
       "art-77",
       "Art. 77. Manipulación. Clase 6.2."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
     ]
   ],
   "ultravioletas": [
@@ -7849,6 +7891,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title36",
       "art-611",
       "Artículo 611."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title2",
+      "art-5",
+      "Artículo 5. Determinación de las víctimas."
     ]
   ],
   "ultrajes": [
@@ -8157,6 +8205,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title4",
       "art-16",
       "Artículo 16. Defectos específicos importantes de los co"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "ultrajare": [
@@ -8259,6 +8313,54 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title7",
       "art-201",
       "Artículo 201. Sanciones en materia de producción integr"
+    ]
+  ],
+  "ultracondensadores": [
+    [
+      "BOE-A-1986-24334",
+      "title1",
+      "art-12-bis",
+      "Artículo 12 bis. Devoluciones a agricultores y transpor"
+    ]
+  ],
+  "ulcera": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ]
+  ],
+  "ultrafino": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "ultraselectiva": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "ultrasensible": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "ultrasonografica": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ]
 };

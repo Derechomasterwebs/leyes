@@ -559,6 +559,90 @@ window.BOE_SEARCH_SHARDS["xe"] = {
       "title9",
       "art-110",
       "Artículo 110. Comisión Andaluza contra la Violencia, el"
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-31",
+      "Artículo 31. Obligaciones del público."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title5",
+      "art-44",
+      "Artículo 44. Fomento de la actividad asociativa."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title3",
+      "art-32",
+      "Artículo 32. Obligaciones de los destinatarios."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title4",
+      "art-51",
+      "Artículo 51. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-31",
+      "Artículo 31. Promoción y protección de los derechos en "
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-77",
+      "Artículo 77. Protección frente a contenidos perjudicial"
+    ],
+    [
+      "BOE-A-2009-442",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines de la integración."
+    ],
+    [
+      "BOE-A-2009-442",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido de los planes de integración."
+    ],
+    [
+      "BOE-A-2009-442",
+      "title4",
+      "art-30",
+      "Artículo 30. Medidas públicas en materia de educación d"
+    ],
+    [
+      "BOE-A-2009-442",
+      "title4",
+      "art-41",
+      "Artículo 41. Medidas específicas destinadas a la integr"
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title1",
+      "art-3",
+      "Artículo 3. Líneas generales de actuación."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title2",
+      "art-8",
+      "Artículo 8. El Consell Valencià de l’Esport."
     ]
   ],
   "xenofobos": [
@@ -663,6 +747,12 @@ window.BOE_SEARCH_SHARDS["xe"] = {
       "title10",
       "art-116",
       "Artículo 116. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-67",
+      "Artículo 67. Derecho al juego."
     ]
   ],
   "xenofobo": [

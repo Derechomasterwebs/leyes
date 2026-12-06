@@ -42,5 +42,13 @@ window.BOE_SEARCH_SHARDS["lc"] = {
       "art-3-2",
       "Artículo 3. Cuantía de las ayudas."
     ]
+  ],
+  "lcr": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
   ]
 };

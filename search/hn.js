@@ -16,5 +16,13 @@ window.BOE_SEARCH_SHARDS["hn"] = {
       "art-1",
       "Artículo 1. Objeto del Sistema Nacional de Respuesta an"
     ]
+  ],
+  "hna": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
+    ]
   ]
 };

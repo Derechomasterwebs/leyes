@@ -32,5 +32,13 @@ window.BOE_SEARCH_SHARDS["ds"] = {
       "art-9",
       "Artículo 9. Prescripciones de seguridad de las naves de"
     ]
+  ],
+  "dsaek": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
+    ]
   ]
 };

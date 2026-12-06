@@ -28,5 +28,13 @@ window.BOE_SEARCH_SHARDS["mg"] = {
       "art-5",
       "Artículo 5. Régimen especial de las instalaciones en la"
     ]
+  ],
+  "mgn": [
+    [
+      "BOE-A-2021-8880",
+      "title11",
+      "art-189",
+      "Artículo 189. Solución extrajudicial de conflictos."
+    ]
   ]
 };

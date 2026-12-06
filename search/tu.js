@@ -895,6 +895,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title15",
       "art-239",
       "Artículo 239. Modificación de la Ley 16/2015 en relació"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title13",
+      "art-13-7",
+      "Artículo 13.1-7 Cuota íntegra."
     ]
   ],
   "turismo": [
@@ -7605,6 +7611,42 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-67",
       "Artículo 67. Guarda de hecho y tutela."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title3",
+      "art-34",
+      "Artículo 34. Protección del menor."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title4",
+      "art-51",
+      "Artículo 51. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-105",
+      "Artículo 105. Declaración de desamparo."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-108",
+      "Artículo 108. Promoción de la tutela ordinaria."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-110",
+      "Artículo 110. Asunción de la guarda."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-111",
+      "Artículo 111. Guarda voluntaria."
     ]
   ],
   "tutor": [
@@ -16187,6 +16229,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-104",
       "Artículo 104. Medidas de atención social y educativa an"
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-41",
+      "Artículo 41. Derechos de los padres y familiares."
     ]
   ],
   "tudela": [
@@ -16593,6 +16641,36 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-60",
       "Artículo 60. La atención a la infancia y el apoyo a las"
+    ],
+    [
+      "BOE-A-2021-13685",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos de la ley."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title6",
+      "art-168",
+      "Artículo 168. Competencias de la Generalitat."
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas propuestas para garantizar la prot"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title5",
+      "art-66",
+      "Artículo 66. Ayudas para el acceso al empleo público."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-29",
+      "Artículo 29. Protección de la infancia, la adolescencia"
     ]
   ],
   "turistico": [
@@ -17997,6 +18075,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title3",
+      "art-75",
+      "Artículo 75. Zona de dominio público."
     ]
   ],
   "turisticas": [
@@ -19077,6 +19161,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-45",
+      "Artículo 3.10-4 Cuota íntegra."
     ]
   ],
   "tunel": [
@@ -19419,6 +19509,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-13",
       "Artículo 13. Tutorización individual, asesoramiento con"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title5",
+      "art-64",
+      "Artículo 64. Personas con discapacidad o diversidad fun"
     ]
   ],
   "turnado": [
@@ -19483,6 +19579,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-139",
       "Artículo 139. Actuación de las Secciones."
+    ],
+    [
+      "BOE-A-2009-7196",
+      "title4",
+      "art-17",
+      "Artículo 17. Funciones del Presidente."
     ]
   ],
   "turnaran": [
@@ -19855,6 +19957,36 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-92",
       "Artículo 92. Principios de actuación."
+    ],
+    [
+      "BOE-A-2021-13685",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos generales de las personas titula"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-108",
+      "Artículo 108. Promoción de la tutela ordinaria."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-134",
+      "Artículo 134. Atribución de funciones tutelares a las p"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title7",
+      "art-183",
+      "Artículo 183. Comisión de Protección de la Infancia y l"
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title3",
+      "art-36",
+      "Artículo 36. Prestaciones profesionales."
     ]
   ],
   "tuteladas": [
@@ -20061,6 +20193,66 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-61",
       "Artículo 61. Espacios libres y equipamientos de sistema"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title5",
+      "art-5-8",
+      "Artículo 5.2-1 Hecho imponible."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title8",
+      "art-8-2",
+      "Artículo 8.1-2 Exenciones."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-27",
+      "Artículo 27. Modalidades de actuación de los puntos de "
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-149",
+      "Artículo 149. Delegación de guarda con fines de adopció"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title7",
+      "art-183",
+      "Artículo 183. Comisión de Protección de la Infancia y l"
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title3",
+      "art-36",
+      "Artículo 36. Prestaciones profesionales."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title7",
+      "art-112",
+      "Artículo 112. Aplicación de las tasas en materia de ate"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title5",
+      "art-66",
+      "Artículo 66. Ayudas para el acceso al empleo público."
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-30",
+      "Artículo 30. Tipología de centros y servicios."
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-39",
+      "Artículo 39. Viviendas tuteladas."
     ]
   ],
   "tutelando": [
@@ -21483,6 +21675,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title6",
       "art-57",
       "Artículo 57. Cuota del canon para usos no domésticos."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title13",
+      "art-13-7",
+      "Artículo 13.1-7 Cuota íntegra."
     ]
   ],
   "tutorias": [
@@ -21981,6 +22179,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-32",
       "Artículo 32. Deducciones autonómicas a aplicar sobre la"
+    ],
+    [
+      "BOE-A-2021-430",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho de acceso en los medios de transpor"
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title2",
+      "art-21",
+      "Artículo 21. Transporte de viajeros."
     ]
   ],
   "turba": [
@@ -22355,6 +22565,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title8",
       "art-151",
       "Artículo 151. Procedimiento de otorgamiento de las lice"
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title5",
+      "art-55",
+      "Artículo 55. Adopción y vigencia de las medidas provisi"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-147",
+      "Artículo 147. El procedimiento general de otorgamiento "
     ]
   ],
   "tutelante": [
@@ -22573,6 +22795,36 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title6",
       "art-39",
       "Artículo 39. Funciones del pleno."
+    ],
+    [
+      "BOE-A-2018-3361",
+      "title1",
+      "art-6",
+      "Artículo 6. Tutela."
+    ],
+    [
+      "BOE-A-2018-3361",
+      "title3",
+      "art-35",
+      "Artículo 35. Gobierno en funciones."
+    ],
+    [
+      "BOE-A-2018-3361",
+      "title4",
+      "art-36",
+      "Artículo 36. Régimen económico."
+    ],
+    [
+      "BOE-A-2018-3361",
+      "title4",
+      "art-41",
+      "Artículo 41. Transparencia."
+    ],
+    [
+      "BOE-A-2018-3361",
+      "title5",
+      "art-42",
+      "Artículo 42. Recursos y reclamaciones."
     ]
   ],
   "tutelantes": [
@@ -23053,6 +23305,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-6",
       "Artículo 6. Protección de los menores."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-23",
+      "Artículo 23. Acciones de formación, participación y div"
+    ],
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-24",
+      "Artículo 24. Actuaciones específicas en los centros edu"
     ]
   ],
   "tutoras": [
@@ -23385,6 +23649,42 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-48",
       "Artículo 48. Incapacidades, prohibiciones e incompatibi"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-59",
+      "Artículo 59. Salud escolar."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-19",
+      "Artículo 19. Derecho a la libertad de ideología, concie"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-94",
+      "Artículo 94. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-119",
+      "Artículo 119. Relaciones con familiares y personas alle"
+    ],
+    [
+      "BOE-A-2026-9799",
+      "title1",
+      "art-4",
+      "Artículo 4. Personas destinatarias de la renta valencia"
+    ],
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-23",
+      "Artículo 23. Acciones de formación, participación y div"
     ]
   ],
   "turbinacion": [
@@ -23819,6 +24119,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-15",
       "Artículo 15. Derechos y deberes de las personas usuaria"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title3",
+      "art-7",
+      "Artículo 7. Configuración del Sistema Valenciano de Sal"
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title3",
+      "art-17",
+      "Artículo 17. Medidas de protección y apoyo a los deport"
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title4",
+      "art-46",
+      "Artículo 46. La promoción y protección de la pilota val"
     ]
   ],
   "turones": [
@@ -24131,6 +24449,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-19",
       "Artículo 19. Requisitos para la autorización de los cen"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "tuberosum": [
@@ -24611,6 +24935,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title13",
+      "art-13-7",
+      "Artículo 13.1-7 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "tupidos": [
@@ -24767,6 +25103,66 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title7",
       "art-197",
       "Artículo 197. Ejercicio de la tutela por la diputación "
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title5",
+      "art-5-8",
+      "Artículo 5.2-1 Hecho imponible."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title5",
+      "art-5-11",
+      "Artículo 5.2-4 Contribuyentes."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title5",
+      "art-5-13",
+      "Artículo 5.2-6 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-27",
+      "Artículo 27. Modalidades de actuación de los puntos de "
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-107",
+      "Artículo 107. Asistencia letrada."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-108",
+      "Artículo 108. Promoción de la tutela ordinaria."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-148",
+      "Artículo 148. Propuesta de adopción."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-149",
+      "Artículo 149. Delegación de guarda con fines de adopció"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-151",
+      "Artículo 151. Propuesta de adopción sin ofrecimiento pr"
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title7",
+      "art-112",
+      "Artículo 112. Aplicación de las tasas en materia de ate"
     ]
   ],
   "turnada": [
@@ -25013,6 +25409,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title6",
       "art-271",
       "Artículo 271."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
     ]
   ],
   "tuberculosos": [
@@ -25091,6 +25493,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title6",
       "articulo-setenta-y-ocho-impuesto-sobre-actividades-economica",
       "Artículo setenta y ocho. Impuesto sobre Actividades Eco"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
     ]
   ],
   "turnando": [
@@ -25147,6 +25555,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "tuberculinico": [
@@ -25275,6 +25689,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-3",
       "Artículo 3. Derecho a la verdad."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title6",
+      "art-177",
+      "Artículo 177. Colaboración con el ministerio fiscal."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title2",
+      "art-17",
+      "Artículo 17. Funciones de la atención primaria."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title4",
+      "art-55",
+      "Artículo 55. Coordinación, colaboración y cooperación e"
     ]
   ],
   "tubulares": [
@@ -25333,6 +25765,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-54",
       "Artículo 54. Derechos específicos de las personas inter"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "tutoriales": [
@@ -25531,6 +25969,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-8",
       "Artículo 8. Efectos comunes de la integración."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title4",
+      "art-25",
+      "Artículo 25. Sistema de Alerta Precoz y Respuesta Rápid"
+    ],
+    [
+      "BOE-A-2018-98",
+      "title6",
+      "art-81",
+      "Artículo 81. Retribuciones de las personas integrantes "
     ]
   ],
   "turnandolos": [
@@ -25845,6 +26295,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title8",
       "art-107",
       "Artículo 107. Otros permisos del personal funcionario."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "tubular": [
@@ -26111,6 +26567,92 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-45",
       "Artículo 45. Empresas y organismos de promoción."
+    ]
+  ],
+  "tuitivo": [
+    [
+      "BOE-A-2004-19175",
+      "title4",
+      "art-56",
+      "Artículo 56. Régimen tuitivo de los bienes arqueológico"
+    ]
+  ],
+  "turcos": [
+    [
+      "BOE-A-2021-430",
+      "title2",
+      "art-10",
+      "Artículo 10. Prohibiciones y límites al derecho de acce"
+    ]
+  ],
+  "turisme": [
+    [
+      "BOE-A-2011-6875",
+      "title2",
+      "art-21",
+      "Artículo 21. Zonas de gran afluencia turística."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title2",
+      "art-21-quater",
+      "Artículo 21 quater. Procedimiento de declaración de zon"
+    ]
+  ],
+  "tucion": [
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-53",
+      "Artículo 53. Competencias."
+    ]
+  ],
+  "tumor": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "tumescencia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "tumoral": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "turca": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "tunelizados": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "turner": [
+    [
+      "BOE-A-2019-281",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ]
 };

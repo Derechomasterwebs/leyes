@@ -7205,6 +7205,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-42",
       "Artículo 42. Suelo Urbanizable."
+    ],
+    [
+      "BOE-A-2011-6650",
+      "title1",
+      "art-6",
+      "Artículo 6. Derechos."
+    ],
+    [
+      "BOE-A-2021-430",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title1",
+      "art-4-quinquies",
+      "Artículo 4 quinquies. Atención a la salud mental."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-24",
+      "Artículo 24. Actuaciones específicas en los centros edu"
     ]
   ],
   "garantizara": [
@@ -11547,6 +11571,36 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-98",
       "Artículo 98. Régimen jurídico de las cooperativas de vi"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title5",
+      "art-137",
+      "Artículo 137. Principios generales."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title1",
+      "art-4-ter",
+      "Artículo 4 ter. Uso racional y armonizado del medicamen"
+    ],
+    [
+      "BOE-A-2018-3361",
+      "title2",
+      "art-21",
+      "Artículo 21. Régimen de personal."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title4",
+      "art-72",
+      "Artículo 72. Estiércoles y purines."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title7",
+      "art-111",
+      "Artículo 111. Concurso."
     ]
   ],
   "garantizando": [
@@ -20887,6 +20941,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-78",
+      "Artículo 78. Bienes del patrimonio industrial."
     ]
   ],
   "ganaderia": [
@@ -21881,6 +21941,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-197",
       "Artículo 197. Los derechos de realojo y retorno."
+    ],
+    [
+      "BOE-A-2021-13685",
+      "title3",
+      "art-58",
+      "Artículo 58. Definición y naturaleza jurídica."
     ]
   ],
   "gases": [
@@ -26465,6 +26531,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-62",
       "Artículo 62. Resolución del procedimiento."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-51",
+      "Artículo 51. Órganos garantes de los derechos."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-9",
+      "Artículo 9. Derecho al buen trato y protección de la in"
     ]
   ],
   "gaciones": [
@@ -27055,6 +27133,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-135",
       "Artículo 135. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-1986-24334",
+      "title1",
+      "art-3",
+      "Artículo 3. Hecho imponible."
+    ],
+    [
+      "BOE-A-1986-24334",
+      "title1",
+      "art-9",
+      "Artículo 9. Tipos impositivos."
     ]
   ],
   "gasoleos": [
@@ -27525,6 +27615,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-79",
       "Artículo 79. Tarifas."
+    ],
+    [
+      "BOE-A-1986-24334",
+      "title1",
+      "art-3",
+      "Artículo 3. Hecho imponible."
+    ],
+    [
+      "BOE-A-1986-24334",
+      "title1",
+      "art-9",
+      "Artículo 9. Tipos impositivos."
     ]
   ],
   "garajes": [
@@ -29119,6 +29221,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-58-bis",
       "Artículo 58 bis. Adquisición de la vivienda habitual."
+    ],
+    [
+      "BOE-A-2021-13685",
+      "title3",
+      "art-46",
+      "Artículo 46. Importe."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title33",
+      "art-33-20",
+      "Artículo 33.4-5 Base imponible."
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title1",
+      "art-4",
+      "Artículo 4. Deducciones autonómicas."
     ]
   ],
   "gaseosas": [
@@ -29145,6 +29265,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title10",
       "art-235",
       "Artículo 235. Tipificación."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
     ]
   ],
   "galenicas": [
@@ -30201,6 +30327,120 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-10",
+      "Artículo 10. Secciones de crédito."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-68",
+      "Artículo 68. Fondos sociales obligatorios."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-73",
+      "Artículo 73. Contabilidad."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-84",
+      "Artículo 84. Transformación de cooperativas en otras so"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-87",
+      "Artículo 87. Eficacia de las causas de disolución."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-89",
+      "Artículo 89. Proceso de liquidación."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-91",
+      "Artículo 91. Funciones del órgano de liquidación."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-92",
+      "Artículo 92. Intervención de la liquidación."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-93",
+      "Artículo 93. Adjudicación del haber social."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-94",
+      "Artículo 94. Balance final de la liquidación."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title3",
+      "art-103",
+      "Artículo 103. Clasificación y normas aplicables."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title3",
+      "art-109",
+      "Artículo 109. Cuestiones contenciosas."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title4",
+      "art-132",
+      "Artículo 132. Principios generales."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title4",
+      "art-135",
+      "Artículo 135. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title4",
+      "art-136",
+      "Artículo 136. Composición."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title5",
+      "art-141",
+      "Artículo 141. Descalificación de la cooperativa."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title3",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "gallega": [
@@ -30359,6 +30599,72 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Artículo 2. De la competencia que se transfiere."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-3",
+      "Artículo 3. Denominación."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title3",
+      "art-111",
+      "Artículo 111. Sujetos, objeto y ámbito."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title3",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title3",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title3",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title3",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title4",
+      "art-37",
+      "Artículo 37."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title5",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "gallegos": [
@@ -30399,6 +30705,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-106",
       "Artículo 106."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title4",
+      "art-133",
+      "Artículo 133. Uniones, federaciones y confederaciones."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title4",
+      "art-135",
+      "Artículo 135. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title5",
+      "art-142",
+      "Artículo 142. Medidas de fomento."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title2",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "galleguidad": [
@@ -30577,6 +30907,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-70",
       "Artículo 70. Libre designación con convocatoria pública"
+    ],
+    [
+      "BOE-A-2022-7004",
+      "title7",
+      "art-28",
+      "Artículo 28. Gabinetes."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-42",
+      "Artículo 42. Notificación de situaciones de desprotecci"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title3",
+      "art-20",
+      "Artículo 20. Personal eventual."
     ]
   ],
   "garantista": [
@@ -30591,6 +30939,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-18",
       "Artículo 18. Sistemas de información, uso de datos y da"
+    ],
+    [
+      "BOE-A-2023-10640",
+      "title3",
+      "art-36",
+      "Artículo 36. La participación ciudadana en el sistema e"
     ]
   ],
   "ganancia": [
@@ -31031,6 +31385,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-32",
       "Artículo 32. Deducciones autonómicas a aplicar sobre la"
+    ],
+    [
+      "BOE-A-2009-442",
+      "title4",
+      "art-22",
+      "Artículo 22. Regulación de los centros de acogida."
     ]
   ],
   "gama": [
@@ -31351,6 +31711,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-15",
       "Artículo 15. Producto inseguro."
+    ],
+    [
+      "BOE-A-2021-526",
+      "title3",
+      "art-63",
+      "Artículo 63. Control de actividades e instalaciones som"
+    ],
+    [
+      "BOE-A-2021-526",
+      "title3",
+      "art-66",
+      "Artículo 66. Seguimiento de actividades sometidas a aut"
+    ],
+    [
+      "BOE-A-2018-16344",
+      "title2",
+      "art-12",
+      "Artículo 12. Zona habilitada para el mercadillo."
     ]
   ],
   "gananciales": [
@@ -31803,6 +32181,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-49",
       "Artículo 49. Tipo impositivo reducido y deducción en la"
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title1",
+      "art-4",
+      "Artículo 4. Deducciones autonómicas."
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title4",
+      "art-15",
+      "Artículo 15. Indicios de falta de uso habitacional."
     ]
   ],
   "gastronomia": [
@@ -31877,6 +32267,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-4",
       "Artículo 4. Clasificación de Bienes de Interés Turístic"
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title2",
+      "art-17",
+      "Artículo 17. Categorías de los bienes inmateriales."
     ]
   ],
   "ganados": [
@@ -32323,6 +32719,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-67",
       "Artículo 67. Medidas de prevención y evitación de daños"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-30",
+      "Artículo 3.7-5 Cuota íntegra."
     ]
   ],
   "garantizarlo": [
@@ -32367,6 +32769,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-626-4",
       "Artículo 626-4. Garantías."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "gasolina": [
@@ -32717,6 +33125,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-32",
       "Artículo 32. Deducciones autonómicas a aplicar sobre la"
+    ],
+    [
+      "BOE-A-1986-24334",
+      "title1",
+      "art-10",
+      "Artículo 10. Exenciones."
+    ],
+    [
+      "BOE-A-1986-24334",
+      "title1",
+      "art-12-bis",
+      "Artículo 12 bis. Devoluciones a agricultores y transpor"
+    ],
+    [
+      "BOE-A-1986-24334",
+      "title1",
+      "art-16",
+      "Artículo 16. Infracciones y sanciones. Devolución de la"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title13",
+      "art-13-7",
+      "Artículo 13.1-7 Cuota íntegra."
     ]
   ],
   "gasoleo": [
@@ -33361,6 +33793,60 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-136",
       "Artículo 136. Tipo autonómico de devolución del gasóleo"
+    ],
+    [
+      "BOE-A-2021-13685",
+      "title4",
+      "art-71",
+      "Artículo 71. Ayudas de emergencia social de garantía en"
+    ],
+    [
+      "BOE-A-1986-24334",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligados tributarios y responsables."
+    ],
+    [
+      "BOE-A-1986-24334",
+      "title1",
+      "art-7",
+      "Artículo 7. Devengo."
+    ],
+    [
+      "BOE-A-1986-24334",
+      "title1",
+      "art-9",
+      "Artículo 9. Tipos impositivos."
+    ],
+    [
+      "BOE-A-1986-24334",
+      "title1",
+      "art-9-bis",
+      "Artículo 9 bis. Régimen especial del gasóleo industrial"
+    ],
+    [
+      "BOE-A-1986-24334",
+      "title1",
+      "art-10",
+      "Artículo 10. Exenciones."
+    ],
+    [
+      "BOE-A-1986-24334",
+      "title1",
+      "art-12-bis",
+      "Artículo 12 bis. Devoluciones a agricultores y transpor"
+    ],
+    [
+      "BOE-A-1986-24334",
+      "title1",
+      "art-16",
+      "Artículo 16. Infracciones y sanciones. Devolución de la"
+    ],
+    [
+      "BOE-A-1986-24334",
+      "title1",
+      "art-17",
+      "Artículo 17. Infracciones y sanciones. Régimen especial"
     ]
   ],
   "gaseoso": [
@@ -33619,6 +34105,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-44",
       "Artículo 44. Cátedra Interdisciplinar de la Diversidad "
+    ],
+    [
+      "BOE-A-2019-281",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "garantizaba": [
@@ -34811,6 +35309,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-30",
       "Artículo 30. Competencias del Ayuntamiento de Barcelona"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-24",
+      "Artículo 24. Red de puntos de encuentro familiar."
     ]
   ],
   "gasificacion": [
@@ -35435,6 +35939,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-18",
       "Artículo 18."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title6",
+      "art-69",
+      "Artículo 69. Prohibiciones."
     ]
   ],
   "gancho": [
@@ -37609,6 +38119,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-4",
       "Artículo 4. Comercialización y libre circulación de det"
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title2",
+      "art-20",
+      "Artículo 20. Establecimientos con libertad horaria."
     ]
   ],
   "gastronomica": [
@@ -37653,6 +38169,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title6",
+      "art-69",
+      "Artículo 69. Prohibiciones."
     ]
   ],
   "gana": [
@@ -37767,6 +38289,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-17",
       "Artículo 17. Áreas funcionales."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
     ]
   ],
   "gananciosas": [
@@ -38013,6 +38541,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
     ]
   ],
   "gangrenosa": [
@@ -38373,6 +38907,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title5",
+      "art-74",
+      "Artículo 74. Requisitos."
     ]
   ],
   "gastrostomia": [
@@ -38381,6 +38921,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Artículo 2. Criterios generales y operativos de definic"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "galardonada": [
@@ -38531,6 +39077,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos específicos para los productos d"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
     ]
   ],
   "gamma": [
@@ -38557,6 +39109,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-30",
+      "Artículo 3.7-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "ganchos": [
@@ -39367,6 +39931,248 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ]
+  ],
+  "gallos": [
+    [
+      "BOE-A-2002-16784",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones específicas."
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title5",
+      "art-32",
+      "Artículo 32. Infracciones."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
+    ]
+  ],
+  "garse": [
+    [
+      "BOE-A-2006-1246",
+      "title1",
+      "art-11",
+      "Artículo 11. Subrogación."
+    ]
+  ],
+  "gada": [
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-34",
+      "Artículo 34. Horario de los establecimientos."
+    ]
+  ],
+  "gadas": [
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-38",
+      "Artículo 38. Venta de entradas."
+    ]
+  ],
+  "garanti": [
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-48",
+      "Artículo 48. Infracciones graves."
+    ]
+  ],
+  "gan": [
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-48",
+      "Artículo 48. Infracciones graves."
+    ]
+  ],
+  "gallinaceas": [
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-30",
+      "Artículo 3.7-5 Cuota íntegra."
+    ]
+  ],
+  "gastroenteritis": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ]
+  ],
+  "gastritis": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ]
+  ],
+  "gastrica": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "gad": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "gangliosido": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "ganglionar": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "gastroscopia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "gasometria": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "gastricas": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "ganzfeld": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "ganglio": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "gated": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "gastrina": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "gatillo": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "gammacamara": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "ganglios": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "galactografia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "gastrico": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "gammagrafico": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "gammagrafia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "gasocentros": [
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-65",
+      "Artículo 65. Deberes y limitaciones de las personas pro"
     ]
   ]
 };

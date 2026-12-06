@@ -24,5 +24,13 @@ window.BOE_SEARCH_SHARDS["a1"] = {
       "art-5",
       "Artículo 5. Características de la receta médica oficial"
     ]
+  ],
+  "a1c": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
   ]
 };

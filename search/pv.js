@@ -335,6 +335,12 @@ window.BOE_SEARCH_SHARDS["pv"] = {
       "title7",
       "art-94-bis",
       "Artículo 94 bis. Aportación de los usuarios y sus benef"
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title2",
+      "art-28",
+      "Artículo 28. Publicidad de los precios."
     ]
   ],
   "pvb": [

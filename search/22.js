@@ -32,5 +32,13 @@ window.BOE_SEARCH_SHARDS["22"] = {
       "articulo-septimo-modificacion-del-real-decreto-2392-2004-de-",
       "Artículo séptimo. Modificación del Real Decreto 2392/20"
     ]
+  ],
+  "223ra": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
   ]
 };

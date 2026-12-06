@@ -4927,6 +4927,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title4",
       "art-113",
       "Artículo 113. Actas de la actuación inspectora."
+    ],
+    [
+      "BOE-A-2021-526",
+      "title4",
+      "art-74",
+      "Artículo 74. Ejecución forzosa de las medidas corrector"
     ]
   ],
   "ninos": [
@@ -8691,6 +8697,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-2",
       "Artículo 2. Objeto de la mediación."
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title2",
+      "art-10-bis",
+      "Artículo 10 bis. Reducciones en transmisiones inter viv"
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title2",
+      "art-12-bis",
+      "Artículo 12 bis. Bonificaciones en la cuota."
     ]
   ],
   "ninas": [
@@ -9991,6 +10009,114 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title8",
       "art-127",
       "Artículo 127. Infracciones graves."
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title1",
+      "art-4",
+      "Artículo 4. Deducciones autonómicas."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-15",
+      "Artículo 15. Derecho a la identidad y al nombre."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-17",
+      "Artículo 17. Derecho de las personas menores de edad a "
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-24",
+      "Artículo 24. Red de puntos de encuentro familiar."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-36",
+      "Artículo 36. Derecho al disfrute del más alto nivel pos"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-42",
+      "Artículo 42. Notificación de situaciones de desprotecci"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-50",
+      "Artículo 50. Unidades educativas terapéuticas/hospitale"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-59",
+      "Artículo 59. Niños, niñas y adolescentes con diversidad"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-71",
+      "Artículo 71. Derecho a participar en la vida cultural."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-101",
+      "Artículo 101. Intervención en la situación de riesgo."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-103",
+      "Artículo 103. Declaración de riesgo."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-114",
+      "Artículo 114. Plan de protección."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-118",
+      "Artículo 118. Delegación de guarda para estancias, sali"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-129",
+      "Artículo 129. Selección de la familia acogedora."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-136",
+      "Artículo 136. Fomento del acogimiento familiar."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-137",
+      "Artículo 137. Medida de acogimiento residencial."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title8",
+      "art-188",
+      "Artículo 188. Infracciones graves."
     ]
   ],
   "niegan": [
@@ -10433,6 +10559,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title11",
       "art-209",
       "Artículo 209. Modificación de la 18/2001 (Orientación a"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
     ]
   ],
   "nieve": [
@@ -10603,6 +10735,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title3",
       "art-27",
       "Artículo 27. Prohibiciones para la protección de poblac"
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-74",
+      "Artículo 74. Bienes del patrimonio etnográfico."
     ]
   ],
   "nicotina": [
@@ -10863,6 +11001,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title5",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title6",
+      "art-72",
+      "Artículo 72. Limitaciones."
     ]
   ],
   "nieguen": [
@@ -11877,6 +12021,30 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title4",
       "art-105",
       "Artículo 105. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title4",
+      "art-4-7",
+      "Artículo 4.1-7 Determinación de la carga contaminante d"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title4",
+      "art-72",
+      "Artículo 72. Estiércoles y purines."
     ]
   ],
   "niif": [
@@ -12209,6 +12377,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "nitrosilo": [
@@ -12445,6 +12625,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-12",
       "Artículo 12. Productos fertilizantes nitrogenados."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
     ]
   ],
   "nitrificacion": [
@@ -12755,6 +12941,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title3",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title2",
+      "art-23",
+      "Artículo 23. Autorizaciones autonómicas."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-27",
+      "Artículo 27. Obligaciones de los titulares."
     ]
   ],
   "nio": [
@@ -12867,6 +13065,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title7",
       "art-464-18",
       "Artículo 464-18. Colación en lugar de ascendientes."
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title2",
+      "art-10-bis",
+      "Artículo 10 bis. Reducciones en transmisiones inter viv"
     ]
   ],
   "nitrogenada": [
@@ -13083,6 +13287,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-8",
       "Artículo 8. Métodos de análisis de referencia."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
     ]
   ],
   "nicaragua": [
@@ -13259,6 +13469,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title5",
       "art-34",
       "Artículo 34."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "ninera": [
@@ -13275,6 +13491,22 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title4",
       "art-21",
       "Artículo 21. Los presupuestos."
+    ]
+  ],
+  "nicas": [
+    [
+      "BOE-A-2006-1246",
+      "title2",
+      "art-21",
+      "Artículo 21. Otras licencias municipales."
+    ]
+  ],
+  "nilo": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
     ]
   ]
 };

@@ -2141,6 +2141,60 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title2",
       "art-9",
       "Artículo 9. Determinación de los espacios, transportes "
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title2",
+      "art-20",
+      "Artículo 20. Criaderos y establecimientos de venta."
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title2",
+      "art-21",
+      "Artículo 21. Instalaciones de mantenimiento temporal."
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title4",
+      "art-29",
+      "Artículo 29. Registro."
+    ],
+    [
+      "BOE-A-2021-430",
+      "title1",
+      "art-4",
+      "Artículo 4. Órganos competentes."
+    ],
+    [
+      "BOE-A-2021-430",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho de acceso a lugares públicos o de u"
+    ],
+    [
+      "BOE-A-2021-430",
+      "title4",
+      "art-18",
+      "Artículo 18. Requisitos de las entidades de adiestramie"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-65",
+      "Artículo 65. Deberes y limitaciones de las personas pro"
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title2",
+      "art-11",
+      "Artículo 11. Explotación ganadera."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title2",
+      "art-21",
+      "Artículo 21. Coordinación de registros."
     ]
   ],
   "zoologia": [
@@ -2301,6 +2355,60 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title3",
       "art-29",
       "Artículo 29. Áreas urbanas."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title3",
+      "art-38",
+      "Artículo 38. Apoyo al comercio urbano."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title2",
+      "art-39",
+      "Artículo 39. Tarifas."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title2",
+      "art-29",
+      "Artículo 29. Competencias de los municipios."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title3",
+      "art-41",
+      "Artículo 41. Carteras de prestaciones de carácter zonal"
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title4",
+      "art-42",
+      "Artículo 42. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title4",
+      "art-47",
+      "Artículo 47. Planes estratégicos de carácter zonal."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title4",
+      "art-51",
+      "Artículo 51. Coordinación, colaboración y cooperación e"
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title6",
+      "art-99",
+      "Artículo 99. Los consejos locales de inclusión y derech"
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title8",
+      "art-125",
+      "Artículo 125. Institut Valencià de Formació, Investigac"
     ]
   ],
   "zonificacion": [
@@ -2753,6 +2861,24 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title3",
       "art-56-quinquies",
       "Artículo 56 quinquies. Zonificación de la Red Natura 20"
+    ],
+    [
+      "BOE-A-2021-13685",
+      "title3",
+      "art-50",
+      "Artículo 50. Plan autonómico de inclusión social."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title7",
+      "art-75",
+      "Artículo 75. Proyectos de Ordenación y Planes Técnicos."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title2",
+      "art-26",
+      "Artículo 26. Mapa de servicios sociales de la Comunitat"
     ]
   ],
   "zonificaran": [
@@ -3015,6 +3141,18 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title2",
       "art-14",
       "Artículo 14. Programas agroambientales y orientaciones "
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title2",
+      "art-23",
+      "Artículo 23. Plan de Transporte Público de la Comunitat"
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title4",
+      "art-47",
+      "Artículo 47. Planes estratégicos de carácter zonal."
     ]
   ],
   "zoonosis": [
@@ -3257,6 +3395,42 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title9",
       "art-75",
       "Artículo 75. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-6650",
+      "title7",
+      "art-45",
+      "Artículo 45. Prestaciones de la cartera de servicios de"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-26",
+      "Artículo 3.7-1 Hecho imponible."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias de la Generalitat."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title7",
+      "art-130",
+      "Artículo 130. Protección de la salud pública."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title9",
+      "art-150",
+      "Artículo 150. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title9",
+      "art-151",
+      "Artículo 151. Infracciones muy graves."
     ]
   ],
   "zootecnica": [
@@ -3517,6 +3691,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación zootécnica de las explotacion"
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title2",
+      "art-19",
+      "Artículo 19. Organización y contenido."
     ]
   ],
   "zootecnico": [
@@ -3621,6 +3801,36 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-3",
       "Artículo 3. Competencia y efectos del reconocimiento."
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title3",
+      "art-26",
+      "Artículo 26. Obligaciones."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title1",
+      "art-5",
+      "Artículo 5. Conselleria competente."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title1",
+      "art-6",
+      "Artículo 6. Servicios veterinarios oficiales."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title1",
+      "art-7",
+      "Artículo 7. Veterinarios de explotación habilitados."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title1",
+      "art-9",
+      "Artículo 9. Consejo Asesor de Ganadería."
     ]
   ],
   "zootecnicos": [
@@ -3761,6 +3971,18 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title3",
       "art-21",
       "Artículo 21. Retirada de la autorización."
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title3",
+      "art-26",
+      "Artículo 26. Obligaciones."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title3",
+      "art-47",
+      "Artículo 47. Movimiento de ganado indocumentado."
     ]
   ],
   "zootecnicas": [
@@ -4433,6 +4655,84 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title2",
       "art-21",
       "Artículo 21. Integración de la planificación cinegética"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-30",
+      "Artículo 3.7-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-23",
+      "Artículo 29.3-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title2",
+      "art-13",
+      "Artículo 13. Empresa integradora."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title3",
+      "art-42",
+      "Artículo 42. Animales no identificados."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title4",
+      "art-63",
+      "Artículo 63. Definiciones."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title4",
+      "art-64",
+      "Artículo 64. Productos clandestinos."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title4",
+      "art-67",
+      "Artículo 67. Control de productos zoosanitarios."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title7",
+      "art-133",
+      "Artículo 133. Comprobación."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title9",
+      "art-149",
+      "Artículo 149. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title9",
+      "art-150",
+      "Artículo 150. Infracciones graves."
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title2",
+      "art-51",
+      "Artículo 51. Atención farmacéutica veterinaria."
     ]
   ],
   "zoosanitario": [
@@ -4755,6 +5055,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title11",
       "art-207",
       "Artículo 207. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones específicas."
     ]
   ],
   "zoo": [
@@ -5107,6 +5413,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-10",
       "Artículo 10. Control sanitario."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title8",
+      "art-141",
+      "Artículo 141. Actuaciones de inspección."
     ]
   ],
   "zoonoticos": [
@@ -5337,6 +5649,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title3",
       "art-21",
       "Artículo 21. Utilización de perros y otros animales en "
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title5",
+      "art-32",
+      "Artículo 32. Infracciones."
     ]
   ],
   "zone": [
@@ -5431,6 +5749,14 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title4",
       "art-50",
       "Artículo 50. Objeto y ámbito."
+    ]
+  ],
+  "zoosafaris": [
+    [
+      "BOE-A-2002-16784",
+      "title4",
+      "art-29",
+      "Artículo 29. Registro."
     ]
   ]
 };

@@ -4005,6 +4005,42 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-54",
       "Artículo 54. Adjudicación de puestos de trabajo al pers"
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title4",
+      "art-59",
+      "Artículo 59. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title5",
+      "art-67",
+      "Artículo 67. Información sobre la cuantía de la reducci"
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title6",
+      "art-85",
+      "Artículo 85. Fomento de la calidad en la prestación de "
+    ],
+    [
+      "BOE-A-2022-13726",
+      "title4",
+      "art-24",
+      "Artículo 24. Publicidad de los servicios deportivos."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title3",
+      "art-17",
+      "Artículo 17. Medidas de protección y apoyo a los deport"
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title6",
+      "art-87",
+      "Artículo 87. Protección al usuario."
     ]
   ],
   "ofrecer": [
@@ -4975,6 +5011,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-27",
       "Artículo 27. Reserva respecto del servicio."
+    ],
+    [
+      "BOE-A-2018-16344",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento de concesión de autorizacione"
     ]
   ],
   "oficinas": [
@@ -6569,6 +6611,132 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-90",
       "Artículo 90. Trabajo por cuenta ajena y sucesión de emp"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title3",
+      "art-121",
+      "Artículo 121. Régimen del socio."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title2",
+      "art-26",
+      "Artículo 26. Garantías comerciales."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title5",
+      "art-60",
+      "Artículo 60. Concepto."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title5",
+      "art-72",
+      "Artículo 72. Descuentos en especie."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title5",
+      "art-75",
+      "Artículo 75. Entrega de los obsequios."
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title3",
+      "art-29",
+      "Artículo 29. Formación y educación."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title2",
+      "art-2",
+      "Artículo 2.1-1 Hecho imponible."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title2",
+      "art-2-2",
+      "Artículo 2.1-2 Exenciones"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title2",
+      "art-2-5",
+      "Artículo 2.1-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-77",
+      "Artículo 77. Protección frente a contenidos perjudicial"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-129",
+      "Artículo 129. Selección de la familia acogedora."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-131",
+      "Artículo 131. Valoración de la aptitud para el acogimie"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-148",
+      "Artículo 148. Propuesta de adopción."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-151",
+      "Artículo 151. Propuesta de adopción sin ofrecimiento pr"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-152",
+      "Artículo 152. Tramitación de ofrecimientos de adopción "
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-153",
+      "Artículo 153. Tramitación de ofrecimientos de adopción "
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-154",
+      "Artículo 154. Declaración de idoneidad."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-155",
+      "Artículo 155. Suspensión de la tramitación del ofrecimi"
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title4",
+      "art-14",
+      "Artículo 14. Concepto y declaración de vivienda deshabi"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title7",
+      "art-129",
+      "Artículo 129. Movilidad interadministrativa."
+    ],
+    [
+      "BOE-A-2009-442",
+      "title2",
+      "art-6",
+      "Artículo 6. Compromiso de integración"
     ]
   ],
   "oficiales": [
@@ -10845,6 +11013,78 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-53",
       "Artículo 53. Derecho a los tratamientos ofertados en la"
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title2",
+      "art-27",
+      "Artículo 27. Libertad de precios."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title2",
+      "art-28",
+      "Artículo 28. Publicidad de los precios."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title5",
+      "art-64",
+      "Artículo 64. Bases de la promoción."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title5",
+      "art-67",
+      "Artículo 67. Información sobre la cuantía de la reducci"
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title5",
+      "art-83",
+      "Artículo 83. Veracidad de la oferta."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title7",
+      "art-105",
+      "Artículo 105. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2018-16344",
+      "title2",
+      "art-12",
+      "Artículo 12. Zona habilitada para el mercadillo."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title7",
+      "art-114",
+      "Artículo 114. Convocatorias de concurso."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title8",
+      "art-135",
+      "Artículo 135. Promoción interna del personal funcionari"
+    ],
+    [
+      "BOE-A-2022-13726",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas profesionales "
+    ],
+    [
+      "BOE-A-2022-13726",
+      "title4",
+      "art-24",
+      "Artículo 24. Publicidad de los servicios deportivos."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-18",
+      "Artículo 18. Guías de recomendaciones."
     ]
   ],
   "oficina": [
@@ -13067,6 +13307,42 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title7",
       "art-257",
       "Artículo 257. Ofrecimiento para la adopción."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title5",
+      "art-73",
+      "Artículo 73. Concepto."
+    ],
+    [
+      "BOE-A-2021-13685",
+      "title2",
+      "art-19",
+      "Artículo 19. Inalienabilidad de las prestaciones."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-82",
+      "Artículo 82. Respeto a los criterios de diversidad en l"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-122",
+      "Artículo 122. Preparación para la vida independiente."
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title2",
+      "art-11",
+      "Artículo 11. Registros de oferta de vivienda y de deman"
+    ],
+    [
+      "BOE-A-2026-9799",
+      "title2",
+      "art-7",
+      "Artículo 7. Características."
     ]
   ],
   "ofertadas": [
@@ -13747,6 +14023,54 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-41",
       "Artículo 41. Reserva de plazas."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title2",
+      "art-26",
+      "Artículo 26. Garantías comerciales."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-27",
+      "Artículo 27. Obligaciones de los titulares."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-29",
+      "Artículo 29. Derechos del público."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title3",
+      "art-29",
+      "Artículo 29. Obligaciones de los titulares o prestadore"
+    ],
+    [
+      "BOE-A-2018-98",
+      "title4",
+      "art-54",
+      "Artículo 54. Sistemas de selección."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title4",
+      "art-64",
+      "Artículo 64. Movilidad entre cuerpos de policía local."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title5",
+      "art-64",
+      "Artículo 64. Personas con discapacidad o diversidad fun"
+    ],
+    [
+      "BOE-A-2019-281",
+      "title3",
+      "art-49",
+      "Artículo 49. Unidades de referencia para las personas c"
     ]
   ],
   "ofertada": [
@@ -13971,6 +14295,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-62",
       "Artículo 62. Atención sanitaria a las personas trans."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-16",
+      "Artículo 16. Derecho a la participación."
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title4",
+      "art-15",
+      "Artículo 15. Indicios de falta de uso habitacional."
     ]
   ],
   "ofertar": [
@@ -14405,6 +14741,36 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-254",
       "Artículo 254. Órdenes de ejecución."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title4",
+      "art-43",
+      "Artículo 43. Concepto."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title4",
+      "art-57",
+      "Artículo 57. Concepto."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title7",
+      "art-104",
+      "Artículo 104. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-16344",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento de concesión de autorizacione"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title7",
+      "art-114",
+      "Artículo 114. Convocatorias de concurso."
     ]
   ],
   "ofrecido": [
@@ -15465,6 +15831,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title10",
       "art-128",
       "Artículo 128. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title7",
+      "art-108",
+      "Artículo 108. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title8",
+      "art-125",
+      "Artículo 125. Infracciones graves."
     ]
   ],
   "ofrezca": [
@@ -17077,6 +17455,42 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-60",
       "Artículo 60. Obsequios."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title5",
+      "art-61",
+      "Artículo 61. Principio de legalidad y veracidad."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title5",
+      "art-75",
+      "Artículo 75. Entrega de los obsequios."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y catálogo."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title2",
+      "art-15",
+      "Artículo 15. Atención primaria."
+    ],
+    [
+      "BOE-A-2023-10640",
+      "title3",
+      "art-39",
+      "Artículo 39. Medidas para la accesibilidad."
     ]
   ],
   "ofrecen": [
@@ -18895,6 +19309,96 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-80",
       "Artículo 80. Proyecto de reparcelación."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title3",
+      "art-121",
+      "Artículo 121. Régimen del socio."
+    ],
+    [
+      "BOE-A-2018-16344",
+      "title2",
+      "art-11",
+      "Artículo 11. Extinción y revocación de la autorización."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-102",
+      "Artículo 102. Participación y colaboración familiar."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-157",
+      "Artículo 157. Apoyo tras la adopción."
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title1",
+      "art-4",
+      "Artículo 4. Calidad de la prestación y evaluación del s"
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias de la Generalitat de fomento y"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title5",
+      "art-65",
+      "Artículo 65. Sistemas selectivos."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title6",
+      "art-104",
+      "Artículo 104. La formación en el empleo público."
+    ],
+    [
+      "BOE-A-2023-10640",
+      "title2",
+      "art-15",
+      "Artículo 15. Consulta pública previa."
+    ],
+    [
+      "BOE-A-2023-10640",
+      "title3",
+      "art-48",
+      "Artículo 48. Cooperación interadministrativa y gestión "
+    ],
+    [
+      "BOE-A-2026-9799",
+      "title8",
+      "art-72",
+      "Artículo 72. Departamentos y organismos de la Generalit"
+    ],
+    [
+      "BOE-A-2009-442",
+      "title4",
+      "art-21",
+      "Artículo 21. Los centros de acogida."
+    ],
+    [
+      "BOE-A-2009-442",
+      "title4",
+      "art-44",
+      "Artículo 44. Apoyo a la familia de las personas inmigra"
+    ],
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-30",
+      "Artículo 30. Adopción y acogimiento familiar."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-32",
+      "Artículo 32. Protección de las personas jóvenes LGTBI."
     ]
   ],
   "ofertado": [
@@ -19317,6 +19821,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title8",
       "art-111",
       "Artículo 111. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title2",
+      "art-28",
+      "Artículo 28. Publicidad de los precios."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title5",
+      "art-67",
+      "Artículo 67. Información sobre la cuantía de la reducci"
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento de apertura mediante declarac"
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title2",
+      "art-21",
+      "Artículo 21. Transporte de viajeros."
     ]
   ],
   "ofreceran": [
@@ -19841,6 +20369,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-54",
       "Artículo 54. Derechos específicos de las personas inter"
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title2",
+      "art-26",
+      "Artículo 26. Garantías comerciales."
     ]
   ],
   "ofreciera": [
@@ -19873,6 +20407,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-28",
       "Artículo 28. Ejercicio del derecho de acceso."
+    ],
+    [
+      "BOE-A-1998-7942",
+      "title3",
+      "art-9",
+      "Artículo 9. De las sanciones y su graduación."
     ]
   ],
   "ofrecerle": [
@@ -20723,6 +21263,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-123",
       "Artículo 123. Infracciones."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title2",
+      "art-24",
+      "Artículo 24. Condiciones de la oferta."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title5",
+      "art-85",
+      "Artículo 85. Colaboración de la iniciativa privada."
+    ],
+    [
+      "BOE-A-2022-13726",
+      "title2",
+      "art-6",
+      "Artículo 6. Reserva de denominaciones."
     ]
   ],
   "oficinales": [
@@ -21061,6 +21619,42 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-77",
       "Artículo 77. Oficinas de farmacia."
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title2",
+      "art-8",
+      "Artículo 8. Definición y funciones."
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title2",
+      "art-14",
+      "Artículo 14. Requisitos estructurales y funcionales."
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title2",
+      "art-42",
+      "Artículo 42. Funciones."
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title2",
+      "art-45",
+      "Artículo 45. Funciones de los servicios de farmacia hos"
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title2",
+      "art-51",
+      "Artículo 51. Atención farmacéutica veterinaria."
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title6",
+      "art-64",
+      "Artículo 64. Clasificación."
     ]
   ],
   "oferte": [
@@ -21177,6 +21771,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-8",
       "Artículo 8. Inscripción de la declaración responsable y"
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title2",
+      "art-21",
+      "Artículo 21. Zonas de gran afluencia turística."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title4",
+      "art-59",
+      "Artículo 59. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-80",
+      "Artículo 80. Protección y fomento de la lactancia mater"
     ]
   ],
   "ofendida": [
@@ -21511,6 +22123,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-86",
       "Artículo 86. Formación para el acogimiento."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title4",
+      "art-48",
+      "Artículo 48. Deporte popular y deporte para todos."
     ]
   ],
   "ofendido": [
@@ -21839,6 +22457,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-141",
       "Artículo 141. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title7",
+      "art-53",
+      "Artículo 53. Infracciones."
     ]
   ],
   "ofertarse": [
@@ -22009,6 +22633,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-54",
       "Artículo 54. Adjudicación de puestos de trabajo al pers"
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title5",
+      "art-73",
+      "Artículo 73. Concepto."
     ]
   ],
   "oficios": [
@@ -22521,6 +23151,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title12",
       "art-327",
       "Artículo 327. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title5",
+      "art-63",
+      "Artículo 63. Concepto."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title7",
+      "art-83",
+      "Artículo 83. Educación, formación y difusión."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-74",
+      "Artículo 74. Bienes del patrimonio etnográfico."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-85",
+      "Artículo 85. Protección y salvaguarda del patrimonio cu"
     ]
   ],
   "ofimaticos": [
@@ -23229,6 +23883,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-12",
       "Artículo 12. Información de bienes, productos y servici"
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title4",
+      "art-56",
+      "Artículo 56. Información."
     ]
   ],
   "ofreciese": [
@@ -23619,6 +24279,36 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-26",
       "Artículo 26. Establecimientos hoteleros."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-164",
+      "Artículo 164. El procedimiento de comunicación previa."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-59",
+      "Artículo 59. Niños, niñas y adolescentes con diversidad"
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title4",
+      "art-54",
+      "Artículo 54. Coordinación, colaboración y cooperación e"
+    ],
+    [
+      "BOE-A-2009-442",
+      "title4",
+      "art-45",
+      "Artículo 45. Del retorno de las personas inmigrantes."
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-44",
+      "Artículo 44. Campañas de sensibilización."
     ]
   ],
   "ofrecerla": [
@@ -23691,6 +24381,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-37",
       "Artículo 37. Prestaciones técnicas de Servicios Sociale"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title5",
+      "art-160",
+      "Artículo 160. Principios de actuación."
     ]
   ],
   "ofrecerseles": [
@@ -24113,6 +24809,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-59",
       "Artículo 59. Infracciones."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title5",
+      "art-60",
+      "Artículo 60. Infracciones."
     ]
   ],
   "off": [
@@ -24759,6 +25467,42 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-110",
       "Artículo 110. Declaración de idoneidad para la adopción"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title2",
+      "art-2-6",
+      "Artículo 2.1-6 Cuota líquida"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-129",
+      "Artículo 129. Selección de la familia acogedora."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-131",
+      "Artículo 131. Valoración de la aptitud para el acogimie"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-147",
+      "Artículo 147. Actuación de la Generalitat en materia de"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-152",
+      "Artículo 152. Tramitación de ofrecimientos de adopción "
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-153",
+      "Artículo 153. Tramitación de ofrecimientos de adopción "
     ]
   ],
   "ofrecerlos": [
@@ -25353,6 +26097,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-31",
       "Artículo 31. Funciones de los cuerpos del subgrupo C1."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title4",
+      "art-31",
+      "Artículo 31. Grupos de clasificación profesional."
     ]
   ],
   "ofendan": [
@@ -25659,6 +26409,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-17",
       "Artículo 17. Áreas funcionales."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "oftalmologica": [
@@ -25769,6 +26525,36 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-30",
       "Artículo 30. Modificación de la Ley 14/2010, de 16 de d"
+    ]
+  ],
+  "ofi": [
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-57",
+      "Artículo 57. Registro de infracciones y sanciones."
+    ]
+  ],
+  "oftalmica": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "ofreciendole": [
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-129",
+      "Artículo 129. Selección de la familia acogedora."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title5",
+      "art-167",
+      "Artículo 167. Actuaciones posteriores a la ejecución de"
     ]
   ]
 };

@@ -2081,6 +2081,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title3",
       "art-28",
       "Artículo 28. Proyectos de gestión de residuos de los co"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "xiphias": [
@@ -2391,6 +2397,22 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "xiloporiasis": [
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-35",
+      "Artículo 3.8-4 Cuota íntegra."
+    ]
+  ],
+  "xilosapr2201": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ]
 };

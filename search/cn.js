@@ -703,6 +703,12 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title6",
       "art-44",
       "Artículo 44. Hecho imponible."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title4",
+      "art-4-8",
+      "Artículo 4.1-8 Determinación del precio básico (Pb) de "
     ]
   ],
   "cnig": [

@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["30"] = {
       "art-5",
       "Artículo 5. Reducción de tarifas eléctricas de consumid"
     ]
+  ],
+  "30mci": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
   ]
 };

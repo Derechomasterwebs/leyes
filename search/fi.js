@@ -40969,6 +40969,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-58-bis",
       "Artículo 58 bis. Adquisición de la vivienda habitual."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title4",
+      "art-76",
+      "Artículo 76. Plazo de conservación de la historia socia"
     ]
   ],
   "firmeza": [
@@ -45793,6 +45799,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-36",
       "Artículo 36. Fomento de la durabilidad de los productos"
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title6",
+      "art-122",
+      "Artículo 122. Laboratorios de diagnóstico."
     ]
   ],
   "fiel": [
@@ -49287,6 +49299,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-110",
       "Artículo 110. Otras formas de vinculación."
+    ],
+    [
+      "BOE-A-2018-3361",
+      "title4",
+      "art-41",
+      "Artículo 41. Transparencia."
     ]
   ],
   "firmado": [
@@ -53745,6 +53763,96 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-66",
       "Artículo 66. Infracciones."
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title1",
+      "art-2",
+      "Artículo 2. Obligaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones específicas."
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title5",
+      "art-32",
+      "Artículo 32. Infracciones."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title3",
+      "art-107",
+      "Artículo 107. Régimen de prestación de trabajo y sucesi"
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title5",
+      "art-63",
+      "Artículo 63. Concepto."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title4",
+      "art-47",
+      "Artículo 47. Ordenanzas municipales."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias municipales."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title2",
+      "art-15",
+      "Artículo 15. Autorizaciones municipales de espectáculos"
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-32",
+      "Artículo 32. Protección del menor."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-34",
+      "Artículo 34. Horario de los establecimientos."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title6",
+      "art-69",
+      "Artículo 69. Prohibiciones."
+    ],
+    [
+      "BOE-A-2018-16344",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de venta ambulante o no sedentaria"
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title2",
+      "art-8",
+      "Artículo 8. Autorizaciones competencia de los ayuntamie"
+    ],
+    [
+      "BOE-A-2009-442",
+      "title4",
+      "art-31",
+      "Artículo 31. Medidas públicas culturales para la integr"
     ]
   ],
   "fijen": [
@@ -54913,6 +55021,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Compatibilidad con otras declaraciones."
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones específicas."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title3",
+      "art-34",
+      "Artículo 34. Protección del menor."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-72",
+      "Artículo 72. Entrada y permanencia de personas menores "
     ]
   ],
   "finalizara": [
@@ -57657,6 +57783,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title8",
       "art-154",
       "Artículo 154. Eficacia temporal y caducidad de la licen"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-94",
+      "Artículo 94. Balance final de la liquidación."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-151",
+      "Artículo 151. Licencia de actividad."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title9",
+      "art-127",
+      "Artículo 127. Actuaciones complementarias."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title4",
+      "art-55",
+      "Artículo 55. Oferta de empleo público."
     ]
   ],
   "finiquito": [
@@ -58285,6 +58435,42 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-33",
       "Artículo 33. Impuesto sobre viviendas vacías."
+    ],
+    [
+      "BOE-A-2021-13685",
+      "title4",
+      "art-64",
+      "Artículo 64. Naturaleza jurídica de las prestaciones ec"
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title3",
+      "art-24",
+      "Artículo 24. Integración del Fondo para la Erradicación"
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title7",
+      "art-82",
+      "Artículo 82. Planes y Fondos de Mejora."
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title7",
+      "art-34",
+      "Artículo 34. Sanciones."
+    ],
+    [
+      "BOE-A-2023-10640",
+      "title2",
+      "art-19",
+      "Artículo 19. Los presupuestos participativos en el ámbi"
+    ],
+    [
+      "BOE-A-2026-9799",
+      "title4",
+      "art-30",
+      "Artículo 30. Complemento por circunstancias extraordina"
     ]
   ],
   "finalizo": [
@@ -58479,6 +58665,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title8",
       "art-125",
       "Artículo 125. Prescripción."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-215",
+      "Artículo 215. Prescripción de las infracciones y sancio"
+    ],
+    [
+      "BOE-A-2018-16344",
+      "title4",
+      "art-21",
+      "Artículo 21. Prescripción de las infracciones y sancion"
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title9",
+      "art-158",
+      "Artículo 158. Prescripción de infracciones."
+    ],
+    [
+      "BOE-A-2026-9799",
+      "title6",
+      "art-55",
+      "Artículo 55. Prescripción."
     ]
   ],
   "firmas": [
@@ -63479,6 +63689,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-16",
       "Artículo 16. Obligaciones y responsabilidad de los Patr"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-58",
+      "Artículo 58. Derechos en situación de vulnerabilidad."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-123",
+      "Artículo 123. Personas menores de edad extranjeras no a"
     ]
   ],
   "financieramente": [
@@ -63757,6 +63979,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-74",
       "Artículo 74. Financiación desde los Fondos Estructurale"
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title6",
+      "art-45",
+      "Artículo 45. Plan Extremeño de Memoria Histórica y Demo"
     ]
   ],
   "firmante": [
@@ -65323,6 +65551,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del Real Decreto 897/2017, de "
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title2",
+      "art-46",
+      "Artículo 46. Créditos extraordinarios y suplementos de "
     ]
   ],
   "financiarse": [
@@ -65997,6 +66231,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-29",
       "Artículo 29. Modificación de la Ley 3/2003, de 13 de fe"
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title6",
+      "art-64",
+      "Artículo 64. Proyectos de Restauración Hidrológico-Fore"
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title2",
+      "art-48",
+      "Artículo 48. Ampliaciones de crédito."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title7",
+      "art-104",
+      "Artículo 104. Fuentes de financiación."
     ]
   ],
   "financie": [
@@ -66293,6 +66545,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-21",
       "Artículo 21. Tipos aplicables a la modalidad de actos j"
+    ],
+    [
+      "BOE-A-2021-13685",
+      "title5",
+      "art-86",
+      "Artículo 86. Gestión de las transferencias de la Admini"
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title9",
+      "art-97",
+      "Artículo 97. Uno por ciento cultural."
     ]
   ],
   "firmara": [
@@ -66871,6 +67135,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-9",
       "Artículo 9. Emisión de los certificados de conformidad."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-47",
+      "Artículo 47. Derecho al informe de alta y otra document"
     ]
   ],
   "fiscalizador": [
@@ -67223,6 +67493,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title8",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-54",
+      "Artículo 54. Funciones del órgano de intervención."
     ]
   ],
   "filosoficas": [
@@ -72721,6 +72997,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-41",
       "Artículo 41. Documentación de los planes de ordenación "
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title6",
+      "art-71",
+      "Artículo 71. Tratamiento de bienes y objetos."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-149",
+      "Artículo 149. Procedimiento de otorgamiento de licencia"
     ]
   ],
   "finalizados": [
@@ -73191,6 +73479,36 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-12",
       "Artículo 12. Participación ciudadana y acceso a la info"
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title3",
+      "art-39",
+      "Artículo 39. Planes de acción comercial y planes direct"
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title7",
+      "art-77",
+      "Artículo 77. Régimen jurídico de los aprovechamientos y"
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title7",
+      "art-84",
+      "Artículo 84. Control de los aprovechamientos."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title9",
+      "art-122",
+      "Artículo 122. Pliego de cargos y audiencia al interesad"
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title2",
+      "art-26",
+      "Artículo 26. Transmisión."
     ]
   ],
   "fiabilidad": [
@@ -77119,6 +77437,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-7",
       "Artículo 7. Medios personales y materiales."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-34",
+      "Artículo 34. Forma de convocatoria."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-66",
+      "Artículo 66. Determinación del resultado del ejercicio."
     ]
   ],
   "fidelizacion": [
@@ -80227,6 +80557,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-37",
       "Artículo 37. Deducciones autonómicas para adquisiciones"
+    ],
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-29",
+      "Artículo 29. Protección de la infancia, la adolescencia"
     ]
   ],
   "filial": [
@@ -81269,6 +81605,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-24",
       "Artículo 24. Herencias, legados y donaciones."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-35",
+      "Artículo 35. Constitución y funcionamiento de la asambl"
     ]
   ],
   "figurado": [
@@ -83171,6 +83513,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-47",
       "Artículo 47. Créditos ampliables."
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title1",
+      "art-4",
+      "Artículo 4. Deducciones autonómicas."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title10",
+      "art-169",
+      "Artículo 169. Comprobación de subvenciones."
     ]
   ],
   "finca": [
@@ -84151,6 +84505,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-41",
       "Artículo 41. Importaciones de sustancias terapéuticas d"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "filantropico": [
@@ -84375,6 +84735,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-544",
       "Artículo 544. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title6",
+      "art-66",
+      "Artículo 66. Condiciones de publicidad."
     ]
   ],
   "fitosanitario": [
@@ -85211,6 +85577,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-18",
       "Artículo 18. Información fitosanitaria."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title5",
+      "art-62",
+      "Artículo 62. Viveros."
     ]
   ],
   "fiscalmente": [
@@ -87239,6 +87611,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title9",
       "art-183",
       "Artículo 183. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-29",
+      "Artículo 29. Socios colaboradores."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title2",
+      "art-21",
+      "Artículo 21. Otras licencias municipales."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title6",
+      "art-80",
+      "Artículo 80. Seguridad y salud laboral."
     ]
   ],
   "finalizada": [
@@ -90217,6 +90607,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-63",
       "Artículo 63. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title8",
+      "art-97",
+      "Artículo 97. Faltas muy graves."
     ]
   ],
   "ficticios": [
@@ -90517,6 +90913,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-26",
       "Artículo 26. Reducción de plazos y otros trámites en ca"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-65",
+      "Artículo 65. Financiaciones que no integran Capital soc"
     ]
   ],
   "fiscalice": [
@@ -90647,6 +91049,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-30",
       "Artículo 30. Presupuestos."
+    ],
+    [
+      "BOE-A-2018-3361",
+      "title4",
+      "art-37",
+      "Artículo 37. Presupuestos y liquidaciones."
     ]
   ],
   "fiador": [
@@ -91361,6 +91769,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-54",
       "Artículo 54. Del procedimiento de control financiero."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title6",
+      "art-114",
+      "Artículo 114. Del procedimiento de control financiero d"
     ]
   ],
   "fijase": [
@@ -91911,6 +92325,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-7",
       "Artículo 7. Bases reguladoras y convocatoria de las sub"
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title5",
+      "art-87",
+      "Artículo 87. Concepto, régimen general y principios de "
     ]
   ],
   "figueres": [
@@ -92109,6 +92529,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-11",
       "Artículo 11. Extinción del carácter de Bien de Interés "
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-91",
+      "Artículo 91. Funciones del órgano de liquidación."
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas propuestas para garantizar la prot"
     ]
   ],
   "fisiologia": [
@@ -93333,6 +93765,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-6",
       "Artículo 6. Procedimiento."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title5",
+      "art-68",
+      "Artículo 68. Adquisición de la condición de personal fu"
     ]
   ],
   "figuracion": [
@@ -93433,6 +93871,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-58-bis",
       "Artículo 58 bis. Adquisición de la vivienda habitual."
+    ],
+    [
+      "BOE-A-2026-9799",
+      "title6",
+      "art-57",
+      "Artículo 57. Medidas provisionales."
     ]
   ],
   "figuraron": [
@@ -93771,6 +94215,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-82",
       "Artículo 82. Adjudicación del haber social y operacione"
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title6",
+      "art-99",
+      "Artículo 99. Competencias."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title6",
+      "art-100",
+      "Artículo 100. Modalidades y ejercicio de la función int"
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title6",
+      "art-102",
+      "Artículo 102. Fiscalización e intervención previa."
     ]
   ],
   "fiscalizaciones": [
@@ -93909,6 +94371,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-53",
       "Artículo 53. Líneas de actuación de transición energéti"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "fibras": [
@@ -94175,6 +94643,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-546-13",
       "Artículo 546-13. Inmisiones ilegítimas."
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "finas": [
@@ -94503,6 +94983,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-538",
       "Artículo 538. Tarifas."
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones específicas."
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title5",
+      "art-32",
+      "Artículo 32. Infracciones."
     ]
   ],
   "filmaciones": [
@@ -95137,6 +95629,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-66",
       "Artículo 66. Jóvenes, medio ambiente y ecología."
+    ],
+    [
+      "BOE-A-2018-3361",
+      "title4",
+      "art-38",
+      "Artículo 38. Fiscalización."
     ]
   ],
   "fibra": [
@@ -95337,6 +95835,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-41",
       "Artículo 41. Contenido del planeamiento."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
     ]
   ],
   "fina": [
@@ -95399,6 +95903,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "filtrado": [
@@ -95497,6 +96007,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-100",
       "Artículo 100. Clasificación de las obras."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "fisiologicas": [
@@ -95685,6 +96201,48 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-41",
       "Artículo 41. Protección de la persona deportista."
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title1",
+      "art-2",
+      "Artículo 2. Obligaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title1",
+      "art-3",
+      "Artículo 3. Medios de transporte."
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title1",
+      "art-10",
+      "Artículo 10. Establecimientos de alojamiento."
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title2",
+      "art-20",
+      "Artículo 20. Criaderos y establecimientos de venta."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title3",
+      "art-44",
+      "Artículo 44. Condiciones generales de bienestar."
+    ],
+    [
+      "BOE-A-2022-13726",
+      "title4",
+      "art-24",
+      "Artículo 24. Publicidad de los servicios deportivos."
     ]
   ],
   "fitogeneticos": [
@@ -96507,6 +97065,42 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-36",
       "Artículo 36. Las enseñanzas artísticas."
+    ],
+    [
+      "BOE-A-2021-13685",
+      "title2",
+      "art-15",
+      "Artículo 15. Determinación de la capacidad económica."
+    ],
+    [
+      "BOE-A-2021-13685",
+      "title5",
+      "art-84",
+      "Artículo 84. Fuentes de financiación."
+    ],
+    [
+      "BOE-A-2021-13685",
+      "title5",
+      "art-86",
+      "Artículo 86. Gestión de las transferencias de la Admini"
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title2",
+      "art-50",
+      "Artículo 50. Generaciones de crédito y anulaciones."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title7",
+      "art-104",
+      "Artículo 104. Fuentes de financiación."
+    ],
+    [
+      "BOE-A-2026-9799",
+      "title4",
+      "art-24",
+      "Artículo 24. Determinación de los ingresos."
     ]
   ],
   "fisionables": [
@@ -96919,6 +97513,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-44",
       "Artículo 44. Publicidad de los informes."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title6",
+      "art-101",
+      "Artículo 101. No sujeción a fiscalización previa."
     ]
   ],
   "fideicomisos": [
@@ -98085,6 +98685,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-9",
       "Artículo 9. Cooperación con las Administraciones públic"
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title5",
+      "art-67",
+      "Artículo 67. Información sobre la cuantía de la reducci"
     ]
   ],
   "fitosanidad": [
@@ -99415,6 +100021,36 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-97",
       "Artículo 97. Modificación de la tasa por la gestión téc"
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title3",
+      "art-23",
+      "Artículo 23. Actuaciones concertadas."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title5",
+      "art-58",
+      "Artículo 58. Obligaciones de los titulares."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title5",
+      "art-60",
+      "Artículo 60. Uso de plaguicidas."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title6",
+      "art-69",
+      "Artículo 69. Consorcios y Convenios de reforestación y/"
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title6",
+      "art-71",
+      "Artículo 71. Declaración."
     ]
   ],
   "fiae": [
@@ -99513,6 +100149,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-62",
       "Artículo 62. Integración de la perspectiva de género en"
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title6",
+      "art-66",
+      "Artículo 66. Disposiciones generales."
     ]
   ],
   "financial": [
@@ -100343,6 +100985,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-47",
       "Artículo 47. Eliminación de residuos."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title5",
+      "art-62",
+      "Artículo 62. Viveros."
     ]
   ],
   "ficticia": [
@@ -100619,6 +101267,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-25",
       "Artículo 25. Presentación de las solicitudes."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-38",
+      "Artículo 38. Acta de la Asamblea general."
     ]
   ],
   "fijarlas": [
@@ -101437,6 +102091,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title8",
       "art-58",
       "Artículo 58. Del Tesorero."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-34",
+      "Artículo 34. Forma de convocatoria."
     ]
   ],
   "figuradas": [
@@ -101477,6 +102137,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-8",
       "Artículo 8. Formalización de los contratos alimentarios"
+    ],
+    [
+      "BOE-A-2026-9799",
+      "title3",
+      "art-18",
+      "Artículo 18. Itinerario de inclusión."
     ]
   ],
   "filmadas": [
@@ -101741,6 +102407,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title10",
       "art-96",
       "Artículo 96. Composición."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title2",
+      "art-40",
+      "Artículo 40. Compromisos de gasto de carácter plurianua"
     ]
   ],
   "fidedignamente": [
@@ -102377,6 +103049,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-81",
       "Artículo 81. Liquidación, nombramiento y atribuciones d"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-92",
+      "Artículo 92. Intervención de la liquidación."
     ]
   ],
   "fila": [
@@ -102913,6 +103591,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-106",
       "Artículo 106. Atención temprana."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title1",
+      "art-7",
+      "Artículo 7. Régimen de incompatibilidades."
     ]
   ],
   "firmarlas": [
@@ -103215,6 +103905,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title12",
       "art-289",
       "Art. 289."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title4",
+      "art-76",
+      "Artículo 76. Plazo de conservación de la historia socia"
     ]
   ],
   "fideicomisarios": [
@@ -103889,6 +104585,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-30",
       "Artículo 30. Comisión de Cuidados."
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title1",
+      "art-4",
+      "Artículo 4. Deducciones autonómicas."
     ]
   ],
   "filantropicas": [
@@ -103937,6 +104639,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-17",
       "Artículo 17. Toma de muestras."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-45",
+      "Artículo 3.10-4 Cuota íntegra."
     ]
   ],
   "filtrara": [
@@ -104035,6 +104743,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-622-20",
       "Artículo 622-40. Fundamento."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-93",
+      "Artículo 93. Adjudicación del haber social."
     ]
   ],
   "filipinas": [
@@ -104707,6 +105421,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
     ]
   ],
   "figurare": [
@@ -105463,6 +106183,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-16",
       "Artículo 16. Defectos específicos importantes de los co"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "fig": [
@@ -105711,6 +106437,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-9",
       "Artículo 9. Definición del buen estado ambiental."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title5",
+      "art-40",
+      "Artículo 40. Transformaciones con fines agrícolas."
     ]
   ],
   "finola": [
@@ -105827,6 +106559,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
     ]
   ],
   "fito": [
@@ -105943,6 +106681,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-47",
       "Artículo 47. Competencias de los Ayuntamientos."
+    ],
+    [
+      "BOE-A-2022-13726",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos de las personas usuarias de servic"
+    ],
+    [
+      "BOE-A-2022-13726",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas profesionales "
     ]
   ],
   "filmografico": [
@@ -105951,6 +106701,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-59",
       "Artículo 59. Cultura."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-34",
+      "Artículo 34. Promoción de una cultura inclusiva."
     ]
   ],
   "fiscalizarlo": [
@@ -106023,6 +106779,150 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-29",
       "Artículo 29. Deberes de las personas propietarias de su"
+    ]
+  ],
+  "finali": [
+    [
+      "BOE-A-2006-1246",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ]
+  ],
+  "ficios": [
+    [
+      "BOE-A-2006-1246",
+      "title2",
+      "art-23",
+      "Artículo 23. Autorizaciones autonómicas."
+    ]
+  ],
+  "fies": [
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-35",
+      "Artículo 35. Competencia municipal sobre horarios."
+    ]
+  ],
+  "fibrosis": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ]
+  ],
+  "fish": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "fibrina": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "fibroscopia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "fistula": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "fibrinolisis": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "fiducial": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "fistulografia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "fibrosopio": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "fistulas": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "fiv": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "fijadores": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
+    ]
+  ],
+  "fitoparasito": [
+    [
+      "BOE-A-1995-19108",
+      "title5",
+      "art-60",
+      "Artículo 60. Uso de plaguicidas."
+    ]
+  ],
+  "finances": [
+    [
+      "BOE-A-1998-8202",
+      "title2",
+      "art-14",
+      "Artículo 14. Actos jurídicos documentados."
+    ]
+  ],
+  "filoparental": [
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-114",
+      "Artículo 114. Plan de protección."
     ]
   ]
 };

@@ -50,5 +50,13 @@ window.BOE_SEARCH_SHARDS["dh"] = {
       "art-5",
       "Artículo 5. Precio unitario para la financiación de los"
     ]
+  ],
+  "dhea": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
   ]
 };

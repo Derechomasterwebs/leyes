@@ -6507,6 +6507,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-30",
       "Artículo 30. Facultades de los cargos de la organizació"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title9",
+      "art-141",
+      "Artículo 141. Servicios especiales."
     ]
   ],
   "elaborando": [
@@ -6941,6 +6947,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-31",
       "Artículo 31. Causas de inadmisión."
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-5",
+      "Artículo 5. De las competencias de la Generalitat."
     ]
   ],
   "elaboracion": [
@@ -17173,6 +17185,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-7",
       "Artículo 7. Confidencialidad."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title8",
+      "art-141",
+      "Artículo 141. Actuaciones de inspección."
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title4",
+      "art-28",
+      "Artículo 28. Planes de emergencia de eventos especiales"
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title2",
+      "art-12",
+      "Artículo 12. Derechos de las personas profesionales de "
+    ],
+    [
+      "BOE-A-2022-13726",
+      "title4",
+      "art-24",
+      "Artículo 24. Publicidad de los servicios deportivos."
     ]
   ],
   "eliminar": [
@@ -27661,6 +27697,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-24",
       "Artículo 24. Baja obligatoria."
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title5",
+      "art-32",
+      "Artículo 32. Infracciones."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-20",
+      "Artículo 20. Baja de la persona socia."
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title7",
+      "art-33",
+      "Artículo 33. Infracciones."
     ]
   ],
   "elegiran": [
@@ -28215,6 +28269,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-102",
       "Artículo 102. Régimen jurídico."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-56",
+      "Artículo 56. Del comité de recursos: funciones y compos"
+    ],
+    [
+      "BOE-A-2018-3361",
+      "title3",
+      "art-30",
+      "Artículo 30. Junta Electoral."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title8",
+      "art-170",
+      "Artículo 170. Composición."
     ]
   ],
   "electorales": [
@@ -29731,6 +29803,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-56-ter",
       "Artículo 56 ter. Medidas de conservación."
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title4",
+      "art-28",
+      "Artículo 28. Planes de emergencia de eventos especiales"
     ]
   ],
   "electoral": [
@@ -34073,6 +34151,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title8",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-22",
+      "Artículo 22. Derechos de los socios."
+    ],
+    [
+      "BOE-A-2018-3361",
+      "title3",
+      "art-26",
+      "Artículo 26. Electorado."
     ]
   ],
   "elige": [
@@ -36403,6 +36493,60 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title9",
       "art-164",
       "Artículo 164. Personas responsables."
+    ],
+    [
+      "BOE-A-2022-7004",
+      "title9",
+      "art-40",
+      "Artículo 40. Plan Anual Normativo."
+    ],
+    [
+      "BOE-A-2022-7004",
+      "title9",
+      "art-41",
+      "Artículo 41. Evaluación normativa y adaptación a los pr"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title8",
+      "art-185",
+      "Artículo 185. Personas y entidades responsables."
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title2",
+      "art-12",
+      "Artículo 12. Conselleria competente en materia de prote"
+    ],
+    [
+      "BOE-A-2018-98",
+      "title2",
+      "art-9",
+      "Artículo 9. Convocatoria."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title3",
+      "art-45",
+      "Artículo 45. Armamento."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-150",
+      "Artículo 150. Adopción abierta."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title2",
+      "art-26",
+      "Artículo 26. De los informes."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title9",
+      "art-165",
+      "Artículo 165. Efectos y reingreso al servicio activo en"
     ]
   ],
   "eluda": [
@@ -38623,6 +38767,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-39",
       "Artículo 39. Organización, funcionamiento y mandato del"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-53",
+      "Artículo 53. Del órgano de intervención: nombramiento y"
+    ],
+    [
+      "BOE-A-2018-3361",
+      "title2",
+      "art-17",
+      "Artículo 17. La Presidencia."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title8",
+      "art-95",
+      "Artículo 95. Órganos competentes."
+    ],
+    [
+      "BOE-A-1991-9614",
+      "title2",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "els": [
@@ -41577,6 +41745,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-19",
       "Artículo 19. Derechos de los socios y socias."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-22",
+      "Artículo 22. Derechos de los socios."
     ]
   ],
   "elevaran": [
@@ -43311,6 +43485,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-50",
       "Artículo 50. Pérdida de la condición de miembro del Ple"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title4",
+      "art-50",
+      "Artículo 50. Modificación de la adscripción orgánica de"
     ]
   ],
   "elija": [
@@ -43637,6 +43817,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-156",
       "Artículo 156. Actuaciones integradas."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-35",
+      "Artículo 35. Constitución y funcionamiento de la asambl"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title3",
+      "art-11",
+      "Artículo 11. Garantía de no demora en la asistencia."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-55",
+      "Artículo 55. Derechos relacionados con el nacimiento y "
     ]
   ],
   "electivos": [
@@ -44209,6 +44407,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title9",
       "art-115",
       "Artículo 115. Servicios especiales."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title2",
+      "art-10",
+      "Artículo 10. La Comissió Intersectorial de l’Ocupació P"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title2",
+      "art-13",
+      "Artículo 13. Composición del Consell Assessor de la Fun"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title9",
+      "art-141",
+      "Artículo 141. Servicios especiales."
     ]
   ],
   "elaborarlo": [
@@ -44253,6 +44469,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title12",
       "art-107",
       "Artículo 107. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-116",
+      "Artículo 116. Revisión del plan de protección."
     ]
   ],
   "eliminadas": [
@@ -44333,6 +44555,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-41",
       "Artículo 41. Criterios de intervención."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title6",
+      "art-45",
+      "Artículo 45. Criterios de intervención en bienes inmueb"
     ]
   ],
   "elementales": [
@@ -44545,6 +44773,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-26",
       "Artículo 26. Establecimientos hoteleros."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title14",
+      "art-14-12",
+      "Artículo 14.2-5 Cuota íntegra."
     ]
   ],
   "electrica": [
@@ -46561,6 +46795,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-50",
       "Artículo 50. Intervenciones arqueológicas."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-57",
+      "Artículo 57. Definición y clasificación de las activida"
     ]
   ],
   "eludan": [
@@ -46955,6 +47195,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-254",
       "Artículo 254. Órdenes de ejecución."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-84",
+      "Artículo 84. Transformación de cooperativas en otras so"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title5",
+      "art-139",
+      "Artículo 139. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-155",
+      "Artículo 155. Actos promovidos por Administraciones Púb"
     ]
   ],
   "elegidas": [
@@ -47437,6 +47695,66 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-62",
       "Artículo 62. Designación, nombramiento y cese de las pe"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-53",
+      "Artículo 53. Del órgano de intervención: nombramiento y"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title3",
+      "art-130",
+      "Artículo 130. Sujetos, objeto y ámbito."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title5",
+      "art-69",
+      "Artículo 69. Temporada de rebajas."
+    ],
+    [
+      "BOE-A-2018-3361",
+      "title2",
+      "art-15",
+      "Artículo 15. El Pleno."
+    ],
+    [
+      "BOE-A-2018-3361",
+      "title2",
+      "art-20",
+      "Artículo 20. Pérdida de la condición de miembro del Ple"
+    ],
+    [
+      "BOE-A-2018-3361",
+      "title3",
+      "art-29",
+      "Artículo 29. Convocatoria."
+    ],
+    [
+      "BOE-A-2018-3361",
+      "title3",
+      "art-30",
+      "Artículo 30. Junta Electoral."
+    ],
+    [
+      "BOE-A-2018-3361",
+      "title3",
+      "art-35",
+      "Artículo 35. Gobierno en funciones."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title4",
+      "art-50",
+      "Artículo 50. Modificación de la adscripción orgánica de"
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title5",
+      "art-65",
+      "Artículo 65. Órganos de gobierno y representación."
     ]
   ],
   "elevados": [
@@ -48087,6 +48405,42 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-17",
       "Artículo 17. Procedimiento de elaboración, aprobación y"
+    ],
+    [
+      "BOE-A-2009-7196",
+      "title4",
+      "art-19",
+      "Artículo 19. Atribuciones del Pleno."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title2",
+      "art-24",
+      "Artículo 24. Condiciones de la oferta."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-10",
+      "Artículo 10. Planes municipales de movilidad."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title3",
+      "art-86",
+      "Artículo 86. Logística urbana."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title6",
+      "art-118",
+      "Artículo 118. Programa Anual de Controles Financieros E"
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title6",
+      "art-123-quinquies",
+      "Artículo 123 quinquies. Informes de supervisión continu"
     ]
   ],
   "elevando": [
@@ -48487,6 +48841,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-26",
       "Artículo 26. Constitución del pleno de la cámara."
+    ],
+    [
+      "BOE-A-2018-3361",
+      "title3",
+      "art-30",
+      "Artículo 30. Junta Electoral."
+    ],
+    [
+      "BOE-A-2018-3361",
+      "title3",
+      "art-34",
+      "Artículo 34. Toma de posesión y elecciones de segundo g"
     ]
   ],
   "electo": [
@@ -48843,6 +49209,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-15",
       "Artículo 15. Proclamación de electos."
+    ],
+    [
+      "BOE-A-2022-7004",
+      "title2",
+      "art-2",
+      "Artículo 2. Elección y nombramiento."
     ]
   ],
   "eliminatorias": [
@@ -49123,6 +49495,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-24",
       "Artículo 24. Transportes y movilidad."
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title1",
+      "art-4",
+      "Artículo 4. Deducciones autonómicas."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title3",
+      "art-87",
+      "Artículo 87. Administrador de infraestructuras de trans"
     ]
   ],
   "electrico": [
@@ -51139,6 +51523,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-3-ter",
       "Artículo 3 ter. Obligaciones específicas de los poseedo"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-81",
+      "Artículo 81. Calidad nutricional de los menús infantile"
     ]
   ],
   "elevaciones": [
@@ -51613,6 +52003,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-4",
       "Artículo 4. Fines de la actuación administrativa."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title3",
+      "art-11-bis",
+      "Artículo 11 bis. Garantía de universalidad y accesibili"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-59-quater",
+      "Artículo 59 quater. Medidas del sistema público sanitar"
     ]
   ],
   "elegibilidad": [
@@ -52329,6 +52731,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-12",
       "Artículo 12. Entornos de experimentación regulatoria."
+    ],
+    [
+      "BOE-A-2018-3361",
+      "title2",
+      "art-20",
+      "Artículo 20. Pérdida de la condición de miembro del Ple"
     ]
   ],
   "elusion": [
@@ -52951,6 +53359,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-29",
       "Artículo 29. Consejería competente en materia de emerge"
+    ],
+    [
+      "BOE-A-2022-7004",
+      "title9",
+      "art-40",
+      "Artículo 40. Plan Anual Normativo."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title3",
+      "art-91",
+      "Artículo 91. Derecho de uso de capacidad en infraestruc"
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title2",
+      "art-25",
+      "Artículo 25. Espacios vulnerables."
     ]
   ],
   "eliminarse": [
@@ -53507,6 +53933,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
     ]
   ],
   "electricamente": [
@@ -54617,6 +55049,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title3",
+      "art-25",
+      "Artículo 25. Elementos contrarios a la Memoria Históric"
     ]
   ],
   "eliminado": [
@@ -54829,6 +55267,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-2-ter",
       "Artículo 2 ter. Compensaciones por tala de arbolado."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-30",
+      "Artículo 3.7-5 Cuota íntegra."
     ]
   ],
   "elor": [
@@ -55089,6 +55533,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-41",
       "Artículo 41. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title14",
+      "art-14-9",
+      "Artículo 14.2-2 Exenciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title14",
+      "art-14-33",
+      "Artículo 14.5-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2022-13726",
+      "title2",
+      "art-7",
+      "Artículo 7. Monitor deportivo o monitora deportiva."
     ]
   ],
   "electromecanicos": [
@@ -55309,6 +55771,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-86",
       "Artículo 86. Actuaciones para la promoción del derecho "
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-54",
+      "Artículo 54. Derechos en relación con el medio ambiente"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-56",
+      "Artículo 56. Espacios y zonas de juego, deportivas y re"
     ]
   ],
   "elevarle": [
@@ -55391,6 +55865,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-4",
       "Artículo 4. Contenido mínimo de las bases."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title4",
+      "art-61",
+      "Artículo 61. Sistema de promoción."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title4",
+      "art-65",
+      "Artículo 65. Sistema de provisión."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title5",
+      "art-65",
+      "Artículo 65. Sistemas selectivos."
     ]
   ],
   "elaborandose": [
@@ -55575,6 +56067,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-88",
+      "Artículo 88. Reactivación de la sociedad."
     ]
   ],
   "electrodomesticos": [
@@ -56459,6 +56957,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-7",
       "Artículo 7. Acreditación de los requisitos."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title2",
+      "art-17",
+      "Artículo 17. Categorías de los bienes inmateriales."
     ]
   ],
   "electromovilidad": [
@@ -56519,6 +57023,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-12",
       "Artículo 12. Transparencia en materia de planificación "
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title4",
+      "art-27",
+      "Artículo 27. Los planes de autoprotección."
     ]
   ],
   "eligiendo": [
@@ -56703,6 +57213,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title12",
       "art-327",
       "Artículo 327. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title8",
+      "art-189",
+      "Artículo 189. Infracciones muy graves."
     ]
   ],
   "elite": [
@@ -56723,6 +57239,66 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-30",
       "Artículo 30. Deportes."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title11",
+      "art-11-28",
+      "Artículo 11.5-6 Cuota líquida."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-70",
+      "Artículo 70. Protección frente a prácticas deportivas d"
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title1",
+      "art-3",
+      "Artículo 3. Líneas generales de actuación."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title2",
+      "art-8",
+      "Artículo 8. El Consell Valencià de l’Esport."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title3",
+      "art-12",
+      "Artículo 12. Los deportistas de élite de la Comunitat V"
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title3",
+      "art-17",
+      "Artículo 17. Medidas de protección y apoyo a los deport"
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title4",
+      "art-36",
+      "Artículo 36. La iniciación al rendimiento deportivo."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title4",
+      "art-38",
+      "Artículo 38. Las selecciones deportivas de la Comunitat"
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title4",
+      "art-41",
+      "Artículo 41. Los servicios de apoyo al deportista."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title5",
+      "art-66",
+      "Artículo 66. Funciones."
     ]
   ],
   "elipsoide": [
@@ -57465,6 +58041,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-74",
       "Artículo 74. Intervenciones en bienes inmuebles."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-43",
+      "Artículo 43. Criterios generales de intervención sobre "
     ]
   ],
   "elaboradoras": [
@@ -57657,6 +58239,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-9",
       "Artículo 9. Extensión de las redes de distribución."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-41",
+      "Artículo 41. Subsanación."
     ]
   ],
   "electrotecnica": [
@@ -57731,6 +58319,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-3",
       "Artículo 3. Instalaciones eléctricas."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "elenco": [
@@ -57867,6 +58461,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2018-3361",
+      "title2",
+      "art-20",
+      "Artículo 20. Pérdida de la condición de miembro del Ple"
     ]
   ],
   "elche": [
@@ -58205,6 +58805,48 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-123",
       "Artículo 123. Infracciones."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title3",
+      "art-107",
+      "Artículo 107. Régimen de prestación de trabajo y sucesi"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title5",
+      "art-139",
+      "Artículo 139. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2018-3361",
+      "title2",
+      "art-15",
+      "Artículo 15. El Pleno."
+    ],
+    [
+      "BOE-A-2018-3361",
+      "title3",
+      "art-25",
+      "Artículo 25. Censo electoral."
+    ],
+    [
+      "BOE-A-2018-3361",
+      "title3",
+      "art-30",
+      "Artículo 30. Junta Electoral."
+    ],
+    [
+      "BOE-A-2018-3361",
+      "title3",
+      "art-31",
+      "Artículo 31. Ejercicio del derecho de voto."
+    ],
+    [
+      "BOE-A-2018-3361",
+      "title3",
+      "art-33",
+      "Artículo 33. Desarrollo de las elecciones."
     ]
   ],
   "elisa": [
@@ -58255,6 +58897,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-105",
       "Artículo 105. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-30",
+      "Artículo 3.7-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
     ]
   ],
   "electroforesis": [
@@ -58263,6 +58923,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title11",
       "art-58",
       "Artículo 58. Cuantías."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "electorado": [
@@ -58307,6 +58973,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-21",
       "Artículo 21. Apertura y convocatoria del proceso electo"
+    ],
+    [
+      "BOE-A-2018-3361",
+      "title3",
+      "art-26",
+      "Artículo 26. Electorado."
     ]
   ],
   "elimina": [
@@ -58483,6 +59155,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-89",
       "Artículo 89. Modificación del Decreto 20/2019, de 15 de"
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title5",
+      "art-62",
+      "Artículo 62. Disponibilidad de existencias."
     ]
   ],
   "eligio": [
@@ -58497,6 +59175,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-92",
       "Artículo 92. Composición y duración del mandato."
+    ],
+    [
+      "BOE-A-2018-16341",
+      "title5",
+      "art-20",
+      "Artículo 20. Miembros de los órganos colegiados."
     ]
   ],
   "electrogenos": [
@@ -58585,6 +59269,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-25",
       "Artículo 25. Retirada de símbolos, leyendas y menciones"
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title3",
+      "art-25",
+      "Artículo 25. Elementos contrarios a la Memoria Históric"
     ]
   ],
   "eludirlo": [
@@ -59099,6 +59789,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-19",
       "Artículo 19. Determinación de los proyectos a financiar"
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title8",
+      "art-159",
+      "Artículo 159. Resolución."
     ]
   ],
   "elevador": [
@@ -59241,6 +59937,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "electron": [
@@ -59599,6 +60301,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-48",
       "Artículo 48. Requisitos específicos de la autorización "
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
     ]
   ],
   "elsa": [
@@ -59743,6 +60451,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-38",
       "Artículo 38. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title4",
+      "art-134",
+      "Artículo 134. Normas comunes: Uniones, federaciones y c"
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title4",
+      "art-51",
+      "Artículo 51. Infracciones graves."
     ]
   ],
   "electrovalvulas": [
@@ -59865,6 +60585,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-8",
       "Artículo 8. Estado de salud de los buceadores."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "elt": [
@@ -60335,6 +61061,134 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-26",
       "Artículo 26. Medios prohibidos de caza y de control de "
+    ]
+  ],
+  "elec": [
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-48",
+      "Artículo 48. Infracciones graves."
+    ]
+  ],
+  "elucion": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "electrocoagulacion": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "electrofisiologico": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "elispost": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "electroestimulacion": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "electromiografia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "elastasa": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "electrooculograma": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "electrodiagnostico": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "electroretinograma": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "electronistagmografia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "electrococleografia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "electroencefalograma": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "elastografia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "electroporacion": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ]
 };

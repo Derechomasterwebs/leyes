@@ -6323,6 +6323,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-74",
       "Artículo 74. Retirada de armas o medios."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title8",
+      "art-186",
+      "Artículo 186. Reglas para determinar la cuantía de las "
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title9",
+      "art-96",
+      "Artículo 96. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title8",
+      "art-128",
+      "Artículo 128. Sanciones por infracciones muy graves."
     ]
   ],
   "agencias": [
@@ -9447,6 +9465,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-122",
       "Artículo 122. Entes para la Gestión del Planeamiento."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title2",
+      "art-22",
+      "Artículo 22. Zonas básicas de servicios sociales."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title2",
+      "art-23",
+      "Artículo 23. Áreas de servicios sociales."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title4",
+      "art-70",
+      "Artículo 70. Actuaciones ante situaciones de urgencia y"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title4",
+      "art-40",
+      "Artículo 40. Agrupación de puestos de trabajo (APT)."
     ]
   ],
   "agroalimentaria": [
@@ -10513,6 +10555,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-50",
       "Artículo 50. Régimen del suelo rústico de protección or"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-65",
+      "Artículo 65. Deberes y limitaciones de las personas pro"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-67",
+      "Artículo 67. Usos y actividades en suelo rústico."
     ]
   ],
   "agregados": [
@@ -11145,6 +11199,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-7",
       "Artículo 7. Observatorio de la Infancia y la Adolescenc"
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title4",
+      "art-20",
+      "Artículo 20. Colaboración con las entidades financieras"
     ]
   ],
   "agroalimentario": [
@@ -11813,6 +11873,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-58",
       "Artículo 58. Fomento de la investigación, desarrollo e "
+    ],
+    [
+      "BOE-A-1991-9614",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1991-9614",
+      "title2",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1991-9614",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1991-9614",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "agrario": [
@@ -14465,6 +14549,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-52",
       "Artículo 52. Apoyo a la mejora de la posición de los ag"
+    ],
+    [
+      "BOE-A-2021-21113",
+      "title1",
+      "art-6",
+      "Artículo 6. Composición y funcionamiento de la Mesa de "
+    ],
+    [
+      "BOE-A-1991-9614",
+      "title2",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "agricola": [
@@ -15561,6 +15657,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-79",
       "Artículo 79. Documentación específica de los Planes Par"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title4",
+      "art-133",
+      "Artículo 133. Uniones, federaciones y confederaciones."
     ]
   ],
   "agilidad": [
@@ -16157,6 +16259,36 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title6",
+      "art-84",
+      "Artículo 84. Compromiso de calidad con los ciudadanos."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title4",
+      "art-53",
+      "Artículo 53. Principios del sistema de selección."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title8",
+      "art-94",
+      "Artículo 94. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title5",
+      "art-60",
+      "Artículo 60. Principios de la selección."
     ]
   ],
   "agrupen": [
@@ -16753,6 +16885,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-116",
       "Artículo 116. Medidas especiales de promoción cooperati"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title3",
+      "art-111",
+      "Artículo 111. Sujetos, objeto y ámbito."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title4",
+      "art-133",
+      "Artículo 133. Uniones, federaciones y confederaciones."
+    ],
+    [
+      "BOE-A-2022-7004",
+      "title9",
+      "art-47",
+      "Artículo 47. Información pública y audiencia en el ejer"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-26",
+      "Artículo 26. Iniciativa de los municipios."
     ]
   ],
   "agoten": [
@@ -17079,6 +17235,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-48",
       "Artículo 48. Selección del personal funcionario interin"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title13",
+      "art-13",
+      "Artículo 13. 1-1 Hecho imponible."
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-36",
+      "Artículo 36. Prestaciones económicas individualizadas."
     ]
   ],
   "agrupaciones": [
@@ -18277,6 +18445,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-8",
       "Artículo 8. Pérdida de la calificación de empresa de in"
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title5",
+      "art-36",
+      "Artículo 36. Consolidación demanial de montes públicos."
     ]
   ],
   "agrupacion": [
@@ -21195,6 +21369,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-56-ter",
       "Artículo 56 ter. Medidas de conservación."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title2",
+      "art-24",
+      "Artículo 24. Departamentos de servicios sociales."
     ]
   ],
   "agregada": [
@@ -22713,6 +22893,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-14",
       "Artículo 14. Elementos de cuantificación de las tasas."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title1",
+      "art-1-16",
+      "Artículo 1.3-7 Elementos cuantitativos de la tasa."
     ]
   ],
   "agravamiento": [
@@ -22901,6 +23087,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-177",
       "Artículo 177. Indicadores de riesgo."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios rectores."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title4",
+      "art-70",
+      "Artículo 70. Actuaciones ante situaciones de urgencia y"
     ]
   ],
   "agrupados": [
@@ -23779,6 +23977,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Población de los Concejos."
+    ],
+    [
+      "BOE-A-1993-31103",
+      "title2",
+      "art-5",
+      "Artículo 5. Vertidos prohibidos."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title2",
+      "art-16",
+      "Artículo 16. Categorías de los bienes muebles."
+    ],
+    [
+      "BOE-A-2018-16344",
+      "title2",
+      "art-12",
+      "Artículo 12. Zona habilitada para el mercadillo."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title2",
+      "art-29",
+      "Artículo 29. Competencias de los municipios."
     ]
   ],
   "agiles": [
@@ -23967,6 +24189,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-51",
       "Artículo 51. Derecho al error administrativo."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos de las personas usuarias de los s"
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title4",
+      "art-51",
+      "Artículo 51. Coordinación, colaboración y cooperación e"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title3",
+      "art-18",
+      "Artículo 18. Personal funcionario interino."
     ]
   ],
   "agregadas": [
@@ -24403,6 +24643,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-42",
       "Artículo 42. Indemnizaciones y ayudas."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title6",
+      "art-98",
+      "Artículo 98. Principios de actuación."
     ]
   ],
   "agrupa": [
@@ -24579,6 +24825,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-105",
       "Artículo 105. Prevención y detección de trastornos del "
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title4",
+      "art-28",
+      "Artículo 28. Cuerpos y escalas de la Administración de "
     ]
   ],
   "agenda": [
@@ -27941,6 +28193,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-108",
       "Artículo 108. Cooperativas de segundo o ulterior grado."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title4",
+      "art-21",
+      "Artículo 21. Concepto de salud pública."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title10",
+      "art-168",
+      "Artículo 168. Concesión directa."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title4",
+      "art-32",
+      "Artículo 32. Cuerpos generales y cuerpos especiales de "
     ]
   ],
   "agricultores": [
@@ -29095,6 +29365,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Situación de especial vulnerabilidad en mat"
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title1",
+      "art-4",
+      "Artículo 4. Deducciones autonómicas."
     ]
   ],
   "agresiones": [
@@ -29451,6 +29727,90 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-117",
       "Artículo 117. Formación y protocolo de atención policia"
+    ],
+    [
+      "BOE-A-2011-6650",
+      "title5",
+      "art-33",
+      "Artículo 33. De la salud ambiental."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-59",
+      "Artículo 59. Salud escolar."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title9",
+      "art-98",
+      "Artículo 98. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title9",
+      "art-99",
+      "Artículo 99. Competencia sancionadora, excepto en mater"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title9",
+      "art-99-bis",
+      "Artículo 99 bis. Competencia para sancionar las infracc"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title9",
+      "art-100-bis",
+      "Artículo 100 bis. Infracciones leves en materia de agre"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title9",
+      "art-101-bis",
+      "Artículo 101 bis. Infracciones graves en materia de agr"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title9",
+      "art-102-bis",
+      "Artículo 102 bis. Infracciones muy graves en materia de"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title9",
+      "art-103",
+      "Artículo 103. Sanciones."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title3",
+      "art-35",
+      "Artículo 35. Asociación de municipios."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title2",
+      "art-12",
+      "Artículo 12. Derechos de las personas profesionales de "
+    ],
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-41",
+      "Artículo 41. Atención a las víctimas."
     ]
   ],
   "agotaren": [
@@ -29767,6 +30127,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-71",
       "Artículo 71. Fondo de Formación y Sostenibilidad."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title9",
+      "art-160",
+      "Artículo 160. Excedencia forzosa."
     ]
   ],
   "agresion": [
@@ -30183,6 +30549,60 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-64",
       "Artículo 64. Criterios generales."
+    ],
+    [
+      "BOE-A-2021-430",
+      "title3",
+      "art-16",
+      "Artículo 16. Suspensión y pérdida de la condición de un"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-44",
+      "Artículo 44. Derecho a la libre elección de médico y ce"
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title9",
+      "art-140",
+      "Artículo 140. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title10",
+      "art-170",
+      "Artículo 170. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios y derechos reconocidos."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-21",
+      "Artículo 21. Acciones en materia de diversidad sexual, "
+    ],
+    [
+      "BOE-A-2019-281",
+      "title4",
+      "art-56",
+      "Artículo 56. Derecho de admisión."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title8",
+      "art-124",
+      "Artículo 124. Infracciones muy graves."
     ]
   ],
   "agrupado": [
@@ -30505,6 +30925,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title11",
       "art-152",
       "Artículo 152. Proceso de negociación."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-103",
+      "Artículo 103. Declaración de riesgo."
     ]
   ],
   "agregarla": [
@@ -30949,6 +31375,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-23",
       "Artículo 23. Mapas estratégicos de ruido y planes de ac"
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title3",
+      "art-38",
+      "Artículo 38. Venta de entradas."
     ]
   ],
   "agregar": [
@@ -31053,6 +31485,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-113",
       "Artículo 113. Participaciones significativas."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title7",
+      "art-136",
+      "Artículo 136. Formación y remisión de la Cuenta General"
     ]
   ],
   "agravar": [
@@ -31735,6 +32173,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-27",
       "Artículo 27. Expropiación."
+    ],
+    [
+      "BOE-A-2021-526",
+      "title2",
+      "art-18",
+      "Artículo 18. Finalidad de la autorización ambiental uni"
+    ],
+    [
+      "BOE-A-2021-526",
+      "title2",
+      "art-39",
+      "Artículo 39. Finalidad de la licencia de actividad clas"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title11",
+      "art-186",
+      "Artículo 186. Mesas de negociación."
     ]
   ],
   "agregaciones": [
@@ -31797,6 +32253,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-41",
       "Artículo 41. Contenido del planeamiento."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-53",
+      "Artículo 53. Autorización de obras e intervenciones."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title6",
+      "art-48",
+      "Artículo 48. Planes especiales de protección en bienes "
     ]
   ],
   "agil": [
@@ -32189,6 +32657,42 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-49",
       "Artículo 49. Actuaciones preventivas en el ámbito sanit"
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title2",
+      "art-10",
+      "Artículo 10. Procedimiento para las actividades de loca"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title3",
+      "art-13",
+      "Artículo 13. Departamentos de salud."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-58",
+      "Artículo 58. Derechos en situación de vulnerabilidad."
+    ],
+    [
+      "BOE-A-2017-2423",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title7",
+      "art-56",
+      "Artículo 56. El Centro de Coordinación de Emergencias."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title8",
+      "art-117",
+      "Artículo 117. Calidad en recursos humanos."
     ]
   ],
   "agotamiento": [
@@ -34433,6 +34937,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title10",
       "art-146",
       "Artículo 146. Definición y naturaleza."
+    ],
+    [
+      "BOE-A-1998-7942",
+      "title3",
+      "art-10",
+      "Artículo 10. Competencia para la imposición de sancione"
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title8",
+      "art-167",
+      "Artículo 167. Naturaleza."
     ]
   ],
   "agruparan": [
@@ -34633,6 +35149,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title2",
+      "art-28",
+      "Artículo 28. Programas plurianuales."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title2",
+      "art-22",
+      "Artículo 22. Zonas básicas de servicios sociales."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title4",
+      "art-30",
+      "Artículo 30. Agrupación profesional funcionarial de la "
     ]
   ],
   "agilizara": [
@@ -34739,6 +35273,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title9",
       "art-184",
       "Artículo 184. Circunstancias agravantes, atenuantes y m"
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title8",
+      "art-143",
+      "Artículo 143. Contenido mínimo de las disposiciones dis"
     ]
   ],
   "agravado": [
@@ -35007,6 +35547,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-112",
       "Artículo 112. Medidas de prevención y detección."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title7",
+      "art-54",
+      "Artículo 54. Agravación de la calificación."
     ]
   ],
   "agotar": [
@@ -35393,6 +35939,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-623-20",
       "Artículo 623-20. Resolución del contrato."
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title1",
+      "art-4",
+      "Artículo 4. Deducciones autonómicas."
     ]
   ],
   "agricultora": [
@@ -35437,6 +35989,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-51",
       "Artículo 51. Apoyo al sector agrícola, ganadero y fores"
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title5",
+      "art-112",
+      "Artículo 112. Tasa municipal."
     ]
   ],
   "agricultor": [
@@ -36613,6 +37171,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-64",
       "Artículo 64. Promoción del deporte."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title3",
+      "art-130",
+      "Artículo 130. Sujetos, objeto y ámbito."
     ]
   ],
   "agraviada": [
@@ -36771,6 +37335,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-94",
+      "Artículo 94. Balance final de la liquidación."
     ]
   ],
   "agregue": [
@@ -37271,6 +37841,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-32",
       "Artículo 32. Régimen de las infraestructuras declaradas"
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title3",
+      "art-32",
+      "Artículo 32. Normas para el tratamiento de la actividad"
     ]
   ],
   "agilizarlos": [
@@ -38741,6 +39317,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-33",
       "Artículo 33. Resolución y reclamación."
+    ],
+    [
+      "BOE-A-2021-526",
+      "title2",
+      "art-25",
+      "Artículo 25. Caducidad de la autorización ambiental uni"
+    ],
+    [
+      "BOE-A-2021-526",
+      "title2",
+      "art-45",
+      "Artículo 45. Caducidad de la licencia de actividad clas"
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title2",
+      "art-18",
+      "Artículo 18. Procedimiento de autorización."
     ]
   ],
   "agotasen": [
@@ -39137,6 +39731,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-31",
       "Artículo 31. Estructura de los presupuestos."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title2",
+      "art-37",
+      "Artículo 37. Estructura de los estados de gastos de los"
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title2",
+      "art-38",
+      "Artículo 38. Estructura de los estados de ingresos de l"
     ]
   ],
   "age": [
@@ -39491,6 +40097,36 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title9",
       "art-184",
       "Artículo 184. Circunstancias agravantes, atenuantes y m"
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title8",
+      "art-90",
+      "Artículo 90. Sanciones. Clases."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title8",
+      "art-186",
+      "Artículo 186. Reglas para determinar la cuantía de las "
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title4",
+      "art-110",
+      "Artículo 110. Coordinación administrativa y acción subs"
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title8",
+      "art-135",
+      "Artículo 135. Circunstancias agravantes de la responsab"
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title8",
+      "art-138",
+      "Artículo 138. Graduación de las sanciones."
     ]
   ],
   "agonistas": [
@@ -39523,6 +40159,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-7",
       "Artículo 7. Condiciones para los intercambios intracomu"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title6",
+      "art-64",
+      "Artículo 64. Uso de medicamentos agonistas en situacion"
     ]
   ],
   "agricultoras": [
@@ -39895,6 +40543,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-66",
       "Artículo 66. Infracciones."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title5",
+      "art-63",
+      "Artículo 63. Concepto."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-70",
+      "Artículo 70. Requisitos de la calificación rústica."
     ]
   ],
   "agotando": [
@@ -39939,6 +40599,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-19",
       "Artículo 19. Derechos de los socios y socias."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-148",
+      "Artículo 148. Licencias de división del suelo y de las "
     ]
   ],
   "agotarse": [
@@ -40175,6 +40841,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-70",
+      "Artículo 70. Requisitos de la calificación rústica."
     ]
   ],
   "agaete": [
@@ -40833,6 +41505,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-91",
       "Artículo 91. Condiciones asociadas a los títulos habili"
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title2",
+      "art-32",
+      "Artículo 32. Los créditos y programas de gasto."
     ]
   ],
   "agravarse": [
@@ -41169,6 +41847,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-43",
       "Artículo 43. Clasificación y tipificación de las infrac"
+    ],
+    [
+      "BOE-A-2019-281",
+      "title5",
+      "art-60",
+      "Artículo 60. Infracciones."
     ]
   ],
   "agresividad": [
@@ -41429,6 +42113,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-9",
       "Artículo 9. Servicios incluidos en el Programa de atenc"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
     ]
   ],
   "agroclimatologicas": [
@@ -41481,6 +42183,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-561-27",
       "Artículo 561-27. Conjuntos de árboles que no son bosque"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-30",
+      "Artículo 3.7-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "agravados": [
@@ -41877,6 +42591,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-7",
       "Artículo 7. Principios de la política autonómica en mat"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones legales."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-65",
+      "Artículo 65. Deberes y limitaciones de las personas pro"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-67",
+      "Artículo 67. Usos y actividades en suelo rústico."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-70",
+      "Artículo 70. Requisitos de la calificación rústica."
     ]
   ],
   "agresivas": [
@@ -41975,6 +42713,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-33",
       "Artículo 33. Criterios de intervención en inmuebles."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-51",
+      "Artículo 51. Programas de prevención, detección y errad"
     ]
   ],
   "aglutine": [
@@ -42273,6 +43017,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-9",
       "Artículo 9. Servicios incluidos en el Programa de atenc"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title3",
+      "art-8",
+      "Artículo 8. Actuaciones del Sistema Valenciano de Salud"
     ]
   ],
   "agotaron": [
@@ -42343,6 +43093,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-44",
       "Artículo 44. Ayudas destinadas a recuperar el entorno s"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-66",
+      "Artículo 66. Construcciones en suelo rústico."
     ]
   ],
   "agradecera": [
@@ -42879,6 +43635,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-51",
       "Artículo 51. Fondo Climático."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones legales."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-65",
+      "Artículo 65. Deberes y limitaciones de las personas pro"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-66",
+      "Artículo 66. Construcciones en suelo rústico."
     ]
   ],
   "agudo": [
@@ -42911,6 +43685,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-546-10",
       "Artículo 546-10. Luces, vistas y ventanas."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "agoncillo": [
@@ -43069,6 +43855,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "agri": [
@@ -43987,6 +44779,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-42",
       "Artículo 42. Placa de la Real Academia."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-48",
+      "Artículo 48. Derecho a formular sugerencias y quejas."
     ]
   ],
   "agrojardineria": [
@@ -44433,6 +45231,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-13",
       "Artículo 13. Infracciones."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-31",
+      "Artículo 31. Obligaciones del público."
     ]
   ],
   "agrocybe": [
@@ -44539,6 +45343,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
     ]
   ],
   "agradecida": [
@@ -44687,6 +45497,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-52",
       "Artículo 52. Actuaciones en el ámbito de la Justicia."
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title1",
+      "art-4",
+      "Artículo 4. Deducciones autonómicas."
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title2",
+      "art-10-bis",
+      "Artículo 10 bis. Reducciones en transmisiones inter viv"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-51",
+      "Artículo 51. Programas de prevención, detección y errad"
     ]
   ],
   "agar": [
@@ -44695,6 +45523,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-31",
       "Artículo 31. Modificación del capítulo IV del título IV"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-30",
+      "Artículo 3.7-5 Cuota íntegra."
     ]
   ],
   "agravios": [
@@ -44883,6 +45717,86 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-27",
       "Artículo 27. Prohibiciones para la protección de poblac"
+    ]
+  ],
+  "agonia": [
+    [
+      "BOE-A-2002-16784",
+      "title1",
+      "art-2",
+      "Artículo 2. Obligaciones y prohibiciones."
+    ]
+  ],
+  "aglo": [
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-38",
+      "Artículo 38. Venta de entradas."
+    ]
+  ],
+  "agei": [
+    [
+      "BOE-A-2018-1870",
+      "title26",
+      "art-26-10",
+      "Artículo 26.2-4 Cuota íntegra."
+    ]
+  ],
+  "aglutininas": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "agregabilidad": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "agroindustrias": [
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-70",
+      "Artículo 70. Requisitos de la calificación rústica."
+    ]
+  ],
+  "agiliza": [
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-89",
+      "Artículo 89. Actuación pública y privada."
+    ]
+  ],
+  "agruparlo": [
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-148",
+      "Artículo 148. Licencias de división del suelo y de las "
+    ]
+  ],
+  "agregandose": [
+    [
+      "BOE-A-2015-1952",
+      "title2",
+      "art-28",
+      "Artículo 28. Programas plurianuales."
+    ]
+  ],
+  "agroalirnentario": [
+    [
+      "BOE-A-1991-9614",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ]
 };

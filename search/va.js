@@ -12191,6 +12191,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-68-ter",
       "Artículo 68 ter. Régimen excepcional aplicable a las nu"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-192",
+      "Artículo 192. Autorización autonómica de las ECUs."
     ]
   ],
   "vayan": [
@@ -14917,6 +14923,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-69",
       "Artículo 69. Concepto y situación de desamparo."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-59",
+      "Artículo 59. Red de yacimientos arqueológicos visitable"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title9",
+      "art-126",
+      "Artículo 126. Facultades del órgano resolutorio."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title7",
+      "art-123",
+      "Artículo 123. Cambio de puesto por motivos de salud, de"
     ]
   ],
   "validaciones": [
@@ -14967,6 +14991,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-216",
       "Artículo 216. Autoliquidación y pago."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title7",
+      "art-80",
+      "Artículo 80. Investigación e innovación."
     ]
   ],
   "vallas": [
@@ -15287,6 +15317,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-57",
       "Artículo 57. Marco y criterios de protección."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-43",
+      "Artículo 43. Criterios generales de intervención sobre "
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-66",
+      "Artículo 66. Construcciones en suelo rústico."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-162",
+      "Artículo 162. Comunicaciones previas de obras, instalac"
     ]
   ],
   "valores": [
@@ -19675,6 +19723,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-89",
       "Artículo 89. Criterios para la selección de las persona"
+    ],
+    [
+      "BOE-A-2021-526",
+      "title1",
+      "art-4",
+      "Artículo 4. Participación pública, difusión y acceso a "
     ]
   ],
   "variables": [
@@ -24041,6 +24095,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-64",
       "Artículo 64. Código de buen gobierno."
+    ],
+    [
+      "BOE-A-2022-7004",
+      "title5",
+      "art-18",
+      "Artículo 18. Secretaría del Gobierno."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title4",
+      "art-108",
+      "Artículo 108. Procedimiento sancionador y medidas provi"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title9",
+      "art-153",
+      "Artículo 153. Excedencia voluntaria por cuidado de fami"
     ]
   ],
   "valoraciones": [
@@ -26597,6 +26669,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title3",
+      "art-44",
+      "Artículo 44. Condiciones generales de bienestar."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title5",
+      "art-73",
+      "Artículo 73. Jubilación."
     ]
   ],
   "valorando": [
@@ -28047,6 +28131,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-16",
       "Artículo 16. Niveles de inmisión en espacios públicos."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-30",
+      "Artículo 3.7-5 Cuota íntegra."
     ]
   ],
   "vascuence": [
@@ -28305,6 +28395,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title5",
+      "art-73",
+      "Artículo 73. Jubilación."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title7",
+      "art-111",
+      "Artículo 111. Concurso."
     ]
   ],
   "vasco": [
@@ -30189,6 +30291,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-46",
       "Artículo 46. La prevención en el ámbito familiar."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title8",
+      "art-90",
+      "Artículo 90. Sanciones. Clases."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-43",
+      "Artículo 43. Derecho al consentimiento informado."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-90",
+      "Artículo 90. Derechos específicos de niños, niñas y ado"
     ]
   ],
   "valoren": [
@@ -30443,6 +30569,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-29",
       "Artículo 29. Derecho a la crianza, a la convivencia y a"
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title1",
+      "art-4",
+      "Artículo 4. Deducciones autonómicas."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title7",
+      "art-114",
+      "Artículo 114. Convocatorias de concurso."
     ]
   ],
   "variar": [
@@ -31129,6 +31267,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title8",
       "art-156",
       "Artículo 156. Modificaciones durante la ejecución de la"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title3",
+      "art-13",
+      "Artículo 13. Departamentos de salud."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-113",
+      "Artículo 113. Atención inmediata y guarda provisional."
     ]
   ],
   "valorativas": [
@@ -31481,6 +31631,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title8",
+      "art-98",
+      "Artículo 98. Faltas graves."
     ]
   ],
   "valer": [
@@ -32607,6 +32763,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-28",
       "Artículo 28. Obligaciones formales y deber de colaborac"
+    ],
+    [
+      "BOE-A-1986-24334",
+      "title1",
+      "art-12-bis",
+      "Artículo 12 bis. Devoluciones a agricultores y transpor"
     ]
   ],
   "validas": [
@@ -33943,6 +34105,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2021-430",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
     ]
   ],
   "variaran": [
@@ -33999,6 +34173,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-121",
       "Artículo 121. Principios contables públicos."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title7",
+      "art-127",
+      "Artículo 127. Principios contables públicos."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title9",
+      "art-140",
+      "Artículo 140. Servicio activo."
     ]
   ],
   "valorarse": [
@@ -34625,6 +34811,42 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title2",
+      "art-18",
+      "Artículo 18. Procedimiento de autorización."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title8",
+      "art-102",
+      "Artículo 102. Criterios de graduación de sanciones."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-116",
+      "Artículo 116. Revisión del plan de protección."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title7",
+      "art-183",
+      "Artículo 183. Comisión de Protección de la Infancia y l"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title7",
+      "art-184",
+      "Artículo 184. Comisión de Adopción y Alternativas Famil"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title7",
+      "art-111",
+      "Artículo 111. Concurso."
     ]
   ],
   "valorados": [
@@ -35455,6 +35677,36 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-212",
       "Artículo 212. Principios de aplicación de las medidas d"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title13",
+      "art-13-5",
+      "Artículo 13.1-5 Base imponible."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title13",
+      "art-13-7",
+      "Artículo 13.1-7 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title10",
+      "art-110",
+      "Artículo 110. Sanciones y comiso."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title6",
+      "art-82",
+      "Artículo 82. Premios y distinciones."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-124",
+      "Artículo 124. Personas menores de edad embarazadas o co"
     ]
   ],
   "valorizacion": [
@@ -37605,6 +37857,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Composición del Patronato."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title1",
+      "art-1-30",
+      "Artículo 1.6-1 Potestad sancionadora."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title13",
+      "art-13-7",
+      "Artículo 13.1-7 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title28",
+      "art-28-2",
+      "Artículo 28.1.2 Devengo y exigibilidad."
     ]
   ],
   "valenciana": [
@@ -39109,6 +39379,306 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-110",
       "Artículo 110."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title2",
+      "art-18",
+      "Artículo 18. Calendario de domingos y otros días festiv"
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title2",
+      "art-21-quater",
+      "Artículo 21 quater. Procedimiento de declaración de zon"
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title3",
+      "art-29",
+      "Artículo 29. Objetivos de la ordenación comercial."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title3",
+      "art-33",
+      "Artículo 33. Autorización de establecimientos comercial"
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title6",
+      "art-89",
+      "Artículo 89. Observatorio del Comercio Valenciano."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title6",
+      "art-91",
+      "Artículo 91. Potenciación de la participación de los ag"
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title6",
+      "art-92",
+      "Artículo 92. Acción pública de fomento."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title6",
+      "art-93",
+      "Artículo 93. Fines de la actuación pública."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title6",
+      "art-95",
+      "Artículo 95. Impulso a la formación comercial."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title14",
+      "art-14-13",
+      "Artículo 14.2-6 Cuota líquida."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title14",
+      "art-14-23",
+      "Artículo 14.4-2 Exenciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title14",
+      "art-14-26",
+      "Artículo 14.4-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-6",
+      "Artículo 29.1-6 Responsables."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-13",
+      "Artículo 29.1-13 Especialidades."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-27",
+      "Artículo 29.4-2 Exenciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title30",
+      "art-30-5",
+      "Artículo 30.1-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title1",
+      "art-2",
+      "Artículo 2. Actuaciones de la Generalitat."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title1",
+      "art-4-bis",
+      "Artículo 4 bis. Equidad farmacoterapéutica."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title1",
+      "art-4-quinquies",
+      "Artículo 4 quinquies. Atención a la salud mental."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title1",
+      "art-4-sexies",
+      "Artículo 4 sexies. Actuaciones en salud mental."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias de la Generalitat."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title3",
+      "art-7",
+      "Artículo 7. Configuración del Sistema Valenciano de Sal"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title3",
+      "art-8",
+      "Artículo 8. Actuaciones del Sistema Valenciano de Salud"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title3",
+      "art-9",
+      "Artículo 9. Cartera de servicios del Sistema Valenciano"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title3",
+      "art-11",
+      "Artículo 11. Garantía de no demora en la asistencia."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title3",
+      "art-13",
+      "Artículo 13. Departamentos de salud."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title3",
+      "art-16",
+      "Artículo 16. Medios personales y autoridad pública."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title3",
+      "art-17",
+      "Artículo 17. Sistema de Información Poblacional (SIP)."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title3",
+      "art-18",
+      "Artículo 18. Número del Sistema de Información Poblacio"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title3",
+      "art-19",
+      "Artículo 19. Documentos de identificación y acreditació"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title3",
+      "art-20",
+      "Artículo 20. Participación ciudadana en el Sistema Vale"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title4",
+      "art-27-bis",
+      "Artículo 27 bis. Observatorio Valenciano de Salud."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title4",
+      "art-39",
+      "Artículo 39. Coordinación de los recursos sanitarios."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-40",
+      "Artículo 40. Régimen general."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-42",
+      "Artículo 42. Derechos de información."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-44",
+      "Artículo 44. Derecho a la libre elección de médico y ce"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-46",
+      "Artículo 46. Derecho a la historia clínica y su acceso."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-49",
+      "Artículo 49. Derecho a la segunda opinión."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-50",
+      "Artículo 50. Derecho a una atención personalizada."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-50-ter",
+      "Artículo 50 ter. Donación y trasplantes."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-53",
+      "Artículo 53. Deberes de las personas."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-54",
+      "Artículo 54. Derechos generales y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-57-bis",
+      "Artículo 57 bis. Derecho a la salud bucodental."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title7",
+      "art-79",
+      "Artículo 79. Docencia y formación."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title7",
+      "art-80",
+      "Artículo 80. Investigación e innovación."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title8",
+      "art-85",
+      "Artículo 85. Actuaciones inspectoras."
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title1",
+      "art-4",
+      "Artículo 4. Deducciones autonómicas."
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title2",
+      "art-10",
+      "Artículo 10. Reducciones en transmisiones mortis causa."
+    ],
+    [
+      "BOE-A-2017-2423",
+      "title2",
+      "art-5",
+      "Artículo 5. Órganos."
     ]
   ],
   "valencianos": [
@@ -39201,6 +39771,120 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines de la ley."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title30",
+      "art-30",
+      "Artículo 30.1-1 Hecho imponible."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title30",
+      "art-30-2",
+      "Artículo 30.1-2 Exenciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title30",
+      "art-30-4",
+      "Artículo 30.1-4 Contribuyentes."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title1",
+      "art-2",
+      "Artículo 2. Actuaciones de la Generalitat."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-158",
+      "Artículo 158. Derecho a conocer los orígenes biológicos"
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title1",
+      "art-4",
+      "Artículo 4. Los servicios sociales valencianos."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios rectores."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title8",
+      "art-115",
+      "Artículo 115. Calidad en servicios sociales."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title8",
+      "art-123",
+      "Artículo 123. Evaluación."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title8",
+      "art-125",
+      "Artículo 125. Institut Valencià de Formació, Investigac"
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title8",
+      "art-126",
+      "Artículo 126. Colaboración institucional."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title9",
+      "art-139",
+      "Artículo 139. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title2",
+      "art-7",
+      "Artículo 7. Ejercicio de competencias en materia de fun"
+    ],
+    [
+      "BOE-A-2023-10640",
+      "title1",
+      "art-5",
+      "Artículo 5. Titulares del derecho a la participación."
+    ],
+    [
+      "BOE-A-2023-10640",
+      "title4",
+      "art-50",
+      "Artículo 50. Fomento e impulso de la participación ciud"
+    ],
+    [
+      "BOE-A-2023-10640",
+      "title4",
+      "art-51",
+      "Artículo 51. Foros de participación."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-1991-9614",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "valencianidad": [
@@ -39283,6 +39967,330 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-18",
       "Artículo 18. Régimen de actuación de las administracion"
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title6",
+      "art-95",
+      "Artículo 95. Impulso a la formación comercial."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title26",
+      "art-26",
+      "Artículo 26.1-1 Hecho imponible."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title2",
+      "art-25",
+      "Artículo 25. Funciones."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title2",
+      "art-5",
+      "Artículo 5. Políticas integrales."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-22",
+      "Artículo 22. Derecho frente al tratamiento de datos per"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-30",
+      "Artículo 30. Derecho a la información."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-71",
+      "Artículo 71. Derecho a participar en la vida cultural."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-85",
+      "Artículo 85. Garantía genérica."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-86",
+      "Artículo 86. Difusión, formación e información."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-122",
+      "Artículo 122. Preparación para la vida independiente."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title7",
+      "art-135",
+      "Artículo 135. Contenido de la Cuenta General de la Gene"
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title2",
+      "art-9",
+      "Artículo 9. Titulares de derechos."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title2",
+      "art-28",
+      "Artículo 28. Competencias de la Generalitat."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title3",
+      "art-40",
+      "Artículo 40. Actualización de la Cartera de prestacione"
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title4",
+      "art-48",
+      "Artículo 48. Coordinación, colaboración y cooperación e"
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title4",
+      "art-81",
+      "Artículo 81. Estabilidad laboral y calidad del empleo d"
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title5",
+      "art-86",
+      "Artículo 86. Cláusulas sociales."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title5",
+      "art-87",
+      "Artículo 87. Concepto, régimen general y principios de "
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title5",
+      "art-89",
+      "Artículo 89. Requisitos de acceso al régimen de concier"
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title5",
+      "art-92",
+      "Artículo 92. Contratación con la iniciativa privada."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title5",
+      "art-93",
+      "Artículo 93. Fomento de la iniciativa social."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title8",
+      "art-115",
+      "Artículo 115. Calidad en servicios sociales."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title8",
+      "art-125",
+      "Artículo 125. Institut Valencià de Formació, Investigac"
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias de la Generalitat de fomento y"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title2",
+      "art-13",
+      "Artículo 13. Composición del Consell Assessor de la Fun"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title3",
+      "art-20",
+      "Artículo 20. Personal eventual."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title4",
+      "art-58",
+      "Artículo 58. Sistema de Información Agregada en materia"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title6",
+      "art-104",
+      "Artículo 104. La formación en el empleo público."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title11",
+      "art-186",
+      "Artículo 186. Mesas de negociación."
+    ],
+    [
+      "BOE-A-2023-10640",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-10640",
+      "title1",
+      "art-5",
+      "Artículo 5. Titulares del derecho a la participación."
+    ],
+    [
+      "BOE-A-2023-10640",
+      "title1",
+      "art-7",
+      "Artículo 7. Obligaciones de las administraciones públic"
+    ],
+    [
+      "BOE-A-2023-10640",
+      "title1",
+      "art-8",
+      "Artículo 8. Protección de datos personales."
+    ],
+    [
+      "BOE-A-2023-10640",
+      "title2",
+      "art-17",
+      "Artículo 17. Definición."
+    ],
+    [
+      "BOE-A-2023-10640",
+      "title2",
+      "art-18",
+      "Artículo 18. Disposiciones comunes al desarrollo de pro"
+    ],
+    [
+      "BOE-A-2023-10640",
+      "title3",
+      "art-33",
+      "Artículo 33. Deber general de promoción."
+    ],
+    [
+      "BOE-A-2023-10640",
+      "title3",
+      "art-34",
+      "Artículo 34. Programas de formación."
+    ],
+    [
+      "BOE-A-2023-10640",
+      "title3",
+      "art-35",
+      "Artículo 35. Medidas de sensibilización y difusión."
+    ],
+    [
+      "BOE-A-2023-10640",
+      "title3",
+      "art-37",
+      "Artículo 37. Red de Gobernanza Participativa de la Comu"
+    ],
+    [
+      "BOE-A-2023-10640",
+      "title3",
+      "art-39",
+      "Artículo 39. Medidas para la accesibilidad."
+    ],
+    [
+      "BOE-A-2023-10640",
+      "title4",
+      "art-51",
+      "Artículo 51. Foros de participación."
+    ],
+    [
+      "BOE-A-2023-10640",
+      "title4",
+      "art-52",
+      "Artículo 52. Apoyo a las personas valencianas en el ext"
+    ],
+    [
+      "BOE-A-2023-10640",
+      "title4",
+      "art-53",
+      "Artículo 53. Consejo de Personas Valencianas en el Exte"
+    ],
+    [
+      "BOE-A-2023-10640",
+      "title4",
+      "art-54",
+      "Artículo 54. Registro de Personas Valencianas en el Ext"
+    ],
+    [
+      "BOE-A-2026-9799",
+      "title8",
+      "art-69",
+      "Artículo 69. Diputaciones provinciales."
+    ],
+    [
+      "BOE-A-2026-9799",
+      "title8",
+      "art-70",
+      "Artículo 70. Deber de colaboración, cooperación y coord"
+    ],
+    [
+      "BOE-A-2026-9799",
+      "title9",
+      "art-76",
+      "Artículo 76. Calidad, investigación y formación."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title1",
+      "art-10",
+      "Artículo 10. El Consejo Valenciano LGTBI."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-21",
+      "Artículo 21. Acciones en materia de diversidad sexual, "
+    ],
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-25",
+      "Artículo 25. Actuaciones en el ámbito universitario."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-35",
+      "Artículo 35. Deporte, actividad física, ocio y tiempo l"
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title1",
+      "art-3",
+      "Artículo 3. Líneas generales de actuación."
+    ],
+    [
+      "BOE-A-1991-9614",
+      "title2",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-12",
+      "Artículo 12. Información."
     ]
   ],
   "valencianes": [
@@ -39297,6 +40305,84 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-36",
       "Artículo 36. Fomento de la durabilidad de los productos"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title1",
+      "art-1-5",
+      "Artículo 1.2-2 Principio de legalidad."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title1",
+      "art-1-17",
+      "Artículo 1.3-8 Memoria económico-financiera."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title12",
+      "art-12-2",
+      "Artículo 12.1-2 Exenciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title17",
+      "art-17-2",
+      "Artículo 17. 1-2. Exenciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title30",
+      "art-30-2",
+      "Artículo 30.1-2 Exenciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title30",
+      "art-30-7",
+      "Artículo 30.2-2 Exenciones."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title4",
+      "art-44",
+      "Artículo 44. Plan estratégico de servicios sociales de "
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title6",
+      "art-96",
+      "Artículo 96. Consejo Valenciano de Inclusión y Derechos"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title1",
+      "art-4",
+      "Artículo 4. Personal con legislación específica."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title4",
+      "art-29",
+      "Artículo 29. Creación, modificación y supresión de cuer"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title9",
+      "art-141",
+      "Artículo 141. Servicios especiales."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title9",
+      "art-142",
+      "Artículo 142. Efectos de la situación administrativa de"
+    ],
+    [
+      "BOE-A-2023-10640",
+      "title2",
+      "art-12",
+      "Artículo 12. Iniciativa ciudadana en el ámbito de la Ge"
     ]
   ],
   "valldigna": [
@@ -40045,6 +41131,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-47",
       "Artículo 47. Delimitación de la duración máxima del nom"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title2",
+      "art-10",
+      "Artículo 10. La Comissió Intersectorial de l’Ocupació P"
     ]
   ],
   "valora": [
@@ -40263,6 +41355,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-138",
       "Artículo 138. Delegado o delegada de protección."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-105",
+      "Artículo 105. Declaración de desamparo."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title8",
+      "art-137",
+      "Artículo 137. Evaluación del desempeño."
     ]
   ],
   "vacacional": [
@@ -40409,6 +41513,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-18",
       "Artículo 18. Asistencia farmacéutica continuada."
+    ],
+    [
+      "BOE-A-2018-16344",
+      "title2",
+      "art-11",
+      "Artículo 11. Extinción y revocación de la autorización."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title6",
+      "art-82",
+      "Artículo 82. Vacaciones."
     ]
   ],
   "validado": [
@@ -40681,6 +41797,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-172",
       "Artículo 172. Recepción del caso y valoración de la sit"
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-19",
+      "Artículo 19. Obligaciones de los usuarios y usuarias de"
     ]
   ],
   "variabilidad": [
@@ -40959,6 +42081,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones y siglas."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title1",
+      "art-4-quinquies",
+      "Artículo 4 quinquies. Atención a la salud mental."
     ]
   ],
   "valuable": [
@@ -41935,6 +43063,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-42",
       "Artículo 42. Determinaciones de los planes de ordenació"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title2",
+      "art-7",
+      "Artículo 7. Actuaciones de transformación en suelo urba"
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title5",
+      "art-25",
+      "Artículo 25. Alquiler solidario."
     ]
   ],
   "variado": [
@@ -42279,6 +43419,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title9",
       "art-191",
       "Artículo 191. Propuesta de restablecimiento de la reali"
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title9",
+      "art-99",
+      "Artículo 99. Modificación del índice de protección."
     ]
   ],
   "variedades": [
@@ -43899,6 +45045,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-43",
       "Artículo 43."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "vaselina": [
@@ -44095,6 +45247,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "valiosos": [
@@ -44229,6 +45387,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidades y atribuciones de la actividad "
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title5",
+      "art-50",
+      "Artículo 50. Plan de Protección de los Ecosistemas Fore"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-10",
+      "Artículo 10. Criterios de ordenación sostenible."
     ]
   ],
   "valle": [
@@ -44465,6 +45635,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title2",
+      "art-10",
+      "Artículo 10. Procedimiento para las actividades de loca"
     ]
   ],
   "vallado": [
@@ -44749,6 +45925,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-26",
       "Artículo 26. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title4",
+      "art-58",
+      "Artículo 58. Actuaciones arqueológicas y paleontológica"
     ]
   ],
   "valorizar": [
@@ -45233,6 +46415,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-33",
       "Artículo 33. Impuesto sobre viviendas vacías."
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title4",
+      "art-20",
+      "Artículo 20. Colaboración con las entidades financieras"
     ]
   ],
   "varian": [
@@ -45861,6 +47049,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
     ]
   ],
   "valorizable": [
@@ -47591,6 +48791,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-104",
       "Artículo 104. Prevención y detección de enfermedades y "
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-56",
+      "Artículo 56. Derecho a la promoción de la salud y a la "
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title6",
+      "art-115",
+      "Artículo 115. Campañas de control y erradicación."
     ]
   ],
   "variados": [
@@ -48159,6 +49371,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-9-bis",
       "Artículo 9 bis. Deducción autonómica para arrendadores "
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title4",
+      "art-14",
+      "Artículo 14. Concepto y declaración de vivienda deshabi"
     ]
   ],
   "vales": [
@@ -48269,6 +49487,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-7",
       "Artículo 7. Confección, edición y distribución."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title5",
+      "art-74",
+      "Artículo 74. Requisitos."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-30",
+      "Artículo 29.4-5 Cuota íntegra."
     ]
   ],
   "vacunacion": [
@@ -48619,6 +49849,54 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-32",
       "Artículo 32. Programas de atención."
+    ],
+    [
+      "BOE-A-2011-6650",
+      "title4",
+      "art-28",
+      "Artículo 28. De la prevención de enfermedades, de las d"
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title2",
+      "art-16",
+      "Artículo 16. Competencias sanitarias."
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title2",
+      "art-22",
+      "Artículo 22. Registro de datos."
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title3",
+      "art-26",
+      "Artículo 26. Obligaciones."
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title5",
+      "art-32",
+      "Artículo 32. Infracciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-12",
+      "Artículo 29.1-12 Cuota íntegra por otros conceptos."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title4",
+      "art-36",
+      "Artículo 36. Prevención de los problemas de salud y sus"
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-15",
+      "Artículo 15. Prevención de las discapacidades y de su e"
     ]
   ],
   "varsovia": [
@@ -51537,6 +52815,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-9",
       "Artículo 9. Características de las modalidades."
+    ],
+    [
+      "BOE-A-1993-31103",
+      "title2",
+      "art-27",
+      "Artículo 27. Registro de efluentes."
     ]
   ],
   "varaderos": [
@@ -51665,6 +52949,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-280",
       "Artículo 280."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "vacuno": [
@@ -52493,6 +53783,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-33",
       "Artículo 33. Consejo Autonómico de Participación de la "
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-96",
+      "Artículo 96. Consejo Infantil y Adolescente del Sistema"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title7",
+      "art-182",
+      "Artículo 182. Consejo de Infancia y Adolescencia de la "
     ]
   ],
   "vab": [
@@ -52787,6 +54089,36 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-12-2",
       "Artículo 12 nonies. Deducción por gastos derivados de c"
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title1",
+      "art-7",
+      "Artículo 7. Concursos y exposiciones."
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title5",
+      "art-32",
+      "Artículo 32. Infracciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-12",
+      "Artículo 29.1-12 Cuota íntegra por otros conceptos."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title6",
+      "art-125",
+      "Artículo 125. Prevención y tratamiento."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title9",
+      "art-150",
+      "Artículo 150. Infracciones graves."
     ]
   ],
   "vaga": [
@@ -52875,6 +54207,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-32",
       "Artículo 32. Medidas de prevención."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
     ]
   ],
   "vaso": [
@@ -52961,6 +54311,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-6",
       "Artículo 6. Desagregación de la base imponible en las i"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "variada": [
@@ -53023,6 +54379,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-80",
       "Artículo 80. Acceso a las actividades de ocio educativo"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-68",
+      "Artículo 68. Derecho al ocio educativo."
     ]
   ],
   "vascos": [
@@ -53167,6 +54529,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-11",
       "Artículo 11. Crioconservación de gametos y preembriones"
+    ],
+    [
+      "BOE-A-2009-442",
+      "title4",
+      "art-43",
+      "Artículo 43. Medidas para atender a las mujeres inmigra"
     ]
   ],
   "vasca": [
@@ -53331,6 +54699,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-72",
       "Artículo 72."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-41",
+      "Artículo 41. Subsanación."
     ]
   ],
   "vallados": [
@@ -53453,6 +54827,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-106",
       "Artículo 106. Modificación del Decreto 178/2005, de 18 "
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-162",
+      "Artículo 162. Comunicaciones previas de obras, instalac"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title8",
+      "art-173",
+      "Artículo 173. Reposición de la realidad física alterada"
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title1",
+      "art-10-bis",
+      "Artículo 10 bis. Actuaciones administrativas inmediatas"
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title2",
+      "art-7",
+      "Artículo 7. Autorizaciones competencia de la Administra"
     ]
   ],
   "valiosa": [
@@ -54531,6 +55929,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Baremos de indemnización."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-12",
+      "Artículo 29.1-12 Cuota íntegra por otros conceptos."
     ]
   ],
   "valiosas": [
@@ -54613,6 +56017,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-3",
       "Artículo 3. Indicación, uso y autorización de dispensac"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-30",
+      "Artículo 3.7-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-56",
+      "Artículo 56. Derecho a la promoción de la salud y a la "
     ]
   ],
   "vacunales": [
@@ -55425,6 +56841,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-15",
       "Artículo 15. Externalización de funciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "varas": [
@@ -55601,6 +57023,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos de bienestar animal de las explo"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "vaporizacion": [
@@ -55891,6 +57319,240 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-112",
       "Artículo 112."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title14",
+      "art-14-13",
+      "Artículo 14.2-6 Cuota líquida."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title14",
+      "art-14-22",
+      "Artículo 14.4-1 Hecho imponible."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title14",
+      "art-14-26",
+      "Artículo 14.4-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title2",
+      "art-14",
+      "Artículo 14. Actos jurídicos documentados."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title8",
+      "art-125",
+      "Artículo 125. Institut Valencià de Formació, Investigac"
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title8",
+      "art-126",
+      "Artículo 126. Colaboración institucional."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title6",
+      "art-104",
+      "Artículo 104. La formación en el empleo público."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title1",
+      "art-3",
+      "Artículo 3. Líneas generales de actuación."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias de los municipios."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title2",
+      "art-8",
+      "Artículo 8. El Consell Valencià de l’Esport."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title2",
+      "art-9",
+      "Artículo 9. El Consell Assessor de l’Esport."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title3",
+      "art-11",
+      "Artículo 11. Derechos de los deportistas."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title3",
+      "art-12",
+      "Artículo 12. Los deportistas de élite de la Comunitat V"
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title3",
+      "art-15",
+      "Artículo 15. Medidas de protección a los deportistas en"
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title3",
+      "art-20",
+      "Artículo 20. Los árbitros y los jueces."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title4",
+      "art-23",
+      "Artículo 23. El deporte y la actividad física."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title4",
+      "art-24",
+      "Artículo 24. Reconocimiento y calificación."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title4",
+      "art-27",
+      "Artículo 27. Organización de competiciones oficiales de"
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title4",
+      "art-31",
+      "Artículo 31. Los Jocs Esportius de la Comunitat Valenci"
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title4",
+      "art-32",
+      "Artículo 32. Las campañas de promoción deportiva."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title4",
+      "art-36",
+      "Artículo 36. La iniciación al rendimiento deportivo."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title4",
+      "art-37",
+      "Artículo 37. Los intercambios nacionales e internaciona"
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title4",
+      "art-40",
+      "Artículo 40. Los programas de tecnificación deportiva."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title4",
+      "art-43",
+      "Artículo 43. Las competiciones y actividades deportivas"
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title4",
+      "art-45",
+      "Artículo 45. Deportes autóctonos y juegos tradicionales"
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title4",
+      "art-50",
+      "Artículo 50. La adaptación de actividades e instalacion"
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title4",
+      "art-51",
+      "Artículo 51. Creación y funciones de la Escola de l’Esp"
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title5",
+      "art-61",
+      "Artículo 61. Concepto."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title5",
+      "art-66",
+      "Artículo 66. Funciones."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title5",
+      "art-70",
+      "Artículo 70. Régimen económico."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title5",
+      "art-77",
+      "Artículo 77. Asociaciones de federaciones deportivas."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title5",
+      "art-78",
+      "Artículo 78. El Registro de Entidades Deportivas de la "
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title6",
+      "art-86",
+      "Artículo 86. La Normativa Básica de Instalaciones y Equ"
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title7",
+      "art-103",
+      "Artículo 103. Competencia."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title7",
+      "art-106",
+      "Artículo 106. Relación con el orden jurisdiccional pena"
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title8",
+      "art-124",
+      "Artículo 124. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title8",
+      "art-163",
+      "Artículo 163. Procedimiento."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title8",
+      "art-168",
+      "Artículo 168. Adscripción orgánica."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title8",
+      "art-175",
+      "Artículo 175. La Junta de Mediación y Arbitraje Deporti"
     ]
   ],
   "valorizaran": [
@@ -55959,6 +57621,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "vandellos": [
@@ -56279,6 +57953,246 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-18",
       "Artículo 18. Derechos del cliente y/o usuario."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title2",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title2",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title2",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title3",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title3",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title3",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title3",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title3",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title3",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title3",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title3",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title3",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title3",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title3",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title3",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title3",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title3",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title3",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title3",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title3",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title3",
+      "art-31",
+      "Artículo 31."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title3",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title3",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title3",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title3",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title4",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title4",
+      "art-37",
+      "Artículo 37."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title5",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title5",
+      "art-39",
+      "Artículo 39."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title5",
+      "art-40",
+      "Artículo 40."
     ]
   ],
   "valedera": [
@@ -56397,6 +58311,114 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-11",
       "Artículo 11. Comités hospitalarios de transfusión."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "valedora": [
+    [
+      "BOE-A-1985-5205",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ]
+  ],
+  "vas": [
+    [
+      "BOE-A-2006-1246",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title1",
+      "art-7",
+      "Artículo 7. Autorizaciones y licencias."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title2",
+      "art-23",
+      "Artículo 23. Autorizaciones autonómicas."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-25",
+      "Artículo 25. Titulares."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-47",
+      "Artículo 47. Infracciones leves."
+    ]
+  ],
+  "vada": [
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-56",
+      "Artículo 56. Medidas provisionales."
+    ]
+  ],
+  "valvulares": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ]
+  ],
+  "vasopresina": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "valvuloplastia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "vaginografia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "vasoactivo": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "validando": [
+    [
+      "BOE-A-2010-20014",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento de apertura mediante declarac"
     ]
   ]
 };

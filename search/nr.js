@@ -48,5 +48,13 @@ window.BOE_SEARCH_SHARDS["nr"] = {
       "art-84",
       "Artículo 84. Autoridades competentes."
     ]
+  ],
+  "nr5a1": [
+    [
+      "BOE-A-2019-281",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ]
   ]
 };

@@ -433,6 +433,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-167",
       "Artículo 167. Exenciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "rol": [
@@ -1271,6 +1277,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title8",
       "art-13",
       "Artículo 13. Exportación."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
     ]
   ],
   "rotacion": [
@@ -1801,6 +1813,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-46",
       "Artículo 46. Procedimiento para la cobertura mediante p"
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title1",
+      "art-3",
+      "Artículo 3. Montes o terrenos forestales."
     ]
   ],
   "roles": [
@@ -2037,6 +2055,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-92",
       "Artículo 92. Principios de actuación."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "rodeado": [
@@ -2381,6 +2405,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title10",
       "art-235",
       "Artículo 235. Tipificación."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title2",
+      "art-18",
+      "Artículo 18. Denuncia y personación ante los órganos ju"
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title3",
+      "art-20",
+      "Artículo 20. Reconocimiento de las víctimas."
     ]
   ],
   "rotulaciones": [
@@ -2945,6 +2981,36 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-346-bis",
       "Artículo 346 bis Exenciones."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title3",
+      "art-25",
+      "Artículo 25. Elementos contrarios a la Memoria Históric"
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title3",
+      "art-36",
+      "Artículo 36. Difusión e interpretación."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title5",
+      "art-41",
+      "Artículo 41. Reconocimiento del papel y la relevancia d"
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title5",
+      "art-43",
+      "Artículo 43. Consejo de la Memoria Histórica y Democrát"
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title5",
+      "art-44",
+      "Artículo 44. Fomento de la actividad asociativa."
     ]
   ],
   "rodio": [
@@ -3959,6 +4025,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-55",
       "Artículo 55. Normas técnicas de planeamiento."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-43",
+      "Artículo 43. Criterios generales de intervención sobre "
     ]
   ],
   "roca": [
@@ -4407,6 +4479,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-346-bis",
       "Artículo 346 bis Exenciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-50",
+      "Artículo 3.11-4. Cuota íntegramente."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title8",
+      "art-186",
+      "Artículo 186. Reglas para determinar la cuantía de las "
     ]
   ],
   "rodaje": [
@@ -4811,6 +4895,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-134",
       "Artículo 134. Nuevos modelos económicos emergentes."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
     ]
   ],
   "royalties": [
@@ -5209,6 +5299,36 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-41",
       "Artículo 41. Contenido del planeamiento."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-43",
+      "Artículo 43. Criterios generales de intervención sobre "
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-47",
+      "Artículo 47. Infracciones leves."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title2",
+      "art-15",
+      "Artículo 15. Prohibición de publicidad en Monumentos y "
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-69",
+      "Artículo 69. Posesión de objetos arqueológicos."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title4",
+      "art-50",
+      "Artículo 50. Infracciones leves."
     ]
   ],
   "rodadura": [
@@ -5735,6 +5855,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title10",
       "art-199",
       "Artículo 199. Modificación de la Ley 4/2006 (Ferroviari"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title4",
+      "art-109",
+      "Artículo 109. Medidas urgentes y provisionales."
     ]
   ],
   "rodado": [
@@ -6103,6 +6235,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-37",
       "Artículo 37. Suelo urbano."
+    ],
+    [
+      "BOE-A-2018-16344",
+      "title2",
+      "art-8",
+      "Artículo 8. Ejercicio de la actividad."
     ]
   ],
   "rotulo": [
@@ -6369,6 +6507,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title7",
       "art-41",
       "Artículo 41. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title5",
+      "art-81",
+      "Artículo 81. Establecimientos dedicados permanentemente"
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title7",
+      "art-104",
+      "Artículo 104. Infracciones graves."
     ]
   ],
   "rotaciones": [
@@ -6699,6 +6849,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title7",
       "art-181",
       "Artículo 181. Contenido del proyecto de intervención so"
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title2",
+      "art-13",
+      "Artículo 13. Entorno de protección."
     ]
   ],
   "romanos": [
@@ -6747,6 +6903,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title15",
       "art-20-11",
       "Artículo 20. Sistema Turia."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "rotativa": [
@@ -7549,6 +7711,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-10-bis",
       "Artículo 10 bis. Filmoteca Española."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-10",
+      "Artículo 10. Criterios de ordenación sostenible."
     ]
   ],
   "rodean": [
@@ -8183,6 +8351,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-23",
       "Artículo 23. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-30",
+      "Artículo 29.4-5 Cuota íntegra."
     ]
   ],
   "rodenticidas": [
@@ -8305,6 +8479,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-5",
       "Artículo 5. Gastos subvencionables y límites."
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title6",
+      "art-52",
+      "Artículo 52. Obligaciones de coordinación de los servic"
     ]
   ],
   "rombo": [
@@ -8475,6 +8655,24 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-66",
       "Artículo 66. Infracciones."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title2",
+      "art-13",
+      "Artículo 13. Estatuto jurídico-administrativo de los mo"
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title10",
+      "art-101",
+      "Artículo 101. Conductas constitutivas de infracción."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title8",
+      "art-173",
+      "Artículo 173. Reposición de la realidad física alterada"
     ]
   ],
   "romfea": [
@@ -8759,6 +8957,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-22",
       "Artículo 22. Productores de material vegetal de reprodu"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-45",
+      "Artículo 3.10-4 Cuota íntegra."
     ]
   ],
   "ron": [
@@ -8785,6 +8989,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
     ]
   ],
   "rovellones": [
@@ -9343,6 +9553,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
     ]
   ],
   "roth": [
@@ -9393,6 +9609,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-13",
       "Artículo 13. Caracteres del canon."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "rois": [
@@ -9723,6 +9945,66 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-4",
       "Artículo 4. Procedimiento de expedición."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-53",
+      "Artículo 53. Deberes de las personas."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title9",
+      "art-101",
+      "Artículo 101. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title3",
+      "art-32",
+      "Artículo 32. Obligaciones de los destinatarios."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title3",
+      "art-33",
+      "Artículo 33. Reserva y derecho de admisión."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title4",
+      "art-51",
+      "Artículo 51. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title3",
+      "art-33",
+      "Artículo 33. Funciones."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-19-bis",
+      "Artículo 19 bis. Obligaciones de las personas usuarias "
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title4",
+      "art-102",
+      "Artículo 102. Otras infracciones."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title6",
+      "art-99",
+      "Artículo 99. Obligaciones."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title10",
+      "art-171",
+      "Artículo 171. Faltas graves."
     ]
   ],
   "roturadas": [
@@ -10497,6 +10779,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title9",
       "art-33",
       "Artículo 33. Tarjeta de implantación."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
     ]
   ],
   "rotularse": [
@@ -10737,6 +11025,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-15",
       "Artículo 15. Descuajes y roturaciones que afecten a rec"
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title5",
+      "art-40",
+      "Artículo 40. Transformaciones con fines agrícolas."
     ]
   ],
   "romafobia": [
@@ -10799,6 +11093,54 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-69",
       "Artículo 69. Otras determinaciones del Plan General de "
+    ]
+  ],
+  "robot": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ]
+  ],
+  "rotonterapia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "robledal": [
+    [
+      "BOE-A-1995-19108",
+      "title2",
+      "art-20",
+      "Artículo 20. Montes Preservados."
+    ]
+  ],
+  "rodearon": [
+    [
+      "BOE-A-2025-21454",
+      "title2",
+      "art-4",
+      "Artículo 4. Derechos de las víctimas y sus familiares."
+    ]
+  ],
+  "rompiera": [
+    [
+      "BOE-A-2019-3489",
+      "title9",
+      "art-145",
+      "Artículo 145. Prescripción de sanciones."
+    ]
+  ],
+  "rokitansky": [
+    [
+      "BOE-A-2019-281",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ]
 };

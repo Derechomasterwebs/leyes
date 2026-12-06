@@ -7793,6 +7793,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidades y atribuciones de la actividad "
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title6",
+      "art-42",
+      "Artículo 42. Criterios específicos de intervención en e"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-55",
+      "Artículo 55. Derechos relacionados con el nacimiento y "
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title4",
+      "art-76",
+      "Artículo 76. Plazo de conservación de la historia socia"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title6",
+      "art-98",
+      "Artículo 98. Principios de actuación."
     ]
   ],
   "evaluara": [
@@ -11355,6 +11379,72 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-6650",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-6650",
+      "title3",
+      "art-21",
+      "Artículo 21. Sistema de Respuesta a las Alertas y Emerg"
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title2",
+      "art-21",
+      "Artículo 21. Zonas de gran afluencia turística."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title22",
+      "art-22-9",
+      "Artículo 22.1-9 Especialidades."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title6",
+      "art-69",
+      "Artículo 69. Prohibiciones."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title4",
+      "art-80",
+      "Artículo 80. Mercados, ferias, concursos, subastas y ex"
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title2",
+      "art-8",
+      "Artículo 8. Autorizaciones competencia de los ayuntamie"
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title3",
+      "art-34",
+      "Artículo 34. Protección del menor."
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title4",
+      "art-28",
+      "Artículo 28. Planes de emergencia de eventos especiales"
+    ],
+    [
+      "BOE-A-2022-13726",
+      "title2",
+      "art-10",
+      "Artículo 10. Director deportivo o directora deportiva."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title7",
+      "art-109",
+      "Artículo 109. Infracciones graves."
     ]
   ],
   "evaluado": [
@@ -13415,6 +13505,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-8",
       "Artículo 8. Derecho de acceso al entorno."
+    ],
+    [
+      "BOE-A-2021-430",
+      "title2",
+      "art-5",
+      "Artículo 5. Derecho de acceso al entorno."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title5",
+      "art-95",
+      "Artículo 95. Funciones."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title4",
+      "art-81",
+      "Artículo 81. Estabilidad laboral y calidad del empleo d"
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title5",
+      "art-85",
+      "Artículo 85. Colaboración de la iniciativa privada."
     ]
   ],
   "evidencia": [
@@ -14269,6 +14383,54 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title7",
+      "art-53",
+      "Artículo 53. Infracciones."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title1",
+      "art-4-ter",
+      "Artículo 4 ter. Uso racional y armonizado del medicamen"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title1",
+      "art-4-quinquies",
+      "Artículo 4 quinquies. Atención a la salud mental."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title1",
+      "art-4-sexies",
+      "Artículo 4 sexies. Actuaciones en salud mental."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-56",
+      "Artículo 56. Derecho a la promoción de la salud y a la "
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-59-bis",
+      "Artículo 59 bis. Derechos generales y ámbito de aplicac"
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title1",
+      "art-5-bis",
+      "Artículo 5 bis. Programa de optimización e integración "
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-97",
+      "Artículo 97. Prioridad y desarrollo de la actuación pre"
     ]
   ],
   "evaluaran": [
@@ -14919,6 +15081,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-22",
       "Artículo 22. Promoción de la unidad de mercado."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-12",
+      "Artículo 12. Planes de movilidad de nuevas áreas genera"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-101",
+      "Artículo 101. Intervención en la situación de riesgo."
     ]
   ],
   "evaluaciones": [
@@ -16555,6 +16729,36 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-164",
       "Artículo 164. Derechos en el marco de los procedimiento"
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title1",
+      "art-3",
+      "Artículo 3. Medios de transporte."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-57",
+      "Artículo 57. Definición y clasificación de las activida"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-54",
+      "Artículo 54. Derechos en relación con el medio ambiente"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-91",
+      "Artículo 91. Principios de actuación."
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas propuestas para garantizar la prot"
     ]
   ],
   "evaluada": [
@@ -17025,6 +17229,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-32",
       "Artículo 32. Modificación de la Ley 6/2010, de 24 de ju"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-205",
+      "Artículo 205. Memoria anual."
     ]
   ],
   "evita": [
@@ -17203,6 +17413,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-9",
       "Artículo 9. Características de las modalidades."
+    ],
+    [
+      "BOE-A-2021-430",
+      "title2",
+      "art-10",
+      "Artículo 10. Prohibiciones y límites al derecho de acce"
     ]
   ],
   "evaluen": [
@@ -17451,6 +17667,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-24",
       "Artículo 24. Principios del sistema de selección."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title4",
+      "art-53",
+      "Artículo 53. Principios del sistema de selección."
     ]
   ],
   "evaluarse": [
@@ -17735,6 +17957,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-13",
       "Artículo 13. Principios de actuación."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "evacuar": [
@@ -18217,6 +18445,36 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-56-bis",
       "Artículo 56 bis. Declaración de las Zonas de la Red Nat"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-55",
+      "Artículo 55. Auditoría externa."
+    ],
+    [
+      "BOE-A-1993-31103",
+      "title2",
+      "art-7",
+      "Artículo 7. Identificación Industrial."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-41",
+      "Artículo 41. Ejecución."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-49",
+      "Artículo 49. Procedimiento de aprobación."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-69",
+      "Artículo 69. Calificación rústica."
     ]
   ],
   "evaluadas": [
@@ -19243,6 +19501,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-17",
       "Artículo 17. Procedimiento de elaboración y aprobación."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title2",
+      "art-21-quater",
+      "Artículo 21 quater. Procedimiento de declaración de zon"
+    ],
+    [
+      "BOE-A-1993-31103",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title2",
+      "art-10",
+      "Artículo 10. Procedimiento de apertura mediante autoriz"
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title10",
+      "art-165",
+      "Artículo 165. Bases reguladoras de la concesión de subv"
     ]
   ],
   "evacuara": [
@@ -19979,6 +20261,36 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title8",
       "art-147",
       "Artículo 147. Nulidad de pleno derecho."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-43",
+      "Artículo 43. Criterios generales de intervención sobre "
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title5",
+      "art-82",
+      "Artículo 82. Venta de excedentes de producción o de tem"
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title6",
+      "art-45",
+      "Artículo 45. Criterios de intervención en bienes inmueb"
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title9",
+      "art-151",
+      "Artículo 151. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-62",
+      "Artículo 62. Niños, niñas y adolescentes con conductas "
     ]
   ],
   "evaporada": [
@@ -21953,6 +22265,54 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-33",
       "Artículo 33. Declaración de los Espacios Naturales Prot"
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title1",
+      "art-6",
+      "Artículo 6. Locales y alojamientos."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-52",
+      "Artículo 52. Contenido del Plan Especial de Protección."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title7",
+      "art-80",
+      "Artículo 80. Investigación e innovación."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-7",
+      "Artículo 7. Actuaciones específicas en relación con el "
+    ],
+    [
+      "BOE-A-2022-13726",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas profesionales "
+    ],
+    [
+      "BOE-A-2009-442",
+      "title4",
+      "art-41",
+      "Artículo 41. Medidas específicas destinadas a la integr"
+    ],
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-22",
+      "Artículo 22. Acciones de prevención, acompañamiento e i"
+    ],
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-29",
+      "Artículo 29. Protección de la infancia, la adolescencia"
     ]
   ],
   "evitarse": [
@@ -22285,6 +22645,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-114",
       "Artículo 114. Atención sociosanitaria."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-86",
+      "Artículo 86. Causas de disolución."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title2",
+      "art-9",
+      "Artículo 9. Categorías y zonas de afección del suelo rú"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-42",
+      "Artículo 42. Notificación de situaciones de desprotecci"
     ]
   ],
   "evaluarle": [
@@ -23075,6 +23453,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-9-bis",
       "Artículo 9 bis. Registro de permanencia de los animales"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-57",
+      "Artículo 57. Derechos en la atención sanitaria."
     ]
   ],
   "evidencias": [
@@ -23893,6 +24277,36 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-49",
       "Artículo 49. Actuaciones preventivas en el ámbito sanit"
+    ],
+    [
+      "BOE-A-2011-6650",
+      "title5",
+      "art-29",
+      "Artículo 29. De la salud alimentaria."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title4",
+      "art-58",
+      "Artículo 58. Actuaciones arqueológicas y paleontológica"
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-57",
+      "Artículo 57. Definición y clasificación de las activida"
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-58",
+      "Artículo 58. Régimen de protección."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios rectores."
     ]
   ],
   "evolucionar": [
@@ -23973,6 +24387,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-177",
       "Artículo 177. Indicadores de riesgo."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-11",
+      "Artículo 11. Indicadores y estándares de sostenibilidad"
     ]
   ],
   "evidencien": [
@@ -24059,6 +24479,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-69",
       "Artículo 69. Remoción de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title5",
+      "art-62",
+      "Artículo 62. Disponibilidad de existencias."
+    ],
+    [
+      "BOE-A-2026-9799",
+      "title5",
+      "art-44",
+      "Artículo 44. Procedimiento de reintegro de prestaciones"
     ]
   ],
   "evasivas": [
@@ -24677,6 +25109,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title12",
       "art-337",
       "Artículo 337. Medidas provisionales."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title5",
+      "art-41",
+      "Artículo 41. Plan de Conservación de Suelos."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title5",
+      "art-109",
+      "Artículo 109. Régimen de las adjudicaciones."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title6",
+      "art-84",
+      "Artículo 84. Deberes."
     ]
   ],
   "evacuen": [
@@ -24727,6 +25177,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-51",
       "Artículo 51. Funciones."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title2",
+      "art-10",
+      "Artículo 10. Procedimiento de apertura mediante autoriz"
     ]
   ],
   "evaluativas": [
@@ -26011,6 +26467,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-4",
       "Artículo 4. Planificación de recursos y evaluación de r"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-154",
+      "Artículo 154. Declaración de idoneidad."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title1",
+      "art-9",
+      "Artículo 9. Coordinación de las políticas LGTBI."
     ]
   ],
   "evacue": [
@@ -26097,6 +26565,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-25",
       "Artículo 25. Período de prueba."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-155",
+      "Artículo 155. Actos promovidos por Administraciones Púb"
     ]
   ],
   "evitados": [
@@ -26551,6 +27025,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-32",
       "Artículo 32. Promoción de la igualdad de trato y de opo"
+    ],
+    [
+      "BOE-A-2021-526",
+      "title2",
+      "art-19",
+      "Artículo 19. Contenido de la solicitud de autorización "
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title6",
+      "art-46",
+      "Artículo 46. Seguimiento y evaluación del Plan Extremeñ"
     ]
   ],
   "evaluadoras": [
@@ -26607,6 +27093,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-85",
       "Artículo 85. Modificación del capítulo V del título XXI"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title16",
+      "art-16",
+      "Artículo 16.1-1 Hecho imponible."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title16",
+      "art-16-3",
+      "Artículo 16.1-3 Devengo y exigibilidad."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title16",
+      "art-16-4",
+      "Artículo 16.1-4 Contribuyentes."
     ]
   ],
   "evocaciones": [
@@ -27135,6 +27639,36 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-171",
       "Artículo 171. Ejercicio de la atención inmediata en el "
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-43",
+      "Artículo 43. Criterios generales de intervención sobre "
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title6",
+      "art-47",
+      "Artículo 47. Normas específicas de intervención en bien"
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title6",
+      "art-53",
+      "Artículo 53. Planes especiales de protección en bienes "
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title3",
+      "art-63",
+      "Artículo 63. Tramitación, aprobación y efectos de los e"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-67",
+      "Artículo 67. Derecho al juego."
     ]
   ],
   "eventualidad": [
@@ -27627,6 +28161,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-48",
       "Artículo 48. Funciones de la inspección."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title6",
+      "art-78",
+      "Artículo 78. Régimen del derecho a la protección del pe"
     ]
   ],
   "evidenciase": [
@@ -27789,6 +28329,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-11",
       "Artículo 11. Infracciones."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-91",
+      "Artículo 91. Principios de actuación."
     ]
   ],
   "evitada": [
@@ -27903,6 +28449,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title10",
       "art-135",
       "Artículo 135. Faltas graves."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title10",
+      "art-171",
+      "Artículo 171. Faltas graves."
     ]
   ],
   "evalua": [
@@ -28219,6 +28771,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-20",
       "Artículo 20. Modificación de la Tasa por Inspecciones y"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
     ]
   ],
   "evaluativos": [
@@ -28413,6 +28971,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-18",
       "Artículo 18. Condiciones de funcionamiento de los centr"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "evacuo": [
@@ -28755,6 +29325,48 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-50",
       "Artículo 50. Derecho a la identidad sexual y expresión "
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title5",
+      "art-40",
+      "Artículo 40. Transformaciones con fines agrícolas."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-16",
+      "Artículo 16. Derecho a la participación."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-17",
+      "Artículo 17. Derecho de las personas menores de edad a "
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-67",
+      "Artículo 67. Derecho al juego."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-114",
+      "Artículo 114. Plan de protección."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-115",
+      "Artículo 115. Grupos de hermanos y hermanas."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-117",
+      "Artículo 117. Garantía de derechos."
     ]
   ],
   "evolucionen": [
@@ -28977,6 +29589,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-30",
       "Artículo 30. Garantía del derecho a la cultura, el ocio"
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-57",
+      "Artículo 57. Definición y clasificación de las activida"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-67",
+      "Artículo 67. Derecho al juego."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-98",
+      "Artículo 98. Actuaciones preventivas de la Generalitat "
     ]
   ],
   "evitandose": [
@@ -29697,6 +30327,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-24",
       "Artículo 24. Base imponible."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-19",
+      "Artículo 19. Obligaciones de los usuarios y usuarias de"
     ]
   ],
   "evidenciada": [
@@ -29717,6 +30353,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-66",
       "Artículo 66. Fiscales víctimas de violencia de género."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title3",
+      "art-45",
+      "Artículo 45. Armamento."
     ]
   ],
   "evocando": [
@@ -30023,6 +30665,38 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-7",
       "Artículo 7. Presupuestos de carbono."
+    ]
+  ],
+  "evocados": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "evocado": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "evolutivamente": [
+    [
+      "BOE-A-1995-19108",
+      "title9",
+      "art-97",
+      "Artículo 97. Índice de protección."
+    ]
+  ],
+  "evacuarla": [
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-158",
+      "Artículo 158. Trámite de consulta sustitutiva de la lic"
     ]
   ]
 };

@@ -36,5 +36,13 @@ window.BOE_SEARCH_SHARDS["mn"] = {
       "art-17",
       "Artículo 17. Programa de gestión y evaluación."
     ]
+  ],
+  "mns": [
+    [
+      "BOE-A-2018-1870",
+      "title26",
+      "art-26-10",
+      "Artículo 26.2-4 Cuota íntegra."
+    ]
   ]
 };

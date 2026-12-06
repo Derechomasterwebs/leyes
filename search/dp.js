@@ -198,5 +198,13 @@ window.BOE_SEARCH_SHARDS["dp"] = {
       "art-4",
       "Artículo 4. Modificación del título VIII del texto refu"
     ]
+  ],
+  "dpb1": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
+    ]
   ]
 };

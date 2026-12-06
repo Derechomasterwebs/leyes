@@ -2827,6 +2827,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidades y atribuciones de la actividad "
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title6",
+      "art-66",
+      "Artículo 66. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones de la coordinación."
     ]
   ],
   "unicamente": [
@@ -4981,6 +4993,222 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-29",
       "Artículo 29. Principios rectores."
+    ],
+    [
+      "BOE-A-2021-526",
+      "title1",
+      "art-3",
+      "Artículo 3. Cooperación interadministrativa."
+    ],
+    [
+      "BOE-A-2021-526",
+      "title1",
+      "art-4",
+      "Artículo 4. Participación pública, difusión y acceso a "
+    ],
+    [
+      "BOE-A-2021-526",
+      "title2",
+      "art-8",
+      "Artículo 8. Planes, programas, instalaciones, proyectos"
+    ],
+    [
+      "BOE-A-2021-526",
+      "title2",
+      "art-9",
+      "Artículo 9. Autorizaciones ambientales otorgadas por la"
+    ],
+    [
+      "BOE-A-2021-526",
+      "title2",
+      "art-12",
+      "Artículo 12. Integración de las autorizaciones ambienta"
+    ],
+    [
+      "BOE-A-2021-526",
+      "title2",
+      "art-14",
+      "Artículo 14. Impugnación de la autorización ambiental i"
+    ],
+    [
+      "BOE-A-2021-526",
+      "title2",
+      "art-15",
+      "Artículo 15. Autorización ambiental unificada."
+    ],
+    [
+      "BOE-A-2021-526",
+      "title2",
+      "art-16",
+      "Artículo 16. Contenido de la autorización ambiental uni"
+    ],
+    [
+      "BOE-A-2021-526",
+      "title2",
+      "art-17",
+      "Artículo 17. Obligaciones de los titulares de las insta"
+    ],
+    [
+      "BOE-A-2021-526",
+      "title2",
+      "art-18",
+      "Artículo 18. Finalidad de la autorización ambiental uni"
+    ],
+    [
+      "BOE-A-2021-526",
+      "title2",
+      "art-19",
+      "Artículo 19. Contenido de la solicitud de autorización "
+    ],
+    [
+      "BOE-A-2021-526",
+      "title2",
+      "art-20",
+      "Artículo 20. Titularidad de la instalación."
+    ],
+    [
+      "BOE-A-2021-526",
+      "title2",
+      "art-21",
+      "Artículo 21. Tramitación."
+    ],
+    [
+      "BOE-A-2021-526",
+      "title2",
+      "art-22",
+      "Artículo 22. Resolución."
+    ],
+    [
+      "BOE-A-2021-526",
+      "title2",
+      "art-23",
+      "Artículo 23. Inicio de la actividad."
+    ],
+    [
+      "BOE-A-2021-526",
+      "title2",
+      "art-24",
+      "Artículo 24. Eficacia de la autorización ambiental unif"
+    ],
+    [
+      "BOE-A-2021-526",
+      "title2",
+      "art-25",
+      "Artículo 25. Caducidad de la autorización ambiental uni"
+    ],
+    [
+      "BOE-A-2021-526",
+      "title2",
+      "art-26",
+      "Artículo 26. Modificación de la instalación o actividad"
+    ],
+    [
+      "BOE-A-2021-526",
+      "title2",
+      "art-27",
+      "Artículo 27. Modificación de oficio de la autorización "
+    ],
+    [
+      "BOE-A-2021-526",
+      "title2",
+      "art-28",
+      "Artículo 28. Modificación de la autorización ambiental "
+    ],
+    [
+      "BOE-A-2021-526",
+      "title2",
+      "art-29",
+      "Artículo 29. Cese temporal de la actividad."
+    ],
+    [
+      "BOE-A-2021-526",
+      "title2",
+      "art-30",
+      "Artículo 30. Cierre parcial de la instalación."
+    ],
+    [
+      "BOE-A-2021-526",
+      "title2",
+      "art-31",
+      "Artículo 31. Cierre total de la instalación o actividad"
+    ],
+    [
+      "BOE-A-2021-526",
+      "title2",
+      "art-53",
+      "Artículo 53. Transición del régimen de autorización amb"
+    ],
+    [
+      "BOE-A-2021-526",
+      "title2",
+      "art-54",
+      "Artículo 54. Transición del Régimen de Licencia de Acti"
+    ],
+    [
+      "BOE-A-2021-526",
+      "title3",
+      "art-61",
+      "Artículo 61. Deberes de comunicación."
+    ],
+    [
+      "BOE-A-2021-526",
+      "title3",
+      "art-66",
+      "Artículo 66. Seguimiento de actividades sometidas a aut"
+    ],
+    [
+      "BOE-A-2021-526",
+      "title4",
+      "art-68",
+      "Artículo 68. Legalización de actividades sin autorizaci"
+    ],
+    [
+      "BOE-A-2021-526",
+      "title4",
+      "art-71",
+      "Artículo 71. Imposición de medidas correctoras."
+    ],
+    [
+      "BOE-A-2021-526",
+      "title4",
+      "art-72",
+      "Artículo 72. Suspensión de actividades."
+    ],
+    [
+      "BOE-A-2021-526",
+      "title4",
+      "art-80",
+      "Artículo 80. Infracciones de las actividades sometidas "
+    ],
+    [
+      "BOE-A-2021-526",
+      "title4",
+      "art-81",
+      "Artículo 81. Sanciones de las actividades sometidas a a"
+    ],
+    [
+      "BOE-A-2021-526",
+      "title4",
+      "art-96",
+      "Artículo 96. Potestad sancionadora."
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title3",
+      "art-25",
+      "Artículo 25. Pago electrónico."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-69",
+      "Artículo 69. Calificación rústica."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-151",
+      "Artículo 151. Licencia de actividad."
     ]
   ],
   "universal": [
@@ -14087,6 +14315,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-29",
       "Artículo 29. Contabilidad y patrimonio."
+    ],
+    [
+      "BOE-A-2018-3361",
+      "title4",
+      "art-39",
+      "Artículo 39. Contabilidad."
     ]
   ],
   "unilateral": [
@@ -14839,6 +15073,54 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-85",
       "Artículo 85. Periodos de prueba."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-21",
+      "Artículo 21. Personas socias de trabajo."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-27",
+      "Artículo 27. Socios a prueba."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title3",
+      "art-107",
+      "Artículo 107. Régimen de prestación de trabajo y sucesi"
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-40",
+      "Artículo 40. Autorizaciones y licencias."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title7",
+      "art-104",
+      "Artículo 104. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2025-21454",
+      "title3",
+      "art-11",
+      "Artículo 11. Solicitud, procedimiento administrativo y "
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title6",
+      "art-28",
+      "Artículo 28. Igualdad y no discriminación en el acceso "
     ]
   ],
   "unilaterales": [
@@ -17531,6 +17813,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidades y atribuciones de la actividad "
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales y fines de la ordenaci"
+    ],
+    [
+      "BOE-A-2023-10640",
+      "title1",
+      "art-7",
+      "Artículo 7. Obligaciones de las administraciones públic"
+    ],
+    [
+      "BOE-A-2026-9799",
+      "title3",
+      "art-14",
+      "Artículo 14. Prestación profesional para la inclusión s"
     ]
   ],
   "unanimidad": [
@@ -18073,6 +18373,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-39",
       "Artículo 39. Organización, funcionamiento y mandato del"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-34",
+      "Artículo 34. Forma de convocatoria."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-46",
+      "Artículo 46. Funcionamiento del Consejo Rector."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title3",
+      "art-130",
+      "Artículo 130. Sujetos, objeto y ámbito."
     ]
   ],
   "unidas": [
@@ -20161,6 +20479,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title3",
+      "art-11-bis",
+      "Artículo 11 bis. Garantía de universalidad y accesibili"
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios rectores."
     ]
   ],
   "unificacion": [
@@ -20697,6 +21039,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title4",
+      "art-40",
+      "Artículo 40. Actividad inspectora y de control."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title2",
+      "art-35",
+      "Artículo 35. Extinción de los contratos de servicio púb"
     ]
   ],
   "unitario": [
@@ -21793,6 +22147,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-8",
       "Artículo 8. Derecho de acceso a los documentos."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title2",
+      "art-11",
+      "Artículo 11. Definición."
     ]
   ],
   "univocamente": [
@@ -23605,6 +23965,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-12",
       "Artículo 12. Secciones."
+    ],
+    [
+      "BOE-A-2022-7004",
+      "title5",
+      "art-15",
+      "Artículo 15. Constitución y adopción de acuerdos."
     ]
   ],
   "unida": [
@@ -24075,6 +24441,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-257",
       "Artículo 257. Ofrecimiento para la adopción."
+    ],
+    [
+      "BOE-A-2026-9799",
+      "title1",
+      "art-5",
+      "Artículo 5. Unidad de convivencia."
     ]
   ],
   "unido": [
@@ -24665,6 +25037,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-90",
       "Artículo 90. Elaboración."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-119",
+      "Artículo 119. Relaciones con familiares y personas alle"
     ]
   ],
   "unipersonales": [
@@ -27049,6 +27427,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-65",
       "Artículo 65. Faltas leves."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-27",
+      "Artículo 27. Obligaciones de los titulares."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones de la coordinación."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title6",
+      "art-84",
+      "Artículo 84. Deberes."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title8",
+      "art-99",
+      "Artículo 99. Faltas leves."
     ]
   ],
   "univoca": [
@@ -28041,6 +28443,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title2",
+      "art-24",
+      "Artículo 24. Ámbito de influencia."
     ]
   ],
   "undecies": [
@@ -32283,6 +32691,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-84",
       "Artículo 84. Uso de medios electrónicos, informáticos y"
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title3",
+      "art-26",
+      "Artículo 26. Medidas de apoyo y fomento."
+    ],
+    [
+      "BOE-A-2018-3361",
+      "title3",
+      "art-30",
+      "Artículo 30. Junta Electoral."
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title2",
+      "art-8",
+      "Artículo 8. Ejercicio de las competencias por parte de "
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title4",
+      "art-38",
+      "Artículo 38. Análisis de puestos de trabajo."
     ]
   ],
   "unira": [
@@ -32843,6 +33275,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-48",
       "Artículo 48. Limitaciones de los propietarios en suelo "
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-111",
+      "Artículo 111. Guarda voluntaria."
     ]
   ],
   "unidos": [
@@ -33451,6 +33889,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-212",
       "Artículo 212. Principios de aplicación de las medidas d"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-91",
+      "Artículo 91. Principios de actuación."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-115",
+      "Artículo 115. Grupos de hermanos y hermanas."
     ]
   ],
   "unificadas": [
@@ -33531,6 +33981,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-15",
       "Artículo 15. Oficinas de gestión ambiental unificadas."
+    ],
+    [
+      "BOE-A-2021-526",
+      "title1",
+      "art-4",
+      "Artículo 4. Participación pública, difusión y acceso a "
+    ],
+    [
+      "BOE-A-2021-526",
+      "title3",
+      "art-61",
+      "Artículo 61. Deberes de comunicación."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title34",
+      "art-34-4",
+      "Artículo 34.1-4. Contribuyentes."
     ]
   ],
   "uniprovincial": [
@@ -34439,6 +34907,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-12",
       "Artículo 12. Secciones."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-58",
+      "Artículo 58. Competencias para la aprobación de los pla"
     ]
   ],
   "unifican": [
@@ -35159,6 +35633,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-56",
       "Artículo 56. Las escuelas unitarias."
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title2",
+      "art-49",
+      "Artículo 49. Prestación farmacéutica en los centros soc"
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title2",
+      "art-49-bis",
+      "Artículo 49 bis. Funciones de las estructuras para la p"
     ]
   ],
   "unifilar": [
@@ -35223,6 +35709,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-106",
       "Artículo 106. Concepto."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title2",
+      "art-17",
+      "Artículo 17. Categorías de los bienes inmateriales."
     ]
   ],
   "unificador": [
@@ -35639,6 +36131,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title8",
       "art-158-quater",
       "Artículo 158 quater. Funciones de las entidades privada"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title21",
+      "art-21-5",
+      "Artículo 21.1-5 Cuota íntegra."
     ]
   ],
   "uniformados": [
@@ -35717,6 +36215,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-15",
       "Artículo 15. Funciones de la Oficina de Salud Bucodenta"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "uns": [
@@ -35837,6 +36341,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos y fines."
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title5",
+      "art-22",
+      "Artículo 22. Ayudas para el pago de alquiler."
     ]
   ],
   "unid": [
@@ -36181,6 +36691,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title26",
+      "art-26-2",
+      "Artículo 26.1-2 Exenciones."
     ]
   ],
   "univoco": [
@@ -36759,6 +37275,22 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-224",
       "Artículo 224. Trato preferente en el ámbito de la educa"
+    ]
+  ],
+  "unieran": [
+    [
+      "BOE-A-1993-31103",
+      "title2",
+      "art-14",
+      "Artículo 14. Asociación de usuarios."
+    ]
+  ],
+  "unicef": [
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-55",
+      "Artículo 55. Derechos relacionados con el nacimiento y "
     ]
   ]
 };

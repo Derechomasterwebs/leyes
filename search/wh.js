@@ -24,5 +24,13 @@ window.BOE_SEARCH_SHARDS["wh"] = {
       "art-3",
       "Artículo 3. Régimen jurídico aplicable."
     ]
+  ],
+  "white": [
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-30",
+      "Artículo 3.7-5 Cuota íntegra."
+    ]
   ]
 };

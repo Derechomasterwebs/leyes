@@ -6507,6 +6507,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-14",
       "Artículo 14. Aplazamiento o fraccionamiento de las cant"
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title1",
+      "art-13",
+      "Artículo 13. Aplazamiento o fraccionamiento de deudas d"
     ]
   ],
   "quedara": [
@@ -8969,6 +8975,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title8",
       "art-107",
       "Artículo 107. Otros permisos del personal funcionario."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-8",
+      "Artículo 29.1-8 Cuota íntegra por actividad hospitalari"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-43",
+      "Artículo 43. Derecho al consentimiento informado."
     ]
   ],
   "quinientos": [
@@ -13939,6 +13963,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-100",
       "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title1",
+      "art-5",
+      "Artículo 5. Establecimiento comercial."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title13",
+      "art-13-7",
+      "Artículo 13.1-7 Cuota íntegra."
     ]
   ],
   "quintas": [
@@ -14301,6 +14337,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-18",
       "Artículo 18. Comisión de gestión del Fondo."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2022-7004",
+      "title2",
+      "art-6",
+      "Artículo 6. Cese."
     ]
   ],
   "queja": [
@@ -16131,6 +16185,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-10",
       "Artículo 10. Constatación periódica del cumplimiento de"
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title1",
+      "art-4",
+      "Artículo 4. Calidad de la prestación y evaluación del s"
     ]
   ],
   "quinquenal": [
@@ -18021,6 +18081,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-69",
       "Artículo 69. Imputación de pérdidas."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-45",
+      "Artículo 45. Duración, cese y vacantes."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-59",
+      "Artículo 59. Aportaciones obligatorias al Capital socia"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title3",
+      "art-120",
+      "Artículo 120. Sujetos, objeto y ámbito."
     ]
   ],
   "quedado": [
@@ -19367,6 +19445,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-43",
+      "Artículo 43. Derecho al consentimiento informado."
     ]
   ],
   "quimicamente": [
@@ -21605,6 +21695,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-28",
       "Artículo 28. Efectos de la aprobación definitiva."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-72",
+      "Artículo 72. Procedimiento de autorización de detectore"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title9",
+      "art-125",
+      "Artículo 125. Resolución."
+    ],
+    [
+      "BOE-A-2018-16344",
+      "title4",
+      "art-20",
+      "Artículo 20. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title3",
+      "art-31",
+      "Artículo 31. Ámbito de actuación."
     ]
   ],
   "quaterdecies": [
@@ -22575,6 +22689,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title8",
       "art-156",
       "Artículo 156. Modificaciones durante la ejecución de la"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-20",
+      "Artículo 20. Baja de la persona socia."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-55",
+      "Artículo 55. Derechos relacionados con el nacimiento y "
+    ],
+    [
+      "BOE-A-2009-442",
+      "title4",
+      "art-45",
+      "Artículo 45. Del retorno de las personas inmigrantes."
     ]
   ],
   "quisiera": [
@@ -23727,6 +23859,48 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title10",
       "art-128",
       "Artículo 128. Infracciones graves."
+    ],
+    [
+      "BOE-A-1986-24334",
+      "title1",
+      "art-15",
+      "Artículo 15. Infracciones y sanciones. Régimen general."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title3",
+      "art-19",
+      "Artículo 19. Personal laboral."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title7",
+      "art-108",
+      "Artículo 108. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title7",
+      "art-109",
+      "Artículo 109. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title8",
+      "art-124",
+      "Artículo 124. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title8",
+      "art-125",
+      "Artículo 125. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title8",
+      "art-132",
+      "Artículo 132. Reglas para la imposición de la sanción d"
     ]
   ],
   "quebrantado": [
@@ -23971,6 +24145,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title15",
       "art-527-sexies",
       "Artículo 527 sexies. Cláusula de extinción y eliminació"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-35",
+      "Artículo 35. Constitución y funcionamiento de la asambl"
     ]
   ],
   "quitas": [
@@ -26361,6 +26541,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-86",
+      "Artículo 86. Causas de disolución."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-88",
+      "Artículo 88. Reactivación de la sociedad."
     ]
   ],
   "quieres": [
@@ -26775,6 +26967,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-40",
       "Artículo 40. Sanciones."
+    ],
+    [
+      "BOE-A-2011-6650",
+      "title8",
+      "art-62",
+      "Artículo 62. Sanciones."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title9",
+      "art-94",
+      "Artículo 94. Sanciones."
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title6",
+      "art-66",
+      "Artículo 66. Sanciones."
     ]
   ],
   "quincena": [
@@ -26969,6 +27179,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-60",
       "Artículo 60. Suministro de información por los registra"
+    ],
+    [
+      "BOE-A-2021-13685",
+      "title5",
+      "art-86",
+      "Artículo 86. Gestión de las transferencias de la Admini"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title14",
+      "art-14-3",
+      "Artículo 14.1-3 Devengo y exigibilidad."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title14",
+      "art-14-10",
+      "Artículo 14.2-3 Devengo y exigibilidad."
     ]
   ],
   "quirurgicos": [
@@ -27229,6 +27457,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-44",
       "Artículo 44. Atención sanitaria a las personas trans me"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2019-281",
+      "title3",
+      "art-48",
+      "Artículo 48. Atención a la salud en el sistema sanitari"
+    ],
+    [
+      "BOE-A-2019-281",
+      "title3",
+      "art-49",
+      "Artículo 49. Unidades de referencia para las personas c"
     ]
   ],
   "quirurgicas": [
@@ -27435,6 +27687,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-92",
       "Artículo 92. Publicidad dirigida a personas menores."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-9",
+      "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "queriendo": [
@@ -28267,6 +28531,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-14",
       "Artículo 14. Limitaciones al derecho de acceso al entor"
+    ],
+    [
+      "BOE-A-2021-430",
+      "title2",
+      "art-10",
+      "Artículo 10. Prohibiciones y límites al derecho de acce"
     ]
   ],
   "qualifications": [
@@ -28441,6 +28711,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-46",
       "Artículo 46. Usos incompatibles."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title5",
+      "art-52",
+      "Artículo 52. Prevención."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title5",
+      "art-53",
+      "Artículo 53. Extinción."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title5",
+      "art-58",
+      "Artículo 58. Obligaciones de los titulares."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title3",
+      "art-77",
+      "Artículo 77. Limitaciones de uso."
     ]
   ],
   "quieren": [
@@ -28647,6 +28941,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-46",
       "Artículo 46. Suelo rústico."
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title5",
+      "art-25",
+      "Artículo 25. Alquiler solidario."
     ]
   ],
   "quemador": [
@@ -28767,6 +29067,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-426-50",
       "Artículo 426-50. Impugnación de actos en fraude del fid"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-10",
+      "Artículo 10. Criterios de ordenación sostenible."
     ]
   ],
   "quirurgico": [
@@ -28877,6 +29183,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-31",
       "Artículo 31. Asistencia sanitaria especializada."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title3",
+      "art-11",
+      "Artículo 11. Garantía de no demora en la asistencia."
     ]
   ],
   "quedaria": [
@@ -28981,6 +29299,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-569-41",
       "Artículo 569-41. Hipoteca en caso de sustitución fideic"
+    ],
+    [
+      "BOE-A-1993-31103",
+      "title2",
+      "art-15",
+      "Artículo 15. Autorización condicionada."
     ]
   ],
   "quemar": [
@@ -29055,6 +29379,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title10",
       "art-333",
       "Artículo 333. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title5",
+      "art-101",
+      "Artículo 101. Alzado de los rastrojos."
     ]
   ],
   "quebrante": [
@@ -30117,6 +30447,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-32",
       "Artículo 32. Constitución de listas de empleo ordinaria"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-45",
+      "Artículo 45. Duración, cese y vacantes."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-69",
+      "Artículo 69. Imputación de pérdidas."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title4",
+      "art-54",
+      "Artículo 54. Sistemas de selección."
     ]
   ],
   "queso": [
@@ -30859,6 +31207,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-116",
       "Artículo 116. Prevención de accidentes."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
     ]
   ],
   "quitarle": [
@@ -30983,6 +31337,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-8",
+      "Artículo 29.1-8 Cuota íntegra por actividad hospitalari"
     ]
   ],
   "quitar": [
@@ -31305,6 +31665,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title5",
+      "art-48",
+      "Artículo 48. Protección del régimen jurídico del suelo."
     ]
   ],
   "quemas": [
@@ -31739,6 +32105,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-47",
       "Artículo 47. Reversibilidad de la rectificación de la m"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title3",
+      "art-121",
+      "Artículo 121. Régimen del socio."
     ]
   ],
   "querelle": [
@@ -31835,6 +32207,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-22",
       "Artículo 22. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title8",
+      "art-141",
+      "Artículo 141. Prescripción de sanciones."
     ]
   ],
   "quinques": [
@@ -32001,6 +32379,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-4",
       "Artículo 4. Producción de patata de siembra."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "quedandoles": [
@@ -32177,6 +32561,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-26",
       "Artículo 26. Convocatoria y celebración de las eleccion"
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title8",
+      "art-139",
+      "Artículo 139. Extinción de la responsabilidad."
     ]
   ],
   "quiropraxia": [
@@ -32299,6 +32689,110 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-6",
       "Artículo 6. Finalidades."
+    ]
+  ],
+  "quen": [
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-27",
+      "Artículo 27. Obligaciones de los titulares."
+    ]
+  ],
+  "qualificadora": [
+    [
+      "BOE-A-2018-1870",
+      "title14",
+      "art-14-13",
+      "Artículo 14.2-6 Cuota líquida."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title14",
+      "art-14-22",
+      "Artículo 14.4-1 Hecho imponible."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title14",
+      "art-14-26",
+      "Artículo 14.4-5 Cuota íntegra."
+    ]
+  ],
+  "quimioterapia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "quistica": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ]
+  ],
+  "quistoduodenostomia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "quimotripsina": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "quistogastrostomia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "quimio": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "quejigal": [
+    [
+      "BOE-A-1995-19108",
+      "title2",
+      "art-20",
+      "Artículo 20. Montes Preservados."
+    ]
+  ],
+  "qualitat": [
+    [
+      "BOE-A-2019-3489",
+      "title8",
+      "art-125",
+      "Artículo 125. Institut Valencià de Formació, Investigac"
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title8",
+      "art-126",
+      "Artículo 126. Colaboración institucional."
     ]
   ]
 };

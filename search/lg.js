@@ -981,6 +981,66 @@ window.BOE_SEARCH_SHARDS["lg"] = {
       "title2",
       "art-20",
       "Artículo 20. Comisión Estatal contra la Violencia, el R"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-31",
+      "Artículo 31. Promoción y protección de los derechos en "
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-77",
+      "Artículo 77. Protección frente a contenidos perjudicial"
+    ],
+    [
+      "BOE-A-2019-281",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios y derechos reconocidos."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title1",
+      "art-8",
+      "Artículo 8. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-12",
+      "Artículo 12. Atención a víctimas de violencia por LGTBI"
+    ],
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-22",
+      "Artículo 22. Acciones de prevención, acompañamiento e i"
+    ],
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-23",
+      "Artículo 23. Acciones de formación, participación y div"
+    ],
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-24",
+      "Artículo 24. Actuaciones específicas en los centros edu"
+    ],
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-35",
+      "Artículo 35. Deporte, actividad física, ocio y tiempo l"
     ]
   ],
   "lgtbifobica": [
@@ -1001,6 +1061,18 @@ window.BOE_SEARCH_SHARDS["lg"] = {
       "title2",
       "art-36",
       "Artículo 36. Acción exterior."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-35",
+      "Artículo 35. Deporte, actividad física, ocio y tiempo l"
+    ],
+    [
+      "BOE-A-2019-281",
+      "title5",
+      "art-63",
+      "Artículo 63. Graduación de las sanciones."
     ]
   ],
   "lgp": [

@@ -638,5 +638,33 @@ window.BOE_SEARCH_SHARDS["fc"] = {
       "art-7",
       "Artículo 7. Competencias del Consejo de Gobierno."
     ]
+  ],
+  "fc0002": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-12",
+      "Artículo 29.1-12 Cuota íntegra por otros conceptos."
+    ]
+  ],
+  "fc0001": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-12",
+      "Artículo 29.1-12 Cuota íntegra por otros conceptos."
+    ]
   ]
 };

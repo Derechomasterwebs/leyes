@@ -619,6 +619,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-7",
       "Artículo 7. Condiciones de seguridad."
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title1",
+      "art-6",
+      "Artículo 6. Locales y alojamientos."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title22",
+      "art-22-6",
+      "Artículo 22.1-6 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title36",
+      "art-35-12",
+      "Artículo 35.1-6 [sic] Cuota íntegra."
     ]
   ],
   "ilicitas": [
@@ -1005,6 +1023,36 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title6",
       "art-156",
       "Artículo 156. Actuaciones en casos de traslados y reten"
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title4",
+      "art-56",
+      "Artículo 56. Régimen tuitivo de los bienes arqueológico"
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title4",
+      "art-60",
+      "Artículo 60. Actuaciones ilícitas."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title4",
+      "art-61",
+      "Artículo 61. Hallazgos casuales."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-49",
+      "Artículo 49. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title4",
+      "art-52",
+      "Artículo 52. Infracciones muy graves."
     ]
   ],
   "ilegal": [
@@ -2787,6 +2835,36 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title9",
       "art-93",
       "Artículo 93. Responsabilidad, reparación y decomiso."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title1",
+      "art-3",
+      "Artículo 3. Administraciones competentes."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title8",
+      "art-88",
+      "Artículo 88. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title5",
+      "art-61",
+      "Artículo 61. Principio de legalidad y veracidad."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title10",
+      "art-110",
+      "Artículo 110. Sanciones y comiso."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title6",
+      "art-78",
+      "Artículo 78. Régimen del derecho a la protección del pe"
     ]
   ],
   "ilicito": [
@@ -3943,6 +4021,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title7",
       "art-132",
       "Artículo 132. Hechos que pueden generar responsabilidad"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-204",
+      "Artículo 204. Régimen de incompatibilidades."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title8",
+      "art-147",
+      "Artículo 147. Responsabilidad de los interventores y or"
     ]
   ],
   "ilimitada": [
@@ -4411,6 +4501,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title6",
       "art-129",
       "Artículo 129. Edificaciones y construcciones inadecuada"
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title2",
+      "art-10",
+      "Artículo 10. Procedimiento para las actividades de loca"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title8",
+      "art-171",
+      "Artículo 171. Actuación de la Administración."
     ]
   ],
   "ilicitos": [
@@ -4947,6 +5049,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-95",
       "Artículo 95. Sensibilización y concienciación."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-19",
+      "Artículo 19. Admisión en calidad de socio."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title10",
+      "art-110",
+      "Artículo 110. Decomiso de productos ilícitos."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-20",
+      "Artículo 20. Derecho a la libre asociación."
     ]
   ],
   "ilustrisima": [
@@ -6789,6 +6909,48 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-23",
       "Artículo 23. Competiciones oficiales."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-38",
+      "Artículo 38. Obras ilegales."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-40",
+      "Artículo 40. Autorizaciones y licencias."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-53",
+      "Artículo 53. Autorización de obras e intervenciones."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-49",
+      "Artículo 49. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title6",
+      "art-39",
+      "Artículo 39. Autorización de intervenciones y de cambio"
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title6",
+      "art-48",
+      "Artículo 48. Planes especiales de protección en bienes "
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title8",
+      "art-173",
+      "Artículo 173. Reposición de la realidad física alterada"
     ]
   ],
   "ilegitimamente": [
@@ -6899,6 +7061,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-41",
       "Artículo 41. Impugnación de acuerdos del Consejo Rector"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-40",
+      "Artículo 40. Impugnación de acuerdos de la Asamblea gen"
     ]
   ],
   "ilicitud": [
@@ -7469,6 +7637,42 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title9",
       "art-74",
       "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de colaboración entre las Admini"
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title10",
+      "art-107",
+      "Artículo 107. Proporcionalidad."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title10",
+      "art-110",
+      "Artículo 110. Decomiso de productos ilícitos."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title10",
+      "art-110",
+      "Artículo 110. Sanciones y comiso."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title10",
+      "art-175",
+      "Artículo 175. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2026-9799",
+      "title6",
+      "art-53",
+      "Artículo 53. Graduación de las sanciones."
     ]
   ],
   "ilustrada": [
@@ -8035,6 +8239,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title8",
       "art-127",
       "Artículo 127. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title8",
+      "art-188",
+      "Artículo 188. Infracciones graves."
     ]
   ],
   "ilmo": [
@@ -9021,6 +9231,30 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores de la ley."
+    ]
+  ],
+  "ilio": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "iliocavografia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "iliaco": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ]
 };

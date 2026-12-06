@@ -745,6 +745,66 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title10",
       "art-116",
       "Artículo 116. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-30",
+      "Artículo 29.4-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title6",
+      "art-60",
+      "Artículo 60. Concepto de trastorno adictivo, adicción y"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title6",
+      "art-73",
+      "Artículo 73. Estupefacientes y sustancias psicotrópicas"
+    ],
+    [
+      "BOE-A-2018-98",
+      "title6",
+      "art-84",
+      "Artículo 84. Deberes."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title8",
+      "art-97",
+      "Artículo 97. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title8",
+      "art-98",
+      "Artículo 98. Faltas graves."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-40",
+      "Artículo 40. Protección frente al consumo de alcohol, t"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title10",
+      "art-170",
+      "Artículo 170. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title10",
+      "art-171",
+      "Artículo 171. Faltas graves."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title7",
+      "art-108",
+      "Artículo 108. Infracciones muy graves."
     ]
   ],
   "psicologicos": [
@@ -1059,6 +1119,36 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-8",
       "Artículo 8. Objetivos generales."
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos de las víctimas del amianto."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title1",
+      "art-4-sexies",
+      "Artículo 4 sexies. Actuaciones en salud mental."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-98",
+      "Artículo 98. Actuaciones preventivas de la Generalitat "
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title8",
+      "art-187",
+      "Artículo 187. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "psicologica": [
@@ -1793,6 +1883,42 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-33",
       "Artículo 33. Autorización de centros y servicios."
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title6",
+      "art-60",
+      "Artículo 60. Concepto de trastorno adictivo, adicción y"
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title3",
+      "art-36",
+      "Artículo 36. Prestaciones profesionales."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-35",
+      "Artículo 35. Deporte, actividad física, ocio y tiempo l"
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-40",
+      "Artículo 40. Derechos de las personas con discapacidad "
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-41",
+      "Artículo 41. Derechos de los padres y familiares."
     ]
   ],
   "psiquiatricos": [
@@ -2939,6 +3065,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title9",
       "art-64",
       "Artículo 64. Recursos contra los actos de los órganos c"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title1",
+      "art-4-septies",
+      "Artículo 4 septies. Implementación de profesionales de "
     ]
   ],
   "psicologico": [
@@ -3679,6 +3811,84 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-37",
       "Artículo 37. Los programas de incorporación social."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title2",
+      "art-10",
+      "Artículo 10. Procedimiento para las actividades de loca"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-59-bis",
+      "Artículo 59 bis. Derechos generales y ámbito de aplicac"
+    ],
+    [
+      "BOE-A-2018-98",
+      "title6",
+      "art-80",
+      "Artículo 80. Seguridad y salud laboral."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title8",
+      "art-97",
+      "Artículo 97. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-9",
+      "Artículo 9. Derecho al buen trato y protección de la in"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-13",
+      "Artículo 13. Protección de la víctima en los procedimie"
+    ],
+    [
+      "BOE-A-2022-13726",
+      "title4",
+      "art-24",
+      "Artículo 24. Publicidad de los servicios deportivos."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios y derechos reconocidos."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-13",
+      "Artículo 13. Servicios de asesoramiento y apoyo a las p"
+    ],
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-29",
+      "Artículo 29. Protección de la infancia, la adolescencia"
+    ],
+    [
+      "BOE-A-2019-281",
+      "title3",
+      "art-49",
+      "Artículo 49. Unidades de referencia para las personas c"
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-32",
+      "Artículo 32. Atención domiciliaria y servicios de apoyo"
     ]
   ],
   "psiquico": [
@@ -4029,6 +4239,78 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-17",
       "Artículo 17. De la publicidad."
+    ],
+    [
+      "BOE-A-2011-6650",
+      "title4",
+      "art-24",
+      "Artículo 24. Promoción de la salud."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-43",
+      "Artículo 43. Derecho al consentimiento informado."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-53",
+      "Artículo 53. Deberes de las personas."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-56",
+      "Artículo 56. Derecho a la promoción de la salud y a la "
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title6",
+      "art-60",
+      "Artículo 60. Concepto de trastorno adictivo, adicción y"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title6",
+      "art-63",
+      "Artículo 63. Tratamientos a personas con adicciones."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title6",
+      "art-66",
+      "Artículo 66. Condiciones de publicidad."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-67",
+      "Artículo 67. Derecho al juego."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title5",
+      "art-163",
+      "Artículo 163. Residencias socioeducativas para personas"
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title9",
+      "art-140",
+      "Artículo 140. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-16",
+      "Artículo 16. Asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-17",
+      "Artículo 17. Habilitación y rehabilitación."
     ]
   ],
   "psiquicamente": [
@@ -4339,6 +4621,48 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title11",
       "art-319",
       "Artículo 319. Competencias del Gobierno Vasco."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title2",
+      "art-2",
+      "Artículo 2.1-1 Hecho imponible."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title2",
+      "art-2-5",
+      "Artículo 2.1-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title4",
+      "art-34",
+      "Artículo 34. Sanidad ambiental."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title6",
+      "art-84",
+      "Artículo 84. Deberes."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-28",
+      "Artículo 28. Funcionamiento de los puntos de encuentro "
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-40",
+      "Artículo 40. Protección frente al consumo de alcohol, t"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-137",
+      "Artículo 137. Medida de acogimiento residencial."
     ]
   ],
   "psiquicas": [
@@ -4683,6 +5007,60 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-9",
       "Artículo 9. Deporte para personas con discapacidad."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos básicos."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-56",
+      "Artículo 56. Derecho a la promoción de la salud y a la "
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title3",
+      "art-32",
+      "Artículo 32. Obligaciones de los destinatarios."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title4",
+      "art-51",
+      "Artículo 51. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title3",
+      "art-45",
+      "Artículo 45. Armamento."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title7",
+      "art-87",
+      "Artículo 87. Motivos."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title3",
+      "art-18",
+      "Artículo 18. Personal funcionario interino."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title5",
+      "art-62",
+      "Artículo 62. Requisitos de acceso."
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-15",
+      "Artículo 15. Prevención de las discapacidades y de su e"
     ]
   ],
   "psiquicos": [
@@ -5039,6 +5417,36 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title3",
+      "art-125",
+      "Artículo 125. Sujetos y objeto."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title6",
+      "art-60",
+      "Artículo 60. Concepto de trastorno adictivo, adicción y"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-70",
+      "Artículo 70. Protección frente a prácticas deportivas d"
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title9",
+      "art-139",
+      "Artículo 139. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title9",
+      "art-157",
+      "Artículo 157. Excedencia voluntaria por razón de violen"
     ]
   ],
   "psicotecnicas": [
@@ -5107,6 +5515,30 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-24",
       "Artículo 24. Principios del sistema de selección."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title34",
+      "art-34",
+      "Artículo 34.1-1 Hecho imponible."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title34",
+      "art-34-4",
+      "Artículo 34.1-4. Contribuyentes."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title34",
+      "art-34-5",
+      "Artículo 34.1-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title5",
+      "art-65",
+      "Artículo 65. Sistemas selectivos."
     ]
   ],
   "ps40": [
@@ -5255,6 +5687,30 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title7",
       "art-224",
       "Artículo 224. Trato preferente en el ámbito de la educa"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-62",
+      "Artículo 62. Niños, niñas y adolescentes con conductas "
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title5",
+      "art-160",
+      "Artículo 160. Principios de actuación."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title6",
+      "art-180",
+      "Artículo 180. Entidades colaboradoras en la ejecución d"
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-20",
+      "Artículo 20. Derechos de los las personas con discapaci"
     ]
   ],
   "psicofisica": [
@@ -5857,6 +6313,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-60",
       "Artículo 60. Jubilación."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title7",
+      "art-86",
+      "Artículo 86. Segunda actividad."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title8",
+      "art-97",
+      "Artículo 97. Faltas muy graves."
     ]
   ],
   "psicofisicas": [
@@ -7327,6 +7795,78 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-30",
       "Artículo 30. Principios básicos."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title2",
+      "art-2-2",
+      "Artículo 2.1-2 Exenciones"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-57",
+      "Artículo 57. Derechos en la atención sanitaria."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-39",
+      "Artículo 39. Salud mental."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-89",
+      "Artículo 89. Acción protectora."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-133",
+      "Artículo 133. Apoyo y acompañamiento en el acogimiento."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-142",
+      "Artículo 142. Residencias y hogares específicos para pr"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-145",
+      "Artículo 145. Apoyo al acogimiento familiar."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-154",
+      "Artículo 154. Declaración de idoneidad."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-157",
+      "Artículo 157. Apoyo tras la adopción."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title3",
+      "art-36",
+      "Artículo 36. Prestaciones profesionales."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title3",
+      "art-47",
+      "Artículo 47. Atención integral."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title3",
+      "art-49",
+      "Artículo 49. Unidades de referencia para las personas c"
     ]
   ],
   "psicofisico": [
@@ -7989,6 +8529,42 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-32",
       "Artículo 32. Programas de atención."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-26",
+      "Artículo 26. Equipo técnico del punto de encuentro fami"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-120",
+      "Artículo 120. Transiciones de entorno de convivencia."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-130",
+      "Artículo 130. Requisitos de aptitud para el acogimiento"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-158",
+      "Artículo 158. Derecho a conocer los orígenes biológicos"
+    ],
+    [
+      "BOE-A-2019-281",
+      "title3",
+      "art-47",
+      "Artículo 47. Atención integral."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title3",
+      "art-48",
+      "Artículo 48. Atención a la salud en el sistema sanitari"
     ]
   ],
   "psicopedagogia": [
@@ -8087,6 +8663,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-106",
       "Artículo 106. Atención temprana."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title4",
+      "art-64",
+      "Artículo 64. Equipo de profesionales de la zona básica "
     ]
   ],
   "psicomotriz": [
@@ -8457,6 +9039,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-62",
       "Artículo 62. Atención sanitaria a las personas trans."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title4",
+      "art-64",
+      "Artículo 64. Equipo de profesionales de la zona básica "
     ]
   ],
   "psicofarmacos": [
@@ -8477,6 +9065,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-133",
       "Artículo 133. Centros o unidades de educación intensiva"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title6",
+      "art-60",
+      "Artículo 60. Concepto de trastorno adictivo, adicción y"
     ]
   ],
   "psa": [
@@ -8545,6 +9139,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-11",
       "Artículo 11. Activación de terminales de Inmarsat."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "psiquiatrica": [
@@ -8835,6 +9435,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-106",
       "Artículo 106. Atención temprana."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "psicogeriatria": [
@@ -9067,6 +9673,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-25",
       "Artículo 25. Control de estupefacientes y psicotropos."
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title2",
+      "art-45",
+      "Artículo 45. Funciones de los servicios de farmacia hos"
     ]
   ],
   "psitacidas": [
@@ -9283,6 +9895,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title10",
       "art-66",
       "Artículo 66. Clasificación de las faltas."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title1",
+      "art-4-sexies",
+      "Artículo 4 sexies. Actuaciones en salud mental."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title1",
+      "art-4-septies",
+      "Artículo 4 septies. Implementación de profesionales de "
     ]
   ],
   "psicometricas": [
@@ -9399,6 +10023,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-64",
       "Artículo 64. Formación y promoción de la carrera docent"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-42",
+      "Artículo 42. Notificación de situaciones de desprotecci"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-49",
+      "Artículo 49. No escolarización, absentismo y abandono e"
     ]
   ],
   "psico": [
@@ -9431,6 +10067,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-37",
       "Artículo 37. Prestaciones técnicas de Servicios Sociale"
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title4",
+      "art-23",
+      "Artículo 23. El deporte y la actividad física."
     ]
   ],
   "psicotecnico": [
@@ -9445,6 +10087,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "articulo-noveno-modificacion-del-real-decreto-837-2003-de-27",
       "Artículo noveno. Modificación del Real Decreto 837/2003"
+    ],
+    [
+      "BOE-A-2018-98",
+      "title3",
+      "art-41-bis",
+      "Artículo 41 bis. Personal funcionario interino."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title3",
+      "art-45",
+      "Artículo 45. Armamento."
     ]
   ],
   "psicometrico": [
@@ -9467,6 +10121,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title9",
       "art-43",
       "Artículo 43. Antigüedad selectiva."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title3",
+      "art-45",
+      "Artículo 45. Armamento."
     ]
   ],
   "psicopatologia": [
@@ -9547,6 +10207,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title6",
+      "art-73",
+      "Artículo 73. Estupefacientes y sustancias psicotrópicas"
     ]
   ],
   "psicotropas": [
@@ -9835,6 +10501,70 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-106",
       "Artículo 106. Atención temprana."
+    ]
+  ],
+  "pss": [
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
+    ]
+  ],
+  "psoriasis": [
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-35",
+      "Artículo 3.8-4 Cuota íntegra."
+    ]
+  ],
+  "pse": [
+    [
+      "BOE-A-2018-1870",
+      "title26",
+      "art-26-10",
+      "Artículo 26.2-4 Cuota íntegra."
+    ]
+  ],
+  "psicosis": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ]
+  ],
+  "pseudogenes": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "psiquiatras": [
+    [
+      "BOE-A-2015-1239",
+      "title1",
+      "art-4-septies",
+      "Artículo 4 septies. Implementación de profesionales de "
+    ]
+  ],
+  "psicologas": [
+    [
+      "BOE-A-2015-1239",
+      "title1",
+      "art-4-septies",
+      "Artículo 4 septies. Implementación de profesionales de "
+    ]
+  ],
+  "psicomedica": [
+    [
+      "BOE-A-2018-98",
+      "title4",
+      "art-65",
+      "Artículo 65. Sistema de provisión."
     ]
   ]
 };

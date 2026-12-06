@@ -7961,6 +7961,48 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-209",
       "Artículo 209. Derechos de las personas menores de edad "
+    ],
+    [
+      "BOE-A-2017-2423",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title1",
+      "art-2",
+      "Artículo 2. Acción pública en materia de protección civ"
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title6",
+      "art-50",
+      "Artículo 50. Funciones."
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title6",
+      "art-55",
+      "Artículo 55. Mal uso de «1·1·2 Comunitat Valenciana»."
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title11",
+      "art-75",
+      "Artículo 75. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title11",
+      "art-76",
+      "Artículo 76. Infracciones leves."
+    ],
+    [
+      "BOE-A-2023-10640",
+      "title2",
+      "art-23",
+      "Artículo 23. Auditoría ciudadana."
     ]
   ],
   "llevando": [
@@ -8701,6 +8743,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-56-quater",
       "Artículo 56 quáter. Régimen de evaluación de actividade"
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title8",
+      "art-90",
+      "Artículo 90. Difusión y educación patrimonial."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title8",
+      "art-143",
+      "Artículo 143. Facultades inspectoras."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-24",
+      "Artículo 24. Red de puntos de encuentro familiar."
     ]
   ],
   "llevan": [
@@ -10361,6 +10421,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-52",
       "Artículo 52. Extinción y liquidación de las Cámaras."
+    ],
+    [
+      "BOE-A-2018-16341",
+      "title5",
+      "art-23",
+      "Artículo 23. Pleno de la mancomunidad."
     ]
   ],
   "llegue": [
@@ -13537,6 +13603,30 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-123",
       "Artículo 123. Infracciones."
+    ],
+    [
+      "BOE-A-2021-526",
+      "title2",
+      "art-26",
+      "Artículo 26. Modificación de la instalación o actividad"
+    ],
+    [
+      "BOE-A-2021-526",
+      "title2",
+      "art-48",
+      "Artículo 48. Modificación de la actividad o instalación"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-71",
+      "Artículo 71. Asentamientos en suelo rústico."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title3",
+      "art-9",
+      "Artículo 9. Cartera de servicios del Sistema Valenciano"
     ]
   ],
   "llegasen": [
@@ -14911,6 +15001,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-80",
       "Artículo 80. Proyecto de reparcelación."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-88",
+      "Artículo 88. Reactivación de la sociedad."
     ]
   ],
   "llegado": [
@@ -15777,6 +15873,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-136",
       "Artículo 136. Aprobación y efectos de la tasación conju"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title6",
+      "art-95",
+      "Artículo 95. Reducción y devengo."
     ]
   ],
   "llevaron": [
@@ -16615,6 +16717,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title8",
       "art-108",
       "Artículo 108. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-123",
+      "Artículo 123. Personas menores de edad extranjeras no a"
     ]
   ],
   "llegaren": [
@@ -16949,6 +17063,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-19",
       "Artículo 19. Patrimonio de la fundación. Titularidad de"
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title7",
+      "art-107",
+      "Artículo 107. Financiación de personal."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title7",
+      "art-108",
+      "Artículo 108. Financiación de prestaciones."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title9",
+      "art-165",
+      "Artículo 165. Efectos y reingreso al servicio activo en"
     ]
   ],
   "llengua": [
@@ -17193,6 +17325,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-13",
       "Artículo 13. Principios de actuación."
+    ],
+    [
+      "BOE-A-2018-3361",
+      "title2",
+      "art-15",
+      "Artículo 15. El Pleno."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-10",
+      "Artículo 10. Abordaje integral de la violencia contra l"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-132",
+      "Artículo 132. Compensación económica."
     ]
   ],
   "llamada": [
@@ -17933,6 +18083,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-23",
       "Artículo 23. Órgano de seguimiento de la renta garantiz"
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title4",
+      "art-51",
+      "Artículo 51. Concepto."
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title6",
+      "art-50",
+      "Artículo 50. Funciones."
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title6",
+      "art-55",
+      "Artículo 55. Mal uso de «1·1·2 Comunitat Valenciana»."
     ]
   ],
   "llamamientos": [
@@ -19523,6 +19691,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-27",
       "Artículo 27. Prohibiciones para la protección de poblac"
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title3",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-2023-10640",
+      "title2",
+      "art-11",
+      "Artículo 11. Procesos de participación ciudadana."
     ]
   ],
   "llamando": [
@@ -20321,6 +20501,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-13",
       "Artículo 13. Patronos."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title10",
+      "art-174",
+      "Artículo 174. Relación entre las faltas y las sanciones"
     ]
   ],
   "llamaran": [
@@ -20717,6 +20903,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-123",
       "Artículo 123. Infracciones."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-14",
+      "Artículo 14. Aplicación y eficacia de los instrumentos "
     ]
   ],
   "llevare": [
@@ -21937,6 +22129,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios de la política de residuos."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title2",
+      "art-14",
+      "Artículo 14. Centros de concentración."
     ]
   ],
   "llenadores": [
@@ -22159,6 +22357,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-18",
       "Artículo 18. Coordinación con la planificación territor"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-21",
+      "Artículo 21. Personas socias de trabajo."
     ]
   ],
   "llano": [
@@ -22799,6 +23003,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-11",
       "Artículo 11. Extinción del carácter de Bien de Interés "
+    ],
+    [
+      "BOE-A-2018-98",
+      "title8",
+      "art-105",
+      "Artículo 105. Prescripción de las sanciones."
     ]
   ],
   "llama": [
@@ -23157,6 +23367,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-15",
       "Artículo 15. Proclamación de electos."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title3",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-45",
+      "Artículo 45. Declaración de ruina y demolición."
     ]
   ],
   "llegarse": [
@@ -23213,6 +23435,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-47",
       "Artículo 47. Normas generales."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title10",
+      "art-167",
+      "Artículo 167. Tramitación anticipada."
     ]
   ],
   "llegan": [
@@ -23659,6 +23887,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-18",
       "Artículo 18. Bosques y gestión forestal."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title1",
+      "art-10-bis",
+      "Artículo 10 bis. Actuaciones administrativas inmediatas"
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title5",
+      "art-103",
+      "Artículo 103. Aprovechamientos en circunstancias especi"
     ]
   ],
   "llego": [
@@ -24849,6 +25089,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-94",
       "Artículo 94. Ámbito y ejercicio del control."
+    ],
+    [
+      "BOE-A-1986-24334",
+      "title1",
+      "art-12-bis",
+      "Artículo 12 bis. Devoluciones a agricultores y transpor"
     ]
   ],
   "llevaba": [
@@ -25773,6 +26019,58 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ]
+  ],
+  "llada": [
+    [
+      "BOE-A-2006-1246",
+      "title1",
+      "art-8",
+      "Artículo 8. Seguros."
+    ]
+  ],
+  "llo": [
+    [
+      "BOE-A-2006-1246",
+      "title1",
+      "art-13",
+      "Artículo 13. Comisión de Espectáculos Públicos de Aragó"
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-48",
+      "Artículo 48. Infracciones graves."
+    ]
+  ],
+  "llos": [
+    [
+      "BOE-A-2006-1246",
+      "title2",
+      "art-15",
+      "Artículo 15. Autorizaciones municipales de espectáculos"
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-34",
+      "Artículo 34. Horario de los establecimientos."
+    ]
+  ],
+  "lloga": [
+    [
+      "BOE-A-2017-2421",
+      "title7",
+      "art-33",
+      "Artículo 33. Infracciones."
+    ]
+  ],
+  "llibertat": [
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-38",
+      "Artículo 38. Espai de la Memòria i Llibertat."
     ]
   ]
 };

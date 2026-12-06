@@ -251,6 +251,20 @@ window.BOE_SEARCH_SHARDS["fn"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-192",
+      "Artículo 192. Autorización autonómica de las ECUs."
+    ]
+  ],
+  "fna": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ]
 };

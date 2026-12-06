@@ -354,5 +354,19 @@ window.BOE_SEARCH_SHARDS["c1"] = {
       "art-14",
       "Artículo 14. Reintegro e incumplimiento de objetivos e "
     ]
+  ],
+  "c1q": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
+    ]
   ]
 };

@@ -175,6 +175,12 @@ window.BOE_SEARCH_SHARDS["sp"] = {
       "title2",
       "art-124",
       "Artículo 124. Tasa por la realización de análisis de la"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-23",
+      "Artículo 29.3-5 Cuota íntegra."
     ]
   ],
   "spas": [
@@ -351,6 +357,50 @@ window.BOE_SEARCH_SHARDS["sp"] = {
       "title1",
       "art-5",
       "Artículo 5. Condiciones de dispensación."
+    ]
+  ],
+  "spect": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "spyglass": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "speis": [
+    [
+      "BOE-A-2017-2423",
+      "title2",
+      "art-6",
+      "Artículo 6. Composición del Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title9",
+      "art-71",
+      "Artículo 71. Organización y realización de actividades "
+    ]
+  ],
+  "spvss": [
+    [
+      "BOE-A-2019-3489",
+      "title2",
+      "art-24",
+      "Artículo 24. Departamentos de servicios sociales."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title4",
+      "art-78",
+      "Artículo 78. El Plan personalizado de intervención soci"
     ]
   ]
 };

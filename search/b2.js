@@ -16,5 +16,13 @@ window.BOE_SEARCH_SHARDS["b2"] = {
       "art-22",
       "Artículo 22. Estimación del precio de mercado y ajuste "
     ]
+  ],
+  "b27": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
+    ]
   ]
 };

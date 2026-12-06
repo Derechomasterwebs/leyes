@@ -397,6 +397,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title3",
       "art-31-ter",
       "Artículo 31 ter. Deflactación del tramo autonómico de l"
+    ],
+    [
+      "BOE-A-2026-9799",
+      "title4",
+      "art-23",
+      "Artículo 23. Cuantía de la prestación económica."
     ]
   ],
   "iprem": [
@@ -975,6 +981,24 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title5",
       "art-118",
       "Artículo 118. Prevención y detección de la desescolariz"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title5",
+      "art-5-14",
+      "Artículo 5.2-7 Determinación de la capacidad económica "
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title1",
+      "art-2",
+      "Artículo 2. El derecho a disfrutar de una vivienda aseq"
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas propuestas para garantizar la prot"
     ]
   ],
   "ipeem": [

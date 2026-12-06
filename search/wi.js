@@ -108,5 +108,13 @@ window.BOE_SEARCH_SHARDS["wi"] = {
       "art-1",
       "Artículo 1. Objeto."
     ]
+  ],
+  "willebrand": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
   ]
 };

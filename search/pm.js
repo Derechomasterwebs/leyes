@@ -341,6 +341,12 @@ window.BOE_SEARCH_SHARDS["pm"] = {
       "title3",
       "art-50",
       "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "pmp": [
@@ -397,6 +403,22 @@ window.BOE_SEARCH_SHARDS["pm"] = {
       "title3",
       "art-50",
       "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ]
+  ],
+  "pmn": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
+    ]
+  ],
+  "pma": [
+    [
+      "BOE-A-2010-19046",
+      "title7",
+      "art-61",
+      "Artículo 61. El Puesto de Mando Avanzado (PMA)."
     ]
   ]
 };

@@ -434,5 +434,13 @@ window.BOE_SEARCH_SHARDS["c2"] = {
       "art-8",
       "Artículo 8. Dirección General de la Economía Social y d"
     ]
+  ],
+  "c20": [
+    [
+      "BOE-A-2018-1870",
+      "title14",
+      "art-14-23",
+      "Artículo 14.4-2 Exenciones."
+    ]
   ]
 };

@@ -121,6 +121,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-61",
+      "Artículo 61. Minorías culturales."
     ]
   ],
   "giro": [
@@ -609,6 +615,36 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title2",
       "art-47",
       "Artículo 47. La Dirección."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-9",
+      "Artículo 9. Secciones."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-10",
+      "Artículo 10. Secciones de crédito."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-41",
+      "Artículo 41. Los administradores: Naturaleza y competen"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-42",
+      "Artículo 42. Ejercicio de la representación."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title3",
+      "art-130",
+      "Artículo 130. Sujetos, objeto y ámbito."
     ]
   ],
   "girar": [
@@ -803,6 +839,18 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title9",
       "art-178",
       "Artículo 178. Destino de las multas."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title2",
+      "art-17",
+      "Artículo 17. Licencia municipal de funcionamiento."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title2",
+      "art-10",
+      "Artículo 10. Procedimiento de apertura mediante autoriz"
     ]
   ],
   "giros": [
@@ -1153,6 +1201,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-93",
       "Artículo 93. Modificación del Capítulo V del Título XXI"
+    ],
+    [
+      "BOE-A-2018-3361",
+      "title2",
+      "art-15",
+      "Artículo 15. El Pleno."
     ]
   ],
   "girara": [
@@ -1299,6 +1353,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title6",
       "art-99",
       "Artículo 99. Período de liquidación."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title2",
+      "art-10",
+      "Artículo 10. Procedimiento de apertura mediante autoriz"
     ]
   ],
   "girada": [
@@ -1593,6 +1653,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title4",
       "art-20",
       "Artículo 20. Flexibilización de los requisitos de insta"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title8",
+      "art-8-5",
+      "Artículo 8.1-5 Cuota íntegra."
     ]
   ],
   "ginecologica": [
@@ -1685,6 +1751,18 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-6",
       "Artículo 6. Formas de violencia LGBTI-fóbica."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "ginecologia": [
@@ -1747,6 +1825,18 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title3",
       "art-62",
       "Artículo 62. Atención sanitaria a las personas trans."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "ginecologie": [
@@ -2147,6 +2237,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title12",
       "art-157",
       "Artículo 157."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
     ]
   ],
   "ginecologico": [
@@ -2167,6 +2263,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title7",
       "art-48",
       "Artículo 48. Práctica forense disponible, accesible y e"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "ginetas": [
@@ -3127,6 +3229,24 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title8",
       "art-93",
       "Artículo 93. Profesión de monitor o monitora deportivo."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-23",
+      "Artículo 29.3-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title1",
+      "art-4",
+      "Artículo 4. Deducciones autonómicas."
+    ],
+    [
+      "BOE-A-2022-13726",
+      "title4",
+      "art-24",
+      "Artículo 24. Publicidad de los servicios deportivos."
     ]
   ],
   "gimnasia": [
@@ -3499,6 +3619,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title6",
       "art-130",
       "Artículo 130. Cuota tributaria primaria."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-119",
+      "Artículo 119. Retribución a la persona o entidad que os"
     ]
   ],
   "gitanos": [
@@ -3577,6 +3703,30 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title9",
       "art-93",
       "Artículo 93. Tramitación de la tasación pericial contra"
+    ]
+  ],
+  "gislacion": [
+    [
+      "BOE-A-2004-19175",
+      "title7",
+      "art-81",
+      "Artículo 81. Aceptación de herencias, legados y donacio"
+    ]
+  ],
+  "giemsa": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "girase": [
+    [
+      "BOE-A-2010-20014",
+      "title2",
+      "art-10",
+      "Artículo 10. Procedimiento de apertura mediante autoriz"
     ]
   ]
 };

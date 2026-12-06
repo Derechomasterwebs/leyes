@@ -861,6 +861,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title3",
       "art-8",
       "Artículo 8. Promoción de los productos derivados de los"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
     ]
   ],
   "olimpicas": [
@@ -1439,6 +1445,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title6",
       "art-50",
       "Artículo 50."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
     ]
   ],
   "olas": [
@@ -2377,6 +2389,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title5",
       "art-24",
       "Artículo 24. Financiación de la protección y la gestión"
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title5",
+      "art-87",
+      "Artículo 87. Terrenos excluidos."
     ]
   ],
   "olfativo": [
@@ -2937,6 +2955,22 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title5",
       "art-24",
       "Artículo 24. Financiación de la protección y la gestión"
+    ]
+  ],
+  "olfatometria": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "oligoclonales": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ]
 };

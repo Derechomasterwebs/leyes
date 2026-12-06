@@ -218,5 +218,13 @@ window.BOE_SEARCH_SHARDS["dm"] = {
       "art-4",
       "Artículo 4. Límite para la sustancia «NOGE»."
     ]
+  ],
+  "dmek": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
+    ]
   ]
 };

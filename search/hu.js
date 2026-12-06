@@ -4299,6 +4299,36 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title2",
+      "art-12",
+      "Artículo 12. Clasificación."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title5",
+      "art-63",
+      "Artículo 63. Concepto."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-50",
+      "Artículo 3.11-4. Cuota íntegramente."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title5",
+      "art-50",
+      "Artículo 50. Plan de Protección de los Ecosistemas Fore"
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title8",
+      "art-89",
+      "Artículo 89. Conservación del patrimonio cultural."
     ]
   ],
   "hundimiento": [
@@ -9237,6 +9267,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
     ]
   ],
   "humeral": [
@@ -9711,6 +9747,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-105",
       "Artículo 105. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title26",
+      "art-26-20",
+      "Artículo 26.4-4 Cuota íntegra."
     ]
   ],
   "huida": [
@@ -10389,6 +10437,30 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title10",
       "art-134",
       "Artículo 134. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title6",
+      "art-78",
+      "Artículo 78. Derechos."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title2",
+      "art-7",
+      "Artículo 7. El Consell."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title6",
+      "art-77",
+      "Artículo 77. Derechos individuales ejercidos colectivam"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title6",
+      "art-94",
+      "Artículo 94. Deducción de retribuciones."
     ]
   ],
   "huespedes": [
@@ -11689,6 +11761,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-63",
       "Artículo 63. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title8",
+      "art-97",
+      "Artículo 97. Faltas muy graves."
     ]
   ],
   "humanitarias": [
@@ -12671,6 +12749,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-66",
       "Artículo 66. Infracciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-23",
+      "Artículo 29.3-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title4",
+      "art-76",
+      "Artículo 76. Establecimientos de primera transformación"
     ]
   ],
   "humanidades": [
@@ -13217,6 +13307,30 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-32",
       "Artículo 32. Subvenciones de concesión directa por razo"
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title1",
+      "art-10-bis",
+      "Artículo 10 bis. Actuaciones administrativas inmediatas"
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title3",
+      "art-44",
+      "Artículo 44. Condiciones generales de bienestar."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title10",
+      "art-160",
+      "Artículo 160. Órganos competentes."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title10",
+      "art-168",
+      "Artículo 168. Concesión directa."
     ]
   ],
   "humanidad": [
@@ -13465,6 +13579,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-21",
       "Artículo 21. Coeducación."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title2",
+      "art-11",
+      "Artículo 11. Definición."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title2",
+      "art-21",
+      "Artículo 21. Zonas de gran afluencia turística."
     ]
   ],
   "humillen": [
@@ -13957,6 +14083,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-27-quater",
       "Artículo 27 quáter. Áreas Protegidas por instrumentos i"
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title2",
+      "art-20",
+      "Artículo 20. Montes Preservados."
     ]
   ],
   "huerfanos": [
@@ -14681,6 +14813,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios informadores."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-55",
+      "Artículo 55. Derechos relacionados con el nacimiento y "
     ]
   ],
   "humanisticos": [
@@ -17129,6 +17273,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-14",
       "Artículo 14. Garantía del derecho a la vida y a la inte"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-9",
+      "Artículo 9. Derecho al buen trato y protección de la in"
     ]
   ],
   "hundimientos": [
@@ -17253,6 +17403,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title6",
+      "art-28",
+      "Artículo 28. Igualdad y no discriminación en el acceso "
     ]
   ],
   "huertas": [
@@ -17333,6 +17489,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title8",
       "art-267",
       "Artículo 267. Modificación de la cubierta vegetal."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title5",
+      "art-87",
+      "Artículo 87. Terrenos excluidos."
     ]
   ],
   "hunda": [
@@ -17803,6 +17965,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-6",
       "Artículo 6. Formas de violencia LGBTI-fóbica."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title2",
+      "art-5",
+      "Artículo 5. Determinación de las víctimas."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title3",
+      "art-25",
+      "Artículo 25. Elementos contrarios a la Memoria Históric"
     ]
   ],
   "huerfana": [
@@ -18015,6 +18189,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-24",
       "Artículo 24. Adquisiciones derivadas del ejercicio de l"
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title2",
+      "art-17",
+      "Artículo 17. Licencia municipal de funcionamiento."
     ]
   ],
   "humanista": [
@@ -18219,6 +18399,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-283",
       "Artículo 283. Cuota tributaria de la tasa por inspecció"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "huevo": [
@@ -18275,6 +18467,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "humanisticas": [
@@ -18919,6 +19117,22 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-61",
       "Artículo 61. Espacios libres y equipamientos de sistema"
+    ]
+  ],
+  "humicos": [
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
+    ]
+  ],
+  "humicas": [
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
     ]
   ]
 };

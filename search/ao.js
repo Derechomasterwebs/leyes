@@ -276,5 +276,21 @@ window.BOE_SEARCH_SHARDS["ao"] = {
       "art-36",
       "Artículo 36. Modificación del título V del texto refund"
     ]
+  ],
+  "aortografia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "aorta": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
   ]
 };

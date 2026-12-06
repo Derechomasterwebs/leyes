@@ -871,6 +871,36 @@ window.BOE_SEARCH_SHARDS["ww"] = {
       "title1",
       "art-4",
       "Artículo 4. Clasificación de las zonas marítimas y clas"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-192",
+      "Artículo 192. Autorización autonómica de las ECUs."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-193",
+      "Artículo 193. Modificación de las condiciones de la aut"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-196",
+      "Artículo 196. Registro de entidades de certificación ur"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-205",
+      "Artículo 205. Memoria anual."
+    ],
+    [
+      "BOE-A-2018-3001",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "wwwx": [

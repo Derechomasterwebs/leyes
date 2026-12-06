@@ -13,6 +13,18 @@ window.BOE_SEARCH_SHARDS["db"] = {
       "title43",
       "art-33-12",
       "Artículo 33. Criterios para el diseño de las instalacio"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title4",
+      "art-4-7",
+      "Artículo 4.1-7 Determinación de la carga contaminante d"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title4",
+      "art-4-8",
+      "Artículo 4.1-8 Determinación del precio básico (Pb) de "
     ]
   ],
   "dbo": [

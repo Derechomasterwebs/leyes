@@ -29991,6 +29991,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-49",
       "Artículo 49. Órganos de selección."
+    ],
+    [
+      "BOE-A-2017-2423",
+      "title2",
+      "art-6",
+      "Artículo 6. Composición del Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-10",
+      "Artículo 10. Planes municipales de movilidad."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title7",
+      "art-115",
+      "Artículo 115. Libre designación."
     ]
   ],
   "terrorismo": [
@@ -31657,6 +31675,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-47",
       "Artículo 47. Objetivos."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title4",
+      "art-27",
+      "Artículo 27. Principios."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-17",
+      "Artículo 17. Directrices de Ordenación Territorial."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-21",
+      "Artículo 21. Plan Territorial."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title2",
+      "art-25",
+      "Artículo 25. Espacios vulnerables."
     ]
   ],
   "ter": [
@@ -35279,6 +35321,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "templada": [
@@ -38115,6 +38169,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title2",
+      "art-35",
+      "Artículo 35. Prórroga de los Presupuestos de la General"
     ]
   ],
   "test": [
@@ -38285,6 +38345,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-73",
       "Artículo 73."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title9",
+      "art-150",
+      "Artículo 150. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title9",
+      "art-151",
+      "Artículo 151. Infracciones muy graves."
     ]
   ],
   "terminales": [
@@ -40529,6 +40613,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-62",
       "Artículo 62. Atención sanitaria a las personas trans."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-146",
+      "Artículo 146. Licencia de obras de edificación, constru"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-32",
+      "Artículo 32. Promoción y protección de los derechos en "
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title5",
+      "art-65",
+      "Artículo 65. Órganos de gobierno y representación."
     ]
   ],
   "telematico": [
@@ -41721,6 +41823,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-128",
       "Artículo 128. Usos y obras provisionales."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-66",
+      "Artículo 66. Construcciones en suelo rústico."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title3",
+      "art-39",
+      "Artículo 39. Cartera de prestaciones del Sistema Públic"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title7",
+      "art-127",
+      "Artículo 127. Reasignación de efectivos."
+    ],
+    [
+      "BOE-A-2026-9799",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos de acceso."
     ]
   ],
   "teoricas": [
@@ -45817,6 +45943,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-76",
       "Artículo 76. Fondos documentales LGTBI."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title2",
+      "art-16",
+      "Artículo 16. Categorías de los bienes muebles."
     ]
   ],
   "tenido": [
@@ -55585,6 +55717,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-53",
       "Artículo 53. Cerramientos cinegéticos y cerramientos es"
+    ],
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-22",
+      "Artículo 22. Acciones de prevención, acompañamiento e i"
     ]
   ],
   "tenerla": [
@@ -55779,6 +55917,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-90",
       "Artículo 90. Elaboración."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-125",
+      "Artículo 125. Concepto del acogimiento familiar."
     ]
   ],
   "tecnologicos": [
@@ -58733,6 +58877,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-32",
       "Artículo 32. Deducciones autonómicas a aplicar sobre la"
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-34",
+      "Artículo 34. Horario de los establecimientos."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title3",
+      "art-35",
+      "Artículo 35. Horario."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-71",
+      "Artículo 71. Derecho a participar en la vida cultural."
     ]
   ],
   "telefericos": [
@@ -59307,6 +59469,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-41",
       "Artículo 41. Contenido del planeamiento."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-43",
+      "Artículo 43. Criterios generales de intervención sobre "
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title6",
+      "art-50",
+      "Artículo 50. Funciones."
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title6",
+      "art-53",
+      "Artículo 53. Registro y acceso a la información de «1·1"
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-34",
+      "Artículo 34. Servicios de teleasistencia y telealarma."
     ]
   ],
   "terminando": [
@@ -61999,6 +62185,42 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-153",
       "Artículo 153. Legitimación en los procedimientos judici"
+    ],
+    [
+      "BOE-A-2021-13685",
+      "title5",
+      "art-85",
+      "Artículo 85. Distribución de aportaciones destinadas a "
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title3",
+      "art-68",
+      "Artículo 68. Funciones."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title1",
+      "art-5",
+      "Artículo 5. El sistema público valenciano de servicios "
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title2",
+      "art-21",
+      "Artículo 21. Organización territorial."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title4",
+      "art-84",
+      "Artículo 84. Comité de Ética de los Servicios Sociales."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title4",
+      "art-58",
+      "Artículo 58. Sistema de Información Agregada en materia"
     ]
   ],
   "termina": [
@@ -64857,6 +65079,48 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-51",
       "Artículo 51. Actuaciones preventivas en el ámbito del o"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title8",
+      "art-8-2",
+      "Artículo 8.1-2 Exenciones."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title2",
+      "art-8",
+      "Artículo 8. El Consell Valencià de l’Esport."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title3",
+      "art-17",
+      "Artículo 17. Medidas de protección y apoyo a los deport"
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title4",
+      "art-39",
+      "Artículo 39. Los centros de tecnificación deportiva."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title4",
+      "art-40",
+      "Artículo 40. Los programas de tecnificación deportiva."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title4",
+      "art-41",
+      "Artículo 41. Los servicios de apoyo al deportista."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title6",
+      "art-83",
+      "Artículo 83. Tipología de las instalaciones deportivas "
     ]
   ],
   "telefonia": [
@@ -65399,6 +65663,36 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-237",
       "Artículo 237. Licencias urbanísticas, declaración respo"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-86",
+      "Artículo 86. Gastos de urbanización"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-161",
+      "Artículo 161. La prestación de servicios por las compañ"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-32",
+      "Artículo 32. Promoción y protección de los derechos en "
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-40",
+      "Artículo 40. Protección frente al consumo de alcohol, t"
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title6",
+      "art-80",
+      "Artículo 80. Conceptos básicos."
     ]
   ],
   "tenerse": [
@@ -66905,6 +67199,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title8",
       "art-146",
       "Artículo 146. Actos sujetos a licencia urbanística muni"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title4",
+      "art-27",
+      "Artículo 27. Objetivos del Sistema de Información en Sa"
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title6",
+      "art-53",
+      "Artículo 53. Registro y acceso a la información de «1·1"
+    ],
+    [
+      "BOE-A-2023-10640",
+      "title4",
+      "art-51",
+      "Artículo 51. Foros de participación."
     ]
   ],
   "telematicamente": [
@@ -67531,6 +67843,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-13",
       "Artículo 13. Repercusión del impuesto y obligación de d"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-35",
+      "Artículo 35. Constitución y funcionamiento de la asambl"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title14",
+      "art-14-27",
+      "Artículo 14.4-6 Cuota líquida."
     ]
   ],
   "tendencia": [
@@ -67845,6 +68169,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-15",
       "Artículo 15. Zonas rurales periurbanas."
+    ],
+    [
+      "BOE-A-2011-6650",
+      "title3",
+      "art-15",
+      "Artículo 15. Objetivos del Sistema de Información en Sa"
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title2",
+      "art-14",
+      "Artículo 14. Políticas públicas en materia de vigilanci"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-169",
+      "Artículo 169. Ruina legal."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title4",
+      "art-27",
+      "Artículo 27. Objetivos del Sistema de Información en Sa"
     ]
   ],
   "tendranla": [
@@ -68599,6 +68947,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-117",
       "Artículo 117. Compras de prueba, tomas de muestras y pr"
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title4",
+      "art-14",
+      "Artículo 14. Concepto y declaración de vivienda deshabi"
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title7",
+      "art-33",
+      "Artículo 33. Infracciones."
     ]
   ],
   "terminados": [
@@ -69345,6 +69705,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-178",
       "Artículo 178. Procedimiento de tasación conjunta."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-66",
+      "Artículo 66. Construcciones en suelo rústico."
     ]
   ],
   "tendrian": [
@@ -74127,6 +74493,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-234",
       "Artículo 234. Actuaciones sujetas a declaración respons"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-156",
+      "Artículo 156. Los efectos de la licencia urbanística."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title8",
+      "art-184",
+      "Artículo 184. Prescripción."
     ]
   ],
   "tenedores": [
@@ -74687,6 +75065,54 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-33",
       "Artículo 33. Impuesto sobre viviendas vacías."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title1",
+      "art-10-bis",
+      "Artículo 10 bis. Actuaciones administrativas inmediatas"
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title3",
+      "art-39",
+      "Artículo 39. Obligatoriedad."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title3",
+      "art-44",
+      "Artículo 44. Condiciones generales de bienestar."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title4",
+      "art-68",
+      "Artículo 68. Destrucción de cadáveres y subproductos."
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title4",
+      "art-14",
+      "Artículo 14. Concepto y declaración de vivienda deshabi"
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title4",
+      "art-16",
+      "Artículo 16. Grandes tenedores de viviendas."
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title4",
+      "art-20",
+      "Artículo 20. Colaboración con las entidades financieras"
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title7",
+      "art-33",
+      "Artículo 33. Infracciones."
     ]
   ],
   "telecomunicacion": [
@@ -77147,6 +77573,48 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-11",
       "Artículo 11. Comités hospitalarios de transfusión."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title3",
+      "art-11",
+      "Artículo 11. Garantía de no demora en la asistencia."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-42",
+      "Artículo 42. Derechos de información."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-47",
+      "Artículo 47. Derecho al informe de alta y otra document"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-40",
+      "Artículo 40. Protección frente al consumo de alcohol, t"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-50",
+      "Artículo 50. Unidades educativas terapéuticas/hospitale"
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-42",
+      "Artículo 42. Obligaciones de las personas con discapaci"
     ]
   ],
   "telex": [
@@ -77933,6 +78401,36 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-118",
       "Artículo 118. Tramitación y adjudicación de programas d"
+    ],
+    [
+      "BOE-A-2022-7004",
+      "title7",
+      "art-27",
+      "Artículo 27. Los Delegados o Delegadas Territoriales de"
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title5",
+      "art-43",
+      "Artículo 43. Consejo de la Memoria Histórica y Democrát"
+    ],
+    [
+      "BOE-A-2018-98",
+      "title2",
+      "art-20",
+      "Artículo 20. Normas de funcionamiento y régimen interio"
+    ],
+    [
+      "BOE-A-2023-10640",
+      "title3",
+      "art-34",
+      "Artículo 34. Programas de formación."
+    ],
+    [
+      "BOE-A-1991-9614",
+      "title2",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "termica": [
@@ -79599,6 +80097,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-65",
       "Artículo 65. Medidas para la mejora de la eficiencia en"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-10",
+      "Artículo 10. Criterios de ordenación sostenible."
+    ],
+    [
+      "BOE-A-2026-9799",
+      "title2",
+      "art-12",
+      "Artículo 12. Derechos de las personas destinatarias de "
     ]
   ],
   "tesorero": [
@@ -81119,6 +81629,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-30",
       "Artículo 30. Modificación de la Ley 14/2010, de 16 de d"
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title3",
+      "art-36",
+      "Artículo 36. Prestaciones profesionales."
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-30",
+      "Artículo 30. Tipología de centros y servicios."
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-34",
+      "Artículo 34. Servicios de teleasistencia y telealarma."
     ]
   ],
   "teatros": [
@@ -81373,6 +81901,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-13",
       "Artículo 13. Composición de la Red de Equipamientos Cul"
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-30",
+      "Artículo 30. Régimen urbanístico."
+    ],
+    [
+      "BOE-A-2021-430",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho de acceso a lugares públicos o de u"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-23",
+      "Artículo 29.3-5 Cuota íntegra."
     ]
   ],
   "tervicies": [
@@ -82893,6 +83439,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-26",
       "Artículo 26. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2021-430",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho de acceso en los medios de transpor"
     ]
   ],
   "terminal": [
@@ -83591,6 +84143,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-11",
       "Artículo 11. Salud."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title23",
+      "art-23-4",
+      "Artículo 23.1-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title6",
+      "art-54",
+      "Artículo 54. Gestión integrada."
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title6",
+      "art-55",
+      "Artículo 55. Mal uso de «1·1·2 Comunitat Valenciana»."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title3",
+      "art-81",
+      "Artículo 81. Construcción y explotación de terminales d"
     ]
   ],
   "teu": [
@@ -83829,6 +84405,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-41",
       "Artículo 41. Reserva de plazas."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title3",
+      "art-41-bis",
+      "Artículo 41 bis. Personal funcionario interino."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title8",
+      "art-135",
+      "Artículo 135. Promoción interna del personal funcionari"
     ]
   ],
   "temarios": [
@@ -83957,6 +84545,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-68",
       "Artículo 68. Igualdad de trato y de oportunidades de la"
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title9",
+      "art-71",
+      "Artículo 71. Organización y realización de actividades "
+    ],
+    [
+      "BOE-A-2018-98",
+      "title4",
+      "art-61",
+      "Artículo 61. Sistema de promoción."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title5",
+      "art-76",
+      "Artículo 76. Homologación de la formación."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title5",
+      "art-65",
+      "Artículo 65. Sistemas selectivos."
     ]
   ],
   "termalismo": [
@@ -84549,6 +85161,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-198",
       "Artículo 198. Contenido del derecho de realojo y de ret"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title7",
+      "art-116",
+      "Artículo 116. Remoción y cese en los puestos de trabajo"
     ]
   ],
   "templo": [
@@ -86097,6 +86715,72 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-25",
       "Artículo 25. Startups de estudiantes."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title3",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title2",
+      "art-11",
+      "Artículo 11. Definición."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title5",
+      "art-64",
+      "Artículo 64. Medidas de protección."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-77",
+      "Artículo 77. Definición de patrimonio industrial."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-79",
+      "Artículo 79. Conservación y uso del patrimonio industri"
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-81",
+      "Artículo 81. Definición de patrimonio científico y tecn"
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-83",
+      "Artículo 83. Conservación y uso del patrimonio científi"
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title3",
+      "art-20",
+      "Artículo 20. Reconocimiento de las víctimas."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title4",
+      "art-38",
+      "Artículo 38. Documentos de la Memoria Histórica y Democ"
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title4",
+      "art-39",
+      "Artículo 39. Preservación y adquisición de documentos d"
+    ],
+    [
+      "BOE-A-2025-21454",
+      "title3",
+      "art-7",
+      "Artículo 7. Acción de la Administración Autonómica."
     ]
   ],
   "temporero": [
@@ -86701,6 +87385,42 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-188",
       "Artículo 188. Indicadores de desamparo."
+    ],
+    [
+      "BOE-A-2021-13685",
+      "title5",
+      "art-86",
+      "Artículo 86. Gestión de las transferencias de la Admini"
+    ],
+    [
+      "BOE-A-2021-526",
+      "title2",
+      "art-35",
+      "Artículo 35. Informe de afecciones ambientales."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-10",
+      "Artículo 10. Criterios de ordenación sostenible."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-43",
+      "Artículo 43. Derecho al consentimiento informado."
+    ],
+    [
+      "BOE-A-2018-16344",
+      "title4",
+      "art-20",
+      "Artículo 20. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-13",
+      "Artículo 13. Protección de la víctima en los procedimie"
     ]
   ],
   "testamentaria": [
@@ -87797,6 +88517,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-29",
       "Artículo 29. Modificación de la Ley 3/2003, de 13 de fe"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title1",
+      "art-1-6",
+      "Artículo 1.2-3 Principio de equivalencia."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-6",
+      "Artículo 6. Fomento de los desplazamientos peatonales."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-7",
+      "Artículo 7. Actuaciones específicas en relación con el "
+    ],
+    [
+      "BOE-A-2009-442",
+      "title4",
+      "art-45",
+      "Artículo 45. Del retorno de las personas inmigrantes."
     ]
   ],
   "terna": [
@@ -87949,6 +88693,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-8",
       "Artículo 8. El Director de la Academia."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title2",
+      "art-28",
+      "Artículo 28. Comité de Asuntos Internos."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title8",
+      "art-95",
+      "Artículo 95. Órganos competentes."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title8",
+      "art-170",
+      "Artículo 170. Composición."
     ]
   ],
   "teniente": [
@@ -89363,6 +90125,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-60",
       "Artículo 60. La atención a la infancia y el apoyo a las"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title4",
+      "art-52",
+      "Artículo 52. Planes de ordenación de recursos humanos."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title6",
+      "art-76",
+      "Artículo 76. Derechos individuales."
     ]
   ],
   "terrorista": [
@@ -89875,6 +90649,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-69",
       "Artículo 69."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title4",
+      "art-68",
+      "Artículo 68. Permuta entre cuerpos de policía local."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title7",
+      "art-125",
+      "Artículo 125. Traslado por violencia de género y por ra"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title9",
+      "art-146",
+      "Artículo 146. Excedencia voluntaria."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title9",
+      "art-157",
+      "Artículo 157. Excedencia voluntaria por razón de violen"
     ]
   ],
   "teatral": [
@@ -90361,6 +91159,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-45",
       "Artículo 45. Pagos anticipados y a cuenta."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-12",
+      "Artículo 29.1-12 Cuota íntegra por otros conceptos."
     ]
   ],
   "tendente": [
@@ -90849,6 +91653,42 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title9",
       "art-194",
       "Artículo 194. Incumplimiento de la orden de restablecim"
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-44",
+      "Artículo 44. Entornos de protección."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title2",
+      "art-10",
+      "Artículo 10. Gestión de los montes de régimen especial."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title5",
+      "art-87",
+      "Artículo 87. Concepto, régimen general y principios de "
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title1",
+      "art-2",
+      "Artículo 2. El derecho a disfrutar de una vivienda aseq"
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-25",
+      "Artículo 25. Medidas de fomento para la inserción labor"
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-40",
+      "Artículo 40. Derechos de las personas con discapacidad "
     ]
   ],
   "terrenales": [
@@ -90985,6 +91825,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-19",
       "Artículo 19. Energía."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title2",
+      "art-27",
+      "Artículo 27. Escenarios presupuestarios plurianuales y "
     ]
   ],
   "telecontrol": [
@@ -91073,6 +91919,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-11",
       "Artículo 11. Funciones."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title2",
+      "art-53",
+      "Artículo 53. Programa de actuación plurianual."
     ]
   ],
   "temprana": [
@@ -91903,6 +92755,48 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-51",
       "Artículo 51. Derecho al error administrativo."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title1",
+      "art-4-quater",
+      "Artículo 4 quater."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-58",
+      "Artículo 58. Derechos en situación de vulnerabilidad."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-91",
+      "Artículo 91. Principios de actuación."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title3",
+      "art-36",
+      "Artículo 36. Prestaciones profesionales."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios y derechos reconocidos."
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-20",
+      "Artículo 20. Derechos de los las personas con discapaci"
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-37",
+      "Artículo 37. Centros de atención diurna o ambulatoria."
     ]
   ],
   "teledeteccion": [
@@ -91959,6 +92853,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección General del Instituto Geográfico"
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title4",
+      "art-58",
+      "Artículo 58. Actuaciones arqueológicas y paleontológica"
     ]
   ],
   "testificales": [
@@ -92849,6 +93749,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-39",
       "Artículo 39. Reducciones propias de la Comunidad Autóno"
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title2",
+      "art-10",
+      "Artículo 10. Reducciones en transmisiones mortis causa."
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title2",
+      "art-10-bis",
+      "Artículo 10 bis. Reducciones en transmisiones inter viv"
     ]
   ],
   "tematicas": [
@@ -93577,6 +94489,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title9",
       "art-301",
       "Artículo 301. Organización del procedimiento electoral."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-10",
+      "Artículo 10. Criterios de ordenación sostenible."
     ]
   ],
   "tercerista": [
@@ -93977,6 +94895,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-13",
       "Artículo 13. Providencia de apremio y suspensión del pr"
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title1",
+      "art-12",
+      "Artículo 12. Providencia de apremio y suspensión del pr"
     ]
   ],
   "tercerias": [
@@ -94981,6 +95905,54 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-8",
       "Artículo 8. Unidades de obtención y/o implantación de c"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-8",
+      "Artículo 29.1-8 Cuota íntegra por actividad hospitalari"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-9",
+      "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-11",
+      "Artículo 29.1-11 Cuota íntegra por trasplantes, explant"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-12",
+      "Artículo 29.1-12 Cuota íntegra por otros conceptos."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-13",
+      "Artículo 29.1-13 Especialidades."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-43",
+      "Artículo 43. Derecho al consentimiento informado."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title6",
+      "art-66",
+      "Artículo 66. Condiciones de publicidad."
     ]
   ],
   "telefonico": [
@@ -96475,6 +97447,66 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-30",
       "Artículo 30. Principios básicos."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title1",
+      "art-4-ter",
+      "Artículo 4 ter. Uso racional y armonizado del medicamen"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-43",
+      "Artículo 43. Derecho al consentimiento informado."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-45",
+      "Artículo 45. Derecho a las voluntades anticipadas o ins"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title8",
+      "art-84",
+      "Artículo 84. Autorización y registro."
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title1",
+      "art-5-bis",
+      "Artículo 5 bis. Programa de optimización e integración "
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title2",
+      "art-45",
+      "Artículo 45. Funciones de los servicios de farmacia hos"
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title2",
+      "art-49-bis",
+      "Artículo 49 bis. Funciones de las estructuras para la p"
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-37",
+      "Artículo 37. Centros de atención diurna o ambulatoria."
     ]
   ],
   "terrazas": [
@@ -96645,6 +97677,36 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-65",
       "Artículo 65. Medidas para la mejora de la eficiencia en"
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias municipales."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title2",
+      "art-17",
+      "Artículo 17. Licencia municipal de funcionamiento."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title2",
+      "art-24",
+      "Artículo 24. Placa."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title6",
+      "art-69",
+      "Artículo 69. Prohibiciones."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title2",
+      "art-21",
+      "Artículo 21. Terrazas."
     ]
   ],
   "terraplenes": [
@@ -96937,6 +97999,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-55",
       "Artículo 55. Modificación del capítulo VII del título X"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-14",
+      "Artículo 14. Aplicación y eficacia de los instrumentos "
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-146",
+      "Artículo 146. Licencia de obras de edificación, constru"
     ]
   ],
   "tendria": [
@@ -98295,6 +99369,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-59",
       "Artículo 59. Modificación de los instrumentos de planea"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones legales."
     ]
   ],
   "termotratamientos": [
@@ -101253,6 +102333,54 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-42",
       "Artículo 42. Determinaciones de los planes de ordenació"
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title3",
+      "art-32",
+      "Artículo 32. Normas para el tratamiento de la actividad"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-14",
+      "Artículo 14. Aplicación y eficacia de los instrumentos "
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-50",
+      "Artículo 50. Efectos, vigencia, modificación y revisión"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-70",
+      "Artículo 70. Requisitos de la calificación rústica."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-88",
+      "Artículo 88. Conservación de las obras de urbanización."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-154",
+      "Artículo 154. Licencias especiales de obras y usos prov"
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-8",
+      "Artículo 8. Estacionamiento de bicicletas"
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title4",
+      "art-15",
+      "Artículo 15. Indicios de falta de uso habitacional."
     ]
   ],
   "teledisparo": [
@@ -102163,6 +103291,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-140",
       "Artículo 140. Infracciones leves."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-9",
+      "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-86",
+      "Artículo 86. Gastos de urbanización"
     ]
   ],
   "telegestion": [
@@ -102669,6 +103809,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title3",
+      "art-75",
+      "Artículo 75. Zona de dominio público."
     ]
   ],
   "telemandado": [
@@ -103177,6 +104323,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title10",
       "art-84",
       "Artículo 84. Formación y cualificación de los colectivo"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title5",
+      "art-65",
+      "Artículo 65. Sistemas selectivos."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title6",
+      "art-106",
+      "Artículo 106. Deber de formación."
     ]
   ],
   "teleformacion": [
@@ -104283,6 +105441,54 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-15",
       "Artículo 15. Actuaciones en el ámbito judicial y penite"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title3",
+      "art-125",
+      "Artículo 125. Sujetos y objeto."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-46",
+      "Artículo 46. Derecho a la historia clínica y su acceso."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title6",
+      "art-65",
+      "Artículo 65. Protección y atención de las personas meno"
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title2",
+      "art-45",
+      "Artículo 45. Funciones de los servicios de farmacia hos"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title2",
+      "art-4",
+      "Artículo 4. Líneas de actuación."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title5",
+      "art-163",
+      "Artículo 163. Residencias socioeducativas para personas"
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title4",
+      "art-74",
+      "Artículo 74. Derecho de acceso de las personas usuarias"
     ]
   ],
   "teorias": [
@@ -105371,6 +106577,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-10",
+      "Artículo 10. Planes municipales de movilidad."
     ]
   ],
   "teoricamente": [
@@ -105647,6 +106859,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-105",
       "Artículo 105. Prevención y detección de trastornos del "
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-55",
+      "Artículo 55. Derechos relacionados con el nacimiento y "
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-59-bis",
+      "Artículo 59 bis. Derechos generales y ámbito de aplicac"
     ]
   ],
   "temporalizacion": [
@@ -106523,6 +107753,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title1",
+      "art-7",
+      "Artículo 7. Prohibición de las terapias de aversión."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title3",
+      "art-48",
+      "Artículo 48. Atención a la salud en el sistema sanitari"
+    ],
+    [
+      "BOE-A-2019-281",
+      "title3",
+      "art-49",
+      "Artículo 49. Unidades de referencia para las personas c"
+    ],
+    [
+      "BOE-A-2019-281",
+      "title5",
+      "art-60",
+      "Artículo 60. Infracciones."
     ]
   ],
   "tecnologos": [
@@ -107889,6 +109143,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title8",
       "art-114",
       "Artículo 114."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-31",
+      "Artículo 31. Obligaciones del público."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-38",
+      "Artículo 38. Venta de entradas."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-52",
+      "Artículo 52. Graduación."
     ]
   ],
   "teneduria": [
@@ -108447,6 +109719,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-228",
       "Artículo 228. Procedimiento para autorizar construccion"
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title1",
+      "art-5",
+      "Artículo 5. Establecimiento comercial."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title8",
+      "art-128",
+      "Artículo 128. Sanciones por infracciones muy graves."
     ]
   ],
   "telescopicas": [
@@ -108521,6 +109805,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos de soberanía digital."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "teoremas": [
@@ -108821,6 +110111,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-105",
       "Artículo 105. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
     ]
   ],
   "tenazas": [
@@ -109179,6 +110475,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-162",
+      "Artículo 162. Comunicaciones previas de obras, instalac"
     ]
   ],
   "tecia": [
@@ -109717,6 +111019,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-169",
       "Artículo 169. Medidas de apoyo en situaciones de ruptur"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "terremoto": [
@@ -110081,6 +111389,42 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-43",
       "Artículo 43. Planes parciales."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title3",
+      "art-32",
+      "Artículo 32. Normas para el tratamiento de la actividad"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title21",
+      "art-21-5",
+      "Artículo 21.1-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones legales."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-12",
+      "Artículo 12. Indicadores y estándares de sostenibilidad"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-65",
+      "Artículo 65. Deberes y limitaciones de las personas pro"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-151",
+      "Artículo 151. Licencia de actividad."
     ]
   ],
   "televisivos": [
@@ -111245,6 +112589,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-9",
       "Artículo 9. Etiquetado y publicidad."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title20",
+      "art-20-4",
+      "Artículo 20.1-4 Cuota íntegra."
     ]
   ],
   "termicamente": [
@@ -111369,6 +112719,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-12",
       "Artículo 12. Elementos de urbanización."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-65",
+      "Artículo 65. Deberes y limitaciones de las personas pro"
     ]
   ],
   "termoluminiscencia": [
@@ -111473,6 +112829,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-11",
       "Artículo 11. Ayudas públicas."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-12",
+      "Artículo 12. Indicadores y estándares de sostenibilidad"
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title1",
+      "art-3",
+      "Artículo 3. Servicio de interés general."
     ]
   ],
   "temporeros": [
@@ -111523,6 +112891,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-14",
       "Artículo 14. Modificación del artículo 49 del texto ref"
+    ],
+    [
+      "BOE-A-2018-16344",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de venta ambulante o no sedentaria"
+    ],
+    [
+      "BOE-A-2009-442",
+      "title4",
+      "art-38",
+      "Artículo 38. De la vivienda de los trabajadores inmigra"
     ]
   ],
   "territorializaran": [
@@ -111669,6 +113049,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-47",
       "Artículo 47. Continuidad y estabilidad del Sistema sani"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title6",
+      "art-105",
+      "Artículo 105. Derecho a la formación."
     ]
   ],
   "terraza": [
@@ -112331,6 +113717,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-50",
       "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title2",
+      "art-21",
+      "Artículo 21. Otras licencias municipales."
     ]
   ],
   "termosolares": [
@@ -112473,6 +113865,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-34",
       "Artículo 34. Comprobaciones registrales previas a la in"
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-78",
+      "Artículo 78. Bienes del patrimonio industrial."
     ]
   ],
   "techadas": [
@@ -113671,6 +115069,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-5",
       "Artículo 5. Regulación del proceso de liberación de la "
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-10",
+      "Artículo 10. Planes municipales de movilidad."
     ]
   ],
   "telecinco": [
@@ -113921,6 +115325,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-118",
       "Artículo 118. Prevención y detección de la desescolariz"
+    ],
+    [
+      "BOE-A-2023-10640",
+      "title3",
+      "art-34",
+      "Artículo 34. Programas de formación."
+    ],
+    [
+      "BOE-A-2023-10640",
+      "title3",
+      "art-36",
+      "Artículo 36. La participación ciudadana en el sistema e"
     ]
   ],
   "techa": [
@@ -114039,6 +115455,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-7",
       "Artículo 7. Estudios comprendidos y cuantías."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "teniasis": [
@@ -114157,6 +115579,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-8",
       "Artículo 8. Faltas graves."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title8",
+      "art-98",
+      "Artículo 98. Faltas graves."
     ]
   ],
   "termi": [
@@ -114165,6 +115593,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-duodecimo-tasa-por-replanteo-de-lineas-limite-juris",
       "Artículo duodécimo. Tasa por replanteo de líneas límite"
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title2",
+      "art-23",
+      "Artículo 23. Autorizaciones autonómicas."
     ]
   ],
   "tecimiento": [
@@ -114481,6 +115915,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones específicas."
     ]
   ],
   "tentadero": [
@@ -114625,6 +116065,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-121",
       "Artículo 121. Requisitos de las cámaras acorazadas y de"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-24",
+      "Artículo 24. Documentación."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-33",
+      "Artículo 33. Documentación."
     ]
   ],
   "tenemos": [
@@ -114675,6 +116127,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-5",
       "Artículo 5. Facturación de los cargos."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "tesi": [
@@ -115677,6 +117135,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Excepciones por tratamientos terapéuticos."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "tei": [
@@ -115905,6 +117369,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-27",
       "Artículo 27. Ejecución de obras."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-12",
+      "Artículo 12. Planes de movilidad de nuevas áreas genera"
     ]
   ],
   "tecnicojuridicas": [
@@ -116195,6 +117665,170 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-11",
       "Artículo 11. Zonificación y otros instrumentos de carac"
+    ]
+  ],
+  "tente": [
+    [
+      "BOE-A-2004-19175",
+      "title7",
+      "art-81",
+      "Artículo 81. Aceptación de herencias, legados y donacio"
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-47",
+      "Artículo 47. Infracciones leves."
+    ]
+  ],
+  "teccion": [
+    [
+      "BOE-A-2006-1246",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
+    ]
+  ],
+  "tencia": [
+    [
+      "BOE-A-2006-1246",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencias autonómicas."
+    ]
+  ],
+  "termoresistentes": [
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-30",
+      "Artículo 3.7-5 Cuota íntegra."
+    ]
+  ],
+  "testiculos": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ]
+  ],
+  "termoablacion": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "termografia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "teledermoscopia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "teleradiografia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "testiculo": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "tendinosa": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "tens": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "testicular": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "tesa": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "telopeptido": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "tejares": [
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-74",
+      "Artículo 74. Bienes del patrimonio etnográfico."
+    ]
+  ],
+  "terraplenados": [
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-146",
+      "Artículo 146. Licencia de obras de edificación, constru"
+    ]
+  ],
+  "tempranos": [
+    [
+      "BOE-A-2023-10640",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ]
+  ],
+  "telealarma": [
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-30",
+      "Artículo 30. Tipología de centros y servicios."
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-34",
+      "Artículo 34. Servicios de teleasistencia y telealarma."
     ]
   ]
 };

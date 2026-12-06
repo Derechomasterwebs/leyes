@@ -13,6 +13,36 @@ window.BOE_SEARCH_SHARDS["sm"] = {
       "title8",
       "art-122",
       "Artículo 122. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title2",
+      "art-2-2",
+      "Artículo 2.1-2 Exenciones"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title5",
+      "art-5-9",
+      "Artículo 5.2-2 Exenciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title33",
+      "art-33-6",
+      "Artículo 33.2-2 Exenciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title34",
+      "art-34-2",
+      "Artículo 34.1-2. Exenciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title35",
+      "art-35-2",
+      "Artículo 35.1-2 Exenciones."
     ]
   ],
   "sms": [

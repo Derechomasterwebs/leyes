@@ -25,6 +25,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-11",
       "Artículo 11. Zona de servicio portuaria."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title6",
+      "art-100",
+      "Artículo 100. Supervisión de las ferias comerciales."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title6",
+      "art-101",
+      "Artículo 101. Clasificación y promoción de las ferias c"
     ]
   ],
   "ferroviarias": [
@@ -3893,6 +3905,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-9",
       "Artículo 9. Principios rectores."
+    ],
+    [
+      "BOE-A-2009-442",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido de los planes de integración."
+    ],
+    [
+      "BOE-A-2009-442",
+      "title4",
+      "art-34",
+      "Artículo 34. Objetivos."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
     ]
   ],
   "fermentacion": [
@@ -4225,6 +4255,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-54",
       "Artículo 54. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
     ]
   ],
   "febrero": [
@@ -6649,6 +6685,78 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-20",
       "Artículo 20. Complemento por incapacidad temporal."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title2",
+      "art-17",
+      "Artículo 17. Horario general."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title2",
+      "art-18",
+      "Artículo 18. Calendario de domingos y otros días festiv"
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title2",
+      "art-21",
+      "Artículo 21. Zonas de gran afluencia turística."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title2",
+      "art-22",
+      "Artículo 22. Autorización de horarios excepcionales."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title2",
+      "art-23",
+      "Artículo 23. Competencia municipal para la determinació"
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title2",
+      "art-23-ter",
+      "Artículo 23 ter. Procedimiento de autorización para la "
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title7",
+      "art-104",
+      "Artículo 104. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-35",
+      "Artículo 35. Competencia municipal sobre horarios."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29",
+      "Artículo 29.1-1 Hecho imponible."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-5",
+      "Artículo 29.1-5 Sustitutos del contribuyente."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title2",
+      "art-17",
+      "Artículo 17. Categorías de los bienes inmateriales."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title6",
+      "art-69",
+      "Artículo 69. Prohibiciones."
     ]
   ],
   "fenomenos": [
@@ -7365,6 +7473,36 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-50",
       "Artículo 50. Contenido."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title4",
+      "art-61",
+      "Artículo 61. Hallazgos casuales."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title3",
+      "art-32",
+      "Artículo 32. Normas para el tratamiento de la actividad"
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title7",
+      "art-60",
+      "Artículo 60. Funciones."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title2",
+      "art-25",
+      "Artículo 25. Espacios vulnerables."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title3",
+      "art-36",
+      "Artículo 36. Prestaciones profesionales."
     ]
   ],
   "fechadas": [
@@ -7441,6 +7579,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-60",
       "Artículo 60. Funciones."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title3",
+      "art-20",
+      "Artículo 20. Los árbitros y los jueces."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title4",
+      "art-43",
+      "Artículo 43. Las competiciones y actividades deportivas"
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title8",
+      "art-118",
+      "Artículo 118. Potestad jurisdiccional deportiva en el á"
     ]
   ],
   "federacion": [
@@ -13309,6 +13465,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-26",
       "Artículo 26. De los avales."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias municipales."
+    ],
+    [
+      "BOE-A-2018-16344",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de venta ambulante o no sedentaria"
     ]
   ],
   "ferroviarios": [
@@ -16687,6 +16855,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-51",
       "Artículo 51. Biorresiduos."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title4",
+      "art-72",
+      "Artículo 72. Estiércoles y purines."
     ]
   ],
   "fermentada": [
@@ -16943,6 +17123,48 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title8",
       "art-128",
       "Artículo 128. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title2",
+      "art-23",
+      "Artículo 23. Autorizaciones autonómicas."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-6",
+      "Artículo 29.1-6 Responsables."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title2",
+      "art-7",
+      "Artículo 7. Autorizaciones competencia de la Administra"
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title3",
+      "art-32",
+      "Artículo 32. Obligaciones de los destinatarios."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title4",
+      "art-51",
+      "Artículo 51. Infracciones graves."
     ]
   ],
   "feder": [
@@ -18011,6 +18233,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-107",
       "Artículo 107. Prevención y detección en el ámbito de la"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2018-98",
+      "title6",
+      "art-78",
+      "Artículo 78. Derechos."
     ]
   ],
   "felicitaciones": [
@@ -18121,6 +18355,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title11",
       "art-128",
       "Artículo 128. Menciones honoríficas y títulos."
+    ],
+    [
+      "BOE-A-2017-2423",
+      "title2",
+      "art-11",
+      "Artículo 11. Atribuciones de la Presidencia y de la Dir"
+    ],
+    [
+      "BOE-A-2018-98",
+      "title3",
+      "art-48",
+      "Artículo 48. Hoja de servicios."
     ]
   ],
   "federativas": [
@@ -18261,6 +18507,36 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title10",
       "art-127",
       "Artículo 127. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title5",
+      "art-64",
+      "Artículo 64. Regulación legal y normativa."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title5",
+      "art-67",
+      "Artículo 67. Licencias federativas."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title8",
+      "art-124",
+      "Artículo 124. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title8",
+      "art-161",
+      "Artículo 161. Objeto."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title8",
+      "art-165",
+      "Artículo 165. Plazo de recepción de reclamaciones."
     ]
   ],
   "fes": [
@@ -18681,6 +18957,102 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title8",
       "art-93",
       "Artículo 93. Profesión de monitor o monitora deportivo."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title3",
+      "art-16",
+      "Artículo 16. Medidas de protección a los deportistas fe"
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title3",
+      "art-19",
+      "Artículo 19. Los técnicos y entrenadores del deporte."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title3",
+      "art-20",
+      "Artículo 20. Los árbitros y los jueces."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title4",
+      "art-23",
+      "Artículo 23. El deporte y la actividad física."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title4",
+      "art-39",
+      "Artículo 39. Los centros de tecnificación deportiva."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title5",
+      "art-67",
+      "Artículo 67. Licencias federativas."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title5",
+      "art-72",
+      "Artículo 72. Constitución."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title8",
+      "art-119",
+      "Artículo 119. Potestad jurisdiccional deportiva en el á"
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title8",
+      "art-127",
+      "Artículo 127. Sanciones."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title8",
+      "art-128",
+      "Artículo 128. Sanciones por infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title8",
+      "art-129",
+      "Artículo 129. Sanciones por infracciones graves."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title8",
+      "art-130",
+      "Artículo 130. Sanciones por infracciones leves."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title8",
+      "art-162",
+      "Artículo 162. Legitimación."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title8",
+      "art-163",
+      "Artículo 163. Procedimiento."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title8",
+      "art-164",
+      "Artículo 164. Plazo de presentación."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title8",
+      "art-166",
+      "Artículo 166. Órganos y plazos."
     ]
   ],
   "federativos": [
@@ -18839,6 +19211,42 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title10",
       "art-147",
       "Artículo 147. Competencias."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title5",
+      "art-67",
+      "Artículo 67. Licencias federativas."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title5",
+      "art-68",
+      "Artículo 68. Contenido de las licencias."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title8",
+      "art-124",
+      "Artículo 124. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title8",
+      "art-125",
+      "Artículo 125. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title8",
+      "art-163",
+      "Artículo 163. Procedimiento."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title8",
+      "art-166",
+      "Artículo 166. Órganos y plazos."
     ]
   ],
   "federada": [
@@ -18871,6 +19279,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title10",
       "art-124",
       "Artículo 124. Ejercicio de la potestad disciplinaria."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title8",
+      "art-119",
+      "Artículo 119. Potestad jurisdiccional deportiva en el á"
     ]
   ],
   "federativo": [
@@ -18939,6 +19353,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title10",
       "art-146",
       "Artículo 146. Definición y naturaleza."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-66",
+      "Artículo 66. Derechos en relación al tiempo libre."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title8",
+      "art-117",
+      "Artículo 117. Extensión de sus ámbitos."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title8",
+      "art-160",
+      "Artículo 160. Fases del procedimiento."
     ]
   ],
   "federado": [
@@ -19043,6 +19475,60 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title10",
       "art-117",
       "Artículo 117. Infracciones graves."
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title1",
+      "art-4",
+      "Artículo 4. Deducciones autonómicas."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title3",
+      "art-10",
+      "Artículo 10. Los deportistas."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title3",
+      "art-19",
+      "Artículo 19. Los técnicos y entrenadores del deporte."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title4",
+      "art-53",
+      "Artículo 53. Formación de los técnicos, entrenadores y "
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title5",
+      "art-59",
+      "Artículo 59. Concepto."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title5",
+      "art-64",
+      "Artículo 64. Regulación legal y normativa."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title5",
+      "art-71",
+      "Artículo 71. Concepto."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title5",
+      "art-75",
+      "Artículo 75. Secciones deportivas y secciones de recrea"
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title8",
+      "art-139",
+      "Artículo 139. Extinción de la responsabilidad."
     ]
   ],
   "federados": [
@@ -19123,6 +19609,42 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-60",
       "Artículo 60. Funciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29",
+      "Artículo 29.1-1 Hecho imponible."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title1",
+      "art-3",
+      "Artículo 3. Líneas generales de actuación."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title3",
+      "art-16",
+      "Artículo 16. Medidas de protección a los deportistas fe"
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title5",
+      "art-64",
+      "Artículo 64. Regulación legal y normativa."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title8",
+      "art-123",
+      "Artículo 123. Clasificación de las infracciones por su "
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title8",
+      "art-124",
+      "Artículo 124. Infracciones muy graves."
     ]
   ],
   "federatario": [
@@ -19505,6 +20027,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-6",
       "Artículo 6. Principio de igualdad efectiva."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2018-3361",
+      "title1",
+      "art-11",
+      "Artículo 11. Funciones."
     ]
   ],
   "fehacientes": [
@@ -19977,6 +20517,36 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-39",
       "Artículo 39. Plazo de presentación de autoliquidaciones"
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title2",
+      "art-17",
+      "Artículo 17. Horario general."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title2",
+      "art-18",
+      "Artículo 18. Calendario de domingos y otros días festiv"
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title2",
+      "art-22",
+      "Artículo 22. Autorización de horarios excepcionales."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title2",
+      "art-23",
+      "Artículo 23. Competencia municipal para la determinació"
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-34",
+      "Artículo 34. Horario de los establecimientos."
     ]
   ],
   "ferreas": [
@@ -21281,6 +21851,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Composición del Patronato."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title1",
+      "art-6",
+      "Artículo 6. Órganos consultivos."
     ]
   ],
   "feminista": [
@@ -21405,6 +21981,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "fertiles": [
@@ -24011,6 +24593,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-45",
       "Artículo 45. Atención sanitaria a las personas intersex"
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title6",
+      "art-63",
+      "Artículo 63. Restauración hidrológico-forestal."
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title1",
+      "art-4",
+      "Artículo 4. Deducciones autonómicas."
     ]
   ],
   "fechara": [
@@ -24623,6 +25217,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-29",
       "Artículo 29. Procedimientos simplificado."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
     ]
   ],
   "felina": [
@@ -24781,6 +25387,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-106",
       "Artículo 106. Concepto."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title3",
+      "art-32",
+      "Artículo 32. Obligaciones de los destinatarios."
     ]
   ],
   "festividad": [
@@ -24801,6 +25413,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title11",
       "art-208",
       "Artículo 208. Modificación de la Ley 34/2010 (Fiestas t"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title4",
+      "art-25",
+      "Artículo 25. Sistema de Alerta Precoz y Respuesta Rápid"
     ]
   ],
   "fedes": [
@@ -25027,6 +25645,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-20",
       "Artículo 20. Participación social de las mujeres."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title2",
+      "art-5",
+      "Artículo 5. Determinación de las víctimas."
     ]
   ],
   "fenosa": [
@@ -25915,6 +26539,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title9",
       "art-75",
       "Artículo 75. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title6",
+      "art-66",
+      "Artículo 66. Disposiciones generales."
     ]
   ],
   "feve": [
@@ -26229,6 +26859,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-53",
       "Artículo 53. Análisis genéticos en preembriones, embrio"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
     ]
   ],
   "fenecidos": [
@@ -26415,6 +27057,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title8",
       "art-107",
       "Artículo 107. Otros permisos del personal funcionario."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "ferrosos": [
@@ -26617,6 +27265,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-350",
       "Artículo 350. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-6",
+      "Artículo 29.1-6 Responsables."
     ]
   ],
   "fertilizadas": [
@@ -26641,6 +27295,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-61",
       "Artículo 61. Determinación de los ingresos procedentes "
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title3",
+      "art-87",
+      "Artículo 87. Administrador de infraestructuras de trans"
     ]
   ],
   "fertilicen": [
@@ -27243,6 +27903,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-4",
       "Artículo 4. Instituciones consultivas y órganos asesore"
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title5",
+      "art-43",
+      "Artículo 43. Consejo de la Memoria Histórica y Democrát"
     ]
   ],
   "federeciones": [
@@ -27259,6 +27925,102 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-113",
       "Artículo 113. Régimen."
+    ]
+  ],
+  "ferrocianuro": [
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
+    ]
+  ],
+  "femoral": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ]
+  ],
+  "femur": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ]
+  ],
+  "fevi": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "fenotipos": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "ferritina": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "ferroxidasa": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "fenil": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "fetoproteina": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "femoro": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "fenilalanina": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "fenotipado": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
     ]
   ]
 };

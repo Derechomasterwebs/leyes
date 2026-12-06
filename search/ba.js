@@ -16923,6 +16923,30 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-46",
       "Artículo 46. La prevención en el ámbito familiar."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title6",
+      "art-49",
+      "Artículo 49. Ámbito educativo."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales y fines de la ordenaci"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title5",
+      "art-73",
+      "Artículo 73. Jubilación."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-24",
+      "Artículo 24. Actuaciones específicas en los centros edu"
     ]
   ],
   "baremar": [
@@ -19007,6 +19031,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title8",
       "art-86",
       "Artículo 86. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-13726",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "bajas": [
@@ -20655,6 +20685,48 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title9",
       "art-80",
       "Artículo 80. Daños y perjuicios."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title6",
+      "art-128",
+      "Artículo 128. Indemnizaciones."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title3",
+      "art-48",
+      "Artículo 48. Hoja de servicios."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title4",
+      "art-61",
+      "Artículo 61. Sistema de promoción."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title4",
+      "art-65",
+      "Artículo 65. Sistema de provisión."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title3",
+      "art-36",
+      "Artículo 36. Prestaciones profesionales."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title5",
+      "art-65",
+      "Artículo 65. Sistemas selectivos."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title7",
+      "art-114",
+      "Artículo 114. Convocatorias de concurso."
     ]
   ],
   "bay": [
@@ -21989,6 +22061,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-21",
       "Artículo 21. De las limitaciones de la venta y del cons"
+    ],
+    [
+      "BOE-A-2021-430",
+      "title2",
+      "art-10",
+      "Artículo 10. Prohibiciones y límites al derecho de acce"
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-34",
+      "Artículo 34. Horario de los establecimientos."
     ]
   ],
   "bancaria": [
@@ -26069,6 +26153,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-5",
       "Artículo 5. Voluntariedad."
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title1",
+      "art-5-bis",
+      "Artículo 5 bis. Programa de optimización e integración "
     ]
   ],
   "bastaran": [
@@ -27605,6 +27695,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos para las empresas de inserción."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-62",
+      "Artículo 62. Regularización de balances y actualización"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-72",
+      "Artículo 72. Documentación social."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title6",
+      "art-123",
+      "Artículo 123. Auditorías públicas específicas."
     ]
   ],
   "bancarias": [
@@ -30041,6 +30149,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-10",
       "Artículo 10. Principio de coherencia."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title6",
+      "art-50",
+      "Artículo 50. Criterios de intervención en bienes inmueb"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title4",
+      "art-33",
+      "Artículo 33. Seguridad alimentaria."
     ]
   ],
   "bastantes": [
@@ -30357,6 +30477,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title15",
       "art-529-bis",
       "Artículo 529 bis. Carácter necesario del consejo de adm"
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title9",
+      "art-99",
+      "Artículo 99. Modificación del índice de protección."
     ]
   ],
   "bastante": [
@@ -31187,6 +31313,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title8",
       "art-75-sexies",
       "Artículo 75 sexies. Ejercicio del derecho de retracto."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-70",
+      "Artículo 70. Requisitos de la calificación rústica."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-149",
+      "Artículo 149. Procedimiento de otorgamiento de licencia"
     ]
   ],
   "basen": [
@@ -31531,6 +31669,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-51",
       "Artículo 51. Suspensión de aprobaciones y otorgamientos"
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title2",
+      "art-27",
+      "Artículo 27. Escenarios presupuestarios plurianuales y "
     ]
   ],
   "bandas": [
@@ -32385,6 +32529,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-58",
       "Artículo 58."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title6",
+      "art-6-2",
+      "Artículo 6.1-2 Exenciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title14",
+      "art-14-2",
+      "Artículo 14.1-2 Exenciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "banda": [
@@ -34969,6 +35131,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-33",
       "Artículo 33. Requisitos de titulación de acceso a los c"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title14",
+      "art-14-26",
+      "Artículo 14.4-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title3",
+      "art-37",
+      "Artículo 37. Escalas, categorías y grupos de clasificac"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title4",
+      "art-31",
+      "Artículo 31. Grupos de clasificación profesional."
     ]
   ],
   "bachillerato": [
@@ -37203,6 +37383,42 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-6",
       "Artículo 6. Clasificación."
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title3",
+      "art-26",
+      "Artículo 26. Medidas de apoyo y fomento."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-11",
+      "Artículo 11. Indicadores y estándares de sostenibilidad"
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title1",
+      "art-4",
+      "Artículo 4. Deducciones autonómicas."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-62",
+      "Artículo 62. Niños, niñas y adolescentes con conductas "
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title4",
+      "art-20",
+      "Artículo 20. Colaboración con las entidades financieras"
+    ],
+    [
+      "BOE-A-2023-10640",
+      "title3",
+      "art-36",
+      "Artículo 36. La participación ciudadana en el sistema e"
     ]
   ],
   "barrio": [
@@ -37331,6 +37547,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-198",
       "Artículo 198. Contenido del derecho de realojo y de ret"
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title2",
+      "art-39",
+      "Artículo 39. Cierre de botiquines."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-55",
+      "Artículo 55. Derecho a conocer el entorno."
     ]
   ],
   "balear": [
@@ -37755,6 +37983,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title3",
+      "art-33",
+      "Artículo 33. Funciones."
     ]
   ],
   "bastar": [
@@ -37989,6 +38223,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title9",
       "art-217",
       "Artículo 217."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title5",
+      "art-73",
+      "Artículo 73. Jubilación."
     ]
   ],
   "basal": [
@@ -38015,6 +38255,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones, peso y talla de las capturas."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "banarse": [
@@ -38207,6 +38453,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-100",
       "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-2021-430",
+      "title2",
+      "art-10",
+      "Artículo 10. Prohibiciones y límites al derecho de acce"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-23",
+      "Artículo 29.3-5 Cuota íntegra."
     ]
   ],
   "basicamente": [
@@ -38473,6 +38731,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-19",
       "Artículo 19. Monumentos Naturales."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias de los municipios."
     ]
   ],
   "baile": [
@@ -38553,6 +38823,36 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-38",
       "Artículo 38. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-32",
+      "Artículo 32. Protección del menor."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-48",
+      "Artículo 48. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title3",
+      "art-34",
+      "Artículo 34. Protección del menor."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-72",
+      "Artículo 72. Entrada y permanencia de personas menores "
+    ],
+    [
+      "BOE-A-2022-13726",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "bajos": [
@@ -38903,6 +39203,36 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-86",
       "Artículo 86. Actuaciones para la promoción del derecho "
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title3",
+      "art-26",
+      "Artículo 26. Medidas de apoyo y fomento."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-54",
+      "Artículo 54. Derechos en relación con el medio ambiente"
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title2",
+      "art-25",
+      "Artículo 25. Espacios vulnerables."
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title4",
+      "art-15",
+      "Artículo 15. Indicios de falta de uso habitacional."
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title5",
+      "art-22",
+      "Artículo 22. Ayudas para el pago de alquiler."
     ]
   ],
   "bateas": [
@@ -39271,6 +39601,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-27",
       "Artículo 27. Prohibiciones para la protección de poblac"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title26",
+      "art-26-2",
+      "Artículo 26.1-2 Exenciones."
     ]
   ],
   "bastando": [
@@ -40121,6 +40457,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-32",
       "Artículo 32. Deducciones autonómicas a aplicar sobre la"
+    ],
+    [
+      "BOE-A-1986-24334",
+      "title1",
+      "art-12-bis",
+      "Artículo 12 bis. Devoluciones a agricultores y transpor"
     ]
   ],
   "bajada": [
@@ -41449,6 +41791,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-42",
       "Artículo 42. La Escuela inclusiva."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-59-quater",
+      "Artículo 59 quater. Medidas del sistema público sanitar"
     ]
   ],
   "basar": [
@@ -41553,6 +41901,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-15",
       "Artículo 15. La cooperación bilateral."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-24",
+      "Artículo 24. Red de puntos de encuentro familiar."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-37",
+      "Artículo 37. Promoción de la salud."
     ]
   ],
   "bar": [
@@ -42003,6 +42363,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title5",
+      "art-103",
+      "Artículo 103. Aprovechamientos en circunstancias especi"
     ]
   ],
   "baggiolini": [
@@ -43615,6 +43981,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title9",
       "art-303",
       "Artículo 303. Juntas Provinciales."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title5",
+      "art-43",
+      "Artículo 43. Consejo de la Memoria Histórica y Democrát"
     ]
   ],
   "ballesteros": [
@@ -45975,6 +46347,30 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-2",
       "Artículo 2. Interés comunitario."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-47",
+      "Artículo 3.11-1. Hecho imponible."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-49",
+      "Artículo 3.11-3. Contribuyentes."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-50",
+      "Artículo 3.11-4. Cuota íntegramente."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-146",
+      "Artículo 146. Licencia de obras de edificación, constru"
     ]
   ],
   "banistas": [
@@ -46071,6 +46467,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-10",
       "Artículo 10. Plazo de validez de la receta médica elect"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
     ]
   ],
   "bacteriano": [
@@ -46187,6 +46589,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-9",
       "Artículo 9. Medidas fitosanitarias en las zonas que no "
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-30",
+      "Artículo 3.7-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-23",
+      "Artículo 29.3-5 Cuota íntegra."
     ]
   ],
   "bable": [
@@ -46249,6 +46669,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-8-bis",
       "Artículo 8 bis. Dirección General de Promoción de la Me"
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title3",
+      "art-23",
+      "Artículo 23. Reparación por trabajos forzados y/o priva"
     ]
   ],
   "bau": [
@@ -47321,6 +47747,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-124",
       "Artículo 124. Tasa por la realización de análisis de la"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-45",
+      "Artículo 3.10-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "batido": [
@@ -47639,6 +48077,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-72",
       "Artículo 72. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title5",
+      "art-63",
+      "Artículo 63. Concepto."
     ]
   ],
   "ballet": [
@@ -47973,6 +48417,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-7",
       "Artículo 7. Inversiones subvencionables."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "barroco": [
@@ -48651,6 +49101,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "bala": [
@@ -48967,6 +49423,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-7",
       "Artículo 7. Requisitos para la inscripción en el Regist"
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title2",
+      "art-23",
+      "Artículo 23. Autorizaciones autonómicas."
     ]
   ],
   "banyalbufar": [
@@ -49491,6 +49953,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-27",
       "Artículo 27. Prohibiciones para la protección de poblac"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title26",
+      "art-26-2",
+      "Artículo 26.1-2 Exenciones."
     ]
   ],
   "bario": [
@@ -49499,6 +49967,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title10",
       "art-195",
       "Artículo 195. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
     ]
   ],
   "baratos": [
@@ -49561,6 +50035,54 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-59",
       "Artículo 59. Alturas y volúmenes."
+    ]
+  ],
+  "bazo": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "bal": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "barr": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "baby": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "balon": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "batanes": [
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-74",
+      "Artículo 74. Bienes del patrimonio etnográfico."
     ]
   ]
 };

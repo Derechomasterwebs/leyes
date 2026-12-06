@@ -120,5 +120,13 @@ window.BOE_SEARCH_SHARDS["11"] = {
       "art-4",
       "Artículo 4. Características técnicas de los vehículos."
     ]
+  ],
+  "111in": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
   ]
 };

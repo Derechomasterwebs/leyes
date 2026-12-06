@@ -12167,6 +12167,30 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-19",
       "Artículo 19. El suelo urbano."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title2",
+      "art-6",
+      "Artículo 6. Clasificación del suelo."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-98",
+      "Artículo 98. Sistema de expropiación."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-116",
+      "Artículo 116. Prerrogativas y facultades de la persona "
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-8",
+      "Artículo 8. Estacionamiento de bicicletas"
     ]
   ],
   "url": [
@@ -12717,6 +12741,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title6",
       "art-120",
       "Artículo 120. Deber de conservación de las obras de urb"
+    ],
+    [
+      "BOE-A-2021-430",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho de acceso a lugares y espacios priv"
     ]
   ],
   "urbanas": [
@@ -14187,6 +14217,54 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-11",
       "Artículo 11. Comités hospitalarios de transfusión."
+    ],
+    [
+      "BOE-A-2021-430",
+      "title2",
+      "art-10",
+      "Artículo 10. Prohibiciones y límites al derecho de acce"
+    ],
+    [
+      "BOE-A-2021-13685",
+      "title4",
+      "art-77",
+      "Artículo 77. Procedimiento de adjudicación de viviendas"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-9",
+      "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title3",
+      "art-19",
+      "Artículo 19. Documentos de identificación y acreditació"
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title2",
+      "art-32",
+      "Artículo 32. Horario de atención al público, servicios "
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title4",
+      "art-70",
+      "Artículo 70. Actuaciones ante situaciones de urgencia y"
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title6",
+      "art-86",
+      "Artículo 86. La Normativa Básica de Instalaciones y Equ"
     ]
   ],
   "urbanizado": [
@@ -14639,6 +14717,36 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title7",
       "art-140",
       "Artículo 140. Pago del justiprecio y valoración de bien"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title2",
+      "art-8",
+      "Artículo 8. Solar."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-81",
+      "Artículo 81. Modalidades de la actividad de ejecución."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-92",
+      "Artículo 92. Actuación sistemática de nueva urbanizació"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-93",
+      "Artículo 93. Unidad de Actuación Integral."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-8",
+      "Artículo 8. Estacionamiento de bicicletas"
     ]
   ],
   "urbanizables": [
@@ -14833,6 +14941,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-42",
       "Artículo 42. Determinaciones de los planes de ordenació"
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title5",
+      "art-42",
+      "Artículo 42. Transformaciones urbanísticas o territoria"
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-12",
+      "Artículo 12. Planes de movilidad de nuevas áreas genera"
     ]
   ],
   "urbanisticamente": [
@@ -14901,6 +15021,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title6",
       "art-101-ter",
       "Artículo 101 ter. Procedimiento de selección de adjudic"
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title3",
+      "art-42",
+      "Artículo 42. Otros ámbitos de actuación preferente."
     ]
   ],
   "urbanizadas": [
@@ -14969,6 +15095,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-42",
       "Artículo 42. Determinaciones de los planes de ordenació"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title2",
+      "art-8",
+      "Artículo 8. Solar."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-118",
+      "Artículo 118. Relación de la persona o entidad que oste"
     ]
   ],
   "urbanizada": [
@@ -15243,6 +15381,24 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-97",
       "Artículo 97. Cooperativas de viviendas. Concepto y cara"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-72",
+      "Artículo 72. Derechos y deberes de las personas propiet"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-93",
+      "Artículo 93. Unidad de Actuación Integral."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-121",
+      "Artículo 121. Responsabilidades de la persona o entidad"
     ]
   ],
   "urbanizador": [
@@ -15407,6 +15563,132 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title5",
       "art-197",
       "Artículo 197. Los derechos de realojo y retorno."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-82",
+      "Artículo 82. Régimen de gestión."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-86",
+      "Artículo 86. Gastos de urbanización"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-93",
+      "Artículo 93. Unidad de Actuación Integral."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-96",
+      "Artículo 96. Elección del sistema de ejecución."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-97",
+      "Artículo 97. Sistema de cooperación."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-99",
+      "Artículo 99. Sistema de compensación."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-100",
+      "Artículo 100. Sistema de concertación."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-104",
+      "Artículo 104. Obtención del suelo y ejecución de los si"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-110",
+      "Artículo 110. Contenido funcional del Programa de Ejecu"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-111",
+      "Artículo 111. Contenido documental del Programa de Ejec"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-114",
+      "Artículo 114. Causas de resolución del Programa de Ejec"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-115",
+      "Artículo 115. Agente urbanizador."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-116",
+      "Artículo 116. Prerrogativas y facultades de la persona "
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-117",
+      "Artículo 117. Relación de la persona o entidad que oste"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-118",
+      "Artículo 118. Relación de la persona o entidad que oste"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-119",
+      "Artículo 119. Retribución a la persona o entidad que os"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-120",
+      "Artículo 120. Garantías de promoción y retribución."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-121",
+      "Artículo 121. Responsabilidades de la persona o entidad"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-123",
+      "Artículo 123. La reparcelación urbanística."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-124",
+      "Artículo 124. Reparcelación voluntaria y reparcelación "
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title8",
+      "art-183",
+      "Artículo 183. Tipificación de las infracciones urbaníst"
     ]
   ],
   "urbanizarse": [
@@ -15531,6 +15813,24 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title9",
       "art-164",
       "Artículo 164. Personas responsables."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-88",
+      "Artículo 88. Conservación de las obras de urbanización."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-112",
+      "Artículo 112. Iniciativa del Programa de Ejecución."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title3",
+      "art-79",
+      "Artículo 79. Integración de las infraestructuras de tra"
     ]
   ],
   "urgentemente": [
@@ -15653,6 +15953,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title4",
       "art-58-septies",
       "Artículo 58 septies. Condicionantes del ejercicio de la"
+    ],
+    [
+      "BOE-A-1993-31103",
+      "title2",
+      "art-16",
+      "Artículo 16. Comunicación."
     ]
   ],
   "urda": [
@@ -15895,6 +16201,48 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-63",
       "Artículo 63. Planes de iniciativa particular."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-66",
+      "Artículo 66. Construcciones en suelo rústico."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-86",
+      "Artículo 86. Gastos de urbanización"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-90",
+      "Artículo 90. Modalidades de gestión directa."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-93",
+      "Artículo 93. Unidad de Actuación Integral."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-97",
+      "Artículo 97. Sistema de cooperación."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-110",
+      "Artículo 110. Contenido funcional del Programa de Ejecu"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-118",
+      "Artículo 118. Relación de la persona o entidad que oste"
     ]
   ],
   "urgel": [
@@ -16275,6 +16623,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "urinario": [
@@ -16283,6 +16643,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-31",
       "Art. 31."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "urea": [
@@ -16303,6 +16675,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title36",
       "art-8-9",
       "Artículo 8. Condiciones de almacenamiento."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "urbes": [
@@ -16481,6 +16859,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-6",
       "Artículo 6. Formas de violencia LGBTI-fóbica."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "urologia": [
@@ -16489,6 +16879,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-62",
       "Artículo 62. Atención sanitaria a las personas trans."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "urbaniza": [
@@ -16497,6 +16899,150 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title5",
       "art-174",
       "Artículo 174. Características del sistema de expropiaci"
+    ]
+  ],
+  "ureico": [
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
+    ]
+  ],
+  "uretrales": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ]
+  ],
+  "urodinamico": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "urokinasa": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "urocultivo": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "urologico": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "uretrografia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "uretral": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "uroporfirinas": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "uretrotomia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "ureaplasma": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "uretrocistoscopia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "uretra": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "ureteral": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "urografia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "urato": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "ureterocistoscopia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "ureterorrenoscopia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ]
 };

@@ -1251,6 +1251,18 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title5",
       "art-49",
       "Artículo 49. Apoyo a la promoción económica y empresari"
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title6",
+      "art-93",
+      "Artículo 93. Fines de la actuación pública."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title6",
+      "art-94",
+      "Artículo 94. Impulso al uso de la innovación y las tecn"
     ]
   ],
   "pygmaeus": [
@@ -1299,6 +1311,14 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title1",
       "art-4",
       "Artículo 4. Estudios sistemáticos."
+    ]
+  ],
+  "pyp": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ]
 };

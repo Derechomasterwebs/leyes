@@ -1065,6 +1065,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-16",
       "Artículo 16. Instalaciones autorizadas."
+    ],
+    [
+      "BOE-A-2011-6650",
+      "title3",
+      "art-22",
+      "Artículo 22. Situaciones de Alerta y Emergencia en Salu"
     ]
   ],
   "brazos": [
@@ -1597,6 +1603,24 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title2",
       "art-39",
       "Artículo 39. Modificación del Decreto 43/2021, de 18 de"
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title2",
+      "art-10",
+      "Artículo 10. Procedimiento para las actividades de loca"
+    ],
+    [
+      "BOE-A-2026-9799",
+      "title2",
+      "art-12",
+      "Artículo 12. Derechos de las personas destinatarias de "
+    ],
+    [
+      "BOE-A-2026-9799",
+      "title8",
+      "art-72",
+      "Artículo 72. Departamentos y organismos de la Generalit"
     ]
   ],
   "breve": [
@@ -5863,6 +5887,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-47",
       "Artículo 47. Contenido de los estudios económicos del p"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title4",
+      "art-4-8",
+      "Artículo 4.1-8 Determinación del precio básico (Pb) de "
     ]
   ],
   "brinda": [
@@ -5981,6 +6017,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-121-21",
       "Artículo 121-21. Prescripción trienal."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title2",
+      "art-21",
+      "Artículo 21. Otras licencias municipales."
     ]
   ],
   "brillo": [
@@ -6171,6 +6213,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title4",
       "art-20",
       "Artículo 20. Participación social de las mujeres."
+    ],
+    [
+      "BOE-A-2023-10640",
+      "title1",
+      "art-6",
+      "Artículo 6. Derechos de la ciudadanía."
     ]
   ],
   "brinden": [
@@ -6243,6 +6291,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-9",
       "Artículo 9. Funciones del Organismo de coordinación de "
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title3",
+      "art-20",
+      "Artículo 20. Participación ciudadana en el Sistema Vale"
     ]
   ],
   "breistchwaz": [
@@ -6795,6 +6849,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title4",
       "art-89",
       "Artículo 89. Actuaciones de promoción del derecho a la "
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos frente a la Administración de la G"
     ]
   ],
   "brea": [
@@ -7067,6 +7127,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-3",
       "Artículo 3. Normas complementarias para la producción, "
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
     ]
   ],
   "brotes": [
@@ -7207,6 +7273,30 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title4",
       "art-101",
       "Artículo 101. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2011-6650",
+      "title7",
+      "art-47",
+      "Artículo 47. Funciones y programas de actuación."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title7",
+      "art-83",
+      "Artículo 83. Aprovechamientos en montes no gestionados "
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias de la Generalitat."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title6",
+      "art-118",
+      "Artículo 118. Notificación."
     ]
   ],
   "bromo": [
@@ -8077,6 +8167,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-18",
       "Artículo 18. Deberes de los colegiados."
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-37",
+      "Artículo 37. Centros de atención diurna o ambulatoria."
     ]
   ],
   "brli": [
@@ -8137,6 +8233,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-4",
       "Artículo 4. Criterios de autenticidad y calidad de los "
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
     ]
   ],
   "break": [
@@ -8529,6 +8631,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-10",
       "Artículo 10. Responsabilidad del técnico superior en ra"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "brigida": [
@@ -8841,6 +8949,110 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-8",
       "Artículo 8. Funciones de los organizadores y controlado"
+    ]
+  ],
+  "bracion": [
+    [
+      "BOE-A-2006-1246",
+      "title1",
+      "art-7",
+      "Artículo 7. Autorizaciones y licencias."
+    ]
+  ],
+  "bridad": [
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-27",
+      "Artículo 27. Obligaciones de los titulares."
+    ]
+  ],
+  "bromatos": [
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
+    ]
+  ],
+  "broilers": [
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-30",
+      "Artículo 3.7-5 Cuota íntegra."
+    ]
+  ],
+  "broncodisplasia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ]
+  ],
+  "bronquiolitis": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ]
+  ],
+  "bronquitis": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ]
+  ],
+  "broncoalveolar": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "broncoscopicas": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "broncoscopia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "bronquial": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "braquial": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "broncoscopias": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ]
 };

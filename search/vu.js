@@ -559,6 +559,84 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title10",
       "art-122",
       "Artículo 122. Ámbitos."
+    ],
+    [
+      "BOE-A-2011-6650",
+      "title8",
+      "art-56",
+      "Artículo 56. Infracciones."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-52",
+      "Artículo 52. Impugnación de los acuerdos del Consejo Re"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title8",
+      "art-182",
+      "Artículo 182. Definición."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title8",
+      "art-183",
+      "Artículo 183. Tipificación de las infracciones urbaníst"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title9",
+      "art-108",
+      "Artículo 108. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title9",
+      "art-109",
+      "Artículo 109. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title9",
+      "art-110",
+      "Artículo 110. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title9",
+      "art-146",
+      "Artículo 146. Infracciones en ganadería."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title8",
+      "art-98",
+      "Artículo 98. Faltas graves."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title2",
+      "art-39",
+      "Artículo 39. Especialidad de los créditos."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title9",
+      "art-136",
+      "Artículo 136. Infracciones."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title9",
+      "art-138",
+      "Artículo 138. Infracciones leves."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title6",
+      "art-78",
+      "Artículo 78. Régimen del derecho a la protección del pe"
     ]
   ],
   "vulnerar": [
@@ -993,6 +1071,60 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-123",
       "Artículo 123. Infracciones."
+    ],
+    [
+      "BOE-A-2022-7004",
+      "title9",
+      "art-38",
+      "Artículo 38. Principio de jerarquía de los reglamentos."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-213",
+      "Artículo 213. Infracciones de las entidades de certific"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-14",
+      "Artículo 14. Protección contra la explotación sexual, l"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title8",
+      "art-189",
+      "Artículo 189. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title9",
+      "art-139",
+      "Artículo 139. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title9",
+      "art-140",
+      "Artículo 140. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title7",
+      "art-117",
+      "Artículo 117. Comisión de servicios ordinaria."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title7",
+      "art-121",
+      "Artículo 121. Permuta de los puestos de trabajo."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-24",
+      "Artículo 24. Actuaciones específicas en los centros edu"
     ]
   ],
   "vulnerado": [
@@ -1241,6 +1373,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title9",
       "art-168",
       "Artículo 168. Actos con incidencia en bienes o espacios"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title8",
+      "art-185",
+      "Artículo 185. Personas y entidades responsables."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title9",
+      "art-133",
+      "Artículo 133. Actas de inspección."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title10",
+      "art-171",
+      "Artículo 171. Faltas graves."
     ]
   ],
   "vuelva": [
@@ -1713,6 +1863,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title9",
       "art-96",
       "Artículo 96. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title9",
+      "art-117",
+      "Artículo 117. Remisión de actuaciones."
     ]
   ],
   "vulneracion": [
@@ -5553,6 +5709,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-13",
       "Artículo 13. Principios de actuación."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title9",
+      "art-138",
+      "Artículo 138. Infracciones leves."
     ]
   ],
   "vuelta": [
@@ -6131,6 +6293,54 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-25",
       "Artículo 25. Derechos y deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-12",
+      "Artículo 29.1-12 Cuota íntegra por otros conceptos."
+    ],
+    [
+      "BOE-A-2017-2423",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2017-2423",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title1",
+      "art-2",
+      "Artículo 2. Acción pública en materia de protección civ"
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title8",
+      "art-63",
+      "Artículo 63. La vuelta a la normalidad."
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title8",
+      "art-64",
+      "Artículo 64. La Oficina Única Postemergencia."
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title8",
+      "art-65",
+      "Artículo 65. Funciones de la Oficina Única Postemergenc"
+    ],
+    [
+      "BOE-A-2018-16341",
+      "title5",
+      "art-27",
+      "Artículo 27. Presidencia de la mancomunidad."
     ]
   ],
   "vulnerabilidad": [
@@ -7217,6 +7427,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title7",
       "art-61",
       "Artículo 61. Ejecución forzosa."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-53",
+      "Artículo 53. Autorización de obras e intervenciones."
     ]
   ],
   "vulneradas": [
@@ -7505,6 +7721,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-15",
       "Artículo 15. Garantía del derecho al honor, a la intimi"
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title4",
+      "art-51",
+      "Artículo 51. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title7",
+      "art-127",
+      "Artículo 127. Principios contables públicos."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title9",
+      "art-138",
+      "Artículo 138. Infracciones leves."
     ]
   ],
   "vuelvan": [
@@ -7705,6 +7939,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-68",
       "Artículo 68. Funciones del director técnico."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title2",
+      "art-10",
+      "Artículo 10. Procedimiento para las actividades de loca"
     ]
   ],
   "vuelen": [
@@ -8387,6 +8627,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title8",
       "art-111",
       "Artículo 111. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-143",
+      "Artículo 143. Colaboración entre asociaciones y General"
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title2",
+      "art-25",
+      "Artículo 25. Espacios vulnerables."
     ]
   ],
   "vui": [
@@ -9027,6 +9279,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-123",
       "Artículo 123. Infracciones."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title5",
+      "art-139",
+      "Artículo 139. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-53",
+      "Artículo 53. Autorización de obras e intervenciones."
     ]
   ],
   "vuelto": [
@@ -9669,6 +9933,22 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-3",
       "Artículo 3. Criterios para el desarrollo."
+    ]
+  ],
+  "vulvectomia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ]
+  ],
+  "vulnerara": [
+    [
+      "BOE-A-2021-8880",
+      "title7",
+      "art-111",
+      "Artículo 111. Concurso."
     ]
   ]
 };

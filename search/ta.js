@@ -4319,6 +4319,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-17",
       "Artículo 17. Planes coordinados de servicios."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title2",
+      "art-25",
+      "Artículo 25. Contenido específico."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title2",
+      "art-32",
+      "Artículo 32. Ejecución del contrato de servicio público"
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title2",
+      "art-34",
+      "Artículo 34. Modificación de los contratos de concesión"
     ]
   ],
   "tasa": [
@@ -8343,6 +8361,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-115",
       "Artículo 115. Interés público de la cooperación. Princi"
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title10",
+      "art-72",
+      "Artículo 72. Distinciones."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title2",
+      "art-28",
+      "Artículo 28. Comité de Asuntos Internos."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title2",
+      "art-24",
+      "Artículo 24. Departamentos de servicios sociales."
     ]
   ],
   "taquillas": [
@@ -8429,6 +8465,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-29",
       "Artículo 29. Derecho de admisión."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-26",
+      "Artículo 26. Derecho de admisión."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title3",
+      "art-33",
+      "Artículo 33. Reserva y derecho de admisión."
     ]
   ],
   "tarde": [
@@ -9319,6 +9367,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-2021-13685",
+      "title5",
+      "art-86",
+      "Artículo 86. Gestión de las transferencias de la Admini"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title8",
+      "art-8-5",
+      "Artículo 8.1-5 Cuota íntegra."
     ]
   ],
   "tacita": [
@@ -9927,6 +9987,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-73",
       "Artículo 73. Interesados."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-42",
+      "Artículo 42. Derechos de información."
+    ],
+    [
+      "BOE-A-2026-9799",
+      "title5",
+      "art-46",
+      "Artículo 46. Reclamación administrativa previa."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title8",
+      "art-157",
+      "Artículo 157. Proposición y práctica de la prueba."
     ]
   ],
   "tablon": [
@@ -11047,6 +11125,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-29",
       "Artículo 29. Obligaciones."
+    ],
+    [
+      "BOE-A-2018-16341",
+      "title9",
+      "art-46",
+      "Artículo 46. Procedimientos de modificación."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title11",
+      "art-184",
+      "Artículo 184. Garantías y derechos de las personas que "
     ]
   ],
   "tasacion": [
@@ -13191,6 +13281,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-21",
       "Artículo 21. Plan de implantación de la accesibilidad e"
+    ],
+    [
+      "BOE-A-2021-430",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho de acceso a lugares públicos o de u"
+    ],
+    [
+      "BOE-A-1986-24334",
+      "title1",
+      "art-12-bis",
+      "Artículo 12 bis. Devoluciones a agricultores y transpor"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title31",
+      "art-31-5",
+      "Artículo 31.2-1 Hecho imponible."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title2",
+      "art-33",
+      "Artículo 33. Utilización de medios de terceros y subcon"
     ]
   ],
   "tabaquica": [
@@ -16443,6 +16557,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-135",
       "Artículo 135. Tramitación del procedimiento de tasación"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title1",
+      "art-1-10",
+      "Artículo 1.3-1 Hecho imponible."
     ]
   ],
   "tarifa": [
@@ -17599,6 +17719,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-236-11",
       "Artículo 236-11. Ejercicio de la potestad parental en c"
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title7",
+      "art-76",
+      "Artículo 76. Aprovechamientos."
     ]
   ],
   "tasador": [
@@ -18011,6 +18137,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title10",
       "art-328",
       "Artículo 328. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-30",
+      "Artículo 29.4-5 Cuota íntegra."
     ]
   ],
   "tanques": [
@@ -20881,6 +21013,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title9",
       "art-168",
       "Artículo 168. Actos con incidencia en bienes o espacios"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-162",
+      "Artículo 162. Comunicaciones previas de obras, instalac"
     ]
   ],
   "tampones": [
@@ -21647,6 +21785,78 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-15",
       "Artículo 15. Sanciones."
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title1",
+      "art-2",
+      "Artículo 2. Obligaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones específicas."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title2",
+      "art-23",
+      "Artículo 23. Autorizaciones autonómicas."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-6",
+      "Artículo 29.1-6 Responsables."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title2",
+      "art-11",
+      "Artículo 11. Explotación ganadera."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title2",
+      "art-7",
+      "Artículo 7. Autorizaciones competencia de la Administra"
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title3",
+      "art-32",
+      "Artículo 32. Obligaciones de los destinatarios."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title4",
+      "art-51",
+      "Artículo 51. Infracciones graves."
     ]
   ],
   "tarjeta": [
@@ -23621,6 +23831,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-4",
       "Artículo 4. Notificación de la importación."
+    ],
+    [
+      "BOE-A-1986-24334",
+      "title1",
+      "art-10",
+      "Artículo 10. Exenciones."
     ]
   ],
   "tachado": [
@@ -25003,6 +25219,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-32",
       "Artículo 32. Programa autonómico de cofinanciación para"
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title8",
+      "art-117",
+      "Artículo 117. Calidad en recursos humanos."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title8",
+      "art-119",
+      "Artículo 119. Investigación e innovación."
     ]
   ],
   "tamanos": [
@@ -26313,6 +26541,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-3",
       "Art. 3."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title6",
+      "art-100",
+      "Artículo 100. Modalidades y ejercicio de la función int"
     ]
   ],
   "tablados": [
@@ -26401,6 +26635,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-9",
       "Artículo 9. Obligaciones adicionales de servicio públic"
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title3",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "taxativo": [
@@ -26439,6 +26679,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-215",
       "Artículo 215."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title2",
+      "art-48",
+      "Artículo 48. Ampliaciones de crédito."
     ]
   ],
   "tapones": [
@@ -26827,6 +27073,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-13",
       "Artículo 13. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-12",
+      "Artículo 29.1-12 Cuota íntegra por otros conceptos."
     ]
   ],
   "taximetro": [
@@ -26919,6 +27171,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-40",
       "Artículo 40. Infracciones graves."
+    ],
+    [
+      "BOE-A-1986-24334",
+      "title1",
+      "art-12-bis",
+      "Artículo 12 bis. Devoluciones a agricultores y transpor"
     ]
   ],
   "taxi": [
@@ -27305,6 +27563,36 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-100",
       "Artículo 100."
+    ],
+    [
+      "BOE-A-1986-24334",
+      "title1",
+      "art-12-bis",
+      "Artículo 12 bis. Devoluciones a agricultores y transpor"
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title2",
+      "art-21",
+      "Artículo 21. Transporte de viajeros."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title2",
+      "art-23",
+      "Artículo 23. Plan de Transporte Público de la Comunitat"
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title2",
+      "art-33",
+      "Artículo 33. Utilización de medios de terceros y subcon"
     ]
   ],
   "tardia": [
@@ -27499,6 +27787,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-236",
       "Artículo 236. Programas de acogimiento residencial de c"
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title9",
+      "art-150",
+      "Artículo 150. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-442",
+      "title4",
+      "art-28",
+      "Artículo 28. Educación e integración."
     ]
   ],
   "tacha": [
@@ -28637,6 +28937,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-53",
       "Artículo 53. Cuota del canon para usos domésticos y asi"
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias administrativas."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title3",
+      "art-90",
+      "Artículo 90. Declaración sobre la red."
     ]
   ],
   "tarifarios": [
@@ -28813,6 +29125,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-24",
       "Artículo 24. Modificación de los derechos de cobro y ob"
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title2",
+      "art-25",
+      "Artículo 25. Contenido específico."
     ]
   ],
   "taurina": [
@@ -29053,6 +29371,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title3",
+      "art-75",
+      "Artículo 75. Zona de dominio público."
     ]
   ],
   "talar": [
@@ -29097,6 +29421,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-562-8",
       "Artículo 562-8. Usos especiales."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title3",
+      "art-77",
+      "Artículo 77. Limitaciones de uso."
     ]
   ],
   "tarifados": [
@@ -29185,6 +29515,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title10",
       "art-46",
       "Artículo 46. Almacenamiento de líquidos de la subclase "
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "tapadas": [
@@ -29479,6 +29815,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-180",
       "Artículo 180. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-35",
+      "Artículo 35. Competencia municipal sobre horarios."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-49",
+      "Artículo 49. Infracciones muy graves."
     ]
   ],
   "tallo": [
@@ -31085,6 +31433,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title8",
       "art-86",
       "Artículo 86."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title6",
+      "art-137",
+      "Artículo 137. Disposición de los bienes y derechos de l"
     ]
   ],
   "tarado": [
@@ -31203,6 +31557,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-224",
       "Artículo 224. Trato preferente en el ámbito de la educa"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "tacitas": [
@@ -31557,6 +31917,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-13",
       "Artículo 13. Conservación de los hábitats."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
     ]
   ],
   "taurino": [
@@ -33481,6 +33847,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-61",
       "Artículo 61. Tarifas."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title31",
+      "art-31-8",
+      "Artículo 31.2-4 Cuota íntegra."
     ]
   ],
   "taludes": [
@@ -33579,6 +33951,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title6",
+      "art-42",
+      "Artículo 42. Criterios específicos de intervención en e"
     ]
   ],
   "tangil": [
@@ -33615,6 +33993,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-31",
       "Artículo 31. Insignias."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
     ]
   ],
   "taxon": [
@@ -34743,6 +35127,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación y exclusiones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "tazacorte": [
@@ -34817,6 +35207,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-34",
+      "Artículo 34. Horario de los establecimientos."
     ]
   ],
   "tallar": [
@@ -35033,6 +35429,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-5",
       "Artículo 5. Medidas de fomento y protección en el ámbit"
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title2",
+      "art-17",
+      "Artículo 17. Categorías de los bienes inmateriales."
     ]
   ],
   "talada": [
@@ -35141,6 +35543,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title2",
+      "art-16",
+      "Artículo 16. Licencias municipales."
     ]
   ],
   "tanatologicas": [
@@ -36163,6 +36571,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-2",
       "Artículo 2. Adopción de los acuerdos por la Comisión de"
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title1",
+      "art-6",
+      "Artículo 6. Condiciones técnicas."
     ]
   ],
   "tapin": [
@@ -36253,6 +36667,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title9",
       "art-144",
       "Artículo 144."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencias autonómicas."
     ]
   ],
   "talidomida": [
@@ -36315,6 +36735,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-546-4",
       "Artículo 546-4. Distancia de árboles a vallas o balcone"
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-49",
+      "Artículo 49. Infracciones muy graves."
     ]
   ],
   "tarifariamente": [
@@ -36367,6 +36793,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title10",
       "art-195",
       "Artículo 195. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "taxifolia": [
@@ -36407,6 +36839,184 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-85",
       "Artículo 85. Apropiación de cadáveres o restos de fauna"
+    ]
+  ],
+  "taculos": [
+    [
+      "BOE-A-2006-1246",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-37",
+      "Artículo 37. Entradas."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-48",
+      "Artículo 48. Infracciones graves."
+    ]
+  ],
+  "taculo": [
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-26",
+      "Artículo 26. Derecho de admisión."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-31",
+      "Artículo 31. Obligaciones del público."
+    ]
+  ],
+  "taja": [
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-32",
+      "Artículo 32. Protección del menor."
+    ]
+  ],
+  "tajes": [
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-38",
+      "Artículo 38. Venta de entradas."
+    ]
+  ],
+  "tante": [
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-44",
+      "Artículo 44. Procedimiento."
+    ]
+  ],
+  "tancias": [
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-57",
+      "Artículo 57. Registro de infracciones y sanciones."
+    ]
+  ],
+  "tartaricos": [
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
+    ]
+  ],
+  "tamizado": [
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
+    ]
+  ],
+  "tartarico": [
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
+    ]
+  ],
+  "talasoterapia": [
+    [
+      "BOE-A-2018-1870",
+      "title4",
+      "art-4-8",
+      "Artículo 4.1-8 Determinación del precio básico (Pb) de "
+    ]
+  ],
+  "tapiz": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "tartrato": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "tartrectomia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "tanatologicos": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-23",
+      "Artículo 29.3-5 Cuota íntegra."
+    ]
+  ],
+  "tanatorios": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-23",
+      "Artículo 29.3-5 Cuota íntegra."
+    ]
+  ],
+  "tanatologica": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-23",
+      "Artículo 29.3-5 Cuota íntegra."
+    ]
+  ],
+  "tango": [
+    [
+      "BOE-A-1995-19108",
+      "title9",
+      "art-95",
+      "Artículo 95. Beneficios."
+    ]
+  ],
+  "tapias": [
+    [
+      "BOE-A-2023-18316",
+      "title6",
+      "art-42",
+      "Artículo 42. Criterios específicos de intervención en e"
+    ]
+  ],
+  "tase": [
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-131",
+      "Artículo 131. Compensaciones monetarias sustitutivas."
+    ]
+  ],
+  "tabiqueria": [
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-162",
+      "Artículo 162. Comunicaciones previas de obras, instalac"
     ]
   ]
 };

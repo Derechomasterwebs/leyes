@@ -63,6 +63,36 @@ window.BOE_SEARCH_SHARDS["xu"] = {
       "title1",
       "art-8",
       "Artículo 8. Régimen económico."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-10",
+      "Artículo 10. Secciones de crédito."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title3",
+      "art-103",
+      "Artículo 103. Clasificación y normas aplicables."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title3",
+      "art-127",
+      "Artículo 127. Cooperativas de crédito."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title4",
+      "art-136",
+      "Artículo 136. Composición."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title5",
+      "art-137",
+      "Artículo 137. Principios generales."
     ]
   ],
   "xulo": [

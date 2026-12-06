@@ -134,5 +134,13 @@ window.BOE_SEARCH_SHARDS["dv"] = {
       "art-98",
       "Artículo 98. Modificación de la tasa por la gestión téc"
     ]
+  ],
+  "dvds": [
+    [
+      "BOE-A-2011-6875",
+      "title2",
+      "art-20",
+      "Artículo 20. Establecimientos con libertad horaria."
+    ]
   ]
 };

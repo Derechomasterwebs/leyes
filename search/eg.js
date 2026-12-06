@@ -306,5 +306,21 @@ window.BOE_SEARCH_SHARDS["eg"] = {
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
+  ],
+  "egd": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "egc": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
   ]
 };

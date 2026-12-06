@@ -2414,5 +2414,21 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "art-81",
       "Artículo 81. Administraciones competentes."
     ]
+  ],
+  "ibritumomab": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "ibzm": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
   ]
 };

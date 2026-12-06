@@ -50,5 +50,21 @@ window.BOE_SEARCH_SHARDS["ld"] = {
       "art-9",
       "Artículo 9. Delimitación del ámbito territorial de los "
     ]
+  ],
+  "ldl": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "ldh": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
   ]
 };

@@ -4679,6 +4679,42 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title8",
       "art-101",
       "Artículo 101. Reducciones de jornada."
+    ],
+    [
+      "BOE-A-2021-13685",
+      "title2",
+      "art-18-bis",
+      "Artículo 18 bis. Exclusión y limitación del reintegro p"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title13",
+      "art-13-7",
+      "Artículo 13.1-7 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2017-2423",
+      "title2",
+      "art-6",
+      "Artículo 6. Composición del Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title4",
+      "art-68",
+      "Artículo 68. De la intervención."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title8",
+      "art-117",
+      "Artículo 117. Calidad en recursos humanos."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title6",
+      "art-79",
+      "Artículo 79. Jornada de trabajo."
     ]
   ],
   "flora": [
@@ -5883,6 +5919,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-22-bis",
       "Artículo 22 bis. Principio de confianza y derecho de la"
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title5",
+      "art-60",
+      "Artículo 60. Inspección farmacéutica."
     ]
   ],
   "fluvial": [
@@ -6491,6 +6533,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-30",
       "Artículo 30. Funciones de los cuerpos del grupo B."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito objetivo."
     ]
   ],
   "flujo": [
@@ -7815,6 +7863,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-105",
       "Artículo 105. Cooperativas marítimas, fluviales o lacus"
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title6",
+      "art-63",
+      "Artículo 63. Restauración hidrológico-forestal."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title9",
+      "art-98",
+      "Artículo 98. Dimensiones del índice de protección."
     ]
   ],
   "fletamento": [
@@ -8573,6 +8633,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-1986-24334",
+      "title1",
+      "art-12-bis",
+      "Artículo 12 bis. Devoluciones a agricultores y transpor"
     ]
   ],
   "fletadores": [
@@ -9385,6 +9451,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-43",
       "Artículo 43. Plan Estratégico de Atención a la Diversid"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title4",
+      "art-52",
+      "Artículo 52. Planes de ordenación de recursos humanos."
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-10",
+      "Artículo 10. Flexibilidad de horarios laborales en la A"
     ]
   ],
   "flexibles": [
@@ -9729,6 +9807,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-12",
       "Artículo 12. Entornos de experimentación regulatoria."
+    ],
+    [
+      "BOE-A-2021-13685",
+      "title2",
+      "art-18-bis",
+      "Artículo 18 bis. Exclusión y limitación del reintegro p"
     ]
   ],
   "fluye": [
@@ -10463,6 +10547,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title7",
       "art-236",
       "Artículo 236. Programas de acogimiento residencial de c"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-47",
+      "Artículo 47. Niños, niñas y adolescentes en situación d"
     ]
   ],
   "fluorados": [
@@ -10865,6 +10955,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "fluyentes": [
@@ -11207,6 +11309,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-3",
       "Art. 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "flicker": [
@@ -11645,6 +11753,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title7",
       "art-82",
       "Artículo 82. Finalidades."
+    ],
+    [
+      "BOE-A-2023-10640",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "flexibilizada": [
@@ -11885,6 +11999,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-45",
       "Artículo 45. Funciones."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-10",
+      "Artículo 10. Criterios de ordenación sostenible."
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title6",
+      "art-52",
+      "Artículo 52. Obligaciones de coordinación de los servic"
     ]
   ],
   "flojamente": [
@@ -13201,6 +13327,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-16",
       "Artículo 16. Equipos."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "flotar": [
@@ -13451,6 +13583,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-5",
       "Artículo 5. Establecimientos con régimen especial de ho"
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title2",
+      "art-20",
+      "Artículo 20. Establecimientos con libertad horaria."
     ]
   ],
   "flamencas": [
@@ -13467,6 +13605,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-3",
       "Artículo 3. Competencias específicas del título de Grad"
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-34",
+      "Artículo 34. Horario de los establecimientos."
     ]
   ],
   "flamencologia": [
@@ -13707,6 +13851,30 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-36",
       "Artículo 36. Régimen de funcionamiento."
+    ]
+  ],
+  "flebografia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "fluoresceinica": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "flujometria": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ]
 };

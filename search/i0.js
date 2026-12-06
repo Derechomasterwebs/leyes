@@ -21,6 +21,12 @@ window.BOE_SEARCH_SHARDS["i0"] = {
       "title1",
       "art-5",
       "Artículo 5. Financiación del Plan."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title14",
+      "art-14-23",
+      "Artículo 14.4-2 Exenciones."
     ]
   ],
   "i02": [

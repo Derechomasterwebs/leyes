@@ -60,5 +60,13 @@ window.BOE_SEARCH_SHARDS["fg"] = {
       "art-6",
       "Artículo 6. Comité Técnico. Composición."
     ]
+  ],
+  "fgv": [
+    [
+      "BOE-A-2011-7330",
+      "title3",
+      "art-87",
+      "Artículo 87. Administrador de infraestructuras de trans"
+    ]
   ]
 };

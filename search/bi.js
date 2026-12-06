@@ -5339,6 +5339,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-70",
       "Artículo 70. Fomento de las energías renovables en el m"
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title1",
+      "art-4",
+      "Artículo 4. Deducciones autonómicas."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title5",
+      "art-87",
+      "Artículo 87. Terrenos excluidos."
     ]
   ],
   "biologica": [
@@ -8563,6 +8575,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-12",
       "Artículo 12. Especificidades del ejercicio del derecho "
+    ],
+    [
+      "BOE-A-2021-430",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho de acceso en los medios de transpor"
     ]
   ],
   "billetes": [
@@ -9399,6 +9417,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-72",
       "Artículo 72. Tipos y cuotas tributarios."
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-66",
+      "Artículo 66. Reducción del precio de los billetes."
     ]
   ],
   "bienal": [
@@ -9929,6 +9953,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-4-ter",
       "Artículo 4 ter. Protección de la integridad de la funci"
+    ],
+    [
+      "BOE-A-2026-9799",
+      "title9",
+      "art-77",
+      "Artículo 77. Evaluación y seguimiento."
     ]
   ],
   "biblioteca": [
@@ -12971,6 +13001,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-82",
       "Artículo 82. Definición, catálogo y depósito de bienes "
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title3",
+      "art-24",
+      "Artículo 24. Investigación científica y divulgación."
+    ],
+    [
+      "BOE-A-2025-21454",
+      "title6",
+      "art-21",
+      "Artículo 21. Investigación científica y divulgación."
     ]
   ],
   "bibliografico": [
@@ -13459,6 +13501,60 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title9",
       "art-92",
       "Artículo 92. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title1",
+      "art-2",
+      "Artículo 2. Patrimonio cultural histórico y artístico d"
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-35",
+      "Artículo 35. Reproducción y restauración."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title1",
+      "art-2",
+      "Artículo 2. Bienes que integran el patrimonio cultural "
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title4",
+      "art-28",
+      "Artículo 28. Catálogo de Patrimonio Cultural de la Comu"
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title4",
+      "art-38",
+      "Artículo 38. Documentos de la Memoria Histórica y Democ"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-57",
+      "Artículo 57. Derechos en la atención sanitaria."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones de la coordinación."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title2",
+      "art-16",
+      "Artículo 16. Funciones."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-34",
+      "Artículo 34. Promoción de una cultura inclusiva."
     ]
   ],
   "bibliograficos": [
@@ -13689,6 +13785,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-76",
       "Artículo 76. Fondos documentales LGTBI."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title22",
+      "art-22-10",
+      "Artículo 22.2-1 Hecho imponible."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-38",
+      "Artículo 38. Espai de la Memòria i Llibertat."
     ]
   ],
   "biometricos": [
@@ -14379,6 +14487,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "articulo-decimotercero-fomento-de-energias-renovables",
       "Artículo decimotercero. Fomento de energías renovables."
+    ],
+    [
+      "BOE-A-1986-24334",
+      "title1",
+      "art-3",
+      "Artículo 3. Hecho imponible."
     ]
   ],
   "bingo": [
@@ -14501,6 +14615,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-68",
       "Artículo 68. Pago e ingreso."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-32",
+      "Artículo 32. Protección del menor."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-34",
+      "Artículo 34. Horario de los establecimientos."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title23",
+      "art-23-4",
+      "Artículo 23.1-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title3",
+      "art-34",
+      "Artículo 34. Protección del menor."
     ]
   ],
   "bisuteria": [
@@ -15021,6 +15159,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-134",
       "Artículo 134. Nuevos modelos económicos emergentes."
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title1",
+      "art-4",
+      "Artículo 4. Deducciones autonómicas."
     ]
   ],
   "bim": [
@@ -16145,6 +16289,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-52",
       "Artículo 52. Contenido de los catálogos municipales."
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title6",
+      "art-64",
+      "Artículo 64. Clasificación."
     ]
   ],
   "bibliotecaria": [
@@ -16969,6 +17119,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-135",
       "Artículo 135. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-1986-24334",
+      "title1",
+      "art-3",
+      "Artículo 3. Hecho imponible."
     ]
   ],
   "biodiesel": [
@@ -17079,6 +17235,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-135",
       "Artículo 135. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-1986-24334",
+      "title1",
+      "art-3",
+      "Artículo 3. Hecho imponible."
     ]
   ],
   "biocombustibles": [
@@ -17401,6 +17563,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-135",
       "Artículo 135. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-1986-24334",
+      "title1",
+      "art-3",
+      "Artículo 3. Hecho imponible."
     ]
   ],
   "biogas": [
@@ -18205,6 +18373,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-53",
       "Artículo 53. Derecho a los tratamientos ofertados en la"
+    ],
+    [
+      "BOE-A-2019-281",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "bilateralmente": [
@@ -19605,6 +19785,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-101",
       "Artículo 101. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-30",
+      "Artículo 29.4-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias de la Generalitat."
     ]
   ],
   "biomedica": [
@@ -20165,6 +20357,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-66",
       "Artículo 66. Infraestructuras científico-técnicas singu"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title7",
+      "art-80",
+      "Artículo 80. Investigación e innovación."
     ]
   ],
   "bilingue": [
@@ -20685,6 +20883,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-5",
       "Artículo 5. Agentes del sistema de investigación, desar"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-30",
+      "Artículo 3.7-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-31",
+      "Artículo 3.7-6 Cuota líquida."
     ]
   ],
   "biopsicosocial": [
@@ -20959,6 +21169,48 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title8",
       "art-49",
       "Artículo 49. Derechos de los usuarios."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-10",
+      "Artículo 10. Criterios de ordenación sostenible."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-5",
+      "Artículo 5. Desplazamientos a pie y en bicicleta."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-7",
+      "Artículo 7. Actuaciones específicas en relación con el "
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-8",
+      "Artículo 8. Estacionamiento de bicicletas"
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-15",
+      "Artículo 15. Planes de movilidad de centros de formació"
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-18",
+      "Artículo 18. Obligaciones de los operadores de transpor"
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title3",
+      "art-80",
+      "Artículo 80. Planificación."
     ]
   ],
   "bianualmente": [
@@ -21861,6 +22113,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-6",
       "Artículo 6. Novedad."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title2",
+      "art-33",
+      "Artículo 33. Apoyo económico a la modernización."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title4",
+      "art-82",
+      "Artículo 82. Concepto."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title9",
+      "art-149",
+      "Artículo 149. Infracciones leves."
     ]
   ],
   "bifobico": [
@@ -22319,6 +22589,42 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-32",
       "Artículo 32. Deducciones autonómicas a aplicar sobre la"
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title1",
+      "art-4",
+      "Artículo 4. Deducciones autonómicas."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-7",
+      "Artículo 7. Actuaciones específicas en relación con el "
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-8",
+      "Artículo 8. Estacionamiento de bicicletas"
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-8-bis",
+      "Artículo 8 bis. Bicicletas y vehículos de movilidad per"
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-15",
+      "Artículo 15. Planes de movilidad de centros de formació"
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title4",
+      "art-102",
+      "Artículo 102. Otras infracciones."
     ]
   ],
   "biosfera": [
@@ -23215,6 +23521,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-8",
       "Artículo 8. Composición de la Comisión."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title3",
+      "art-40",
+      "Artículo 40. Actualización de la Cartera de prestacione"
     ]
   ],
   "bizkaia": [
@@ -23591,6 +23903,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-124",
       "Artículo 124. Tasa por la realización de análisis de la"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-45",
+      "Artículo 3.10-4 Cuota íntegra."
     ]
   ],
   "biotoxinas": [
@@ -23631,6 +23949,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-124",
       "Artículo 124. Tasa por la realización de análisis de la"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-23",
+      "Artículo 29.3-5 Cuota íntegra."
     ]
   ],
   "bisemanal": [
@@ -23789,6 +24113,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-45",
+      "Artículo 3.10-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title4",
+      "art-4-7",
+      "Artículo 4.1-7 Determinación de la carga contaminante d"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "bioticos": [
@@ -23833,6 +24175,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-11",
       "Artículo 11. Zonificación y otros instrumentos de carac"
+    ],
+    [
+      "BOE-A-2011-6650",
+      "title5",
+      "art-29",
+      "Artículo 29. De la salud alimentaria."
     ]
   ],
   "bioticas": [
@@ -24883,6 +25231,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-10",
       "Artículo 10. Tratamiento administrativo de la identidad"
+    ],
+    [
+      "BOE-A-2019-281",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "bicrucifera": [
@@ -25291,6 +25645,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-11",
       "Artículo 11. Colaboración."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-23",
+      "Artículo 23. Acciones de formación, participación y div"
     ]
   ],
   "binarias": [
@@ -25329,6 +25689,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-4",
       "Artículo 4. Mezclas binarias para las que no exista mét"
+    ],
+    [
+      "BOE-A-2019-281",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios y derechos reconocidos."
     ]
   ],
   "binominal": [
@@ -25397,6 +25763,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "bifobia": [
@@ -26023,6 +26395,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-71",
       "Artículo 71. Clausura o cierre del biobanco."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-23",
+      "Artículo 29.3-5 Cuota íntegra."
     ]
   ],
   "biobancos": [
@@ -26211,6 +26589,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-70",
       "Artículo 70. Servicios científico-técnicos y otras infr"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-23",
+      "Artículo 29.3-5 Cuota íntegra."
     ]
   ],
   "bipartitas": [
@@ -26253,6 +26637,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
     ]
   ],
   "bioiliquidos": [
@@ -26319,6 +26709,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones, denominaciones y característi"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
     ]
   ],
   "biogenicas": [
@@ -26431,6 +26827,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-219",
       "Artículo 219. Transiciones de entorno de convivencia."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-120",
+      "Artículo 120. Transiciones de entorno de convivencia."
     ]
   ],
   "biograficos": [
@@ -26709,6 +27111,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-12",
       "Artículo 12. Deberes referidos a los documentos de cont"
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title2",
+      "art-39",
+      "Artículo 39. Tarifas."
     ]
   ],
   "biogeneticos": [
@@ -26853,6 +27261,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-219",
       "Artículo 219. Transiciones de entorno de convivencia."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-90",
+      "Artículo 90. Derechos específicos de niños, niñas y ado"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-120",
+      "Artículo 120. Transiciones de entorno de convivencia."
     ]
   ],
   "bianuales": [
@@ -26869,6 +27289,178 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-13",
       "Artículo 13. Objeto, funciones, contenido, documentació"
+    ]
+  ],
+  "bir": [
+    [
+      "BOE-A-2006-1246",
+      "title1",
+      "art-8",
+      "Artículo 8. Seguros."
+    ]
+  ],
+  "bicombustible": [
+    [
+      "BOE-A-1986-24334",
+      "title1",
+      "art-12-bis",
+      "Artículo 12 bis. Devoluciones a agricultores y transpor"
+    ]
+  ],
+  "bicombustibles": [
+    [
+      "BOE-A-1986-24334",
+      "title1",
+      "art-12-bis",
+      "Artículo 12 bis. Devoluciones a agricultores y transpor"
+    ]
+  ],
+  "bitrex": [
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
+    ]
+  ],
+  "biliar": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "bipolares": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ]
+  ],
+  "bipedestacion": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "biliopancreatica": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "biopsias": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "bilirrubina": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "biopsia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
+    ]
+  ],
+  "biomicroscopia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "biofeedback": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "biometria": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "bilio": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "biliares": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "bioimpedancia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "bilitec": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "biodegradarse": [
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-66",
+      "Artículo 66. Construcciones en suelo rústico."
+    ]
+  ],
+  "binarios": [
+    [
+      "BOE-A-2019-281",
+      "title3",
+      "art-46",
+      "Artículo 46. Visibilidad y sensibilización."
     ]
   ]
 };

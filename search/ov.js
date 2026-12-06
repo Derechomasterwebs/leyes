@@ -789,6 +789,12 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title4",
       "art-285",
       "Artículo 285. Costes por suplidos."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-30",
+      "Artículo 3.7-5 Cuota íntegra."
     ]
   ],
   "ovalos": [
@@ -973,6 +979,12 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title3",
       "art-4",
       "Artículo 4. Partes de los productos de la pesca."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "oviductos": [
@@ -1329,6 +1341,12 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-30",
+      "Artículo 3.7-5 Cuota íntegra."
     ]
   ],
   "ovulos": [
@@ -1361,6 +1379,18 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title1",
       "art-20",
       "Artículo 20. Modificación de la Tasa por Inspecciones y"
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title3",
+      "art-50",
+      "Artículo 50. Programas de selección e hibridación."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title3",
+      "art-51",
+      "Artículo 51. Reconocimiento de programas de mejora."
     ]
   ],
   "ovocitos": [
@@ -1513,6 +1543,12 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title1",
       "art-7",
       "Artículo 7. Revocación de la autorización."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "ovoproductos": [
@@ -1815,6 +1851,18 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title1",
       "art-7",
       "Artículo 7. Revocación de la autorización."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
     ]
   ],
   "ovarica": [
@@ -1829,6 +1877,12 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title1",
       "art-3",
       "Artículo 3. Excepciones por tratamientos terapéuticos."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
     ]
   ],
   "ovaladas": [
@@ -1837,6 +1891,38 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title5",
       "art-29",
       "Artículo 29. Condecoraciones de las Medallas del Ejérci"
+    ]
+  ],
+  "ovarios": [
+    [
+      "BOE-A-2026-17836",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "ovario": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ]
+  ],
+  "ovulares": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "ovotesticular": [
+    [
+      "BOE-A-2019-281",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ]
 };

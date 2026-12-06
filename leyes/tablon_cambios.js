@@ -1,7 +1,7 @@
 // Tablón cronológico de cambios normativos consolidados.
 window.BOE_TABLON_CAMBIOS = {
-  "generado": "2026-12-06T03:02:52.106588+00:00",
-  "total": 87,
+  "generado": "2026-12-06T03:32:15.675010+00:00",
+  "total": 88,
   "entradas": [
     {
       "fecha": "2026-12-03",
@@ -7226,6 +7226,168 @@ window.BOE_TABLON_CAMBIOS = {
         }
       ],
       "indiceScript": "leyes/BOE-A-2026-18149/indice.js"
+    },
+    {
+      "fecha": "2026-08-17",
+      "idBoe": "BOE-A-2026-17836",
+      "titulo": "Ley 8/2026, de 2 de julio, de la erradicación del amianto.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "estado": "Nueva",
+      "proximaVigencia": "",
+      "articulosAfectados": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y finalidades.",
+          "nota": "Ref. BOE-A-2026-17836 (vigencia 2026-10-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2026-17836 (vigencia 2026-10-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2026-17836 (vigencia 2026-10-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Instrumentos de la política de erradicación del amianto.",
+          "nota": "Ref. BOE-A-2026-17836 (vigencia 2026-10-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Derechos de la ciudadanía.",
+          "nota": "Ref. BOE-A-2026-17836 (vigencia 2026-10-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Derechos de las empresas y las personas profesionales dedicadas a actividades vinculadas con la gestión y retirada de los materiales que contienen amianto.",
+          "nota": "Ref. BOE-A-2026-17836 (vigencia 2026-10-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Derechos de las víctimas del amianto.",
+          "nota": "Ref. BOE-A-2026-17836 (vigencia 2026-10-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Principio de justicia intergeneracional.",
+          "nota": "Ref. BOE-A-2026-17836 (vigencia 2026-10-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Obligaciones de las administraciones públicas de Cataluña.",
+          "nota": "Ref. BOE-A-2026-17836 (vigencia 2026-10-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Obligaciones de las empresas y las personas profesionales dedicadas a actividades vinculadas con la gestión y retirada de los materiales que contienen amianto.",
+          "nota": "Ref. BOE-A-2026-17836 (vigencia 2026-10-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Obligaciones de la ciudadanía y las empresas que no se dediquen a actividades vinculadas con la gestión y retirada de los materiales que contienen amianto.",
+          "nota": "Ref. BOE-A-2026-17836 (vigencia 2026-10-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Obligaciones de las personas administradoras de fincas y demás personas profesionales vinculadas.",
+          "nota": "Ref. BOE-A-2026-17836 (vigencia 2026-10-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Organización del sistema sanitario público de Cataluña con relación a la gestión de los materiales que contienen amianto.",
+          "nota": "Ref. BOE-A-2026-17836 (vigencia 2026-10-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Políticas públicas en materia de vigilancia de la salud.",
+          "nota": "Ref. BOE-A-2026-17836 (vigencia 2026-10-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Formación de las personas profesionales del sistema sanitario de Cataluña.",
+          "nota": "Ref. BOE-A-2026-17836 (vigencia 2026-10-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Recursos personales y tecnológicos.",
+          "nota": "Ref. BOE-A-2026-17836 (vigencia 2026-10-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Comisión Catalana de Erradicación del Amianto.",
+          "nota": "Ref. BOE-A-2026-17836 (vigencia 2026-10-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Plan nacional para la erradicación del amianto.",
+          "nota": "Ref. BOE-A-2026-17836 (vigencia 2026-10-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. El Censo catalán de materiales que contienen amianto.",
+          "nota": "Ref. BOE-A-2026-17836 (vigencia 2026-10-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Censos municipales.",
+          "nota": "Ref. BOE-A-2026-17836 (vigencia 2026-10-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. El certificado de presencia o ausencia de amianto.",
+          "nota": "Ref. BOE-A-2026-17836 (vigencia 2026-10-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Portal sobre los materiales que contienen amianto.",
+          "nota": "Ref. BOE-A-2026-17836 (vigencia 2026-10-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Fondo para la Erradicación del Amianto de Cataluña.",
+          "nota": "Ref. BOE-A-2026-17836 (vigencia 2026-10-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Integración del Fondo para la Erradicación del Amianto de Cataluña.",
+          "nota": "Ref. BOE-A-2026-17836 (vigencia 2026-10-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Pago electrónico.",
+          "nota": "Ref. BOE-A-2026-17836 (vigencia 2026-10-03)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-17836/indice.js"
     },
     {
       "fecha": "2026-07-31",

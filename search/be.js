@@ -5645,6 +5645,24 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title6",
       "art-92",
       "Artículo 92. Contribución pública al régimen de visitas"
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title4",
+      "art-84",
+      "Artículo 84. Fomento de las ADS."
+    ],
+    [
+      "BOE-A-2018-16341",
+      "title7",
+      "art-36",
+      "Artículo 36. Apoyo económico por otras administraciones"
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title7",
+      "art-114",
+      "Artículo 114. Exenciones y bonificaciones."
     ]
   ],
   "beneficioso": [
@@ -6363,6 +6381,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-32",
       "Artículo 32. Deducciones autonómicas a aplicar sobre la"
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title2",
+      "art-20",
+      "Artículo 20. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title1",
+      "art-6",
+      "Artículo 6. Órganos consultivos."
     ]
   ],
   "beneficas": [
@@ -7009,6 +7039,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-105",
       "Artículo 105. Disposición sobre los bienes de los patri"
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title1",
+      "art-13",
+      "Artículo 13. Asociaciones de protección y defensa."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title33",
+      "art-33-6",
+      "Artículo 33.2-2 Exenciones."
     ]
   ],
   "becas": [
@@ -8705,6 +8747,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-11",
       "Artículo 11. Zonificación y otros instrumentos de carac"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title1",
+      "art-1-4",
+      "Artículo 1.2-1 Concepto."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title1",
+      "art-1-14",
+      "Artículo 1.3-5 Responsables tributarios."
     ]
   ],
   "bebidas": [
@@ -9831,6 +9885,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-3-bis",
       "Artículo 3 bis. Deducción por gastos de guardería."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title1",
+      "art-1-13",
+      "Artículo 1.3-4 Sujetos pasivos."
     ]
   ],
   "beneficiarse": [
@@ -11293,6 +11353,48 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title9",
       "art-165",
       "Artículo 165. Muerte o extinción de las personas respon"
+    ],
+    [
+      "BOE-A-2021-526",
+      "title4",
+      "art-81",
+      "Artículo 81. Sanciones de las actividades sometidas a a"
+    ],
+    [
+      "BOE-A-2021-526",
+      "title4",
+      "art-84",
+      "Artículo 84 Sanciones de las actividades sometidas a ev"
+    ],
+    [
+      "BOE-A-2021-526",
+      "title4",
+      "art-86",
+      "Artículo 86. Sanciones de las actividades sometidas a l"
+    ],
+    [
+      "BOE-A-1986-24334",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligados tributarios y responsables."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title10",
+      "art-10-10",
+      "Artículo 10.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title31",
+      "art-31-17",
+      "Artículo 31.4-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title33",
+      "art-33-28",
+      "Artículo 33.5-5 Cuota íntegra."
     ]
   ],
   "beneficencia": [
@@ -11801,6 +11903,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-37",
       "Artículo 37. Envases reutilizables de bebidas."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title7",
+      "art-132",
+      "Artículo 132. Plan de vigilancia."
     ]
   ],
   "belico": [
@@ -12057,6 +12171,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title6",
       "art-114",
       "Artículo 114. Concepto de tasas portuarias."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "becada": [
@@ -12421,6 +12541,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title6",
+      "art-67",
+      "Artículo 67. Intervención administrativa."
     ]
   ],
   "benefician": [
@@ -13175,6 +13301,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title7",
       "art-140",
       "Artículo 140. Pago del justiprecio y valoración de bien"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-101",
+      "Artículo 101. Actuación simplificada de nueva urbanizac"
     ]
   ],
   "benefactores": [
@@ -13207,6 +13339,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title7",
       "art-38",
       "Artículo 38. Biblioteca."
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title1",
+      "art-10",
+      "Artículo 10. Establecimientos de alojamiento."
     ]
   ],
   "benevolos": [
@@ -13261,6 +13399,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-132",
       "Artículo 132. Modificación de la tasa por la utilizació"
+    ],
+    [
+      "BOE-A-2018-16341",
+      "title2",
+      "art-4",
+      "Artículo 4. Prerrogativas, competencias y potestades de"
     ]
   ],
   "beneficos": [
@@ -13317,6 +13461,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-71",
       "Artículo 71. Exenciones."
+    ],
+    [
+      "BOE-A-2018-16344",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de venta ambulante o no sedentaria"
     ]
   ],
   "beca": [
@@ -14111,6 +14261,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-33",
       "Artículo 33. Contrato programa para enseñanzas no oblig"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title14",
+      "art-14-7",
+      "Artículo 14.1-7 Especialidades."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title14",
+      "art-14-14",
+      "Artículo 14.2-7 Especialidades."
     ]
   ],
   "becarios": [
@@ -14691,6 +14853,54 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-61",
       "Artículo 61. Determinación de las sanciones."
+    ],
+    [
+      "BOE-A-2011-6650",
+      "title8",
+      "art-63",
+      "Artículo 63. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-52",
+      "Artículo 52. Graduación."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title9",
+      "art-94",
+      "Artículo 94. Sanciones."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title4",
+      "art-55",
+      "Artículo 55. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-24",
+      "Artículo 24. Red de puntos de encuentro familiar."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title9",
+      "art-144",
+      "Artículo 144. Imposición de les sanciones."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title5",
+      "art-63",
+      "Artículo 63. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title7",
+      "art-113",
+      "Artículo 113. Criterios para la graduación."
     ]
   ],
   "beneficiosas": [
@@ -14891,6 +15101,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-69",
       "Artículo 69. Programas educativos para la promoción del"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-91",
+      "Artículo 91. Principios de actuación."
     ]
   ],
   "belleza": [
@@ -15031,6 +15247,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-25",
       "Artículo 25. Árboles Singulares."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-23",
+      "Artículo 29.3-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "becario": [
@@ -15343,6 +15571,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-8",
       "Artículo 8. Mantenimiento de bonificaciones."
+    ],
+    [
+      "BOE-A-2021-13685",
+      "title3",
+      "art-34",
+      "Artículo 34. Conservación de otras medidas."
     ]
   ],
   "betillas": [
@@ -16057,6 +16291,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-105",
       "Artículo 105. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title4",
+      "art-51",
+      "Artículo 51. Infracciones graves."
     ]
   ],
   "beneficiencia": [
@@ -16149,6 +16389,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-12",
       "Artículo 12. Información."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
     ]
   ],
   "beneficiaros": [
@@ -16553,6 +16805,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title10",
       "art-116",
       "Artículo 116. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title7",
+      "art-109",
+      "Artículo 109. Infracciones graves."
     ]
   ],
   "benissanet": [
@@ -16891,6 +17149,54 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-58",
       "Artículo 58. Familias LGBTI."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title2",
+      "art-18",
+      "Artículo 18. Denuncia y personación ante los órganos ju"
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title3",
+      "art-20",
+      "Artículo 20. Reconocimiento de las víctimas."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title3",
+      "art-25",
+      "Artículo 25. Elementos contrarios a la Memoria Históric"
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title3",
+      "art-36",
+      "Artículo 36. Difusión e interpretación."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title5",
+      "art-41",
+      "Artículo 41. Reconocimiento del papel y la relevancia d"
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title5",
+      "art-43",
+      "Artículo 43. Consejo de la Memoria Histórica y Democrát"
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title5",
+      "art-44",
+      "Artículo 44. Fomento de la actividad asociativa."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-10",
+      "Artículo 10. Criterios de ordenación sostenible."
     ]
   ],
   "beps": [
@@ -17031,6 +17337,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-297",
       "Artículo 297. Extinción del contrato."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title3",
+      "art-28",
+      "Artículo 28. Lugar de Memoria Histórica y Democrática d"
     ]
   ],
   "bethencourt": [
@@ -17713,6 +18025,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-49",
       "Artículo 49. El profesorado lector."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title14",
+      "art-14-14",
+      "Artículo 14.2-7 Especialidades."
     ]
   ],
   "bebe": [
@@ -17733,6 +18051,52 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title7",
       "art-178",
       "Artículo 178. Intervención desde los servicios sociales"
+    ],
+    [
+      "BOE-A-2019-281",
+      "title3",
+      "art-48",
+      "Artículo 48. Atención a la salud en el sistema sanitari"
+    ]
+  ],
+  "benzoico": [
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
+    ]
+  ],
+  "beaume": [
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
+    ]
+  ],
+  "beam": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "bence": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "beneficiarle": [
+    [
+      "BOE-A-2018-16341",
+      "title7",
+      "art-36",
+      "Artículo 36. Apoyo económico por otras administraciones"
     ]
   ]
 };

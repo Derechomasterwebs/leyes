@@ -2501,6 +2501,30 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-55",
       "Artículo 55. Información pública y audiencia a colindan"
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title2",
+      "art-21-quater",
+      "Artículo 21 quater. Procedimiento de declaración de zon"
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title2",
+      "art-22-ter",
+      "Artículo 22 ter. Procedimiento para la autorización de "
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title2",
+      "art-23-ter",
+      "Artículo 23 ter. Procedimiento de autorización para la "
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title12",
+      "art-12-2",
+      "Artículo 12.1-2 Exenciones."
     ]
   ],
   "edicto": [
@@ -2907,6 +2931,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-37",
       "Artículo 37. Centro de Memoria Histórica y Documentació"
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title4",
+      "art-51",
+      "Artículo 51. Creación y funciones de la Escola de l’Esp"
     ]
   ],
   "educacion": [
@@ -8983,6 +9013,54 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-38",
       "Artículo 38. Obligaciones del personal docente y no doc"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-57",
+      "Artículo 57. Derechos en la atención sanitaria."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title6",
+      "art-83",
+      "Artículo 83. Jubilación del personal funcionario de los"
+    ],
+    [
+      "BOE-A-2018-98",
+      "title7",
+      "art-87",
+      "Artículo 87. Motivos."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-71",
+      "Artículo 71. Derecho a participar en la vida cultural."
+    ],
+    [
+      "BOE-A-2023-10640",
+      "title3",
+      "art-34",
+      "Artículo 34. Programas de formación."
+    ],
+    [
+      "BOE-A-2023-10640",
+      "title3",
+      "art-36",
+      "Artículo 36. La participación ciudadana en el sistema e"
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-37",
+      "Artículo 37. Centros de atención diurna o ambulatoria."
     ]
   ],
   "edificio": [
@@ -10121,6 +10199,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "art-117",
       "Artículo 117. Procedimiento para el desarrollo de la ej"
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-30",
+      "Artículo 30. Régimen urbanístico."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-52",
+      "Artículo 52. Contenido del Plan Especial de Protección."
     ]
   ],
   "edificar": [
@@ -10819,6 +10909,42 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title8",
       "art-161",
       "Artículo 161. Autorización de parcelaciones."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-72",
+      "Artículo 72. Derechos y deberes de las personas propiet"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-73",
+      "Artículo 73. Derechos y deberes de las personas propiet"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-74",
+      "Artículo 74. Derechos y deberes de las personas propiet"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-139",
+      "Artículo 139. Edificación de parcelas y solares."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-141",
+      "Artículo 141. Incumplimiento del deber de edificar."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-167",
+      "Artículo 167. Deber de uso, conservación y rehabilitaci"
     ]
   ],
   "edificaciones": [
@@ -12053,6 +12179,48 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title8",
       "art-160",
       "Artículo 160. Indivisibilidad de las parcelas."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-44",
+      "Artículo 44. Entornos de protección."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones legales."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-103",
+      "Artículo 103. Gestión y ejecución de la urbanización y "
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-116",
+      "Artículo 116. Prerrogativas y facultades de la persona "
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-118",
+      "Artículo 118. Relación de la persona o entidad que oste"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-119",
+      "Artículo 119. Retribución a la persona o entidad que os"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-148",
+      "Artículo 148. Licencias de división del suelo y de las "
     ]
   ],
   "editores": [
@@ -12795,6 +12963,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-77",
       "Artículo 77. Memoria histórica y democrática y visibili"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title22",
+      "art-22-31",
+      "Artículo 22.4-6 Cuota íntegra."
     ]
   ],
   "editor": [
@@ -13171,6 +13345,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-72",
       "Artículo 72. Hecho imponible."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
     ]
   ],
   "edicion": [
@@ -15417,6 +15597,54 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-90",
       "Artículo 90. Especificidades aplicables al desarrollo d"
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-53",
+      "Artículo 53. Autorización de obras e intervenciones."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title6",
+      "art-48",
+      "Artículo 48. Planes especiales de protección en bienes "
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-10",
+      "Artículo 10. Criterios de ordenación sostenible."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-78",
+      "Artículo 78. Aprovechamiento subjetivo en suelo urbano "
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-148",
+      "Artículo 148. Licencias de división del suelo y de las "
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title8",
+      "art-183",
+      "Artículo 183. Tipificación de las infracciones urbaníst"
+    ],
+    [
+      "BOE-A-2018-3001",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 15/2001, de 14 de di"
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-8",
+      "Artículo 8. Estacionamiento de bicicletas"
     ]
   ],
   "editoras": [
@@ -16249,6 +16477,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-91",
       "Artículo 91. Ejecución de las actuaciones de dotación."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones legales."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-76",
+      "Artículo 76. Coeficientes de homogeneización de usos y "
     ]
   ],
   "editando": [
@@ -16595,6 +16835,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "art-120",
       "Artículo 120. Deber de conservación de las obras de urb"
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-44",
+      "Artículo 44. Entornos de protección."
     ]
   ],
   "edificatorio": [
@@ -16739,6 +16985,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-67",
+      "Artículo 67. Usos y actividades en suelo rústico."
     ]
   ],
   "editadas": [
@@ -17499,6 +17751,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "art-131",
       "Artículo 131. Desarrollo de las actuaciones de reforma "
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-52",
+      "Artículo 52. Contenido del Plan Especial de Protección."
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title1",
+      "art-4",
+      "Artículo 4. Deducciones autonómicas."
     ]
   ],
   "editen": [
@@ -17853,6 +18117,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-59",
       "Artículo 59. Alturas y volúmenes."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-139",
+      "Artículo 139. Edificación de parcelas y solares."
     ]
   ],
   "edificarlos": [
@@ -18051,6 +18321,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-90",
       "Artículo 90. Especificidades aplicables al desarrollo d"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-125",
+      "Artículo 125. Reparcelación económica."
     ]
   ],
   "edifica": [
@@ -18717,6 +18993,60 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "art-130",
       "Artículo 130. Contenido de las actuaciones de reforma i"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-76",
+      "Artículo 76. Coeficientes de homogeneización de usos y "
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-80",
+      "Artículo 80. Contenido de la actividad de ejecución."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-81",
+      "Artículo 81. Modalidades de la actividad de ejecución."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-85",
+      "Artículo 85. Presupuestos de la actividad de ejecución."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-89",
+      "Artículo 89. Actuación pública y privada."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-122",
+      "Artículo 122. Proyecto de urbanización."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-148",
+      "Artículo 148. Licencias de división del suelo y de las "
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-204",
+      "Artículo 204. Régimen de incompatibilidades."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-6",
+      "Artículo 6. Fomento de los desplazamientos peatonales."
     ]
   ],
   "edafologia": [
@@ -18917,6 +19247,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-102",
       "Artículo 102. Creación de la tasa por el acceso a las i"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title15",
+      "art-15-5",
+      "Artículo 15.1-5 Cuota íntegra."
     ]
   ],
   "edars": [
@@ -19457,6 +19793,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "art-157",
       "Artículo 157. Actuaciones en casos de violencia ejercid"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-131",
+      "Artículo 131. Valoración de la aptitud para el acogimie"
     ]
   ],
   "edic": [
@@ -19549,6 +19891,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-35",
       "Artículo 35. Derecho al juego y al ocio."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-68",
+      "Artículo 68. Derecho al ocio educativo."
     ]
   ],
   "edipsa": [
@@ -19595,6 +19943,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-10",
       "Artículo 10. Caracterización de las masas de agua subte"
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title5",
+      "art-40",
+      "Artículo 40. Transformaciones con fines agrícolas."
     ]
   ],
   "educadora": [
@@ -19657,6 +20011,36 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-97",
       "Artículo 97. Aspectos generales."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-127",
+      "Artículo 127. Modalidades de acogimiento familiar."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-129",
+      "Artículo 129. Selección de la familia acogedora."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-130",
+      "Artículo 130. Requisitos de aptitud para el acogimiento"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title6",
+      "art-168",
+      "Artículo 168. Competencias de la Generalitat."
+    ],
+    [
+      "BOE-A-2026-9799",
+      "title1",
+      "art-5",
+      "Artículo 5. Unidad de convivencia."
     ]
   ],
   "edulcorado": [
@@ -19695,6 +20079,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-9",
       "Artículo 9. Condición de agente edificador de SEPES en "
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-167",
+      "Artículo 167. Deber de uso, conservación y rehabilitaci"
     ]
   ],
   "edafologicos": [
@@ -19769,6 +20159,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-52",
       "Artículo 52. Construcciones, instalaciones y usos en su"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-10",
+      "Artículo 10. Criterios de ordenación sostenible."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title3",
+      "art-80",
+      "Artículo 80. Planificación."
     ]
   ],
   "educarla": [
@@ -19789,6 +20191,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title7",
       "art-201",
       "Artículo 201. Supuestos de guarda."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-125",
+      "Artículo 125. Concepto del acogimiento familiar."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title3",
+      "art-37",
+      "Artículo 37. Prestaciones económicas."
     ]
   ],
   "educados": [
@@ -19879,6 +20293,14 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title8",
       "art-160",
       "Artículo 160. Indivisibilidad de las parcelas."
+    ]
+  ],
+  "eduquen": [
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-137",
+      "Artículo 137. Medida de acogimiento residencial."
     ]
   ]
 };

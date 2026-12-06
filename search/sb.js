@@ -58,5 +58,13 @@ window.BOE_SEARCH_SHARDS["sb"] = {
       "art-21",
       "Artículo 21. Requisito de acceso específico al ciclo in"
     ]
+  ],
+  "sbrt": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
   ]
 };

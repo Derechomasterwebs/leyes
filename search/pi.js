@@ -1665,6 +1665,30 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-73",
       "Artículo 73. Ocupación y comiso."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title26",
+      "art-26-2",
+      "Artículo 26.1-2 Exenciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-72",
+      "Artículo 72. Procedimiento de autorización de detectore"
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-78",
+      "Artículo 78. Bienes del patrimonio industrial."
     ]
   ],
   "piensos": [
@@ -3309,6 +3333,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title8",
       "art-158-octies",
       "Artículo 158 octies. Autorización administrativa."
+    ],
+    [
+      "BOE-A-2018-16341",
+      "title5",
+      "art-20",
+      "Artículo 20. Miembros de los órganos colegiados."
     ]
   ],
   "pierdan": [
@@ -3617,6 +3647,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title9",
       "art-115",
       "Artículo 115. Servicios especiales."
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title5",
+      "art-26",
+      "Artículo 26. Actuaciones de mediación social."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title9",
+      "art-141",
+      "Artículo 141. Servicios especiales."
     ]
   ],
   "piden": [
@@ -4121,6 +4163,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-129",
       "Artículo 129. Edificaciones y construcciones inadecuada"
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title5",
+      "art-25",
+      "Artículo 25. Alquiler solidario."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-29",
+      "Artículo 29. Protección de la infancia, la adolescencia"
     ]
   ],
   "pignoraticios": [
@@ -4967,6 +5021,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-58",
       "Artículo 58. Concepto de vivienda habitual a efectos de"
+    ],
+    [
+      "BOE-A-2018-16341",
+      "title5",
+      "art-29",
+      "Artículo 29. Vicepresidencia de la mancomunidad."
     ]
   ],
   "pignoracion": [
@@ -5393,6 +5453,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-26",
       "Artículo 26. Limpieza de las cisternas o contenedores c"
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title2",
+      "art-10-bis",
+      "Artículo 10 bis. Reducciones en transmisiones inter viv"
     ]
   ],
   "pinturas": [
@@ -5587,6 +5653,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title10",
       "art-139",
       "Artículo 139. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-162",
+      "Artículo 162. Comunicaciones previas de obras, instalac"
     ]
   ],
   "pintados": [
@@ -7209,6 +7281,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-28",
       "Artículo 28. Verificación formal y admisión a trámite."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title4",
+      "art-78",
+      "Artículo 78. El Plan personalizado de intervención soci"
     ]
   ],
   "pirineos": [
@@ -7483,6 +7561,30 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-61",
       "Artículo 61. Indemnización de daños producidos por faun"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones legales."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-64",
+      "Artículo 64. Derechos de las personas propietarias de s"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-65",
+      "Artículo 65. Deberes y limitaciones de las personas pro"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-67",
+      "Artículo 67. Usos y actividades en suelo rústico."
     ]
   ],
   "piedra": [
@@ -7605,6 +7707,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title8",
       "art-146",
       "Artículo 146. Actos sujetos a licencia urbanística muni"
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-30",
+      "Artículo 30. Régimen urbanístico."
     ]
   ],
   "piezometros": [
@@ -7921,6 +8029,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-14",
       "Artículo 14. Información económica, presupuestaria y fi"
+    ],
+    [
+      "BOE-A-2018-3361",
+      "title2",
+      "art-15",
+      "Artículo 15. El Pleno."
     ]
   ],
   "piscinas": [
@@ -8211,6 +8325,36 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-68-bis",
       "Artículo 68 bis. Medidas para la reducción del consumo "
+    ],
+    [
+      "BOE-A-2021-430",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho de acceso a lugares públicos o de u"
+    ],
+    [
+      "BOE-A-2021-430",
+      "title2",
+      "art-10",
+      "Artículo 10. Prohibiciones y límites al derecho de acce"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title8",
+      "art-8-5",
+      "Artículo 8.1-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-23",
+      "Artículo 29.3-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title1",
+      "art-4",
+      "Artículo 4. Deducciones autonómicas."
     ]
   ],
   "pivat": [
@@ -10251,6 +10395,60 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-25",
       "Artículo 25. Concepto de solar."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title3",
+      "art-45",
+      "Artículo 45. Bienestar en el transporte."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias administrativas."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-5",
+      "Artículo 5. Desplazamientos a pie y en bicicleta."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-6",
+      "Artículo 6. Fomento de los desplazamientos peatonales."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-7",
+      "Artículo 7. Actuaciones específicas en relación con el "
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-8",
+      "Artículo 8. Estacionamiento de bicicletas"
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-15",
+      "Artículo 15. Planes de movilidad de centros de formació"
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title3",
+      "art-80",
+      "Artículo 80. Planificación."
     ]
   ],
   "pilas": [
@@ -10969,6 +11167,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-47",
       "Artículo 47. Requisitos."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title3",
+      "art-33",
+      "Artículo 33. Obligaciones de las personas titulares."
     ]
   ],
   "pide": [
@@ -11587,6 +11791,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-71",
       "Artículo 71. Fondo de Formación y Sostenibilidad."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-68",
+      "Artículo 68. Fondos sociales obligatorios."
     ]
   ],
   "pidiere": [
@@ -11955,6 +12165,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-26",
       "Artículo 26. Núcleos rurales."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-8-bis",
+      "Artículo 8 bis. Bicicletas y vehículos de movilidad per"
     ]
   ],
   "pii": [
@@ -12629,6 +12845,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-12",
       "Artículo 12. Principios rectores."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-5",
+      "Artículo 5. Desplazamientos a pie y en bicicleta."
     ]
   ],
   "pirotecnia": [
@@ -12889,6 +13111,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-6",
       "Artículo 6. Tipos de clasificaciones."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title2",
+      "art-23",
+      "Artículo 23. Autorizaciones autonómicas."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title20",
+      "art-20-4",
+      "Artículo 20.1-4 Cuota íntegra."
     ]
   ],
   "pistas": [
@@ -13185,6 +13419,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title8",
+      "art-8-5",
+      "Artículo 8.1-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title7",
+      "art-78",
+      "Artículo 78. Saca y transporte de los productos foresta"
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title10",
+      "art-101",
+      "Artículo 101. Conductas constitutivas de infracción."
     ]
   ],
   "pignorado": [
@@ -13275,6 +13527,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-10",
       "Articulo 10. Clases de explotaciones rurales."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title4",
+      "art-4-8",
+      "Artículo 4.1-8 Determinación del precio básico (Pb) de "
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title2",
+      "art-21",
+      "Artículo 21. Coordinación de registros."
     ]
   ],
   "pisshiki": [
@@ -13759,6 +14023,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-17",
       "Artículo 17. Extracción de las pilas y acumuladores de "
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title2",
+      "art-13",
+      "Artículo 13. Transmisiones patrimoniales onerosas."
     ]
   ],
   "pino": [
@@ -14497,6 +14767,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title15",
       "art-239",
       "Artículo 239. Modificación de la Ley 16/2015 en relació"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
     ]
   ],
   "picadas": [
@@ -16097,6 +16385,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-68-bis",
       "Artículo 68 bis. Medidas para la reducción del consumo "
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title8",
+      "art-8-5",
+      "Artículo 8.1-5 Cuota íntegra."
     ]
   ],
   "pigmentos": [
@@ -16817,6 +17111,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-12",
       "Artículo 12. Especificidades del ejercicio del derecho "
+    ],
+    [
+      "BOE-A-2021-430",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho de acceso en los medios de transpor"
     ]
   ],
   "piezometrica": [
@@ -16981,6 +17281,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-22",
       "Artículo 22. Establecimientos acuícolas."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title2",
+      "art-12",
+      "Artículo 12. Unidad de producción."
     ]
   ],
   "pictografico": [
@@ -17985,6 +18291,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-7",
       "Artículo 7. Requisitos para tener derecho a la renta ga"
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title4",
+      "art-43",
+      "Artículo 43. Concepto."
+    ],
+    [
+      "BOE-A-2022-7004",
+      "title9",
+      "art-39",
+      "Artículo 39. Principios de buena regulación."
     ]
   ],
   "piadosas": [
@@ -18289,6 +18607,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title7",
+      "art-83",
+      "Artículo 83. Aprovechamientos en montes no gestionados "
     ]
   ],
   "pinana": [
@@ -18843,6 +19167,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 48/1960, de 21 de ju"
+    ],
+    [
+      "BOE-A-1986-24334",
+      "title1",
+      "art-10",
+      "Artículo 10. Exenciones."
     ]
   ],
   "pizarras": [
@@ -19041,6 +19371,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-65",
       "Artículo 65. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title7",
+      "art-104",
+      "Artículo 104. Infracciones graves."
     ]
   ],
   "picos": [
@@ -19135,6 +19471,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-11",
       "Artículo 11. Derivados cárnicos curado-madurados."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
     ]
   ],
   "pinchos": [
@@ -19185,6 +19527,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-24",
       "Artículo 24. Prácticas de venta piramidal."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title4",
+      "art-54",
+      "Artículo 54. Venta piramidal."
     ]
   ],
   "pisar": [
@@ -19457,6 +19805,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-2",
       "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
     ]
   ],
   "picking": [
@@ -20001,6 +20355,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-8",
       "Artículo 8. Retribución anual de la actividad de distri"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "pi2": [
@@ -20095,6 +20455,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-30",
       "Artículo 30. Medidas de protección."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title13",
+      "art-13-7",
+      "Artículo 13.1-7 Cuota íntegra."
     ]
   ],
   "pielagos": [
@@ -20357,6 +20723,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-3",
       "Artículo 3. Ejercicio de la caza."
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title1",
+      "art-2",
+      "Artículo 2. Obligaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones específicas."
     ]
   ],
   "pintar": [
@@ -20365,6 +20743,134 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title9",
       "art-74",
       "Artículo 74. Infracciones graves."
+    ]
+  ],
+  "pira": [
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-54",
+      "Artículo 54. Infracciones penales."
+    ]
+  ],
+  "piretroides": [
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
+    ]
+  ],
+  "pirofosfatos": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "pielografia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "pink": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "pim": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "piruvico": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "piridinolinas": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "piridinolina": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "pilonidal": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "piruvato": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "piruvatoquinasa": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "pir": [
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-35",
+      "Artículo 35. Proyecto de Interés Regional. Naturaleza y"
+    ]
+  ],
+  "pisef": [
+    [
+      "BOE-A-2019-3489",
+      "title4",
+      "art-78",
+      "Artículo 78. El Plan personalizado de intervención soci"
+    ]
+  ],
+  "piem": [
+    [
+      "BOE-A-2019-3489",
+      "title4",
+      "art-78",
+      "Artículo 78. El Plan personalizado de intervención soci"
+    ]
+  ],
+  "pilota": [
+    [
+      "BOE-A-2011-6874",
+      "title4",
+      "art-46",
+      "Artículo 46. La promoción y protección de la pilota val"
     ]
   ]
 };

@@ -262,5 +262,13 @@ window.BOE_SEARCH_SHARDS["ss"] = {
       "art-7",
       "Artículo 7. Capacitación profesional para el adiestrami"
     ]
+  ],
+  "sscci0112": [
+    [
+      "BOE-A-2021-430",
+      "title4",
+      "art-19",
+      "Artículo 19. Capacitación profesional de la persona adi"
+    ]
   ]
 };

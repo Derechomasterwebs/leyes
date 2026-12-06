@@ -5739,6 +5739,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-20",
       "Artículo 20. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-15",
+      "Artículo 15. Prevención de las discapacidades y de su e"
     ]
   ],
   "etnologico": [
@@ -5969,6 +5975,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title5",
       "art-59",
       "Artículo 59. Bienes muebles de carácter etnológico."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title5",
+      "art-64",
+      "Artículo 64. Medidas de protección."
     ]
   ],
   "eticos": [
@@ -8603,6 +8615,36 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-73",
       "Artículo 73. Apoyo a iniciativas de promoción de la igu"
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title2",
+      "art-10",
+      "Artículo 10. Obligaciones de las empresas y las persona"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-51",
+      "Artículo 51. Órganos garantes de los derechos."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title2",
+      "art-24",
+      "Artículo 24. Naturaleza."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title6",
+      "art-84",
+      "Artículo 84. Deberes."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-75",
+      "Artículo 75. Derecho a una protección especial como per"
     ]
   ],
   "etnicas": [
@@ -8791,6 +8833,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-94",
       "Artículo 94. Cooperativas de interés social."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title2",
+      "art-5",
+      "Artículo 5. Determinación de las víctimas."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-52",
+      "Artículo 52. Inclusión social del alumnado."
     ]
   ],
   "etilico": [
@@ -8919,6 +8973,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-1986-24334",
+      "title1",
+      "art-3",
+      "Artículo 3. Hecho imponible."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
     ]
   ],
   "etnografico": [
@@ -9107,6 +9173,84 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-33",
       "Artículo 33. Criterios de intervención en inmuebles."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title1",
+      "art-2",
+      "Artículo 2. Patrimonio cultural histórico y artístico d"
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title2",
+      "art-12",
+      "Artículo 12. Clasificación."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-43",
+      "Artículo 43. Criterios generales de intervención sobre "
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-54",
+      "Artículo 54. Planeamiento urbanístico de protección par"
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title5",
+      "art-63",
+      "Artículo 63. Concepto."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title5",
+      "art-64",
+      "Artículo 64. Medidas de protección."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title1",
+      "art-2",
+      "Artículo 2. Bienes que integran el patrimonio cultural "
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title2",
+      "art-14",
+      "Artículo 14. Categorías de los bienes inmuebles."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-73",
+      "Artículo 73. Definición de patrimonio etnográfico."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-74",
+      "Artículo 74. Bienes del patrimonio etnográfico."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-75",
+      "Artículo 75. Contenido de la declaración de los bienes "
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title3",
+      "art-28",
+      "Artículo 28. Lugar de Memoria Histórica y Democrática d"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-10",
+      "Artículo 10. Criterios de ordenación sostenible."
     ]
   ],
   "etias": [
@@ -10417,6 +10561,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-24",
       "Artículo 24. Derecho a la prevalencia del interés super"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-90",
+      "Artículo 90. Derechos específicos de niños, niñas y ado"
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title2",
+      "art-18",
+      "Artículo 18. Servicios de atención primaria."
     ]
   ],
   "etnicidad": [
@@ -10607,6 +10763,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-12",
       "Artículo 12. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title2",
+      "art-12",
+      "Artículo 12. Unidad de producción."
     ]
   ],
   "etanol": [
@@ -10627,6 +10789,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones generales."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "etiquetarse": [
@@ -11023,6 +11191,66 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-30",
       "Artículo 30. Garantía del derecho a la cultura, el ocio"
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title2",
+      "art-5",
+      "Artículo 5. Determinación de las víctimas."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title3",
+      "art-11-ter",
+      "Artículo 11 ter. Garantía de equidad y no discriminació"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title4",
+      "art-22",
+      "Artículo 22. Funciones de salud pública."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title6",
+      "art-78",
+      "Artículo 78. Derechos."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title6",
+      "art-84",
+      "Artículo 84. Deberes."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-71",
+      "Artículo 71. Derecho a participar en la vida cultural."
+    ],
+    [
+      "BOE-A-2022-13726",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos de las personas usuarias de servic"
+    ],
+    [
+      "BOE-A-2019-281",
+      "title1",
+      "art-5",
+      "Artículo 5. Cláusula general antidiscriminatoria."
     ]
   ],
   "etnicos": [
@@ -11115,6 +11343,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
       "Artículo primero. Reforma del articulado de la Ley Orgá"
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title2",
+      "art-5",
+      "Artículo 5. Determinación de las víctimas."
     ]
   ],
   "etarias": [
@@ -11461,6 +11695,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
     ]
   ],
   "ets": [
@@ -11729,6 +11969,42 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title1",
+      "art-2",
+      "Artículo 2. Obligaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title1",
+      "art-3",
+      "Artículo 3. Medios de transporte."
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title1",
+      "art-10",
+      "Artículo 10. Establecimientos de alojamiento."
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title2",
+      "art-20",
+      "Artículo 20. Criaderos y establecimientos de venta."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title3",
+      "art-44",
+      "Artículo 44. Condiciones generales de bienestar."
     ]
   ],
   "etologia": [
@@ -11817,6 +12093,42 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-48",
       "Artículo 48. Catálogos de elementos y espacios protegid"
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title5",
+      "art-64",
+      "Artículo 64. Medidas de protección."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title1",
+      "art-2",
+      "Artículo 2. Bienes que integran el patrimonio cultural "
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title6",
+      "art-48",
+      "Artículo 48. Planes especiales de protección en bienes "
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-76",
+      "Artículo 76. Desplazamiento de bienes inmuebles etnográ"
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title3",
+      "art-34",
+      "Artículo 34. Régimen de protección y conservación."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-52",
+      "Artículo 52. Catálogo."
     ]
   ],
   "etcs": [
@@ -11967,6 +12279,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-36",
       "Artículo 36. Tratamiento de los resultados de los análi"
+    ],
+    [
+      "BOE-A-2011-6650",
+      "title3",
+      "art-18",
+      "Artículo 18. Red de Vigilancia Epidemiológica en Extrem"
     ]
   ],
   "etileno": [
@@ -12177,6 +12495,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title5",
       "art-123",
       "Artículo 123. Declaración de urgente ocupación de deter"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title4",
+      "art-4-12",
+      "Artículo 4.2-1 Hecho imponible."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title4",
+      "art-4-16",
+      "Artículo 4.2-5 Afectación de los ingresos de la tasa po"
     ]
   ],
   "etilvainillina": [
@@ -12243,6 +12573,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title7",
       "art-33",
       "Artículo 33. Prescripción y uso de medicamentos antimic"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-30",
+      "Artículo 3.7-5 Cuota íntegra."
     ]
   ],
   "etilometros": [
@@ -12271,6 +12607,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-105",
       "Artículo 105. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
     ]
   ],
   "etg": [
@@ -12825,6 +13167,30 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-39",
       "Artículo 39. Parámetros físicos y ambientales."
+    ]
+  ],
+  "etereo": [
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
+    ]
+  ],
+  "etanal": [
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
+    ]
+  ],
+  "etanolizacion": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ]
 };

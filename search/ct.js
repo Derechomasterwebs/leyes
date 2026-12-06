@@ -115,6 +115,12 @@ window.BOE_SEARCH_SHARDS["ct"] = {
       "title4",
       "art-9",
       "Artículo 9. Generalidades."
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title1",
+      "art-4",
+      "Artículo 4. Deducciones autonómicas."
     ]
   ],
   "cts": [
@@ -359,6 +365,14 @@ window.BOE_SEARCH_SHARDS["ct"] = {
       "title1",
       "art-10",
       "Artículo 10. Base imponible."
+    ]
+  ],
+  "ctx": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ]
 };

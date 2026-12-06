@@ -1011,6 +1011,18 @@ window.BOE_SEARCH_SHARDS["we"] = {
       "title3",
       "art-25",
       "Artículo 25. Condiciones de accesibilidad de los servic"
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title5",
+      "art-63",
+      "Artículo 63. Información sobre limitaciones esenciales."
+    ],
+    [
+      "BOE-A-2023-10640",
+      "title1",
+      "art-7",
+      "Artículo 7. Obligaciones de las administraciones públic"
     ]
   ],
   "western": [

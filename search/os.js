@@ -4359,6 +4359,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title9",
       "art-203",
       "Artículo 203. Cobro de las multas."
+    ],
+    [
+      "BOE-A-2022-7004",
+      "title3",
+      "art-8",
+      "Artículo 8. Atribuciones."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title3",
+      "art-41",
+      "Artículo 41. Personal funcionario de carrera."
     ]
   ],
   "ostentada": [
@@ -4499,6 +4511,24 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-3",
       "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title6",
+      "art-98",
+      "Artículo 98. Estructura del Consejo Valenciano de Inclu"
+    ],
+    [
+      "BOE-A-2022-13726",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas profesionales "
+    ],
+    [
+      "BOE-A-2022-13726",
+      "title4",
+      "art-24",
+      "Artículo 24. Publicidad de los servicios deportivos."
     ]
   ],
   "ostenta": [
@@ -6225,6 +6255,30 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-42",
       "Artículo 42. Personas administradoras."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-149",
+      "Artículo 149. Procedimiento de otorgamiento de licencia"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-196",
+      "Artículo 196. Registro de entidades de certificación ur"
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title2",
+      "art-11",
+      "Artículo 11. Recursos humanos."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-5",
+      "Artículo 5. Desplazamientos a pie y en bicicleta."
     ]
   ],
   "ostentando": [
@@ -6779,6 +6833,24 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-39",
       "Artículo 39. Organización, funcionamiento y mandato del"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-89",
+      "Artículo 89. Proceso de liquidación."
+    ],
+    [
+      "BOE-A-2017-2423",
+      "title3",
+      "art-17",
+      "Artículo 17. Bienes y derechos."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title4",
+      "art-61",
+      "Artículo 61. Sistema de promoción."
     ]
   ],
   "ostentaria": [
@@ -7507,6 +7579,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-49",
       "Artículo 49. Órganos de selección."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title5",
+      "art-67",
+      "Artículo 67. Órganos técnicos de selección."
     ]
   ],
   "ostentaban": [
@@ -7907,6 +7985,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-74",
       "Artículo 74. Premios, distinciones, subvenciones y equi"
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title5",
+      "art-80",
+      "Artículo 80. Requisitos."
     ]
   ],
   "oscile": [
@@ -7991,6 +8075,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-46",
       "Artículo 46. Creación y disolución."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title3",
+      "art-7",
+      "Artículo 7. Configuración del Sistema Valenciano de Sal"
     ]
   ],
   "oscuridad": [
@@ -8083,6 +8173,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-10",
       "Artículo 10. Base de datos de identificadores de ADN."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title2",
+      "art-14",
+      "Artículo 14. Traslado de restos y pruebas genéticas."
     ]
   ],
   "oscuras": [
@@ -8221,6 +8317,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title10",
       "art-139",
       "Artículo 139. Personas responsables."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title10",
+      "art-167",
+      "Artículo 167. Responsabilidad disciplinaria."
     ]
   ],
   "oscilaran": [
@@ -8569,6 +8671,36 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-11",
+      "Artículo 29.1-11 Cuota íntegra por trasplantes, explant"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-50-ter",
+      "Artículo 50 ter. Donación y trasplantes."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-15",
+      "Artículo 15. Protección del derecho a la salud física, "
     ]
   ],
   "oseo": [
@@ -8589,6 +8721,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-9",
       "Artículo 9. Servicios incluidos en el Programa de atenc"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "oscurecidos": [
@@ -8681,6 +8819,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title6",
       "art-103",
       "Artículo 103. Compensación de deudas."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title1",
+      "art-14",
+      "Artículo 14. De la compensación de deudas y de las rete"
     ]
   ],
   "ostentarlo": [
@@ -8785,6 +8929,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-4",
       "Artículo 4. Etiquetado, presentación y publicidad."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "osmolaridad": [
@@ -8827,6 +8977,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title7",
       "art-87",
       "Artículo 87. Bienes arqueológicos de interés cultural."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "osakidetza": [
@@ -8871,6 +9027,46 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title5",
       "art-115",
       "Artículo 115. Atención terapéutico-educativa."
+    ]
+  ],
+  "osteomielitis": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ]
+  ],
+  "osteocalcina": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "osmotica": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "osteoarticular": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "osmolal": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ]
 };

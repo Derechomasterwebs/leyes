@@ -2919,6 +2919,24 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title4",
       "art-48",
       "Artículo 48. Infracciones en materia de transparencia."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title5",
+      "art-139",
+      "Artículo 139. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title9",
+      "art-139",
+      "Artículo 139. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title9",
+      "art-140",
+      "Artículo 140. Infracciones muy graves."
     ]
   ],
   "omitido": [
@@ -3449,6 +3467,18 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title5",
       "art-109",
       "Artículo 109. Ejercicio del retracto."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title6",
+      "art-135",
+      "Artículo 135. Reservas de terrenos."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title6",
+      "art-106",
+      "Artículo 106. Omisión de la fiscalización."
     ]
   ],
   "omitida": [
@@ -4067,6 +4097,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title6",
       "art-68",
       "Artículo 68. De la aprobación."
+    ],
+    [
+      "BOE-A-2022-7004",
+      "title9",
+      "art-47",
+      "Artículo 47. Información pública y audiencia en el ejer"
     ]
   ],
   "omfn": [
@@ -4181,6 +4217,30 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title5",
       "art-109",
       "Artículo 109. Prevención y detección de la obesidad."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title3",
+      "art-20",
+      "Artículo 20. Participación ciudadana en el Sistema Vale"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title4",
+      "art-39",
+      "Artículo 39. Coordinación de los recursos sanitarios."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-55",
+      "Artículo 55. Derechos relacionados con el nacimiento y "
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-59-bis",
+      "Artículo 59 bis. Derechos generales y ámbito de aplicac"
     ]
   ],
   "omitira": [
@@ -4469,6 +4529,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title4",
       "art-60",
       "Artículo 60. Competencias sancionadoras."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-23",
+      "Artículo 29.3-5 Cuota íntegra."
     ]
   ],
   "omitidas": [
@@ -4751,6 +4817,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title7",
       "art-36",
       "Artículo 36. Infracciones."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title7",
+      "art-53",
+      "Artículo 53. Infracciones."
     ]
   ],
   "omitirlo": [

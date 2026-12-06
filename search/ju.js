@@ -24043,6 +24043,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-70",
       "Artículo 70. Base imponible."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title8",
+      "art-126",
+      "Artículo 126. Infracciones leves."
     ]
   ],
   "jugada": [
@@ -27235,6 +27241,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-63",
       "Artículo 63. El acceso y el ejercicio de la función púb"
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title2",
+      "art-10",
+      "Artículo 10. Reducciones en transmisiones mortis causa."
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title2",
+      "art-10-bis",
+      "Artículo 10 bis. Reducciones en transmisiones inter viv"
     ]
   ],
   "justifique": [
@@ -29641,6 +29659,36 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-61",
       "Artículo 61. Constitución."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-23",
+      "Artículo 23. Expropiación forzosa de inmuebles situados"
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-25",
+      "Artículo 25. Deber general de conservación."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title2",
+      "art-17",
+      "Artículo 17. Licencia municipal de funcionamiento."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title2",
+      "art-40",
+      "Artículo 40. Transportes públicos regulares de uso espe"
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title6",
+      "art-123-ter",
+      "Artículo 123 ter. Supervisión continua."
     ]
   ],
   "justificado": [
@@ -31103,6 +31151,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-266",
       "Artículo 266. Delegación de la guarda con fines de adop"
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-32",
+      "Artículo 32. Expropiación forzosa."
+    ],
+    [
+      "BOE-A-2022-7004",
+      "title9",
+      "art-39",
+      "Artículo 39. Principios de buena regulación."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title2",
+      "art-64",
+      "Artículo 64. Pagos a justificar."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title6",
+      "art-103",
+      "Artículo 103. Fiscalización previa e intervención de pa"
     ]
   ],
   "juntas": [
@@ -35539,6 +35611,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-19",
       "Artículo 19. El suelo urbano."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-66",
+      "Artículo 66. Construcciones en suelo rústico."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-149",
+      "Artículo 149. Procedimiento de otorgamiento de licencia"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-199",
+      "Artículo 199. Actas, informes y certificados emitidos p"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title3",
+      "art-25",
+      "Artículo 25. Procedimiento de designación del personal "
     ]
   ],
   "justificados": [
@@ -39617,6 +39713,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-12",
       "Artículo 12. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title9",
+      "art-121",
+      "Artículo 121. Instrucción del expediente."
     ]
   ],
   "juvenil": [
@@ -42071,6 +42173,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title5",
+      "art-68",
+      "Artículo 68. Adquisición de la condición de personal fu"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title5",
+      "art-75",
+      "Artículo 75. Adquisición y pérdida de la condición de p"
     ]
   ],
   "juventud": [
@@ -43251,6 +43371,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title10",
       "art-150",
       "Artículo 150. Designación y mandato."
+    ],
+    [
+      "BOE-A-2009-7196",
+      "title2",
+      "art-5",
+      "Artículo 5. Nombramiento del Presidente."
+    ],
+    [
+      "BOE-A-2009-7196",
+      "title2",
+      "art-6",
+      "Artículo 6. Nombramiento de los miembros."
+    ],
+    [
+      "BOE-A-2009-7196",
+      "title4",
+      "art-18",
+      "Artículo 18. Del Pleno y de la Comisión."
     ]
   ],
   "jurisdiccionalmente": [
@@ -43927,6 +44065,42 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-143",
       "Artículo 143. Carácter, función y composición de la Com"
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title5",
+      "art-33",
+      "Artículo 33. Expropiación de los bienes culturales."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-72",
+      "Artículo 72. Derechos y deberes de las personas propiet"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-98",
+      "Artículo 98. Sistema de expropiación."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-104",
+      "Artículo 104. Obtención del suelo y ejecución de los si"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-118",
+      "Artículo 118. Relación de la persona o entidad que oste"
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title3",
+      "art-66",
+      "Artículo 66. Proyecto básico y constructivo."
     ]
   ],
   "judicialmente": [
@@ -45581,6 +45755,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-71",
       "Artículo 71. Instrumentos de la ejecución."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos de las personas usuarias de los s"
     ]
   ],
   "justificandose": [
@@ -45789,6 +45969,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-6",
       "Artículo 6. Procedimiento."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-17",
+      "Artículo 17. Derecho de las personas menores de edad a "
     ]
   ],
   "jurada": [
@@ -46157,6 +46343,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-16",
       "Artículo 16. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title4",
+      "art-58",
+      "Artículo 58. Requisitos de las personas aspirantes."
     ]
   ],
   "justificante": [
@@ -48591,6 +48783,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-104",
       "Artículo 104. Destino de los bienes integrantes de los "
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-43",
+      "Artículo 43. Criterios generales de intervención sobre "
+    ],
+    [
+      "BOE-A-2022-7004",
+      "title9",
+      "art-50",
+      "Artículo 50. Tramitación de urgencia."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-58",
+      "Artículo 58. Régimen de protección."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-81",
+      "Artículo 81. Modalidades de la actividad de ejecución."
     ]
   ],
   "jurado": [
@@ -49223,6 +49439,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-33",
       "Artículo 33. Impuesto sobre viviendas vacías."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title26",
+      "art-26-5",
+      "Artículo 26.1-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-104",
+      "Artículo 104. Obtención del suelo y ejecución de los si"
     ]
   ],
   "justifica": [
@@ -50023,6 +50251,36 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-79",
       "Artículo 79. Disolución."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-52",
+      "Artículo 52. Contenido del Plan Especial de Protección."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title2",
+      "art-17",
+      "Artículo 17. Licencia municipal de funcionamiento."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title3",
+      "art-26",
+      "Artículo 26. Procedimiento para dejar sin efecto o modi"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-10",
+      "Artículo 10. Criterios de ordenación sostenible."
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title6",
+      "art-28",
+      "Artículo 28. Igualdad y no discriminación en el acceso "
     ]
   ],
   "justificaciones": [
@@ -50859,6 +51117,42 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-18",
       "Artículo 18. Iniciación e instrucción del procedimiento"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-169",
+      "Artículo 169. Ruina legal."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title9",
+      "art-122",
+      "Artículo 122. Pliego de cargos y audiencia al interesad"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title10",
+      "art-178",
+      "Artículo 178. Normas específicas sobre la iniciación e "
+    ],
+    [
+      "BOE-A-2026-9799",
+      "title5",
+      "art-38",
+      "Artículo 38. Modificación en las circunstancias económi"
+    ],
+    [
+      "BOE-A-2026-9799",
+      "title5",
+      "art-41",
+      "Artículo 41. Disposiciones comunes a los procedimientos"
+    ],
+    [
+      "BOE-A-2026-9799",
+      "title6",
+      "art-60",
+      "Artículo 60. Trámite de audiencia."
     ]
   ],
   "justificase": [
@@ -52001,6 +52295,36 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-21",
       "Artículo 21. De las limitaciones de la venta y del cons"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-5",
+      "Artículo 5. Capital social mínimo."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-56",
+      "Artículo 56. Espacios y zonas de juego, deportivas y re"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-61",
+      "Artículo 61. Minorías culturales."
+    ],
+    [
+      "BOE-A-2023-10640",
+      "title3",
+      "art-40",
+      "Artículo 40. Medidas de participación en la infancia, a"
+    ],
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-32",
+      "Artículo 32. Protección de las personas jóvenes LGTBI."
     ]
   ],
   "juridic": [
@@ -52015,6 +52339,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-43",
       "Artículo 43. El Consell Jurídic Consultiu."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title1",
+      "art-9",
+      "Artículo 9. Límites a que están sujetos los derechos de"
     ]
   ],
   "justifico": [
@@ -54447,6 +54777,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2009-7196",
+      "title2",
+      "art-7",
+      "Artículo 7. Participación de las Cortes de Aragón."
     ]
   ],
   "juro": [
@@ -54517,6 +54853,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-18",
       "Artículo 18. Deberes de los colegiados."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title6",
+      "art-84",
+      "Artículo 84. Deberes."
     ]
   ],
   "justificarla": [
@@ -54769,6 +55111,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-425-2",
       "Artículo 425-2. Pluralidad de sustitutos."
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title1",
+      "art-4",
+      "Artículo 4. Deducciones autonómicas."
+    ],
+    [
+      "BOE-A-2018-3361",
+      "title3",
+      "art-34",
+      "Artículo 34. Toma de posesión y elecciones de segundo g"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-124",
+      "Artículo 124. Personas menores de edad embarazadas o co"
     ]
   ],
   "juzgar": [
@@ -55797,6 +56157,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-62",
       "Artículo 62. Espacios libres y equipamientos de sistema"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-71",
+      "Artículo 71. Asentamientos en suelo rústico."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title9",
+      "art-121",
+      "Artículo 121. Instrucción del expediente."
     ]
   ],
   "jurados": [
@@ -56445,6 +56817,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-13",
       "Artículo 13. Anotaciones registrales ordinarias."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title2",
+      "art-8",
+      "Artículo 8. La consellera o conseller competente en mat"
     ]
   ],
   "juzgada": [
@@ -57349,6 +57727,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-30",
       "Artículo 30. Garantía del derecho a la cultura, el ocio"
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title2",
+      "art-20",
+      "Artículo 20. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-67",
+      "Artículo 67. Derecho al juego."
     ]
   ],
   "justos": [
@@ -58579,6 +58969,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-35",
       "Artículo 35. Procedimientos de seguimiento y detección "
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-57",
+      "Artículo 57. Derechos en la atención sanitaria."
     ]
   ],
   "jugados": [
@@ -59315,6 +59711,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title2",
+      "art-18",
+      "Artículo 18. Calendario de domingos y otros días festiv"
     ]
   ],
   "jubile": [
@@ -59911,6 +60313,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-4",
       "Artículo 4. Procedimiento general."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-27",
+      "Artículo 27. Obligaciones de los titulares."
     ]
   ],
   "juantegui": [
@@ -60135,6 +60543,58 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-52",
       "Artículo 52. Recursos y reclamaciones."
+    ]
+  ],
+  "jurisdiccio": [
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-42",
+      "Artículo 42. Supuestos."
+    ]
+  ],
+  "juntaex": [
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-192",
+      "Artículo 192. Autorización autonómica de las ECUs."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-193",
+      "Artículo 193. Modificación de las condiciones de la aut"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-194",
+      "Artículo 194. Suspensión de la autorización."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-196",
+      "Artículo 196. Registro de entidades de certificación ur"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-205",
+      "Artículo 205. Memoria anual."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-206",
+      "Artículo 206. Régimen económico."
+    ],
+    [
+      "BOE-A-2018-3001",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ]
 };

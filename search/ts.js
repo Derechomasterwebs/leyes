@@ -15,6 +15,12 @@ window.BOE_SEARCH_SHARDS["ts"] = {
       "title4",
       "art-48",
       "Art. 48. Manipulación."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "tsl": [
@@ -57,6 +63,60 @@ window.BOE_SEARCH_SHARDS["ts"] = {
       "title4",
       "art-346-bis",
       "Artículo 346 bis Exenciones."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title3",
+      "art-19",
+      "Artículo 19. Documentos de identificación y acreditació"
+    ]
+  ],
+  "tshrh": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "ts0006": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-12",
+      "Artículo 29.1-12 Cuota íntegra por otros conceptos."
+    ]
+  ],
+  "ts0003": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-12",
+      "Artículo 29.1-12 Cuota íntegra por otros conceptos."
+    ]
+  ],
+  "ts0005": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-12",
+      "Artículo 29.1-12 Cuota íntegra por otros conceptos."
+    ]
+  ],
+  "ts0004": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-12",
+      "Artículo 29.1-12 Cuota íntegra por otros conceptos."
+    ]
+  ],
+  "ts0002": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-12",
+      "Artículo 29.1-12 Cuota íntegra por otros conceptos."
     ]
   ]
 };

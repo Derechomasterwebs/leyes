@@ -5071,6 +5071,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-3",
       "Artículo 3. Derecho a la verdad."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title15",
+      "art-15-5",
+      "Artículo 15.1-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title4",
+      "art-53",
+      "Artículo 53. Principios del sistema de selección."
     ]
   ],
   "bolsa": [
@@ -5793,6 +5805,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-48",
       "Artículo 48. Selección del personal funcionario interin"
+    ],
+    [
+      "BOE-A-2018-98",
+      "title3",
+      "art-41-bis",
+      "Artículo 41 bis. Personal funcionario interino."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title10",
+      "art-173",
+      "Artículo 173. Sanciones."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title10",
+      "art-174",
+      "Artículo 174. Relación entre las faltas y las sanciones"
     ]
   ],
   "bolsas": [
@@ -8475,6 +8505,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-86",
       "Artículo 86. Pobreza energética y vulnerabilidad económ"
+    ],
+    [
+      "BOE-A-2026-9799",
+      "title2",
+      "art-12",
+      "Artículo 12. Derechos de las personas destinatarias de "
     ]
   ],
   "botanicos": [
@@ -8561,6 +8597,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-6",
       "Artículo 6. Clasificación."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title2",
+      "art-12",
+      "Artículo 12. Clasificación."
     ]
   ],
   "botella": [
@@ -9279,6 +9321,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-93",
       "Artículo 93. Efectos en estudios de impacto y normas de"
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title1",
+      "art-3",
+      "Artículo 3. Montes o terrenos forestales."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title9",
+      "art-94",
+      "Artículo 94. Disposiciones generales."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title9",
+      "art-98",
+      "Artículo 98. Dimensiones del índice de protección."
     ]
   ],
   "botanica": [
@@ -10601,6 +10661,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-14",
       "Artículo 14. Precarga de datos en los formularios elect"
+    ],
+    [
+      "BOE-A-2022-7004",
+      "title9",
+      "art-44",
+      "Artículo 44. Elaboración de la disposición normativa."
+    ],
+    [
+      "BOE-A-2018-3001",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento de coordinación intersectoria"
     ]
   ],
   "bonificara": [
@@ -10681,6 +10753,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-77",
       "Artículo 77. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title3",
+      "art-26",
+      "Artículo 26. Ayudas y subvenciones."
     ]
   ],
   "bombeo": [
@@ -11193,6 +11271,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title7",
       "art-176",
       "Artículo 176. Alcance del dominio público."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title20",
+      "art-20-4",
+      "Artículo 20.1-4 Cuota íntegra."
     ]
   ],
   "bonald": [
@@ -11413,6 +11497,48 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-251",
       "Artículo 251. Hecho imponible."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-23",
+      "Artículo 29.3-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title2",
+      "art-33",
+      "Artículo 33. Autorización de botiquines."
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title2",
+      "art-34",
+      "Artículo 34. Vinculación de los botiquines."
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title2",
+      "art-37",
+      "Artículo 37. Requisitos de los botiquines."
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title2",
+      "art-39",
+      "Artículo 39. Cierre de botiquines."
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title2",
+      "art-51",
+      "Artículo 51. Atención farmacéutica veterinaria."
     ]
   ],
   "bocas": [
@@ -11909,6 +12035,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-28",
       "Artículo 28. Programa de fomento del empleo para el año"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title9",
+      "art-94",
+      "Artículo 94. Sanciones."
     ]
   ],
   "bomberos": [
@@ -12619,6 +12751,78 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-2423",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación de la Agencia Valenciana de Seguri"
+    ],
+    [
+      "BOE-A-2017-2423",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2017-2423",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2017-2423",
+      "title2",
+      "art-5",
+      "Artículo 5. Órganos."
+    ],
+    [
+      "BOE-A-2017-2423",
+      "title2",
+      "art-6",
+      "Artículo 6. Composición del Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title5",
+      "art-32",
+      "Artículo 32. Servicios esenciales."
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title5",
+      "art-36",
+      "Artículo 36. Los bomberos voluntarios."
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title5",
+      "art-37",
+      "Artículo 37. El Servicio de Bomberos Forestales."
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title5",
+      "art-41",
+      "Artículo 41. Servicios complementarios."
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title5",
+      "art-42",
+      "Artículo 42. Los bomberos de empresa."
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title7",
+      "art-59",
+      "Artículo 59. El Servicio de Bomberos Forestales."
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title11",
+      "art-76",
+      "Artículo 76. Infracciones leves."
     ]
   ],
   "borde": [
@@ -13089,6 +13293,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-86",
       "Artículo 86. Áreas de Desarrollo Rural."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title13",
+      "art-13-7",
+      "Artículo 13.1-7 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title3",
+      "art-75",
+      "Artículo 75. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title3",
+      "art-78",
+      "Artículo 78. Limitaciones específicas a la edificación."
     ]
   ],
   "bombas": [
@@ -13877,6 +14099,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-30",
       "Artículo 30. Energía hidroeléctrica."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
     ]
   ],
   "bombeos": [
@@ -14233,6 +14461,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-54",
       "Artículo 54."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title2",
+      "art-17",
+      "Artículo 17. Informes finales de las intervenciones."
     ]
   ],
   "bovino": [
@@ -14613,6 +14847,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-60",
       "Artículo 60. Planes Zoosanitarios Cinegéticos."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-30",
+      "Artículo 3.7-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title4",
+      "art-54",
+      "Artículo 54. Distancias de seguridad sanitaria."
     ]
   ],
   "bonn": [
@@ -14979,6 +15225,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title11",
       "art-209",
       "Artículo 209. Modificación de la 18/2001 (Orientación a"
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-30",
+      "Artículo 30. Régimen urbanístico."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title5",
+      "art-63",
+      "Artículo 63. Concepto."
     ]
   ],
   "bolsos": [
@@ -15797,6 +16055,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
     ]
   ],
   "bonifica": [
@@ -17105,6 +17375,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-39",
       "Artículo 39. Parámetros físicos y ambientales."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-71",
+      "Artículo 71. Asentamientos en suelo rústico."
     ]
   ],
   "bordillo": [
@@ -17327,6 +17603,30 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title7",
       "art-562-8",
       "Artículo 562-8. Usos especiales."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title2",
+      "art-15",
+      "Artículo 15. Zonas Protectoras."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title9",
+      "art-97",
+      "Artículo 97. Índice de protección."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title9",
+      "art-98",
+      "Artículo 98. Dimensiones del índice de protección."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title9",
+      "art-99",
+      "Artículo 99. Modificación del índice de protección."
     ]
   ],
   "bombeadas": [
@@ -17529,6 +17829,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
     ]
   ],
   "botas": [
@@ -17945,6 +18251,66 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-253",
       "Artículo 253. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title1",
+      "art-7",
+      "Artículo 7. Concursos y exposiciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-23",
+      "Artículo 29.3-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title2",
+      "art-20",
+      "Artículo 20. Municipios y otras entidades locales."
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title2",
+      "art-31",
+      "Artículo 31. Cierre de las oficinas de farmacia."
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title2",
+      "art-33",
+      "Artículo 33. Autorización de botiquines."
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title2",
+      "art-35",
+      "Artículo 35. Dispensación de medicamentos."
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title2",
+      "art-36",
+      "Artículo 36. Procedimiento de autorización."
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title2",
+      "art-37",
+      "Artículo 37. Requisitos de los botiquines."
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title2",
+      "art-38",
+      "Artículo 38. Horarios."
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title2",
+      "art-39",
+      "Artículo 39. Cierre de botiquines."
     ]
   ],
   "borrado": [
@@ -18769,6 +19135,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-30",
+      "Artículo 3.7-5 Cuota íntegra."
     ]
   ],
   "bozal": [
@@ -19043,6 +19415,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-2",
       "Artículo 2. Importe de la bonificación."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-76",
+      "Artículo 76. Coeficientes de homogeneización de usos y "
     ]
   ],
   "bombon": [
@@ -19205,6 +19583,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-128",
       "Artículo 128. Modificación de la tasa por la habilitaci"
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title7",
+      "art-59",
+      "Artículo 59. El Servicio de Bomberos Forestales."
     ]
   ],
   "bompus": [
@@ -20017,6 +20401,86 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-20",
       "Artículo 20. El suelo urbanizable."
+    ]
+  ],
+  "boracion": [
+    [
+      "BOE-A-2006-1246",
+      "title1",
+      "art-12",
+      "Artículo 12. Cooperación y colaboración administrativa."
+    ]
+  ],
+  "borico": [
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
+    ]
+  ],
+  "bous": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-6",
+      "Artículo 29.1-6 Responsables."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title2",
+      "art-7",
+      "Artículo 7. Autorizaciones competencia de la Administra"
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title3",
+      "art-32",
+      "Artículo 32. Obligaciones de los destinatarios."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title4",
+      "art-51",
+      "Artículo 51. Infracciones graves."
+    ]
+  ],
+  "bordetella": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "botulinica": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-23",
+      "Artículo 29.3-5 Cuota íntegra."
+    ]
+  ],
+  "botulinum": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "bosquetes": [
+    [
+      "BOE-A-1995-19108",
+      "title1",
+      "art-4",
+      "Artículo 4. Exclusiones."
     ]
   ]
 };

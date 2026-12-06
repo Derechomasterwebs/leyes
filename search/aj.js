@@ -4001,6 +4001,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title6",
       "art-228",
       "Artículo 228. Procedimiento para autorizar construccion"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-142",
+      "Artículo 142. El régimen de las edificaciones, construc"
+    ],
+    [
+      "BOE-A-2018-98",
+      "title4",
+      "art-52",
+      "Artículo 52. Participación en los procesos de selección"
     ]
   ],
   "ajena": [
@@ -11031,6 +11043,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title4",
       "art-36",
       "Artículo 36. Derechos de las personas deportistas."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title8",
+      "art-123",
+      "Artículo 123. Evaluación."
     ]
   ],
   "ajustandose": [
@@ -11867,6 +11885,42 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title4",
       "art-63",
       "Artículo 63. Organismos modificados genéticamente."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-65",
+      "Artículo 65. Financiaciones que no integran Capital soc"
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title6",
+      "art-47",
+      "Artículo 47. Normas específicas de intervención en bien"
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title6",
+      "art-53",
+      "Artículo 53. Planes especiales de protección en bienes "
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-148",
+      "Artículo 148. Licencias de división del suelo y de las "
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-31",
+      "Artículo 31. Promoción y protección de los derechos en "
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title5",
+      "art-87",
+      "Artículo 87. Concepto, régimen general y principios de "
     ]
   ],
   "ajusten": [
@@ -15669,6 +15723,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title7",
       "art-96",
       "Artículo 96. Concepto."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title5",
+      "art-63",
+      "Artículo 63. Concepto."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-74",
+      "Artículo 74. Bienes del patrimonio etnográfico."
     ]
   ],
   "ajustaren": [
@@ -16213,6 +16279,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title4",
       "art-30",
       "Artículo 30. Suspensión de la tramitación: desistimient"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-41",
+      "Artículo 41. Los administradores: Naturaleza y competen"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-42",
+      "Artículo 42. Ejercicio de la representación."
     ]
   ],
   "ajonjoli": [
@@ -16267,6 +16345,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title5",
       "art-65",
       "Artículo 65. Planes parciales urbanísticos."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-86",
+      "Artículo 86. Gastos de urbanización"
     ]
   ],
   "ajustadores": [

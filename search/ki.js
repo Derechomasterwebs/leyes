@@ -3189,6 +3189,18 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title2",
       "art-26",
       "Artículo 26. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-12",
+      "Artículo 29.1-12 Cuota íntegra por otros conceptos."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-12",
+      "Artículo 12. Planes de movilidad de nuevas áreas genera"
     ]
   ],
   "kilotoneladas": [
@@ -3365,6 +3377,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title6",
       "art-21",
       "Artículo 21. Manteca de palma."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
     ]
   ],
   "kilo": [
@@ -3425,6 +3443,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title2",
       "art-10",
       "Artículo 10. Informe de inspección."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-12",
+      "Artículo 29.1-12 Cuota íntegra por otros conceptos."
     ]
   ],
   "kit": [
@@ -3439,6 +3463,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
     ]
   ],
   "kilohercio": [
@@ -3497,6 +3527,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title4",
       "art-60",
       "Artículo 60. Exoneración del pago."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title13",
+      "art-13-7",
+      "Artículo 13.1-7 Cuota íntegra."
     ]
   ],
   "kilometrica": [
@@ -3565,6 +3601,30 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title1",
       "art-1-2",
       "Artículo 1. Banda de frecuencias y canalización."
+    ]
+  ],
+  "kinasa": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "kinyoun": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "kir": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
     ]
   ]
 };

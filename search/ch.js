@@ -361,6 +361,18 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title4",
       "art-90",
       "Artículo 90. Medios de cobro y pago."
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title1",
+      "art-4",
+      "Artículo 4. Deducciones autonómicas."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title3",
+      "art-74",
+      "Artículo 74. Ingresos y medios de pago."
     ]
   ],
   "cheques": [
@@ -1063,6 +1075,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-1986-24334",
+      "title1",
+      "art-12-bis",
+      "Artículo 12 bis. Devoluciones a agricultores y transpor"
     ]
   ],
   "chinchillas": [
@@ -2223,6 +2241,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title5",
       "art-109",
       "Artículo 109. Frases obligatorias."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "chera": [
@@ -2269,6 +2293,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title8",
+      "art-8",
+      "Artículo 8.1-1 Hecho imponible."
     ]
   ],
   "chiva": [
@@ -3015,6 +3045,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title2",
       "art-6",
       "Artículo 6. Clasificación."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-74",
+      "Artículo 74. Bienes del patrimonio etnográfico."
     ]
   ],
   "chequeos": [
@@ -3637,6 +3673,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title4",
       "art-13",
       "Artículo 13. Criterios objetivos de otorgamiento, ponde"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
     ]
   ],
   "chlor": [
@@ -4045,6 +4087,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title5",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title6",
+      "art-72",
+      "Artículo 72. Limitaciones."
     ]
   ],
   "chacinerias": [
@@ -4067,6 +4115,30 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title6",
       "art-38",
       "Artículo 38. Sistema multicanal de interacción y atenci"
+    ]
+  ],
+  "chlamydofila": [
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-30",
+      "Artículo 3.7-5 Cuota íntegra."
+    ]
+  ],
+  "chlamydia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "chagas": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
     ]
   ]
 };

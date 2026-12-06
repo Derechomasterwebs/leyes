@@ -4202,5 +4202,83 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "art-226",
       "Artículo 226. Modificación del Decreto ley 1/2009 (Orde"
     ]
+  ],
+  "joc": [
+    [
+      "BOE-A-2018-1870",
+      "title23",
+      "art-23-4",
+      "Artículo 23.1-4 Cuota íntegra."
+    ]
+  ],
+  "jones": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "jocosa": [
+    [
+      "BOE-A-2010-19046",
+      "title6",
+      "art-55",
+      "Artículo 55. Mal uso de «1·1·2 Comunitat Valenciana»."
+    ]
+  ],
+  "jocosas": [
+    [
+      "BOE-A-2010-19046",
+      "title6",
+      "art-55",
+      "Artículo 55. Mal uso de «1·1·2 Comunitat Valenciana»."
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title11",
+      "art-75",
+      "Artículo 75. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title11",
+      "art-76",
+      "Artículo 76. Infracciones leves."
+    ]
+  ],
+  "jove": [
+    [
+      "BOE-A-2026-9799",
+      "title2",
+      "art-12",
+      "Artículo 12. Derechos de las personas destinatarias de "
+    ]
+  ],
+  "jocs": [
+    [
+      "BOE-A-2011-6874",
+      "title3",
+      "art-15",
+      "Artículo 15. Medidas de protección a los deportistas en"
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title4",
+      "art-31",
+      "Artículo 31. Los Jocs Esportius de la Comunitat Valenci"
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title4",
+      "art-32",
+      "Artículo 32. Las campañas de promoción deportiva."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title5",
+      "art-71",
+      "Artículo 71. Concepto."
+    ]
   ]
 };

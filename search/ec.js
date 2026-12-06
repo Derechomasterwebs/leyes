@@ -3633,6 +3633,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-50",
       "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title3",
+      "art-39",
+      "Artículo 39. Cartera de prestaciones del Sistema Públic"
+    ],
+    [
+      "BOE-A-2026-9799",
+      "title9",
+      "art-77",
+      "Artículo 77. Evaluación y seguimiento."
     ]
   ],
   "economicas": [
@@ -8183,6 +8195,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-57",
       "Artículo 57. Mapa de Servicios Sociales de la Región de"
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title2",
+      "art-25",
+      "Artículo 25. Espacios vulnerables."
     ]
   ],
   "eco": [
@@ -8781,6 +8799,24 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-57",
       "Artículo 57. Marco y criterios de protección."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title5",
+      "art-56",
+      "Artículo 56. Principio general."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title6",
+      "art-66",
+      "Artículo 66. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title4",
+      "art-79",
+      "Artículo 79. Promoción y protección de la calidad."
     ]
   ],
   "ecologicos": [
@@ -9935,6 +9971,24 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-25",
       "Artículo 25. Subastas y transmisiones de la propiedad."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title1",
+      "art-7",
+      "Artículo 7. Colaboración con la Iglesia Católica y otra"
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-29",
+      "Artículo 29. Límites a la transmisión."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title1",
+      "art-10",
+      "Artículo 10. Colaboración con la Iglesia Católica y otr"
     ]
   ],
   "eclesiastica": [
@@ -9985,6 +10039,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-30",
       "Artículo 30. Instrucción y tramitación."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title2",
+      "art-13",
+      "Artículo 13. Procedimiento de declaración."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title2",
+      "art-17",
+      "Artículo 17. Procedimiento de declaración."
     ]
   ],
   "ecologico": [
@@ -11065,6 +11131,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title6",
       "art-72",
       "Artículo 72. Intervenciones en bienes muebles."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title1",
+      "art-7",
+      "Artículo 7. Colaboración con la Iglesia Católica y otra"
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title1",
+      "art-10",
+      "Artículo 10. Colaboración con la Iglesia Católica y otr"
     ]
   ],
   "economato": [
@@ -11261,6 +11339,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-33",
       "Artículo 33. Declaración de los Espacios Naturales Prot"
+    ],
+    [
+      "BOE-A-2021-21113",
+      "title1",
+      "art-6",
+      "Artículo 6. Composición y funcionamiento de la Mesa de "
     ]
   ],
   "ecodiseno": [
@@ -11821,6 +11905,90 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title5",
       "art-35",
       "Artículo 35. Actualización de las Tasas."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-189",
+      "Artículo 189. Concepto de entidades de certificación ur"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-190",
+      "Artículo 190. Actuación colaborativa de las entidades d"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-192",
+      "Artículo 192. Autorización autonómica de las ECUs."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-194",
+      "Artículo 194. Suspensión de la autorización."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-196",
+      "Artículo 196. Registro de entidades de certificación ur"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-197",
+      "Artículo 197. Protección de datos de carácter personal."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-198",
+      "Artículo 198. Funcionamiento de las ECUs."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-199",
+      "Artículo 199. Actas, informes y certificados emitidos p"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-201",
+      "Artículo 201. Colaboración de las personas interesadas."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-203",
+      "Artículo 203. Régimen de personal y medios materiales d"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-204",
+      "Artículo 204. Régimen de incompatibilidades."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-205",
+      "Artículo 205. Memoria anual."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-206",
+      "Artículo 206. Régimen económico."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-212",
+      "Artículo 212. Competencia y procedimiento sancionador."
     ]
   ],
   "ecorregimenes": [
@@ -12763,6 +12931,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title5",
       "art-66",
       "Artículo 66. Infracciones."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title7",
+      "art-74",
+      "Artículo 74. Principios generales."
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title1",
+      "art-4",
+      "Artículo 4. Deducciones autonómicas."
     ]
   ],
   "ecr": [
@@ -14919,6 +15099,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-19",
       "Artículo 19. Beneficiarios de las ayudas."
+    ],
+    [
+      "BOE-A-2022-13726",
+      "title3",
+      "art-13",
+      "Artículo 13. Formación necesaria para el ejercicio de l"
     ]
   ],
   "echarle": [
@@ -15105,6 +15291,120 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-55",
       "Artículo 55. Reglas de congruencia a efectos de cobertu"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-190",
+      "Artículo 190. Actuación colaborativa de las entidades d"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-191",
+      "Artículo 191. Alcance de la intervención de ECUs."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-192",
+      "Artículo 192. Autorización autonómica de las ECUs."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-193",
+      "Artículo 193. Modificación de las condiciones de la aut"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-197",
+      "Artículo 197. Protección de datos de carácter personal."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-198",
+      "Artículo 198. Funcionamiento de las ECUs."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-199",
+      "Artículo 199. Actas, informes y certificados emitidos p"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-200",
+      "Artículo 200. Comunicación e información de las ECUs co"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-201",
+      "Artículo 201. Colaboración de las personas interesadas."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-202",
+      "Artículo 202. Responsabilidad de las ECUs."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-203",
+      "Artículo 203. Régimen de personal y medios materiales d"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-204",
+      "Artículo 204. Régimen de incompatibilidades."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-206",
+      "Artículo 206. Régimen económico."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-207",
+      "Artículo 207. Comprobación e inspección."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-208",
+      "Artículo 208. Facultades de los inspectores."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-209",
+      "Artículo 209. Planes de inspección."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-210",
+      "Artículo 210. Auditorías de calidad."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-211",
+      "Artículo 211. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-212",
+      "Artículo 212. Competencia y procedimiento sancionador."
     ]
   ],
   "ecah": [
@@ -15199,6 +15499,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de las explotaciones avícolas"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "ecuanimidad": [
@@ -15363,6 +15669,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-6",
       "Artículo 6. Entidades colaboradoras de la Administració"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "ecsa": [
@@ -15803,6 +16115,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title30",
+      "art-30-11",
+      "Artículo 30.3-1 Hecho imponible."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title30",
+      "art-30-13",
+      "Artículo 30.3-3 Cuota íntegra."
     ]
   ],
   "ecoculturales": [
@@ -15839,6 +16163,110 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-55",
       "Artículo 55. Planes Especiales."
+    ]
+  ],
+  "ecn42": [
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
+    ]
+  ],
+  "ectopico": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ]
+  ],
+  "ecmo": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ]
+  ],
+  "ecodirigida": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "ecaf": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "ectopica": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "ecobroncoscopia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "ecopotenciador": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "ecoendoscopia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "ecografica": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "ecografia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "ecocardiografia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "ecocistografia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ]
 };

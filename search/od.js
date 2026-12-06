@@ -699,6 +699,78 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title5",
       "art-119",
       "Artículo 119. Infracciones."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title7",
+      "art-53",
+      "Artículo 53. Infracciones."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title3",
+      "art-35",
+      "Artículo 35. Asociación de municipios."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-31",
+      "Artículo 31. Promoción y protección de los derechos en "
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-33",
+      "Artículo 33. Publicidad dirigida a niños, niñas o adole"
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title2",
+      "art-17",
+      "Artículo 17. Funciones de la atención primaria."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title2",
+      "art-18",
+      "Artículo 18. Servicios de atención primaria."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title3",
+      "art-36",
+      "Artículo 36. Prestaciones profesionales."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-38",
+      "Artículo 38. Espai de la Memòria i Llibertat."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-41",
+      "Artículo 41. Atención a las víctimas."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-42",
+      "Artículo 42. Formación de los cuerpos de seguridad y em"
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title7",
+      "art-108",
+      "Artículo 108. Infracciones muy graves."
     ]
   ],
   "odontologo": [
@@ -1081,6 +1153,24 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title7",
       "art-80",
       "Artículo 80. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-9",
+      "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title1",
+      "art-7",
+      "Artículo 7. Régimen de incompatibilidades."
     ]
   ],
   "ods": [
@@ -1297,6 +1387,14 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title4",
       "art-15",
       "Artículo 15. Funciones de la Oficina de Salud Bucodenta"
+    ]
+  ],
+  "odontoestomatologia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ]
 };

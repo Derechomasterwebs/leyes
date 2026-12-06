@@ -126,5 +126,19 @@ window.BOE_SEARCH_SHARDS["aq"] = {
       "art-75",
       "Artículo 75. Agencia de Calidad y Evaluación Sanitarias"
     ]
+  ],
+  "aque": [
+    [
+      "BOE-A-2006-1246",
+      "title2",
+      "art-15",
+      "Artículo 15. Autorizaciones municipales de espectáculos"
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-34",
+      "Artículo 34. Horario de los establecimientos."
+    ]
   ]
 };

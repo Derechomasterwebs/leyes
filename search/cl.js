@@ -523,6 +523,36 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-88",
       "Artículo 88. Plan General de Ordenación Urbana de los p"
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title6",
+      "art-101",
+      "Artículo 101. Clasificación y promoción de las ferias c"
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title5",
+      "art-37",
+      "Artículo 37. Protección del patrimonio cultural en el p"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title2",
+      "art-8",
+      "Artículo 8. La consellera o conseller competente en mat"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title4",
+      "art-30",
+      "Artículo 30. Agrupación profesional funcionarial de la "
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title4",
+      "art-45",
+      "Artículo 45. Puestos de trabajo de naturaleza laboral."
     ]
   ],
   "clasificacion": [
@@ -2581,6 +2611,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-20",
       "Artículo 20. El suelo urbanizable."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title2",
+      "art-12",
+      "Artículo 12. Clasificación."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title4",
+      "art-55",
+      "Artículo 55. Concepto."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title2",
+      "art-16",
+      "Artículo 16. Categorías de los bienes muebles."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title4",
+      "art-41",
+      "Artículo 41. Creación, modificación y supresión de pues"
     ]
   ],
   "clausulas": [
@@ -16863,6 +16917,48 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-30",
       "Artículo 30. Ámbitos de participación."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title5",
+      "art-60",
+      "Artículo 60. Constitución."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title5",
+      "art-65",
+      "Artículo 65. Órganos de gobierno y representación."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title8",
+      "art-124",
+      "Artículo 124. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title8",
+      "art-125",
+      "Artículo 125. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title8",
+      "art-139",
+      "Artículo 139. Extinción de la responsabilidad."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title8",
+      "art-145",
+      "Artículo 145. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title8",
+      "art-173",
+      "Artículo 173. Incompatibilidades y causas de abstención"
     ]
   ],
   "climatica": [
@@ -17303,6 +17399,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title8",
       "art-125",
       "Artículo 125. Modificación del Decreto-ley 14/2020, de "
+    ],
+    [
+      "BOE-A-2021-21113",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-21113",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Decreto-ley 16/2019, de 26"
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title3",
+      "art-72",
+      "Artículo 72. Paradas de transporte público."
     ]
   ],
   "claramente": [
@@ -18609,6 +18723,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-19",
       "Artículo 19. Conservación y destrucción de los datos am"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-30",
+      "Artículo 3.7-5 Cuota íntegra."
     ]
   ],
   "clave": [
@@ -19657,6 +19777,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-48",
       "Artículo 48. Estabilidad costera."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title13",
+      "art-13-6",
+      "Artículo 13.1-6 Base liquidable."
     ]
   ],
   "claras": [
@@ -20663,6 +20789,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-39",
       "Artículo 39. Deportistas de alto rendimiento de Andaluc"
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title6",
+      "art-101",
+      "Artículo 101. Clasificación y promoción de las ferias c"
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title2",
+      "art-37",
+      "Artículo 37. Estructura de los estados de gastos de los"
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title2",
+      "art-38",
+      "Artículo 38. Estructura de los estados de ingresos de l"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title4",
+      "art-57",
+      "Artículo 57. Registro de Personal de la Administración "
     ]
   ],
   "clemencia": [
@@ -22917,6 +23067,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-18",
       "Artículo 18. Clases de suelo."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title4",
+      "art-35",
+      "Artículo 35. Clasificación del personal laboral."
     ]
   ],
   "claros": [
@@ -23525,6 +23681,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-14",
       "Artículo 14. Limitaciones al derecho de acceso al entor"
+    ],
+    [
+      "BOE-A-2011-6650",
+      "title7",
+      "art-49",
+      "Artículo 49. Mecanismos de intervención."
+    ],
+    [
+      "BOE-A-2018-16344",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento de concesión de autorizacione"
     ]
   ],
   "claro": [
@@ -24391,6 +24559,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-6",
       "Artículo 6. Lenguaje claro."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-147",
+      "Artículo 147. El procedimiento general de otorgamiento "
     ]
   ],
   "clinicos": [
@@ -25673,6 +25847,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-44",
       "Artículo 44. Hecho imponible."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title22",
+      "art-22-6",
+      "Artículo 22.1-6 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title36",
+      "art-35-12",
+      "Artículo 35.1-6 [sic] Cuota íntegra."
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title1",
+      "art-4",
+      "Artículo 4. Deducciones autonómicas."
     ]
   ],
   "clinicas": [
@@ -27505,6 +27697,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-3",
       "Artículo 3. Ejercicio del alto cargo."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title6",
+      "art-98",
+      "Artículo 98. Principios de actuación."
     ]
   ],
   "clima": [
@@ -29909,6 +30107,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-34",
       "Artículo 34. El Consejo de Dirección."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title6",
+      "art-66",
+      "Artículo 66. Disposiciones generales."
     ]
   ],
   "climaticamente": [
@@ -30895,6 +31099,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-20",
       "Artículo 20. Tipología del deporte."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title3",
+      "art-16",
+      "Artículo 16. Concepto y clases de personal empleado púb"
     ]
   ],
   "clasifiquen": [
@@ -31077,6 +31287,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title7",
       "art-21",
       "Artículo 21. El Sistema de Empleo de la Comunidad Autón"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-50",
+      "Artículo 3.11-4. Cuota íntegramente."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title4",
+      "art-88",
+      "Artículo 88. Endeudamiento del sector público instrumen"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title4",
+      "art-31",
+      "Artículo 31. Grupos de clasificación profesional."
     ]
   ],
   "clasifique": [
@@ -31271,6 +31499,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-20",
       "Artículo 20. El suelo urbanizable."
+    ],
+    [
+      "BOE-A-2018-16341",
+      "title6",
+      "art-32",
+      "Artículo 32. Funcionarios con habilitación de carácter "
     ]
   ],
   "climaticos": [
@@ -32007,6 +32241,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "clones": [
@@ -32323,6 +32569,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-51",
       "Artículo 51. De la Atención Sanitaria Urgente."
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title1",
+      "art-3",
+      "Artículo 3. Medios de transporte."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title6",
+      "art-70",
+      "Artículo 70. Zonas de Actuación Urgente."
     ]
   ],
   "clarificar": [
@@ -32379,6 +32637,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-119",
       "Artículo 119. Tipos de medidas de corrección del mercad"
+    ],
+    [
+      "BOE-A-2018-98",
+      "title4",
+      "art-65",
+      "Artículo 65. Sistema de provisión."
     ]
   ],
   "cluster": [
@@ -32537,6 +32801,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-1",
       "Artículo 1. Ampliación del accionariado de la Compañía "
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
     ]
   ],
   "clic": [
@@ -32813,6 +33083,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-16",
       "Artículo 16. Contenido y formalización documental del P"
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title5",
+      "art-98",
+      "Artículo 98. Contenido de las ordenanzas."
     ]
   ],
   "clon": [
@@ -33049,6 +33325,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-50",
       "Artículo 50. Responsabilidad."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title2",
+      "art-10",
+      "Artículo 10. Procedimiento para las actividades de loca"
     ]
   ],
   "clausurar": [
@@ -33081,6 +33363,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title7",
       "art-65",
       "Artículo 65. Clausura de actividades."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title4",
+      "art-45",
+      "Artículo 45. Autoridades competentes."
     ]
   ],
   "clasicos": [
@@ -33591,6 +33879,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "cl50": [
@@ -33677,6 +33971,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-8",
       "Artículo 8. Derecho básico de alimentación de niños y n"
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
     ]
   ],
   "clemente": [
@@ -33717,6 +34017,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-11",
       "Artículo 11. Materias primas y otros ingredientes."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
     ]
   ],
   "clausure": [
@@ -34361,6 +34667,36 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-13",
       "Artículo 13. Infracciones cometidas por jugadores y vis"
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title4",
+      "art-64",
+      "Artículo 64. Productos clandestinos."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title4",
+      "art-65",
+      "Artículo 65. Producción y distribución de medicamentos "
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title4",
+      "art-66",
+      "Artículo 66. Utilización de medicamentos veterinarios."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title4",
+      "art-67",
+      "Artículo 67. Control de productos zoosanitarios."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title7",
+      "art-133",
+      "Artículo 133. Comprobación."
     ]
   ],
   "cl2006m": [
@@ -34969,6 +35305,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-8",
       "Artículo 8. Características de los productos terminados"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
     ]
   ],
   "clasificatorias": [
@@ -35001,6 +35343,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-32",
       "Artículo 32. Medidas de prevención."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "clarificadora": [
@@ -35009,6 +35357,44 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-90",
       "Artículo 90. Elaboración."
+    ]
+  ],
+  "clau": [
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-49",
+      "Artículo 49. Infracciones muy graves."
+    ]
+  ],
+  "cloropicrina": [
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
+    ]
+  ],
+  "clostridium": [
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-30",
+      "Artículo 3.7-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "cloracetato": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ]
 };

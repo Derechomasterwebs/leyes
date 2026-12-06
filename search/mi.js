@@ -2821,6 +2821,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-66",
       "Artículo 66. Evaluación del desempeño."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title8",
+      "art-137",
+      "Artículo 137. Evaluación del desempeño."
     ]
   ],
   "millas": [
@@ -12787,6 +12793,36 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-57",
       "Artículo 57. Régimen de sanciones."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-192",
+      "Artículo 192. Autorización autonómica de las ECUs."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-202",
+      "Artículo 202. Responsabilidad de las ECUs."
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title2",
+      "art-13",
+      "Artículo 13. Transmisiones patrimoniales onerosas."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title10",
+      "art-160",
+      "Artículo 160. Órganos competentes."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title10",
+      "art-171",
+      "Artículo 171. Régimen de abonos a cuenta, pagos anticip"
     ]
   ],
   "mientras": [
@@ -15573,6 +15609,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-5",
       "Artículo 5. Prioridades."
+    ],
+    [
+      "BOE-A-2009-442",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido de los planes de integración."
     ]
   ],
   "migratoria": [
@@ -16039,6 +16081,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-29",
       "Artículo 29. Modificación de la Ley 3/2003, de 13 de fe"
+    ],
+    [
+      "BOE-A-2009-442",
+      "title4",
+      "art-34",
+      "Artículo 34. Objetivos."
     ]
   ],
   "micromodulos": [
@@ -23005,6 +23053,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-12",
       "Artículo 12. Aprovechamientos mineros en áreas protegid"
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-78",
+      "Artículo 78. Bienes del patrimonio industrial."
     ]
   ],
   "minerales": [
@@ -25875,6 +25929,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios inspiradores y fines de la orden"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-65",
+      "Artículo 65. Deberes y limitaciones de las personas pro"
     ]
   ],
   "mixtos": [
@@ -26531,6 +26591,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-102",
       "Artículo 102. Creación de la tasa por el acceso a las i"
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title2",
+      "art-13",
+      "Artículo 13. Transmisiones patrimoniales onerosas."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title2",
+      "art-40",
+      "Artículo 40. Compromisos de gasto de carácter plurianua"
     ]
   ],
   "mixta": [
@@ -28035,6 +28107,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-43",
       "Artículo 43. Planes parciales."
+    ],
+    [
+      "BOE-A-1993-31103",
+      "title1",
+      "art-2",
+      "Artículo 2. Glosario de términos."
     ]
   ],
   "minoraran": [
@@ -28451,6 +28529,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-32",
       "Artículo 32. Deducciones autonómicas a aplicar sobre la"
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title2",
+      "art-49",
+      "Artículo 49. Transferencias de crédito."
     ]
   ],
   "minusvalias": [
@@ -31249,6 +31333,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title20",
+      "art-20-4",
+      "Artículo 20.1-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-146",
+      "Artículo 146. Licencia de obras de edificación, constru"
     ]
   ],
   "minusvalia": [
@@ -32231,6 +32327,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-94",
       "Artículo 94. Cooperativas de interés social."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title2",
+      "art-5",
+      "Artículo 5. Determinación de las víctimas."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-61",
+      "Artículo 61. Minorías culturales."
     ]
   ],
   "microfilmes": [
@@ -32519,6 +32627,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title20",
+      "art-20-4",
+      "Artículo 20.1-4 Cuota íntegra."
     ]
   ],
   "minoraciones": [
@@ -32773,6 +32893,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-20",
       "Artículo 20. Recursos económicos."
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title1",
+      "art-4",
+      "Artículo 4. Deducciones autonómicas."
     ]
   ],
   "milesimas": [
@@ -35339,6 +35465,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-42",
       "Artículo 42. El Comité Econòmic i Social."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title3",
+      "art-39",
+      "Artículo 39. Cartera de prestaciones del Sistema Públic"
+    ],
+    [
+      "BOE-A-2026-9799",
+      "title9",
+      "art-77",
+      "Artículo 77. Evaluación y seguimiento."
     ]
   ],
   "misiones": [
@@ -36507,6 +36645,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-14",
       "Artículo 14. Evaluación médica de la capacidad para el "
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-31",
+      "Artículo 3.7-6 Cuota líquida."
+    ],
+    [
+      "BOE-A-2026-9799",
+      "title4",
+      "art-23",
+      "Artículo 23. Cuantía de la prestación económica."
     ]
   ],
   "migracion": [
@@ -36959,6 +37109,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-22",
       "Artículo 22. Corredores Ecológicos y de Biodiversidad."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-23",
+      "Artículo 29.3-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title2",
+      "art-17",
+      "Artículo 17. Funciones de la atención primaria."
     ]
   ],
   "minoria": [
@@ -37549,6 +37711,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-93",
       "Artículo 93. Derechos de los niños, niñas y adolescente"
+    ],
+    [
+      "BOE-A-2021-13685",
+      "title2",
+      "art-17",
+      "Artículo 17. Pago de las prestaciones."
     ]
   ],
   "miras": [
@@ -39135,6 +39303,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title8",
       "art-124",
       "Artículo 124. Modificación de la Ley 2/2012, de 14 de j"
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones generales."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title6",
+      "art-93",
+      "Artículo 93. Fines de la actuación pública."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title26",
+      "art-26-11",
+      "Artículo 26.2-5 Cuota líquida."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title26",
+      "art-26-16",
+      "Artículo 26.3-5 Cuota líquida."
     ]
   ],
   "miento": [
@@ -39155,6 +39347,78 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-8",
       "Artículo 8. Hecho imponible."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias municipales."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title1",
+      "art-13",
+      "Artículo 13. Comisión de Espectáculos Públicos de Aragó"
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title2",
+      "art-17",
+      "Artículo 17. Licencia municipal de funcionamiento."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title2",
+      "art-18",
+      "Artículo 18. Modificaciones."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title2",
+      "art-21",
+      "Artículo 21. Otras licencias municipales."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-26",
+      "Artículo 26. Derecho de admisión."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-38",
+      "Artículo 38. Venta de entradas."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-39",
+      "Artículo 39. Actividad inspectora y de control."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-43",
+      "Artículo 43. Contenido."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-52",
+      "Artículo 52. Graduación."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-54",
+      "Artículo 54. Infracciones penales."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-56",
+      "Artículo 56. Medidas provisionales."
     ]
   ],
   "mis": [
@@ -39181,6 +39445,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-98",
       "Artículo 98. Atribuciones de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias municipales."
     ]
   ],
   "mitigar": [
@@ -39987,6 +40257,42 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-181",
       "Artículo 181. Contenido del proyecto de intervención so"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-10",
+      "Artículo 10. Criterios de ordenación sostenible."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-71",
+      "Artículo 71. Asentamientos en suelo rústico."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-63",
+      "Artículo 63. Derecho a una vivienda digna."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-90",
+      "Artículo 90. Derechos específicos de niños, niñas y ado"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-101",
+      "Artículo 101. Intervención en la situación de riesgo."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-158",
+      "Artículo 158. Derecho a conocer los orígenes biológicos"
     ]
   ],
   "minimamente": [
@@ -40653,6 +40959,36 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidades y atribuciones de la actividad "
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title3",
+      "art-29",
+      "Artículo 29. Objetivos de la ordenación comercial."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title4",
+      "art-45",
+      "Artículo 45. Autorización."
+    ],
+    [
+      "BOE-A-2021-526",
+      "title2",
+      "art-16",
+      "Artículo 16. Contenido de la autorización ambiental uni"
+    ],
+    [
+      "BOE-A-2021-526",
+      "title2",
+      "art-43",
+      "Artículo 43. Contenido de la licencia."
+    ],
+    [
+      "BOE-A-2021-526",
+      "title4",
+      "art-70",
+      "Artículo 70. Medidas de aseguramiento."
     ]
   ],
   "microrredes": [
@@ -41511,6 +41847,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-162",
       "Artículo 162. Aprobación de los Estatutos y constitució"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "minorando": [
@@ -41645,6 +41987,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-229",
       "Artículo 229."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title5",
+      "art-5-6",
+      "Artículo 5.1-6 Cuota íntegra."
     ]
   ],
   "milla": [
@@ -42067,6 +42415,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-11",
       "Artículo 11. Retribuciones del personal funcionario."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title2",
+      "art-49",
+      "Artículo 49. Transferencias de crédito."
     ]
   ],
   "miradores": [
@@ -42275,6 +42629,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-64",
       "Artículo 64. Tipos tributarios y cuotas fijas."
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title2",
+      "art-10",
+      "Artículo 10. Reducciones en transmisiones mortis causa."
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title2",
+      "art-10-bis",
+      "Artículo 10 bis. Reducciones en transmisiones inter viv"
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title2",
+      "art-19",
+      "Artículo 19. Ambientación y amenización musical."
     ]
   ],
   "microbuses": [
@@ -44013,6 +44385,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-153",
       "Artículo 153. Tarifas."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title13",
+      "art-13-7",
+      "Artículo 13.1-7 Cuota íntegra."
     ]
   ],
   "mililitro": [
@@ -44957,6 +45335,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3-bis",
       "Artículo 3 bis. Deducción por gastos de guardería."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title13",
+      "art-13-6",
+      "Artículo 13.1-6 Base liquidable."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title3",
+      "art-86",
+      "Artículo 86. Logística urbana."
+    ],
+    [
+      "BOE-A-2026-9799",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-9799",
+      "title4",
+      "art-23",
+      "Artículo 23. Cuantía de la prestación económica."
     ]
   ],
   "miercoles": [
@@ -45967,6 +46369,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-96",
       "Artículo 96. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title3",
+      "art-32",
+      "Artículo 32. Normas para el tratamiento de la actividad"
+    ],
+    [
+      "BOE-A-2021-526",
+      "title4",
+      "art-88",
+      "Artículo 88. Graduación de las sanciones."
     ]
   ],
   "minimizados": [
@@ -46385,6 +46799,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-30",
+      "Artículo 3.7-5 Cuota íntegra."
     ]
   ],
   "mitiguen": [
@@ -46559,6 +46979,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-64",
       "Artículo 64. Investigación, desarrollo e innovación."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title3",
+      "art-104",
+      "Artículo 104. Sujetos, objeto y ámbito."
     ]
   ],
   "minimizaran": [
@@ -46803,6 +47229,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-13",
       "Artículo 13. Transformaciones físicas."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title3",
+      "art-50",
+      "Artículo 50. Buenas prácticas en la gestión sanitaria, "
     ]
   ],
   "mimeticas": [
@@ -46823,6 +47255,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-33",
       "Artículo 33. Criterios de intervención en inmuebles."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-43",
+      "Artículo 43. Criterios generales de intervención sobre "
     ]
   ],
   "mitades": [
@@ -47399,6 +47837,36 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-108",
       "Artículo 108. Personas extranjeras y derechos LGTBI."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title4",
+      "art-59",
+      "Artículo 59. Condiciones materiales y funcionales."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title4",
+      "art-66",
+      "Artículo 66. Personal profesional del área de servicios"
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title4",
+      "art-67",
+      "Artículo 67. Equipo de profesionales del Departamento d"
+    ],
+    [
+      "BOE-A-2009-442",
+      "title3",
+      "art-15",
+      "Artículo 15. Oficinas Pangea de atención a personas mig"
+    ],
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-40",
+      "Artículo 40. Atención a las personas LGTBI refugiadas y"
     ]
   ],
   "mitos": [
@@ -47877,6 +48345,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-12",
       "Artículo 12. Aprovechamientos mineros en áreas protegid"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title20",
+      "art-20-4",
+      "Artículo 20.1-4 Cuota íntegra."
     ]
   ],
   "mino": [
@@ -48193,6 +48667,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-122",
       "Artículo 122. Principios contables públicos."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title7",
+      "art-127",
+      "Artículo 127. Principios contables públicos."
     ]
   ],
   "mitigarlos": [
@@ -48311,6 +48791,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-45",
       "Artículo 45. Impulso y promoción de acciones de la econ"
+    ],
+    [
+      "BOE-A-2009-442",
+      "title4",
+      "art-46",
+      "Artículo 46. Del codesarrollo."
     ]
   ],
   "midan": [
@@ -48361,6 +48847,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-5",
       "Artículo 5. Contrato de los peajes de acceso."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title4",
+      "art-26",
+      "Artículo 26. Sistema de Información en Salud Pública de"
     ]
   ],
   "microeconomicos": [
@@ -48639,6 +49131,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-48",
       "Artículo 48. Departamento de atención al cliente y defe"
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title2",
+      "art-17",
+      "Artículo 17. Licencia municipal de funcionamiento."
     ]
   ],
   "minimis": [
@@ -49685,6 +50189,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-38",
       "Artículo 38. Balizamiento de los artes menores."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title1",
+      "art-7",
+      "Artículo 7. Autorizaciones y licencias."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-29",
+      "Artículo 29. Derechos del público."
     ]
   ],
   "migajas": [
@@ -49761,6 +50277,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-105",
       "Artículo 105. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-23",
+      "Artículo 29.3-5 Cuota íntegra."
     ]
   ],
   "microorganismos": [
@@ -50063,6 +50591,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-124",
       "Artículo 124. Tasa por la realización de análisis de la"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-23",
+      "Artículo 29.3-5 Cuota íntegra."
     ]
   ],
   "migas": [
@@ -50509,6 +51049,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-105",
       "Artículo 105. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-30",
+      "Artículo 3.7-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "minen": [
@@ -50549,6 +51101,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos de las setas comercializadas."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "microchip": [
@@ -51031,6 +51589,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-286",
       "Artículo 286. Cuota tributaria de la tasa por controles"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title4",
+      "art-76",
+      "Artículo 76. Establecimientos de primera transformación"
     ]
   ],
   "microbios": [
@@ -51105,6 +51675,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-23",
+      "Artículo 29.3-5 Cuota íntegra."
     ]
   ],
   "minimizara": [
@@ -51251,6 +51827,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-14",
       "Artículo 14. Autocontroles."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-23",
+      "Artículo 29.3-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title4",
+      "art-24",
+      "Artículo 24. Red Valenciana de Vigilancia en Salud Públ"
     ]
   ],
   "microcredencial": [
@@ -51279,6 +51867,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-8-bis",
       "Artículo 8 bis. Dirección General de Promoción de la Me"
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title2",
+      "art-5",
+      "Artículo 5. Determinación de las víctimas."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title3",
+      "art-23",
+      "Artículo 23. Reparación por trabajos forzados y/o priva"
     ]
   ],
   "microbiano": [
@@ -52045,6 +52645,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "micronutriente": [
@@ -52123,6 +52729,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-34",
       "Artículo 34. Infracciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "microbiologicamente": [
@@ -52331,6 +52943,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-16",
       "Artículo 16. Tecnologías admisibles en el SET."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "minorandolo": [
@@ -52917,6 +53535,42 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-16",
       "Artículo 16. Procuradores no ejercientes."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencias autonómicas."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias municipales."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-27",
+      "Artículo 27. Obligaciones de los titulares."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-31",
+      "Artículo 31. Obligaciones del público."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-52",
+      "Artículo 52. Graduación."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-53",
+      "Artículo 53. Competencias."
     ]
   ],
   "minal": [
@@ -52947,6 +53601,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-104",
       "Artículo 104. Tasas."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title5",
+      "art-65",
+      "Artículo 65. Órganos de gobierno y representación."
     ]
   ],
   "militarizacion": [
@@ -53185,6 +53845,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "minimizarse": [
@@ -53829,6 +54495,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-3",
       "Artículo 3. Técnicas que dan lugar a una modificación g"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "minilla": [
@@ -54151,6 +54823,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title5",
+      "art-44",
+      "Artículo 44. Fomento de la actividad asociativa."
     ]
   ],
   "mios": [
@@ -54249,6 +54927,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-105",
       "Artículo 105. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-30",
+      "Artículo 3.7-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "micropymes": [
@@ -54293,6 +54983,318 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-66",
       "Artículo 66. Infracciones."
+    ]
+  ],
+  "minante": [
+    [
+      "BOE-A-2006-1246",
+      "title2",
+      "art-19",
+      "Artículo 19. Incumplimiento."
+    ]
+  ],
+  "mien": [
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-54",
+      "Artículo 54. Infracciones penales."
+    ]
+  ],
+  "microplaca": [
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-30",
+      "Artículo 3.7-5 Cuota íntegra."
+    ]
+  ],
+  "micologico": [
+    [
+      "BOE-A-2018-1870",
+      "title26",
+      "art-26-5",
+      "Artículo 26.1-5 Cuota íntegra."
+    ]
+  ],
+  "miocardiopatia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ]
+  ],
+  "migrana": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ]
+  ],
+  "miocardio": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ]
+  ],
+  "mieloma": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ]
+  ],
+  "micoplasma": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "mitsuda": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "mitocondriales": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "miocardica": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "miccional": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "mibi": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "microscopico": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "microparticulas": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "milicurio": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "mibg": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "mieloperoxidasa": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "miomatoso": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "microalbumina": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "mielograma": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "microsatelites": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "microsomales": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "mitral": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "mielina": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "microglobulina": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "mioglobina": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "minutado": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "miopatia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "milicurios": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "mielotc": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "mielografia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "miniseq": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "micotoxinas": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-23",
+      "Artículo 29.3-5 Cuota íntegra."
+    ]
+  ],
+  "milicianos": [
+    [
+      "BOE-A-2019-1936",
+      "title2",
+      "art-7",
+      "Artículo 7. Reglamentación de las intervenciones en fos"
+    ]
+  ],
+  "mitjans": [
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-31",
+      "Artículo 31. Promoción y protección de los derechos en "
+    ]
+  ],
+  "microfinancieras": [
+    [
+      "BOE-A-2009-442",
+      "title4",
+      "art-46",
+      "Artículo 46. Del codesarrollo."
+    ]
+  ],
+  "micropene": [
+    [
+      "BOE-A-2019-281",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ]
 };

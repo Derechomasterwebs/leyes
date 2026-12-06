@@ -6925,6 +6925,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title8",
       "art-111",
       "Artículo 111. Infracciones leves."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title6",
+      "art-70",
+      "Artículo 70. Zonas de Actuación Urgente."
     ]
   ],
   "dato": [
@@ -11195,6 +11201,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-32",
       "Artículo 32. Deducciones autonómicas a aplicar sobre la"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-58",
+      "Artículo 58. Capital social."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title8",
+      "art-137",
+      "Artículo 137. Evaluación del desempeño."
     ]
   ],
   "dada": [
@@ -12471,6 +12489,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-49",
       "Artículo 49. Actuaciones preventivas en el ámbito sanit"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title6",
+      "art-177",
+      "Artículo 177. Colaboración con el ministerio fiscal."
     ]
   ],
   "danoso": [
@@ -13279,6 +13303,72 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-32",
       "Artículo 32. Deducciones autonómicas a aplicar sobre la"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title14",
+      "art-14-2",
+      "Artículo 14.1-2 Exenciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title14",
+      "art-14-5",
+      "Artículo 14.1-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title14",
+      "art-14-8",
+      "Artículo 14.2-1 Hecho imponible."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title14",
+      "art-14-12",
+      "Artículo 14.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title14",
+      "art-14-14",
+      "Artículo 14.2-7 Especialidades."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title14",
+      "art-14-31",
+      "Artículo 14.5-3 Devengo y exigibilidad."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title14",
+      "art-14-33",
+      "Artículo 14.5-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title14",
+      "art-14-35",
+      "Artículo 14.5-7 Especialidades."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title2",
+      "art-17",
+      "Artículo 17. Categorías de los bienes inmateriales."
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title1",
+      "art-4",
+      "Artículo 4. Deducciones autonómicas."
+    ],
+    [
+      "BOE-A-2022-13726",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "darsele": [
@@ -14817,6 +14907,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-66",
       "Artículo 66. Infracciones."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-52",
+      "Artículo 52. Deberes del personal de los centros, servi"
     ]
   ],
   "dacion": [
@@ -15161,6 +15263,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-27",
       "Artículo 27. Bonificaciones de la cuota tributaria en l"
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title7",
+      "art-80",
+      "Artículo 80. Pago con bienes culturales."
     ]
   ],
   "danosa": [
@@ -17015,6 +17123,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-44",
       "Artículo 44. Deberes relativos al ámbito escolar."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title4",
+      "art-102",
+      "Artículo 102. Otras infracciones."
     ]
   ],
   "danada": [
@@ -17229,6 +17343,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-64",
       "Artículo 64. Criterios generales."
+    ],
+    [
+      "BOE-A-2021-526",
+      "title4",
+      "art-90",
+      "Artículo 90. Obligación de reponer el medio ambiente af"
     ]
   ],
   "damasquinados": [
@@ -17431,6 +17551,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title7",
       "art-67",
       "Artículo 67. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title4",
+      "art-29",
+      "Artículo 29. Comarcas forestales."
     ]
   ],
   "dades": [
@@ -17445,6 +17571,30 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-29",
       "Artículo 29. Devengo."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title1",
+      "art-13",
+      "Artículo 13. Comisión de Espectáculos Públicos de Aragó"
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-39",
+      "Artículo 39. Actividad inspectora y de control."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-48",
+      "Artículo 48. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-53",
+      "Artículo 53. Competencias."
     ]
   ],
   "danadas": [
@@ -17543,6 +17693,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-64",
       "Artículo 64. Criterios generales."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title6",
+      "art-70",
+      "Artículo 70. Zonas de Actuación Urgente."
     ]
   ],
   "data": [
@@ -17833,6 +17989,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-11",
       "Artículo 11. Aplicación y solicitud de la exención de l"
+    ],
+    [
+      "BOE-A-1986-24334",
+      "title1",
+      "art-9-bis",
+      "Artículo 9 bis. Régimen especial del gasóleo industrial"
     ]
   ],
   "daten": [
@@ -18341,6 +18503,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title9",
       "art-217",
       "Artículo 217."
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title1",
+      "art-11",
+      "Artículo 11. Centros de recogida."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-55",
+      "Artículo 55. Derecho a conocer el entorno."
     ]
   ],
   "datado": [
@@ -18363,6 +18537,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-15",
       "Artículo 15. Peculiaridades en la conducción de vehícul"
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-61",
+      "Artículo 61. Autorización de obras o actuaciones en yac"
     ]
   ],
   "danan": [
@@ -18763,6 +18943,30 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title8",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-37",
+      "Artículo 37. Entradas."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-42",
+      "Artículo 42. Supuestos."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-45",
+      "Artículo 45. Competencias."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-51",
+      "Artículo 51. Sanciones."
     ]
   ],
   "dakar": [
@@ -19507,6 +19711,66 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-124",
       "Artículo 124. Tasa por la realización de análisis de la"
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title1",
+      "art-8",
+      "Artículo 8. Seguros."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias municipales."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-26",
+      "Artículo 26. Derecho de admisión."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-39",
+      "Artículo 39. Actividad inspectora y de control."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-41",
+      "Artículo 41. Subsanación."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-44",
+      "Artículo 44. Procedimiento."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-48",
+      "Artículo 48. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-56",
+      "Artículo 56. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-23",
+      "Artículo 29.3-5 Cuota íntegra."
     ]
   ],
   "datacion": [
@@ -19577,6 +19841,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title8",
       "art-267",
       "Artículo 267. Modificación de la cubierta vegetal."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-70",
+      "Artículo 70. Protección frente a prácticas deportivas d"
     ]
   ],
   "dasometricas": [
@@ -19639,6 +19909,46 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-74",
       "Artículo 74. Obligación de reponer y responsabilidad pa"
+    ]
+  ],
+  "dantes": [
+    [
+      "BOE-A-2006-1246",
+      "title2",
+      "art-16",
+      "Artículo 16. Licencias municipales."
+    ]
+  ],
+  "davinci": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ]
+  ],
+  "dat": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "dacriocistografia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "dalk": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
     ]
   ]
 };

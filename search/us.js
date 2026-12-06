@@ -2123,6 +2123,42 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-15",
       "Artículo 15. Requisitos."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title3",
+      "art-113",
+      "Artículo 113. Del régimen económico."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title3",
+      "art-119",
+      "Artículo 119. Del régimen económico."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title1",
+      "art-3",
+      "Artículo 3. Calificación y compatibilidad de actividade"
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title3",
+      "art-71",
+      "Artículo 71. Adecuación del viario para su uso por el t"
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title4",
+      "art-83",
+      "Artículo 83. Formalización de operaciones."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title5",
+      "art-90",
+      "Artículo 90. Competencias en el otorgamiento de avales."
     ]
   ],
   "uso": [
@@ -5269,6 +5305,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-20",
       "Artículo 20. Uso de armas."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title3",
+      "art-71",
+      "Artículo 71. Adecuación del viario para su uso por el t"
     ]
   ],
   "usados": [
@@ -7435,6 +7477,30 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-20",
       "Artículo 20. Uso de armas."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-31",
+      "Artículo 31. Obligaciones del público."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title3",
+      "art-32",
+      "Artículo 32. Obligaciones de los destinatarios."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title4",
+      "art-51",
+      "Artículo 51. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title6",
+      "art-99",
+      "Artículo 99. Obligaciones."
     ]
   ],
   "usando": [
@@ -8885,6 +8951,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-43",
       "Artículo 43. Eficiencia energética en el alumbrado exte"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title6",
+      "art-66",
+      "Artículo 66. Condiciones de publicidad."
     ]
   ],
   "usuaria": [
@@ -10095,6 +10173,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title13",
+      "art-13-4",
+      "Artículo 13.1-4 Contribuyentes."
     ]
   ],
   "usufructuario": [
@@ -10763,6 +10847,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title7",
       "art-561-16",
       "Artículo 561-16. Extinción."
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title2",
+      "art-12-ter",
+      "Artículo 12 ter. Plazos de presentación."
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title2",
+      "art-14-ter",
+      "Artículo 14 ter. Plazos de presentación."
     ]
   ],
   "usufructos": [
@@ -11405,6 +11501,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title3",
+      "art-18",
+      "Artículo 18. Plan nacional para la erradicación del ami"
     ]
   ],
   "usual": [
@@ -12221,6 +12323,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "art-56",
       "Artículo 56. Pasadores de las Cruces del Mérito Militar"
+    ],
+    [
+      "BOE-A-2009-7196",
+      "title3",
+      "art-14",
+      "Artículo 14. Naturaleza de los dictámenes."
     ]
   ],
   "usurarios": [
@@ -12455,6 +12563,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "art-48",
       "Artículo 48. Base imponible y métodos de determinación."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-42",
+      "Artículo 42. Notificación de situaciones de desprotecci"
     ]
   ],
   "usb": [
@@ -13061,6 +13175,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title7",
       "art-561-16",
       "Artículo 561-16. Extinción."
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title1",
+      "art-4",
+      "Artículo 4. Deducciones autonómicas."
     ]
   ],
   "usarlo": [
@@ -13239,6 +13359,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title10",
       "art-127",
       "Artículo 127. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title8",
+      "art-124",
+      "Artículo 124. Infracciones muy graves."
     ]
   ],
   "usurpados": [
@@ -13897,6 +14023,14 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title10",
       "art-195",
       "Artículo 195. Modificación del texto refundido de la Le"
+    ]
+  ],
+  "usmia": [
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-39",
+      "Artículo 39. Salud mental."
     ]
   ]
 };

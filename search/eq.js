@@ -5863,6 +5863,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-199",
+      "Artículo 199. Actas, informes y certificados emitidos p"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title6",
+      "art-91",
+      "Artículo 91. Retribuciones del personal funcionario en "
     ]
   ],
   "equidad": [
@@ -6821,6 +6833,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-20-bis",
       "Artículo 20 bis. Desempeño de cargos académicos en la U"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title12",
+      "art-12-5",
+      "Artículo 12.1-5 Base imponible."
     ]
   ],
   "equivalgan": [
@@ -7071,6 +7089,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-32",
       "Artículo 32. Representación."
+    ],
+    [
+      "BOE-A-2021-526",
+      "title2",
+      "art-50",
+      "Artículo 50. Autorizaciones Ambientales sectoriales del"
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title2",
+      "art-16",
+      "Artículo 16. Licencias municipales."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title4",
+      "art-4-7",
+      "Artículo 4.1-7 Determinación de la carga contaminante d"
     ]
   ],
   "eqar": [
@@ -8487,6 +8523,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-95",
       "Artículo 95. Protección de las familias e infancias LGT"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title1",
+      "art-4-quater",
+      "Artículo 4 quater."
+    ],
+    [
+      "BOE-A-2009-442",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido de los planes de integración."
     ]
   ],
   "equivalentes": [
@@ -9727,6 +9775,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-33",
       "Artículo 33. Impuesto sobre viviendas vacías."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title4",
+      "art-108",
+      "Artículo 108. Procedimiento sancionador y medidas provi"
     ]
   ],
   "equipajes": [
@@ -11821,6 +11875,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-115",
       "Artículo 115. Interés público de la cooperación. Princi"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales y fines de la ordenaci"
+    ],
+    [
+      "BOE-A-2018-16341",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y naturaleza jurídica de las manco"
     ]
   ],
   "equilibrio": [
@@ -13983,6 +14049,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-102",
       "Artículo 102. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-43",
+      "Artículo 43. Derecho a la educación."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title7",
+      "art-107",
+      "Artículo 107. Financiación de personal."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title7",
+      "art-108",
+      "Artículo 108. Financiación de prestaciones."
     ]
   ],
   "equiparada": [
@@ -14331,6 +14415,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-123",
       "Artículo 123. Modificación de la tasa por actividades d"
+    ],
+    [
+      "BOE-A-1986-24334",
+      "title1",
+      "art-12-bis",
+      "Artículo 12 bis. Devoluciones a agricultores y transpor"
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title6",
+      "art-122",
+      "Artículo 122. Laboratorios de diagnóstico."
     ]
   ],
   "equivalent": [
@@ -15509,6 +15605,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title9",
       "art-70",
       "Artículo 70. Plazo de presentación de las declaraciones"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title4",
+      "art-35",
+      "Artículo 35. Clasificación del personal laboral."
     ]
   ],
   "equiparado": [
@@ -16401,6 +16503,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-28",
       "Artículo 28. Universidades e investigación."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-52",
+      "Artículo 52. Catálogo."
     ]
   ],
   "equitativos": [
@@ -17085,6 +17193,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-44",
       "Artículo 44. Tipo impositivo general en la modalidad de"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title3",
+      "art-107",
+      "Artículo 107. Régimen de prestación de trabajo y sucesi"
+    ],
+    [
+      "BOE-A-2022-13726",
+      "title3",
+      "art-13",
+      "Artículo 13. Formación necesaria para el ejercicio de l"
+    ],
+    [
+      "BOE-A-2022-13726",
+      "title3",
+      "art-14",
+      "Artículo 14. Formación necesaria para el ejercicio de l"
     ]
   ],
   "equiparadas": [
@@ -17247,6 +17373,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-51",
       "Artículo 51. Apoyo al sector agrícola, ganadero y fores"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title14",
+      "art-14-13",
+      "Artículo 14.2-6 Cuota líquida."
     ]
   ],
   "equipaje": [
@@ -17973,6 +18105,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-79",
       "Artículo 79. Establecimientos comerciales detallistas."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-57",
+      "Artículo 57. Derechos en la atención sanitaria."
     ]
   ],
   "equipar": [
@@ -18463,6 +18601,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title14",
       "art-60",
       "Artículo 60. Elecciones de los órganos colegiales."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title2",
+      "art-24",
+      "Artículo 24. Condiciones de la oferta."
     ]
   ],
   "equivaldria": [
@@ -18515,6 +18659,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-3",
+      "Artículo 3. Denominación."
     ]
   ],
   "equivoco": [
@@ -18967,6 +19117,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-57",
       "Artículo 57. Marco y criterios de protección."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title2",
+      "art-11",
+      "Artículo 11. Montes de Utilidad Pública."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title2",
+      "art-14",
+      "Artículo 14. Montes Protectores."
     ]
   ],
   "equivalga": [
@@ -19123,6 +19285,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title7",
       "art-209",
       "Artículo 209. Derechos de las personas menores de edad "
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias administrativas."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-9",
+      "Artículo 9. Concepto y tipos."
     ]
   ],
   "equivalen": [
@@ -19215,6 +19389,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-7",
       "Artículo 7. Medios personales y materiales."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title3",
+      "art-13",
+      "Artículo 13. Departamentos de salud."
     ]
   ],
   "equinoccial": [
@@ -20195,6 +20375,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-283",
       "Artículo 283. Cuota tributaria de la tasa por inspecció"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-30",
+      "Artículo 3.7-5 Cuota íntegra."
     ]
   ],
   "equidistribucion": [
@@ -20515,6 +20701,48 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-118",
       "Artículo 118. Tramitación y adjudicación de programas d"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones legales."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-72",
+      "Artículo 72. Derechos y deberes de las personas propiet"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-74",
+      "Artículo 74. Derechos y deberes de las personas propiet"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-76",
+      "Artículo 76. Coeficientes de homogeneización de usos y "
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-93",
+      "Artículo 93. Unidad de Actuación Integral."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-101",
+      "Artículo 101. Actuación simplificada de nueva urbanizac"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-153",
+      "Artículo 153. Licencias en supuestos de interés general"
     ]
   ],
   "equitativamente": [
@@ -21051,6 +21279,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-30",
+      "Artículo 3.7-5 Cuota íntegra."
     ]
   ],
   "equinas": [
@@ -21647,6 +21881,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-1",
       "Artículo 1. Concepto y ámbito de los incentivos regiona"
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title3",
+      "art-32",
+      "Artículo 32. Normas para el tratamiento de la actividad"
     ]
   ],
   "equipamien": [
@@ -21695,6 +21935,14 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-150",
       "Artículo 150. Actuaciones aisladas en el suelo urbano."
+    ]
+  ],
+  "equidistancias": [
+    [
+      "BOE-A-1998-17351",
+      "title2",
+      "art-24",
+      "Artículo 24. Ámbito de influencia."
     ]
   ]
 };

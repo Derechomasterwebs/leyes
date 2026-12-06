@@ -2561,6 +2561,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title10",
       "art-117",
       "Artículo 117. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-10",
+      "Artículo 10. Criterios de ordenación sostenible."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title5",
+      "art-58",
+      "Artículo 58. Disolución."
     ]
   ],
   "lugares": [
@@ -4385,6 +4397,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
     ]
   ],
   "lunes": [
@@ -4549,6 +4567,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-123",
       "Artículo 123. Modificación de la tasa por actividades d"
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title2",
+      "art-18",
+      "Artículo 18. Calendario de domingos y otros días festiv"
     ]
   ],
   "lucrativos": [
@@ -5759,6 +5783,30 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-156",
       "Artículo 156. Actuaciones en casos de traslados y reten"
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title6",
+      "art-63",
+      "Artículo 63. Restauración hidrológico-forestal."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title2",
+      "art-16",
+      "Artículo 16. Obligaciones."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-12",
+      "Artículo 12. Atención a víctimas de violencia por LGTBI"
+    ],
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-24",
+      "Artículo 24. Actuaciones específicas en los centros edu"
     ]
   ],
   "lugano": [
@@ -6213,6 +6261,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-29",
       "Artículo 29. Deberes de las personas propietarias de su"
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title1",
+      "art-14",
+      "Artículo 14. Otras asociaciones."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "lubricantes": [
@@ -7367,6 +7433,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-32",
       "Artículo 32. Deducciones autonómicas a aplicar sobre la"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-17",
+      "Artículo 17. Directrices de Ordenación Territorial."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-168",
+      "Artículo 168. Órdenes de ejecución."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title3",
+      "art-44",
+      "Artículo 44. Condiciones generales de bienestar."
     ]
   ],
   "lucrativas": [
@@ -7705,6 +7789,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-48",
       "Artículo 48. Incapacidades, prohibiciones e incompatibi"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-48",
+      "Artículo 48. Incapacidades e incompatibilidades."
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title2",
+      "art-10-bis",
+      "Artículo 10 bis. Reducciones en transmisiones inter viv"
     ]
   ],
   "luminica": [
@@ -7749,6 +7845,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-79",
       "Artículo 79. Normas comunes."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-10",
+      "Artículo 10. Criterios de ordenación sostenible."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-65",
+      "Artículo 65. Deberes y limitaciones de las personas pro"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-164",
+      "Artículo 164. El procedimiento de comunicación previa."
     ]
   ],
   "lucrativamente": [
@@ -8221,6 +8335,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title5",
       "art-66",
       "Artículo 66. Infracciones."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title4",
+      "art-51",
+      "Artículo 51. Infracciones graves."
     ]
   ],
   "lucernarios": [
@@ -8503,6 +8623,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-4",
       "Artículo 4. Clasificación de Bienes de Interés Turístic"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-60",
+      "Artículo 60. Empobrecimiento infantil."
     ]
   ],
   "ludicas": [
@@ -8589,6 +8715,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title5",
       "art-59",
       "Artículo 59. Bienes muebles de carácter etnológico."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-66",
+      "Artículo 66. Derechos en relación al tiempo libre."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title3",
+      "art-36",
+      "Artículo 36. Prestaciones profesionales."
     ]
   ],
   "lujo": [
@@ -8869,6 +9007,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title4",
       "art-80",
       "Artículo 80. Acceso a las actividades de ocio educativo"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-66",
+      "Artículo 66. Derechos en relación al tiempo libre."
     ]
   ],
   "lusitania": [
@@ -9175,6 +9319,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-39",
       "Artículo 39. Imposición de las condecoraciones de la Me"
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title3",
+      "art-20",
+      "Artículo 20. Reconocimiento de las víctimas."
     ]
   ],
   "ludico": [
@@ -9255,6 +9405,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2022-13726",
+      "title2",
+      "art-7",
+      "Artículo 7. Monitor deportivo o monitora deportiva."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title6",
+      "art-83",
+      "Artículo 83. Tipología de las instalaciones deportivas "
     ]
   ],
   "lumbreras": [
@@ -10349,6 +10511,54 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title9",
       "art-165",
       "Artículo 165. Muerte o extinción de las personas respon"
+    ]
+  ],
+  "luga": [
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-27",
+      "Artículo 27. Obligaciones de los titulares."
+    ]
+  ],
+  "luxacion": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ]
+  ],
+  "luteinizante": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "lupico": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "lutropina": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "ludopatas": [
+    [
+      "BOE-A-2015-1239",
+      "title6",
+      "art-76",
+      "Artículo 76. Otros trastornos adictivos."
     ]
   ]
 };

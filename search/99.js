@@ -8,5 +8,21 @@ window.BOE_SEARCH_SHARDS["99"] = {
       "art-31-11",
       "Artículo 31. Definición del registro de zonas protegida"
     ]
+  ],
+  "99mtc": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "99m": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
   ]
 };

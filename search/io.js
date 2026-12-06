@@ -1053,6 +1053,12 @@ window.BOE_SEARCH_SHARDS["io"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "iocales": [
@@ -1123,6 +1129,22 @@ window.BOE_SEARCH_SHARDS["io"] = {
       "title3",
       "art-2",
       "Artículo 2. Definiciones y denominación."
+    ]
+  ],
+  "iontoforesis": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "ionico": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ]
 };

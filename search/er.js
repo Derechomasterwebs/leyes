@@ -3139,6 +3139,66 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-31",
       "Artículo 31. Derechos y deberes de las personas propiet"
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title2",
+      "art-11",
+      "Artículo 11. Montes de Utilidad Pública."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title2",
+      "art-14",
+      "Artículo 14. Montes Protectores."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title2",
+      "art-15",
+      "Artículo 15. Zonas Protectoras."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title4",
+      "art-28",
+      "Artículo 28. Ámbito, alcance y contenido."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title5",
+      "art-41",
+      "Artículo 41. Plan de Conservación de Suelos."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title6",
+      "art-63",
+      "Artículo 63. Restauración hidrológico-forestal."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title6",
+      "art-65",
+      "Artículo 65. Zonas de Especial Interés Hidrológico-Fore"
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title6",
+      "art-69",
+      "Artículo 69. Consorcios y Convenios de reforestación y/"
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title6",
+      "art-70",
+      "Artículo 70. Zonas de Actuación Urgente."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-65",
+      "Artículo 65. Deberes y limitaciones de las personas pro"
     ]
   ],
   "erradicar": [
@@ -3597,6 +3657,42 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title9",
       "art-110",
       "Artículo 110. Comisión Andaluza contra la Violencia, el"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title1",
+      "art-4-sexies",
+      "Artículo 4 sexies. Actuaciones en salud mental."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title2",
+      "art-16",
+      "Artículo 16. Obligaciones."
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title1",
+      "art-2",
+      "Artículo 2. El derecho a disfrutar de una vivienda aseq"
+    ],
+    [
+      "BOE-A-2019-281",
+      "title1",
+      "art-8",
+      "Artículo 8. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-37",
+      "Artículo 37. Medidas de protección contra el ciberacoso"
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title1",
+      "art-3",
+      "Artículo 3. Líneas generales de actuación."
     ]
   ],
   "eran": [
@@ -4235,6 +4331,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-140",
       "Artículo 140. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title5",
+      "art-67",
+      "Artículo 67. Información sobre la cuantía de la reducci"
     ]
   ],
   "erronea": [
@@ -4459,6 +4561,24 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-5",
       "Artículo 5. Discriminación LGBTI-fóbica."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title7",
+      "art-103",
+      "Artículo 103. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title7",
+      "art-104",
+      "Artículo 104. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "eruptivos": [
@@ -4961,6 +5081,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title9",
       "art-115",
       "Artículo 115. Servicios especiales."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title3",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title6",
+      "art-96",
+      "Artículo 96. Régimen de la Seguridad Social del persona"
     ]
   ],
   "erasmus": [
@@ -5187,6 +5319,24 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-29",
       "Artículo 29. Principios rectores."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-35",
+      "Artículo 35. Deporte, actividad física, ocio y tiempo l"
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title4",
+      "art-49",
+      "Artículo 49. Principio de igualdad y no discriminación."
     ]
   ],
   "erige": [
@@ -6283,6 +6433,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-39",
       "Artículo 39. Planes Especiales de protección."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-142",
+      "Artículo 142. El régimen de las edificaciones, construc"
     ]
   ],
   "erosiones": [
@@ -6383,6 +6539,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title5",
       "art-66",
       "Artículo 66. Infracciones."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title6",
+      "art-65",
+      "Artículo 65. Zonas de Especial Interés Hidrológico-Fore"
     ]
   ],
   "erosiva": [
@@ -6483,6 +6645,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-9",
       "Artículo 9. Normas específicas relativas a las interven"
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-74",
+      "Artículo 74. Bienes del patrimonio etnográfico."
     ]
   ],
   "ervilia": [
@@ -6811,6 +6979,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-12",
       "Artículo 12. Componentes sanguíneos."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
     ]
   ],
   "eritrocitario": [
@@ -6819,6 +6999,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-18",
       "Artículo 18. Pruebas en la sangre del receptor."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "ermua": [
@@ -6951,6 +7137,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-105",
       "Artículo 105. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
     ]
   ],
   "erdr": [
@@ -6999,6 +7191,110 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-25",
       "Artículo 25. Derecho a la igualdad y no discriminación."
+    ]
+  ],
+  "ermitas": [
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-30",
+      "Artículo 30. Régimen urbanístico."
+    ]
+  ],
+  "erts89": [
+    [
+      "BOE-A-2018-1870",
+      "title13",
+      "art-13-7",
+      "Artículo 13.1-7 Cuota íntegra."
+    ]
+  ],
+  "eritropoyetina": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "eritropatologia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "erg": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "ergometria": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "eritroblastos": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "ereccion": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "eritrocitaria": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "eritrocitos": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "eritroferesis": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
+    ]
+  ],
+  "eritocitario": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
+    ]
+  ],
+  "erigiran": [
+    [
+      "BOE-A-2019-1936",
+      "title2",
+      "art-16",
+      "Artículo 16. Memoria de las fosas investigadas."
     ]
   ]
 };

@@ -5979,6 +5979,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title15",
       "art-239",
       "Artículo 239. Modificación de la Ley 16/2015 en relació"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-65",
+      "Artículo 65. Deberes y limitaciones de las personas pro"
     ]
   ],
   "laboratorios": [
@@ -9325,6 +9343,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-69",
       "Artículo 69. Embarazo y maternidad."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title6",
+      "art-78",
+      "Artículo 78. Derechos."
     ]
   ],
   "laborables": [
@@ -9669,6 +9693,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title8",
       "art-108",
       "Artículo 108. Vacaciones."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title2",
+      "art-17",
+      "Artículo 17. Horario general."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-35",
+      "Artículo 35. Competencia municipal sobre horarios."
     ]
   ],
   "laborable": [
@@ -11319,6 +11355,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-105",
       "Artículo 105. Cooperativas marítimas, fluviales o lacus"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title3",
+      "art-117",
+      "Artículo 117. Sujetos, objeto y ámbito."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title3",
+      "art-118",
+      "Artículo 118. Sujetos, objeto y ámbito."
     ]
   ],
   "lagunas": [
@@ -11693,6 +11741,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-105",
       "Artículo 105. Cooperativas marítimas, fluviales o lacus"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title3",
+      "art-117",
+      "Artículo 117. Sujetos, objeto y ámbito."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title3",
+      "art-118",
+      "Artículo 118. Sujetos, objeto y ámbito."
     ]
   ],
   "laboratorio": [
@@ -13111,6 +13171,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-6",
       "Artículo 6. Evaluación de los riesgos."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "lana": [
@@ -13289,6 +13355,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-70",
       "Artículo 70. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
     ]
   ],
   "latas": [
@@ -14153,6 +14225,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-26",
       "Artículo 26. Medios prohibidos de caza y de control de "
+    ],
+    [
+      "BOE-A-2023-10640",
+      "title3",
+      "art-38",
+      "Artículo 38. Fomento de la investigación y la innovació"
     ]
   ],
   "lamina": [
@@ -15523,6 +15601,48 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-8",
       "Artículo 8. Nombramiento de personal funcionario interi"
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title5",
+      "art-67",
+      "Artículo 67. Información sobre la cuantía de la reducci"
+    ],
+    [
+      "BOE-A-2021-13685",
+      "title2",
+      "art-9",
+      "Artículo 9. Unidades económicas de convivencia independ"
+    ],
+    [
+      "BOE-A-2021-13685",
+      "title2",
+      "art-12",
+      "Artículo 12. Aspectos procedimentales."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title4",
+      "art-101",
+      "Artículo 101. Infracciones en relación con la compatibi"
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas propuestas para garantizar la prot"
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title7",
+      "art-108",
+      "Artículo 108. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title7",
+      "art-109",
+      "Artículo 109. Infracciones graves."
     ]
   ],
   "largas": [
@@ -16123,6 +16243,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-29",
       "Artículo 29. Convocatoria."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title4",
+      "art-106",
+      "Artículo 106. Multas coercitivas."
     ]
   ],
   "laminada": [
@@ -16277,6 +16403,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title7",
       "art-266",
       "Artículo 266. Suspensión de suministros, demolición de "
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title10",
+      "art-101",
+      "Artículo 101. Incumplimiento del deber de conservación."
     ]
   ],
   "laboratoriales": [
@@ -16327,6 +16459,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-29",
       "Artículo 29. Declaración oficial de enfermedad."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title8",
+      "art-143",
+      "Artículo 143. Facultades inspectoras."
     ]
   ],
   "laurel": [
@@ -16659,6 +16797,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-298",
       "Artículo 298."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title5",
+      "art-101",
+      "Artículo 101. Alzado de los rastrojos."
     ]
   ],
   "laboreo": [
@@ -17239,6 +17383,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-286",
       "Artículo 286. Cuota tributaria de la tasa por controles"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
     ]
   ],
   "largos": [
@@ -17781,6 +17931,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-30",
+      "Artículo 3.7-5 Cuota íntegra."
     ]
   ],
   "lactea": [
@@ -18173,6 +18329,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-49-bis",
       "Artículo 49 bis. Orden de preferencia de usos privativo"
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-30",
+      "Artículo 30. Régimen urbanístico."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-74",
+      "Artículo 74. Bienes del patrimonio etnográfico."
     ]
   ],
   "lambert": [
@@ -18231,6 +18399,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-18",
       "Artículo 18. Tipos de declaraciones adicionales o suple"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "largometrajes": [
@@ -19053,6 +19227,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-333",
       "Artículo 333."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title4",
+      "art-76",
+      "Artículo 76. Establecimientos de primera transformación"
     ]
   ],
   "latin": [
@@ -19683,6 +19863,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title7",
       "art-33",
       "Artículo 33. Prescripción y uso de medicamentos antimic"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-30",
+      "Artículo 3.7-5 Cuota íntegra."
     ]
   ],
   "laicas": [
@@ -19729,6 +19915,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-4",
       "Artículo 4. Productos."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
     ]
   ],
   "lavense": [
@@ -20521,6 +20713,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-52",
       "Artículo 52."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
     ]
   ],
   "late": [
@@ -20615,6 +20813,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-12",
       "Artículo 12. Bases para la utilización de cementos."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-74",
+      "Artículo 74. Bienes del patrimonio etnográfico."
     ]
   ],
   "lavamanos": [
@@ -20919,6 +21123,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-29",
       "Artículo 29. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
     ]
   ],
   "largometraje": [
@@ -21279,6 +21489,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-6",
       "Artículo 6. Daños excluidos."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title6",
+      "art-63",
+      "Artículo 63. Restauración hidrológico-forestal."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title6",
+      "art-64",
+      "Artículo 64. Proyectos de Restauración Hidrológico-Fore"
     ]
   ],
   "lagar": [
@@ -21465,6 +21687,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
     ]
   ],
   "lacon": [
@@ -21513,6 +21741,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title4",
+      "art-76",
+      "Artículo 76. Establecimientos de primera transformación"
     ]
   ],
   "lanzador": [
@@ -21837,6 +22071,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title20",
       "art-2-16",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "lanzacabos": [
@@ -22387,6 +22627,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-50",
       "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title22",
+      "art-22",
+      "Artículo 22.1-1 Hecho imponible."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title22",
+      "art-22-6",
+      "Artículo 22.1-6 Cuota íntegra."
     ]
   ],
   "laborantes": [
@@ -22593,6 +22845,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title36",
+      "art-35-7",
+      "Artículo 35.1-1 [sic] Hecho imponible."
+    ],
+    [
+      "BOE-A-2026-9799",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de las personas destinatarias"
     ]
   ],
   "lasentidades": [
@@ -22679,6 +22943,122 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title15",
       "art-239",
       "Artículo 239. Modificación de la Ley 16/2015 en relació"
+    ]
+  ],
+  "lacion": [
+    [
+      "BOE-A-2006-1246",
+      "title2",
+      "art-23",
+      "Artículo 23. Autorizaciones autonómicas."
+    ]
+  ],
+  "laringe": [
+    [
+      "BOE-A-2026-17836",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "laparoscopica": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ]
+  ],
+  "lancaster": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "lactasa": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "laserterapia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "lagrimal": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "lactato": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "lamela": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
+    ]
+  ],
+  "langelier": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-23",
+      "Artículo 29.3-5 Cuota íntegra."
+    ]
+  ],
+  "laboreos": [
+    [
+      "BOE-A-1995-19108",
+      "title1",
+      "art-3",
+      "Artículo 3. Montes o terrenos forestales."
+    ]
+  ],
+  "lanzada": [
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-55",
+      "Artículo 55. Derechos relacionados con el nacimiento y "
+    ]
+  ],
+  "labrados": [
+    [
+      "BOE-A-2003-6806",
+      "title5",
+      "art-103",
+      "Artículo 103. Aprovechamientos en circunstancias especi"
     ]
   ]
 };

@@ -12953,6 +12953,84 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-55",
       "Artículo 55. Descubrimientos casuales y titularidad de "
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title4",
+      "art-56",
+      "Artículo 56. Régimen tuitivo de los bienes arqueológico"
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title4",
+      "art-57",
+      "Artículo 57. Protección cautelar y suspensión de obras."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title4",
+      "art-58",
+      "Artículo 58. Actuaciones arqueológicas y paleontológica"
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title4",
+      "art-61",
+      "Artículo 61. Hallazgos casuales."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-62",
+      "Artículo 62. Hallazgos casuales."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-63",
+      "Artículo 63. El descubridor de hallazgos casuales y pre"
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-65",
+      "Artículo 65. Resolución de autorización de actividades "
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-72",
+      "Artículo 72. Procedimiento de autorización de detectore"
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title10",
+      "art-105",
+      "Artículo 105. Infracciones leves."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title10",
+      "art-106",
+      "Artículo 106. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title2",
+      "art-18",
+      "Artículo 18. Denuncia y personación ante los órganos ju"
+    ],
+    [
+      "BOE-A-2025-21454",
+      "title3",
+      "art-7",
+      "Artículo 7. Acción de la Administración Autonómica."
+    ],
+    [
+      "BOE-A-2025-21454",
+      "title3",
+      "art-13",
+      "Artículo 13. Hallazgo casual de restos humanos."
     ]
   ],
   "halle": [
@@ -15119,6 +15197,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-18",
       "Artículo 18. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title6",
+      "art-135",
+      "Artículo 135. Reservas de terrenos."
     ]
   ],
   "hacerlo": [
@@ -23377,6 +23461,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-54",
       "Artículo 54. Suspensión de obras."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-22",
+      "Artículo 22. Prospecciones y excavaciones arqueológicas"
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title4",
+      "art-57",
+      "Artículo 57. Protección cautelar y suspensión de obras."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title5",
+      "art-36",
+      "Artículo 36. Consolidación demanial de montes públicos."
     ]
   ],
   "haciendose": [
@@ -26957,6 +27059,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-61",
       "Artículo 61. Espacios libres y equipamientos de sistema"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-10",
+      "Artículo 10. Criterios de ordenación sostenible."
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title4",
+      "art-14",
+      "Artículo 14. Concepto y declaración de vivienda deshabi"
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title4",
+      "art-15",
+      "Artículo 15. Indicios de falta de uso habitacional."
     ]
   ],
   "habilitantes": [
@@ -30309,6 +30429,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title9",
       "art-57",
       "Artículo 57. Acreditación de la representación."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title1",
+      "art-6",
+      "Artículo 6. Colaboración de las personas físicas y jurí"
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title1",
+      "art-11",
+      "Artículo 11. Colaboración ciudadana y acción pública"
     ]
   ],
   "habilidades": [
@@ -31609,6 +31741,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-125",
       "Artículo 125. Evaluación de los edificios e inspección "
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title3",
+      "art-118",
+      "Artículo 118. Sujetos, objeto y ámbito."
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title2",
+      "art-10",
+      "Artículo 10. Competencias de coordinación de la General"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title4",
+      "art-32",
+      "Artículo 32. Cuerpos generales y cuerpos especiales de "
     ]
   ],
   "habilita": [
@@ -33031,6 +33181,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-139",
       "Artículo 139. Concepto de reparcelación."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title9",
+      "art-149",
+      "Artículo 149. Infracciones leves."
     ]
   ],
   "habil": [
@@ -34775,6 +34931,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-244",
       "Artículo 244. Declaración responsable y comunicación."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title2",
+      "art-18",
+      "Artículo 18. Calendario de domingos y otros días festiv"
+    ],
+    [
+      "BOE-A-2018-98",
+      "title4",
+      "art-58",
+      "Artículo 58. Requisitos de las personas aspirantes."
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title1",
+      "art-5",
+      "Artículo 5. Función social de la vivienda."
     ]
   ],
   "hacersele": [
@@ -35163,6 +35337,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-128",
       "Artículo 128. Aprovechamiento medio."
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title1",
+      "art-5",
+      "Artículo 5. Opción por la tributación conjunta."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title5",
+      "art-88",
+      "Artículo 88. Segregación de fincas."
     ]
   ],
   "habituales": [
@@ -38255,6 +38441,36 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-135",
       "Artículo 135. Recepción de las obras de urbanización."
+    ],
+    [
+      "BOE-A-2011-6650",
+      "title8",
+      "art-59",
+      "Artículo 59. Infracciones graves."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title3",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title9",
+      "art-101",
+      "Artículo 101. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title9",
+      "art-105",
+      "Artículo 105. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-3361",
+      "title2",
+      "art-18",
+      "Artículo 18. La Secretaría General."
     ]
   ],
   "habidas": [
@@ -38599,6 +38815,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-128",
       "Artículo 128. Contenido de las Cuentas anuales de las s"
+    ],
+    [
+      "BOE-A-2009-7196",
+      "title4",
+      "art-22",
+      "Artículo 22. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2018-3361",
+      "title3",
+      "art-32",
+      "Artículo 32. Presentación y proclamación de candidatura"
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title7",
+      "art-133",
+      "Artículo 133. Contenido de las cuentas anuales de las e"
     ]
   ],
   "haberle": [
@@ -40963,6 +41197,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title9",
       "art-92",
       "Artículo 92. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-22",
+      "Artículo 22. Prospecciones y excavaciones arqueológicas"
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title4",
+      "art-61",
+      "Artículo 61. Hallazgos casuales."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title8",
+      "art-88",
+      "Artículo 88. Infracciones graves."
+    ],
+    [
+      "BOE-A-2025-21454",
+      "title3",
+      "art-11",
+      "Artículo 11. Solicitud, procedimiento administrativo y "
     ]
   ],
   "habilitada": [
@@ -42647,6 +42905,42 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-248",
       "Artículo 248. Aislamiento provisional de la persona men"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-50",
+      "Artículo 50. Derecho a una atención personalizada."
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title2",
+      "art-11",
+      "Artículo 11. Registros de oferta de vivienda y de deman"
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title4",
+      "art-14",
+      "Artículo 14. Concepto y declaración de vivienda deshabi"
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title4",
+      "art-15",
+      "Artículo 15. Indicios de falta de uso habitacional."
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title4",
+      "art-18",
+      "Artículo 18. Actuaciones previas, inspección y medidas "
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title7",
+      "art-33",
+      "Artículo 33. Infracciones."
     ]
   ],
   "habilitarse": [
@@ -42853,6 +43147,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-12",
       "Artículo 12. Entornos de experimentación regulatoria."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title2",
+      "art-23",
+      "Artículo 23. Competencia municipal para la determinació"
     ]
   ],
   "habitaciones": [
@@ -43095,6 +43395,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title9",
       "art-133",
       "Artículo 133. Modificación del Decreto 10/2021, de 22 d"
+    ],
+    [
+      "BOE-A-2021-13685",
+      "title4",
+      "art-70",
+      "Artículo 70. Ayudas de emergencia social para la vivien"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-57",
+      "Artículo 57. Derechos en la atención sanitaria."
     ]
   ],
   "haciendas": [
@@ -44719,6 +45031,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-48",
       "Artículo 48. Incapacidades, prohibiciones e incompatibi"
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title9",
+      "art-139",
+      "Artículo 139. Infracciones graves."
     ]
   ],
   "hallarse": [
@@ -48177,6 +48495,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title10",
       "art-134",
       "Artículo 134. Concurrencia de responsabilidades y grada"
+    ],
+    [
+      "BOE-A-2022-7004",
+      "title9",
+      "art-49",
+      "Artículo 49. Aprobación."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title7",
+      "art-113",
+      "Artículo 113. Criterios para la graduación."
     ]
   ],
   "hacerlas": [
@@ -49969,6 +50299,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-64",
       "Artículo 64. Criterios generales."
+    ],
+    [
+      "BOE-A-1993-31103",
+      "title2",
+      "art-11",
+      "Artículo 11. Modificación o suspensión de la autorizaci"
     ]
   ],
   "habida": [
@@ -51329,6 +51665,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-190",
       "Artículo 190. Recepción de las obras de urbanización."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-78",
+      "Artículo 78. Bienes del patrimonio industrial."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title1",
+      "art-5",
+      "Artículo 5. Normativa reguladora."
     ]
   ],
   "hayanse": [
@@ -51749,6 +52097,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
     ]
   ],
   "habitualidad": [
@@ -52039,6 +52393,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-7",
       "Artículo 7. Reconocimiento oficial de la condición de e"
+    ],
+    [
+      "BOE-A-2018-98",
+      "title8",
+      "art-98",
+      "Artículo 98. Faltas graves."
     ]
   ],
   "habiendolos": [
@@ -52445,6 +52805,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-segundo-impuesto-sobre-los-gases-fluorados-de-efect",
       "Artículo segundo. Impuesto sobre los Gases Fluorados de"
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title6",
+      "art-69",
+      "Artículo 69. Consorcios y Convenios de reforestación y/"
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title7",
+      "art-133",
+      "Artículo 133. Contenido de las cuentas anuales de las e"
     ]
   ],
   "habria": [
@@ -53781,6 +54153,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-37",
       "Artículo 37. Determinaciones del plan general."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-12",
+      "Artículo 12. Indicadores y estándares de sostenibilidad"
     ]
   ],
   "hallada": [
@@ -53825,6 +54203,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title9",
       "art-73",
       "Artículo 73. Infracciones leves."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title8",
+      "art-104",
+      "Artículo 104. Prescripción de las faltas."
     ]
   ],
   "hallase": [
@@ -54569,6 +54953,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-61",
+      "Artículo 61. Autorización de obras o actuaciones en yac"
     ]
   ],
   "habitan": [
@@ -55403,6 +55793,42 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-32",
       "Artículo 32. Proyectos de intervención."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title2",
+      "art-17",
+      "Artículo 17. Horario general."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-38",
+      "Artículo 38. Venta de entradas."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title1",
+      "art-11",
+      "Artículo 11. Colaboración ciudadana y acción pública"
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title2",
+      "art-10",
+      "Artículo 10. Procedimiento para las actividades de loca"
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title3",
+      "art-38",
+      "Artículo 38. Venta de entradas."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title4",
+      "art-84",
+      "Artículo 84. Cobertura presupuestaria de los gastos der"
     ]
   ],
   "habilitaba": [
@@ -56201,6 +56627,78 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-81",
       "Artículo 81. Patrocinio deportivo."
+    ],
+    [
+      "BOE-A-2021-13685",
+      "title3",
+      "art-48",
+      "Artículo 48. Programa personalizado de incorporación so"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias de la Generalitat."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-56",
+      "Artículo 56. Derecho a la promoción de la salud y a la "
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title6",
+      "art-66",
+      "Artículo 66. Condiciones de publicidad."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-31",
+      "Artículo 31. Promoción y protección de los derechos en "
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-33",
+      "Artículo 33. Publicidad dirigida a niños, niñas o adole"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-53",
+      "Artículo 53. Derecho a un medio ambiente saludable."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-66",
+      "Artículo 66. Derechos en relación al tiempo libre."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-68",
+      "Artículo 68. Derecho al ocio educativo."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-137",
+      "Artículo 137. Medida de acogimiento residencial."
+    ],
+    [
+      "BOE-A-2009-442",
+      "title4",
+      "art-20",
+      "Artículo 20. Servicios que comprende la acogida."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title1",
+      "art-3",
+      "Artículo 3. Líneas generales de actuación."
     ]
   ],
   "habeas": [
@@ -56457,6 +56955,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title9",
       "art-116",
       "Artículo 116. Servicio en otras Administraciones públic"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-192",
+      "Artículo 192. Autorización autonómica de las ECUs."
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title2",
+      "art-26",
+      "Artículo 26. Transmisión."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title9",
+      "art-140",
+      "Artículo 140. Servicio activo."
     ]
   ],
   "habilitarlos": [
@@ -57465,6 +57981,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-3",
       "Artículo 3. Derecho a la verdad."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title2",
+      "art-11",
+      "Artículo 11. Permisos de acceso a los terrenos de inter"
     ]
   ],
   "habite": [
@@ -57545,6 +58067,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-9-quater",
       "Artículo 9 quater. Censo de núcleos de población difere"
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas propuestas para garantizar la prot"
     ]
   ],
   "habiten": [
@@ -57691,6 +58219,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-4",
       "Artículo 4. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title33",
+      "art-33-8",
+      "Artículo 33.2-4 Contribuyentes."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title5",
+      "art-40",
+      "Artículo 40. Transformaciones con fines agrícolas."
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-29",
+      "Artículo 29. Actuaciones en materia de políticas de pro"
     ]
   ],
   "hacerla": [
@@ -58233,6 +58779,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-62",
       "Artículo 62. Modificación del artículo 170 del texto re"
+    ],
+    [
+      "BOE-A-2021-430",
+      "title2",
+      "art-10",
+      "Artículo 10. Prohibiciones y límites al derecho de acce"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title9",
+      "art-130",
+      "Artículo 130. Ejecución de sanción pecuniaria."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación y garantía de cumplimi"
     ]
   ],
   "hablantes": [
@@ -58333,6 +58897,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-202",
       "Artículo 202. Guarda voluntaria."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-111",
+      "Artículo 111. Guarda voluntaria."
     ]
   ],
   "habitaria": [
@@ -58457,6 +59027,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-45",
       "Artículo 45. Tipos impositivos reducidos en la adquisic"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title3",
+      "art-121",
+      "Artículo 121. Régimen del socio."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title2",
+      "art-9",
+      "Artículo 9. Titulares de derechos."
     ]
   ],
   "hacerles": [
@@ -58597,6 +59179,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-553-18",
       "Artículo 553-18. Administración."
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones específicas."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones."
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos de los ciudadanos, las entidades o"
     ]
   ],
   "haberlas": [
@@ -58861,6 +59461,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-431-22",
       "Artículo 431-22. Reserva para disponer y asignaciones a"
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title3",
+      "art-42",
+      "Artículo 42. Animales no identificados."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title3",
+      "art-47",
+      "Artículo 47. Movimiento de ganado indocumentado."
     ]
   ],
   "habia": [
@@ -59561,6 +60173,66 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-33",
       "Artículo 33. Impuesto sobre viviendas vacías."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-64",
+      "Artículo 64. Protección frente al riesgo de no tener ho"
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title3",
+      "art-36",
+      "Artículo 36. Prestaciones profesionales."
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title1",
+      "art-2",
+      "Artículo 2. El derecho a disfrutar de una vivienda aseq"
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas propuestas para garantizar la prot"
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title4",
+      "art-14",
+      "Artículo 14. Concepto y declaración de vivienda deshabi"
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title4",
+      "art-15",
+      "Artículo 15. Indicios de falta de uso habitacional."
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title4",
+      "art-19",
+      "Artículo 19. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title5",
+      "art-24",
+      "Artículo 24. Fomento del alquiler."
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title7",
+      "art-35",
+      "Artículo 35. Medidas complementarias."
+    ],
+    [
+      "BOE-A-2026-9799",
+      "title1",
+      "art-2",
+      "Artículo 2. Del derecho a la inclusión social."
     ]
   ],
   "habilitare": [
@@ -59769,6 +60441,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-542-22",
       "Artículo 542-22. Hallazgos."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title4",
+      "art-61",
+      "Artículo 61. Hallazgos casuales."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-61",
+      "Artículo 61. Autorización de obras o actuaciones en yac"
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title10",
+      "art-106",
+      "Artículo 106. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title2",
+      "art-16",
+      "Artículo 16. Memoria de las fosas investigadas."
     ]
   ],
   "hallarsele": [
@@ -59953,6 +60649,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-182",
       "Artículo 182. Consecuencias del incumplimiento de la ob"
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title10",
+      "art-172",
+      "Artículo 172. Reintegro de subvenciones."
     ]
   ],
   "habitando": [
@@ -60099,6 +60801,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-12",
       "Artículo 12. Medidas de control y mejora del estado de "
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title3",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "habito": [
@@ -60257,6 +60965,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-31",
       "Artículo 31. Plan de Deporte en Edad Escolar."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title6",
+      "art-72",
+      "Artículo 72. Limitaciones."
+    ],
+    [
+      "BOE-A-2022-13726",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas profesionales "
     ]
   ],
   "hacerle": [
@@ -60627,6 +61347,96 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title9",
       "art-92",
       "Artículo 92. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title4",
+      "art-60",
+      "Artículo 60. Actuaciones ilícitas."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title4",
+      "art-61",
+      "Artículo 61. Hallazgos casuales."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-61",
+      "Artículo 61. Autorización de obras o actuaciones en yac"
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-62",
+      "Artículo 62. Hallazgos casuales."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-63",
+      "Artículo 63. El descubridor de hallazgos casuales y pre"
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title10",
+      "art-105",
+      "Artículo 105. Infracciones leves."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title10",
+      "art-106",
+      "Artículo 106. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title2",
+      "art-7",
+      "Artículo 7. Reglamentación de las intervenciones en fos"
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title2",
+      "art-12",
+      "Artículo 12. Hallazgo casual de restos humanos."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title2",
+      "art-13",
+      "Artículo 13. Depósito de restos durante el proceso de i"
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title2",
+      "art-14",
+      "Artículo 14. Traslado de restos y pruebas genéticas."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title2",
+      "art-15",
+      "Artículo 15. Mapa de fosas o de localización de restos."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title7",
+      "art-53",
+      "Artículo 53. Infracciones."
+    ],
+    [
+      "BOE-A-2025-21454",
+      "title3",
+      "art-13",
+      "Artículo 13. Hallazgo casual de restos humanos."
+    ],
+    [
+      "BOE-A-2025-21454",
+      "title3",
+      "art-15",
+      "Artículo 15. Del depósito, traslado y destino de restos"
     ]
   ],
   "hablen": [
@@ -60925,6 +61735,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos del Sistema Público de Servicios "
+    ],
+    [
+      "BOE-A-2009-442",
+      "title3",
+      "art-18",
+      "Artículo 18. Participación ciudadana."
     ]
   ],
   "habitada": [
@@ -61047,6 +61863,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-58",
       "Artículo 58. Concepto de vivienda habitual a efectos de"
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title4",
+      "art-15",
+      "Artículo 15. Indicios de falta de uso habitacional."
     ]
   ],
   "hac": [
@@ -61183,6 +62005,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-62",
       "Artículo 62. Vivienda."
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title1",
+      "art-2",
+      "Artículo 2. El derecho a disfrutar de una vivienda aseq"
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title1",
+      "art-6",
+      "Artículo 6. Acción pública y derecho subjetivo exigible"
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title4",
+      "art-20",
+      "Artículo 20. Colaboración con las entidades financieras"
     ]
   ],
   "hacerlos": [
@@ -61401,6 +62241,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-29",
       "Artículo 29. Definiciones."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title8",
+      "art-88",
+      "Artículo 88. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-10640",
+      "title3",
+      "art-39",
+      "Artículo 39. Medidas para la accesibilidad."
     ]
   ],
   "habilitarla": [
@@ -62597,6 +63449,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-335",
       "Artículo 335 (1)."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-72",
+      "Artículo 72. Procedimiento de autorización de detectore"
     ]
   ],
   "hallador": [
@@ -62629,6 +63487,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "articulo-cincuenta",
       "Artículo cincuenta."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-63",
+      "Artículo 63. El descubridor de hallazgos casuales y pre"
     ]
   ],
   "habitasen": [
@@ -62953,6 +63817,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-58-bis",
       "Artículo 58 bis. Adquisición de la vivienda habitual."
+    ],
+    [
+      "BOE-A-2021-13685",
+      "title4",
+      "art-62",
+      "Artículo 62. Definición."
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title1",
+      "art-2",
+      "Artículo 2. El derecho a disfrutar de una vivienda aseq"
     ]
   ],
   "habitaculos": [
@@ -63023,6 +63899,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-26",
       "Artículo 26. Garantía del derecho a la alimentación ade"
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title3",
+      "art-26",
+      "Artículo 26. Obligaciones."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-63",
+      "Artículo 63. Derecho a una vivienda digna."
+    ],
+    [
+      "BOE-A-2009-442",
+      "title4",
+      "art-37",
+      "Artículo 37. Medidas encaminadas a favorecer el acceso "
     ]
   ],
   "hablado": [
@@ -63037,6 +63931,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-25",
       "Artículo 25. Clasificación de los bienes de interés cul"
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title1",
+      "art-2",
+      "Artículo 2. Patrimonio cultural histórico y artístico d"
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title5",
+      "art-63",
+      "Artículo 63. Concepto."
     ]
   ],
   "habilitaria": [
@@ -63223,6 +64129,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-277",
       "Artículo 277. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
     ]
   ],
   "hambrunas": [
@@ -63353,6 +64265,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-5",
       "Artículo 5. Régimen especial de las instalaciones en la"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
     ]
   ],
   "hab": [
@@ -63611,6 +64529,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-96",
       "Artículo 96. Concepto."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title4",
+      "art-55",
+      "Artículo 55. Concepto."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title5",
+      "art-63",
+      "Artículo 63. Concepto."
     ]
   ],
   "haces": [
@@ -64167,6 +65097,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title3",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "hablare": [
@@ -64627,6 +65563,60 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-13",
       "Artículo 13. Títulos propios."
+    ]
+  ],
+  "hall": [
+    [
+      "BOE-A-2018-1870",
+      "title22",
+      "art-22",
+      "Artículo 22.1-1 Hecho imponible."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title22",
+      "art-22-6",
+      "Artículo 22.1-6 Cuota íntegra."
+    ]
+  ],
+  "hacle": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-8",
+      "Artículo 29.1-8 Cuota íntegra por actividad hospitalari"
+    ]
+  ],
+  "haptoglobina": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "ham": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "hamster": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "haploidenticos": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-11",
+      "Artículo 29.1-11 Cuota íntegra por trasplantes, explant"
     ]
   ]
 };

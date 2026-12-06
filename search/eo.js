@@ -187,6 +187,18 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title4",
       "art-12",
       "Artículo 12. Intervenciones administrativas necesarias "
+    ],
+    [
+      "BOE-A-2021-21113",
+      "title1",
+      "art-6",
+      "Artículo 6. Composición y funcionamiento de la Mesa de "
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title1",
+      "art-4",
+      "Artículo 4. Deducciones autonómicas."
     ]
   ],
   "eolicidad": [
@@ -663,6 +675,22 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los entes referidos "
+    ]
+  ],
+  "eosinofilica": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "eog": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ]
 };

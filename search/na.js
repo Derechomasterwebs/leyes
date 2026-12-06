@@ -2315,6 +2315,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title10",
       "art-118",
       "Artículo 118. Infracciones leves."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title11",
+      "art-11-19",
+      "Artículo 11.4-1 Hecho imponible."
+    ],
+    [
+      "BOE-A-2022-13726",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "nacional": [
@@ -4157,6 +4169,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title10",
       "art-118",
       "Artículo 118. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title1",
+      "art-3",
+      "Artículo 3. Líneas generales de actuación."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title4",
+      "art-33",
+      "Artículo 33. Las Escoles de la Mar de la Generalitat."
     ]
   ],
   "navegaciones": [
@@ -10401,6 +10425,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-136",
       "Artículo 136. Modificación de la tasa por ocupación pri"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title11",
+      "art-11-13",
+      "Artículo 11.3-1 Hecho imponible."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title11",
+      "art-11-22",
+      "Artículo 11.4-4 Cuota íntegra."
     ]
   ],
   "naval": [
@@ -11655,6 +11691,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-63",
       "Artículo 63. Atención sanitaria a las personas intersex"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-100",
+      "Artículo 100. Acción protectora en situación de riesgo."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title8",
+      "art-188",
+      "Artículo 188. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title3",
+      "art-48",
+      "Artículo 48. Atención a la salud en el sistema sanitari"
     ]
   ],
   "naufragados": [
@@ -15345,6 +15399,30 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-56-quinquies",
       "Artículo 56 quinquies. Zonificación de la Red Natura 20"
+    ],
+    [
+      "BOE-A-2021-526",
+      "title1",
+      "art-4",
+      "Artículo 4. Participación pública, difusión y acceso a "
+    ],
+    [
+      "BOE-A-2021-526",
+      "title2",
+      "art-19",
+      "Artículo 19. Contenido de la solicitud de autorización "
+    ],
+    [
+      "BOE-A-2021-526",
+      "title2",
+      "art-35",
+      "Artículo 35. Informe de afecciones ambientales."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title8",
+      "art-179",
+      "Artículo 179. Plazo para el ejercicio de la potestad de"
     ]
   ],
   "nacera": [
@@ -15865,6 +15943,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-4",
       "Artículo 4. Domingos y festivos."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title2",
+      "art-18",
+      "Artículo 18. Calendario de domingos y otros días festiv"
     ]
   ],
   "natividad": [
@@ -16079,6 +16163,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-63",
       "Artículo 63. Atención sanitaria a las personas intersex"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-141",
+      "Artículo 141. Incumplimiento del deber de edificar."
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title1",
+      "art-4",
+      "Artículo 4. Deducciones autonómicas."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-15",
+      "Artículo 15. Derecho a la identidad y al nombre."
     ]
   ],
   "nacido": [
@@ -16891,6 +16993,36 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-32",
       "Artículo 32. Deducciones autonómicas a aplicar sobre la"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-55",
+      "Artículo 55. Derechos relacionados con el nacimiento y "
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-56",
+      "Artículo 56. Derecho a la promoción de la salud y a la "
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-59-bis",
+      "Artículo 59 bis. Derechos generales y ámbito de aplicac"
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title1",
+      "art-4",
+      "Artículo 4. Deducciones autonómicas."
     ]
   ],
   "nacion": [
@@ -18437,6 +18569,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-30",
       "Artículo 30. Modificación de la Ley 14/2010, de 16 de d"
+    ],
+    [
+      "BOE-A-2018-3361",
+      "title3",
+      "art-35",
+      "Artículo 35. Gobierno en funciones."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title2",
+      "art-13",
+      "Artículo 13. Composición del Consell Assessor de la Fun"
     ]
   ],
   "nauticos": [
@@ -18763,6 +18907,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-511-2",
       "Artículo 511-2. Bienes inmuebles y muebles."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title4",
+      "art-32",
+      "Artículo 32. Las campañas de promoción deportiva."
     ]
   ],
   "naciones": [
@@ -21263,6 +21413,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Objeto de la mediación."
+    ],
+    [
+      "BOE-A-2009-442",
+      "title4",
+      "art-41",
+      "Artículo 41. Medidas específicas destinadas a la integr"
     ]
   ],
   "nacientes": [
@@ -22125,6 +22281,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-18",
+      "Artículo 18. Personas que pueden ser socios."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-41",
+      "Artículo 41. Derecho a la intimidad."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title5",
+      "art-67",
+      "Artículo 67. Órganos técnicos de selección."
     ]
   ],
   "nace": [
@@ -23797,6 +23971,48 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-32",
       "Artículo 32. Deducciones autonómicas a aplicar sobre la"
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title2",
+      "art-5",
+      "Artículo 5. Determinación de las víctimas."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title2",
+      "art-14",
+      "Artículo 14. Traslado de restos y pruebas genéticas."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-56",
+      "Artículo 56. Derecho a la promoción de la salud y a la "
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title1",
+      "art-4",
+      "Artículo 4. Deducciones autonómicas."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-8",
+      "Artículo 8. Protección del derecho a la vida."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-80",
+      "Artículo 80. Protección y fomento de la lactancia mater"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-158",
+      "Artículo 158. Derecho a conocer los orígenes biológicos"
     ]
   ],
   "nacionalizado": [
@@ -24103,6 +24319,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-32",
       "Artículo 32. Deducciones autonómicas a aplicar sobre la"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-15",
+      "Artículo 15. Derecho a la identidad y al nombre."
     ]
   ],
   "naturalmente": [
@@ -24765,6 +24987,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "nariz": [
@@ -24779,6 +25007,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
     ]
   ],
   "nalgas": [
@@ -25121,6 +25355,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-20",
       "Artículo 20. Fuentes de las obligaciones."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title1",
+      "art-11",
+      "Artículo 11. Nacimiento, adquisición y extinción de los"
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title1",
+      "art-18",
+      "Artículo 18. Fuentes de las obligaciones."
     ]
   ],
   "naceran": [
@@ -26175,6 +26421,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-38",
       "Artículo 38. Actuaciones en el suelo urbano."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-65",
+      "Artículo 65. Deberes y limitaciones de las personas pro"
     ]
   ],
   "nazantini": [
@@ -27341,6 +27593,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Campo de aplicación."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-30",
+      "Artículo 3.7-5 Cuota íntegra."
     ]
   ],
   "nacer": [
@@ -27403,6 +27661,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
     ]
   ],
   "naufragada": [
@@ -27427,6 +27691,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-9",
       "Artículo 9. Campañas institucionales de prevención e in"
+    ],
+    [
+      "BOE-A-2026-9799",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "napas": [
@@ -27597,6 +27867,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-31",
+      "Artículo 31. Obligaciones del público."
     ]
   ],
   "nabitantes": [
@@ -27675,6 +27951,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-52",
+      "Artículo 52. Graduación."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-54",
+      "Artículo 54. Infracciones penales."
     ]
   ],
   "nal": [
@@ -27695,6 +27983,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-50",
       "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-42",
+      "Artículo 42. Supuestos."
     ]
   ],
   "narraciones": [
@@ -28025,6 +28319,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-4",
       "Artículo 4. Disposiciones encaminadas a evitar o reduci"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
     ]
   ],
   "naydenov": [
@@ -28249,6 +28549,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-10",
       "Artículo 10. Tratamiento de datos de carácter personal."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-25",
+      "Artículo 25. Titulares."
     ]
   ],
   "nar": [
@@ -28483,6 +28789,144 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-24",
       "Artículo 24. Lugares de Interés Científico."
+    ]
+  ],
+  "navidenas": [
+    [
+      "BOE-A-2006-1246",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias municipales."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-35",
+      "Artículo 35. Competencia municipal sobre horarios."
+    ]
+  ],
+  "narios": [
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-39",
+      "Artículo 39. Actividad inspectora y de control."
+    ]
+  ],
+  "nalisimas": [
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-44",
+      "Artículo 44. Procedimiento."
+    ]
+  ],
+  "nador": [
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-45",
+      "Artículo 45. Competencias."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-50",
+      "Artículo 50. Prescripción y caducidad."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-56",
+      "Artículo 56. Medidas provisionales."
+    ]
+  ],
+  "nasolacrimal": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "nasoyeyunal": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "natriuretico": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "naso": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "nasofibrolaringoscopia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "naftol": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "naftil": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "nasda": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "nadh": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "nasogastrico": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "nazismo": [
+    [
+      "BOE-A-2019-1936",
+      "title5",
+      "art-44",
+      "Artículo 44. Fomento de la actividad asociativa."
     ]
   ]
 };

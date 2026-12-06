@@ -2911,6 +2911,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title4",
       "art-285",
       "Artículo 285. Costes por suplidos."
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title2",
+      "art-11",
+      "Artículo 11. Recursos humanos."
     ]
   ],
   "ayudar": [
@@ -3555,6 +3561,18 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-30",
       "Artículo 30. Garantía del derecho a la cultura, el ocio"
+    ],
+    [
+      "BOE-A-2022-13726",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas profesionales "
+    ],
+    [
+      "BOE-A-2023-10640",
+      "title2",
+      "art-15",
+      "Artículo 15. Consulta pública previa."
     ]
   ],
   "ayuntamiento": [
@@ -5035,6 +5053,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-47",
       "Artículo 47. Derecho a decidir sobre la maternidad."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-42",
+      "Artículo 42. Derechos de información."
     ]
   ],
   "ayuden": [
@@ -5627,6 +5651,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title4",
       "art-80",
       "Artículo 80. Acceso a las actividades de ocio educativo"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-67",
+      "Artículo 67. Derecho al juego."
     ]
   ],
   "ayudantia": [

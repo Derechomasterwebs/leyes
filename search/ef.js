@@ -18077,6 +18077,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title5",
       "art-58",
       "Artículo 58. Incumplimiento de las obligaciones de prot"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-54",
+      "Artículo 54. Funciones del órgano de intervención."
     ]
   ],
   "efectue": [
@@ -22999,6 +23005,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title5",
       "art-173",
       "Artículo 173. Efectos de la sustitución del sistema por"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title12",
+      "art-12-5",
+      "Artículo 12.1-5 Base imponible."
     ]
   ],
   "efectuarla": [
@@ -23475,6 +23487,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-6",
       "Artículo 6. Documentación para la autorización de un es"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-33",
+      "Artículo 33. Convocatoria."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title3",
+      "art-25",
+      "Artículo 25. Elementos contrarios a la Memoria Históric"
     ]
   ],
   "eficazmente": [
@@ -24973,6 +24997,30 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios inspiradores y fines de la orden"
+    ],
+    [
+      "BOE-A-2011-6650",
+      "title6",
+      "art-40",
+      "Artículo 40. Funciones de la participación comunitaria "
+    ],
+    [
+      "BOE-A-2017-2423",
+      "title2",
+      "art-11",
+      "Artículo 11. Atribuciones de la Presidencia y de la Dir"
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title2",
+      "art-27",
+      "Artículo 27. Disposiciones generales."
     ]
   ],
   "efectuando": [
@@ -25497,6 +25545,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-622-21",
       "Artículo 622-41. Deberes del gestor."
+    ],
+    [
+      "BOE-A-2026-9799",
+      "title5",
+      "art-41",
+      "Artículo 41. Disposiciones comunes a los procedimientos"
     ]
   ],
   "efectuarlas": [
@@ -26259,6 +26313,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title8",
       "art-151",
       "Artículo 151. Procedimiento de otorgamiento de las lice"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-68",
+      "Artículo 68. Fondos sociales obligatorios."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title3",
+      "art-20",
+      "Artículo 20. Personal eventual."
     ]
   ],
   "efluente": [
@@ -26363,6 +26429,36 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1993-31103",
+      "title2",
+      "art-14",
+      "Artículo 14. Asociación de usuarios."
+    ],
+    [
+      "BOE-A-1993-31103",
+      "title2",
+      "art-26",
+      "Artículo 26. Información de la Administración."
+    ],
+    [
+      "BOE-A-1993-31103",
+      "title2",
+      "art-27",
+      "Artículo 27. Registro de efluentes."
+    ],
+    [
+      "BOE-A-1993-31103",
+      "title4",
+      "art-41",
+      "Artículo 41. Infracciones leves."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title4",
+      "art-4-8",
+      "Artículo 4.1-8 Determinación del precio básico (Pb) de "
     ]
   ],
   "efluentes": [
@@ -26695,6 +26791,48 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-28",
       "Artículo 28. Supuestos de intervención subsidiaria."
+    ],
+    [
+      "BOE-A-1993-31103",
+      "title1",
+      "art-2",
+      "Artículo 2. Glosario de términos."
+    ],
+    [
+      "BOE-A-1993-31103",
+      "title2",
+      "art-14",
+      "Artículo 14. Asociación de usuarios."
+    ],
+    [
+      "BOE-A-1993-31103",
+      "title2",
+      "art-27",
+      "Artículo 27. Registro de efluentes."
+    ],
+    [
+      "BOE-A-1993-31103",
+      "title2",
+      "art-28",
+      "Artículo 28. Registro del pretratamiento."
+    ],
+    [
+      "BOE-A-1993-31103",
+      "title2",
+      "art-30",
+      "Artículo 30. Mantenimiento."
+    ],
+    [
+      "BOE-A-1993-31103",
+      "title3",
+      "art-32",
+      "Artículo 32. Acceso a las instalaciones."
+    ],
+    [
+      "BOE-A-1993-31103",
+      "title3",
+      "art-33",
+      "Artículo 33. Inspección."
     ]
   ],
   "efectuarle": [
@@ -27057,6 +27195,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title7",
       "art-97",
       "Artículo 97. Forma de la sentencia."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title3",
+      "art-79",
+      "Artículo 79. Fraccionamiento de pagos."
     ]
   ],
   "efectuaria": [
@@ -27339,6 +27483,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title21",
       "art-10-11",
       "Artículo 10. Definición del régimen de caudales ecológi"
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title4",
+      "art-59-bis",
+      "Artículo 59 bis. Ventas ocasionales o efímeras."
     ]
   ],
   "efg": [
@@ -27451,6 +27601,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-16",
       "Artículo 16. Programa anual de emisiones de sellos de c"
+    ],
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-38",
+      "Artículo 38. Espai de la Memòria i Llibertat."
     ]
   ],
   "eft": [
@@ -27495,6 +27651,14 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title10",
       "art-56",
       "Artículo 56."
+    ]
+  ],
+  "efimera": [
+    [
+      "BOE-A-2011-6875",
+      "title4",
+      "art-59-bis",
+      "Artículo 59 bis. Ventas ocasionales o efímeras."
     ]
   ]
 };

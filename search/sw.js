@@ -58,5 +58,13 @@ window.BOE_SEARCH_SHARDS["sw"] = {
       "art-3",
       "Artículo 3. Instrumentos financieros."
     ]
+  ],
+  "swyer": [
+    [
+      "BOE-A-2019-281",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ]
   ]
 };

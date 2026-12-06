@@ -1533,6 +1533,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-38",
       "Artículo 38. Régimen aplicable."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title4",
+      "art-94",
+      "Artículo 94. Facultades de la inspección de transportes"
     ]
   ],
   "guias": [
@@ -4399,6 +4405,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-40",
       "Artículo 40. Sanciones."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title9",
+      "art-103",
+      "Artículo 103. Sanciones."
     ]
   ],
   "guardadoras": [
@@ -4845,6 +4857,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title8",
       "art-127",
       "Artículo 127. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-94",
+      "Artículo 94. Deber de colaboración."
     ]
   ],
   "guardadores": [
@@ -5201,6 +5219,48 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title8",
       "art-127",
       "Artículo 127. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title9",
+      "art-93",
+      "Artículo 93. Sujetos responsables de la infracción."
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title1",
+      "art-4",
+      "Artículo 4. Deducciones autonómicas."
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title6",
+      "art-55",
+      "Artículo 55. Mal uso de «1·1·2 Comunitat Valenciana»."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-17",
+      "Artículo 17. Derecho de las personas menores de edad a "
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-87",
+      "Artículo 87. Defensa de sus derechos."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title9",
+      "art-139",
+      "Artículo 139. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-41",
+      "Artículo 41. Derechos de los padres y familiares."
     ]
   ],
   "guardador": [
@@ -5541,6 +5601,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title7",
       "art-223",
       "Artículo 223. Trato preferente en el ámbito de la atenc"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-36",
+      "Artículo 36. Derecho al disfrute del más alto nivel pos"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-104",
+      "Artículo 104. Concepto de desamparo."
     ]
   ],
   "guardara": [
@@ -5909,6 +5981,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title8",
       "art-130",
       "Artículo 130. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-87",
+      "Artículo 87. Defensa de sus derechos."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title4",
+      "art-75",
+      "Artículo 75. Derecho de acceso de las personas profesio"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title6",
+      "art-98",
+      "Artículo 98. Principios de actuación."
     ]
   ],
   "guardar": [
@@ -8653,6 +8743,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title8",
       "art-292",
       "Artículo 292. Convenios de planeamiento."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title2",
+      "art-28",
+      "Artículo 28. Comité de Asuntos Internos."
     ]
   ],
   "guie": [
@@ -11153,6 +11249,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-10",
       "Artículo 10. Estatutos."
+    ],
+    [
+      "BOE-A-2022-7004",
+      "title2",
+      "art-1",
+      "Artículo 1. El Presidente o Presidenta."
     ]
   ],
   "guarderia": [
@@ -11365,6 +11467,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-3-bis",
       "Artículo 3 bis. Deducción por gastos de guardería."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title10",
+      "art-100",
+      "Artículo 100. Del personal de vigilancia."
     ]
   ],
   "gubernamental": [
@@ -13387,6 +13495,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-86",
       "Artículo 86. Áreas de Desarrollo Rural."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-66",
+      "Artículo 66. Construcciones en suelo rústico."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title4",
+      "art-54",
+      "Artículo 54. Distancias de seguridad sanitaria."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-93",
+      "Artículo 93. Deber de reserva."
     ]
   ],
   "guiara": [
@@ -13517,6 +13643,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-16",
       "Artículo 16. Programación de actuaciones para el desarr"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title2",
+      "art-4",
+      "Artículo 4. Líneas de actuación."
     ]
   ],
   "guiar": [
@@ -13783,6 +13921,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-4",
       "Artículo 4. Transversalidad de la actuación de los pode"
+    ],
+    [
+      "BOE-A-2021-430",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-21",
+      "Artículo 21. Plan Territorial."
     ]
   ],
   "guardas": [
@@ -14085,6 +14235,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title8",
       "art-71",
       "Artículo 71. Vigilancia y protección privada de Cotos d"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title6",
+      "art-177",
+      "Artículo 177. Colaboración con el ministerio fiscal."
     ]
   ],
   "guinovart": [
@@ -14259,6 +14415,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-3-bis",
       "Artículo 3 bis. Deducción por gastos de guardería."
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title1",
+      "art-4",
+      "Artículo 4. Deducciones autonómicas."
     ]
   ],
   "guarismos": [
@@ -14469,6 +14631,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-98",
       "Artículo 98. Atribuciones de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title1",
+      "art-4",
+      "Artículo 4. Deducciones autonómicas."
     ]
   ],
   "guadiana": [
@@ -15357,6 +15525,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-134",
       "Artículo 134. Derechos de los niños y los adolescentes "
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title5",
+      "art-62",
+      "Artículo 62. Requisitos de acceso."
     ]
   ],
   "guiarse": [
@@ -16763,6 +16937,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title1",
+      "art-4",
+      "Artículo 4. Deducciones autonómicas."
     ]
   ],
   "guiandoles": [
@@ -17057,6 +17237,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-23",
       "Artículo 23. Modificación del título XVII del texto ref"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "guardagujas": [
@@ -17285,6 +17471,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-10",
+      "Artículo 10. Criterios de ordenación sostenible."
     ]
   ],
   "guionista": [
@@ -17661,6 +17853,30 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-6",
       "Artículo 6. Protección de los menores."
+    ]
+  ],
+  "guisquerias": [
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-34",
+      "Artículo 34. Horario de los establecimientos."
+    ]
+  ],
+  "guardarropia": [
+    [
+      "BOE-A-2018-1870",
+      "title22",
+      "art-22-6",
+      "Artículo 22.1-6 Cuota íntegra."
+    ]
+  ],
+  "guerrillero": [
+    [
+      "BOE-A-2019-1936",
+      "title2",
+      "art-5",
+      "Artículo 5. Determinación de las víctimas."
     ]
   ]
 };

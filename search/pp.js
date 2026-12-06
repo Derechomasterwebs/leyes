@@ -448,5 +448,13 @@ window.BOE_SEARCH_SHARDS["pp"] = {
       "art-31",
       "Artículo 31. Modificación del capítulo IV del título IV"
     ]
+  ],
+  "ppis": [
+    [
+      "BOE-A-2019-3489",
+      "title4",
+      "art-78",
+      "Artículo 78. El Plan personalizado de intervención soci"
+    ]
   ]
 };

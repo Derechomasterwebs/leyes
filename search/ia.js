@@ -467,6 +467,12 @@ window.BOE_SEARCH_SHARDS["ia"] = {
       "title3",
       "art-8",
       "Artículo 8. Retribución anual de la actividad de distri"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "ian": [
@@ -521,6 +527,22 @@ window.BOE_SEARCH_SHARDS["ia"] = {
       "title1",
       "art-1",
       "Artículo 1. Créditos iniciales y su financiación."
+    ]
+  ],
+  "iaboral": [
+    [
+      "BOE-A-1985-5205",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ]
+  ],
+  "iam": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
     ]
   ]
 };

@@ -148,5 +148,21 @@ window.BOE_SEARCH_SHARDS["ou"] = {
       "art-6",
       "Artículo 6. Formas de violencia LGBTI-fóbica."
     ]
+  ],
+  "outlet": [
+    [
+      "BOE-A-2011-6875",
+      "title5",
+      "art-82",
+      "Artículo 82. Venta de excedentes de producción o de tem"
+    ]
+  ],
+  "outlets": [
+    [
+      "BOE-A-2018-16344",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de venta ambulante o no sedentaria"
+    ]
   ]
 };

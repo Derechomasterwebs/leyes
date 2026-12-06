@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2021-21113 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2021-21113"] = {
+  "idBoe": "BOE-A-2021-21113",
+  "titulo": "Decreto-ley 24/2021, de 26 de octubre, de aceleración del despliegue de las energías renovables distribuidas y participadas.",
+  "rango": "Decreto-ley",
+  "ambito": "Autonómico",
+  "fechaDisposicion": "20211026",
+  "fechaPublicacion": "20211222",
+  "fechaVigencia": "20211028",
+  "fechaActualizacionBoe": "20261006T080339Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es-ct/dl/2021/10/26/24",
+  "actualizadoLocal": "2026-12-06",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Objeto.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2021-21113/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Modificación del Decreto-ley 16/2019, de 26 de noviembre, de medidas urgentes para la emergencia climática y el impulso a las energías renovables.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2021-21113/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Modificación de la Ley 16/2017, de 1 de agosto, del cambio climático.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2021-21113/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Medidas en materia de autoconsumo de energía eléctrica.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2021-21113/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Creación de la Mesa de Diálogo Social de las Energías Renovables.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2021-21113/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Composición y funcionamiento de la Mesa de Diálogo Social de las Energías Renovables.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2021-21113/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

@@ -4579,6 +4579,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-17",
       "Artículo 17. Normas para el otorgamiento de los títulos"
+    ],
+    [
+      "BOE-A-1991-9614",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "otorgados": [
@@ -6919,6 +6925,24 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title8",
       "art-158-quater",
       "Artículo 158 quater. Funciones de las entidades privada"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-143",
+      "Artículo 143. Régimen del control administrativo de las"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-53",
+      "Artículo 53. Deberes de las personas."
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos frente a la Administración de la G"
     ]
   ],
   "otorgue": [
@@ -10259,6 +10283,54 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title9",
       "art-187",
       "Artículo 187. Medida cautelar de suspensión."
+    ],
+    [
+      "BOE-A-2011-6650",
+      "title8",
+      "art-58",
+      "Artículo 58. Infracciones leves."
+    ],
+    [
+      "BOE-A-2021-430",
+      "title3",
+      "art-16",
+      "Artículo 16. Suspensión y pérdida de la condición de un"
+    ],
+    [
+      "BOE-A-2021-526",
+      "title4",
+      "art-85",
+      "Artículo 85. Infracciones de las actividades sometidas "
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title9",
+      "art-104",
+      "Artículo 104. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title9",
+      "art-105",
+      "Artículo 105. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-16344",
+      "title2",
+      "art-11",
+      "Artículo 11. Extinción y revocación de la autorización."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title2",
+      "art-16",
+      "Artículo 16. Revocación y caducidad de la licencia."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title2",
+      "art-17",
+      "Artículo 17. Licencias de apertura para instalaciones e"
     ]
   ],
   "otorgaron": [
@@ -10351,6 +10423,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-37",
       "Artículo 37. Deberes de las personas deportistas."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-38",
+      "Artículo 38. Obras ilegales."
+    ],
+    [
+      "BOE-A-2021-526",
+      "title3",
+      "art-56",
+      "Artículo 56. Competencias inspectoras."
     ]
   ],
   "otorgante": [
@@ -11671,6 +11755,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-76",
       "Artículo 76. Gastos de urbanización a cargo de las pers"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-16",
+      "Artículo 16. Escritura de constitución."
     ]
   ],
   "otorgaran": [
@@ -14391,6 +14481,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "articulo-octavo-modificacion-del-codigo-de-comercio",
       "Artículo octavo. Modificación del Código de Comercio."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title8",
+      "art-177",
+      "Artículo 177. Revisión de oficio."
     ]
   ],
   "otorgarla": [
@@ -14925,6 +15021,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title8",
       "art-151",
       "Artículo 151. Procedimiento de otorgamiento de las lice"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-147",
+      "Artículo 147. El procedimiento general de otorgamiento "
     ]
   ],
   "otorgare": [
@@ -15205,6 +15307,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-62",
       "Artículo 62. Atención sanitaria a las personas trans."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "other": [
@@ -15295,6 +15403,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-153",
       "Artículo 153. Régimen y alcance de las licencias urbaní"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-147",
+      "Artículo 147. El procedimiento general de otorgamiento "
     ]
   ],
   "otorgandoseles": [
@@ -15303,6 +15417,62 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-28",
       "Artículo 28. Convocatoria abierta."
+    ]
+  ],
+  "otoscopia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "otica": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "otomicroscopia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "otofibroscopia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "otico": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "otoemisiones": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "otudts": [
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-166-ter",
+      "Artículo 166 ter. Control de los actos sujetos a declar"
     ]
   ]
 };

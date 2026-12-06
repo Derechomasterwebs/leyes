@@ -526,5 +526,13 @@ window.BOE_SEARCH_SHARDS["cc"] = {
       "art-239",
       "Artículo 239. Modificación de la Ley 16/2015 en relació"
     ]
+  ],
+  "ccr5": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
+    ]
   ]
 };

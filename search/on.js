@@ -2593,6 +2593,60 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title2",
       "art-23",
       "Artículo 23. Baja voluntaria."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-20",
+      "Artículo 20. Baja de la persona socia."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-27",
+      "Artículo 27. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-29",
+      "Artículo 29. Límites a la transmisión."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title3",
+      "art-26",
+      "Artículo 26. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title6",
+      "art-40",
+      "Artículo 40. Derechos de tanteo y retracto de bienes mu"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title6",
+      "art-135",
+      "Artículo 135. Reservas de terrenos."
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title2",
+      "art-13",
+      "Artículo 13. Transmisiones patrimoniales onerosas."
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title2",
+      "art-14-bis",
+      "Artículo 14 bis. Bonificaciones."
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title2",
+      "art-14-ter",
+      "Artículo 14 ter. Plazos de presentación."
     ]
   ],
   "onzas": [
@@ -3203,6 +3257,18 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title5",
       "art-108",
       "Artículo 108. Notificación de transmisión."
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title1",
+      "art-2",
+      "Artículo 2. Obligaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title5",
+      "art-32",
+      "Artículo 32. Infracciones."
     ]
   ],
   "onomastica": [
@@ -4165,6 +4231,18 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title3",
       "art-41",
       "Artículo 41. Contenido del planeamiento."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-43",
+      "Artículo 43. Criterios generales de intervención sobre "
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "ondeara": [
@@ -4217,6 +4295,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title2",
       "art-11",
       "Artículo 11. Planes de recepción y manipulación de dese"
+    ],
+    [
+      "BOE-A-2018-98",
+      "title2",
+      "art-19",
+      "Artículo 19. Composición."
     ]
   ],
   "onoro": [
@@ -4553,6 +4637,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "articulo-diez",
       "Artículo diez."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "onu": [
@@ -4645,6 +4735,18 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title3",
       "art-8",
       "Artículo 8. Derecho de acceso a los documentos."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-43",
+      "Artículo 43. Derecho a la educación."
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios generales."
     ]
   ],
   "onobrychis": [
@@ -4787,6 +4889,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-11",
       "Artículo 11. Comités hospitalarios de transfusión."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-9",
+      "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
     ]
   ],
   "oncologica": [

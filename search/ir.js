@@ -295,6 +295,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-10",
       "Artículo 10. Memoria económico-financiera."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title1",
+      "art-1-16",
+      "Artículo 1.3-7 Elementos cuantitativos de la tasa."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title10",
+      "art-111",
+      "Artículo 111. Reparación e indemnización."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title10",
+      "art-107",
+      "Artículo 107. Infracciones muy graves."
     ]
   ],
   "iran": [
@@ -3197,6 +3215,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-7",
       "Artículo 7. Competencias y recursos para ejercerlas."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title8",
+      "art-171",
+      "Artículo 171. Actuación de la Administración."
     ]
   ],
   "irretroactividad": [
@@ -3283,6 +3307,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title10",
       "art-128",
       "Artículo 128. Principio de irretroactividad."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title8",
+      "art-94",
+      "Artículo 94. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title10",
+      "art-168",
+      "Artículo 168. Principios de la potestad disciplinaria."
     ]
   ],
   "irregulares": [
@@ -3597,6 +3633,36 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-53",
       "Artículo 53. Responsabilidad de las personas consumidor"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-71",
+      "Artículo 71. Asentamientos en suelo rústico."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title6",
+      "art-78",
+      "Artículo 78. Régimen del derecho a la protección del pe"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title10",
+      "art-171",
+      "Artículo 171. Faltas graves."
     ]
   ],
   "irregularidades": [
@@ -5495,6 +5561,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title2",
+      "art-16",
+      "Artículo 16. Revocación y caducidad de la licencia."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title6",
+      "art-78",
+      "Artículo 78. Régimen del derecho a la protección del pe"
     ]
   ],
   "irrevocable": [
@@ -6235,6 +6313,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title9",
       "art-92",
       "Artículo 92. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title8",
+      "art-89",
+      "Artículo 89. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title3",
+      "art-26",
+      "Artículo 26. Procedimiento para dejar sin efecto o modi"
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title9",
+      "art-140",
+      "Artículo 140. Infracciones muy graves."
     ]
   ],
   "irrelevante": [
@@ -6411,6 +6507,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-139",
       "Artículo 139. Modificación de la Ley de Patrimonio."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title13",
+      "art-13",
+      "Artículo 13. 1-1 Hecho imponible."
     ]
   ],
   "irroguen": [
@@ -6491,6 +6593,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title7",
       "art-135",
       "Artículo 135. Régimen jurídico de los perjuicios irroga"
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title8",
+      "art-149",
+      "Artículo 149. Régimen jurídico de los perjuicios causad"
     ]
   ],
   "irregularmente": [
@@ -7149,6 +7257,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-22",
       "Artículo 22. Abandono escolar."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title8",
+      "art-189",
+      "Artículo 189. Infracciones muy graves."
     ]
   ],
   "irrogarian": [
@@ -7699,6 +7819,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-12",
       "Artículo 12. Salvaguardia."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "irrogados": [
@@ -8127,6 +8253,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-31-ter",
       "Artículo 31 ter. Deflactación del tramo autonómico de l"
+    ],
+    [
+      "BOE-A-2026-9799",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de las personas destinatarias"
     ]
   ],
   "irrogase": [
@@ -8257,6 +8389,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title10",
       "art-140",
       "Artículo 140. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-526",
+      "title4",
+      "art-73",
+      "Artículo 73. Suspensión inmediata de actividades e inst"
+    ],
+    [
+      "BOE-A-2019-281",
+      "title3",
+      "art-49",
+      "Artículo 49. Unidades de referencia para las personas c"
     ]
   ],
   "irrecuperable": [
@@ -8359,6 +8503,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-76",
       "Artículo 76. Pólizas y tarifas de primas."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title3",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "irun": [
@@ -8559,6 +8709,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-6",
       "Artículo 6. Denominación de venta."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
     ]
   ],
   "irav": [
@@ -8817,6 +8979,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-6",
       "Artículo 6. Obligaciones de lectura de los equipos de c"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
     ]
   ],
   "irrespetuosos": [
@@ -8861,6 +9029,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-7",
       "Artículo 7. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-72",
+      "Artículo 72. Entrada y permanencia de personas menores "
     ]
   ],
   "irrevocablemente": [
@@ -8881,6 +9055,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-56",
       "Artículo 56. Concepto."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title4",
+      "art-57",
+      "Artículo 57. Concepto."
     ]
   ],
   "irrision": [
@@ -8949,6 +9129,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-8",
       "Artículo 8. Responsabilidad por daños causados por espe"
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title7",
+      "art-108",
+      "Artículo 108. Infracciones muy graves."
     ]
   ],
   "irredimible": [
@@ -9153,6 +9339,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-78",
       "Artículo 78. Transformación."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-68",
+      "Artículo 68. Fondos sociales obligatorios."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-84",
+      "Artículo 84. Transformación de cooperativas en otras so"
     ]
   ],
   "iris": [
@@ -9253,6 +9451,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-13",
       "Artículo 13. Causas de pérdida de la condición de coope"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title4",
+      "art-135",
+      "Artículo 135. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title5",
+      "art-139",
+      "Artículo 139. Infracciones y sanciones."
     ]
   ],
   "irreemplazable": [
@@ -9579,6 +9789,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title6",
+      "art-60",
+      "Artículo 60. Concepto de trastorno adictivo, adicción y"
     ]
   ],
   "irrespetuoso": [
@@ -9595,6 +9811,50 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-78",
       "Artículo 78. Transformación."
+    ]
+  ],
+  "irrazonada": [
+    [
+      "BOE-A-2021-430",
+      "title5",
+      "art-21",
+      "Artículo 21. Clasificación de las infracciones."
+    ]
+  ],
+  "iridotomia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "irradiadas": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
+    ]
+  ],
+  "irrecuperables": [
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-79",
+      "Artículo 79. Conservación y uso del patrimonio industri"
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-83",
+      "Artículo 83. Conservación y uso del patrimonio científi"
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title1",
+      "art-10-bis",
+      "Artículo 10 bis. Actuaciones administrativas inmediatas"
     ]
   ]
 };

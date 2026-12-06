@@ -6175,6 +6175,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-30",
       "Artículo 30. Derechos y deberes de las personas propiet"
+    ],
+    [
+      "BOE-A-1986-24334",
+      "title1",
+      "art-9-bis",
+      "Artículo 9 bis. Régimen especial del gasóleo industrial"
     ]
   ],
   "gestores": [
@@ -10939,6 +10945,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title3",
+      "art-21",
+      "Artículo 21. Los directores, gerentes y otros gestores "
     ]
   ],
   "geograficos": [
@@ -11835,6 +11847,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-31",
       "Artículo 31. Centros y servicios de atención integrados"
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title2",
+      "art-14",
+      "Artículo 14. Resolución."
     ]
   ],
   "generar": [
@@ -19185,6 +19203,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-139",
       "Artículo 139. Concepto de reparcelación."
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title2",
+      "art-12",
+      "Artículo 12. Obligaciones de las personas administrador"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title7",
+      "art-80",
+      "Artículo 80. Investigación e innovación."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title2",
+      "art-13",
+      "Artículo 13. Deberes de las personas profesionales de l"
     ]
   ],
   "genitales": [
@@ -19229,6 +19265,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-171",
       "Artículo 171. Ejercicio de la atención inmediata en el "
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2019-281",
+      "title3",
+      "art-50",
+      "Artículo 50. Buenas prácticas en la gestión sanitaria, "
     ]
   ],
   "genetico": [
@@ -19855,6 +19903,42 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-62",
       "Artículo 62. Patrimonio genético."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2025-21454",
+      "title3",
+      "art-7",
+      "Artículo 7. Acción de la Administración Autonómica."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title4",
+      "art-36",
+      "Artículo 36. Prevención de los problemas de salud y sus"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-56",
+      "Artículo 56. Derecho a la promoción de la salud y a la "
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title3",
+      "art-49",
+      "Artículo 49. Razas en peligro de extinción."
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-15",
+      "Artículo 15. Prevención de las discapacidades y de su e"
     ]
   ],
   "genetica": [
@@ -22533,6 +22617,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title9",
       "art-193",
       "Artículo 193. Restablecimiento voluntario de la realida"
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title5",
+      "art-30",
+      "Artículo 30. Principio general de responsabilidad."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title3",
+      "art-29",
+      "Artículo 29. Objetivos de la ordenación comercial."
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title1",
+      "art-2",
+      "Artículo 2. El derecho a disfrutar de una vivienda aseq"
     ]
   ],
   "generador": [
@@ -22991,6 +23093,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-80",
       "Artículo 80. Empleo en el deporte."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-89",
+      "Artículo 89. Acción protectora."
     ]
   ],
   "generalista": [
@@ -23071,6 +23185,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-53",
       "Artículo 53. Misión de la enfermería."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title2",
+      "art-15",
+      "Artículo 15. Atención primaria."
     ]
   ],
   "genericas": [
@@ -23505,6 +23625,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-59",
       "Artículo 59. Catálogo de Especies Amenazadas de Extrema"
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-30",
+      "Artículo 30. Régimen urbanístico."
+    ],
+    [
+      "BOE-A-2022-7004",
+      "title9",
+      "art-39",
+      "Artículo 39. Principios de buena regulación."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-118",
+      "Artículo 118. Relación de la persona o entidad que oste"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title5",
+      "art-64",
+      "Artículo 64. Personas con discapacidad o diversidad fun"
     ]
   ],
   "gestionado": [
@@ -25027,6 +25171,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title3",
+      "art-29",
+      "Artículo 29. Objetivos de la ordenación comercial."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title3",
+      "art-30",
+      "Artículo 30. Instrumentos para la ordenación territoria"
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title3",
+      "art-33",
+      "Artículo 33. Autorización de establecimientos comercial"
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title7",
+      "art-75",
+      "Artículo 75. Proyectos de Ordenación y Planes Técnicos."
     ]
   ],
   "geolocalizacion": [
@@ -25137,6 +25305,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-45",
       "Artículo 45. La inclusión social de las personas con di"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title6",
+      "art-76",
+      "Artículo 76. Derechos individuales."
     ]
   ],
   "generasen": [
@@ -25235,6 +25409,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title9",
       "art-119",
       "Artículo 119. Excedencia por cuidado de familiares."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title9",
+      "art-153",
+      "Artículo 153. Excedencia voluntaria por cuidado de fami"
     ]
   ],
   "gestora": [
@@ -27813,6 +27993,54 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-126",
       "Artículo 126. Declaración de estado ruinoso."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title5",
+      "art-60",
+      "Artículo 60. Uso de plaguicidas."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-59",
+      "Artículo 59. Salud escolar."
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title1",
+      "art-3",
+      "Artículo 3. Reconocimiento y titulares de derechos."
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-27",
+      "Artículo 27. Empleo con apoyo y enclaves laborales."
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-40",
+      "Artículo 40. Derechos de las personas con discapacidad "
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-66",
+      "Artículo 66. Reducción del precio de los billetes."
     ]
   ],
   "generada": [
@@ -29299,6 +29527,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-64",
       "Artículo 64. Adición de un capítulo XIX al título XII d"
+    ],
+    [
+      "BOE-A-2017-2423",
+      "title2",
+      "art-6",
+      "Artículo 6. Composición del Consejo de Dirección."
     ]
   ],
   "geotermicos": [
@@ -31137,6 +31371,78 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-28",
       "Artículo 28. Concepto."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title2",
+      "art-12",
+      "Artículo 12. Clasificación."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title5",
+      "art-64",
+      "Artículo 64. Medidas de protección."
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title2",
+      "art-8",
+      "Artículo 8. Principio de justicia intergeneracional."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-85",
+      "Artículo 85. Protección y salvaguarda del patrimonio cu"
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title3",
+      "art-19",
+      "Artículo 19. Reparación."
+    ],
+    [
+      "BOE-A-2025-21454",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title4",
+      "art-34",
+      "Artículo 34. Sanidad ambiental."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title2",
+      "art-4",
+      "Artículo 4. Líneas de actuación."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title2",
+      "art-44",
+      "Artículo 44. Modificación de los créditos iniciales."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title2",
+      "art-50",
+      "Artículo 50. Generaciones de crédito y anulaciones."
     ]
   ],
   "generaus": [
@@ -34419,6 +34725,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-115",
       "Artículo 115. Interés público de la cooperación. Princi"
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-12",
+      "Artículo 12. Planes de movilidad de nuevas áreas genera"
     ]
   ],
   "generadora": [
@@ -34655,6 +34967,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-28",
       "Artículo 28. Concepto."
+    ],
+    [
+      "BOE-A-2021-21113",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas en materia de autoconsumo de energí"
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-12",
+      "Artículo 12. Planes de movilidad de nuevas áreas genera"
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title8",
+      "art-119",
+      "Artículo 119. Investigación e innovación."
     ]
   ],
   "gestiones": [
@@ -35365,6 +35695,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-22",
       "Artículo 22. Protección general, deberes y garantías."
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title1",
+      "art-13",
+      "Artículo 13. Asociaciones de protección y defensa."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-29",
+      "Artículo 29. Protección de la infancia, la adolescencia"
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-8",
+      "Artículo 8. Preferencia en la concesión de subvenciones"
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-9",
+      "Artículo 9. Preferencia en la contratación administrati"
     ]
   ],
   "generica": [
@@ -36231,6 +36585,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-25",
       "Artículo 25. Garantía del derecho a la educación y a la"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-85",
+      "Artículo 85. Garantía genérica."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title5",
+      "art-73",
+      "Artículo 73. Jubilación."
     ]
   ],
   "generalmente": [
@@ -38865,6 +39231,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-8",
       "Artículo 8. Directrices Básicas de Ordenación de los Re"
+    ],
+    [
+      "BOE-A-2021-430",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho de acceso a lugares y espacios priv"
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title5",
+      "art-67",
+      "Artículo 67. Información sobre la cuantía de la reducci"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones legales."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title3",
+      "art-80",
+      "Artículo 80. Planificación."
+    ],
+    [
+      "BOE-A-2018-16341",
+      "title7",
+      "art-36",
+      "Artículo 36. Apoyo económico por otras administraciones"
     ]
   ],
   "geotecnico": [
@@ -39061,6 +39457,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-23",
       "Artículo 23. Actuaciones urbanísticas."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-65",
+      "Artículo 65. Deberes y limitaciones de las personas pro"
     ]
   ],
   "generalizar": [
@@ -39981,6 +40383,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-45",
       "Artículo 45. Planes especiales."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-68",
+      "Artículo 68. Fondos sociales obligatorios."
+    ],
+    [
+      "BOE-A-1986-24334",
+      "title1",
+      "art-10",
+      "Artículo 10. Exenciones."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-8",
+      "Artículo 8. Estacionamiento de bicicletas"
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title3",
+      "art-83",
+      "Artículo 83. Infraestructuras logísticas."
     ]
   ],
   "gerencia": [
@@ -42755,6 +43181,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-178",
       "Artículo 178. Intervención desde los servicios sociales"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2018-98",
+      "title6",
+      "art-78",
+      "Artículo 78. Derechos."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title6",
+      "art-80",
+      "Artículo 80. Permisos."
     ]
   ],
   "gestiona": [
@@ -43483,6 +43927,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-13",
       "Artículo 13. Información sobre procedimientos administr"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title31",
+      "art-31-31",
+      "Artículo 31.7-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title5",
+      "art-57",
+      "Artículo 57. Competencias administrativas."
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title6",
+      "art-50",
+      "Artículo 50. Funciones."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title9",
+      "art-131",
+      "Artículo 131. Actuación de la Inspección."
     ]
   ],
   "geograficamente": [
@@ -43683,6 +44151,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-97",
       "Artículo 97. Juntas rectoras."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title2",
+      "art-14",
+      "Artículo 14. Resolución."
     ]
   ],
   "genital": [
@@ -43853,6 +44327,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-63",
       "Artículo 63. Atención sanitaria a las personas intersex"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-9",
+      "Artículo 9. Derecho al buen trato y protección de la in"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-14",
+      "Artículo 14. Protección contra la explotación sexual, l"
+    ],
+    [
+      "BOE-A-2019-281",
+      "title3",
+      "art-49",
+      "Artículo 49. Unidades de referencia para las personas c"
     ]
   ],
   "genocidio": [
@@ -45185,6 +45689,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-17",
       "Artículo 17. Principios de cooperación y colaboración, "
+    ],
+    [
+      "BOE-A-2011-6650",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-6650",
+      "title8",
+      "art-69",
+      "Artículo 69. Procedimiento."
+    ],
+    [
+      "BOE-A-2011-6650",
+      "title8",
+      "art-71",
+      "Artículo 71. Recursos."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title9",
+      "art-129",
+      "Artículo 129. Personal inspector."
     ]
   ],
   "gestionaran": [
@@ -45643,6 +46171,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-118",
       "Artículo 118. Política de museos."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title3",
+      "art-120",
+      "Artículo 120. Sujetos, objeto y ámbito."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-71",
+      "Artículo 71. Asentamientos en suelo rústico."
+    ],
+    [
+      "BOE-A-2018-16344",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de autorización de la actividad de "
     ]
   ],
   "gestoria": [
@@ -45905,6 +46451,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-95",
       "Artículo 95. Cooperativas de transporte."
+    ],
+    [
+      "BOE-A-2023-10640",
+      "title3",
+      "art-38",
+      "Artículo 38. Fomento de la investigación y la innovació"
     ]
   ],
   "generaria": [
@@ -46221,6 +46773,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-51",
       "Artículo 51. Urgencias arqueológicas."
+    ],
+    [
+      "BOE-A-2017-2423",
+      "title2",
+      "art-11",
+      "Artículo 11. Atribuciones de la Presidencia y de la Dir"
     ]
   ],
   "genericamente": [
@@ -46421,6 +46979,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-15",
       "Artículo 15. Presupuesto."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-70",
+      "Artículo 70. Requisitos de la calificación rústica."
     ]
   ],
   "geoportal": [
@@ -47035,6 +47599,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-50",
       "Artículo 50. Intervenciones arqueológicas."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-57",
+      "Artículo 57. Definición y clasificación de las activida"
     ]
   ],
   "geomagnetismo": [
@@ -47411,6 +47981,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-94",
       "Artículo 94. Aprobación definitiva."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title2",
+      "art-20",
+      "Artículo 20. Servicios de la atención secundaria."
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-5",
+      "Artículo 5. De las competencias de la Generalitat."
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-37",
+      "Artículo 37. Centros de atención diurna o ambulatoria."
     ]
   ],
   "gerenciales": [
@@ -48191,6 +48779,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-56",
       "Artículo 56. Detectores de metales."
+    ],
+    [
+      "BOE-A-2011-6650",
+      "title7",
+      "art-52",
+      "Artículo 52. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-22",
+      "Artículo 22. Prospecciones y excavaciones arqueológicas"
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title4",
+      "art-55",
+      "Artículo 55. Concepto."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title4",
+      "art-58",
+      "Artículo 58. Actuaciones arqueológicas y paleontológica"
     ]
   ],
   "geologico": [
@@ -48763,6 +49375,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-18",
       "Artículo 18. Reservas Naturales."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-56",
+      "Artículo 56. Definición del patrimonio arqueológico y p"
     ]
   ],
   "generaran": [
@@ -49131,6 +49749,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-64",
       "Artículo 64. Criterios generales."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title4",
+      "art-60",
+      "Artículo 60. Actuaciones ilícitas."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title10",
+      "art-101",
+      "Artículo 101. Conductas constitutivas de infracción."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-63",
+      "Artículo 63. El descubridor de hallazgos casuales y pre"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title4",
+      "art-53",
+      "Artículo 53. Plan estratégico de recursos humanos."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-19",
+      "Artículo 19. Campañas de prevención de infecciones de t"
     ]
   ],
   "generarse": [
@@ -49355,6 +50003,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-47",
       "Artículo 47. Anulación de la condición de Coto de Caza "
+    ],
+    [
+      "BOE-A-1986-24334",
+      "title1",
+      "art-12-bis",
+      "Artículo 12 bis. Devoluciones a agricultores y transpor"
     ]
   ],
   "generaron": [
@@ -50289,6 +50943,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-42",
       "Artículo 42. Asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title3",
+      "art-48",
+      "Artículo 48. Hoja de servicios."
     ]
   ],
   "germenes": [
@@ -50399,6 +51059,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-39",
       "Artículo 39. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-6650",
+      "title8",
+      "art-60",
+      "Artículo 60. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "generase": [
@@ -50579,6 +51251,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title11",
       "art-333-2",
       "Artículo 333-2. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title20",
+      "art-20-4",
+      "Artículo 20.1-4 Cuota íntegra."
     ]
   ],
   "geometricos": [
@@ -50953,6 +51631,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-105",
       "Artículo 105. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-35",
+      "Artículo 3.8-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title26",
+      "art-26-20",
+      "Artículo 26.4-4 Cuota íntegra."
     ]
   ],
   "genealogicos": [
@@ -51367,6 +52057,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-176",
       "Artículo 176. Situación de riesgo."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-16",
+      "Artículo 16. Atención sanitaria en el ámbito reproducti"
     ]
   ],
   "generalistas": [
@@ -51629,6 +52325,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-70",
       "Artículo 70. Plan Director de Instalaciones y Equipamie"
+    ],
+    [
+      "BOE-A-2011-6650",
+      "title8",
+      "art-57",
+      "Artículo 57. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2011-6650",
+      "title8",
+      "art-63",
+      "Artículo 63. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title9",
+      "art-92",
+      "Artículo 92. Infracciones."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title9",
+      "art-96",
+      "Artículo 96. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title6",
+      "art-63",
+      "Artículo 63. Criterios de clasificación."
     ]
   ],
   "generalizaran": [
@@ -52159,6 +52885,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-82",
       "Artículo 82. Regulación de la reproducción en cautivida"
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title6",
+      "art-66",
+      "Artículo 66. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title2",
+      "art-14",
+      "Artículo 14. Traslado de restos y pruebas genéticas."
+    ],
+    [
+      "BOE-A-2025-21454",
+      "title3",
+      "art-15",
+      "Artículo 15. Del depósito, traslado y destino de restos"
     ]
   ],
   "gerontologica": [
@@ -52185,6 +52929,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-102",
       "Artículo 102. Protección de las personas LGTBI mayores."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-33",
+      "Artículo 33. Protección de las personas LGTBI mayores."
     ]
   ],
   "geriatrica": [
@@ -52323,6 +53073,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-39",
       "Artículo 39. Tarifas para instalaciones de la categoría"
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title1",
+      "art-4",
+      "Artículo 4. Deducciones autonómicas."
     ]
   ],
   "geoquimicos": [
@@ -53163,6 +53919,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-63",
       "Artículo 63. Las granjas cinegéticas."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title3",
+      "art-49",
+      "Artículo 49. Razas en peligro de extinción."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title9",
+      "art-149",
+      "Artículo 149. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-36",
+      "Artículo 36. Derecho al disfrute del más alto nivel pos"
     ]
   ],
   "geoespaciales": [
@@ -53489,6 +54269,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-79",
       "Artículo 79. Información de acceso público."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-69",
+      "Artículo 69. Calificación rústica."
     ]
   ],
   "gespro": [
@@ -53887,6 +54673,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-22",
       "Artículo 22. Informe urbanístico municipal."
+    ],
+    [
+      "BOE-A-2025-21454",
+      "title2",
+      "art-6",
+      "Artículo 6. Censo."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-38",
+      "Artículo 38. Determinaciones y documentación."
     ]
   ],
   "geologica": [
@@ -54147,6 +54945,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-12",
       "Artículo 12. Condiciones de las zonas de recuperación d"
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title3",
+      "art-75",
+      "Artículo 75. Zona de dominio público."
     ]
   ],
   "generalidades": [
@@ -54657,6 +55461,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "generalhasta": [
@@ -54745,6 +55555,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-47",
       "Artículo 47. Medicamentos de terapia avanzada."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "gesiton": [
@@ -55237,6 +56053,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-163",
       "Artículo 163. Modificación de la Ley 2/2014 en relación"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-90",
+      "Artículo 90. Modalidades de gestión directa."
     ]
   ],
   "geotecnica": [
@@ -55525,6 +56347,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "generation": [
@@ -55737,6 +56565,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-31",
       "Artículo 31. Modificación del capítulo IV del título IV"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-30",
+      "Artículo 3.7-5 Cuota íntegra."
     ]
   ],
   "genil": [
@@ -56391,6 +57225,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-51",
       "Artículo 51. Apoyo al sector agrícola, ganadero y fores"
+    ],
+    [
+      "BOE-A-2023-10640",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2023-10640",
+      "title4",
+      "art-51",
+      "Artículo 51. Foros de participación."
     ]
   ],
   "genica": [
@@ -56517,6 +57363,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-13",
       "Artículo 13. Otros casos que requieren la autorización "
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
     ]
   ],
   "genotipado": [
@@ -56555,6 +57413,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-20",
       "Artículo 20. Centros Nacionales de Referencia."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
     ]
   ],
   "genealogica": [
@@ -56659,6 +57523,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title6",
+      "art-66",
+      "Artículo 66. Disposiciones generales."
     ]
   ],
   "genoma": [
@@ -57047,6 +57917,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-32",
       "Artículo 32. Solicitud de autorización."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
     ]
   ],
   "gestacional": [
@@ -57899,6 +58781,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos de calidad."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
     ]
   ],
   "germinantes": [
@@ -57953,6 +58841,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-222-2",
       "Artículo 222-2. Poder en previsión de pérdida sobreveni"
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias de los municipios."
     ]
   ],
   "gec": [
@@ -58027,6 +58921,76 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Gratuidad y carácter altruista."
+    ]
+  ],
+  "gencia": [
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-48",
+      "Artículo 48. Infracciones graves."
+    ]
+  ],
+  "geoentorno": [
+    [
+      "BOE-A-2026-17836",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "genitourinario": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "genitografia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "genitourinaria": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "genotipaje": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
+    ]
+  ],
+  "generalicen": [
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-10",
+      "Artículo 10. Criterios de ordenación sostenible."
+    ]
+  ],
+  "generandole": [
+    [
+      "BOE-A-2017-2421",
+      "title6",
+      "art-28",
+      "Artículo 28. Igualdad y no discriminación en el acceso "
     ]
   ]
 };

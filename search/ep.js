@@ -325,6 +325,30 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-62",
       "Artículo 62. Atención sanitaria a las personas trans."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas."
+    ],
+    [
+      "BOE-A-2025-21454",
+      "title6",
+      "articulo-23-libertad-de-expresion-y-de-catedra",
+      "Artículo. 23 Libertad de expresión y de cátedra."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title1",
+      "art-4-quater",
+      "Artículo 4 quater."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title8",
+      "art-98",
+      "Artículo 98. Faltas graves."
     ]
   ],
   "epoca": [
@@ -699,6 +723,30 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-46",
       "Artículo 46. Usos incompatibles."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-44",
+      "Artículo 44. Entornos de protección."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title4",
+      "art-55",
+      "Artículo 55. Concepto."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title5",
+      "art-50",
+      "Artículo 50. Plan de Protección de los Ecosistemas Fore"
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title5",
+      "art-52",
+      "Artículo 52. Prevención."
     ]
   ],
   "epidemiologica": [
@@ -1271,6 +1319,60 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-12",
       "Artículo 12. Recogida de información y coordinación asi"
+    ],
+    [
+      "BOE-A-2011-6650",
+      "title3",
+      "art-18",
+      "Artículo 18. Red de Vigilancia Epidemiológica en Extrem"
+    ],
+    [
+      "BOE-A-2011-6650",
+      "title3",
+      "art-19",
+      "Artículo 19. Funciones."
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title2",
+      "art-14",
+      "Artículo 14. Políticas públicas en materia de vigilanci"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title4",
+      "art-26",
+      "Artículo 26. Sistema de Información en Salud Pública de"
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title1",
+      "art-7",
+      "Artículo 7. Veterinarios de explotación habilitados."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title1",
+      "art-8",
+      "Artículo 8. Redes de vigilancia epidemiológica."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title2",
+      "art-16",
+      "Artículo 16. Obligaciones."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title3",
+      "art-46",
+      "Artículo 46. Movimiento de animales."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title4",
+      "art-84",
+      "Artículo 84. Fomento de las ADS."
     ]
   ],
   "epigrafes": [
@@ -3449,6 +3551,48 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-33",
       "Artículo 33. Criterios de intervención en inmuebles."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-43",
+      "Artículo 43. Criterios generales de intervención sobre "
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title7",
+      "art-76",
+      "Artículo 76. Aprovechamientos."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title10",
+      "art-101",
+      "Artículo 101. Conductas constitutivas de infracción."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title6",
+      "art-45",
+      "Artículo 45. Criterios de intervención en bienes inmueb"
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-59",
+      "Artículo 59. Red de yacimientos arqueológicos visitable"
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title5",
+      "art-98",
+      "Artículo 98. Contenido de las ordenanzas."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title3",
+      "art-36",
+      "Artículo 36. Prestación puntual de servicios por conven"
     ]
   ],
   "epidemiologicas": [
@@ -3595,6 +3739,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title4",
       "art-34",
       "Artículo 34. El Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-12",
+      "Artículo 29.1-12 Cuota íntegra por otros conceptos."
     ]
   ],
   "epidemiologicos": [
@@ -3831,6 +3981,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-39",
       "Artículo 39. Investigación."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title4",
+      "art-27",
+      "Artículo 27. Objetivos del Sistema de Información en Sa"
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title6",
+      "art-121",
+      "Artículo 121. Diagnóstico."
     ]
   ],
   "epizootias": [
@@ -4187,6 +4349,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title8",
       "art-111",
       "Artículo 111. Infracciones leves."
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title3",
+      "art-26",
+      "Artículo 26. Obligaciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-26",
+      "Artículo 3.7-1 Hecho imponible."
     ]
   ],
   "episiotomia": [
@@ -4355,6 +4529,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title7",
       "art-177",
       "Artículo 177. Indicadores de riesgo."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
     ]
   ],
   "epidemiologia": [
@@ -4557,6 +4737,30 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title6",
       "art-51",
       "Artículo 51. De la Atención Sanitaria Urgente."
+    ],
+    [
+      "BOE-A-2011-6650",
+      "title3",
+      "art-15",
+      "Artículo 15. Objetivos del Sistema de Información en Sa"
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title2",
+      "art-14",
+      "Artículo 14. Políticas públicas en materia de vigilanci"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title4",
+      "art-27",
+      "Artículo 27. Objetivos del Sistema de Información en Sa"
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title6",
+      "art-115",
+      "Artículo 115. Campañas de control y erradicación."
     ]
   ],
   "epresa": [
@@ -4969,6 +5173,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title9",
       "art-75",
       "Artículo 75. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title9",
+      "art-150",
+      "Artículo 150. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title9",
+      "art-151",
+      "Artículo 151. Infracciones muy graves."
     ]
   ],
   "epizootico": [
@@ -5019,6 +5235,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-5",
       "Artículo 5. Movimiento."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title6",
+      "art-118",
+      "Artículo 118. Notificación."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title9",
+      "art-151",
+      "Artículo 151. Infracciones muy graves."
     ]
   ],
   "epizootiologicos": [
@@ -5133,6 +5361,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-6",
       "Artículo 6. Pérdida y suspensión de la garantía."
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title2",
+      "art-12",
+      "Artículo 12. Conselleria competente en materia de prote"
     ]
   ],
   "epitome": [
@@ -5359,6 +5593,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-28",
       "Artículo 28. Garantías de seguridad."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title2",
+      "art-16",
+      "Artículo 16. Obligaciones."
     ]
   ],
   "epa": [
@@ -5597,6 +5837,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title5",
       "art-18",
       "Artículo 18. Coordinación con otras administraciones."
+    ],
+    [
+      "BOE-A-2011-6650",
+      "title7",
+      "art-47",
+      "Artículo 47. Funciones y programas de actuación."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias de la Generalitat."
     ]
   ],
   "epidemica": [
@@ -5605,6 +5857,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title6",
       "art-29",
       "Artículo 29. Planes de contingencia ante COVID-19."
+    ],
+    [
+      "BOE-A-2011-6650",
+      "title3",
+      "art-22",
+      "Artículo 22. Situaciones de Alerta y Emergencia en Salu"
     ]
   ],
   "eprom": [
@@ -5771,6 +6029,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-4",
       "Artículo 4. Tipología."
+    ],
+    [
+      "BOE-A-2021-430",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "epsar": [
@@ -5827,6 +6097,86 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title7",
       "art-57",
       "Artículo 57. Plan de gestión del riesgo del agua regene"
+    ]
+  ],
+  "episcopal": [
+    [
+      "BOE-A-2004-19175",
+      "title7",
+      "art-79",
+      "Artículo 79. Beneficios fiscales."
+    ]
+  ],
+  "epidermico": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "epiluminiscencia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "epiduroscopia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "epinefrina": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "epicutaneas": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "epidural": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "epididimo": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "epstein": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "epitelios": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ]
 };

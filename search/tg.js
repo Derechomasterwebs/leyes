@@ -16,5 +16,13 @@ window.BOE_SEARCH_SHARDS["tg"] = {
       "art-309",
       "Artículo 309. Censo."
     ]
+  ],
+  "tgd": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
   ]
 };

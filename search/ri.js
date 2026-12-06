@@ -511,6 +511,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-229",
       "Artículo 229. Autorizaciones de usos, construcciones, i"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title3",
+      "art-7",
+      "Artículo 7. Configuración del Sistema Valenciano de Sal"
     ]
   ],
   "rias": [
@@ -639,6 +645,30 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title3",
+      "art-117",
+      "Artículo 117. Sujetos, objeto y ámbito."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title3",
+      "art-118",
+      "Artículo 118. Sujetos, objeto y ámbito."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title1",
+      "art-13",
+      "Artículo 13. Comisión de Espectáculos Públicos de Aragó"
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-34",
+      "Artículo 34. Horario de los establecimientos."
     ]
   ],
   "ria": [
@@ -821,6 +851,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title7",
       "art-112",
       "Artículo 112. Modificación del Decreto 272/2019, de 27 "
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-34",
+      "Artículo 34. Horario de los establecimientos."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-38",
+      "Artículo 38. Espai de la Memòria i Llibertat."
     ]
   ],
   "rios": [
@@ -3241,6 +3289,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-83",
       "Artículo 83. Clasificación y normas generales."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title3",
+      "art-85",
+      "Artículo 85. Instalaciones ferroviarias privadas de mer"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title4",
+      "art-34",
+      "Artículo 34. Régimen jurídico aplicable al personal pro"
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios generales."
     ]
   ],
   "rinones": [
@@ -4573,6 +4639,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title10",
       "art-312",
       "Artículo 312. Formación específica en materia de infanc"
+    ],
+    [
+      "BOE-A-2025-21454",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "ritmo": [
@@ -4935,6 +5007,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-158",
       "Artículo 158. Elección del sistema."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title10",
+      "art-171",
+      "Artículo 171. Régimen de abonos a cuenta, pagos anticip"
     ]
   ],
   "rigen": [
@@ -7503,6 +7587,36 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-16",
       "Artículo 16. Elecciones parciales."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title2",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title3",
+      "art-48",
+      "Artículo 48. Hoja de servicios."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title2",
+      "art-41-bis",
+      "Artículo 41 bis. Transporte a la demanda."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title3",
+      "art-88",
+      "Artículo 88. Construcción y ejecución de infraestructur"
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title3",
+      "art-90",
+      "Artículo 90. Declaración sobre la red."
     ]
   ],
   "riego": [
@@ -8991,6 +9105,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title7",
       "art-82",
       "Artículo 82. Definición, catálogo y depósito de bienes "
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title6",
+      "art-97",
+      "Artículo 97. Los espacios deportivos en el medio natura"
     ]
   ],
   "rite": [
@@ -9649,6 +9769,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-9",
       "Artículo 9. Criterios específicos para la implantación "
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title4",
+      "art-4-2",
+      "Artículo 4.1-2 Exenciones."
     ]
   ],
   "rigiendo": [
@@ -9959,6 +10085,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios de gestión."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-52",
+      "Artículo 52. Deberes del personal de los centros, servi"
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title3",
+      "art-57",
+      "Artículo 57. Promoción de especialidades farmacéuticas."
     ]
   ],
   "riqueza": [
@@ -10555,6 +10693,48 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-6",
       "Artículo 6. Clasificación."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title2",
+      "art-12",
+      "Artículo 12. Clasificación."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title3",
+      "art-29",
+      "Artículo 29. Objetivos de la ordenación comercial."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title5",
+      "art-47",
+      "Artículo 47. Competencias administrativas."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title6",
+      "art-66",
+      "Artículo 66. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-61",
+      "Artículo 61. Minorías culturales."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title1",
+      "art-3",
+      "Artículo 3. De la estructura del sector público de la G"
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos frente a la Administración de la G"
     ]
   ],
   "riadas": [
@@ -10831,6 +11011,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-14",
       "Artículo 14. Integración y coordinación con el procedim"
+    ],
+    [
+      "BOE-A-2021-526",
+      "title2",
+      "art-16",
+      "Artículo 16. Contenido de la autorización ambiental uni"
+    ],
+    [
+      "BOE-A-2021-526",
+      "title2",
+      "art-43",
+      "Artículo 43. Contenido de la licencia."
     ]
   ],
   "riberas": [
@@ -10953,6 +11145,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title6",
+      "art-66",
+      "Artículo 66. Disposiciones generales."
     ]
   ],
   "rio": [
@@ -11807,6 +12005,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-5",
       "Artículo 5. Relaciones interadministrativas."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title7",
+      "art-81",
+      "Artículo 81. Aceptación de herencias, legados y donacio"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-74",
+      "Artículo 74. Bienes del patrimonio etnográfico."
     ]
   ],
   "riberenos": [
@@ -12219,6 +12435,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-153",
       "Artículo 153. Tarifas."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title13",
+      "art-13-7",
+      "Artículo 13.1-7 Cuota íntegra."
     ]
   ],
   "rin": [
@@ -12757,6 +12979,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-29",
       "Artículo 29. Deberes de las personas propietarias de su"
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title3",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-76",
+      "Artículo 76. Coeficientes de homogeneización de usos y "
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title8",
+      "art-85",
+      "Artículo 85. Actuaciones inspectoras."
     ]
   ],
   "ritmos": [
@@ -12879,6 +13119,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-41",
       "Artículo 41. Líneas de acción institucional para atende"
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-10",
+      "Artículo 10. Planes municipales de movilidad."
     ]
   ],
   "rindan": [
@@ -12959,6 +13205,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-10",
       "Artículo 10. Deducción por cantidades donadas para la c"
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title6",
+      "art-122",
+      "Artículo 122. Ámbito de la auditoría de cuentas anuales"
     ]
   ],
   "rinv": [
@@ -13067,6 +13319,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title7",
       "art-96",
       "Artículo 96. Concepto."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title5",
+      "art-63",
+      "Artículo 63. Concepto."
     ]
   ],
   "riia": [
@@ -13497,6 +13755,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-74",
       "Artículo 74. Pago e ingreso."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title23",
+      "art-23-4",
+      "Artículo 23.1-4 Cuota íntegra."
     ]
   ],
   "rinda": [
@@ -14705,6 +14969,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-6",
       "Artículo 6. Pruebas relativas al grado de integración e"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
     ]
   ],
   "riquezas": [
@@ -15299,6 +15569,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-62",
       "Artículo 62. Adaptación al cambio climático en el medio"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "ricas": [
@@ -15333,6 +15609,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-25",
       "Artículo 25. Clasificación de los bienes de interés cul"
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title2",
+      "art-17",
+      "Artículo 17. Categorías de los bienes inmateriales."
     ]
   ],
   "riola": [
@@ -15859,6 +16141,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title1",
+      "art-8",
+      "Artículo 8. El Consejo Superior del Patrimonio Cultural"
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title1",
+      "art-9",
+      "Artículo 9. Instituciones consultivas."
     ]
   ],
   "riojanas": [
@@ -15867,6 +16161,36 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de colaboración entre las Admini"
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title1",
+      "art-8",
+      "Artículo 8. El Consejo Superior del Patrimonio Cultural"
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-29",
+      "Artículo 29. Límites a la transmisión."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-47",
+      "Artículo 47. Depósito y exposición."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title7",
+      "art-82",
+      "Artículo 82. Cesión de bienes culturales de titularidad"
     ]
   ],
   "riojana": [
@@ -15881,6 +16205,30 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-32",
       "Artículo 32. Deducciones autonómicas a aplicar sobre la"
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title1",
+      "art-2",
+      "Artículo 2. Patrimonio cultural histórico y artístico d"
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title1",
+      "art-8",
+      "Artículo 8. El Consejo Superior del Patrimonio Cultural"
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title2",
+      "art-11",
+      "Artículo 11. Definición."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title5",
+      "art-64",
+      "Artículo 64. Medidas de protección."
     ]
   ],
   "riojano": [
@@ -15919,6 +16267,36 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-77",
       "Artículo 77. Defensoría del contribuyente riojano."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de colaboración entre las Admini"
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-25",
+      "Artículo 25. Deber general de conservación."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title5",
+      "art-64",
+      "Artículo 64. Medidas de protección."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title7",
+      "art-81",
+      "Artículo 81. Aceptación de herencias, legados y donacio"
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title7",
+      "art-82",
+      "Artículo 82. Cesión de bienes culturales de titularidad"
     ]
   ],
   "rivadedeva": [
@@ -16013,6 +16391,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "articulo-undecimo-modificacion-de-los-puntos-3-y-5-del-apart",
       "Artículo undécimo. Modificación de los puntos 3 y 5 del"
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-45",
+      "Artículo 45. Competencias."
     ]
   ],
   "rianxo": [
@@ -16297,6 +16681,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos para la importación y exportació"
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title2",
+      "art-20",
+      "Artículo 20. Licencia en patrimonio cultural."
     ]
   ],
   "rior": [
@@ -16511,6 +16901,108 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-125",
       "Artículo 125. Evaluación de los edificios e inspección "
+    ]
+  ],
+  "ries": [
+    [
+      "BOE-A-2006-1246",
+      "title1",
+      "art-6",
+      "Artículo 6. Condiciones técnicas."
+    ]
+  ],
+  "riran": [
+    [
+      "BOE-A-2006-1246",
+      "title1",
+      "art-7",
+      "Artículo 7. Autorizaciones y licencias."
+    ]
+  ],
+  "riamente": [
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-27",
+      "Artículo 27. Obligaciones de los titulares."
+    ]
+  ],
+  "rizacion": [
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-48",
+      "Artículo 48. Infracciones graves."
+    ]
+  ],
+  "rinon": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "rizolisis": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "ristocetina": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "ripa": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "rinoscopia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "rigiscan": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "rinomanometria": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "rinoseptoplastia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ]
 };

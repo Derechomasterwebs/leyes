@@ -319,6 +319,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-280",
       "Artículo 280. Hecho imponible."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
     ]
   ],
   "frecuencias": [
@@ -2797,6 +2803,36 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-101",
       "Artículo 101. Limitaciones en relación con sustancias."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title6",
+      "art-69",
+      "Artículo 69. Prohibiciones."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title3",
+      "art-75",
+      "Artículo 75. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title3",
+      "art-76",
+      "Artículo 76. Zona de protección."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-75",
+      "Artículo 75. Derecho a una protección especial como per"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title6",
+      "art-76",
+      "Artículo 76. Derechos individuales."
     ]
   ],
   "fresco": [
@@ -2979,6 +3015,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-5",
       "Artículo 5. Subumbrales de tomates."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
     ]
   ],
   "frondosas": [
@@ -4191,6 +4239,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-21",
       "Artículo 21. Contratación del sector público."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-81",
+      "Artículo 81. Calidad nutricional de los menús infantile"
     ]
   ],
   "frontera": [
@@ -6789,6 +6843,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title8",
       "art-107",
       "Artículo 107. Otros permisos del personal funcionario."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-43",
+      "Artículo 43. Criterios generales de intervención sobre "
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title12",
+      "art-12-5",
+      "Artículo 12.1-5 Base imponible."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "fraccionada": [
@@ -6995,6 +7067,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-15",
       "Artículo 15. Expropiación forzosa de viviendas."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title14",
+      "art-14-3",
+      "Artículo 14.1-3 Devengo y exigibilidad."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "fraccionaria": [
@@ -7655,6 +7739,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-37",
       "Artículo 37. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title1",
+      "art-3",
+      "Artículo 3. Líneas generales de actuación."
     ]
   ],
   "francas": [
@@ -7963,6 +8053,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-11",
       "Artículo 11. Coordinación para la autorización de activ"
+    ],
+    [
+      "BOE-A-1986-24334",
+      "title1",
+      "art-11",
+      "Artículo 11. Concepto exportación."
     ]
   ],
   "fronterizos": [
@@ -8635,6 +8731,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-12",
       "Artículo 12. Requisitos para obtener la condición de be"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title20",
+      "art-20-4",
+      "Artículo 20.1-4 Cuota íntegra."
     ]
   ],
   "frecuencia": [
@@ -10191,6 +10293,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-19",
       "Artículo 19. Derechos de naturaleza privada de la Hacie"
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title1",
+      "art-13",
+      "Artículo 13. Aplazamiento o fraccionamiento de deudas d"
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title1",
+      "art-17",
+      "Artículo 17. Derechos de naturaleza privada de la Hacie"
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title3",
+      "art-79",
+      "Artículo 79. Fraccionamiento de pagos."
     ]
   ],
   "frecuentes": [
@@ -11287,6 +11407,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2018-3361",
+      "title1",
+      "art-11",
+      "Artículo 11. Funciones."
     ]
   ],
   "frio": [
@@ -11829,6 +11955,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-105",
       "Artículo 105. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title2",
+      "art-53",
+      "Artículo 53. Requisitos técnicos."
     ]
   ],
   "fronteriza": [
@@ -15891,6 +16035,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-20",
       "Artículo 20. Exclusiones en el transporte internacional"
+    ],
+    [
+      "BOE-A-2025-21454",
+      "title2",
+      "art-6",
+      "Artículo 6. Censo."
     ]
   ],
   "fronterizo": [
@@ -17201,6 +17351,36 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title10",
       "art-127",
       "Artículo 127. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-6650",
+      "title8",
+      "art-59",
+      "Artículo 59. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-430",
+      "title5",
+      "art-21",
+      "Artículo 21. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title9",
+      "art-151",
+      "Artículo 151. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2026-9799",
+      "title5",
+      "art-36",
+      "Artículo 36. Resolución."
+    ],
+    [
+      "BOE-A-2026-9799",
+      "title6",
+      "art-51",
+      "Artículo 51. Infracciones muy graves."
     ]
   ],
   "fraccionados": [
@@ -18809,6 +18989,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-60",
       "Artículo 60. Clasificación de Especies Amenazadas de Ex"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title4",
+      "art-4-10",
+      "Artículo 4.1-10 Pagos fraccionados."
     ]
   ],
   "franjas": [
@@ -19279,6 +19465,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-10",
       "Artículo 10. Actuaciones informativas."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-31",
+      "Artículo 31. Promoción y protección de los derechos en "
     ]
   ],
   "frustrar": [
@@ -19353,6 +19545,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-114",
       "Artículo 114. Diligencias."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-87",
+      "Artículo 87. Defensa de sus derechos."
     ]
   ],
   "fraccionamiento": [
@@ -20343,6 +20541,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title10",
       "art-80",
       "Artículo 80. El 1,5 por cien cultural."
+    ],
+    [
+      "BOE-A-1993-31103",
+      "title2",
+      "art-22",
+      "Artículo 22. Distribución de la muestra."
     ]
   ],
   "fraccionables": [
@@ -20739,6 +20943,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-48",
       "Artículo 48. Limitaciones de los propietarios en suelo "
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-148",
+      "Artículo 148. Licencias de división del suelo y de las "
     ]
   ],
   "fraudulento": [
@@ -20879,6 +21089,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title10",
       "art-127",
       "Artículo 127. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2026-9799",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de las personas destinatarias"
+    ],
+    [
+      "BOE-A-2026-9799",
+      "title6",
+      "art-50",
+      "Artículo 50. Infracciones graves."
+    ],
+    [
+      "BOE-A-2026-9799",
+      "title9",
+      "art-78",
+      "Artículo 78. Control."
     ]
   ],
   "fracaso": [
@@ -20977,6 +21205,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-121",
       "Artículo 121. Apoyos a personas menores en situación de"
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title2",
+      "art-25",
+      "Artículo 25. Espacios vulnerables."
     ]
   ],
   "framework": [
@@ -21747,6 +21981,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-29",
       "Artículo 29. Derecho de admisión."
+    ],
+    [
+      "BOE-A-1991-23615",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "frenar": [
@@ -21967,6 +22207,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-561-30",
       "Artículo 561-30. Árboles muertos y dañados."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-45",
+      "Artículo 3.10-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title5",
+      "art-87",
+      "Artículo 87. Terrenos excluidos."
     ]
   ],
   "fructificaciones": [
@@ -22491,6 +22743,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-50",
       "Artículo 50. Intervenciones arqueológicas."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias administrativas."
     ]
   ],
   "fracturacion": [
@@ -22563,6 +22821,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-65",
       "Artículo 65. Aplicación de ingresos y gastos."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title4",
+      "art-85",
+      "Artículo 85. Contabilización."
     ]
   ],
   "fraccionario": [
@@ -22589,6 +22853,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-65",
       "Artículo 65. Aplicación de ingresos y gastos."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title4",
+      "art-85",
+      "Artículo 85. Contabilización."
     ]
   ],
   "fragmentarse": [
@@ -23999,6 +24269,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-18",
       "Artículo 18. Reservas Naturales."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title5",
+      "art-41",
+      "Artículo 41. Plan de Conservación de Suelos."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title7",
+      "art-89",
+      "Artículo 89. Regulación de las actividades recreativas."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title2",
+      "art-25",
+      "Artículo 25. Espacios vulnerables."
     ]
   ],
   "franquicias": [
@@ -24827,6 +25121,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-47",
       "Artículo 47. Medicamentos de terapia avanzada."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "fringilidas": [
@@ -24981,6 +25281,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-72",
       "Artículo 72. Hecho imponible."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
     ]
   ],
   "freir": [
@@ -25311,6 +25617,96 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos básicos."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title2",
+      "art-5",
+      "Artículo 5. Determinación de las víctimas."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title2",
+      "art-7",
+      "Artículo 7. Reglamentación de las intervenciones en fos"
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title2",
+      "art-15",
+      "Artículo 15. Mapa de fosas o de localización de restos."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title3",
+      "art-19",
+      "Artículo 19. Reparación."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title3",
+      "art-20",
+      "Artículo 20. Reconocimiento de las víctimas."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title3",
+      "art-24",
+      "Artículo 24. Investigación científica y divulgación."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title3",
+      "art-25",
+      "Artículo 25. Elementos contrarios a la Memoria Históric"
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title3",
+      "art-27",
+      "Artículo 27. Destino de los elementos que ensalcen la D"
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title4",
+      "art-38",
+      "Artículo 38. Documentos de la Memoria Histórica y Democ"
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title5",
+      "art-41",
+      "Artículo 41. Reconocimiento del papel y la relevancia d"
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title7",
+      "art-53",
+      "Artículo 53. Infracciones."
     ]
   ],
   "franquistas": [
@@ -25387,6 +25783,42 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-36",
       "Artículo 36. Infracciones."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title2",
+      "art-5",
+      "Artículo 5. Determinación de las víctimas."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title3",
+      "art-23",
+      "Artículo 23. Reparación por trabajos forzados y/o priva"
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title3",
+      "art-24",
+      "Artículo 24. Investigación científica y divulgación."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title3",
+      "art-25",
+      "Artículo 25. Elementos contrarios a la Memoria Históric"
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title5",
+      "art-41",
+      "Artículo 41. Reconocimiento del papel y la relevancia d"
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title7",
+      "art-53",
+      "Artículo 53. Infracciones."
     ]
   ],
   "fragiles": [
@@ -25609,6 +26041,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-46",
       "Artículo 46. Usos incompatibles."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
     ]
   ],
   "friccion": [
@@ -25835,6 +26279,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title4",
+      "art-4-2",
+      "Artículo 4.1-2 Exenciones."
     ]
   ],
   "fresno": [
@@ -25923,6 +26373,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-242",
       "Artículo 242. Edificación y urbanización simultáneas."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title3",
+      "art-28",
+      "Artículo 28. Lugar de Memoria Histórica y Democrática d"
     ]
   ],
   "freatica": [
@@ -26165,6 +26621,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-72",
       "Artículo 72. Hecho imponible."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "frri": [
@@ -26623,6 +27091,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-72",
       "Artículo 72. Tipos y cuotas tributarios."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-23",
+      "Artículo 29.3-5 Cuota íntegra."
     ]
   ],
   "francobordo": [
@@ -27039,6 +27513,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-15",
       "Artículo 15. Acción sociocomunitaria."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
     ]
   ],
   "fraganti": [
@@ -27105,6 +27585,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "frustrara": [
@@ -27149,6 +27635,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
     ]
   ],
   "franquiciador": [
@@ -27751,6 +28243,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-427-20",
       "Artículo 427-20. Frutos de la cosa legada."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title7",
+      "art-80",
+      "Artículo 80. Investigación e innovación."
     ]
   ],
   "frustran": [
@@ -27835,6 +28333,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-5",
       "Artículo 5. Funciones."
+    ]
+  ],
+  "frr": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "fructosamina": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "fresnedal": [
+    [
+      "BOE-A-1995-19108",
+      "title2",
+      "art-20",
+      "Artículo 20. Montes Preservados."
     ]
   ]
 };

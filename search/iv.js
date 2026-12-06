@@ -971,6 +971,42 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2018-98",
+      "title5",
+      "art-76",
+      "Artículo 76. Homologación de la formación."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title6",
+      "art-104",
+      "Artículo 104. La formación en el empleo público."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title6",
+      "art-105",
+      "Artículo 105. Derecho a la formación."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title6",
+      "art-106",
+      "Artículo 106. Deber de formación."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title7",
+      "art-111",
+      "Artículo 111. Concurso."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title7",
+      "art-127",
+      "Artículo 127. Reasignación de efectivos."
     ]
   ],
   "ivd": [
@@ -1019,6 +1055,302 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "title7",
       "art-119",
       "Artículo 119. Modificación de la Ley 4/1991, de 13 de m"
+    ],
+    [
+      "BOE-A-1991-9614",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1991-9614",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1991-9614",
+      "title2",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1991-9614",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1991-9614",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1991-9614",
+      "title2",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-1991-9614",
+      "title3",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1991-9614",
+      "title4",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-1991-9614",
+      "title5",
+      "art-15",
+      "Artículo 15."
+    ]
+  ],
+  "ivam": [
+    [
+      "BOE-A-2018-1870",
+      "title22",
+      "art-22",
+      "Artículo 22.1-1 Hecho imponible."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title22",
+      "art-22-7",
+      "Artículo 22.1-7 Cuota líquida."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title22",
+      "art-22-9",
+      "Artículo 22.1-9 Especialidades."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title22",
+      "art-22-10",
+      "Artículo 22.2-1 Hecho imponible."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title22",
+      "art-22-11",
+      "Artículo 22.2-2 Exenciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title22",
+      "art-22-12",
+      "Artículo 22.2-3 Devengo y exigibilidad."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title22",
+      "art-22-15",
+      "Artículo 22.2-6 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title22",
+      "art-22-17",
+      "Artículo 22.2-8 Documento de formalización del préstamo"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title22",
+      "art-22-18",
+      "Artículo 22.3-1 Hecho imponible."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title22",
+      "art-22-22",
+      "Artículo 22.3-5 Sustitutos del contribuyente."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title22",
+      "art-22-24",
+      "Artículo 22.3-7 Cuota líquida."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title22",
+      "art-22-25",
+      "Artículo 22.3-8 Documento de formalización de la cesión"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title22",
+      "art-22-26",
+      "Artículo 22.4-1 Hecho imponible."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title22",
+      "art-22-27",
+      "Artículo 22.4-2 Exenciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title22",
+      "art-22-31",
+      "Artículo 22.4-6 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title22",
+      "art-22-32",
+      "Artículo 22.4-7 Documento de formalización de la explot"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title22",
+      "art-22-33",
+      "Artículo 22.5-1 Hecho imponible."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title22",
+      "art-22-34",
+      "Artículo 22.5-2 Exenciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title22",
+      "art-22-37",
+      "Artículo 22.5-5 Cuota íntegra."
+    ]
+  ],
+  "ivaspe": [
+    [
+      "BOE-A-2018-1870",
+      "title34",
+      "art-34",
+      "Artículo 34.1-1 Hecho imponible."
+    ],
+    [
+      "BOE-A-2017-2423",
+      "title2",
+      "art-5",
+      "Artículo 5. Órganos."
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title7",
+      "art-61",
+      "Artículo 61. El Puesto de Mando Avanzado (PMA)."
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title9",
+      "art-68",
+      "Artículo 68. Formación por el Instituto Valenciano de S"
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title9",
+      "art-69",
+      "Artículo 69. Funciones del IVASPE en materia de protecc"
+    ],
+    [
+      "BOE-A-2018-98",
+      "title2",
+      "art-14",
+      "Artículo 14. Otros órganos."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title2",
+      "art-15",
+      "Artículo 15. Naturaleza."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title2",
+      "art-16",
+      "Artículo 16. Funciones."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title2",
+      "art-20",
+      "Artículo 20. Normas de funcionamiento y régimen interio"
+    ],
+    [
+      "BOE-A-2018-98",
+      "title2",
+      "art-25",
+      "Artículo 25. Funciones."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title3",
+      "art-41",
+      "Artículo 41. Personal funcionario de carrera."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title3",
+      "art-41-bis",
+      "Artículo 41 bis. Personal funcionario interino."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title4",
+      "art-61",
+      "Artículo 61. Sistema de promoción."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title5",
+      "art-75",
+      "Artículo 75. Planificación y carácter de la docencia."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title5",
+      "art-76",
+      "Artículo 76. Homologación de la formación."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title8",
+      "art-108",
+      "Artículo 108. Régimen disciplinario del personal funcio"
+    ]
+  ],
+  "ivf": [
+    [
+      "BOE-A-2015-1952",
+      "title5",
+      "art-91",
+      "Artículo 91. De los avales a prestar por el sector públ"
+    ]
+  ],
+  "ivafiq": [
+    [
+      "BOE-A-2019-3489",
+      "title8",
+      "art-125",
+      "Artículo 125. Institut Valencià de Formació, Investigac"
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title8",
+      "art-126",
+      "Artículo 126. Colaboración institucional."
+    ],
+    [
+      "BOE-A-2026-9799",
+      "title9",
+      "art-76",
+      "Artículo 76. Calidad, investigación y formación."
     ]
   ]
 };

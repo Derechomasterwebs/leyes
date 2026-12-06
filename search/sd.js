@@ -24,5 +24,21 @@ window.BOE_SEARCH_SHARDS["sd"] = {
       "art-43",
       "Artículo 43. Sistemas complementarios de recogida selec"
     ]
+  ],
+  "sdl": [
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-12",
+      "Artículo 12. Indicadores y estándares de sostenibilidad"
+    ]
+  ],
+  "sdg": [
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-12",
+      "Artículo 12. Indicadores y estándares de sostenibilidad"
+    ]
   ]
 };

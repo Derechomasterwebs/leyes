@@ -12333,6 +12333,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-13",
       "Artículo 13. Objeto, funciones, contenido, documentació"
+    ],
+    [
+      "BOE-A-2021-430",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho de acceso a lugares públicos o de u"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-10",
+      "Artículo 10. Criterios de ordenación sostenible."
     ]
   ],
   "pleno": [
@@ -19767,6 +19779,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-22",
       "Artículo 22. Nombramiento de personal docente, personal"
+    ],
+    [
+      "BOE-A-2018-98",
+      "title3",
+      "art-36",
+      "Artículo 36. Prestación puntual de servicios por conven"
     ]
   ],
   "plantee": [
@@ -20413,6 +20431,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-102",
       "Artículo 102. Discrepancias."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title6",
+      "art-105",
+      "Artículo 105. Discrepancias."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title6",
+      "art-116",
+      "Artículo 116. Efectos de los informes de control financ"
     ]
   ],
   "planteados": [
@@ -20775,6 +20805,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-48",
       "Artículo 48. Incapacidades, prohibiciones e incompatibi"
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title3",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-9",
+      "Artículo 9. Concepto y tipos."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-20",
+      "Artículo 20. Foro de la Movilidad de la Comunitat Valen"
     ]
   ],
   "plantearse": [
@@ -21341,6 +21389,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-52",
       "Artículo 52. Recursos y reclamaciones."
+    ],
+    [
+      "BOE-A-2011-6650",
+      "title3",
+      "art-21",
+      "Artículo 21. Sistema de Respuesta a las Alertas y Emerg"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title4",
+      "art-25",
+      "Artículo 25. Sistema de Alerta Precoz y Respuesta Rápid"
+    ],
+    [
+      "BOE-A-1991-9614",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "planteamiento": [
@@ -22105,6 +22171,36 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2021-526",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios inspiradores de la intervención "
+    ],
+    [
+      "BOE-A-2022-7004",
+      "title2",
+      "art-4",
+      "Artículo 4. Atribuciones."
+    ],
+    [
+      "BOE-A-2022-7004",
+      "title5",
+      "art-12",
+      "Artículo 12. Competencias."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title3",
+      "art-20",
+      "Artículo 20. Personal eventual."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title6",
+      "art-77",
+      "Artículo 77. Derechos individuales ejercidos colectivam"
     ]
   ],
   "planteada": [
@@ -22683,6 +22779,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-33",
       "Artículo 33. Modificación de la Ley 24/2002, de 5 de di"
+    ],
+    [
+      "BOE-A-2009-7196",
+      "title4",
+      "art-24",
+      "Artículo 24. Documentación y audiencia."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title3",
+      "art-62",
+      "Artículo 62. Estudios de planeamiento de infraestructur"
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title6",
+      "art-105",
+      "Artículo 105. Discrepancias."
+    ],
+    [
+      "BOE-A-2018-16341",
+      "title5",
+      "art-23",
+      "Artículo 23. Pleno de la mancomunidad."
     ]
   ],
   "pluralidad": [
@@ -24659,6 +24779,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-67",
       "Artículo 67. Finalidad y características de la evaluaci"
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title6",
+      "art-46",
+      "Artículo 46. Seguimiento y evaluación del Plan Extremeñ"
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title6",
+      "art-123-quater",
+      "Artículo 123 quáter. Plan anual de supervisión continua"
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title6",
+      "art-123-quinquies",
+      "Artículo 123 quinquies. Informes de supervisión continu"
     ]
   ],
   "plenipotenciario": [
@@ -25291,6 +25429,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-43",
       "Artículo 43. Comité Técnico."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title9",
+      "art-165",
+      "Artículo 165. Efectos y reingreso al servicio activo en"
+    ],
+    [
+      "BOE-A-2019-281",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "plenaria": [
@@ -25947,6 +26097,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-6",
       "Artículo 6. Funcionamiento de la Comisión de coordinaci"
+    ],
+    [
+      "BOE-A-2018-16341",
+      "title5",
+      "art-22",
+      "Artículo 22. Constitución tras las elecciones."
     ]
   ],
   "plenas": [
@@ -26243,6 +26399,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title4",
+      "art-33",
+      "Artículo 33. Seguridad alimentaria."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-29",
+      "Artículo 29. Protección de la infancia, la adolescencia"
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la ley."
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios generales."
     ]
   ],
   "pluralismo": [
@@ -26647,6 +26827,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-85",
       "Artículo 85. Principios de actuación en el ámbito de la"
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2023-10640",
+      "title2",
+      "art-21",
+      "Artículo 21. Consultas ciudadanas."
     ]
   ],
   "plen": [
@@ -29407,6 +29599,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-39",
       "Artículo 39. Obligaciones de los equipos directivos."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-36",
+      "Artículo 36. Derecho de voto."
     ]
   ],
   "planteado": [
@@ -29955,6 +30153,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-2",
       "Artículo 2. Objeto de la mediación."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title4",
+      "art-84",
+      "Artículo 84. Comité de Ética de los Servicios Sociales."
     ]
   ],
   "planos": [
@@ -31715,6 +31919,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-26",
       "Artículo 26. Medios prohibidos de caza y de control de "
+    ],
+    [
+      "BOE-A-1986-24334",
+      "title1",
+      "art-9",
+      "Artículo 9. Tipos impositivos."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "plasticos": [
@@ -32223,6 +32445,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
     ]
   ],
   "plasmaticas": [
@@ -33049,6 +33283,48 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-46",
       "Artículo 46. Usos incompatibles."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-30",
+      "Artículo 3.7-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-45",
+      "Artículo 3.10-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title3",
+      "art-20",
+      "Artículo 20. Reconocimiento de las víctimas."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title3",
+      "art-25",
+      "Artículo 25. Elementos contrarios a la Memoria Históric"
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title7",
+      "art-53",
+      "Artículo 53. Infracciones."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-162",
+      "Artículo 162. Comunicaciones previas de obras, instalac"
     ]
   ],
   "plastico": [
@@ -34175,6 +34451,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-105",
       "Artículo 105. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-23",
+      "Artículo 29.3-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title5",
+      "art-60",
+      "Artículo 60. Uso de plaguicidas."
     ]
   ],
   "plantacion": [
@@ -37465,6 +37759,66 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-65",
       "Artículo 65. Determinación de resultados: Ingresos."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-66",
+      "Artículo 66. Determinación del resultado del ejercicio."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales y fines de la ordenaci"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-61",
+      "Artículo 61. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-72",
+      "Artículo 72. Derechos y deberes de las personas propiet"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-74",
+      "Artículo 74. Derechos y deberes de las personas propiet"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-79",
+      "Artículo 79. La actividad de ejecución."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-92",
+      "Artículo 92. Actuación sistemática de nueva urbanizació"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-101",
+      "Artículo 101. Actuación simplificada de nueva urbanizac"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-124",
+      "Artículo 124. Reparcelación voluntaria y reparcelación "
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title6",
+      "art-134",
+      "Artículo 134. Bienes y recursos integrantes."
     ]
   ],
   "planchas": [
@@ -38405,6 +38759,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-4",
       "Artículo 4. Instituciones consultivas y órganos asesore"
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title2",
+      "art-12",
+      "Artículo 12. Clasificación."
     ]
   ],
   "platicas": [
@@ -41505,6 +41865,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-94",
       "Artículo 94. Limitaciones."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-59-quater",
+      "Artículo 59 quater. Medidas del sistema público sanitar"
     ]
   ],
   "plenario": [
@@ -41735,6 +42101,36 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title8",
       "art-158-quater",
       "Artículo 158 quater. Funciones de las entidades privada"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-26",
+      "Artículo 26. Iniciativa de los municipios."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-29",
+      "Artículo 29. Procedimiento de aprobación."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-30",
+      "Artículo 30. Plan de Suelo Rústico y planeamiento urban"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-190",
+      "Artículo 190. Actuación colaborativa de las entidades d"
+    ],
+    [
+      "BOE-A-2018-16341",
+      "title5",
+      "art-21",
+      "Artículo 21. Sesiones de los órganos colegiados."
     ]
   ],
   "plural": [
@@ -42037,6 +42433,48 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-123",
       "Artículo 123. Infracciones."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-35",
+      "Artículo 35. Constitución y funcionamiento de la asambl"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-36",
+      "Artículo 36. Derecho de voto."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-37",
+      "Artículo 37. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-74",
+      "Artículo 74. Modificación de estatutos."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title4",
+      "art-134",
+      "Artículo 134. Normas comunes: Uniones, federaciones y c"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-30",
+      "Artículo 30. Derecho a la información."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-43",
+      "Artículo 43. Derecho a la educación."
     ]
   ],
   "plenarias": [
@@ -42347,6 +42785,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-8",
       "Artículo 8. Compatibilidad de las edificaciones con la "
+    ],
+    [
+      "BOE-A-2018-3361",
+      "title4",
+      "art-41",
+      "Artículo 41. Transparencia."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title2",
+      "art-19",
+      "Artículo 19. Ambientación y amenización musical."
     ]
   ],
   "plurianualidad": [
@@ -42373,6 +42823,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-32",
       "Artículo 32. Objeto y requisitos generales."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title2",
+      "art-24",
+      "Artículo 24. Principios y reglas de programación presup"
     ]
   ],
   "plagas": [
@@ -43421,6 +43877,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-14",
       "Artículo 14. Objeto, funciones, contenido y documentaci"
+    ],
+    [
+      "BOE-A-2022-7004",
+      "title9",
+      "art-41",
+      "Artículo 41. Evaluación normativa y adaptación a los pr"
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title6",
+      "art-46",
+      "Artículo 46. Seguimiento y evaluación del Plan Extremeñ"
     ]
   ],
   "planificadas": [
@@ -43729,6 +44197,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-70",
       "Artículo 70. Medidas planificadas y recursos para la ig"
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title3",
+      "art-64",
+      "Artículo 64. Estudios informativos."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title6",
+      "art-104",
+      "Artículo 104. La formación en el empleo público."
     ]
   ],
   "pluviales": [
@@ -44019,6 +44499,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-125",
       "Artículo 125. Evaluación de los edificios e inspección "
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title4",
+      "art-4-2",
+      "Artículo 4.1-2 Exenciones."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-86",
+      "Artículo 86. Gastos de urbanización"
     ]
   ],
   "planificaciones": [
@@ -44165,6 +44657,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-13",
       "Artículo 13. Principios de actuación."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title2",
+      "art-23",
+      "Artículo 23. Plan de Transporte Público de la Comunitat"
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title3",
+      "art-63",
+      "Artículo 63. Tramitación, aprobación y efectos de los e"
     ]
   ],
   "planificador": [
@@ -45041,6 +45545,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-59",
       "Artículo 59. Regularización del balance y actualización"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-62",
+      "Artículo 62. Regularización de balances y actualización"
     ]
   ],
   "playa": [
@@ -45591,6 +46101,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-62",
       "Artículo 62. Atención sanitaria a las personas trans."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "plantar": [
@@ -45737,6 +46253,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-546-2",
       "Artículo 546-2. Vallas no medianeras entre fincas."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title3",
+      "art-77",
+      "Artículo 77. Limitaciones de uso."
     ]
   ],
   "placenta": [
@@ -45769,6 +46291,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-74",
       "Artículo 74. Infracciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "plasmar": [
@@ -45999,6 +46527,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-4",
       "Artículo 4. La función pública de la ordenación del ter"
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title3",
+      "art-71",
+      "Artículo 71. Adecuación del viario para su uso por el t"
+    ],
+    [
+      "BOE-A-2023-10640",
+      "title3",
+      "art-34",
+      "Artículo 34. Programas de formación."
+    ],
+    [
+      "BOE-A-2023-10640",
+      "title3",
+      "art-41",
+      "Artículo 41. Instrumentos de planificación."
     ]
   ],
   "plurinacionales": [
@@ -46301,6 +46847,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-4",
       "Artículo 4. Contenido, elaboración y difusión."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "planificarse": [
@@ -46631,6 +47183,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-35",
       "Artículo 35. Film no envase y embalajes no reutilizable"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "platanos": [
@@ -46795,6 +47353,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-561-28",
       "Artículo 561-28. Árboles o arbustos que se renuevan o r"
+    ],
+    [
+      "BOE-A-1986-24334",
+      "title1",
+      "art-12-bis",
+      "Artículo 12 bis. Devoluciones a agricultores y transpor"
     ]
   ],
   "platipus": [
@@ -46997,6 +47561,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-53",
       "Artículo 53. Fomento del voluntariado y la participació"
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title8",
+      "art-117",
+      "Artículo 117. Extensión de sus ámbitos."
     ]
   ],
   "planificados": [
@@ -47173,6 +47743,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title6",
+      "art-115",
+      "Artículo 115. Campañas de control y erradicación."
     ]
   ],
   "pleamar": [
@@ -47957,6 +48533,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-61",
       "Artículo 61. Indemnización de daños producidos por faun"
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title5",
+      "art-59",
+      "Artículo 59. Tratamientos obligatorios."
     ]
   ],
   "plasmen": [
@@ -48415,6 +48997,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-20",
       "Artículo 20. Modificación de la Tasa por Inspecciones y"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title4",
+      "art-76",
+      "Artículo 76. Establecimientos de primera transformación"
     ]
   ],
   "planear": [
@@ -48721,6 +49315,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-70",
       "Artículo 70. Medidas planificadas y recursos para la ig"
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title6",
+      "art-104",
+      "Artículo 104. La formación en el empleo público."
     ]
   ],
   "plasencia": [
@@ -48773,6 +49379,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-3",
       "Artículo 3. Comisión de coordinación de políticas de ca"
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title2",
+      "art-20",
+      "Artículo 20. Licencia en patrimonio cultural."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-27",
+      "Artículo 27. Obligaciones de los titulares."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-48",
+      "Artículo 48. Infracciones graves."
     ]
   ],
   "plasmado": [
@@ -48867,6 +49491,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-283",
       "Artículo 283. Cuota tributaria de la tasa por inspecció"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "planifique": [
@@ -49085,6 +49715,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-5",
       "Artículo 5. Establecimientos con régimen especial de ho"
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title2",
+      "art-20",
+      "Artículo 20. Establecimientos con libertad horaria."
     ]
   ],
   "pluridisciplinares": [
@@ -49613,6 +50249,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "plasmas": [
@@ -49629,6 +50271,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-7",
       "Artículo 7. Derecho a la igualdad."
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-14",
+      "Artículo 14. Actuaciones en materia de protección a la "
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-20",
+      "Artículo 20. Derechos de los las personas con discapaci"
     ]
   ],
   "placentas": [
@@ -50519,6 +51173,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-13",
       "Artículo 13. El Mando Conjunto del Ciberespacio."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias municipales."
     ]
   ],
   "plurinsular": [
@@ -50849,6 +51509,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-12",
       "Artículo 12. Componentes sanguíneos."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
     ]
   ],
   "plasmaticos": [
@@ -50865,6 +51531,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-12",
       "Artículo 12. Componentes sanguíneos."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "plaquetas": [
@@ -50873,6 +51545,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-12",
       "Artículo 12. Componentes sanguíneos."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
     ]
   ],
   "plantes": [
@@ -51235,6 +51925,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-58",
       "Artículo 58. Protección del paisaje."
+    ],
+    [
+      "BOE-A-2026-9799",
+      "title3",
+      "art-16",
+      "Artículo 16. Diagnóstico de vulnerabilidad o exclusión "
     ]
   ],
   "plasmoteca": [
@@ -51259,6 +51955,118 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-118",
       "Artículo 118. Tramitación y adjudicación de programas d"
+    ]
+  ],
+  "pleural": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "plasminogeno1": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "pleurodesis": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "plasminogeno": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "plaquetoferesis": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "plasmatica": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "plaquetaria": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "pletismografia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "plaquetar": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "plexo": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "plaquetario": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
+    ]
+  ],
+  "plasmodium": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
+    ]
+  ],
+  "plegadas": [
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-8-bis",
+      "Artículo 8 bis. Bicicletas y vehículos de movilidad per"
+    ]
+  ],
+  "plegados": [
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-8-bis",
+      "Artículo 8 bis. Bicicletas y vehículos de movilidad per"
     ]
   ]
 };

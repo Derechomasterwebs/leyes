@@ -184,5 +184,13 @@ window.BOE_SEARCH_SHARDS["bm"] = {
       "art-8",
       "Artículo 8. Sistemas españoles reconocidos por esta ley"
     ]
+  ],
+  "bmu": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
   ]
 };

@@ -82,5 +82,13 @@ window.BOE_SEARCH_SHARDS["mc"] = {
       "art-20",
       "Artículo 20. Normas para la valoración de autopistas, c"
     ]
+  ],
+  "mcer": [
+    [
+      "BOE-A-2018-1870",
+      "title14",
+      "art-14-33",
+      "Artículo 14.5-5 Cuota íntegra."
+    ]
   ]
 };

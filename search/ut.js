@@ -5635,6 +5635,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title4",
       "art-52",
       "Artículo 52. Uso de la tarjeta de estacionamiento y de "
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title4",
+      "art-72",
+      "Artículo 72. Tarjeta de información personalizada."
     ]
   ],
   "utiles": [
@@ -12459,6 +12465,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-42",
       "Artículo 42. Sistema de Información Social."
+    ],
+    [
+      "BOE-A-1986-24334",
+      "title1",
+      "art-9-bis",
+      "Artículo 9 bis. Régimen especial del gasóleo industrial"
     ]
   ],
   "utilizadas": [
@@ -15557,6 +15569,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-4",
       "Artículo 4. Clasificación."
+    ],
+    [
+      "BOE-A-2023-10640",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "utensilios": [
@@ -15877,6 +15895,30 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-19",
       "Artículo 19. Funciones."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title5",
+      "art-63",
+      "Artículo 63. Concepto."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title10",
+      "art-110",
+      "Artículo 110. Sanciones y comiso."
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title2",
+      "art-8",
+      "Artículo 8. Definición y funciones."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title7",
+      "art-108",
+      "Artículo 108. Infracciones muy graves."
     ]
   ],
   "utilizo": [
@@ -16307,6 +16349,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title5",
       "art-64",
       "Artículo 64. Código de buen gobierno."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title5",
+      "art-32",
+      "Artículo 32. Deber de conservación."
     ]
   ],
   "utiliza": [
@@ -17435,6 +17483,30 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-83",
       "Artículo 83. Instalaciones deportivas."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title4",
+      "art-58",
+      "Artículo 58. Requisitos de las personas aspirantes."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title6",
+      "art-84",
+      "Artículo 84. Deberes."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title8",
+      "art-98",
+      "Artículo 98. Faltas graves."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title6",
+      "art-99",
+      "Artículo 99. Obligaciones."
     ]
   ],
   "utilidades": [
@@ -18243,6 +18315,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-7",
       "Artículo 7. Dosis impartidas y niveles de radiación."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "utm": [
@@ -18469,6 +18553,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de artesanía."
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title2",
+      "art-15",
+      "Artículo 15. Equipamiento y distribución."
     ]
   ],
   "uterinos": [
@@ -18637,6 +18727,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title8",
       "art-33",
       "Artículo 33. Determinación de las bases de certificació"
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title3",
+      "art-23",
+      "Artículo 23. Reparación por trabajos forzados y/o priva"
     ]
   ],
   "utcuts": [

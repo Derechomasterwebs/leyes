@@ -184,5 +184,13 @@ window.BOE_SEARCH_SHARDS["th"] = {
       "art-5",
       "Artículo 5. Adiciones esenciales y facultativas."
     ]
+  ],
+  "th0000": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-12",
+      "Artículo 29.1-12 Cuota íntegra por otros conceptos."
+    ]
   ]
 };

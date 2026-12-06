@@ -463,6 +463,42 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-143",
       "Artículo 143. Contenido documental del proyecto de repa"
+    ],
+    [
+      "BOE-A-1993-31103",
+      "title2",
+      "art-21",
+      "Artículo 21. Muestras."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-76",
+      "Artículo 76. Coeficientes de homogeneización de usos y "
+    ],
+    [
+      "BOE-A-2018-3361",
+      "title3",
+      "art-29",
+      "Artículo 29. Convocatoria."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones de la coordinación."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title2",
+      "art-10",
+      "Artículo 10. Funciones."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title4",
+      "art-71",
+      "Artículo 71. Instrumentos técnicos."
     ]
   ],
   "horizonte": [
@@ -1149,6 +1185,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-37",
       "Artículo 37. Determinaciones del plan general."
+    ],
+    [
+      "BOE-A-2021-21113",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "homologaciones": [
@@ -1439,6 +1481,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title9",
       "art-54",
       "Artículo 54. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title1",
+      "art-1-10",
+      "Artículo 1.3-1 Hecho imponible."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title31",
+      "art-31-26",
+      "Artículo 31.6-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2022-13726",
+      "title4",
+      "art-19",
+      "Artículo 19. Declaración responsable."
     ]
   ],
   "homologacion": [
@@ -3899,6 +3959,48 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-11",
       "Artículo 11. Comités hospitalarios de transfusión."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-9",
+      "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-12",
+      "Artículo 29.1-12 Cuota íntegra por otros conceptos."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-20",
+      "Artículo 29.3-2 Exenciones."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-58",
+      "Artículo 58. Derechos en situación de vulnerabilidad."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-59-bis",
+      "Artículo 59 bis. Derechos generales y ámbito de aplicac"
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title2",
+      "art-45",
+      "Artículo 45. Funciones de los servicios de farmacia hos"
     ]
   ],
   "hora": [
@@ -7087,6 +7189,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title2",
+      "art-40",
+      "Artículo 40. Transportes públicos regulares de uso espe"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title4",
+      "art-28",
+      "Artículo 28. Cuerpos y escalas de la Administración de "
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title4",
+      "art-35",
+      "Artículo 35. Clasificación del personal laboral."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title4",
+      "art-58",
+      "Artículo 58. Sistema de Información Agregada en materia"
     ]
   ],
   "homogeneidad": [
@@ -8525,6 +8651,78 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-27-quater",
       "Artículo 27 quáter. Áreas Protegidas por instrumentos i"
+    ],
+    [
+      "BOE-A-2011-6650",
+      "title8",
+      "art-60",
+      "Artículo 60. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones específicas."
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title2",
+      "art-15",
+      "Artículo 15. Definición."
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title3",
+      "art-25",
+      "Artículo 25. Animal doméstico de renta."
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title4",
+      "art-27",
+      "Artículo 27. Definición."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title4",
+      "art-55",
+      "Artículo 55. Concepto."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title7",
+      "art-130",
+      "Artículo 130. Protección de la salud pública."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title7",
+      "art-111",
+      "Artículo 111. Concurso."
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios generales."
     ]
   ],
   "homologado": [
@@ -9453,6 +9651,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title16",
       "art-246",
       "Artículo 246. Transacción en la ejecución."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title5",
+      "art-76",
+      "Artículo 76. Homologación de la formación."
     ]
   ],
   "horarios": [
@@ -16237,6 +16441,48 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-68",
       "Artículo 68. Red de centros educativos y acceso a la ed"
+    ],
+    [
+      "BOE-A-2011-6650",
+      "title7",
+      "art-51",
+      "Artículo 51. Medidas especiales."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-8",
+      "Artículo 29.1-8 Cuota íntegra por actividad hospitalari"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-9",
+      "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-11",
+      "Artículo 29.1-11 Cuota íntegra por trasplantes, explant"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-57",
+      "Artículo 57. Derechos en la atención sanitaria."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title8",
+      "art-89",
+      "Artículo 89. Intervención de medios personales."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-36",
+      "Artículo 36. Derecho al disfrute del más alto nivel pos"
     ]
   ],
   "hospitalizados": [
@@ -16485,6 +16731,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-68",
       "Artículo 68. Red de centros educativos y acceso a la ed"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-57",
+      "Artículo 57. Derechos en la atención sanitaria."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-36",
+      "Artículo 36. Derecho al disfrute del más alto nivel pos"
     ]
   ],
   "hospitalaria": [
@@ -18063,6 +18321,36 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-108",
       "Artículo 108. Cooperativas de segundo o ulterior grado."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title6",
+      "art-66",
+      "Artículo 66. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-11",
+      "Artículo 11. Indicadores y estándares de sostenibilidad"
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title2",
+      "art-25",
+      "Artículo 25. Contenido específico."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-141",
+      "Artículo 141. Residencias y hogares de recepción."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title2",
+      "art-17",
+      "Artículo 17. Funciones de la atención primaria."
     ]
   ],
   "homogenea": [
@@ -19455,6 +19743,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title9",
       "art-133",
       "Artículo 133. Modificación del Decreto 10/2021, de 22 d"
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title2",
+      "art-21",
+      "Artículo 21. Zonas de gran afluencia turística."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-23",
+      "Artículo 29.3-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias de las entidades locales."
     ]
   ],
   "hostales": [
@@ -19529,6 +19835,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-26",
       "Artículo 26. Establecimientos hoteleros."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title2",
+      "art-21",
+      "Artículo 21. Zonas de gran afluencia turística."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-23",
+      "Artículo 29.3-5 Cuota íntegra."
     ]
   ],
   "hosteleria": [
@@ -20173,6 +20491,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-7",
       "Artículo 7. Acreditación de los requisitos."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-67",
+      "Artículo 67. Usos y actividades en suelo rústico."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title3",
+      "art-88",
+      "Artículo 88. Construcción y ejecución de infraestructur"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-40",
+      "Artículo 40. Protección frente al consumo de alcohol, t"
     ]
   ],
   "homofobia": [
@@ -20223,6 +20559,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title5",
+      "art-44",
+      "Artículo 44. Fomento de la actividad asociativa."
     ]
   ],
   "hogares": [
@@ -20717,6 +21059,102 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-100",
       "Artículo 100. Protección de la juventud LGTBI."
+    ],
+    [
+      "BOE-A-2021-430",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho de acceso a lugares públicos o de u"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-58",
+      "Artículo 58. Derechos en situación de vulnerabilidad."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-47",
+      "Artículo 47. Niños, niñas y adolescentes en situación d"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-113",
+      "Artículo 113. Atención inmediata y guarda provisional."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-116",
+      "Artículo 116. Revisión del plan de protección."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-122",
+      "Artículo 122. Preparación para la vida independiente."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-137",
+      "Artículo 137. Medida de acogimiento residencial."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-138",
+      "Artículo 138. Tipos de recurso de acogimiento residenci"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-139",
+      "Artículo 139. Régimen de las residencias y hogares."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-141",
+      "Artículo 141. Residencias y hogares de recepción."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-142",
+      "Artículo 142. Residencias y hogares específicos para pr"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title6",
+      "art-177",
+      "Artículo 177. Colaboración con el ministerio fiscal."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title6",
+      "art-178",
+      "Artículo 178. Colaboración de los cuerpos policiales."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title8",
+      "art-188",
+      "Artículo 188. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title3",
+      "art-36",
+      "Artículo 36. Prestaciones profesionales."
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-39",
+      "Artículo 39. Viviendas tuteladas."
     ]
   ],
   "honorabilidad": [
@@ -22287,6 +22725,42 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-11",
       "Artículo 11. Comités hospitalarios de transfusión."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-8",
+      "Artículo 29.1-8 Cuota íntegra por actividad hospitalari"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-13",
+      "Artículo 29.1-13 Especialidades."
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title2",
+      "art-45",
+      "Artículo 45. Funciones de los servicios de farmacia hos"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-36",
+      "Artículo 36. Derecho al disfrute del más alto nivel pos"
     ]
   ],
   "honorables": [
@@ -26133,6 +26607,48 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title8",
       "art-285",
       "Artículo 285. Entidades colaboradoras de atención socio"
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-25",
+      "Artículo 25. Deber general de conservación."
+    ],
+    [
+      "BOE-A-1993-31103",
+      "title2",
+      "art-24",
+      "Artículo 24. Análisis de la muestra."
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title9",
+      "art-71",
+      "Artículo 71. Organización y realización de actividades "
+    ],
+    [
+      "BOE-A-2018-98",
+      "title5",
+      "art-76",
+      "Artículo 76. Homologación de la formación."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title9",
+      "art-139",
+      "Artículo 139. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title9",
+      "art-140",
+      "Artículo 140. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title7",
+      "art-111",
+      "Artículo 111. Concurso."
     ]
   ],
   "homologada": [
@@ -26393,6 +26909,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-47",
       "Artículo 47. Contenido de los estudios económicos del p"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title14",
+      "art-14-33",
+      "Artículo 14.5-5 Cuota íntegra."
     ]
   ],
   "hotelera": [
@@ -26777,6 +27299,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-6",
       "Artículo 6. Derecho a las garantías de no repetición."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title3",
+      "art-21",
+      "Artículo 21. Día de recuerdo y homenaje a las víctimas "
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title3",
+      "art-25",
+      "Artículo 25. Elementos contrarios a la Memoria Históric"
+    ],
+    [
+      "BOE-A-2025-21454",
+      "title3",
+      "art-15",
+      "Artículo 15. Del depósito, traslado y destino de restos"
     ]
   ],
   "hoteleras": [
@@ -26845,6 +27385,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-27",
       "Artículo 27. Ejecución de obras."
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title2",
+      "art-22",
+      "Artículo 22. Cómputo de la población."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-12",
+      "Artículo 12. Planes de movilidad de nuevas áreas genera"
     ]
   ],
   "hologramas": [
@@ -28055,6 +28607,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-8",
       "Artículo 8. Condiciones de la solicitud."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-206",
+      "Artículo 206. Régimen económico."
     ]
   ],
   "horta": [
@@ -28335,6 +28893,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2-bis",
       "Artículo 2 bis. Deducción por familia monoparental."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-13",
+      "Artículo 13. Protección de la víctima en los procedimie"
+    ],
+    [
+      "BOE-A-2026-9799",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos de acceso."
     ]
   ],
   "honores": [
@@ -28949,6 +29519,42 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-79",
       "Artículo 79. Acción honorífica de la Junta de Andalucía"
+    ],
+    [
+      "BOE-A-2022-7004",
+      "title2",
+      "art-1",
+      "Artículo 1. El Presidente o Presidenta."
+    ],
+    [
+      "BOE-A-2022-7004",
+      "title3",
+      "art-7",
+      "Artículo 7. La persona o personas titulares de las vice"
+    ],
+    [
+      "BOE-A-2022-7004",
+      "title4",
+      "art-9",
+      "Artículo 9. Las Consejeras o Consejeros."
+    ],
+    [
+      "BOE-A-2022-7004",
+      "title5",
+      "art-12",
+      "Artículo 12. Competencias."
+    ],
+    [
+      "BOE-A-2022-7004",
+      "title5",
+      "art-21",
+      "Artículo 21. Gobierno en funciones."
+    ],
+    [
+      "BOE-A-2022-7004",
+      "title8",
+      "art-31",
+      "Artículo 31. Sustitución."
     ]
   ],
   "horarias": [
@@ -29599,6 +30205,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-10",
       "Artículo 10. Actuaciones informativas."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-31",
+      "Artículo 31. Promoción y protección de los derechos en "
     ]
   ],
   "honorifica": [
@@ -29757,6 +30369,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-79",
       "Artículo 79. Acción honorífica de la Junta de Andalucía"
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title7",
+      "art-84",
+      "Artículo 84. Mención honorífica de «Defensor del Patrim"
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title9",
+      "art-93",
+      "Artículo 93. Normas generales y tipos de medidas."
     ]
   ],
   "honradez": [
@@ -29879,6 +30503,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-621-46",
       "Artículo 621-47. Adaptación del contrato y corrección d"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios informadores."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title6",
+      "art-97",
+      "Artículo 97. Deberes del personal empleado público."
     ]
   ],
   "horizontales": [
@@ -31955,6 +32591,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-38",
       "Artículo 38. Contenido básico de los planes especiales "
+    ],
+    [
+      "BOE-A-1986-24334",
+      "title1",
+      "art-9-bis",
+      "Artículo 9 bis. Régimen especial del gasóleo industrial"
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-74",
+      "Artículo 74. Bienes del patrimonio etnográfico."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-65",
+      "Artículo 65. Deberes y limitaciones de las personas pro"
     ]
   ],
   "horticultura": [
@@ -32305,6 +32959,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-43",
       "Artículo 43. Derechos honoríficos y protocolarios."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title3",
+      "art-25",
+      "Artículo 25. Elementos contrarios a la Memoria Históric"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title6",
+      "art-103",
+      "Artículo 103. Régimen de incompatibilidades."
     ]
   ],
   "homologo": [
@@ -32869,6 +33535,36 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-28",
       "Artículo 28. Autorizaciones excepcionales para control "
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title2",
+      "art-15",
+      "Artículo 15. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title9",
+      "art-69",
+      "Artículo 69. Funciones del IVASPE en materia de protecc"
+    ],
+    [
+      "BOE-A-2018-98",
+      "title5",
+      "art-75",
+      "Artículo 75. Planificación y carácter de la docencia."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title6",
+      "art-104",
+      "Artículo 104. La formación en el empleo público."
+    ],
+    [
+      "BOE-A-2022-13726",
+      "title4",
+      "art-21",
+      "Artículo 21. Reconocimiento de las cualificaciones prof"
     ]
   ],
   "homologarse": [
@@ -33805,6 +34501,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-14",
       "Artículo 14. Premios y distinciones."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title7",
+      "art-84",
+      "Artículo 84. Mención honorífica de «Defensor del Patrim"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title6",
+      "art-76",
+      "Artículo 76. Derechos individuales."
     ]
   ],
   "horquillas": [
@@ -34205,6 +34913,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title3",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title4",
+      "art-37",
+      "Artículo 37."
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title6",
+      "art-28",
+      "Artículo 28. Igualdad y no discriminación en el acceso "
+    ],
+    [
+      "BOE-A-2019-281",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "hostiles": [
@@ -34447,6 +35179,54 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Criterios generales de los planes de estudi"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title2",
+      "art-4",
+      "Artículo 4. Líneas de actuación."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-31",
+      "Artículo 31. Promoción y protección de los derechos en "
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-68",
+      "Artículo 68. Derecho al ocio educativo."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-69",
+      "Artículo 69. Contribución de los centros educativos al "
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-74",
+      "Artículo 74. Protección contra la explotación económica"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-137",
+      "Artículo 137. Medida de acogimiento residencial."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title3",
+      "art-36",
+      "Artículo 36. Prestaciones profesionales."
     ]
   ],
   "homologando": [
@@ -35309,6 +36089,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title15",
       "art-14-2",
       "Artículo 14. Dotaciones de agua para abastecimiento urb"
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-34",
+      "Artículo 34. Horario de los establecimientos."
     ]
   ],
   "hostilidad": [
@@ -35419,6 +36205,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-242",
       "Artículo 242. Tipología y aplicación de las medidas edu"
+    ],
+    [
+      "BOE-A-2018-98",
+      "title8",
+      "art-97",
+      "Artículo 97. Faltas muy graves."
     ]
   ],
   "hormona": [
@@ -35439,6 +36231,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-12",
       "Artículo 12. Dirección General de Cartera Básica de Ser"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "homofobas": [
@@ -35675,6 +36473,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-23",
       "Artículo 23. Actos contrarios a la Memoria Democrática."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title3",
+      "art-19",
+      "Artículo 19. Reparación."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title3",
+      "art-21",
+      "Artículo 21. Día de recuerdo y homenaje a las víctimas "
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title7",
+      "art-53",
+      "Artículo 53. Infracciones."
     ]
   ],
   "hongos": [
@@ -35839,6 +36655,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones y siglas."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-45",
+      "Artículo 3.10-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "homologandolo": [
@@ -35959,6 +36787,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title9",
       "art-38-5",
       "Artículo 38. Ocupación o utilización de terrenos de dom"
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-12",
+      "Artículo 12. Planes de movilidad de nuevas áreas genera"
     ]
   ],
   "horadada": [
@@ -36185,6 +37019,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title10",
       "art-111",
       "Artículo 111. Cuantía."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title4",
+      "art-63",
+      "Artículo 63. Definiciones."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title4",
+      "art-66",
+      "Artículo 66. Utilización de medicamentos veterinarios."
     ]
   ],
   "homeopatico": [
@@ -36309,6 +37155,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-41",
       "Artículo 41. Clasificación."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones legales."
     ]
   ],
   "hormigonado": [
@@ -36433,6 +37285,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Contenido de la asistencia religiosa."
+    ],
+    [
+      "BOE-A-2025-21454",
+      "title3",
+      "art-15",
+      "Artículo 15. Del depósito, traslado y destino de restos"
     ]
   ],
   "hortaliza": [
@@ -36999,6 +37857,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-28",
       "Artículo 28. Derecho a la integridad física y moral."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-35",
+      "Artículo 35. Deporte, actividad física, ocio y tiempo l"
     ]
   ],
   "hostilizar": [
@@ -37161,6 +38025,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "articulo-trece-los-registros-administrativos-de-personal",
       "Artículo trece. Los Registros administrativos de person"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-47",
+      "Artículo 47. Plan General Estructural."
     ]
   ],
   "homonimo": [
@@ -37237,6 +38107,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-42",
       "Artículo 42. Condecoraciones de la Gran Cruz y de la Cr"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
     ]
   ],
   "holistica": [
@@ -37245,6 +38121,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-58",
+      "Artículo 58. Derechos en situación de vulnerabilidad."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title6",
+      "art-168",
+      "Artículo 168. Competencias de la Generalitat."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios rectores."
     ]
   ],
   "homosexuales": [
@@ -37293,6 +38187,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "hormonales": [
@@ -37355,6 +38255,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-62",
       "Artículo 62. Atención sanitaria a las personas trans."
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title3",
+      "art-26",
+      "Artículo 26. Obligaciones."
+    ],
+    [
+      "BOE-A-2021-430",
+      "title3",
+      "art-13",
+      "Artículo 13. Reconocimiento de la condición de unidad d"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2019-281",
+      "title3",
+      "art-48",
+      "Artículo 48. Atención a la salud en el sistema sanitari"
     ]
   ],
   "honorificamente": [
@@ -37943,6 +38867,60 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-223",
       "Artículo 223. Trato preferente en el ámbito de la atenc"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-57",
+      "Artículo 57. Derechos en la atención sanitaria."
+    ]
+  ],
+  "hostele": [
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-34",
+      "Artículo 34. Horario de los establecimientos."
+    ]
+  ],
+  "holter": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "hole": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "hormonas": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "homocisteina": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "hospitalizada": [
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-58",
+      "Artículo 58. Derechos en situación de vulnerabilidad."
     ]
   ]
 };

@@ -4583,6 +4583,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-8",
       "Artículo 8. Criterios generales de los planes de estudi"
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title3",
+      "art-29",
+      "Artículo 29. Objetivos de la ordenación comercial."
+    ],
+    [
+      "BOE-A-2025-21454",
+      "title2",
+      "art-6",
+      "Artículo 6. Censo."
     ]
   ],
   "numeracion": [
@@ -7159,6 +7171,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-68",
       "Artículo 68. Red de centros educativos y acceso a la ed"
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title9",
+      "art-98",
+      "Artículo 98. Dimensiones del índice de protección."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-149",
+      "Artículo 149. Procedimiento de otorgamiento de licencia"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title11",
+      "art-186",
+      "Artículo 186. Mesas de negociación."
     ]
   ],
   "nulo": [
@@ -8933,6 +8963,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-33-bis",
       "Artículo 33 bis. Bonificación general."
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title2",
+      "art-18",
+      "Artículo 18. Procedimiento de autorización."
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title2",
+      "art-26",
+      "Artículo 26. Transmisión."
     ]
   ],
   "nulas": [
@@ -9691,6 +9733,48 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title8",
       "art-147",
       "Artículo 147. Nulidad de pleno derecho."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-51",
+      "Artículo 51. Plan Especial de protección."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-91",
+      "Artículo 91. Convenios con particulares para la ejecuci"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-147",
+      "Artículo 147. El procedimiento general de otorgamiento "
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-151",
+      "Artículo 151. Licencia de actividad."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title8",
+      "art-177",
+      "Artículo 177. Revisión de oficio."
+    ],
+    [
+      "BOE-A-2018-16341",
+      "title3",
+      "art-10",
+      "Artículo 10. Naturaleza de los estatutos de la mancomun"
+    ],
+    [
+      "BOE-A-2019-281",
+      "title4",
+      "art-54",
+      "Artículo 54. Contravención de la ley en el ámbito contr"
     ]
   ],
   "nulos": [
@@ -11321,6 +11405,180 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-45",
       "Artículo 45. Tipos impositivos reducidos en la adquisic"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title3",
+      "art-121",
+      "Artículo 121. Régimen del socio."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title2",
+      "art-2-2",
+      "Artículo 2.1-2 Exenciones"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title2",
+      "art-2-6",
+      "Artículo 2.1-6 Cuota líquida"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-37",
+      "Artículo 3.9-2 Exenciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-41",
+      "Artículo 3.9-6 Cuota líquida."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title6",
+      "art-6-2",
+      "Artículo 6.1-2 Exenciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title6",
+      "art-6-6",
+      "Artículo 6.1-6 Cuota líquida."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title8",
+      "art-8-2",
+      "Artículo 8.1-2 Exenciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title8",
+      "art-8-6",
+      "Artículo 8.1-6 Cuota líquida"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title11",
+      "art-11-2",
+      "Artículo 11.1-2 Exenciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title11",
+      "art-11-6",
+      "Artículo 11.1-6 Cuota líquida."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title11",
+      "art-11-8",
+      "Artículo 11.2-2 Exenciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title11",
+      "art-11-12",
+      "Artículo 11.2-6 Cuota líquida."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title11",
+      "art-11-14",
+      "Artículo 11.3-2 Exenciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title11",
+      "art-11-18",
+      "Artículo 11.3-6 Cuota líquida."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title11",
+      "art-11-24",
+      "Artículo 11.5-2 Exenciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title11",
+      "art-11-28",
+      "Artículo 11.5-6 Cuota líquida."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title14",
+      "art-14-2",
+      "Artículo 14.1-2 Exenciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title14",
+      "art-14-6",
+      "Artículo 14.1-6 Cuota líquida."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title14",
+      "art-14-9",
+      "Artículo 14.2-2 Exenciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title14",
+      "art-14-13",
+      "Artículo 14.2-6 Cuota líquida."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title14",
+      "art-14-23",
+      "Artículo 14.4-2 Exenciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title14",
+      "art-14-27",
+      "Artículo 14.4-6 Cuota líquida."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title14",
+      "art-14-30",
+      "Artículo 14.5-2 Exenciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title14",
+      "art-14-34",
+      "Artículo 14.5-6 Cuota líquida."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title16",
+      "art-16-2",
+      "Artículo 16.1-2 Exenciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title16",
+      "art-16-6",
+      "Artículo 16.1-6 Cuota líquida."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title16",
+      "art-16-12",
+      "Artículo 16.2-6 Cuota líquida."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title18",
+      "art-18-2",
+      "Artículo 18.1-2 Exenciones."
     ]
   ],
   "nuclear": [
@@ -16981,6 +17239,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-34",
       "Artículo 34. Entradas."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title3",
+      "art-37",
+      "Artículo 37. Entradas."
     ]
   ],
   "numericas": [
@@ -17947,6 +18211,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-44",
       "Artículo 44. Definición."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-59",
+      "Artículo 59. Red de yacimientos arqueológicos visitable"
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title5",
+      "art-67",
+      "Artículo 67. Licencias federativas."
     ]
   ],
   "nucleares": [
@@ -19079,6 +19355,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-16",
       "Artículo 16. Tarjeta vitícola."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title9",
+      "art-98",
+      "Artículo 98. Dimensiones del índice de protección."
     ]
   ],
   "num": [
@@ -19417,6 +19699,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-12",
       "Artículo 12. Domicilio y ámbito territorial de actuació"
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title2",
+      "art-17",
+      "Artículo 17. Informes finales de las intervenciones."
     ]
   ],
   "nutren": [
@@ -19657,6 +19945,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-26",
       "Artículo 26. Garantía del derecho a la alimentación ade"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-30",
+      "Artículo 29.4-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-79",
+      "Artículo 79. Promoción y cumplimiento del derecho a la "
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-81",
+      "Artículo 81. Calidad nutricional de los menús infantile"
     ]
   ],
   "number": [
@@ -20475,6 +20781,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title10",
       "art-200",
       "Artículo 200. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title2",
+      "art-12-ter",
+      "Artículo 12 ter. Plazos de presentación."
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title2",
+      "art-14-ter",
+      "Artículo 14 ter. Plazos de presentación."
     ]
   ],
   "numeral": [
@@ -21255,6 +21573,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-58-septies",
       "Artículo 58 septies. Condicionantes del ejercicio de la"
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title3",
+      "art-29",
+      "Artículo 29. Objetivos de la ordenación comercial."
     ]
   ],
   "numericamente": [
@@ -21565,6 +21889,48 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-59",
       "Artículo 59. Catálogo de Especies Amenazadas de Extrema"
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title6",
+      "art-68",
+      "Artículo 68. Colaboración interadministrativa."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-59",
+      "Artículo 59. Red de yacimientos arqueológicos visitable"
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title5",
+      "art-41",
+      "Artículo 41. Reconocimiento del papel y la relevancia d"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title1",
+      "art-4-sexies",
+      "Artículo 4 sexies. Actuaciones en salud mental."
+    ],
+    [
+      "BOE-A-2009-442",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido de los planes de integración."
     ]
   ],
   "nube": [
@@ -22105,6 +22471,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-27",
       "Artículo 27. Prohibiciones para la protección de poblac"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title4",
+      "art-4-7",
+      "Artículo 4.1-7 Determinación de la carga contaminante d"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title4",
+      "art-4-8",
+      "Artículo 4.1-8 Determinación del precio básico (Pb) de "
     ]
   ],
   "numera": [
@@ -22167,6 +22545,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-57",
       "Artículo 57. Modificación del Decreto legislativo 1/200"
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-37",
+      "Artículo 37. Entradas."
     ]
   ],
   "nutria": [
@@ -23343,6 +23727,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2025-21454",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2025-21454",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "numeraciones": [
@@ -23691,6 +24087,36 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-38",
       "Artículo 38. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-6650",
+      "title8",
+      "art-59",
+      "Artículo 59. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-6650",
+      "title8",
+      "art-60",
+      "Artículo 60. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-30",
+      "Artículo 29.4-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title4",
+      "art-33",
+      "Artículo 33. Seguridad alimentaria."
     ]
   ],
   "nutritivas": [
@@ -23765,6 +24191,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title12",
       "art-211",
       "Artículo 211. Modificación de la Ley 12/2007 (Servicios"
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title9",
+      "art-140",
+      "Artículo 140. Infracciones muy graves."
     ]
   ],
   "nutriran": [
@@ -23995,6 +24427,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-2",
       "Artículo 2. Relaciones con la Administración General de"
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title1",
+      "art-4",
+      "Artículo 4. Deducciones autonómicas."
     ]
   ],
   "nutrir": [
@@ -24069,6 +24507,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-31",
       "Artículo 31. Elaboración de estudios, recogida de datos"
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title4",
+      "art-45",
+      "Artículo 45. Competencias de los ayuntamientos."
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title2",
+      "art-18",
+      "Artículo 18. Afectación del impuesto."
     ]
   ],
   "nules": [
@@ -24437,6 +24887,22 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-65",
       "Artículo 65. Contenido."
+    ]
+  ],
+  "nucleotidasa": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "nucleolisis": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ]
 };

@@ -14933,6 +14933,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-10",
       "Artículo 10. Contenido."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-18",
+      "Artículo 3.5-1 Hecho imponible."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-20",
+      "Artículo 3.5-3 Contribuyentes."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-21",
+      "Artículo 3.5-4 Cuota íntegra."
     ]
   ],
   "licencia": [
@@ -17399,6 +17417,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-42",
+      "Artículo 42. Proyectos técnicos de intervención sobre B"
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-6",
+      "Artículo 6. Fomento de los desplazamientos peatonales."
     ]
   ],
   "libertades": [
@@ -20907,6 +20937,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-228",
       "Artículo 228. Procedimiento para autorizar construccion"
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title1",
+      "art-4",
+      "Artículo 4. Exclusiones."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title6",
+      "art-66",
+      "Artículo 66. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-7",
+      "Artículo 7. Actuaciones específicas en relación con el "
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title3",
+      "art-79",
+      "Artículo 79. Integración de las infraestructuras de tra"
     ]
   ],
   "liderazgo": [
@@ -21341,6 +21395,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-8",
       "Artículo 8. Partenariados público-comunitarios."
+    ],
+    [
+      "BOE-A-2018-3361",
+      "title1",
+      "art-11",
+      "Artículo 11. Funciones."
     ]
   ],
   "ligados": [
@@ -22081,6 +22141,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-39",
       "Artículo 39. Parámetros físicos y ambientales."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-74",
+      "Artículo 74. Bienes del patrimonio etnográfico."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-77",
+      "Artículo 77. Definición de patrimonio industrial."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-81",
+      "Artículo 81. Definición de patrimonio científico y tecn"
     ]
   ],
   "licito": [
@@ -22437,6 +22515,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title1",
+      "art-14",
+      "Artículo 14. Otras asociaciones."
     ]
   ],
   "limitada": [
@@ -27855,6 +27939,42 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-56-quinquies",
       "Artículo 56 quinquies. Zonificación de la Red Natura 20"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-12",
+      "Artículo 29.1-12 Cuota íntegra por otros conceptos."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title5",
+      "art-47",
+      "Artículo 47. Competencias administrativas."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title5",
+      "art-57",
+      "Artículo 57. Competencias administrativas."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title5",
+      "art-107",
+      "Artículo 107. Criterios de preferencia en la adjudicaci"
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title2",
+      "art-23",
+      "Artículo 23. Áreas de servicios sociales."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title2",
+      "art-28",
+      "Artículo 28. Competencias de la Generalitat."
     ]
   ],
   "litigios": [
@@ -29011,6 +29131,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-138",
       "Artículo 138. Procedimiento de la ocupación directa."
+    ],
+    [
+      "BOE-A-2009-7196",
+      "title3",
+      "art-15",
+      "Artículo 15. Dictámenes preceptivos."
     ]
   ],
   "licenciados": [
@@ -29427,6 +29553,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios por los que se rige la atención "
     ]
   ],
   "limiten": [
@@ -30721,6 +30853,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-173",
       "Artículo 173. Efectos de la sustitución del sistema por"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-90",
+      "Artículo 90. Transmisión de funciones."
     ]
   ],
   "liquidables": [
@@ -35779,6 +35917,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-22",
       "Artículo 22. Régimen general."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-122",
+      "Artículo 122. Preparación para la vida independiente."
     ]
   ],
   "linguistica": [
@@ -36621,6 +36765,66 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-24",
       "Artículo 24. Garantía del derecho a un nivel básico de "
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title14",
+      "art-14-33",
+      "Artículo 14.5-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-47",
+      "Artículo 47. Niños, niñas y adolescentes en situación d"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-61",
+      "Artículo 61. Minorías culturales."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-90",
+      "Artículo 90. Derechos específicos de niños, niñas y ado"
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title2",
+      "art-18",
+      "Artículo 18. Servicios de atención primaria."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title4",
+      "art-42",
+      "Artículo 42. La clasificación de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title4",
+      "art-48",
+      "Artículo 48. Contenido."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title5",
+      "art-62",
+      "Artículo 62. Requisitos de acceso."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title7",
+      "art-111",
+      "Artículo 111. Concurso."
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos frente a la Administración de la G"
     ]
   ],
   "linguisticos": [
@@ -36965,6 +37169,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-89",
       "Artículo 89. Códigos deontológicos."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos de las personas usuarias de los s"
     ]
   ],
   "libres": [
@@ -38181,6 +38397,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-60",
       "Artículo 60. Protección de los bienes intangibles."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title1",
+      "art-2",
+      "Artículo 2. Patrimonio cultural histórico y artístico d"
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title5",
+      "art-63",
+      "Artículo 63. Concepto."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title5",
+      "art-64",
+      "Artículo 64. Medidas de protección."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-50",
+      "Artículo 50. Derecho a una atención personalizada."
     ]
   ],
   "litoral": [
@@ -40987,6 +41227,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-84",
       "Artículo 84. Resolución de determinación del canon DMA."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title1",
+      "art-15",
+      "Artículo 15. Prescripción de los derechos de la Haciend"
     ]
   ],
   "liquidadores": [
@@ -43015,6 +43261,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-18",
       "Artículo 18. Concepto, objeto y clases."
+    ],
+    [
+      "BOE-A-2018-3361",
+      "title3",
+      "art-35",
+      "Artículo 35. Gobierno en funciones."
     ]
   ],
   "licitacion": [
@@ -44681,6 +44933,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-22",
       "Artículo 22. Corredores Ecológicos y de Biodiversidad."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title13",
+      "art-13-7",
+      "Artículo 13.1-7 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title6",
+      "art-67",
+      "Artículo 67. Prohibiciones relativas a la publicidad de"
     ]
   ],
   "liquidativo": [
@@ -46793,6 +47063,36 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2-bis",
       "Artículo 2 bis. Deducción por familia monoparental."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos básicos."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title2",
+      "art-5",
+      "Artículo 5. Determinación de las víctimas."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title2",
+      "art-10",
+      "Artículo 10. Procedimiento para las actividades de loca"
+    ],
+    [
+      "BOE-A-2025-21454",
+      "title3",
+      "art-11",
+      "Artículo 11. Solicitud, procedimiento administrativo y "
+    ],
+    [
+      "BOE-A-2026-9799",
+      "title4",
+      "art-29",
+      "Artículo 29. Complemento de itinerario específico."
     ]
   ],
   "licitaciones": [
@@ -48365,6 +48665,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-18",
+      "Artículo 18. Derecho a la libertad de expresión y a la "
     ]
   ],
   "litigiosas": [
@@ -48553,6 +48859,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-92",
       "Artículo 92. Cuestiones litigiosas y Seguridad Social."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title4",
+      "art-135",
+      "Artículo 135. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-2022-7004",
+      "title5",
+      "art-12",
+      "Artículo 12. Competencias."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title8",
+      "art-174",
+      "Artículo 174. El arbitraje y la mediación en materia de"
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title8",
+      "art-175",
+      "Artículo 175. La Junta de Mediación y Arbitraje Deporti"
     ]
   ],
   "licitadoras": [
@@ -48603,6 +48933,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-15",
       "Artículo 15. Cooperación institucional y sociedad civil"
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-9",
+      "Artículo 9. Preferencia en la contratación administrati"
     ]
   ],
   "licite": [
@@ -49347,6 +49683,36 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title9",
       "art-103",
       "Artículo 103. Listado de sustancias, grupos farmacológi"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title12",
+      "art-12-5",
+      "Artículo 12.1-5 Base imponible."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title12",
+      "art-12-6",
+      "Artículo 12.1-6 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title14",
+      "art-14-28",
+      "Artículo 14.4-7 Relativas a pruebas de la JQCV y los pr"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-23",
+      "Artículo 29.3-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title7",
+      "art-83",
+      "Artículo 83. Aprovechamientos en montes no gestionados "
     ]
   ],
   "licitante": [
@@ -49613,6 +49979,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-21",
       "Artículo 21. Contratación del sector público."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title2",
+      "art-30",
+      "Artículo 30. Formas de prestación."
     ]
   ],
   "liberada": [
@@ -50191,6 +50563,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-81",
       "Artículo 81. Liquidación, nombramiento y atribuciones d"
+    ],
+    [
+      "BOE-A-2018-16341",
+      "title10",
+      "art-48",
+      "Artículo 48. Procedimiento de disolución."
     ]
   ],
   "liberales": [
@@ -50319,6 +50697,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-50",
       "Artículo 50. Redacción de los instrumentos de planeamie"
+    ],
+    [
+      "BOE-A-2021-430",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho de acceso a lugares públicos o de u"
+    ],
+    [
+      "BOE-A-2018-3361",
+      "title1",
+      "art-9",
+      "Artículo 9. Adscripción a las Cámaras."
     ]
   ],
   "libranzas": [
@@ -52549,6 +52939,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-52",
       "Artículo 52. Conflicto de intereses."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title5",
+      "art-63",
+      "Artículo 63. Concepto."
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title4",
+      "art-59",
+      "Artículo 59. La formación complementaria."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-13",
+      "Artículo 13. Servicios de asesoramiento y apoyo a las p"
     ]
   ],
   "lingotes": [
@@ -54417,6 +54831,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-57",
       "Artículo 57. Marco y criterios de protección."
+    ],
+    [
+      "BOE-A-2018-16341",
+      "title2",
+      "art-4",
+      "Artículo 4. Prerrogativas, competencias y potestades de"
+    ],
+    [
+      "BOE-A-2022-13726",
+      "title3",
+      "art-13",
+      "Artículo 13. Formación necesaria para el ejercicio de l"
+    ],
+    [
+      "BOE-A-2022-13726",
+      "title3",
+      "art-14",
+      "Artículo 14. Formación necesaria para el ejercicio de l"
     ]
   ],
   "lienzos": [
@@ -55081,6 +55513,36 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title9",
       "art-166",
       "Artículo 166. Competencias municipales y supramunicipal"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-9",
+      "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-11",
+      "Artículo 29.1-11 Cuota íntegra por trasplantes, explant"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-12",
+      "Artículo 29.1-12 Cuota íntegra por otros conceptos."
     ]
   ],
   "liquidadas": [
@@ -55581,6 +56043,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-69",
       "Artículo 69. Ingresos."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title1",
+      "art-23",
+      "Artículo 23. Prescripción de las obligaciones."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title10",
+      "art-172",
+      "Artículo 172. Reintegro de subvenciones."
     ]
   ],
   "literatura": [
@@ -55847,6 +56321,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-11",
       "Artículo 11. El catalán, lengua vehicular y de aprendiz"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-57",
+      "Artículo 57. Derechos en la atención sanitaria."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-24",
+      "Artículo 24. Actuaciones específicas en los centros edu"
     ]
   ],
   "licitos": [
@@ -56163,6 +56649,48 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-121",
       "Artículo 121. Sujetos responsables."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-7-bis",
+      "Artículo 7 bis. Especialidades de las cooperativas de d"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-89",
+      "Artículo 89. Proceso de liquidación."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-91",
+      "Artículo 91. Funciones del órgano de liquidación."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-94",
+      "Artículo 94. Balance final de la liquidación."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title3",
+      "art-130",
+      "Artículo 130. Sujetos, objeto y ámbito."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title5",
+      "art-141",
+      "Artículo 141. Descalificación de la cooperativa."
+    ],
+    [
+      "BOE-A-2022-7004",
+      "title5",
+      "art-12",
+      "Artículo 12. Competencias."
     ]
   ],
   "limitrofe": [
@@ -57067,6 +57595,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Actividad urbanística."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title4",
+      "art-52",
+      "Artículo 52. Planes de ordenación de recursos humanos."
     ]
   ],
   "limitativas": [
@@ -57579,6 +58113,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-48",
       "Artículo 48. Incapacidades, prohibiciones e incompatibi"
+    ],
+    [
+      "BOE-A-1991-9614",
+      "title5",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "liquidatorios": [
@@ -57913,6 +58453,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-61",
       "Artículo 61. Planificación educativa y gestión democrát"
+    ],
+    [
+      "BOE-A-2022-7004",
+      "title9",
+      "art-51",
+      "Artículo 51. Decretos-leyes."
     ]
   ],
   "litigar": [
@@ -58383,6 +58929,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-111",
       "Artículo 111. Liberación de determinados bienes de las "
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-107",
+      "Artículo 107. La ocupación directa."
     ]
   ],
   "libere": [
@@ -59673,6 +60225,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-95",
       "Artículo 95. Liberación de bienes en el sistema de expr"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-98",
+      "Artículo 98. Sistema de expropiación."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-105",
+      "Artículo 105. Objeto."
     ]
   ],
   "librara": [
@@ -60089,6 +60653,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-14",
       "Artículo 14. Inspección y vigilancia."
+    ],
+    [
+      "BOE-A-2022-7004",
+      "title5",
+      "art-18",
+      "Artículo 18. Secretaría del Gobierno."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title2",
+      "art-64",
+      "Artículo 64. Pagos a justificar."
     ]
   ],
   "liquidas": [
@@ -60775,6 +61351,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-123",
       "Artículo 123. Infracciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-119",
+      "Artículo 119. Retribución a la persona o entidad que os"
+    ],
+    [
+      "BOE-A-2018-16341",
+      "title7",
+      "art-35",
+      "Artículo 35. Aportaciones económicas de los miembros de"
     ]
   ],
   "liberado": [
@@ -62697,6 +63291,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title9",
       "art-165",
       "Artículo 165. Muerte o extinción de las personas respon"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-39",
+      "Artículo 39. Asamblea general de delegados."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-31",
+      "Artículo 31. Obligaciones del público."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title3",
+      "art-19",
+      "Artículo 19. Contenido y efectos de la incoación del pr"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-199",
+      "Artículo 199. Actas, informes y certificados emitidos p"
     ]
   ],
   "limpias": [
@@ -63445,6 +64063,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title9",
       "art-109",
       "Artículo 109. Objetivos."
+    ],
+    [
+      "BOE-A-2022-13726",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de las personas profesionales "
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title1",
+      "art-3",
+      "Artículo 3. Líneas generales de actuación."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title2",
+      "art-8",
+      "Artículo 8. El Consell Valencià de l’Esport."
     ]
   ],
   "ligas": [
@@ -63843,6 +64479,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-7",
       "Artículo 7. Ámbitos de la LGBTI-fobia."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title3",
+      "art-13",
+      "Artículo 13. Los deportistas profesionales."
     ]
   ],
   "liga": [
@@ -64447,6 +65089,66 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-27",
       "Artículo 27. Farmacéutico regente."
+    ],
+    [
+      "BOE-A-2018-3361",
+      "title2",
+      "art-18",
+      "Artículo 18. La Secretaría General."
+    ],
+    [
+      "BOE-A-2018-3361",
+      "title2",
+      "art-19",
+      "Artículo 19. La Dirección Gerencia."
+    ],
+    [
+      "BOE-A-2017-2423",
+      "title2",
+      "art-6",
+      "Artículo 6. Composición del Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title3",
+      "art-37",
+      "Artículo 37. Escalas, categorías y grupos de clasificac"
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title4",
+      "art-64",
+      "Artículo 64. Equipo de profesionales de la zona básica "
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title4",
+      "art-31",
+      "Artículo 31. Grupos de clasificación profesional."
+    ],
+    [
+      "BOE-A-2022-13726",
+      "title3",
+      "art-13",
+      "Artículo 13. Formación necesaria para el ejercicio de l"
+    ],
+    [
+      "BOE-A-2022-13726",
+      "title3",
+      "art-14",
+      "Artículo 14. Formación necesaria para el ejercicio de l"
+    ],
+    [
+      "BOE-A-2022-13726",
+      "title3",
+      "art-15",
+      "Artículo 15. Formación necesaria para el ejercicio de l"
+    ],
+    [
+      "BOE-A-2022-13726",
+      "title3",
+      "art-16",
+      "Artículo 16. Formación necesaria para el ejercicio de l"
     ]
   ],
   "liquidan": [
@@ -64769,6 +65471,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-37",
       "Artículo 37. Liquidación y cesión global de las fundaci"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-8",
+      "Artículo 29.1-8 Cuota íntegra por actividad hospitalari"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-9",
+      "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "liquidable": [
@@ -66231,6 +66957,42 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-74",
       "Artículo 74. Repercusión del canon DMA."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-8",
+      "Artículo 29.1-8 Cuota íntegra por actividad hospitalari"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-9",
+      "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-11",
+      "Artículo 29.1-11 Cuota íntegra por trasplantes, explant"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-12",
+      "Artículo 29.1-12 Cuota íntegra por otros conceptos."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title6",
+      "art-95",
+      "Artículo 95. Reducción y devengo."
     ]
   ],
   "litigiosos": [
@@ -66765,6 +67527,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-54",
       "Artículo 54. Residuos de aparatos eléctricos y electrón"
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title3",
+      "art-26",
+      "Artículo 26. Obligaciones."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title3",
+      "art-45",
+      "Artículo 45. Bienestar en el transporte."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title4",
+      "art-72",
+      "Artículo 72. Estiércoles y purines."
     ]
   ],
   "lisboa": [
@@ -67173,6 +67953,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-80",
       "Artículo 80. Proyecto de reparcelación."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-66",
+      "Artículo 66. Construcciones en suelo rústico."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-126",
+      "Artículo 126. Normalización de fincas."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title5",
+      "art-98",
+      "Artículo 98. Contenido de las ordenanzas."
     ]
   ],
   "limitativos": [
@@ -67289,6 +68087,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-86",
       "Artículo 86. Áreas de Desarrollo Rural."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title4",
+      "art-44",
+      "Artículo 44. Puestos de trabajo de naturaleza funcionar"
     ]
   ],
   "liberalizadoras": [
@@ -68179,6 +68983,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title6",
+      "art-101",
+      "Artículo 101. No sujeción a fiscalización previa."
     ]
   ],
   "limitante": [
@@ -68196,6 +69006,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
     ],
     [
       "BOE-A-2009-12937",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-430",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -68519,6 +69335,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-34",
       "Artículo 34. Cuartel de Caza Comercial en Cotos de Caza"
+    ],
+    [
+      "BOE-A-2021-13685",
+      "title3",
+      "art-48",
+      "Artículo 48. Programa personalizado de incorporación so"
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title2",
+      "art-57",
+      "Artículo 57. No disponibilidad de los créditos."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title5",
+      "art-89",
+      "Artículo 89. Objeto."
     ]
   ],
   "limito": [
@@ -69847,6 +70681,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-tercero-modificacion-de-los-tipos-impositivos-del-i",
       "Artículo tercero. Modificación de los tipos impositivos"
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title1",
+      "art-4",
+      "Artículo 4. Exclusiones."
     ]
   ],
   "ligaduras": [
@@ -70243,6 +71083,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-32",
       "Artículo 32. Deducciones autonómicas a aplicar sobre la"
+    ],
+    [
+      "BOE-A-2021-430",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho de acceso a lugares públicos o de u"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
     ]
   ],
   "licuado": [
@@ -71983,6 +72835,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-52",
       "Artículo 52. Apoyo a la mejora de la posición de los ag"
+    ],
+    [
+      "BOE-A-2021-526",
+      "title1",
+      "art-4",
+      "Artículo 4. Participación pública, difusión y acceso a "
     ]
   ],
   "liberalizadas": [
@@ -72207,6 +73065,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-7",
       "Artículo 7. Organización administrativa."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title1",
+      "art-3",
+      "Artículo 3. Líneas generales de actuación."
     ]
   ],
   "listo": [
@@ -72805,6 +73669,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-15",
       "Artículo 15. Inexigibilidad de licencia."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones generales."
     ]
   ],
   "liberaliza": [
@@ -73409,6 +74279,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-45",
       "Artículo 45. Derechos adquiridos específicos de las enf"
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title2",
+      "art-19",
+      "Artículo 19. Incumplimiento."
     ]
   ],
   "limitan": [
@@ -74015,6 +74891,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-143",
       "Artículo 143. Carácter, función y composición de la Com"
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title8",
+      "art-170",
+      "Artículo 170. Composición."
     ]
   ],
   "licenciaturas": [
@@ -74085,6 +74967,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-31",
       "Artículo 31. Energía eólica."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title5",
+      "art-60",
+      "Artículo 60. Uso de plaguicidas."
     ]
   ],
   "libreria": [
@@ -74871,6 +75759,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title10",
       "art-139",
       "Artículo 139. Personas responsables."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title10",
+      "art-167",
+      "Artículo 167. Responsabilidad disciplinaria."
     ]
   ],
   "liberase": [
@@ -74983,6 +75877,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
     ]
   ],
   "limitativa": [
@@ -75223,6 +76123,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-23",
       "Artículo 23. Bienes inmuebles de características especi"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title20",
+      "art-20-4",
+      "Artículo 20.1-4 Cuota íntegra."
     ]
   ],
   "liberalizado": [
@@ -75419,6 +76325,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-84",
       "Artículo 84. Actuaciones de trasvase de arena y de cons"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title4",
+      "art-4-11",
+      "Artículo 4.1-11 Afectación de los ingresos de la tasa p"
     ]
   ],
   "life": [
@@ -75869,6 +76781,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-84",
       "Artículo 84. Anticipos a favor de los Ayuntamientos por"
+    ],
+    [
+      "BOE-A-2021-13685",
+      "title5",
+      "art-86",
+      "Artículo 86. Gestión de las transferencias de la Admini"
     ]
   ],
   "libretas": [
@@ -75991,6 +76909,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-54",
       "Artículo 54. Capital social."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-18",
+      "Artículo 3.5-1 Hecho imponible."
     ]
   ],
   "listadas": [
@@ -76141,6 +77065,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-8",
       "Artículo 8. Indicaciones facultativas para las bebidas "
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
     ]
   ],
   "liquidativos": [
@@ -77049,6 +77979,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-130",
       "Artículo 130. Cuota tributaria primaria."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "liberalidad": [
@@ -77361,6 +78297,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones y siglas."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title6",
+      "art-66",
+      "Artículo 66. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-149",
+      "Artículo 149. Procedimiento de otorgamiento de licencia"
     ]
   ],
   "liso": [
@@ -77399,6 +78347,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "limpiaran": [
@@ -77511,6 +78465,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones de los explotadores de la empr"
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title4",
+      "art-56",
+      "Artículo 56. Vehículos de transporte."
     ]
   ],
   "lideradas": [
@@ -78011,6 +78971,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-41",
       "Artículo 41. Deberes formales."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title9",
+      "art-9-5",
+      "Artículo 9.1-5 Cuota íntegra."
     ]
   ],
   "lineamientos": [
@@ -78481,6 +79447,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-16",
       "Artículo 16. Etiquetado."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "lixiviado": [
@@ -79031,6 +80003,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-25",
       "Artículo 25. Concepto de solar."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title13",
+      "art-13-7",
+      "Artículo 13.1-7 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title5",
+      "art-88",
+      "Artículo 88. Segregación de fincas."
     ]
   ],
   "lisimetricas": [
@@ -79749,6 +80733,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-35",
       "Artículo 35. Descripción registral de las fincas que in"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title13",
+      "art-13-7",
+      "Artículo 13.1-7 Cuota íntegra."
     ]
   ],
   "liberatorias": [
@@ -80071,6 +81061,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-7",
       "Artículo 7. Régimen de usos en las zonas de recuperació"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "liechtenstein": [
@@ -82037,6 +83033,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-44",
       "Artículo 44. Hecho imponible."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title4",
+      "art-72",
+      "Artículo 72. Estiércoles y purines."
     ]
   ],
   "lineares": [
@@ -82061,6 +83063,234 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-73",
       "Artículo 73. Ocupación y comiso."
+    ]
+  ],
+  "liturgico": [
+    [
+      "BOE-A-2004-19175",
+      "title1",
+      "art-7",
+      "Artículo 7. Colaboración con la Iglesia Católica y otra"
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title1",
+      "art-10",
+      "Artículo 10. Colaboración con la Iglesia Católica y otr"
+    ]
+  ],
+  "lios": [
+    [
+      "BOE-A-2006-1246",
+      "title2",
+      "art-24",
+      "Artículo 24. Placa."
+    ]
+  ],
+  "lio": [
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-25",
+      "Artículo 25. Titulares."
+    ]
+  ],
+  "licas": [
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-32",
+      "Artículo 32. Protección del menor."
+    ]
+  ],
+  "liaridades": [
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-35",
+      "Artículo 35. Competencia municipal sobre horarios."
+    ]
+  ],
+  "linoleicos": [
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
+    ]
+  ],
+  "linolenicos": [
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
+    ]
+  ],
+  "linfaticas": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ]
+  ],
+  "linfoma": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ]
+  ],
+  "linfaticos": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ]
+  ],
+  "like": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "linfadenectomia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "lisis": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "litotricia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "lipasa": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "lipoproteina": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "lisozima": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "linfatica": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "linfomas": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "linfatico": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "linfotoxicidad": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "linfogammagrafia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "linfocitarias": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
+    ]
+  ],
+  "linfoproliferativo": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "linfocitos": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
+    ]
+  ],
+  "linfocitotoxicidad": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
+    ]
+  ],
+  "liderazgos": [
+    [
+      "BOE-A-2019-3489",
+      "title2",
+      "art-25",
+      "Artículo 25. Espacios vulnerables."
     ]
   ]
 };

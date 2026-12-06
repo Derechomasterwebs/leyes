@@ -291,6 +291,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-209",
       "Artículo 209. Cuota tributaria."
+    ],
+    [
+      "BOE-A-1986-24334",
+      "title1",
+      "art-11",
+      "Artículo 11. Concepto exportación."
     ]
   ],
   "avales": [
@@ -4339,6 +4345,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-9",
       "Artículo 9. Avocación."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title6",
+      "art-99",
+      "Artículo 99. Competencias."
     ]
   ],
   "avalada": [
@@ -4913,6 +4925,30 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-76",
       "Artículo 76. Acuerdo de concesión de avales."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title4",
+      "art-59",
+      "Artículo 59. Autorizaciones."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-119",
+      "Artículo 119. Retribución a la persona o entidad que os"
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title5",
+      "art-89",
+      "Artículo 89. Objeto."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title5",
+      "art-90",
+      "Artículo 90. Competencias en el otorgamiento de avales."
     ]
   ],
   "avanza": [
@@ -5247,6 +5283,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-75",
       "Artículo 75. Habilitación legal."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title5",
+      "art-89",
+      "Artículo 89. Objeto."
+    ],
+    [
+      "BOE-A-2018-16341",
+      "title7",
+      "art-33",
+      "Artículo 33. Recursos económicos de las mancomunidades."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-24",
+      "Artículo 24. Actuaciones específicas en los centros edu"
     ]
   ],
   "avalar": [
@@ -5797,6 +5851,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title6",
+      "art-94",
+      "Artículo 94. Principios de actuación y prerrogativas."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title4",
+      "art-54-bis",
+      "Artículo 54 bis. Uso de la inteligencia artificial y pl"
     ]
   ],
   "avalista": [
@@ -5979,6 +6051,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-39",
       "Artículo 39. De las garantías."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title5",
+      "art-89",
+      "Artículo 89. Objeto."
     ]
   ],
   "avances": [
@@ -7705,6 +7783,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-135",
       "Artículo 135. Actuaciones de promoción."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title31",
+      "art-31-8",
+      "Artículo 31.2-4 Cuota íntegra."
     ]
   ],
   "aviones": [
@@ -7959,6 +8043,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-11",
       "Artículo 11. Nueva regulación de la tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-30",
+      "Artículo 3.7-5 Cuota íntegra."
     ]
   ],
   "avion": [
@@ -9663,6 +9753,42 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-24",
       "Artículo 24. Digitalización cultural."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title14",
+      "art-14-12",
+      "Artículo 14.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-9",
+      "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-12",
+      "Artículo 29.1-12 Cuota íntegra por otros conceptos."
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title2",
+      "art-12",
+      "Artículo 12. Conselleria competente en materia de prote"
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title7",
+      "art-57",
+      "Artículo 57. Funciones."
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title7",
+      "art-61",
+      "Artículo 61. El Puesto de Mando Avanzado (PMA)."
     ]
   ],
   "avanzar": [
@@ -10091,6 +10217,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-24",
       "Artículo 24. El juego patológico."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-59",
+      "Artículo 59. Red de yacimientos arqueológicos visitable"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title6",
+      "art-76",
+      "Artículo 76. Derechos individuales."
     ]
   ],
   "averiguacion": [
@@ -10735,6 +10873,36 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title7",
       "art-171",
       "Artículo 171. Ejercicio de la atención inmediata en el "
+    ],
+    [
+      "BOE-A-1998-7942",
+      "title3",
+      "art-8",
+      "Artículo 8. De la calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title2",
+      "art-28",
+      "Artículo 28. Comité de Asuntos Internos."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title9",
+      "art-147",
+      "Artículo 147. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title4",
+      "art-18",
+      "Artículo 18. Actuaciones previas, inspección y medidas "
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title10",
+      "art-177",
+      "Artículo 177. Normas generales del procedimiento discip"
     ]
   ],
   "avenidas": [
@@ -11079,6 +11247,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title9",
+      "art-98",
+      "Artículo 98. Dimensiones del índice de protección."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-6",
+      "Artículo 6. Fomento de los desplazamientos peatonales."
     ]
   ],
   "avance": [
@@ -12555,6 +12735,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-9",
       "Artículo 9. Características de las modalidades."
+    ],
+    [
+      "BOE-A-2021-430",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de los perros de asistencia."
     ]
   ],
   "avenencia": [
@@ -13057,6 +13243,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-23",
       "Artículo 23. Cooperación y asistencia."
+    ],
+    [
+      "BOE-A-2025-21454",
+      "title3",
+      "art-11",
+      "Artículo 11. Solicitud, procedimiento administrativo y "
+    ],
+    [
+      "BOE-A-2018-98",
+      "title2",
+      "art-28",
+      "Artículo 28. Comité de Asuntos Internos."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title9",
+      "art-133",
+      "Artículo 133. Actas de inspección."
     ]
   ],
   "averiguar": [
@@ -13347,6 +13551,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-143",
       "Artículo 143. Infracciones graves o muy graves por conc"
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title8",
+      "art-154",
+      "Artículo 154. Actuaciones previas."
     ]
   ],
   "avalistas": [
@@ -13583,6 +13793,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title9",
       "art-262-3",
       "Artículo 262-3. Comunicaciones comerciales y publicidad"
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title5",
+      "art-91",
+      "Artículo 91. De los avales a prestar por el sector públ"
     ]
   ],
   "averiguados": [
@@ -14437,6 +14653,48 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-55",
       "Artículo 55. Relación de servicios prestados por el Esp"
+    ],
+    [
+      "BOE-A-2021-526",
+      "title3",
+      "art-55",
+      "Artículo 55. Finalidad y objetivos de la inspección."
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title1",
+      "art-9",
+      "Artículo 9. Medios de comunicación social."
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title2",
+      "art-12",
+      "Artículo 12. Conselleria competente en materia de prote"
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title11",
+      "art-74",
+      "Artículo 74. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title11",
+      "art-75",
+      "Artículo 75. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title11",
+      "art-76",
+      "Artículo 76. Infracciones leves."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title11",
+      "art-184",
+      "Artículo 184. Garantías y derechos de las personas que "
     ]
   ],
   "avisado": [
@@ -15533,6 +15791,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-48",
       "Artículo 48. Modificación del anexo 6 del texto refundi"
+    ],
+    [
+      "BOE-A-1986-24334",
+      "title1",
+      "art-12-bis",
+      "Artículo 12 bis. Devoluciones a agricultores y transpor"
     ]
   ],
   "averien": [
@@ -16805,6 +17069,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-127",
       "Artículo 127. Contenido de las Cuentas anuales de la Ad"
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title5",
+      "art-26",
+      "Artículo 26. Actuaciones de mediación social."
     ]
   ],
   "avise": [
@@ -17503,6 +17773,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-10",
       "Artículo 10. Avisador."
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title1",
+      "art-8",
+      "Artículo 8. Abandono."
     ]
   ],
   "averiada": [
@@ -17997,6 +18273,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-73",
       "Artículo 73. Documentación."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-64",
+      "Artículo 64. Solicitud de autorización de actividades a"
     ]
   ],
   "avd": [
@@ -18933,6 +19215,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-47",
       "Artículo 47. Prohibición de terapias de conversión."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title1",
+      "art-7",
+      "Artículo 7. Prohibición de las terapias de aversión."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title5",
+      "art-60",
+      "Artículo 60. Infracciones."
     ]
   ],
   "avestruces": [
@@ -19203,6 +19497,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title1",
+      "art-2",
+      "Artículo 2. El derecho a disfrutar de una vivienda aseq"
     ]
   ],
   "avocara": [
@@ -19219,6 +19519,124 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-29",
       "Artículo 29. Definiciones."
+    ]
+  ],
+  "avap": [
+    [
+      "BOE-A-2018-1870",
+      "title6",
+      "art-6",
+      "Artículo 6.1-1 Hecho imponible."
+    ]
+  ],
+  "avsre": [
+    [
+      "BOE-A-2017-2423",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación de la Agencia Valenciana de Seguri"
+    ],
+    [
+      "BOE-A-2017-2423",
+      "title1",
+      "art-2",
+      "Artículo 2. Adscripción orgánica."
+    ],
+    [
+      "BOE-A-2017-2423",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2017-2423",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2017-2423",
+      "title2",
+      "art-5",
+      "Artículo 5. Órganos."
+    ],
+    [
+      "BOE-A-2017-2423",
+      "title2",
+      "art-6",
+      "Artículo 6. Composición del Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2017-2423",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones del Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2017-2423",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones de la Comisión Permanente del Con"
+    ],
+    [
+      "BOE-A-2017-2423",
+      "title2",
+      "art-9",
+      "Artículo 9. Funcionamiento del Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2017-2423",
+      "title2",
+      "art-10",
+      "Artículo 10. Nombramiento de la persona titular de la d"
+    ],
+    [
+      "BOE-A-2017-2423",
+      "title2",
+      "art-11",
+      "Artículo 11. Atribuciones de la Presidencia y de la Dir"
+    ],
+    [
+      "BOE-A-2017-2423",
+      "title2",
+      "art-12",
+      "Artículo 12. Delegación de atribuciones de la Presidenc"
+    ],
+    [
+      "BOE-A-2017-2423",
+      "title2",
+      "art-12-bis",
+      "Artículo 12 bis. Sustituciones de la persona titular de"
+    ],
+    [
+      "BOE-A-2017-2423",
+      "title2",
+      "art-13",
+      "Artículo 13. Unidades administrativas de la AVSRE."
+    ],
+    [
+      "BOE-A-2017-2423",
+      "title3",
+      "art-14",
+      "Artículo 14. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2017-2423",
+      "title3",
+      "art-15",
+      "Artículo 15. Régimen jurídico del personal."
+    ],
+    [
+      "BOE-A-2017-2423",
+      "title3",
+      "art-16",
+      "Artículo 16. Recursos económicos y régimen financiero y"
+    ],
+    [
+      "BOE-A-2017-2423",
+      "title3",
+      "art-17",
+      "Artículo 17. Bienes y derechos."
     ]
   ]
 };

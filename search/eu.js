@@ -8497,6 +8497,26 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title6",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title6",
+      "art-74",
+      "Artículo 74. Productos susceptibles de inhalación, cola"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-76",
+      "Artículo 76. Protección frente a sustancias perjudicial"
+    ]
+  ],
+  "euglobinas": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ]
 };

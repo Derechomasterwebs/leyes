@@ -9323,6 +9323,36 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-125",
       "Artículo 125. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title10",
+      "art-111",
+      "Artículo 111. Competencia para imponer las sanciones. P"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-215",
+      "Artículo 215. Prescripción de las infracciones y sancio"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title9",
+      "art-115",
+      "Artículo 115. Prescripción."
+    ],
+    [
+      "BOE-A-2018-16344",
+      "title4",
+      "art-21",
+      "Artículo 21. Prescripción de las infracciones y sancion"
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title9",
+      "art-159",
+      "Artículo 159. Prescripción de las sanciones."
     ]
   ],
   "ejercitar": [
@@ -11255,6 +11285,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-95",
+      "Artículo 95. Evaluación y planificación."
     ]
   ],
   "ejecuta": [
@@ -13559,6 +13595,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-86",
       "Artículo 86. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title8",
+      "art-134",
+      "Artículo 134. Ejecutividad de las sanciones."
     ]
   ],
   "ejes": [
@@ -14047,6 +14089,48 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-83",
       "Artículo 83. Investigación e innovación deportivas."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title3",
+      "art-40",
+      "Artículo 40. Proyectos de urbanismo comercial."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title6",
+      "art-45",
+      "Artículo 45. Plan Extremeño de Memoria Histórica y Demo"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-66",
+      "Artículo 66. Construcciones en suelo rústico."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-97",
+      "Artículo 97. Prioridad y desarrollo de la actuación pre"
+    ],
+    [
+      "BOE-A-2023-10640",
+      "title3",
+      "art-37",
+      "Artículo 37. Red de Gobernanza Participativa de la Comu"
+    ],
+    [
+      "BOE-A-2023-10640",
+      "title3",
+      "art-41",
+      "Artículo 41. Instrumentos de planificación."
+    ],
+    [
+      "BOE-A-2026-9799",
+      "title9",
+      "art-76",
+      "Artículo 76. Calidad, investigación y formación."
     ]
   ],
   "eje": [
@@ -14619,6 +14703,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-7",
       "Artículo 7. Medidas preventivas desde la Administración"
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title5",
+      "art-63",
+      "Artículo 63. Concepto."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title3",
+      "art-75",
+      "Artículo 75. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2023-10640",
+      "title3",
+      "art-40",
+      "Artículo 40. Medidas de participación en la infancia, a"
     ]
   ],
   "ejecutiva": [
@@ -22563,6 +22665,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-61",
       "Artículo 61. Transmisión de las aportaciones."
+    ],
+    [
+      "BOE-A-2026-9799",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos de acceso."
     ]
   ],
   "ejercitarse": [
@@ -23769,6 +23877,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-100",
       "Artículo 100. Recursos públicos de consumo."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-86",
+      "Artículo 86. Difusión, formación e información."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title5",
+      "art-160",
+      "Artículo 160. Principios de actuación."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title6",
+      "art-169",
+      "Artículo 169. Competencias de las entidades locales."
     ]
   ],
   "ejercerla": [
@@ -23999,6 +24125,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-188",
       "Artículo 188. Indicadores de desamparo."
+    ],
+    [
+      "BOE-A-2022-7004",
+      "title9",
+      "art-34",
+      "Artículo 34. Forma."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-189",
+      "Artículo 189. Concepto de entidades de certificación ur"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title6",
+      "art-180",
+      "Artículo 180. Entidades colaboradoras en la ejecución d"
     ]
   ],
   "ejecutarse": [
@@ -27541,6 +27685,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-122",
       "Artículo 122. Órganos competentes y procedimiento."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title5",
+      "art-39",
+      "Artículo 39."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title9",
+      "art-142",
+      "Artículo 142. Efectos de la situación administrativa de"
     ]
   ],
   "ejemplo": [
@@ -29823,6 +29979,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-19",
       "Artículo 19. Desarrollo de la subasta pública de los bi"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-50",
+      "Artículo 50. Efectos, vigencia, modificación y revisión"
     ]
   ],
   "ejecutan": [
@@ -34563,6 +34725,30 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-88",
       "Artículo 88. Modalidad de cooperación."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title5",
+      "art-60",
+      "Artículo 60. Uso de plaguicidas."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title2",
+      "art-32",
+      "Artículo 32. Ejecución del contrato de servicio público"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title5",
+      "art-161",
+      "Artículo 161. Prevención."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title7",
+      "art-127",
+      "Artículo 127. Reasignación de efectivos."
     ]
   ],
   "ejecutarla": [
@@ -34733,6 +34919,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title9",
       "art-166",
       "Artículo 166. Competencias municipales y supramunicipal"
+    ],
+    [
+      "BOE-A-2021-526",
+      "title4",
+      "art-74",
+      "Artículo 74. Ejecución forzosa de las medidas corrector"
     ]
   ],
   "ejecutando": [
@@ -34927,6 +35119,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-263",
       "Artículo 263. Actuaciones sujetas a control administrat"
+    ],
+    [
+      "BOE-A-2017-2423",
+      "title2",
+      "art-11",
+      "Artículo 11. Atribuciones de la Presidencia y de la Dir"
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title5",
+      "art-65",
+      "Artículo 65. Órganos de gobierno y representación."
     ]
   ],
   "ejecutase": [
@@ -35747,6 +35951,84 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-12",
       "Artículo 12. Competencias de las entidades locales."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-25",
+      "Artículo 25. Deber general de conservación."
+    ],
+    [
+      "BOE-A-2022-7004",
+      "title5",
+      "art-21",
+      "Artículo 21. Gobierno en funciones."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title4",
+      "art-30",
+      "Artículo 30. Plan Forestal Comarcal."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title5",
+      "art-60",
+      "Artículo 60. Uso de plaguicidas."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-31",
+      "Artículo 31. Plan Especial de Ordenación del Territorio"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-101",
+      "Artículo 101. Actuación simplificada de nueva urbanizac"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-167",
+      "Artículo 167. Deber de uso, conservación y rehabilitaci"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title3",
+      "art-12",
+      "Artículo 12. Plan de Salud de la Comunitat Valenciana."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title3",
+      "art-61",
+      "Artículo 61. Infraestructuras de transporte."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title3",
+      "art-72",
+      "Artículo 72. Paradas de transporte público."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-139",
+      "Artículo 139. Régimen de las residencias y hogares."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title10",
+      "art-179",
+      "Artículo 179. Normas específicas sobre la finalización "
+    ],
+    [
+      "BOE-A-2019-281",
+      "title1",
+      "art-9",
+      "Artículo 9. Coordinación de las políticas LGTBI."
     ]
   ],
   "ejecutarlas": [
@@ -35893,6 +36175,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-25",
       "Artículo 25. Modificación del artículo 68 del texto ref"
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title1",
+      "art-10-bis",
+      "Artículo 10 bis. Actuaciones administrativas inmediatas"
     ]
   ],
   "ejecute": [
@@ -38079,6 +38367,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-117",
       "Artículo 117. Procedimiento para el desarrollo de la ej"
+    ],
+    [
+      "BOE-A-2022-7004",
+      "title5",
+      "art-12",
+      "Artículo 12. Competencias."
     ]
   ],
   "ejercio": [
@@ -38117,6 +38411,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-221-55",
       "Artículo 221-55. Desaprobación de las cuentas."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-12",
+      "Artículo 12. De la Asamblea constituyente."
     ]
   ],
   "ejercitada": [
@@ -39261,6 +39561,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title9",
       "art-115",
       "Artículo 115. Servicios especiales."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title6",
+      "art-94",
+      "Artículo 94. Deducción de retribuciones."
     ]
   ],
   "ejercerlo": [
@@ -39419,6 +39725,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-17",
       "Artículo 17. Garantía del derecho a la libertad persona"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-43",
+      "Artículo 43. Derecho al consentimiento informado."
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title1",
+      "art-6",
+      "Artículo 6. Acción pública y derecho subjetivo exigible"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title7",
+      "art-115",
+      "Artículo 115. Libre designación."
     ]
   ],
   "ejecutables": [
@@ -39523,6 +39847,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-7",
       "Artículo 7. Regulación directamente aplicable."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-36",
+      "Artículo 36. Vinculación."
     ]
   ],
   "ejecutoria": [
@@ -40089,6 +40419,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title8",
       "art-97",
       "Artículo 97. Derechos individuales ejercidos colectivam"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-50-bis",
+      "Artículo 50 bis. Derechos de acompañamiento."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title6",
+      "art-77",
+      "Artículo 77. Derechos individuales ejercidos colectivam"
     ]
   ],
   "ejemplaridad": [
@@ -40247,6 +40589,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-35",
       "Artículo 35. Publicidad de las sanciones."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title4",
+      "art-60",
+      "Artículo 60. Publicidad de las sanciones."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios informadores."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title6",
+      "art-97",
+      "Artículo 97. Deberes del personal empleado público."
     ]
   ],
   "ejercientes": [
@@ -40987,6 +41347,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title8",
       "art-97",
       "Artículo 97. Aseguramiento de la responsabilidad profes"
+    ],
+    [
+      "BOE-A-2022-13726",
+      "title4",
+      "art-23",
+      "Artículo 23. Aseguramiento de la responsabilidad civil."
     ]
   ],
   "ejerciente": [
@@ -41651,6 +42017,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-14",
       "Artículo 14. Garantía del derecho a la vida y a la inte"
+    ],
+    [
+      "BOE-A-2018-3361",
+      "title2",
+      "art-18",
+      "Artículo 18. La Secretaría General."
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title1",
+      "art-7",
+      "Artículo 7. Prevención."
     ]
   ],
   "ejercitasen": [
@@ -41781,6 +42159,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-31",
       "Artículo 31. Participación pública y consultas a admini"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-51",
+      "Artículo 51. Acciones de responsabilidad."
     ]
   ],
   "ejercitase": [
@@ -41879,6 +42263,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2018-16344",
+      "title2",
+      "art-11",
+      "Artículo 11. Extinción y revocación de la autorización."
     ]
   ],
   "ejercitaran": [
@@ -43145,6 +43535,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-221",
       "Artículo 221. Cruce de vías pecuarias con redes de comu"
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas propuestas para garantizar la prot"
     ]
   ],
   "ejerciera": [
@@ -43261,6 +43657,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-76",
       "Artículo 76. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title2",
+      "art-13",
+      "Artículo 13. Transmisiones patrimoniales onerosas."
     ]
   ],
   "ejercitados": [
@@ -43815,6 +44217,60 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-63",
       "Artículo 63. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y catálogo."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title1",
+      "art-6",
+      "Artículo 6. Condiciones técnicas."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-28",
+      "Artículo 28. Artistas."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-31",
+      "Artículo 31. Obligaciones del público."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-48",
+      "Artículo 48. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones técnicas generales."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title3",
+      "art-30",
+      "Artículo 30. Artistas o ejecutantes."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title3",
+      "art-32",
+      "Artículo 32. Obligaciones de los destinatarios."
     ]
   ],
   "ejecutorio": [
@@ -44111,6 +44567,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-111",
       "Artículo 111. Potestades del personal inspector."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title1",
+      "art-1-24",
+      "Artículo 1.4-5 Modelos de autoliquidación u otros impre"
+    ],
+    [
+      "BOE-A-2022-13726",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "ejecutor": [
@@ -44215,6 +44683,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title8",
       "art-112",
       "Artículo 112. Responsabilidad en la comisión de infracc"
+    ],
+    [
+      "BOE-A-1993-31103",
+      "title4",
+      "art-52",
+      "Artículo 52. Vía de apremio."
     ]
   ],
   "ejecutores": [
@@ -47139,6 +47613,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title9",
       "art-196",
       "Artículo 196. Plazo máximo para iniciar el procedimient"
+    ],
+    [
+      "BOE-A-2023-10640",
+      "title2",
+      "art-18",
+      "Artículo 18. Disposiciones comunes al desarrollo de pro"
     ]
   ],
   "ejercitan": [
@@ -47235,6 +47715,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-236-12",
       "Artículo 236-12. Deber de información."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-106",
+      "Artículo 106. Ejercicio de la tutela."
     ]
   ],
   "ejercitaron": [
@@ -47275,6 +47761,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-53",
       "Artículo 53. Residuos de construcción, demolición y des"
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title2",
+      "art-5",
+      "Artículo 5. Determinación de las víctimas."
     ]
   ],
   "ejecutaren": [
@@ -47369,6 +47861,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-50",
       "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title1",
+      "art-11",
+      "Artículo 11. Subrogación."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title1",
+      "art-12",
+      "Artículo 12. Cooperación y colaboración administrativa."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-39",
+      "Artículo 39. Actividad inspectora y de control."
     ]
   ],
   "ejecutivs": [
@@ -47393,6 +47903,22 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-121-23",
       "Artículo 121-23. Cómputo del plazo."
+    ]
+  ],
+  "ejecu": [
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-55",
+      "Artículo 55. Prescripción de sanciones."
+    ]
+  ],
+  "ejercitacion": [
+    [
+      "BOE-A-2011-6874",
+      "title4",
+      "art-23",
+      "Artículo 23. El deporte y la actividad física."
     ]
   ]
 };

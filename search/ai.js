@@ -2615,6 +2615,30 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title3",
       "art-39",
       "Artículo 39. Parámetros físicos y ambientales."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-11",
+      "Artículo 29.1-11 Cuota íntegra por trasplantes, explant"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-88",
+      "Artículo 88. Conservación de las obras de urbanización."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title3",
+      "art-13",
+      "Artículo 13. Los deportistas profesionales."
     ]
   ],
   "aisladamente": [
@@ -3061,6 +3085,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title2",
       "art-5",
       "Artículo 5. Recursos turísticos esenciales."
+    ],
+    [
+      "BOE-A-2009-7196",
+      "title3",
+      "art-15",
+      "Artículo 15. Dictámenes preceptivos."
     ]
   ],
   "aislada": [
@@ -4745,6 +4775,54 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title7",
       "art-133",
       "Artículo 133. Expropiación de actuaciones aisladas."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-74",
+      "Artículo 74. Bienes del patrimonio etnográfico."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-66",
+      "Artículo 66. Construcciones en suelo rústico."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-81",
+      "Artículo 81. Modalidades de la actividad de ejecución."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-105",
+      "Artículo 105. Objeto."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-106",
+      "Artículo 106. Requisitos y efectos."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-107",
+      "Artículo 107. La ocupación directa."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-146",
+      "Artículo 146. Licencia de obras de edificación, constru"
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title1",
+      "art-4",
+      "Artículo 4. Deducciones autonómicas."
     ]
   ],
   "aislando": [
@@ -5537,6 +5615,36 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title3",
       "art-24",
       "Artículo 24. Lugares de Interés Científico."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title4",
+      "art-58",
+      "Artículo 58. Actuaciones arqueológicas y paleontológica"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title1",
+      "art-4",
+      "Artículo 4. Exclusiones."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title3",
+      "art-42",
+      "Artículo 42. Animales no identificados."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title3",
+      "art-47",
+      "Artículo 47. Movimiento de ganado indocumentado."
     ]
   ],
   "aires": [

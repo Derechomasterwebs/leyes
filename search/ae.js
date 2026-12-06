@@ -5749,6 +5749,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title7",
       "art-61",
       "Artículo 61. Infracciones leves."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title1",
+      "art-1-10",
+      "Artículo 1.3-1 Hecho imponible."
     ]
   ],
   "aeroportuarias": [
@@ -13937,6 +13943,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title8",
       "art-158-quinquies",
       "Artículo 158 quinquies. Intervención y alcance de las e"
+    ],
+    [
+      "BOE-A-2022-13726",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "aeroespaciales": [
@@ -20999,6 +21011,14 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-105",
       "Artículo 105. Cuota tributaria."
+    ]
+  ],
+  "aereoclubes": [
+    [
+      "BOE-A-1986-24334",
+      "title1",
+      "art-10",
+      "Artículo 10. Exenciones."
     ]
   ]
 };

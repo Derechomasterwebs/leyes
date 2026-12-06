@@ -1021,6 +1021,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title5",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title1",
+      "art-1-26",
+      "Artículo 1.5-2 Peculiaridades en los procedimientos esp"
     ]
   ],
   "xxxvii": [

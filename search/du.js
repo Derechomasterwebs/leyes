@@ -1633,6 +1633,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title6",
       "art-39",
       "Artículo 39. Normas de ejecución."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-59-bis",
+      "Artículo 59 bis. Derechos generales y ámbito de aplicac"
     ]
   ],
   "dure": [
@@ -2795,6 +2801,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-6",
       "Artículo 6. Cooperación con las restantes Administracio"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-18",
+      "Artículo 3.5-1 Hecho imponible."
     ]
   ],
   "duplicidad": [
@@ -3199,6 +3211,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title8",
       "art-115",
       "Artículo 115. Sanción de infracciones concurrentes."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-91",
+      "Artículo 91. Principios de actuación."
     ]
   ],
   "duplicidades": [
@@ -3609,6 +3627,42 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2021-526",
+      "title3",
+      "art-64",
+      "Artículo 64. Seguimiento de la declaración ambiental es"
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title4",
+      "art-51",
+      "Artículo 51. Coordinación, colaboración y cooperación e"
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title4",
+      "art-54",
+      "Artículo 54. Coordinación, colaboración y cooperación e"
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title4",
+      "art-55",
+      "Artículo 55. Coordinación, colaboración y cooperación e"
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title4",
+      "art-78",
+      "Artículo 78. El Plan personalizado de intervención soci"
+    ],
+    [
+      "BOE-A-2009-442",
+      "title1",
+      "art-5",
+      "Artículo 5. Medios."
     ]
   ],
   "duplo": [
@@ -3863,6 +3917,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title9",
       "art-76",
       "Artículo 76. Sanción de las infracciones administrativa"
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title10",
+      "art-107",
+      "Artículo 107. Proporcionalidad."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title9",
+      "art-153",
+      "Artículo 153. Cuantía de las multas."
     ]
   ],
   "dudas": [
@@ -4977,6 +5043,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title6",
       "art-72",
       "Artículo 72. Intervenciones en bienes muebles."
+    ],
+    [
+      "BOE-A-2022-7004",
+      "title9",
+      "art-43",
+      "Artículo 43. Consulta pública previa."
     ]
   ],
   "duradero": [
@@ -6373,6 +6445,102 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-4",
       "Artículo 4. Fines de la actuación administrativa."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-10",
+      "Artículo 3.3-1 Hecho imponible."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-13",
+      "Artículo 3.3-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-30",
+      "Artículo 3.7-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-36",
+      "Artículo 3.9-1 Hecho imponible."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-40",
+      "Artículo 3.9-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title14",
+      "art-14",
+      "Artículo 14.1-1 Hecho imponible."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title14",
+      "art-14-29",
+      "Artículo 14.5-1 Hecho imponible."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title14",
+      "art-14-30",
+      "Artículo 14.5-2 Exenciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title14",
+      "art-14-33",
+      "Artículo 14.5-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title20",
+      "art-20-4",
+      "Artículo 20.1-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title24",
+      "art-24",
+      "Artículo 24.1-1 Hecho imponible."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title26",
+      "art-26-5",
+      "Artículo 26.1-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-12",
+      "Artículo 29.1-12 Cuota íntegra por otros conceptos."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-23",
+      "Artículo 29.3-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-30",
+      "Artículo 29.4-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title31",
+      "art-31-26",
+      "Artículo 31.6-4 Cuota íntegra."
     ]
   ],
   "duda": [
@@ -7107,6 +7275,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-25",
       "Artículo 25. De la propiedad de las piezas de caza y de"
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-72",
+      "Artículo 72. Procedimiento de autorización de detectore"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title5",
+      "art-65",
+      "Artículo 65. Sistemas selectivos."
     ]
   ],
   "duren": [
@@ -7271,6 +7451,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-10",
       "Artículo 10. Actuaciones informativas."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-54",
+      "Artículo 54. Infracciones penales."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title4",
+      "art-57",
+      "Artículo 57. Delitos e infracciones administrativas."
     ]
   ],
   "dueno": [
@@ -9633,6 +9825,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-22",
       "Artículo 22. Horario."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-33",
+      "Artículo 33. Horario de los espectáculos y actividades."
     ]
   ],
   "duodecima": [
@@ -11827,6 +12025,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title9",
       "art-86",
       "Artículo 86. Decomisos."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-94",
+      "Artículo 94. Balance final de la liquidación."
     ]
   ],
   "duplicaran": [
@@ -11865,6 +12069,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-1986-24334",
+      "title1",
+      "art-16",
+      "Artículo 16. Infracciones y sanciones. Devolución de la"
+    ],
+    [
+      "BOE-A-1986-24334",
+      "title1",
+      "art-17",
+      "Artículo 17. Infracciones y sanciones. Régimen especial"
     ]
   ],
   "dudosos": [
@@ -12321,6 +12537,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-232-4",
       "Artículo 232-4. Titularidades dudosas."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
     ]
   ],
   "durar": [
@@ -13015,6 +13237,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title6",
       "art-166",
       "Artículo 166. Funciones, perfiles o equipos docentes en"
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title4",
+      "art-51",
+      "Artículo 51. Coordinación, colaboración y cooperación e"
     ]
   ],
   "duraderas": [
@@ -13701,6 +13929,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-3",
       "Artículo 3. Solicitudes de participación en el régimen "
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
     ]
   ],
   "duelas": [
@@ -14875,6 +15109,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-5",
       "Artículo 5. Solicitud de las subvenciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title20",
+      "art-20-4",
+      "Artículo 20.1-4 Cuota íntegra."
     ]
   ],
   "duo": [
@@ -14941,6 +15181,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-119",
+      "Artículo 119. Retribución a la persona o entidad que os"
     ]
   ],
   "ducado": [
@@ -14965,6 +15211,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title6",
       "art-11",
       "Artículo 11. Etiquetado."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
     ]
   ],
   "durane": [
@@ -14997,6 +15249,30 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-26",
       "Artículo 26. Personal investigador en formación."
+    ]
+  ],
+  "ducto": [
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-40",
+      "Artículo 40. Actas."
+    ]
+  ],
+  "duciendose": [
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-50",
+      "Artículo 50. Prescripción y caducidad."
+    ]
+  ],
+  "duodeno": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
     ]
   ]
 };

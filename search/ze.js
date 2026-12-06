@@ -340,5 +340,13 @@ window.BOE_SEARCH_SHARDS["ze"] = {
       "art-30",
       "Artículo 30. Tipificación."
     ]
+  ],
+  "zepas": [
+    [
+      "BOE-A-1995-19108",
+      "title2",
+      "art-20",
+      "Artículo 20. Montes Preservados."
+    ]
   ]
 };

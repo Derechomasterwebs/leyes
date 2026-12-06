@@ -8,5 +8,21 @@ window.BOE_SEARCH_SHARDS["zv"] = {
       "art-2",
       "Artículo 2. Definiciones."
     ]
+  ],
+  "zvg": [
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-12",
+      "Artículo 12. Indicadores y estándares de sostenibilidad"
+    ]
+  ],
+  "zvl": [
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-12",
+      "Artículo 12. Indicadores y estándares de sostenibilidad"
+    ]
   ]
 };

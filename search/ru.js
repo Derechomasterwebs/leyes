@@ -1979,6 +1979,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-72",
       "Artículo 72. Obligaciones y movilización de recursos de"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title31",
+      "art-31-4",
+      "Artículo 31.1-4 Cuota íntegra."
     ]
   ],
   "ruct": [
@@ -4737,6 +4743,228 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-56-quinquies",
       "Artículo 56 quinquies. Zonificación de la Red Natura 20"
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title1",
+      "art-3",
+      "Artículo 3. Montes o terrenos forestales."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones legales."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title2",
+      "art-6",
+      "Artículo 6. Clasificación del suelo."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title2",
+      "art-9",
+      "Artículo 9. Categorías y zonas de afección del suelo rú"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-13",
+      "Artículo 13. Instrumentos de la ordenación territorial,"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-21",
+      "Artículo 21. Plan Territorial."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-23",
+      "Artículo 23. Bases de la regulación de los instrumentos"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-27",
+      "Artículo 27. Planes de Suelo Rústico."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-28",
+      "Artículo 28. Documentación."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-29",
+      "Artículo 29. Procedimiento de aprobación."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-30",
+      "Artículo 30. Plan de Suelo Rústico y planeamiento urban"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-32",
+      "Artículo 32. Ordenación y gestión de asentamientos en s"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-36",
+      "Artículo 36. Vinculación."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-37",
+      "Artículo 37. Cautelas."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-45",
+      "Artículo 45. Determinaciones de los instrumentos de ord"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-47",
+      "Artículo 47. Plan General Estructural."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-48",
+      "Artículo 48. Plan General Detallado."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-51",
+      "Artículo 51. Plan Especial."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-52",
+      "Artículo 52. Catálogo."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-57",
+      "Artículo 57. Normas comunes."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-58",
+      "Artículo 58. Competencias para la aprobación de los pla"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-64",
+      "Artículo 64. Derechos de las personas propietarias de s"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-65",
+      "Artículo 65. Deberes y limitaciones de las personas pro"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-66",
+      "Artículo 66. Construcciones en suelo rústico."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-67",
+      "Artículo 67. Usos y actividades en suelo rústico."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-68",
+      "Artículo 68. Autorización de usos en suelo rústico."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-69",
+      "Artículo 69. Calificación rústica."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-70",
+      "Artículo 70. Requisitos de la calificación rústica."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-71",
+      "Artículo 71. Asentamientos en suelo rústico."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-72",
+      "Artículo 72. Derechos y deberes de las personas propiet"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-74",
+      "Artículo 74. Derechos y deberes de las personas propiet"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-143",
+      "Artículo 143. Régimen del control administrativo de las"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-148",
+      "Artículo 148. Licencias de división del suelo y de las "
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-149",
+      "Artículo 149. Procedimiento de otorgamiento de licencia"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-151",
+      "Artículo 151. Licencia de actividad."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-154",
+      "Artículo 154. Licencias especiales de obras y usos prov"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title8",
+      "art-179",
+      "Artículo 179. Plazo para el ejercicio de la potestad de"
     ]
   ],
   "ruina": [
@@ -5093,6 +5321,90 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title8",
       "art-148",
       "Artículo 148. Actos sujetos a comunicación previa."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-37",
+      "Artículo 37. Protección de los bienes inmuebles."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-42",
+      "Artículo 42. Proyectos técnicos de intervención sobre B"
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-45",
+      "Artículo 45. Declaración de ruina y demolición."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title5",
+      "art-64",
+      "Artículo 64. Medidas de protección."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias de los municipios."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title5",
+      "art-33",
+      "Artículo 33. Expropiación de los bienes culturales."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title6",
+      "art-41",
+      "Artículo 41. Proyecto técnico y memoria final de ejecuc"
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title6",
+      "art-44",
+      "Artículo 44. Declaración de ruina y demoliciones."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title10",
+      "art-105",
+      "Artículo 105. Infracciones leves."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title10",
+      "art-106",
+      "Artículo 106. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-146",
+      "Artículo 146. Licencia de obras de edificación, constru"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-167",
+      "Artículo 167. Deber de uso, conservación y rehabilitaci"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-169",
+      "Artículo 169. Ruina legal."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-170",
+      "Artículo 170. Ruina física inminente."
     ]
   ],
   "ruptura": [
@@ -5557,6 +5869,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-41",
       "Artículo 41. Deducción en adquisiciones inter vivos."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-120",
+      "Artículo 120. Transiciones de entorno de convivencia."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title3",
+      "art-36",
+      "Artículo 36. Prestaciones profesionales."
+    ],
+    [
+      "BOE-A-2026-9799",
+      "title1",
+      "art-5",
+      "Artículo 5. Unidad de convivencia."
     ]
   ],
   "ruinosas": [
@@ -6215,6 +6545,66 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-30",
       "Artículo 30. Derechos y deberes de las personas propiet"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-64",
+      "Artículo 64. Derechos de las personas propietarias de s"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-66",
+      "Artículo 66. Construcciones en suelo rústico."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-68",
+      "Artículo 68. Autorización de usos en suelo rústico."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-69",
+      "Artículo 69. Calificación rústica."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-70",
+      "Artículo 70. Requisitos de la calificación rústica."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-143",
+      "Artículo 143. Régimen del control administrativo de las"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-148",
+      "Artículo 148. Licencias de división del suelo y de las "
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-151",
+      "Artículo 151. Licencia de actividad."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-166-bis",
+      "Artículo 166 bis. Declaración responsable de primera oc"
+    ],
+    [
+      "BOE-A-2026-9799",
+      "title4",
+      "art-25",
+      "Artículo 25. Determinación del patrimonio."
     ]
   ],
   "rusticos": [
@@ -6799,6 +7189,42 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-47-bis",
       "Artículo 47 bis. Bonificación en la cuota por arrendami"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-58",
+      "Artículo 58. Capital social."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title1",
+      "art-2",
+      "Artículo 2. Patrimonio cultural histórico y artístico d"
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title5",
+      "art-63",
+      "Artículo 63. Concepto."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title1",
+      "art-3",
+      "Artículo 3. Montes o terrenos forestales."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-32",
+      "Artículo 32. Ordenación y gestión de asentamientos en s"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-71",
+      "Artículo 71. Asentamientos en suelo rústico."
     ]
   ],
   "ruedas": [
@@ -9117,6 +9543,30 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-53-bis",
       "Artículo 53 bis. Deducción aplicable a las agregaciones"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-59",
+      "Artículo 59. Registro Único de Urbanismo y Ordenación d"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-69",
+      "Artículo 69. Calificación rústica."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-71",
+      "Artículo 71. Asentamientos en suelo rústico."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-148",
+      "Artículo 148. Licencias de división del suelo y de las "
     ]
   ],
   "ruinas": [
@@ -9795,6 +10245,30 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-66",
       "Artículo 66. Infracciones."
+    ],
+    [
+      "BOE-A-2021-526",
+      "title2",
+      "art-16",
+      "Artículo 16. Contenido de la autorización ambiental uni"
+    ],
+    [
+      "BOE-A-2021-526",
+      "title2",
+      "art-43",
+      "Artículo 43. Contenido de la licencia."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-27",
+      "Artículo 27. Obligaciones de los titulares."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title3",
+      "art-10",
+      "Artículo 10. Criterios de ordenación sostenible."
     ]
   ],
   "rumania": [
@@ -9903,6 +10377,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-50",
       "Artículo 50. Intervenciones arqueológicas."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title4",
+      "art-58",
+      "Artículo 58. Actuaciones arqueológicas y paleontológica"
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-57",
+      "Artículo 57. Definición y clasificación de las activida"
     ]
   ],
   "ruralidad": [
@@ -10191,6 +10677,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title6",
       "art-127",
       "Artículo 127. Ruina física inminente."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-45",
+      "Artículo 45. Declaración de ruina y demolición."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-169",
+      "Artículo 169. Ruina legal."
     ]
   ],
   "rubricados": [
@@ -10379,6 +10877,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-291",
       "Artículo 291. Objeto del tributo."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-43",
+      "Artículo 43. Derecho al consentimiento informado."
     ]
   ],
   "rutinarios": [
@@ -11049,6 +11553,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-117",
       "Artículo 117. Formalización del acta de inspección."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title6",
+      "art-97",
+      "Artículo 97. Organización y funcionamiento del Consejo "
     ]
   ],
   "rugosas": [
@@ -11407,6 +11917,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-54",
       "Artículo 54. Formación en los centros de atención a las"
+    ],
+    [
+      "BOE-A-2022-13726",
+      "title2",
+      "art-7",
+      "Artículo 7. Monitor deportivo o monitora deportiva."
     ]
   ],
   "runitaria": [
@@ -11531,6 +12047,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title10",
       "art-139",
       "Artículo 139. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title4",
+      "art-58",
+      "Artículo 58. Actuaciones arqueológicas y paleontológica"
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-57",
+      "Artículo 57. Definición y clasificación de las activida"
     ]
   ],
   "ruderal": [
@@ -11539,6 +12067,14 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones y siglas."
+    ]
+  ],
+  "ru106": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ]
 };

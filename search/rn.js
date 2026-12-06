@@ -65,6 +65,12 @@ window.BOE_SEARCH_SHARDS["rn"] = {
       "title1",
       "articulo-quinto-tasa-por-prestacion-de-servicios-y-realizaci",
       "Artículo quinto. Tasa por prestación de servicios y rea"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "rnt": [

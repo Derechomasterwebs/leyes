@@ -20,5 +20,13 @@ window.BOE_SEARCH_SHARDS["lk"] = {
       "art-25",
       "Artículo 25. Cumplimiento de los valores límite de inmi"
     ]
+  ],
+  "lkm": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
   ]
 };

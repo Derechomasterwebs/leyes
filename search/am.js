@@ -1259,6 +1259,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-553-2",
       "Artículo 553-2. Objeto."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-8",
+      "Artículo 8. Estacionamiento de bicicletas"
     ]
   ],
   "ambiente": [
@@ -8471,6 +8477,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-32",
       "Artículo 32. Deducciones autonómicas a aplicar sobre la"
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title7",
+      "art-133",
+      "Artículo 133. Contenido de las cuentas anuales de las e"
     ]
   ],
   "ambientales": [
@@ -12549,6 +12561,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-21",
       "Artículo 21. Puesto de trabajo."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-122",
+      "Artículo 122. Proyecto de urbanización."
     ]
   ],
   "ampliando": [
@@ -12707,6 +12725,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title8",
       "art-158-2",
       "Artículo 158 nonies. Registro de entidades privadas de "
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-57",
+      "Artículo 57. Políticas de movilidad urbana e interurban"
     ]
   ],
   "amistad": [
@@ -12889,6 +12913,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-6",
       "Artículo 6. Imparcialidad y neutralidad de la persona m"
+    ],
+    [
+      "BOE-A-2009-7196",
+      "title2",
+      "art-10",
+      "Artículo 10. Deber de abstención."
     ]
   ],
   "ampliables": [
@@ -13545,6 +13575,36 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-210",
       "Artículo 210. Derecho de readquisición preferente."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title2",
+      "art-40",
+      "Artículo 40. Compromisos de gasto de carácter plurianua"
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title2",
+      "art-48",
+      "Artículo 48. Ampliaciones de crédito."
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title2",
+      "art-57",
+      "Artículo 57. No disponibilidad de los créditos."
+    ],
+    [
+      "BOE-A-2026-9799",
+      "title7",
+      "art-64",
+      "Artículo 64. De los créditos de la Generalitat."
+    ],
+    [
+      "BOE-A-1991-9614",
+      "title5",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "ampare": [
@@ -15095,6 +15155,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-257",
       "Artículo 257. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-23",
+      "Artículo 29.3-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-50-bis",
+      "Artículo 50 bis. Derechos de acompañamiento."
     ]
   ],
   "amejoramiento": [
@@ -15453,6 +15525,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-12",
       "Artículo 12. Participación ciudadana y acceso a la info"
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios rectores."
     ]
   ],
   "amarillo": [
@@ -16183,6 +16261,36 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title9",
       "art-196",
       "Artículo 196. Plazo máximo para iniciar el procedimient"
+    ],
+    [
+      "BOE-A-1986-24334",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligados tributarios y responsables."
+    ],
+    [
+      "BOE-A-1986-24334",
+      "title1",
+      "art-9-bis",
+      "Artículo 9 bis. Régimen especial del gasóleo industrial"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title4",
+      "art-4-2",
+      "Artículo 4.1-2 Exenciones."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title2",
+      "art-19",
+      "Artículo 19. Montes Protegidos. Régimen."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-24",
+      "Artículo 24. Actuaciones específicas en los centros edu"
     ]
   ],
   "ampliarse": [
@@ -18133,6 +18241,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-14",
       "Artículo 14. Amortización del déficit."
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title2",
+      "art-9-bis",
+      "Artículo 9 bis. Deducciones."
     ]
   ],
   "ampliado": [
@@ -18951,6 +19065,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-58-bis",
       "Artículo 58 bis. Adquisición de la vivienda habitual."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-166-ter",
+      "Artículo 166 ter. Control de los actos sujetos a declar"
     ]
   ],
   "amortizar": [
@@ -19411,6 +19531,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-8",
       "Artículo 8. Funciones de los organizadores y controlado"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-12",
+      "Artículo 29.1-12 Cuota íntegra por otros conceptos."
     ]
   ],
   "ampliados": [
@@ -19587,6 +19713,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title7",
       "art-210",
       "Artículo 210. Deberes de las personas menores de edad e"
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title2",
+      "art-32",
+      "Artículo 32. Horario de atención al público, servicios "
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title2",
+      "art-25",
+      "Artículo 25. Contenido específico."
     ]
   ],
   "amortizaciones": [
@@ -22047,6 +22185,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-63",
       "Artículo 63. Participaciones especiales."
+    ],
+    [
+      "BOE-A-2021-526",
+      "title4",
+      "art-89",
+      "Artículo 89. Concurrencia de sanciones."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "amparandose": [
@@ -22157,6 +22307,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-6",
       "Artículo 6. Marcado de conformidad CE."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title10",
+      "art-101",
+      "Artículo 101. Conductas constitutivas de infracción."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title5",
+      "art-67",
+      "Artículo 67. Licencias federativas."
     ]
   ],
   "amplia": [
@@ -23669,6 +23831,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-97",
       "Artículo 97. Obras y cargas de urbanización."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-86",
+      "Artículo 86. Gastos de urbanización"
     ]
   ],
   "amueblar": [
@@ -23831,6 +23999,78 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-38",
       "Artículo 38. Niveles asistenciales."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-9",
+      "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-11",
+      "Artículo 29.1-11 Cuota íntegra por trasplantes, explant"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-12",
+      "Artículo 29.1-12 Cuota íntegra por otros conceptos."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-13",
+      "Artículo 29.1-13 Especialidades."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-23",
+      "Artículo 29.3-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title9",
+      "art-112",
+      "Artículo 112. Ámbito de aplicación del presente capítul"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-142",
+      "Artículo 142. Residencias y hogares específicos para pr"
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title2",
+      "art-18",
+      "Artículo 18. Servicios de atención primaria."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title2",
+      "art-28",
+      "Artículo 28. Competencias de la Generalitat."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title3",
+      "art-36",
+      "Artículo 36. Prestaciones profesionales."
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-37",
+      "Artículo 37. Centros de atención diurna o ambulatoria."
     ]
   ],
   "amparado": [
@@ -24517,6 +24757,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-32",
       "Artículo 32. Derecho a la salud."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-43",
+      "Artículo 43. Derecho al consentimiento informado."
     ]
   ],
   "amparara": [
@@ -24929,6 +25175,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos para las empresas de inserción."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title7",
+      "art-114",
+      "Artículo 114. Convocatorias de concurso."
     ]
   ],
   "ampliatorio": [
@@ -25157,6 +25409,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-12",
       "Artículo 12. Priorización de las políticas de juventud."
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-45",
+      "Artículo 45. Participación de la iniciativa social."
     ]
   ],
   "amonestados": [
@@ -25839,6 +26097,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-3-ter",
       "Artículo 3 ter. Programación de la actividad económica."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-87",
+      "Artículo 87. Terminación y recepción de las obras de ur"
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title2",
+      "art-25",
+      "Artículo 25. Cese de actividad."
     ]
   ],
   "amenazados": [
@@ -26075,6 +26345,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-11",
       "Artículo 11. Zonificación y otros instrumentos de carac"
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias de los municipios."
     ]
   ],
   "amojonamiento": [
@@ -26299,6 +26575,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title8",
       "art-111",
       "Artículo 111. Infracciones leves."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title5",
+      "art-36",
+      "Artículo 36. Consolidación demanial de montes públicos."
     ]
   ],
   "amarres": [
@@ -26681,6 +26963,138 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-47",
       "Artículo 47. Fomento y diversificación de la actividad "
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title1",
+      "art-2",
+      "Artículo 2. Obligaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title5",
+      "art-32",
+      "Artículo 32. Infracciones."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title4",
+      "art-43",
+      "Artículo 43. Concepto."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title4",
+      "art-45",
+      "Artículo 45. Autorización."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title4",
+      "art-59-bis",
+      "Artículo 59 bis. Ventas ocasionales o efímeras."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-43",
+      "Artículo 43. Contenido."
+    ],
+    [
+      "BOE-A-2018-16344",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-16344",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de venta ambulante o no sedentaria"
+    ],
+    [
+      "BOE-A-2018-16344",
+      "title1",
+      "art-3",
+      "Artículo 3. Modalidades de venta ambulante o no sedenta"
+    ],
+    [
+      "BOE-A-2018-16344",
+      "title1",
+      "art-4",
+      "Artículo 4. Sujetos."
+    ],
+    [
+      "BOE-A-2018-16344",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de autorización de la actividad de "
+    ],
+    [
+      "BOE-A-2018-16344",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento de concesión de autorizacione"
+    ],
+    [
+      "BOE-A-2018-16344",
+      "title2",
+      "art-8",
+      "Artículo 8. Ejercicio de la actividad."
+    ],
+    [
+      "BOE-A-2018-16344",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificación las autorizaciones."
+    ],
+    [
+      "BOE-A-2018-16344",
+      "title2",
+      "art-11",
+      "Artículo 11. Extinción y revocación de la autorización."
+    ],
+    [
+      "BOE-A-2018-16344",
+      "title2",
+      "art-12",
+      "Artículo 12. Zona habilitada para el mercadillo."
+    ],
+    [
+      "BOE-A-2018-16344",
+      "title3",
+      "art-13",
+      "Artículo 13. Ordenanzas Municipales."
+    ],
+    [
+      "BOE-A-2018-16344",
+      "title4",
+      "art-16",
+      "Artículo 16. Responsabilidad."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title3",
+      "art-38",
+      "Artículo 38. Venta de entradas."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title4",
+      "art-43",
+      "Artículo 43. Medidas provisionales en supuestos de urge"
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios por los que se rige la atención "
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title7",
+      "art-104",
+      "Artículo 104. Medidas provisionales."
     ]
   ],
   "amenazada": [
@@ -26923,6 +27337,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-2",
       "Artículo 2. Competencias."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title1",
+      "art-5",
+      "Artículo 5. Colaboración con las Entidades Locales."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-168",
+      "Artículo 168. Órdenes de ejecución."
     ]
   ],
   "amplian": [
@@ -27021,6 +27447,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-29",
       "Artículo 29. Definiciones."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title2",
+      "art-11",
+      "Artículo 11. Permisos de acceso a los terrenos de inter"
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title5",
+      "art-41",
+      "Artículo 41. Reconocimiento del papel y la relevancia d"
     ]
   ],
   "amparen": [
@@ -27239,6 +27677,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title8",
       "art-154",
       "Artículo 154. Eficacia temporal y caducidad de la licen"
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title2",
+      "art-17",
+      "Artículo 17. Licencia municipal de funcionamiento."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-208",
+      "Artículo 208. Facultades de los inspectores."
+    ],
+    [
+      "BOE-A-2009-442",
+      "title4",
+      "art-41",
+      "Artículo 41. Medidas específicas destinadas a la integr"
     ]
   ],
   "amateur": [
@@ -28053,6 +28509,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-21",
       "Artículo 21. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title8",
+      "art-191",
+      "Artículo 191. Sanciones administrativas."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title8",
+      "art-127",
+      "Artículo 127. Sanciones."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title8",
+      "art-130",
+      "Artículo 130. Sanciones por infracciones leves."
     ]
   ],
   "amparada": [
@@ -28727,6 +29201,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title8",
       "art-287",
       "Artículo 287. Acción pública."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title2",
+      "art-21",
+      "Artículo 21. Zonas de gran afluencia turística."
+    ],
+    [
+      "BOE-A-1986-24334",
+      "title1",
+      "art-9-bis",
+      "Artículo 9 bis. Régimen especial del gasóleo industrial"
+    ],
+    [
+      "BOE-A-2018-16344",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificación las autorizaciones."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title6",
+      "art-126",
+      "Artículo 126. Procedencia."
     ]
   ],
   "amortizadas": [
@@ -28981,6 +29479,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-54",
       "Artículo 54. Integración del personal del Instituto de "
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas propuestas para garantizar la prot"
     ]
   ],
   "amparadas": [
@@ -29667,6 +30171,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title9",
       "art-187",
       "Artículo 187. Medida cautelar de suspensión."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-142",
+      "Artículo 142. El régimen de las edificaciones, construc"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-166-bis",
+      "Artículo 166 bis. Declaración responsable de primera oc"
     ]
   ],
   "amplios": [
@@ -29855,6 +30371,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-11",
       "Artículo 11. Responsabilidades de las empresas en mater"
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-41",
+      "Artículo 41. Visita pública."
     ]
   ],
   "ambulatorio": [
@@ -30055,6 +30577,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-31",
       "Artículo 31. Centros y servicios de atención integrados"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-57",
+      "Artículo 57. Derechos en la atención sanitaria."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title5",
+      "art-162",
+      "Artículo 162. Programas de medio abierto."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title2",
+      "art-17",
+      "Artículo 17. Funciones de la atención primaria."
     ]
   ],
   "amistosos": [
@@ -30861,6 +31407,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title12",
       "art-326",
       "Artículo 326. Infracciones graves."
+    ],
+    [
+      "BOE-A-1986-24334",
+      "title1",
+      "art-9-bis",
+      "Artículo 9 bis. Régimen especial del gasóleo industrial"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title8",
+      "art-171",
+      "Artículo 171. Actuación de la Administración."
     ]
   ],
   "amenace": [
@@ -31007,6 +31565,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title7",
       "art-566-13",
       "Artículo 566-13. Acción confesoria."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-170",
+      "Artículo 170. Ruina física inminente."
     ]
   ],
   "amigo": [
@@ -31027,6 +31591,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title35",
       "art-596",
       "Artículo 596."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title22",
+      "art-22-34",
+      "Artículo 22.5-2 Exenciones."
     ]
   ],
   "amortizables": [
@@ -31315,6 +31885,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-100",
       "Artículo 100. Composición y funciones."
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-40",
+      "Artículo 40. Derechos de las personas con discapacidad "
     ]
   ],
   "amiotrofica": [
@@ -31445,6 +32021,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title9",
       "art-430",
       "Artículo 430. Cuantía de la indemnización."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title13",
+      "art-13-8",
+      "Artículo 13.1-8 Cuota líquida."
     ]
   ],
   "amoniaco": [
@@ -32005,6 +32587,300 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-53",
       "Artículo 53. Residuos de construcción, demolición y des"
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidades."
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title1",
+      "art-4",
+      "Artículo 4. Instrumentos de la política de erradicación"
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title2",
+      "art-5",
+      "Artículo 5. Derechos de la ciudadanía."
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos de las empresas y las personas pro"
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos de las víctimas del amianto."
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title2",
+      "art-8",
+      "Artículo 8. Principio de justicia intergeneracional."
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones de las administraciones públic"
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title2",
+      "art-10",
+      "Artículo 10. Obligaciones de las empresas y las persona"
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones de la ciudadanía y las empres"
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title2",
+      "art-12",
+      "Artículo 12. Obligaciones de las personas administrador"
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title2",
+      "art-13",
+      "Artículo 13. Organización del sistema sanitario público"
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title2",
+      "art-14",
+      "Artículo 14. Políticas públicas en materia de vigilanci"
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title2",
+      "art-15",
+      "Artículo 15. Formación de las personas profesionales de"
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title2",
+      "art-16",
+      "Artículo 16. Recursos personales y tecnológicos."
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title3",
+      "art-17",
+      "Artículo 17. Comisión Catalana de Erradicación del Amia"
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title3",
+      "art-18",
+      "Artículo 18. Plan nacional para la erradicación del ami"
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title3",
+      "art-19",
+      "Artículo 19. El Censo catalán de materiales que contien"
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title3",
+      "art-20",
+      "Artículo 20. Censos municipales."
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title3",
+      "art-21",
+      "Artículo 21. El certificado de presencia o ausencia de "
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title3",
+      "art-22",
+      "Artículo 22. Portal sobre los materiales que contienen "
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title3",
+      "art-23",
+      "Artículo 23. Fondo para la Erradicación del Amianto de "
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title3",
+      "art-24",
+      "Artículo 24. Integración del Fondo para la Erradicación"
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title3",
+      "art-26",
+      "Artículo 26. Medidas de apoyo y fomento."
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title3",
+      "art-27",
+      "Artículo 27. Campañas de sensibilización y divulgación."
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title3",
+      "art-28",
+      "Artículo 28. Formación del personal de las administraci"
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title3",
+      "art-29",
+      "Artículo 29. Formación y educación."
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title4",
+      "art-30",
+      "Artículo 30. Condición de residuo peligroso que requier"
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title4",
+      "art-31",
+      "Artículo 31. Empresas y personas profesionales habilita"
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title4",
+      "art-32",
+      "Artículo 32. Recogida, transporte y destino final de re"
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title4",
+      "art-33",
+      "Artículo 33. Almacenamiento y depósito de residuos con "
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title4",
+      "art-34",
+      "Artículo 34. Vertido de residuos con materiales que con"
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title4",
+      "art-35",
+      "Artículo 35. Residuos domésticos con materiales que con"
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title4",
+      "art-36",
+      "Artículo 36. Registro de empresas y profesionales capac"
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title4",
+      "art-37",
+      "Artículo 37. Contenido."
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title4",
+      "art-38",
+      "Artículo 38. Actuación mediante entidades colaboradoras"
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title4",
+      "art-39",
+      "Artículo 39. Requisitos administrativos, de inscripción"
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title4",
+      "art-40",
+      "Artículo 40. Requisitos de personal."
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title4",
+      "art-42",
+      "Artículo 42. Agencia de Residuos de Cataluña."
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title4",
+      "art-44",
+      "Artículo 44. Colaboración y cooperación interadministra"
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title4",
+      "art-45",
+      "Artículo 45. Competencias de los ayuntamientos."
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title5",
+      "art-47",
+      "Artículo 47. Función inspectora."
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title5",
+      "art-48",
+      "Artículo 48. Facultades del personal de inspección."
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title5",
+      "art-49",
+      "Artículo 49. Potestad sancionadora y órganos competente"
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title5",
+      "art-50",
+      "Artículo 50. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title5",
+      "art-51",
+      "Artículo 51. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title5",
+      "art-52",
+      "Artículo 52. Infracciones graves."
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title5",
+      "art-53",
+      "Artículo 53. Infracciones leves."
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title5",
+      "art-54",
+      "Artículo 54. Sanciones."
     ]
   ],
   "amenazadas": [
@@ -32745,6 +33621,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-66",
       "Artículo 66. Infracciones."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title7",
+      "art-83",
+      "Artículo 83. Aprovechamientos en montes no gestionados "
     ]
   ],
   "america": [
@@ -34523,6 +35405,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-239",
       "Artículo 239. Eficacia temporal y caducidad de la licen"
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title3",
+      "art-35",
+      "Artículo 35. Procedimiento para la solicitud de autoriz"
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title9",
+      "art-151",
+      "Artículo 151. Infracciones muy graves."
     ]
   ],
   "amigable": [
@@ -34549,6 +35443,36 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-30",
+      "Artículo 30. Derecho a la información."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-54",
+      "Artículo 54. Derechos en relación con el medio ambiente"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-55",
+      "Artículo 55. Derecho a conocer el entorno."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-86",
+      "Artículo 86. Difusión, formación e información."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title7",
+      "art-181",
+      "Artículo 181. Observatorio Valenciano de la Infancia y "
     ]
   ],
   "ambiguedades": [
@@ -34843,6 +35767,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-38",
       "Artículo 38. Niveles asistenciales."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-12",
+      "Artículo 29.1-12 Cuota íntegra por otros conceptos."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-58",
+      "Artículo 58. Derechos en situación de vulnerabilidad."
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title2",
+      "art-45",
+      "Artículo 45. Funciones de los servicios de farmacia hos"
     ]
   ],
   "amarras": [
@@ -35481,6 +36429,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-39",
       "Artículo 39. Parámetros físicos y ambientales."
+    ],
+    [
+      "BOE-A-2021-526",
+      "title3",
+      "art-59",
+      "Artículo 59. Facultades del personal inspector."
     ]
   ],
   "amplificacion": [
@@ -35683,6 +36637,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-86",
       "Artículo 86. Áreas de Desarrollo Rural."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title3",
+      "art-35",
+      "Artículo 35. Catálogo de prestaciones del Sistema Públi"
     ]
   ],
   "amarillas": [
@@ -36027,6 +36987,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-3",
       "Artículo 3. Instalaciones eléctricas."
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title3",
+      "art-26",
+      "Artículo 26. Obligaciones."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title3",
+      "art-44",
+      "Artículo 44. Condiciones generales de bienestar."
     ]
   ],
   "ambientacion": [
@@ -36047,6 +37019,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines del Museo Nacional del Romanticismo."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title2",
+      "art-13",
+      "Artículo 13. Compatibilidad de actividades."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title2",
+      "art-19",
+      "Artículo 19. Ambientación y amenización musical."
     ]
   ],
   "amueblada": [
@@ -36219,6 +37203,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-3-2",
       "Artículo 3. Proyecto de la instalación de almacenamient"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
     ]
   ],
   "amamanten": [
@@ -36529,6 +37519,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-50",
       "Artículo 50. Información especializada."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title5",
+      "art-5-13",
+      "Artículo 5.2-6 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title7",
+      "art-113",
+      "Artículo 113. Determinación de la participación económi"
     ]
   ],
   "amarrar": [
@@ -36601,6 +37603,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "aminometilfosfonico": [
@@ -36849,6 +37857,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-72",
       "Artículo 72. Hecho imponible."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "amarradas": [
@@ -36971,6 +37985,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title34",
       "art-1713",
       "Artículo 1713."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-36",
+      "Artículo 36. Derecho al disfrute del más alto nivel pos"
+    ],
+    [
+      "BOE-A-2023-10640",
+      "title3",
+      "art-39",
+      "Artículo 39. Medidas para la accesibilidad."
+    ],
+    [
+      "BOE-A-2023-10640",
+      "title3",
+      "art-40",
+      "Artículo 40. Medidas de participación en la infancia, a"
     ]
   ],
   "amo": [
@@ -37067,6 +38099,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-14",
       "Artículo 14. Procedimiento en el ámbito administrativo."
+    ],
+    [
+      "BOE-A-2025-21454",
+      "title2",
+      "art-4",
+      "Artículo 4. Derechos de las víctimas y sus familiares."
     ]
   ],
   "amnistiado": [
@@ -37253,6 +38291,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-7",
       "Artículo 7. Solicitudes de informe."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title3",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "amparando": [
@@ -37323,6 +38367,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-8",
       "Artículo 8. Faltas graves."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title8",
+      "art-98",
+      "Artículo 98. Faltas graves."
     ]
   ],
   "amaraje": [
@@ -37391,6 +38441,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-60",
       "Artículo 60. Clasificación de Especies Amenazadas de Ex"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title9",
+      "art-157",
+      "Artículo 157. Excedencia voluntaria por razón de violen"
     ]
   ],
   "amenazan": [
@@ -37521,6 +38577,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title9",
       "art-3-5",
       "Artículo 3. Generalidades."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title5",
+      "art-61",
+      "Artículo 61. Principio de legalidad y veracidad."
     ]
   ],
   "amc": [
@@ -37679,6 +38741,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-125",
       "Artículo 125. Reclamaciones de las personas consumidora"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-51",
+      "Artículo 51. Programas de prevención, detección y errad"
     ]
   ],
   "amputaciones": [
@@ -37707,6 +38775,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos de bienestar animal de las explo"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
     ]
   ],
   "ampliarla": [
@@ -37769,6 +38843,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-36",
       "Artículo 36. Modificación del título V del texto refund"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
     ]
   ],
   "amenazador": [
@@ -38229,6 +39309,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-54",
       "Artículo 54. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
     ]
   ],
   "amortizativos": [
@@ -38309,6 +39395,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-197",
       "Artículo 197. Tarifas."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title7",
+      "art-82",
+      "Artículo 82. Planes y Fondos de Mejora."
     ]
   ],
   "amoldarlo": [
@@ -38347,6 +39439,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-86",
       "Artículo 86. Actuaciones para la promoción del derecho "
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-54",
+      "Artículo 54. Derechos en relación con el medio ambiente"
     ]
   ],
   "amenazantes": [
@@ -38417,6 +39515,442 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-26",
       "Artículo 26. Medios prohibidos de caza y de control de "
+    ]
+  ],
+  "ampliacio": [
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-35",
+      "Artículo 35. Competencia municipal sobre horarios."
+    ]
+  ],
+  "ambulan": [
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-38",
+      "Artículo 38. Venta de entradas."
+    ]
+  ],
+  "amigdalectomia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ]
+  ],
+  "am0409": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-9",
+      "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
+    ]
+  ],
+  "am0105": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-9",
+      "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
+    ]
+  ],
+  "am0407": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-9",
+      "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
+    ]
+  ],
+  "am0408": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-9",
+      "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
+    ]
+  ],
+  "am0104": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-9",
+      "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
+    ]
+  ],
+  "am0410": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-9",
+      "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
+    ]
+  ],
+  "am0203": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-9",
+      "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
+    ]
+  ],
+  "am0432": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-9",
+      "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
+    ]
+  ],
+  "am0422": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-9",
+      "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
+    ]
+  ],
+  "am0403": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-9",
+      "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
+    ]
+  ],
+  "am0411": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-9",
+      "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-12",
+      "Artículo 29.1-12 Cuota íntegra por otros conceptos."
+    ]
+  ],
+  "am0301": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-9",
+      "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-12",
+      "Artículo 29.1-12 Cuota íntegra por otros conceptos."
+    ]
+  ],
+  "am0418": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-9",
+      "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
+    ]
+  ],
+  "am0402": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-9",
+      "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
+    ]
+  ],
+  "am0102": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-9",
+      "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
+    ]
+  ],
+  "am0401": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-9",
+      "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
+    ]
+  ],
+  "am0414": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-9",
+      "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
+    ]
+  ],
+  "am0412": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-9",
+      "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-12",
+      "Artículo 29.1-12 Cuota íntegra por otros conceptos."
+    ]
+  ],
+  "am0421": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-9",
+      "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
+    ]
+  ],
+  "am0404": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-9",
+      "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
+    ]
+  ],
+  "am0423": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-9",
+      "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
+    ]
+  ],
+  "am0405": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-9",
+      "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
+    ]
+  ],
+  "am0103": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-9",
+      "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
+    ]
+  ],
+  "am0201": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-9",
+      "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
+    ]
+  ],
+  "am0406": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-9",
+      "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
+    ]
+  ],
+  "am0101": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-9",
+      "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
+    ]
+  ],
+  "am0202": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-9",
+      "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
+    ]
+  ],
+  "am0415": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-9",
+      "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
+    ]
+  ],
+  "am0413": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-9",
+      "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
+    ]
+  ],
+  "aminolevulinico": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "aml": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "amiloide": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "amilasa": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "aminolevulinato": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "am0107": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "ambg": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "aminotransferasa": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "amigdalas": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "amniocentesis": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "amniotico": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "am0106": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "amniotica": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
+    ]
+  ],
+  "amojonar": [
+    [
+      "BOE-A-1995-19108",
+      "title2",
+      "art-13",
+      "Artículo 13. Estatuto jurídico-administrativo de los mo"
+    ]
+  ],
+  "amenizacion": [
+    [
+      "BOE-A-2010-20014",
+      "title2",
+      "art-13",
+      "Artículo 13. Compatibilidad de actividades."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title2",
+      "art-19",
+      "Artículo 19. Ambientación y amenización musical."
+    ]
+  ],
+  "amenazadora": [
+    [
+      "BOE-A-2010-19046",
+      "title6",
+      "art-55",
+      "Artículo 55. Mal uso de «1·1·2 Comunitat Valenciana»."
+    ]
+  ],
+  "amenazadoras": [
+    [
+      "BOE-A-2010-19046",
+      "title6",
+      "art-55",
+      "Artículo 55. Mal uso de «1·1·2 Comunitat Valenciana»."
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title11",
+      "art-75",
+      "Artículo 75. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title11",
+      "art-76",
+      "Artículo 76. Infracciones leves."
+    ]
+  ],
+  "ampararle": [
+    [
+      "BOE-A-2017-2421",
+      "title6",
+      "art-28",
+      "Artículo 28. Igualdad y no discriminación en el acceso "
     ]
   ]
 };

@@ -69,6 +69,12 @@ window.BOE_SEARCH_SHARDS["dg"] = {
       "title4",
       "art-10",
       "Artículo 10. Acreditación de los centros de reconocimie"
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-8-bis",
+      "Artículo 8 bis. Bicicletas y vehículos de movilidad per"
     ]
   ],
   "dgmp": [
@@ -125,6 +131,14 @@ window.BOE_SEARCH_SHARDS["dg"] = {
       "title3",
       "art-13",
       "Artículo 13. Funciones."
+    ]
+  ],
+  "dgp": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ]
 };

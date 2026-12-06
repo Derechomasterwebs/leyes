@@ -1674,5 +1674,27 @@ window.BOE_SEARCH_SHARDS["rp"] = {
       "art-27",
       "Artículo 27. Planes de vuelo."
     ]
+  ],
+  "rpu": [
+    [
+      "BOE-A-2018-1870",
+      "title5",
+      "art-5-7",
+      "Artículo 5.1-7 Determinación de la capacidad económica "
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title5",
+      "art-5-14",
+      "Artículo 5.2-7 Determinación de la capacidad económica "
+    ]
+  ],
+  "rpca": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
   ]
 };

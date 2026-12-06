@@ -62,5 +62,13 @@ window.BOE_SEARCH_SHARDS["cv"] = {
       "art-32",
       "Artículo 32."
     ]
+  ],
+  "cv2": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
   ]
 };

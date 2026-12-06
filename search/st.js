@@ -175,6 +175,12 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title5",
+      "art-62",
+      "Artículo 62. Disponibilidad de existencias."
     ]
   ],
   "status": [
@@ -983,6 +989,12 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title4",
       "art-8",
       "Artículo 8. Número internacional de libros y publicacio"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "state": [
@@ -1289,6 +1301,22 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title1",
       "art-25",
       "Artículo 25. Startups de estudiantes."
+    ]
+  ],
+  "stent": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "step": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ]
 };

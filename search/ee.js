@@ -534,5 +534,13 @@ window.BOE_SEARCH_SHARDS["ee"] = {
       "art-24",
       "Artículo 24. De las empresas emergentes de la Comunitat"
     ]
+  ],
+  "eeg": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
   ]
 };

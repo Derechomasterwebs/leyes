@@ -177,6 +177,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title4",
       "art-105",
       "Artículo 105. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-23",
+      "Artículo 29.3-5 Cuota íntegra."
     ]
   ],
   "ico": [
@@ -2035,6 +2041,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title3",
       "art-42",
       "Artículo 42. Categorías, especialidades y tipologías."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title6",
+      "art-66",
+      "Artículo 66. Condiciones de publicidad."
     ]
   ],
   "icjce": [
@@ -2679,6 +2691,30 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title5",
       "art-62",
       "Artículo 62. Naturaleza y objetivos."
+    ]
+  ],
+  "icsi": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "iconografias": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-12",
+      "Artículo 29.1-12 Cuota íntegra por otros conceptos."
+    ]
+  ],
+  "iconografia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-12",
+      "Artículo 29.1-12 Cuota íntegra por otros conceptos."
     ]
   ]
 };

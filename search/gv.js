@@ -13,6 +13,12 @@ window.BOE_SEARCH_SHARDS["gv"] = {
       "title1",
       "art-11",
       "Artículo 11. Rendición de cuentas sobre carga regulator"
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title1",
+      "art-4",
+      "Artículo 4. Calidad de la prestación y evaluación del s"
     ]
   ]
 };

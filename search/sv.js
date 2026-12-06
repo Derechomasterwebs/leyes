@@ -122,5 +122,13 @@ window.BOE_SEARCH_SHARDS["sv"] = {
       "art-5",
       "Artículo 5. Depósito de especímenes CITES en caso de ap"
     ]
+  ],
+  "svb": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-12",
+      "Artículo 29.1-12 Cuota íntegra por otros conceptos."
+    ]
   ]
 };

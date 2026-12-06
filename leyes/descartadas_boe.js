@@ -3207,5 +3207,9 @@ window.BOE_DESCARTADAS = {
   "BOE-A-2014-9625": {
     "fechaAct": "20261015T115615Z",
     "motivo": "sin fecha informada"
+  },
+  "BOE-A-1991-413": {
+    "fechaAct": "20261009T091417Z",
+    "motivo": "sin fecha informada"
   }
 };

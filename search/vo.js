@@ -12413,6 +12413,66 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-68",
       "Artículo 68. Prescripción."
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title5",
+      "art-35",
+      "Artículo 35. Prescripción."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-55",
+      "Artículo 55. Prescripción de sanciones."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title10",
+      "art-109",
+      "Artículo 109. Prescripción."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title9",
+      "art-215",
+      "Artículo 215. Prescripción de las infracciones y sancio"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title9",
+      "art-115",
+      "Artículo 115. Prescripción."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title9",
+      "art-159",
+      "Artículo 159. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title4",
+      "art-58",
+      "Artículo 58. Prescripción de sanciones."
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title6",
+      "art-67",
+      "Artículo 67. Prescripción."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title4",
+      "art-111",
+      "Artículo 111. Prescripción."
+    ],
+    [
+      "BOE-A-2026-9799",
+      "title6",
+      "art-55",
+      "Artículo 55. Prescripción."
     ]
   ],
   "votado": [
@@ -13153,6 +13213,36 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-35",
       "Artículo 35. Impugnación de acuerdos."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-52",
+      "Artículo 52. Impugnación de los acuerdos del Consejo Re"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-74",
+      "Artículo 74. Modificación de estatutos."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-80",
+      "Artículo 80. Derecho de separación del socio."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-84",
+      "Artículo 84. Transformación de cooperativas en otras so"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title8",
+      "art-185",
+      "Artículo 185. Personas y entidades responsables."
     ]
   ],
   "vote": [
@@ -15601,6 +15691,42 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores de la ley."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title4",
+      "art-59-bis",
+      "Artículo 59 bis. Ventas ocasionales o efímeras."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title6",
+      "art-98",
+      "Artículo 98. Ferias comerciales."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title6",
+      "art-66",
+      "Artículo 66. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-66",
+      "Artículo 66. Construcciones en suelo rústico."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-154",
+      "Artículo 154. Licencias especiales de obras y usos prov"
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title2",
+      "art-13",
+      "Artículo 13. Transmisiones patrimoniales onerosas."
     ]
   ],
   "volcanicas": [
@@ -16175,6 +16301,36 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-4",
       "Artículo 4. De los derechos."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title1",
+      "art-1-4",
+      "Artículo 1.2-1 Concepto."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title4",
+      "art-50",
+      "Artículo 50. Modificación de la adscripción orgánica de"
+    ],
+    [
+      "BOE-A-2022-13726",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title4",
+      "art-49",
+      "Artículo 49. Principio de igualdad y no discriminación."
     ]
   ],
   "volado": [
@@ -16823,6 +16979,36 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title9",
       "art-194",
       "Artículo 194. Incumplimiento de la orden de restablecim"
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title7",
+      "art-66",
+      "Artículo 66. Resultados de la actividad arqueológica y "
+    ],
+    [
+      "BOE-A-2018-98",
+      "title8",
+      "art-104",
+      "Artículo 104. Prescripción de las faltas."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title4",
+      "art-111",
+      "Artículo 111. Prescripción."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title7",
+      "art-114",
+      "Artículo 114. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title8",
+      "art-140",
+      "Artículo 140. Prescripción de infracciones."
     ]
   ],
   "voluntarios": [
@@ -18443,6 +18629,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-553-24",
       "Artículo 553-24. Derecho de voto."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-36",
+      "Artículo 36. Derecho de voto."
     ]
   ],
   "votarse": [
@@ -18921,6 +19113,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-22",
       "Artículo 22. Efectos de la interposición respecto al ej"
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title6",
+      "art-73",
+      "Artículo 73. Revocación."
     ]
   ],
   "votantes": [
@@ -19195,6 +19393,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-13",
       "Artículo 13. Uso de los cementos."
+    ],
+    [
+      "BOE-A-1986-24334",
+      "title1",
+      "art-12-bis",
+      "Artículo 12 bis. Devoluciones a agricultores y transpor"
     ]
   ],
   "volcanologia": [
@@ -20529,6 +20733,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-32",
       "Artículo 32. Fluctuación de precios."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
     ]
   ],
   "vocaciones": [
@@ -21509,6 +21719,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-39",
       "Artículo 39. Modificación del Decreto 43/2021, de 18 de"
+    ],
+    [
+      "BOE-A-2018-3361",
+      "title2",
+      "art-15",
+      "Artículo 15. El Pleno."
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title2",
+      "art-9",
+      "Artículo 9. El Consell Interdepartamental de Retribucio"
     ]
   ],
   "voluminosos": [
@@ -21865,6 +22087,30 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-25",
       "Artículo 25. Fines."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title26",
+      "art-26-7",
+      "Artículo 26.2-1 Hecho imponible."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title26",
+      "art-26-10",
+      "Artículo 26.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-23",
+      "Artículo 29.3-5 Cuota íntegra."
     ]
   ],
   "voltio": [
@@ -22111,6 +22357,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-12",
       "Artículo 12. Derechos específicos de los usuarios de se"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-45",
+      "Artículo 45. Derecho a las voluntades anticipadas o ins"
     ]
   ],
   "volviesen": [
@@ -22205,6 +22457,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-49",
       "Artículo 49. Régimen del suelo rústico de especial prot"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "vota": [
@@ -22245,6 +22509,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación del Reglamento del Impuesto so"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-28",
+      "Artículo 28. Socios excedentes."
     ]
   ],
   "volviera": [
@@ -22503,6 +22773,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title6",
+      "art-50",
+      "Artículo 50. Criterios de intervención en bienes inmueb"
     ]
   ],
   "volverse": [
@@ -22689,6 +22965,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-14",
       "Artículo 14. Acceso de animales a los establecimientos "
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
     ]
   ],
   "votados": [
@@ -22797,6 +23079,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-79",
       "Artículo 79. Tarifas."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title20",
+      "art-20-4",
+      "Artículo 20.1-4 Cuota íntegra."
     ]
   ],
   "volcarlos": [
@@ -22879,6 +23167,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
     ]
   ],
   "volumetria": [
@@ -22941,6 +23235,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-42",
       "Artículo 42. Determinaciones de los planes de ordenació"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-23",
+      "Artículo 29.3-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-146",
+      "Artículo 146. Licencia de obras de edificación, constru"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-162",
+      "Artículo 162. Comunicaciones previas de obras, instalac"
     ]
   ],
   "voladizos": [
@@ -23473,6 +23785,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title29",
       "art-348",
       "Artículo 348."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-34",
+      "Artículo 34. Horario de los establecimientos."
     ]
   ],
   "volara": [
@@ -23667,6 +23985,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-9",
       "Artículo 9. Métodos analíticos."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
     ]
   ],
   "volada": [
@@ -23821,6 +24145,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-33",
       "Artículo 33. Criterios de intervención en inmuebles."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-43",
+      "Artículo 43. Criterios generales de intervención sobre "
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title6",
+      "art-42",
+      "Artículo 42. Criterios específicos de intervención en e"
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title6",
+      "art-47",
+      "Artículo 47. Normas específicas de intervención en bien"
     ]
   ],
   "volumetrias": [
@@ -23857,6 +24199,22 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-14",
       "Artículo 14. Condiciones de recuperación en espacios na"
+    ]
+  ],
+  "volvieran": [
+    [
+      "BOE-A-2009-7196",
+      "title2",
+      "art-11",
+      "Artículo 11. Cese."
+    ]
+  ],
+  "von": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ]
 };

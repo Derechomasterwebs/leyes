@@ -36,5 +36,13 @@ window.BOE_SEARCH_SHARDS["dt"] = {
       "art-48",
       "Artículo 48. Requisitos específicos de la autorización "
     ]
+  ],
+  "dtpa": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
   ]
 };

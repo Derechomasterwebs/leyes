@@ -62,5 +62,27 @@ window.BOE_SEARCH_SHARDS["vm"] = {
       "art-10",
       "Artículo 10. Precio máximo de venta y renta."
     ]
+  ],
+  "vmat": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "vmp": [
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-8",
+      "Artículo 8. Estacionamiento de bicicletas"
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title1",
+      "art-8-bis",
+      "Artículo 8 bis. Bicicletas y vehículos de movilidad per"
+    ]
   ]
 };

@@ -162,5 +162,13 @@ window.BOE_SEARCH_SHARDS["rr"] = {
       "art-5",
       "Artículo 5. Inspecciones de los vehículos."
     ]
+  ],
+  "rrolle": [
+    [
+      "BOE-A-2006-1246",
+      "title1",
+      "art-8",
+      "Artículo 8. Seguros."
+    ]
   ]
 };

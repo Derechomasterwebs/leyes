@@ -54,5 +54,13 @@ window.BOE_SEARCH_SHARDS["10"] = {
       "art-4",
       "Artículo 4. Clasificación de las tensiones. Frecuencia "
     ]
+  ],
+  "100b": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
   ]
 };

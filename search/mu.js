@@ -5853,6 +5853,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "muscular": [
@@ -5915,6 +5927,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "municipio": [
@@ -9231,6 +9249,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-66",
       "Artículo 66. Infracciones."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title2",
+      "art-7",
+      "Artículo 7. Reglamentación de las intervenciones en fos"
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title4",
+      "art-55",
+      "Artículo 55. Condiciones técnicas."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title4",
+      "art-68",
+      "Artículo 68. Destrucción de cadáveres y subproductos."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title9",
+      "art-150",
+      "Artículo 150. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title9",
+      "art-151",
+      "Artículo 151. Infracciones muy graves."
     ]
   ],
   "muladares": [
@@ -9281,6 +9329,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-4",
       "Artículo 4. Actividades subvencionables."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title4",
+      "art-68",
+      "Artículo 68. Destrucción de cadáveres y subproductos."
     ]
   ],
   "muerto": [
@@ -9637,6 +9691,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-73",
       "Artículo 73. Ocupación y comiso."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-59-bis",
+      "Artículo 59 bis. Derechos generales y ámbito de aplicac"
     ]
   ],
   "muestreo": [
@@ -10973,6 +11033,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-71",
       "Artículo 71. Reducción de la multa."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-23",
+      "Artículo 23. Derecho de información."
     ]
   ],
   "multidisciplinar": [
@@ -11563,6 +11629,66 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-62",
       "Artículo 62. Atención sanitaria a las personas trans."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title8",
+      "art-91",
+      "Artículo 91. Acciones de difusión y educación patrimoni"
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title6",
+      "art-52",
+      "Artículo 52. Obligaciones de coordinación de los servic"
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title2",
+      "art-45",
+      "Artículo 45. Funciones de los servicios de farmacia hos"
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title2",
+      "art-49-bis",
+      "Artículo 49 bis. Funciones de las estructuras para la p"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-103",
+      "Artículo 103. Declaración de riesgo."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title4",
+      "art-51",
+      "Artículo 51. Coordinación, colaboración y cooperación e"
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title4",
+      "art-41",
+      "Artículo 41. Los servicios de apoyo al deportista."
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-37",
+      "Artículo 37. Centros de atención diurna o ambulatoria."
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-38",
+      "Artículo 38. Residencias."
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-40",
+      "Artículo 40. Derechos de las personas con discapacidad "
     ]
   ],
   "multilingues": [
@@ -11915,6 +12041,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-89",
       "Artículo 89. Códigos deontológicos."
+    ],
+    [
+      "BOE-A-1985-5205",
+      "title3",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title4",
+      "art-51",
+      "Artículo 51. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title2",
+      "art-19",
+      "Artículo 19. Campañas de prevención de infecciones de t"
     ]
   ],
   "multidisciplinares": [
@@ -12145,6 +12289,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-62",
       "Artículo 62. Atención sanitaria a las personas trans."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title6",
+      "art-41",
+      "Artículo 41. Proyecto técnico y memoria final de ejecuc"
+    ],
+    [
+      "BOE-A-2019-281",
+      "title3",
+      "art-49",
+      "Artículo 49. Unidades de referencia para las personas c"
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-16",
+      "Artículo 16. Asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2003-10295",
+      "title2",
+      "art-31",
+      "Artículo 31. Información, Orientación y Asesoramiento."
     ]
   ],
   "mundial": [
@@ -13589,6 +13757,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-21",
       "Artículo 21. Definición."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title2",
+      "art-20",
+      "Artículo 20. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title1",
+      "art-4",
+      "Artículo 4. Deducciones autonómicas."
+    ],
+    [
+      "BOE-A-2018-16344",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de venta ambulante o no sedentaria"
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title2",
+      "art-13",
+      "Artículo 13. Compatibilidad de actividades."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title3",
+      "art-34",
+      "Artículo 34. Protección del menor."
     ]
   ],
   "mutuo": [
@@ -21835,6 +22033,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-58",
       "Artículo 58. Recintos aduaneros fiscales y de inspecció"
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title2",
+      "art-41-bis",
+      "Artículo 41 bis. Transporte a la demanda."
     ]
   ],
   "museos": [
@@ -23165,6 +23369,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-68",
       "Artículo 68. Normas de aplicación directa."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title6",
+      "art-42",
+      "Artículo 42. Criterios específicos de intervención en e"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-162",
+      "Artículo 162. Comunicaciones previas de obras, instalac"
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title3",
+      "art-75",
+      "Artículo 75. Zona de dominio público."
     ]
   ],
   "multilaterales": [
@@ -25631,6 +25853,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title11",
       "art-152",
       "Artículo 152. Proceso de negociación."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title2",
+      "art-14",
+      "Artículo 14. Estructura funcional del Sistema Público V"
     ]
   ],
   "mutua": [
@@ -28847,6 +29075,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title9",
       "art-89",
       "Artículo 89. Valores publicados por la Administración A"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title4",
+      "art-4-8",
+      "Artículo 4.1-8 Determinación del precio básico (Pb) de "
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title2",
+      "art-12",
+      "Artículo 12. Cuota tributaria."
     ]
   ],
   "mutual": [
@@ -30691,6 +30931,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-108",
       "Artículo 108. Infracciones."
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas propuestas para garantizar la prot"
+    ],
+    [
+      "BOE-A-2017-2421",
+      "title4",
+      "art-19",
+      "Artículo 19. Multas coercitivas."
     ]
   ],
   "multiplo": [
@@ -32627,6 +32879,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-46",
       "Artículo 46. Usos incompatibles."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-9",
+      "Artículo 9. Derecho al buen trato y protección de la in"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-14",
+      "Artículo 14. Protección contra la explotación sexual, l"
     ]
   ],
   "mutualismo": [
@@ -34513,6 +34777,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-93",
       "Artículo 93. Profesión de monitor o monitora deportivo."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title2",
+      "art-20",
+      "Artículo 20. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title2",
+      "art-13",
+      "Artículo 13. Compatibilidad de actividades."
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title2",
+      "art-19",
+      "Artículo 19. Ambientación y amenización musical."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-71",
+      "Artículo 71. Derecho a participar en la vida cultural."
     ]
   ],
   "municipalizacion": [
@@ -36153,6 +36441,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-59",
       "Artículo 59. Bienes muebles de carácter etnológico."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-36",
+      "Artículo 36. Intervenciones."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-39",
+      "Artículo 39. Protección de los bienes muebles."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title2",
+      "art-16",
+      "Artículo 16. Categorías de los bienes muebles."
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title3",
+      "art-27",
+      "Artículo 27. Procedimiento de declaración de los Bienes"
+    ],
+    [
+      "BOE-A-2023-18316",
+      "title6",
+      "art-46",
+      "Artículo 46. Normas específicas de protección y conserv"
     ]
   ],
   "mutualista": [
@@ -37159,6 +37477,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29",
+      "Artículo 29.1-1 Hecho imponible."
     ]
   ],
   "mutilaciones": [
@@ -37317,6 +37641,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-76",
       "Artículo 76. Prevención de la ablación o la mutilación "
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title1",
+      "art-2",
+      "Artículo 2. Obligaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2002-16784",
+      "title5",
+      "art-32",
+      "Artículo 32. Infracciones."
     ]
   ],
   "muface": [
@@ -37823,6 +38159,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29",
+      "Artículo 29.1-1 Hecho imponible."
     ]
   ],
   "multiplicara": [
@@ -38323,6 +38665,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-50",
       "Artículo 50. Determinación de la base imponible mediant"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title12",
+      "art-12-5",
+      "Artículo 12.1-5 Base imponible."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title20",
+      "art-20-4",
+      "Artículo 20.1-4 Cuota íntegra."
     ]
   ],
   "mueran": [
@@ -40927,6 +41281,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-13",
       "Artículo 13. Cultivo de la vid."
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title1",
+      "art-7",
+      "Artículo 7. Deducciones autonómicas."
     ]
   ],
   "multiplicados": [
@@ -42333,6 +42693,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-114",
       "Artículo 114. Clasificación."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title4",
+      "art-61",
+      "Artículo 61. Hallazgos casuales."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title6",
+      "art-68",
+      "Artículo 68. Colaboración interadministrativa."
     ]
   ],
   "museisticos": [
@@ -42467,6 +42839,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-123",
       "Artículo 123. Control de los fondos museísticos."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title6",
+      "art-65",
+      "Artículo 65. Definiciones."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title6",
+      "art-73",
+      "Artículo 73. Conservación, protección y fomento."
     ]
   ],
   "museistico": [
@@ -42541,6 +42925,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-120",
       "Artículo 120. Creación de los museos y colecciones muse"
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title6",
+      "art-73",
+      "Artículo 73. Conservación, protección y fomento."
     ]
   ],
   "museograficos": [
@@ -42617,6 +43007,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title2",
+      "art-10",
+      "Artículo 10. Procedimiento para las actividades de loca"
     ]
   ],
   "multiculturales": [
@@ -44329,6 +44725,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title9",
       "art-75",
       "Artículo 75. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title7",
+      "art-83",
+      "Artículo 83. Aprovechamientos en montes no gestionados "
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title2",
+      "art-6",
+      "Artículo 6. Censo."
     ]
   ],
   "multidivisa": [
@@ -44831,6 +45239,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title2",
+      "art-41-bis",
+      "Artículo 41 bis. Transporte a la demanda."
     ]
   ],
   "multiviaje": [
@@ -46037,6 +46457,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-14",
       "Artículo 14. Inspección y control."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title7",
+      "art-132",
+      "Artículo 132. Plan de vigilancia."
     ]
   ],
   "mudas": [
@@ -46559,6 +46985,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-28",
       "Artículo 28. Competencias."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2019-281",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "mutilado": [
@@ -47687,6 +48125,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-54",
       "Artículo 54. Funciones de los depósitos de medicamentos"
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title5",
+      "art-31",
+      "Artículo 31. Clasificación de los servicios de interven"
     ]
   ],
   "mucosas": [
@@ -47731,6 +48175,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "mutagenico": [
@@ -47937,6 +48387,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-159",
       "Artículo 159."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title2",
+      "art-5",
+      "Artículo 5. Determinación de las víctimas."
     ]
   ],
   "muerta": [
@@ -48843,6 +49299,60 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-18",
       "Artículo 18. Procedimiento."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title6",
+      "art-65",
+      "Artículo 65. Definiciones."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title6",
+      "art-67",
+      "Artículo 67. Creación de museos y exposiciones museográ"
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title6",
+      "art-68",
+      "Artículo 68. Colaboración interadministrativa."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title6",
+      "art-69",
+      "Artículo 69. Museos privados."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title6",
+      "art-70",
+      "Artículo 70. Del derecho de visita y accesibilidad."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title6",
+      "art-71",
+      "Artículo 71. Tratamiento de bienes y objetos."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title6",
+      "art-73",
+      "Artículo 73. Conservación, protección y fomento."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title6",
+      "art-74",
+      "Artículo 74. Inspección."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title6",
+      "art-75",
+      "Artículo 75. Declaración de utilidad pública."
     ]
   ],
   "muera": [
@@ -49031,6 +49541,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-624-4",
       "Artículo 624-4. Acreedores o beneficiarios."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-59-bis",
+      "Artículo 59 bis. Derechos generales y ámbito de aplicac"
     ]
   ],
   "multidisciplinaria": [
@@ -49057,6 +49573,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-40",
       "Artículo 40. Protocolo de atención a les víctimas."
+    ],
+    [
+      "BOE-A-2010-19046",
+      "title7",
+      "art-62",
+      "Artículo 62. Unidades básicas."
     ]
   ],
   "musico": [
@@ -49345,6 +49867,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title20",
       "art-179",
       "Artículo 179. Recaudación y facturación."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title4",
+      "art-44",
+      "Artículo 44. Plan estratégico de servicios sociales de "
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title4",
+      "art-79",
+      "Artículo 79. Sistema de Información Valenciano de Servi"
     ]
   ],
   "multicanal": [
@@ -49439,6 +49973,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-111",
       "Artículo 111. Colección museográfica."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title6",
+      "art-67",
+      "Artículo 67. Creación de museos y exposiciones museográ"
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title6",
+      "art-72",
+      "Artículo 72. Reproducción."
     ]
   ],
   "mutualizar": [
@@ -50249,6 +50795,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-4",
       "Artículo 4. Presentación de las canales."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
     ]
   ],
   "mupiti": [
@@ -50405,6 +50963,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Multifuncionalidad de los montes."
+    ],
+    [
+      "BOE-A-2011-6875",
+      "title3",
+      "art-40",
+      "Artículo 40. Proyectos de urbanismo comercial."
     ]
   ],
   "multilingue": [
@@ -50803,6 +51367,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-121",
       "Artículo 121. Sistema Canario de Museos."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title6",
+      "art-67",
+      "Artículo 67. Creación de museos y exposiciones museográ"
     ]
   ],
   "multiplicandolo": [
@@ -50881,6 +51451,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-9",
       "Artículo 9. Servicios incluidos en el Programa de atenc"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "mudables": [
@@ -50905,6 +51481,162 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-52",
       "Artículo 52. Intervenciones arqueológicas."
+    ]
+  ],
+  "muni": [
+    [
+      "BOE-A-2006-1246",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias municipales."
+    ]
+  ],
+  "munici": [
+    [
+      "BOE-A-2006-1246",
+      "title3",
+      "art-27",
+      "Artículo 27. Obligaciones de los titulares."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-53",
+      "Artículo 53. Competencias."
+    ]
+  ],
+  "munsel": [
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
+    ]
+  ],
+  "musculoesqueleticos": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ]
+  ],
+  "musculoesqueletica": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ]
+  ],
+  "musculoesqueleticas": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ]
+  ],
+  "musculoesqueletico": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
+    ]
+  ],
+  "muneca": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ]
+  ],
+  "musculonervio": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "mucopolisacaridos": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "multiparametrica": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "multimerica": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "mutacional": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "multienergetico": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "multifocal": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "multidigitales": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-11",
+      "Artículo 29.1-11 Cuota íntegra por trasplantes, explant"
+    ]
+  ],
+  "municipalista": [
+    [
+      "BOE-A-2019-3489",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios rectores."
+    ]
+  ],
+  "multideportiva": [
+    [
+      "BOE-A-2011-6874",
+      "title4",
+      "art-32",
+      "Artículo 32. Las campañas de promoción deportiva."
     ]
   ]
 };

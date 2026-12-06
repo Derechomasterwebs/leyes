@@ -7351,6 +7351,30 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title10",
       "art-117",
       "Artículo 117. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-36",
+      "Artículo 3.9-1 Hecho imponible."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title11",
+      "art-11-19",
+      "Artículo 11.4-1 Hecho imponible."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title11",
+      "art-11-22",
+      "Artículo 11.4-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2022-13726",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "bursatil": [
@@ -8921,6 +8945,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-53",
+      "Artículo 53. Derecho a un medio ambiente saludable."
     ]
   ],
   "butlleti": [
@@ -9565,6 +9595,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-30",
+      "Artículo 29.4-5 Cuota íntegra."
     ]
   ],
   "buscada": [
@@ -9885,6 +9921,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-15",
       "Artículo 15. Funciones de la Oficina de Salud Bucodenta"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title5",
+      "art-57-bis",
+      "Artículo 57 bis. Derecho a la salud bucodental."
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title1",
+      "art-4",
+      "Artículo 4. Deducciones autonómicas."
     ]
   ],
   "buscando": [
@@ -10145,6 +10193,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-28",
       "Artículo 28. Deporte de ocio."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title1",
+      "art-4-quater",
+      "Artículo 4 quater."
     ]
   ],
   "buscaran": [
@@ -10547,6 +10601,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-92",
       "Artículo 92. Principios de actuación."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title1",
+      "art-4-quinquies",
+      "Artículo 4 quinquies. Atención a la salud mental."
     ]
   ],
   "burgos": [
@@ -11025,6 +11085,42 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-18",
+      "Artículo 3.5-1 Hecho imponible."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-20",
+      "Artículo 3.5-3 Contribuyentes."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-21",
+      "Artículo 3.5-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-36",
+      "Artículo 3.9-1 Hecho imponible."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title11",
+      "art-11",
+      "Artículo 11.1-1 Hecho imponible."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title11",
+      "art-11-5",
+      "Artículo 11.1-5 Cuota íntegra."
     ]
   ],
   "bucle": [
@@ -11327,6 +11423,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-148",
+      "Artículo 148. Propuesta de adopción."
     ]
   ],
   "buzon": [
@@ -11897,6 +11999,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-1986-24334",
+      "title1",
+      "art-9",
+      "Artículo 9. Tipos impositivos."
     ]
   ],
   "bup": [
@@ -12489,6 +12597,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-46",
       "Artículo 46. Concepto."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-23",
+      "Artículo 29.3-5 Cuota íntegra."
     ]
   ],
   "buteno": [
@@ -12881,6 +12995,38 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-83",
       "Artículo 83. La Junta de Compensación."
+    ]
+  ],
+  "butanodiol": [
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
+    ]
+  ],
+  "butirato": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "buffy": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
+    ]
+  ],
+  "buitreras": [
+    [
+      "BOE-A-2003-6806",
+      "title4",
+      "art-68",
+      "Artículo 68. Destrucción de cadáveres y subproductos."
     ]
   ]
 };

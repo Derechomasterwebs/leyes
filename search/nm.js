@@ -116,5 +116,13 @@ window.BOE_SEARCH_SHARDS["nm"] = {
       "art-9",
       "Artículo 9. Modalidades de las becas en las enseñanzas "
     ]
+  ],
+  "nmp": [
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-30",
+      "Artículo 3.7-5 Cuota íntegra."
+    ]
   ]
 };

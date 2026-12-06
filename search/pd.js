@@ -65,6 +65,12 @@ window.BOE_SEARCH_SHARDS["pd"] = {
       "title1",
       "art-4",
       "Artículo 4. Procedimiento de remisión y formatos."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "pdj": [
@@ -73,6 +79,14 @@ window.BOE_SEARCH_SHARDS["pd"] = {
       "title3",
       "art-8",
       "Artículo 8. Determinación de los componentes de la fact"
+    ]
+  ],
+  "pdl": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ]
 };

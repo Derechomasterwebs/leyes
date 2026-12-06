@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["p5"] = {
       "art-4-10",
       "Artículo 4. Clasificación de los peróxidos orgánicos y "
     ]
+  ],
+  "p50": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
   ]
 };

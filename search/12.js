@@ -118,5 +118,13 @@ window.BOE_SEARCH_SHARDS["12"] = {
       "art-239",
       "Artículo 239. Modificación de la Ley 16/2015 en relació"
     ]
+  ],
+  "123i": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
   ]
 };

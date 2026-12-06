@@ -415,6 +415,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-50",
       "Artículo 50. Responsabilidad social."
+    ],
+    [
+      "BOE-A-2018-3361",
+      "title1",
+      "art-11",
+      "Artículo 11. Funciones."
     ]
   ],
   "lecho": [
@@ -13995,6 +14001,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-166",
       "Artículo 166. Competencias municipales y supramunicipal"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-35",
+      "Artículo 35. Constitución y funcionamiento de la asambl"
     ]
   ],
   "lenguaje": [
@@ -15603,6 +15615,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-641-16",
       "Artículo 641-15. Bonificación por la transmisión de bie"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-69",
+      "Artículo 69. Contribución de los centros educativos al "
     ]
   ],
   "legitimada": [
@@ -16469,6 +16487,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-7",
       "Artículo 7. Integración de la ordenación y del planeami"
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title1",
+      "art-6",
+      "Artículo 6. Colaboración de las personas físicas y jurí"
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-45",
+      "Artículo 45. Declaración de ruina y demolición."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-166-bis",
+      "Artículo 166 bis. Declaración responsable de primera oc"
+    ],
+    [
+      "BOE-A-2021-8880",
+      "title6",
+      "art-78",
+      "Artículo 78. Régimen del derecho a la protección del pe"
     ]
   ],
   "lesiona": [
@@ -16809,6 +16851,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
       "Artículo primero. Modificación del articulado de la Ley"
+    ],
+    [
+      "BOE-A-2018-98",
+      "title3",
+      "art-36",
+      "Artículo 36. Prestación puntual de servicios por conven"
     ]
   ],
   "legitimados": [
@@ -19853,6 +19901,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-164",
       "Artículo 164. Personas responsables."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title3",
+      "art-19",
+      "Artículo 19. Reparación."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title4",
+      "art-71",
+      "Artículo 71. Asentamientos en suelo rústico."
     ]
   ],
   "legitimacion": [
@@ -24851,6 +24911,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-24",
       "Artículo 24. Derecho a la prevalencia del interés super"
+    ],
+    [
+      "BOE-A-2009-7196",
+      "title3",
+      "art-15",
+      "Artículo 15. Dictámenes preceptivos."
+    ],
+    [
+      "BOE-A-2022-7004",
+      "title9",
+      "art-33",
+      "Artículo 33. Del ejercicio de la iniciativa legislativa"
+    ],
+    [
+      "BOE-A-2022-7004",
+      "title9",
+      "art-34",
+      "Artículo 34. Forma."
+    ],
+    [
+      "BOE-A-2022-7004",
+      "title9",
+      "art-39",
+      "Artículo 39. Principios de buena regulación."
+    ],
+    [
+      "BOE-A-2022-7004",
+      "title9",
+      "art-52",
+      "Artículo 52. Decretos Legislativos."
     ]
   ],
   "legislador": [
@@ -26273,6 +26363,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-185",
       "Artículo 185. Suspensión y revisión de licencias y de ó"
+    ],
+    [
+      "BOE-A-2015-1952",
+      "title6",
+      "art-94",
+      "Artículo 94. Principios de actuación y prerrogativas."
     ]
   ],
   "legados": [
@@ -27297,6 +27393,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-295",
       "Artículo 295. Medidas de vigilancia y seguridad."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title3",
+      "art-73",
+      "Artículo 73. Coordinación administrativa."
     ]
   ],
   "lenguas": [
@@ -29427,6 +29529,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2022-7004",
+      "title9",
+      "art-49",
+      "Artículo 49. Aprobación."
     ]
   ],
   "legitimos": [
@@ -30861,6 +30969,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-20",
       "Artículo 20. Eficacia extraterritorial."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title1",
+      "art-5",
+      "Artículo 5. Colaboración con las Entidades Locales."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title2",
+      "art-16",
+      "Artículo 16. Obligaciones."
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title2",
+      "art-22",
+      "Artículo 22. El servicio público de transporte. Fines y"
+    ],
+    [
+      "BOE-A-2011-7330",
+      "title3",
+      "art-64",
+      "Artículo 64. Estudios informativos."
     ]
   ],
   "leve": [
@@ -32919,6 +33051,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-75",
       "Artículo 75. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-72",
+      "Artículo 72. Documentación social."
     ]
   ],
   "lege": [
@@ -33127,6 +33265,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-8",
       "Artículo 8. Funciones de los organizadores y controlado"
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title5",
+      "art-102",
+      "Artículo 102. Entrada del ganado en los rastrojos."
     ]
   ],
   "levantarse": [
@@ -33423,6 +33567,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-266",
       "Artículo 266. Suspensión de suministros, demolición de "
+    ],
+    [
+      "BOE-A-2021-526",
+      "title4",
+      "art-69",
+      "Artículo 69. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2026-17836",
+      "title5",
+      "art-48",
+      "Artículo 48. Facultades del personal de inspección."
+    ],
+    [
+      "BOE-A-2019-3489",
+      "title9",
+      "art-148",
+      "Artículo 148. Medidas provisionales."
     ]
   ],
   "levantandose": [
@@ -33551,6 +33713,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-138",
       "Artículo 138. Procedimiento de la ocupación directa."
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title1",
+      "art-5",
+      "Artículo 5. Autorizaciones administrativas."
     ]
   ],
   "lenas": [
@@ -33673,6 +33841,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-111",
       "Artículo 111. Infracciones leves."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title1",
+      "art-3",
+      "Artículo 3. Montes o terrenos forestales."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title7",
+      "art-76",
+      "Artículo 76. Aprovechamientos."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title10",
+      "art-101",
+      "Artículo 101. Conductas constitutivas de infracción."
     ]
   ],
   "legitimado": [
@@ -34413,6 +34599,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-48",
       "Artículo 48. Incapacidades, prohibiciones e incompatibi"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-52",
+      "Artículo 52. Impugnación de los acuerdos del Consejo Re"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-87",
+      "Artículo 87. Eficacia de las causas de disolución."
     ]
   ],
   "leyendas": [
@@ -34559,6 +34757,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-55",
       "Artículo 55. Normas técnicas de planeamiento."
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title5",
+      "art-63",
+      "Artículo 63. Concepto."
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title7",
+      "art-109",
+      "Artículo 109. Infracciones graves."
     ]
   ],
   "legumbres": [
@@ -34711,6 +34921,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-8",
+      "Artículo 3.2-4 Cuota íntegra."
     ]
   ],
   "leche": [
@@ -35813,6 +36029,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-41",
       "Artículo 41. Información de los bienes, productos y ser"
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title2",
+      "art-22",
+      "Artículo 22. Calidad de los servicios."
     ]
   ],
   "lectora": [
@@ -35979,6 +36201,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-216",
       "Artículo 216. Infracciones urbanísticas leves por legal"
+    ],
+    [
+      "BOE-A-2021-526",
+      "title3",
+      "art-55",
+      "Artículo 55. Finalidad y objetivos de la inspección."
     ]
   ],
   "levantaran": [
@@ -36215,6 +36443,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-187",
       "Artículo 187. Medida cautelar de suspensión."
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title5",
+      "art-60",
+      "Artículo 60. Inspección farmacéutica."
     ]
   ],
   "letrada": [
@@ -37407,6 +37641,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title2",
+      "art-33",
+      "Artículo 33. Autorización de botiquines."
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title2",
+      "art-51",
+      "Artículo 51. Atención farmacéutica veterinaria."
     ]
   ],
   "lesa": [
@@ -40263,6 +40509,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-5",
       "Artículo 5. Nuevos derechos."
+    ],
+    [
+      "BOE-A-2018-98",
+      "title8",
+      "art-98",
+      "Artículo 98. Faltas graves."
     ]
   ],
   "lesionen": [
@@ -40589,6 +40841,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-41",
       "Artículo 41. Impugnación de acuerdos del Consejo Rector"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-40",
+      "Artículo 40. Impugnación de acuerdos de la Asamblea gen"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-51",
+      "Artículo 51. Acciones de responsabilidad."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-52",
+      "Artículo 52. Impugnación de los acuerdos del Consejo Re"
     ]
   ],
   "legitime": [
@@ -40705,6 +40975,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-185",
       "Artículo 185. Suspensión y revisión de licencias y de ó"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title5",
+      "art-104",
+      "Artículo 104. Obtención del suelo y ejecución de los si"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title4",
+      "art-104",
+      "Artículo 104. Concepto de desamparo."
     ]
   ],
   "legado": [
@@ -41873,6 +42155,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-75",
       "Artículo 75. Colaboración entre administraciones en mat"
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-69",
+      "Artículo 69. Contribución de los centros educativos al "
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title4",
+      "art-34",
+      "Artículo 34. La actividad deportiva extraescolar en los"
+    ],
+    [
+      "BOE-A-2011-6874",
+      "title6",
+      "art-82",
+      "Artículo 82. Instalaciones deportivas de centros docent"
     ]
   ],
   "lesionan": [
@@ -42273,6 +42573,48 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-162",
       "Artículo 162. La inspección urbanística."
+    ],
+    [
+      "BOE-A-2011-6650",
+      "title7",
+      "art-53",
+      "Artículo 53. Tramitación."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-44",
+      "Artículo 44. Procedimiento."
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title3",
+      "art-32",
+      "Artículo 32. Efectos de la inscripción y anotación prev"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title8",
+      "art-181",
+      "Artículo 181. Competencias, función y facultades."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title8",
+      "art-86",
+      "Artículo 86. Medidas especiales cautelares y definitiva"
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title8",
+      "art-88",
+      "Artículo 88. Cierre de empresas y suspensión de activid"
+    ],
+    [
+      "BOE-A-2010-20014",
+      "title4",
+      "art-43",
+      "Artículo 43. Medidas provisionales en supuestos de urge"
     ]
   ],
   "legalizada": [
@@ -42937,6 +43279,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-139",
       "Artículo 139. Adquisición de las fincas."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title5",
+      "art-139",
+      "Artículo 139. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-1993-31103",
+      "title2",
+      "art-20",
+      "Artículo 20. Muestreo."
+    ],
+    [
+      "BOE-A-1993-31103",
+      "title2",
+      "art-22",
+      "Artículo 22. Distribución de la muestra."
+    ],
+    [
+      "BOE-A-2015-1239",
+      "title9",
+      "art-116",
+      "Artículo 116. Información y actuaciones previas."
     ]
   ],
   "legatarios": [
@@ -45001,6 +45367,102 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-72",
       "Artículo 72. Documentación social."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-72",
+      "Artículo 72. Documentación social."
+    ],
+    [
+      "BOE-A-2021-526",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidades."
+    ],
+    [
+      "BOE-A-2021-526",
+      "title4",
+      "art-68",
+      "Artículo 68. Legalización de actividades sin autorizaci"
+    ],
+    [
+      "BOE-A-2021-526",
+      "title4",
+      "art-69",
+      "Artículo 69. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2021-526",
+      "title4",
+      "art-75",
+      "Artículo 75. Deber de reposición de la realidad física "
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title1",
+      "art-1-10",
+      "Artículo 1.3-1 Hecho imponible."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title10",
+      "art-10",
+      "Artículo 10.1-1 Hecho imponible."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title10",
+      "art-10-5",
+      "Artículo 10.1-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-142",
+      "Artículo 142. El régimen de las edificaciones, construc"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title8",
+      "art-171",
+      "Artículo 171. Actuación de la Administración."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title8",
+      "art-172",
+      "Artículo 172. Orden de paralización y restauración de l"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title8",
+      "art-173",
+      "Artículo 173. Reposición de la realidad física alterada"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title8",
+      "art-180",
+      "Artículo 180. Requerimiento de legalización y procedimi"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title8",
+      "art-186",
+      "Artículo 186. Reglas para determinar la cuantía de las "
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title4",
+      "art-62",
+      "Artículo 62. Incumplimientos."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title4",
+      "art-70",
+      "Artículo 70. Establecimientos, plantas y explotadores d"
     ]
   ],
   "leon": [
@@ -46213,6 +46675,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-58-septies",
       "Artículo 58 septies. Condicionantes del ejercicio de la"
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title6",
+      "art-69",
+      "Artículo 69. Consorcios y Convenios de reforestación y/"
     ]
   ],
   "legislado": [
@@ -46547,6 +47015,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-69",
       "Artículo 69. Situaciones excepcionales de riesgo para l"
+    ],
+    [
+      "BOE-A-2018-98",
+      "title8",
+      "art-97",
+      "Artículo 97. Faltas muy graves."
     ]
   ],
   "legitiman": [
@@ -46809,6 +47283,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-53",
       "Artículo 53. Derecho a los tratamientos ofertados en la"
+    ],
+    [
+      "BOE-A-2019-281",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-281",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "legatario": [
@@ -48389,6 +48875,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones generales."
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title7",
+      "art-80",
+      "Artículo 80. Aprovechamientos en montes inscritos en el"
+    ],
+    [
+      "BOE-A-1995-19108",
+      "title7",
+      "art-83",
+      "Artículo 83. Aprovechamientos en montes no gestionados "
     ]
   ],
   "lenosas": [
@@ -49071,6 +49569,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-26",
       "Artículo 26. Corredores Ecoculturales."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title1",
+      "art-50",
+      "Artículo 50. Responsabilidad de los administradores."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title6",
+      "art-6-2",
+      "Artículo 6.1-2 Exenciones."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title14",
+      "art-14-2",
+      "Artículo 14.1-2 Exenciones."
     ]
   ],
   "lecciones": [
@@ -49359,6 +49875,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-191",
       "Artículo 191. Propuesta de restablecimiento de la reali"
+    ],
+    [
+      "BOE-A-2004-19175",
+      "title3",
+      "art-34",
+      "Artículo 34. Comercio."
     ]
   ],
   "lex": [
@@ -49807,6 +50329,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-13",
       "Artículo 13. Secretario."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title7",
+      "art-166-ter",
+      "Artículo 166 ter. Control de los actos sujetos a declar"
     ]
   ],
   "leader": [
@@ -49993,6 +50521,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-75",
       "Artículo 75. Rentas sujetas a retención o ingreso a cue"
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title1",
+      "art-6",
+      "Artículo 6. Condiciones técnicas."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencias autonómicas."
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias municipales."
     ]
   ],
   "levantase": [
@@ -50351,6 +50897,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-109",
       "Artículo 109. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2021-13685",
+      "title4",
+      "art-71",
+      "Artículo 71. Ayudas de emergencia social de garantía en"
     ]
   ],
   "ley38": [
@@ -50555,6 +51107,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title8",
+      "art-171",
+      "Artículo 171. Actuación de la Administración."
     ]
   ],
   "legalizables": [
@@ -50605,6 +51163,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-198",
       "Artículo 198. Requerimiento de legalización y procedimi"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title8",
+      "art-180",
+      "Artículo 180. Requerimiento de legalización y procedimi"
     ]
   ],
   "legalizarse": [
@@ -50649,6 +51213,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-553-29",
       "Artículo 553-28. Libro de actas."
+    ],
+    [
+      "BOE-A-2021-526",
+      "title4",
+      "art-68",
+      "Artículo 68. Legalización de actividades sin autorizaci"
     ]
   ],
   "levantes": [
@@ -50773,6 +51343,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-41",
       "Artículo 41. Requisitos de los establecimientos."
+    ],
+    [
+      "BOE-A-1998-17351",
+      "title2",
+      "art-37",
+      "Artículo 37. Requisitos de los botiquines."
     ]
   ],
   "lea": [
@@ -50897,6 +51473,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-189",
       "Artículo 189. Legalización de actos o de usos ilegales."
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title2",
+      "art-98",
+      "Artículo 98. Funciones del Registro de Cooperativas de "
     ]
   ],
   "lejona": [
@@ -50919,6 +51501,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title10",
       "art-123",
       "Artículo 123. Situaciones de emergencia."
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title8",
+      "art-172",
+      "Artículo 172. Orden de paralización y restauración de l"
     ]
   ],
   "lerida": [
@@ -51189,6 +51777,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-8",
       "Artículo 8. Obligaciones de los titulares."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-30",
+      "Artículo 3.7-5 Cuota íntegra."
     ]
   ],
   "lee": [
@@ -51725,6 +52319,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-124",
       "Artículo 124. Tasa por la realización de análisis de la"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-23",
+      "Artículo 29.3-5 Cuota íntegra."
     ]
   ],
   "legionelosis": [
@@ -53235,6 +53841,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-166",
       "Artículo 166. Competencias municipales y supramunicipal"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title8",
+      "art-171",
+      "Artículo 171. Actuación de la Administración."
     ]
   ],
   "leales": [
@@ -53627,6 +54239,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-277",
       "Artículo 277. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2003-6806",
+      "title4",
+      "art-76",
+      "Artículo 76. Establecimientos de primera transformación"
     ]
   ],
   "leucosis": [
@@ -55101,6 +55719,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-54",
       "Artículo 54. Actas."
+    ],
+    [
+      "BOE-A-2022-7004",
+      "title5",
+      "art-18",
+      "Artículo 18. Secretaría del Gobierno."
     ]
   ],
   "letizia": [
@@ -55157,6 +55781,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-siete-del-presupuesto-resumen-de-la-mutualidad-naci",
       "Artículo siete. Del presupuesto resumen de la Mutualida"
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title2",
+      "art-23",
+      "Artículo 23. Autorizaciones autonómicas."
     ]
   ],
   "leg": [
@@ -55231,6 +55861,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones relativas a los productos y a "
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-23",
+      "Artículo 29.3-5 Cuota íntegra."
     ]
   ],
   "lechoso": [
@@ -55401,6 +56037,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-46",
       "Artículo 46. Permisos y licencias de conducción ordinar"
+    ],
+    [
+      "BOE-A-1998-8202",
+      "title1",
+      "art-4",
+      "Artículo 4. Deducciones autonómicas."
     ]
   ],
   "leonor": [
@@ -55701,6 +56343,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-12",
       "Artículo 12. Componentes sanguíneos."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "leucocitaria": [
@@ -55709,6 +56357,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-12",
       "Artículo 12. Componentes sanguíneos."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
   ],
   "leucodeplecionadas": [
@@ -55993,6 +56647,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-179",
       "Artículo 179. Anulación del acto o actos administrativo"
+    ],
+    [
+      "BOE-A-2019-1936",
+      "title3",
+      "art-25",
+      "Artículo 25. Elementos contrarios a la Memoria Históric"
+    ],
+    [
+      "BOE-A-2019-1790",
+      "title8",
+      "art-171",
+      "Artículo 171. Actuación de la Administración."
     ]
   ],
   "lesbofobia": [
@@ -56085,6 +56751,116 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-61",
       "Artículo 61. Transmisión de las aportaciones."
+    ]
+  ],
+  "leucemia": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "legrado": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ]
+  ],
+  "leiomioma": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-7",
+      "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ]
+  ],
+  "leptospira": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "leucoferesis": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "lepromina": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "lexidronam": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "leishmania": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "leucorreducida": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
+    ]
+  ],
+  "leucorreducidas": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
+    ]
+  ],
+  "leucorreducido": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
+    ]
+  ],
+  "leucorreducidos": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
+    ]
+  ],
+  "leucoplaquetar": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
     ]
   ]
 };

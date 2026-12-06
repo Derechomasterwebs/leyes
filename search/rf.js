@@ -108,5 +108,13 @@ window.BOE_SEARCH_SHARDS["rf"] = {
       "art-54-ter",
       "Artículo 54 ter. Ajuste a consumo por el Impuesto sobre"
     ]
+  ],
+  "rfc": [
+    [
+      "BOE-A-2018-1870",
+      "title3",
+      "art-3-30",
+      "Artículo 3.7-5 Cuota íntegra."
+    ]
   ]
 };

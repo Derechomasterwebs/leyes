@@ -271,6 +271,12 @@ window.BOE_SEARCH_SHARDS["nc"] = {
       "title3",
       "art-31",
       "Artículo 31. Evaluación y presentación del estado de la"
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title4",
+      "art-4-8",
+      "Artículo 4.1-8 Determinación del precio básico (Pb) de "
     ]
   ],
   "nc22": [
@@ -347,6 +353,14 @@ window.BOE_SEARCH_SHARDS["nc"] = {
       "title5",
       "art-32",
       "Artículo 32."
+    ]
+  ],
+  "nc2710": [
+    [
+      "BOE-A-1986-24334",
+      "title1",
+      "art-10",
+      "Artículo 10. Exenciones."
     ]
   ]
 };

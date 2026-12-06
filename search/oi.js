@@ -4561,6 +4561,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-1986",
+      "title3",
+      "art-74",
+      "Artículo 74. Protección contra la explotación económica"
     ]
   ],
   "oirse": [

@@ -14,5 +14,13 @@ window.BOE_SEARCH_SHARDS["np"] = {
       "art-124",
       "Artículo 124. Tasa por la realización de análisis de la"
     ]
+  ],
+  "npt": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-10",
+      "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
   ]
 };

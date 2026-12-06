@@ -1779,6 +1779,12 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title4",
       "art-81",
       "Artículo 81. Modificación del Decreto legislativo 1/199"
+    ],
+    [
+      "BOE-A-1999-6940",
+      "title5",
+      "art-142",
+      "Artículo 142. Medidas de fomento."
     ]
   ],
   "ahorradores": [

@@ -226,5 +226,13 @@ window.BOE_SEARCH_SHARDS["pf"] = {
       "art-85",
       "Artículo 85. Determinación de la participación total en"
     ]
+  ],
+  "pf4": [
+    [
+      "BOE-A-2018-1870",
+      "title29",
+      "art-29-18",
+      "Artículo 29.2-5 Cuota íntegra."
+    ]
   ]
 };

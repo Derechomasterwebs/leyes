@@ -333,6 +333,24 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2009-7196",
+      "title1",
+      "art-3",
+      "Artículo 3. Sede."
+    ],
+    [
+      "BOE-A-2009-7196",
+      "title2",
+      "art-6",
+      "Artículo 6. Nombramiento de los miembros."
+    ],
+    [
+      "BOE-A-2009-7196",
+      "title3",
+      "art-15",
+      "Artículo 15. Dictámenes preceptivos."
     ]
   ],
   "zanjas": [
@@ -401,6 +419,18 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title4",
       "art-44",
       "Artículo 44. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title13",
+      "art-13",
+      "Artículo 13. 1-1 Hecho imponible."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title13",
+      "art-13-7",
+      "Artículo 13.1-7 Cuota íntegra."
     ]
   ],
   "zanja": [
@@ -451,6 +481,12 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title5",
       "art-153",
       "Artículo 153. Tarifas."
+    ],
+    [
+      "BOE-A-2018-1870",
+      "title13",
+      "art-13-7",
+      "Artículo 13.1-7 Cuota íntegra."
     ]
   ],
   "zar": [
@@ -809,6 +845,12 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-general-sobre-i",
       "Artículo primero. Modificación del Reglamento general s"
+    ],
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-41",
+      "Artículo 41. Subsanación."
     ]
   ],
   "zapato": [
@@ -995,6 +1037,14 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title3",
       "art-56-quinquies",
       "Artículo 56 quinquies. Zonificación de la Red Natura 20"
+    ]
+  ],
+  "zara": [
+    [
+      "BOE-A-2006-1246",
+      "title4",
+      "art-55",
+      "Artículo 55. Prescripción de sanciones."
     ]
   ]
 };
