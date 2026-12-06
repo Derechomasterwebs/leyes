@@ -545,6 +545,12 @@ window.BOE_SEARCH_SHARDS["pc"] = {
       "title2",
       "art-124",
       "Artículo 124. Tasa por la realización de análisis de la"
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-105",
+      "Artículo 105. Cuota tributaria."
     ]
   ],
   "pcm": [

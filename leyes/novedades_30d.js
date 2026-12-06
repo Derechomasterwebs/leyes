@@ -1,9 +1,9 @@
 // Notificaciones de cambios normativos (últimos 30 días y vacatio legis próxima).
 window.BOE_NOVEDADES_30D = {
-  "generado": "2026-12-06T02:32:15.461773+00:00",
+  "generado": "2026-12-06T03:02:52.106588+00:00",
   "desde": "2026-11-06",
   "hasta": "2026-12-06",
-  "total": 101,
+  "total": 105,
   "items": [
     {
       "idBoe": "BOE-A-2026-23176",
@@ -652,6 +652,18 @@ window.BOE_NOVEDADES_30D = {
       "modificados": 0,
       "cambios": [],
       "indiceScript": "leyes/BOE-A-1998-8424/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2026-23271",
+      "titulo": "Ley del Principado de Asturias 7/2026, de 15 de octubre, para la erradicación de la discriminación y para la igualdad real y efectiva de derechos de las personas lesbianas, gais, trans, bisexuales e intersexuales y de sus familias.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2026-12-23",
+      "totalArticulos": 121,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2026-23271/indice.js"
     },
     {
       "idBoe": "BOE-A-2026-24315",
@@ -3192,6 +3204,225 @@ window.BOE_NOVEDADES_30D = {
         }
       ],
       "indiceScript": "leyes/BOE-A-2026-23384/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2026-23274",
+      "titulo": "Ley 3/2026, de 8 de octubre, por la que se regulan los Bienes de Interés Turístico de la Región de Murcia y se modifica la Ley 12/2013, de 20 de diciembre, de Turismo de la Región de Murcia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "tipo": "nueva_norma",
+      "fecha": "2026-11-06",
+      "totalArticulos": 19,
+      "modificados": 19,
+      "cambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-23274 (vigencia 2026-11-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definición.",
+          "nota": "Ref. BOE-A-2026-23274 (vigencia 2026-11-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Compatibilidad con otras declaraciones.",
+          "nota": "Ref. BOE-A-2026-23274 (vigencia 2026-11-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Clasificación de Bienes de Interés Turístico.",
+          "nota": "Ref. BOE-A-2026-23274 (vigencia 2026-11-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Competencia.",
+          "nota": "Ref. BOE-A-2026-23274 (vigencia 2026-11-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Requisitos.",
+          "nota": "Ref. BOE-A-2026-23274 (vigencia 2026-11-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Acreditación de los requisitos.",
+          "nota": "Ref. BOE-A-2026-23274 (vigencia 2026-11-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Efectos de la declaración.",
+          "nota": "Ref. BOE-A-2026-23274 (vigencia 2026-11-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Libro Registro.",
+          "nota": "Ref. BOE-A-2026-23274 (vigencia 2026-11-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Publicidad y transparencia.",
+          "nota": "Ref. BOE-A-2026-23274 (vigencia 2026-11-04)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-23274/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2026-23272",
+      "titulo": "Ley del Principado de Asturias 8/2026, de 15 de octubre, de Infancia y Adolescencia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "tipo": "nueva_norma",
+      "fecha": "2026-11-06",
+      "totalArticulos": 134,
+      "modificados": 134,
+      "cambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-23272 (vigencia 2026-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2026-23272 (vigencia 2026-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principios rectores.",
+          "nota": "Ref. BOE-A-2026-23272 (vigencia 2026-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Planificación de recursos y evaluación de resultados.",
+          "nota": "Ref. BOE-A-2026-23272 (vigencia 2026-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Plan Estratégico de Atención a la Infancia y la Adolescencia del Principado de Asturias.",
+          "nota": "Ref. BOE-A-2026-23272 (vigencia 2026-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Informes de impacto en la infancia y la adolescencia.",
+          "nota": "Ref. BOE-A-2026-23272 (vigencia 2026-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Observatorio de la Infancia y la Adolescencia del Principado de Asturias.",
+          "nota": "Ref. BOE-A-2026-23272 (vigencia 2026-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Sistema integrado de información en materia de infancia y adolescencia.",
+          "nota": "Ref. BOE-A-2026-23272 (vigencia 2026-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Garantía del ejercicio de los derechos.",
+          "nota": "Ref. BOE-A-2026-23272 (vigencia 2026-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Medidas para facilitar la efectividad de los derechos.",
+          "nota": "Ref. BOE-A-2026-23272 (vigencia 2026-11-23)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-23272/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2026-23271",
+      "titulo": "Ley del Principado de Asturias 7/2026, de 15 de octubre, para la erradicación de la discriminación y para la igualdad real y efectiva de derechos de las personas lesbianas, gais, trans, bisexuales e intersexuales y de sus familias.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "tipo": "nueva_norma",
+      "fecha": "2026-11-06",
+      "totalArticulos": 121,
+      "modificados": 121,
+      "cambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-23271 (vigencia 2026-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito subjetivo de aplicación.",
+          "nota": "Ref. BOE-A-2026-23271 (vigencia 2026-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Ref. BOE-A-2026-23271 (vigencia 2026-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Transversalidad de la actuación de los poderes públicos.",
+          "nota": "Ref. BOE-A-2026-23271 (vigencia 2026-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Coordinación y cooperación de la actuación administrativa.",
+          "nota": "Ref. BOE-A-2026-23271 (vigencia 2026-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Deber de protección.",
+          "nota": "Ref. BOE-A-2026-23271 (vigencia 2026-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Trato respetuoso de la diversidad sexual personal y familiar y expresión de género.",
+          "nota": "Ref. BOE-A-2026-23271 (vigencia 2026-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Formación del personal al servicio de las Administraciones públicas.",
+          "nota": "Ref. BOE-A-2026-23271 (vigencia 2026-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Contratación pública.",
+          "nota": "Ref. BOE-A-2026-23271 (vigencia 2026-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Subvenciones.",
+          "nota": "Ref. BOE-A-2026-23271 (vigencia 2026-12-23)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-23271/indice.js"
     },
     {
       "idBoe": "BOE-A-2026-23267",

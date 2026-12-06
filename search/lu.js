@@ -2519,6 +2519,48 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2011-2752",
+      "title4",
+      "art-36",
+      "Artículo 36. Prestaciones técnicas de Servicios Sociale"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-109",
+      "Artículo 109. Modificación del planeamiento urbanístico"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-181",
+      "Artículo 181. Principios y régimen de la concesión de o"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-183",
+      "Artículo 183. Ejecución de la actuación y retribución d"
+    ],
+    [
+      "BOE-A-2013-2253",
+      "title1",
+      "art-3",
+      "Artículo 3. Gratuidad y carácter altruista."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title2",
+      "art-29",
+      "Artículo 29. Deberes de las personas propietarias de su"
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title10",
+      "art-117",
+      "Artículo 117. Infracciones graves."
     ]
   ],
   "lugares": [
@@ -5663,6 +5705,60 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidad."
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title4",
+      "art-47",
+      "Artículo 47. Políticas de bienestar social y familia."
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title4",
+      "art-50",
+      "Artículo 50. Empoderamiento de las mujeres del mundo ru"
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title2",
+      "art-8",
+      "Artículo 8. Informe del impacto demográfico."
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title4",
+      "art-21",
+      "Artículo 21. Contratación del sector público."
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title4",
+      "art-35",
+      "Artículo 35. Adecuación de la oferta de formación profe"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-111",
+      "Artículo 111. Prevención y detección."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-112",
+      "Artículo 112. Medidas de prevención y detección."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title6",
+      "art-156",
+      "Artículo 156. Actuaciones en casos de traslados y reten"
     ]
   ],
   "lugano": [
@@ -6099,6 +6195,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-5",
       "Artículo 5. Deber de lealtad."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title3",
+      "art-40",
+      "Artículo 40. Deberes en el suelo urbano."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-62",
+      "Artículo 62. Espacios libres y equipamientos de sistema"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title2",
+      "art-29",
+      "Artículo 29. Deberes de las personas propietarias de su"
     ]
   ],
   "lubricantes": [
@@ -7241,6 +7355,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title3",
+      "art-22",
+      "Artículo 22. Instrumentos jurídicos de reconocimiento d"
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-32",
+      "Artículo 32. Deducciones autonómicas a aplicar sobre la"
     ]
   ],
   "lucrativas": [
@@ -7525,6 +7651,60 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title9",
       "art-67",
       "Artículo 67. Fomento de la iniciativa social."
+    ],
+    [
+      "BOE-A-2014-1368",
+      "title1",
+      "art-14",
+      "Artículo 14. Reducción en adquisiciones «mortis causa» "
+    ],
+    [
+      "BOE-A-2014-1368",
+      "title1",
+      "art-16",
+      "Artículo 16. Reducción en adquisiciones «inter vivos» d"
+    ],
+    [
+      "BOE-A-2014-1368",
+      "title1",
+      "art-18",
+      "Artículo 18. Normas para la aplicación de las bonificac"
+    ],
+    [
+      "BOE-A-2011-2752",
+      "title14",
+      "art-86",
+      "Artículo 86. Infracciones graves."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title12",
+      "art-326",
+      "Artículo 326. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title2",
+      "art-23",
+      "Artículo 23. Actuaciones urbanísticas."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title4",
+      "art-90",
+      "Artículo 90. Especificidades aplicables al desarrollo d"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title4",
+      "art-91",
+      "Artículo 91. Ejecución de las actuaciones de dotación."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-48",
+      "Artículo 48. Incapacidades, prohibiciones e incompatibi"
     ]
   ],
   "luminica": [
@@ -8029,6 +8209,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title7",
       "art-566-5",
       "Artículo 566-5. Servidumbres de luces y vistas."
+    ],
+    [
+      "BOE-A-2014-11992",
+      "title3",
+      "art-29",
+      "Artículo 29. Definiciones."
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title5",
+      "art-66",
+      "Artículo 66. Infracciones."
     ]
   ],
   "lucernarios": [
@@ -8305,6 +8497,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-23274",
+      "title2",
+      "art-4",
+      "Artículo 4. Clasificación de Bienes de Interés Turístic"
     ]
   ],
   "ludicas": [
@@ -8379,6 +8577,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title7",
       "art-106",
       "Artículo 106. Concepto."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title2",
+      "art-30",
+      "Artículo 30. Garantía del derecho a la cultura, el ocio"
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title5",
+      "art-59",
+      "Artículo 59. Bienes muebles de carácter etnológico."
     ]
   ],
   "lujo": [
@@ -8621,6 +8831,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-39",
       "Artículo 39. Planes Especiales de protección."
+    ],
+    [
+      "BOE-A-2014-11992",
+      "title3",
+      "art-29",
+      "Artículo 29. Definiciones."
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title3",
+      "art-46",
+      "Artículo 46. Usos incompatibles."
     ]
   ],
   "ludicos": [
@@ -8641,6 +8863,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-14",
       "Artículo 14. Políticas específicas de juventud."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-80",
+      "Artículo 80. Acceso a las actividades de ocio educativo"
     ]
   ],
   "lusitania": [
@@ -8825,6 +9053,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-13",
       "Artículo 13. Puntos de cruce y entradas y salidas de ve"
+    ],
+    [
+      "BOE-A-2014-11992",
+      "title3",
+      "art-29",
+      "Artículo 29. Definiciones."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-26",
+      "Artículo 26. Medios prohibidos de caza y de control de "
     ]
   ],
   "luna": [
@@ -9009,6 +9249,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title5",
       "art-139",
       "Artículo 139. Medidas educativas en caso de incumplimie"
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
     ]
   ],
   "lumbreras": [
@@ -9127,6 +9373,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-2",
       "Artículo 2. Naturaleza y adscripción."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-32",
+      "Artículo 32. Programas de atención."
+    ],
+    [
+      "BOE-A-2021-1859",
+      "title2",
+      "art-80",
+      "Artículo 80."
     ]
   ],
   "luminosa": [
@@ -10075,6 +10333,22 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title8",
       "art-73",
       "Artículo 73. Régimen de los controles periódicos."
+    ]
+  ],
+  "luchen": [
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-73",
+      "Artículo 73. Apoyo a iniciativas de promoción de la igu"
+    ]
+  ],
+  "lucrado": [
+    [
+      "BOE-A-2018-806",
+      "title9",
+      "art-165",
+      "Artículo 165. Muerte o extinción de las personas respon"
     ]
   ]
 };

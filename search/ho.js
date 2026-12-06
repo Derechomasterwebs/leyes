@@ -445,6 +445,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-6",
       "Artículo 6. Relaciones entre los Cuerpos de Policía de "
+    ],
+    [
+      "BOE-A-2018-988",
+      "title4",
+      "art-23",
+      "Artículo 23. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title11",
+      "art-319",
+      "Artículo 319. Competencias del Gobierno Vasco."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-143",
+      "Artículo 143. Contenido documental del proyecto de repa"
     ]
   ],
   "horizonte": [
@@ -1119,6 +1137,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-50",
       "Artículo 50. De los vehículos de recogida, transporte y"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-70",
+      "Artículo 70. Determinaciones en suelo urbano."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-37",
+      "Artículo 37. Determinaciones del plan general."
     ]
   ],
   "homologaciones": [
@@ -3827,6 +3857,48 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title8",
       "art-86",
       "Artículo 86. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-3896",
+      "title6",
+      "art-50",
+      "Artículo 50. De la Atención Especializada."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title11",
+      "art-157",
+      "Artículo 157. Unidades electorales."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-61",
+      "Artículo 61. Principios de actuación para la promoción "
+    ],
+    [
+      "BOE-A-2012-10756",
+      "title2",
+      "art-33",
+      "Artículo 33. Modificación de la Ley 24/2002, de 5 de di"
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title2",
+      "art-27",
+      "Artículo 27. Garantía del derecho a la protección de la"
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-21",
+      "Artículo 21. De las limitaciones de la venta y del cons"
+    ],
+    [
+      "BOE-A-2013-2253",
+      "title1",
+      "art-11",
+      "Artículo 11. Comités hospitalarios de transfusión."
     ]
   ],
   "hora": [
@@ -6979,6 +7051,42 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-8",
       "Artículo 8. Planes Zonales de Saneamiento y Depuración."
+    ],
+    [
+      "BOE-A-2006-3158",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2006-3158",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title11",
+      "art-154",
+      "Artículo 154. Vigencia de los pactos y acuerdos."
+    ],
+    [
+      "BOE-A-1999-12089",
+      "title3",
+      "art-26",
+      "Artículo 26. Establecimientos hoteleros."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-128",
+      "Artículo 128. Aprovechamiento medio."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "homogeneidad": [
@@ -8387,6 +8495,36 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-130",
       "Artículo 130. Campañas informativas y actividades de di"
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y siglas."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title4",
+      "art-49",
+      "Artículo 49. Órganos de selección."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title6",
+      "art-68",
+      "Artículo 68. Provisión de puestos de trabajo mediante c"
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title2",
+      "art-6",
+      "Artículo 6. Clasificación."
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title3",
+      "art-27-quater",
+      "Artículo 27 quáter. Áreas Protegidas por instrumentos i"
     ]
   ],
   "homologado": [
@@ -16069,6 +16207,36 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-56",
       "Artículo 56. Localización."
+    ],
+    [
+      "BOE-A-2001-3896",
+      "title5",
+      "art-20",
+      "Artículo 20. Prestaciones."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title8",
+      "art-107",
+      "Artículo 107. Otros permisos del personal funcionario."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title3",
+      "art-32",
+      "Artículo 32. Derecho a la salud."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-61",
+      "Artículo 61. Principios de actuación para la promoción "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-68",
+      "Artículo 68. Red de centros educativos y acceso a la ed"
     ]
   ],
   "hospitalizados": [
@@ -16299,6 +16467,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-46",
       "Artículo 46. Hospitalización."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title8",
+      "art-101",
+      "Artículo 101. Reducciones de jornada."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title8",
+      "art-107",
+      "Artículo 107. Otros permisos del personal funcionario."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-68",
+      "Artículo 68. Red de centros educativos y acceso a la ed"
     ]
   ],
   "hospitalaria": [
@@ -17287,6 +17473,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-15",
       "Artículo 15. Permiso para atender a hijos prematuros."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title8",
+      "art-102",
+      "Artículo 102. Permiso por maternidad."
     ]
   ],
   "homogeneas": [
@@ -17817,6 +18009,60 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-68",
       "Artículo 68. Emisiones de deuda de Navarra."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title4",
+      "art-50",
+      "Artículo 50. Convocatorias."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-270",
+      "Artículo 270. Comisión Técnica de Adopción Internaciona"
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title3",
+      "art-32",
+      "Artículo 32. Competencias de las entidades locales."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-70",
+      "Artículo 70. Determinaciones en suelo urbano."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title2",
+      "art-29",
+      "Artículo 29. Deberes de las personas propietarias de su"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-37",
+      "Artículo 37. Determinaciones del plan general."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-42",
+      "Artículo 42. Determinaciones de los planes de ordenació"
+    ],
+    [
+      "BOE-A-2012-877",
+      "title3",
+      "art-83",
+      "Artículo 83. Clasificación y normas generales."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title3",
+      "art-108",
+      "Artículo 108. Cooperativas de segundo o ulterior grado."
     ]
   ],
   "homogenea": [
@@ -18925,6 +19171,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-16",
       "Artículo 16. Aprobación de modelos de pliegos."
+    ],
+    [
+      "BOE-A-2002-14086",
+      "title1",
+      "art-13",
+      "Artículo 13. Homogeneidad, comparabilidad y especialida"
     ]
   ],
   "hoteles": [
@@ -19167,6 +19419,42 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-68",
       "Artículo 68. Competencias."
+    ],
+    [
+      "BOE-A-2001-3896",
+      "title8",
+      "art-66",
+      "Artículo 66. De las Corporaciones Locales."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-44",
+      "Artículo 44. Cuota tributaria."
+    ],
+    [
+      "BOE-A-1991-6605",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-102",
+      "Artículo 102. Limitaciones en el acceso a servicios."
+    ],
+    [
+      "BOE-A-1999-12089",
+      "title3",
+      "art-26",
+      "Artículo 26. Establecimientos hoteleros."
+    ],
+    [
+      "BOE-A-2026-15683",
+      "title9",
+      "art-133",
+      "Artículo 133. Modificación del Decreto 10/2021, de 22 d"
     ]
   ],
   "hostales": [
@@ -19235,6 +19523,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-41",
       "Artículo 41. Clasificación."
+    ],
+    [
+      "BOE-A-1999-12089",
+      "title3",
+      "art-26",
+      "Artículo 26. Establecimientos hoteleros."
     ]
   ],
   "hosteleria": [
@@ -19855,6 +20149,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-7",
       "Artículo 7. Régimen de usos en las zonas de recuperació"
+    ],
+    [
+      "BOE-A-2014-11992",
+      "title3",
+      "art-24",
+      "Artículo 24. Definiciones."
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title4",
+      "art-32",
+      "Artículo 32. Medidas en materia de prestaciones complem"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-112",
+      "Artículo 112. Medidas de prevención y detección."
+    ],
+    [
+      "BOE-A-2026-23274",
+      "title2",
+      "art-7",
+      "Artículo 7. Acreditación de los requisitos."
     ]
   ],
   "homofobia": [
@@ -20387,6 +20705,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-9-ter",
       "Artículo 9 ter. Deducción autonómica por inversiones en"
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title4",
+      "art-45",
+      "Artículo 45. La inclusión social de las personas con di"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-100",
+      "Artículo 100. Protección de la juventud LGTBI."
     ]
   ],
   "honorabilidad": [
@@ -21873,6 +22203,90 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-54",
       "Artículo 54. Funciones de los depósitos de medicamentos"
+    ],
+    [
+      "BOE-A-2001-3896",
+      "title6",
+      "art-50",
+      "Artículo 50. De la Atención Especializada."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title8",
+      "art-107",
+      "Artículo 107. Otros permisos del personal funcionario."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title11",
+      "art-157",
+      "Artículo 157. Unidades electorales."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title3",
+      "art-32",
+      "Artículo 32. Derecho a la salud."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-61",
+      "Artículo 61. Principios de actuación para la promoción "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-223",
+      "Artículo 223. Trato preferente en el ámbito de la atenc"
+    ],
+    [
+      "BOE-A-2012-10756",
+      "title2",
+      "art-33",
+      "Artículo 33. Modificación de la Ley 24/2002, de 5 de di"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-62",
+      "Artículo 62. Atención sanitaria a las personas trans."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-31",
+      "Artículo 31. Centros y servicios de atención integrados"
+    ],
+    [
+      "BOE-A-2013-2253",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación del Banco de Sangre. Objeto de la "
+    ],
+    [
+      "BOE-A-2013-2253",
+      "title1",
+      "art-7",
+      "Artículo 7. Depósitos de sangre y servicios de transfus"
+    ],
+    [
+      "BOE-A-2013-2253",
+      "title1",
+      "art-9",
+      "Artículo 9. Comisión de Hemoterapia."
+    ],
+    [
+      "BOE-A-2013-2253",
+      "title1",
+      "art-10",
+      "Artículo 10. Comisión Técnica de Tejidos."
+    ],
+    [
+      "BOE-A-2013-2253",
+      "title1",
+      "art-11",
+      "Artículo 11. Comités hospitalarios de transfusión."
     ]
   ],
   "honorables": [
@@ -25695,6 +26109,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-60",
       "Artículo 60. Huella de carbono de productos, servicios "
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-97",
+      "Artículo 97. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-101",
+      "Artículo 101. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-165",
+      "Artículo 165. Entidades colaboradoras de integración fa"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title8",
+      "art-285",
+      "Artículo 285. Entidades colaboradoras de atención socio"
     ]
   ],
   "homologada": [
@@ -25937,6 +26375,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-12",
       "Artículo 12. Otros aspectos del servicio."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-126",
+      "Artículo 126. Aprovechamiento urbanístico."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title2",
+      "art-24",
+      "Artículo 24. Definición y determinación del aprovechami"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-47",
+      "Artículo 47. Contenido de los estudios económicos del p"
     ]
   ],
   "hotelera": [
@@ -27457,6 +27913,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-10",
       "Artículo 10. Limitación temporal de la declaración resp"
+    ],
+    [
+      "BOE-A-1999-12089",
+      "title3",
+      "art-24",
+      "Artículo 24. Definición."
     ]
   ],
   "homologables": [
@@ -27867,6 +28329,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-7",
       "Artículo 7. Ámbitos de la LGBTI-fobia."
+    ],
+    [
+      "BOE-A-2014-1368",
+      "title1",
+      "art-2-bis",
+      "Artículo 2 bis. Deducción por familia monoparental."
     ]
   ],
   "honores": [
@@ -28469,6 +28937,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title4",
+      "art-24",
+      "Artículo 24. Manifestaciones culturales."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title7",
+      "art-79",
+      "Artículo 79. Acción honorífica de la Junta de Andalucía"
     ]
   ],
   "horarias": [
@@ -29095,6 +29575,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-42",
       "Artículo 42. Remuneraciones."
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-9",
+      "Artículo 9. Características de las modalidades."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-91",
+      "Artículo 91. Obligaciones impuestas a los medios de com"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-93",
+      "Artículo 93. Prohibiciones a la publicidad dirigida a l"
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-10",
+      "Artículo 10. Actuaciones informativas."
     ]
   ],
   "honorifica": [
@@ -29247,6 +29751,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-25",
       "Artículo 25. Funciones de la Asamblea General."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title7",
+      "art-79",
+      "Artículo 79. Acción honorífica de la Junta de Andalucía"
     ]
   ],
   "honradez": [
@@ -32147,6 +32657,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-5",
       "Artículo 5. Homologación del título."
+    ],
+    [
+      "BOE-A-2013-2253",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
     ]
   ],
   "homologar": [
@@ -32341,6 +32857,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title10",
       "art-199",
       "Artículo 199. Modificación de la Ley 4/2006 (Ferroviari"
+    ],
+    [
+      "BOE-A-2009-13567",
+      "title4",
+      "art-21",
+      "Artículo 21. Funciones del Centro de Mediación de Catal"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-28",
+      "Artículo 28. Autorizaciones excepcionales para control "
     ]
   ],
   "homologarse": [
@@ -32525,6 +33053,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-57-bis",
       "Artículo 57 bis. Reservas de viviendas por pisos sin di"
+    ],
+    [
+      "BOE-A-1991-6605",
+      "title4",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "hormigon": [
@@ -32851,6 +33385,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-53",
       "Artículo 53. Residuos de construcción, demolición y des"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-227",
+      "Artículo 227. Competencia para autorizar construcciones"
     ]
   ],
   "homopolar": [
@@ -33253,6 +33793,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-10",
       "Artículo 10. Miembros de Honor."
+    ],
+    [
+      "BOE-A-2002-18103",
+      "title2",
+      "art-10",
+      "Artículo 10. La Comisión de Artesanía de Castilla-La Ma"
+    ],
+    [
+      "BOE-A-2002-18103",
+      "title3",
+      "art-14",
+      "Artículo 14. Premios y distinciones."
     ]
   ],
   "horquillas": [
@@ -33641,6 +34193,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-7",
       "Artículo 7. Ámbitos de la LGBTI-fobia."
+    ],
+    [
+      "BOE-A-2014-11992",
+      "title7",
+      "art-67",
+      "Artículo 67. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "hostiles": [
@@ -33735,6 +34299,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-37",
       "Artículo 37. Uso o tenencia de sustancias prohibidas."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-54",
+      "Artículo 54. Derechos específicos de las personas inter"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-55",
+      "Artículo 55. Derechos específicos de las personas trans"
     ]
   ],
   "horticola": [
@@ -34291,6 +34867,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-9",
       "Artículo 9. Determinación de los espacios, transportes "
+    ],
+    [
+      "BOE-A-1999-12089",
+      "title3",
+      "art-25",
+      "Artículo 25. Modalidades."
+    ],
+    [
+      "BOE-A-1999-12089",
+      "title3",
+      "art-26",
+      "Artículo 26. Establecimientos hoteleros."
+    ],
+    [
+      "BOE-A-1999-12089",
+      "title3",
+      "art-32",
+      "Artículo 32. Agencias de viajes."
     ]
   ],
   "homogeneizados": [
@@ -34341,6 +34935,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-37",
       "Artículo 37. Aprovechamiento urbanístico."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-126",
+      "Artículo 126. Aprovechamiento urbanístico."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-37",
+      "Artículo 37. Determinaciones del plan general."
     ]
   ],
   "homogeneizado": [
@@ -34519,6 +35125,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-49",
       "Artículo 49. Funciones."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-113",
+      "Artículo 113. Atención sanitaria a personas menores con"
+    ],
+    [
+      "BOE-A-2013-2253",
+      "title1",
+      "art-6",
+      "Artículo 6. Red de Transfusión y de Células y Tejidos H"
     ]
   ],
   "homonimas": [
@@ -34607,6 +35225,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-5",
       "Artículo 5. Entidad beneficiaria y colaboración institu"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-109",
+      "Artículo 109. Prevención y detección de la obesidad."
     ]
   ],
   "hostelero": [
@@ -34789,6 +35413,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-17",
       "Artículo 17. Sensibilización, visibilización y promoció"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-242",
+      "Artículo 242. Tipología y aplicación de las medidas edu"
     ]
   ],
   "hormona": [
@@ -35197,6 +35827,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title10",
       "art-350",
       "Artículo 350. Infracciones."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-109",
+      "Artículo 109. Cuota tributaria."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y siglas."
     ]
   ],
   "homologandolo": [
@@ -35277,6 +35919,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-4",
       "Artículo 4. Distinciones honoríficas."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-74",
+      "Artículo 74. Premios, distinciones, subvenciones y equi"
     ]
   ],
   "hoya": [
@@ -35727,6 +36375,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-27",
       "Artículo 27. Patrocinio de reuniones científicas."
+    ],
+    [
+      "BOE-A-2026-15683",
+      "title9",
+      "art-128",
+      "Artículo 128. Modificación de la Ley 15/2018, de 7 de j"
     ]
   ],
   "hondas": [
@@ -36333,6 +36987,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-8",
       "Artículo 8. Procedimientos de tramitación de quejas y m"
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title2",
+      "art-30",
+      "Artículo 30. Garantía del derecho a la cultura, el ocio"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-28",
+      "Artículo 28. Derecho a la integridad física y moral."
     ]
   ],
   "hostilizar": [
@@ -36607,6 +37273,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-95",
+      "Artículo 95. Protección de las familias e infancias LGT"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-99",
+      "Artículo 99. Asociacionismo de familias LGTBI."
     ]
   ],
   "homosexual": [
@@ -36665,6 +37343,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-72",
       "Artículo 72. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-55",
+      "Artículo 55. Derechos específicos de las personas trans"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-62",
+      "Artículo 62. Atención sanitaria a las personas trans."
     ]
   ],
   "honorificamente": [
@@ -37093,6 +37783,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-39",
       "Artículo 39. Determinaciones sobre las edificabilidades"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-127",
+      "Artículo 127. Aprovechamiento urbanístico privatizable."
     ]
   ],
   "homogenizada": [
@@ -37139,6 +37835,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-21",
       "Artículo 21. Cuerpos y fuerzas de seguridad."
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "homonimos": [
@@ -37207,6 +37909,40 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-45",
       "Artículo 45. Atención sanitaria a las personas intersex"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-54",
+      "Artículo 54. Derechos específicos de las personas inter"
+    ]
+  ],
+  "honra": [
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-50",
+      "Artículo 50. Actuaciones para la promoción del derecho "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title6",
+      "art-157",
+      "Artículo 157. Actuaciones en casos de violencia ejercid"
+    ]
+  ],
+  "hospitalizadas": [
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-61",
+      "Artículo 61. Principios de actuación para la promoción "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-223",
+      "Artículo 223. Trato preferente en el ámbito de la atenc"
     ]
   ]
 };

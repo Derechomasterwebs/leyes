@@ -1,0 +1,18 @@
+// Fragmento de índice invertido (gv).
+window.BOE_SEARCH_SHARDS = window.BOE_SEARCH_SHARDS || {};
+window.BOE_SEARCH_SHARDS["gv"] = {
+  "gva": [
+    [
+      "BOE-A-2026-15683",
+      "title1",
+      "art-10",
+      "Artículo 10. Cuadro de mando público de carga normativa"
+    ],
+    [
+      "BOE-A-2026-15683",
+      "title1",
+      "art-11",
+      "Artículo 11. Rendición de cuentas sobre carga regulator"
+    ]
+  ]
+};

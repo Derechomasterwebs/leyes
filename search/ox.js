@@ -599,6 +599,18 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title1",
       "art-3",
       "Artículo 3. Garantía del suministro."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-27",
+      "Artículo 27. Inhalantes y colas."
     ]
   ],
   "oxigeno": [

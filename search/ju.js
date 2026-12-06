@@ -23627,6 +23627,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-55",
       "Artículo 55. Tipos tributarios y cuotas fijas."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-72",
+      "Artículo 72. Tipos y cuotas tributarios."
     ]
   ],
   "jugadores": [
@@ -24001,6 +24007,42 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-60",
       "Artículo 60. Base imponible."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-24",
+      "Artículo 24. El juego patológico."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-63",
+      "Artículo 63. Base imponible."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-64",
+      "Artículo 64. Tipos tributarios y cuotas fijas."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-66",
+      "Artículo 66. Devengo."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-69",
+      "Artículo 69. Obligaciones formales."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-70",
+      "Artículo 70. Base imponible."
     ]
   ],
   "jugada": [
@@ -24083,6 +24125,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-36",
       "Artículo 36. Impuesto sobre Actividades de Juego."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-24",
+      "Artículo 24. El juego patológico."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-63",
+      "Artículo 63. Base imponible."
     ]
   ],
   "justo": [
@@ -24955,6 +25009,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-44",
       "Artículo 44. Educación y formación en materia de consum"
+    ],
+    [
+      "BOE-A-2006-3158",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title4",
+      "art-80",
+      "Artículo 80. Proyecto de reparcelación."
     ]
   ],
   "justifican": [
@@ -29539,6 +29605,42 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-109",
       "Artículo 109. El personal inspector."
+    ],
+    [
+      "BOE-A-2025-18966",
+      "title5",
+      "art-26",
+      "Artículo 26. Obligaciones."
+    ],
+    [
+      "BOE-A-2002-14086",
+      "title1",
+      "art-13",
+      "Artículo 13. Homogeneidad, comparabilidad y especialida"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title3",
+      "art-38",
+      "Artículo 38. Actuaciones en el suelo urbano."
+    ],
+    [
+      "BOE-A-2012-14979",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligaciones de los OCA."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-37",
+      "Artículo 37. Determinaciones del plan general."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title5",
+      "art-61",
+      "Artículo 61. Constitución."
     ]
   ],
   "justificado": [
@@ -30995,6 +31097,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-99",
       "Artículo 99. Fiscalización previa e intervención de pag"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-266",
+      "Artículo 266. Delegación de la guarda con fines de adop"
     ]
   ],
   "juntas": [
@@ -32915,6 +33023,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-2",
       "Artículo 2. Plan Anual Normativo de la Administración G"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title4",
+      "art-90",
+      "Artículo 90. Especificidades aplicables al desarrollo d"
     ]
   ],
   "jueza": [
@@ -33421,6 +33535,66 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-31",
       "Artículo 31. Traslado de niños y adolescentes a otros p"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-201",
+      "Artículo 201. Supuestos de guarda."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-226",
+      "Artículo 226. Modalidades de acogimiento familiar."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title8",
+      "art-280",
+      "Artículo 280. Ámbito personal de aplicación."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title8",
+      "art-283",
+      "Artículo 283. Principios rectores de la actuación admin"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title8",
+      "art-288",
+      "Artículo 288. Ejecución de medidas de internamiento."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title8",
+      "art-293",
+      "Artículo 293. Derechos y deberes de las personas menore"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title8",
+      "art-298",
+      "Artículo 298. Sanción de las infracciones disciplinaria"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title11",
+      "art-319",
+      "Artículo 319. Competencias del Gobierno Vasco."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-68",
+      "Artículo 68. Guarda judicial."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-74",
+      "Artículo 74. Notificación de la resolución."
     ]
   ],
   "justa": [
@@ -35347,6 +35521,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-58",
       "Artículo 58. Evaluación de impacto ambiental simplifica"
+    ],
+    [
+      "BOE-A-2023-3125",
+      "title5",
+      "art-17",
+      "Artículo 17. Programa memoria de intervención integral."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-197",
+      "Artículo 197. Los derechos de realojo y retorno."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title2",
+      "art-19",
+      "Artículo 19. El suelo urbano."
     ]
   ],
   "justificados": [
@@ -36785,6 +36977,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-131",
       "Artículo 131. Estudios y encuestas sobre hábitos de con"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-164",
+      "Artículo 164. Derechos en el marco de los procedimiento"
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-16",
+      "Artículo 16. Persona socia inactiva."
     ]
   ],
   "jueces": [
@@ -39401,6 +39605,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title9",
       "art-76",
       "Artículo 76. Facultades del personal inspector."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-182",
+      "Artículo 182. Deber de participación y colaboración de "
+    ],
+    [
+      "BOE-A-2026-23274",
+      "title3",
+      "art-12",
+      "Artículo 12. Instrucción del procedimiento."
     ]
   ],
   "juvenil": [
@@ -43029,6 +43245,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-89",
       "Artículo 89. Competencia para resolver el procedimiento"
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title10",
+      "art-150",
+      "Artículo 150. Designación y mandato."
     ]
   ],
   "jurisdiccionalmente": [
@@ -43555,6 +43777,156 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-66",
       "Artículo 66. Expedientes de ruina."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title2",
+      "art-28",
+      "Artículo 28. Efectos de la aprobación definitiva."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title3",
+      "art-43",
+      "Artículo 43. Derechos en el suelo urbanizable."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-114",
+      "Artículo 114. Legitimación de expropiaciones."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-133",
+      "Artículo 133. Supuestos expropiatorios."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-134",
+      "Artículo 134. Expropiación por incumplimiento de la fun"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-135",
+      "Artículo 135. Constitución de servidumbres."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-137",
+      "Artículo 137. Indemnización por ocupación directa."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-148",
+      "Artículo 148. Obtención de los sistemas generales."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-164",
+      "Artículo 164. Procedimiento conjunto."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-177",
+      "Artículo 177. Justiprecio."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-178",
+      "Artículo 178. Procedimiento de tasación conjunta."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-198",
+      "Artículo 198. Contenido del derecho de realojo y de ret"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-206",
+      "Artículo 206. Destino del patrimonio municipal del suel"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-226",
+      "Artículo 226. Ejecución subsidiaria o expropiación forz"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title4",
+      "art-87",
+      "Artículo 87. Responsabilidad de la Junta de Compensació"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title4",
+      "art-96",
+      "Artículo 96. Ocupación directa."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title6",
+      "art-116",
+      "Artículo 116. Consecuencias de la inscripción en el Reg"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title6",
+      "art-117",
+      "Artículo 117. Procedimiento para el desarrollo de la ej"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title7",
+      "art-135",
+      "Artículo 135. Tramitación del procedimiento de tasación"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title7",
+      "art-136",
+      "Artículo 136. Aprobación y efectos de la tasación conju"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title7",
+      "art-138",
+      "Artículo 138. Ocupación e inscripción en el Registro de"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title7",
+      "art-139",
+      "Artículo 139. Adquisición de las fincas."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title7",
+      "art-140",
+      "Artículo 140. Pago del justiprecio y valoración de bien"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title7",
+      "art-142",
+      "Artículo 142. Expropiación por ministerio de la ley."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title7",
+      "art-143",
+      "Artículo 143. Carácter, función y composición de la Com"
     ]
   ],
   "judicialmente": [
@@ -45167,6 +45539,48 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-31",
       "Artículo 31. Principios."
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-76",
+      "Artículo 76. Declaración y autoliquidación."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title2",
+      "art-22",
+      "Artículo 22. Declaración de interés regional."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-59",
+      "Artículo 59. Alturas y volúmenes."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-45",
+      "Artículo 45. Planes especiales."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-59",
+      "Artículo 59. Modificación de los instrumentos de planea"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-60",
+      "Artículo 60. Modificación de los sistemas urbanísticos "
+    ],
+    [
+      "BOE-A-2018-806",
+      "title4",
+      "art-71",
+      "Artículo 71. Instrumentos de la ejecución."
     ]
   ],
   "justificandose": [
@@ -45737,6 +46151,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-122",
       "Artículo 122. Modificación de la tasa por autorizacione"
+    ],
+    [
+      "BOE-A-2012-14979",
+      "title3",
+      "art-16",
+      "Artículo 16. Incompatibilidades."
     ]
   ],
   "justificante": [
@@ -48123,6 +48543,54 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-34",
       "Artículo 34. Obligaciones de los inspeccionados."
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-100",
+      "Artículo 100. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title3",
+      "art-37",
+      "Artículo 37. Suelo urbano."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-80",
+      "Artículo 80. Contenido."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-175",
+      "Artículo 175. Liberación de expropiaciones."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-208",
+      "Artículo 208. Cesiones gratuitas."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title2",
+      "art-29",
+      "Artículo 29. Deberes de las personas propietarias de su"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-62",
+      "Artículo 62. Suspensión de la vigencia del planeamiento"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title5",
+      "art-104",
+      "Artículo 104. Destino de los bienes integrantes de los "
     ]
   ],
   "jurado": [
@@ -48731,6 +49199,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-20",
       "Artículo 20. Responsabilidades comunes a la producción,"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-114",
+      "Artículo 114. Legitimación de expropiaciones."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-137",
+      "Artículo 137. Indemnización por ocupación directa."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-178",
+      "Artículo 178. Procedimiento de tasación conjunta."
+    ],
+    [
+      "BOE-A-2021-1859",
+      "title1",
+      "art-33",
+      "Artículo 33. Impuesto sobre viviendas vacías."
     ]
   ],
   "justifica": [
@@ -49507,6 +49999,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-161",
       "Artículo 161. Caducidad del procedimiento."
+    ],
+    [
+      "BOE-A-2014-11992",
+      "title3",
+      "art-17",
+      "Artículo 17. Condiciones de accesibilidad de los edific"
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title2",
+      "art-12",
+      "Artículo 12. Devengo."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-119",
+      "Artículo 119. Unidades de actuación."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-79",
+      "Artículo 79. Disolución."
     ]
   ],
   "justificaciones": [
@@ -50319,6 +50835,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-67",
       "Artículo 67. Modificación del artículo 205 del texto re"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-191",
+      "Artículo 191. Audiencia a las personas interesadas en e"
+    ],
+    [
+      "BOE-A-2026-23274",
+      "title3",
+      "art-12",
+      "Artículo 12. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2026-23274",
+      "title3",
+      "art-15",
+      "Artículo 15. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2026-23274",
+      "title3",
+      "art-18",
+      "Artículo 18. Iniciación e instrucción del procedimiento"
     ]
   ],
   "justificase": [
@@ -50357,6 +50897,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-15",
       "Artículo 15. Composición, funcionamiento y adopción de "
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-59",
+      "Artículo 59. Modificación de los instrumentos de planea"
     ]
   ],
   "justificadores": [
@@ -51413,6 +51959,48 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-60",
       "Artículo 60. Concepto."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title3",
+      "art-27",
+      "Artículo 27. Derechos básicos y libertades públicas."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title2",
+      "art-30",
+      "Artículo 30. Garantía del derecho a la cultura, el ocio"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-100",
+      "Artículo 100. Protección de la juventud LGTBI."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-101",
+      "Artículo 101. Plan Integral de la Juventud del Principa"
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-12",
+      "Artículo 12. Actuaciones preventivas dentro del ámbito "
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-14",
+      "Artículo 14. Actuaciones en el ámbito familiar y juveni"
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-21",
+      "Artículo 21. De las limitaciones de la venta y del cons"
     ]
   ],
   "juridic": [
@@ -51543,6 +52131,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-25",
       "Artículo 25. Intervención administrativa de protección "
+    ],
+    [
+      "BOE-A-2011-2752",
+      "title14",
+      "art-92",
+      "Artículo 92. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-255",
+      "Artículo 255. Declaración de ruina."
     ]
   ],
   "juezas": [
@@ -51905,6 +52505,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-20",
       "Artículo 20. Criterios de selección."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title8",
+      "art-285",
+      "Artículo 285. Entidades colaboradoras de atención socio"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title8",
+      "art-286",
+      "Artículo 286. Tipos de medidas."
     ]
   ],
   "juzgando": [
@@ -52329,6 +52941,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-8",
       "Artículo 8. Pleno."
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title5",
+      "art-57",
+      "Artículo 57. El Síndic de Greuges."
     ]
   ],
   "juicios": [
@@ -53999,6 +54617,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title9",
       "art-262-9",
       "Artículo 262-9. Prácticas vinculadas y combinadas."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title4",
+      "art-60",
+      "Artículo 60. Jubilación."
     ]
   ],
   "juntos": [
@@ -54817,6 +55441,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-46",
       "Artículo 46. Generación de créditos."
+    ],
+    [
+      "BOE-A-2026-23274",
+      "title3",
+      "art-11",
+      "Artículo 11. Inicio."
     ]
   ],
   "juzguen": [
@@ -55155,6 +55785,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-111",
       "Artículo 111. Potestades del personal inspector."
+    ],
+    [
+      "BOE-A-2006-3158",
+      "title2",
+      "art-9",
+      "Artículo 9. Contenido."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-62",
+      "Artículo 62. Espacios libres y equipamientos de sistema"
     ]
   ],
   "jurados": [
@@ -55523,6 +56165,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-81",
       "Artículo 81. Adición de un capítulo III al título XVIII"
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title4",
+      "art-24",
+      "Artículo 24. Manifestaciones culturales."
     ]
   ],
   "juan": [
@@ -55651,6 +56299,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title11",
+      "art-157",
+      "Artículo 157. Unidades electorales."
     ]
   ],
   "jubilaciones": [
@@ -56671,6 +57325,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-32",
       "Artículo 32. Medidas de prevención."
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title4",
+      "art-23",
+      "Artículo 23. Juegos y juguetes."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-61",
+      "Artículo 61. Principios de actuación para la promoción "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-80",
+      "Artículo 80. Acceso a las actividades de ocio educativo"
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title2",
+      "art-30",
+      "Artículo 30. Garantía del derecho a la cultura, el ocio"
     ]
   ],
   "justos": [
@@ -57307,6 +57985,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-451-6",
       "Artículo 451-6. Legítima individual."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title4",
+      "art-78",
+      "Artículo 78. La reparcelación."
     ]
   ],
   "justipreciada": [
@@ -58915,6 +59599,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-primero-forma-duracion-y-modalidades-del-contrato-d",
       "Artículo primero. Forma, duración y modalidades del con"
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title2",
+      "art-9",
+      "Artículo 9. Cese del personal funcionario interino."
     ]
   ],
   "juzgarse": [

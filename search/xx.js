@@ -699,6 +699,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title2",
       "art-115",
       "Artículo 115. Creación de la tasa por el servicio de tr"
+    ],
+    [
+      "BOE-A-2021-1859",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "xxv": [
@@ -959,6 +965,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title7",
       "art-204",
       "Artículo 204. Modificación de la ley 2/2010 (pesca y ac"
+    ],
+    [
+      "BOE-A-2021-1859",
+      "title1",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "xxxiv": [
@@ -995,6 +1007,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title5",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2021-1859",
+      "title1",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "xxix": [

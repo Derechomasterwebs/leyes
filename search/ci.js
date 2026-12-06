@@ -4787,6 +4787,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title9",
       "art-96",
       "Artículo 96."
+    ],
+    [
+      "BOE-A-2014-1368",
+      "title1",
+      "art-19",
+      "Artículo 19. Tipos aplicables en la modalidad de transm"
     ]
   ],
   "ciudadano": [
@@ -18409,6 +18415,54 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-21",
       "Artículo 21. Acceso a la cultura y a los equipamientos "
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title4",
+      "art-47",
+      "Artículo 47. Políticas de bienestar social y familia."
+    ],
+    [
+      "BOE-A-2017-1373",
+      "title3",
+      "art-41",
+      "Artículo 41. Contenido de la participación."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title3",
+      "art-31",
+      "Artículo 31. Derecho a un nivel básico de bienestar mat"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title3",
+      "art-44",
+      "Artículo 44. Deberes relativos al ámbito escolar."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title3",
+      "art-53",
+      "Artículo 53. Fomento del voluntariado y la participació"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title4",
+      "art-99",
+      "Artículo 99. Publicidad e impugnación de los convenios."
     ]
   ],
   "ciclo": [
@@ -22811,6 +22865,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-21",
       "Artículo 21. Ordenanzas reguladoras de la contaminación"
+    ],
+    [
+      "BOE-A-1991-6605",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title1",
+      "art-4",
+      "Artículo 4. Prioridad presupuestaria."
     ]
   ],
   "citara": [
@@ -24371,6 +24437,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-37",
       "Artículo 37. Competencias de los Jefes de Unidades o Gr"
+    ],
+    [
+      "BOE-A-2011-2752",
+      "title11",
+      "art-70",
+      "Artículo 70. Funciones del Consejo Asesor de Servicios "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-264",
+      "Artículo 264. Propuesta de adopción sin ofrecimiento pr"
+    ],
+    [
+      "BOE-A-2012-10756",
+      "title2",
+      "art-30",
+      "Artículo 30. Modificación de la Ley 14/2010, de 16 de d"
     ]
   ],
   "ciclica": [
@@ -25293,6 +25377,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-113",
       "Artículo 113. Actas de la actuación inspectora."
+    ],
+    [
+      "BOE-A-1999-12089",
+      "title5",
+      "art-52",
+      "Artículo 52. Actas de inspección."
+    ],
+    [
+      "BOE-A-1991-2826",
+      "title3",
+      "art-15-bis",
+      "Artículo 15 bis. Funciones de secretaría."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title10",
+      "art-116",
+      "Artículo 116. Infracciones muy graves."
     ]
   ],
   "ciencia": [
@@ -28097,6 +28199,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-4",
       "Artículo 4. Técnicas y procedimientos de trabajo."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-86",
+      "Artículo 86. Actuaciones para la promoción del derecho "
     ]
   ],
   "cine": [
@@ -28645,6 +28753,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title15",
       "art-239",
       "Artículo 239. Modificación de la Ley 16/2015 en relació"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-72",
+      "Artículo 72. Acceso a bienes y medios culturales."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-19",
+      "Artículo 19. De las prohibiciones relativas a la public"
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-21",
+      "Artículo 21. De las limitaciones de la venta y del cons"
     ]
   ],
   "cigarritos": [
@@ -29623,6 +29749,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-47",
       "Artículo 47. El Comité Ejecutivo del Consejo General de"
+    ],
+    [
+      "BOE-A-1991-23616",
+      "title1",
+      "art-5",
+      "Artículo 5. Circunscripciones electorales."
+    ],
+    [
+      "BOE-A-1987-4255",
+      "title7",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "circunscripcion": [
@@ -30653,6 +30791,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-4",
       "Artículo 4. Finalidades."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title3",
+      "art-53",
+      "Artículo 53. Fomento del voluntariado y la participació"
     ]
   ],
   "civica": [
@@ -31035,6 +31179,324 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-5",
       "Artículo 5. Funciones de vigilancia, inspección y colab"
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-121",
+      "Artículo 121. Bases y tipos de gravamen."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title1",
+      "art-1",
+      "Artículo 1. Objetivo y fines."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title1",
+      "art-3",
+      "Artículo 3. Ejercicio de la caza."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title1",
+      "art-5",
+      "Artículo 5. Custodia de la pureza genética, calidad y g"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title1",
+      "art-6",
+      "Artículo 6. Conservación del medio natural en el ejerci"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title2",
+      "art-7",
+      "Artículo 7. Especies objeto de caza y de control de pob"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title2",
+      "art-8",
+      "Artículo 8. Responsabilidad por daños causados por espe"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title2",
+      "art-9",
+      "Artículo 9. De la comercialización de piezas de caza."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title2",
+      "art-10",
+      "Artículo 10. De la captura y suelta de piezas de caza v"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title2",
+      "art-12",
+      "Artículo 12. Medidas de control y mejora del estado de "
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-20",
+      "Artículo 20. Uso de armas."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-25",
+      "Artículo 25. De la propiedad de las piezas de caza y de"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-26",
+      "Artículo 26. Medios prohibidos de caza y de control de "
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-27",
+      "Artículo 27. Prohibiciones para la protección de poblac"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-30",
+      "Artículo 30. Clasificación y Áreas de Reserva."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-31",
+      "Artículo 31. Cotos de Caza."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-33",
+      "Artículo 33. Constitución y renovación de Cotos de Caza"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-34",
+      "Artículo 34. Cuartel de Caza Comercial en Cotos de Caza"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-36",
+      "Artículo 36. Zonas Colectivas de Caza."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-37",
+      "Artículo 37. Inclusión de terrenos en las Zonas Colecti"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-38",
+      "Artículo 38. Superficie de las Zonas Colectivas de Caza"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-42",
+      "Artículo 42. Terrenos cinegéticos en Áreas Protegidas."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-43",
+      "Artículo 43. Titulares cinegéticos y titulares de los a"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-44",
+      "Artículo 44. Titulares profesionales cinegéticos y orga"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-45",
+      "Artículo 45. Derechos y obligaciones."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-46",
+      "Artículo 46. Suspensión de la actividad cinegética."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-47",
+      "Artículo 47. Anulación de la condición de Coto de Caza "
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-48",
+      "Artículo 48. Terrenos no cinegéticos en general."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-51",
+      "Artículo 51. Señalización de los terrenos."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title5",
+      "art-52",
+      "Artículo 52. Infraestructuras en terrenos cinegéticos."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title5",
+      "art-53",
+      "Artículo 53. Cerramientos cinegéticos y cerramientos es"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title5",
+      "art-54",
+      "Artículo 54. Autorizaciones y condiciones de los cerram"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title6",
+      "art-55",
+      "Artículo 55. Instrumentos de planificación del aprovech"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title6",
+      "art-56",
+      "Artículo 56. Planes de Ordenación Cinegética."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title6",
+      "art-60",
+      "Artículo 60. Planes Zoosanitarios Cinegéticos."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title7",
+      "art-63",
+      "Artículo 63. Las granjas cinegéticas."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title8",
+      "art-70",
+      "Artículo 70. Funciones de los Agentes de la Autoridad p"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title9",
+      "art-73",
+      "Artículo 73. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title9",
+      "art-74",
+      "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title9",
+      "art-75",
+      "Artículo 75. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title9",
+      "art-78",
+      "Artículo 78. Responsabilidad de las infracciones."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title10",
+      "art-89",
+      "Artículo 89. Funciones."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title2",
+      "art-21",
+      "Artículo 21. Integración de la planificación cinegética"
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title2",
+      "art-22",
+      "Artículo 22. Supuestos particulares de responsabilidad "
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title4",
+      "art-54",
+      "Artículo 54. Zonas sensibles. Definición."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title3",
+      "art-47",
+      "Artículo 47. Derechos de los propietarios de suelo rúst"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-80",
+      "Artículo 80. Contenido."
+    ],
+    [
+      "BOE-A-2026-15683",
+      "title7",
+      "art-106",
+      "Artículo 106. Modificación del Decreto 178/2005, de 18 "
+    ],
+    [
+      "BOE-A-2018-806",
+      "title2",
+      "art-21",
+      "Artículo 21. El suelo rústico."
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title3",
+      "art-46",
+      "Artículo 46. Usos incompatibles."
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title4",
+      "art-57",
+      "Artículo 57. Marco y criterios de protección."
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title5",
+      "art-66",
+      "Artículo 66. Infracciones."
     ]
   ],
   "cinematografica": [
@@ -31567,6 +32029,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-11-quinquies",
       "Artículo 11 quinquies. Deducción en la cuota íntegra au"
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-32",
+      "Artículo 32. Deducciones autonómicas a aplicar sobre la"
     ]
   ],
   "cibir": [
@@ -32979,6 +33447,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-2",
       "Artículo 2. De los fisioterapeutas."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-62",
+      "Artículo 62. Atención sanitaria a las personas trans."
+    ],
+    [
+      "BOE-A-2013-2253",
+      "title1",
+      "art-11",
+      "Artículo 11. Comités hospitalarios de transfusión."
     ]
   ],
   "circulares": [
@@ -34027,6 +34507,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-227",
+      "Artículo 227. Competencia para autorizar construcciones"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title8",
+      "art-148",
+      "Artículo 148. Actos sujetos a comunicación previa."
     ]
   ],
   "citacion": [
@@ -35033,6 +35525,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-43-bis",
       "Artículo 43 bis. Base imponible."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-32",
+      "Artículo 32. Deducciones autonómicas a aplicar sobre la"
     ]
   ],
   "citan": [
@@ -35839,6 +36337,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title12",
       "art-100",
       "Artículo 100. Clases."
+    ],
+    [
+      "BOE-A-2003-7873",
+      "title1",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title3",
+      "art-27-bis",
+      "Artículo 27 bis. Tipología y definición."
     ]
   ],
   "cinematograficas": [
@@ -36603,6 +37113,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-11-quinquies",
       "Artículo 11 quinquies. Deducción en la cuota íntegra au"
+    ],
+    [
+      "BOE-A-2014-11992",
+      "title3",
+      "art-26",
+      "Artículo 26. Condiciones de accesibilidad de los servic"
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-32",
+      "Artículo 32. Deducciones autonómicas a aplicar sobre la"
     ]
   ],
   "ciegos": [
@@ -36779,6 +37301,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-35-2006-de-28-de-novie",
       "Artículo sexto. Modificación de la Ley 35/2006, de 28 d"
+    ],
+    [
+      "BOE-A-2014-11992",
+      "title3",
+      "art-32",
+      "Artículo 32. Condiciones de accesibilidad en la comunic"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-26",
+      "Artículo 26. Medios prohibidos de caza y de control de "
     ]
   ],
   "circuitos": [
@@ -37303,6 +37837,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-130",
       "Artículo 130. Campañas informativas y actividades de di"
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title5",
+      "art-61",
+      "Artículo 61. Inclusión social."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-38",
+      "Artículo 38. Niveles asistenciales."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title3",
+      "art-51",
+      "Artículo 51. Contenido del Plan."
     ]
   ],
   "cigarrillos": [
@@ -40439,6 +40991,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-117",
       "Artículo 117. Compras de prueba, tomas de muestras y pr"
+    ],
+    [
+      "BOE-A-2023-3125",
+      "title3",
+      "art-10",
+      "Artículo 10. Áreas de atención especial."
+    ],
+    [
+      "BOE-A-2017-1373",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
     ]
   ],
   "circos": [
@@ -41175,6 +41739,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-21",
       "Artículo 21. Ordenanzas reguladoras de la contaminación"
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-32",
+      "Artículo 32. Deducciones autonómicas a aplicar sobre la"
     ]
   ],
   "cinegeticas": [
@@ -41573,6 +42143,258 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-632-28",
       "Artículo 632-28. Requisitos."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-121",
+      "Artículo 121. Bases y tipos de gravamen."
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title5",
+      "art-55",
+      "Artículo 55. Apoyo a la comercialización de los product"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title1",
+      "art-1",
+      "Artículo 1. Objetivo y fines."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title1",
+      "art-4",
+      "Artículo 4. Promoción y comercialización de la caza."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title1",
+      "art-5",
+      "Artículo 5. Custodia de la pureza genética, calidad y g"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title2",
+      "art-7",
+      "Artículo 7. Especies objeto de caza y de control de pob"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title2",
+      "art-8",
+      "Artículo 8. Responsabilidad por daños causados por espe"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title2",
+      "art-9",
+      "Artículo 9. De la comercialización de piezas de caza."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title2",
+      "art-12",
+      "Artículo 12. Medidas de control y mejora del estado de "
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title2",
+      "art-13",
+      "Artículo 13. Conservación de los hábitats."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title2",
+      "art-14",
+      "Artículo 14. Prevención de enfermedades en las especies"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title2",
+      "art-15",
+      "Artículo 15. Agrupaciones de defensa sanitaria cinegéti"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-26",
+      "Artículo 26. Medios prohibidos de caza y de control de "
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-27",
+      "Artículo 27. Prohibiciones para la protección de poblac"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-28",
+      "Artículo 28. Autorizaciones excepcionales para control "
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-31",
+      "Artículo 31. Cotos de Caza."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-36",
+      "Artículo 36. Zonas Colectivas de Caza."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-37",
+      "Artículo 37. Inclusión de terrenos en las Zonas Colecti"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-45",
+      "Artículo 45. Derechos y obligaciones."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-46",
+      "Artículo 46. Suspensión de la actividad cinegética."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-47",
+      "Artículo 47. Anulación de la condición de Coto de Caza "
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-48",
+      "Artículo 48. Terrenos no cinegéticos en general."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-50",
+      "Artículo 50. Zonas de Seguridad."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title5",
+      "art-53",
+      "Artículo 53. Cerramientos cinegéticos y cerramientos es"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title5",
+      "art-54",
+      "Artículo 54. Autorizaciones y condiciones de los cerram"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title6",
+      "art-56",
+      "Artículo 56. Planes de Ordenación Cinegética."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title6",
+      "art-58",
+      "Artículo 58. Órdenes Anuales de Vedas."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title6",
+      "art-59",
+      "Artículo 59. Memorias Anuales de Gestión."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title7",
+      "art-63",
+      "Artículo 63. Las granjas cinegéticas."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title7",
+      "art-64",
+      "Artículo 64. Talleres de taxidermia."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title8",
+      "art-65",
+      "Artículo 65. Registros públicos."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title9",
+      "art-73",
+      "Artículo 73. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title9",
+      "art-74",
+      "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title9",
+      "art-75",
+      "Artículo 75. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title9",
+      "art-80",
+      "Artículo 80. Daños y perjuicios."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title2",
+      "art-14",
+      "Artículo 14. Programas agroambientales y orientaciones "
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title4",
+      "art-54",
+      "Artículo 54. Zonas sensibles. Definición."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title4",
+      "art-54-bis",
+      "Artículo 54 bis. Declaración de refugio de fauna."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title5",
+      "art-69-bis",
+      "Artículo 69 bis. Medidas de protección sanitaria."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title5",
+      "art-71",
+      "Artículo 71. Tenencia, cría en cautividad y comercio de"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title3",
+      "art-49",
+      "Artículo 49. Régimen del suelo rústico de especial prot"
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title5",
+      "art-64",
+      "Artículo 64. Criterios generales."
     ]
   ],
   "cines": [
@@ -42115,6 +42937,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-33",
       "Artículo 33. Reducción de los residuos alimentarios."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title1",
+      "art-3",
+      "Artículo 3. Función y valores del deporte."
     ]
   ],
   "circuito": [
@@ -44565,6 +45393,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-11-quinquies",
       "Artículo 11 quinquies. Deducción en la cuota íntegra au"
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-32",
+      "Artículo 32. Deducciones autonómicas a aplicar sobre la"
     ]
   ],
   "circunscriban": [
@@ -45223,6 +46057,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones y clasificación de los servici"
+    ],
+    [
+      "BOE-A-2006-3158",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación."
     ]
   ],
   "circulen": [
@@ -45927,6 +46767,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-50",
       "Artículo 50. De los vehículos de recogida, transporte y"
+    ],
+    [
+      "BOE-A-2014-11992",
+      "title4",
+      "art-49",
+      "Artículo 49. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title9",
+      "art-73",
+      "Artículo 73. Infracciones leves."
     ]
   ],
   "circenses": [
@@ -47473,6 +48325,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-79",
       "Artículo 79. Tarifas."
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title4",
+      "art-27",
+      "Artículo 27. Contenido mínimo de las normas reguladoras"
     ]
   ],
   "circularan": [
@@ -48141,6 +48999,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-102",
       "Artículo 102. Discrepancias."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title8",
+      "art-103",
+      "Artículo 103. Permiso por adopción o acogimiento."
     ]
   ],
   "cite": [
@@ -48387,6 +49251,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-17",
       "Artículo 17. Condiciones y modalidades para reutilizar "
+    ],
+    [
+      "BOE-A-2017-1373",
+      "title2",
+      "art-28",
+      "Artículo 28. Límites, ejercicio y condiciones para reut"
     ]
   ],
   "citando": [
@@ -48569,6 +49439,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-22-bis",
       "Artículo 22 bis. Canales de difusión."
+    ],
+    [
+      "BOE-A-2026-23274",
+      "title3",
+      "art-12",
+      "Artículo 12. Instrucción del procedimiento."
     ]
   ],
   "circula": [
@@ -49303,6 +50179,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-11",
       "Artículo 11. Contrato programa."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-91",
+      "Artículo 91. Medidas de protección contra el ciberacoso"
     ]
   ],
   "circulada": [
@@ -49727,6 +50609,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-5",
       "Artículo 5. Competencias."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-27",
+      "Artículo 27. Prohibiciones para la protección de poblac"
     ]
   ],
   "circunscriba": [
@@ -50277,6 +51165,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-41",
       "Artículo 41. Información de los bienes, productos y ser"
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title3",
+      "art-31",
+      "Artículo 31. Descalificación de Áreas Protegidas de Ext"
     ]
   ],
   "cin": [
@@ -50461,6 +51355,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-10",
       "Artículo 10. Archivo Judicial Central."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-82",
+      "Artículo 82. Estudios de Detalle."
     ]
   ],
   "cic": [
@@ -50635,6 +51535,84 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-6",
       "Artículo 6. Formas de violencia LGBTI-fóbica."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title1",
+      "art-11",
+      "Artículo 11. Protección contra la violencia."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title3",
+      "art-44",
+      "Artículo 44. Deberes relativos al ámbito escolar."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-95",
+      "Artículo 95. Sensibilización y concienciación."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title6",
+      "art-139",
+      "Artículo 139. Actuaciones de prevención de la violencia"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title6",
+      "art-147",
+      "Artículo 147. Actuación de los servicios sociales con m"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title8",
+      "art-294",
+      "Artículo 294. Plan de intervención individualizada."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title4",
+      "art-48",
+      "Artículo 48. Actuaciones de prevención en el ámbito edu"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-28",
+      "Artículo 28. Derecho a la integridad física y moral."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-33",
+      "Artículo 33. Formación inicial y permanente del profeso"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-36",
+      "Artículo 36. Protocolo de acoso por razones de orientac"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-38",
+      "Artículo 38. Obligaciones del personal docente y no doc"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-91",
+      "Artículo 91. Medidas de protección contra el ciberacoso"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title5",
+      "art-119",
+      "Artículo 119. Infracciones."
     ]
   ],
   "cinta": [
@@ -51309,6 +52287,54 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-141",
       "Artículo 141. Infracciones graves."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-101",
+      "Artículo 101. Limitaciones en relación con sustancias."
+    ],
+    [
+      "BOE-A-1999-12089",
+      "title5",
+      "art-61",
+      "Artículo 61. Determinación de las sanciones."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title3",
+      "art-52",
+      "Artículo 52. Construcciones, instalaciones y usos en su"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-58",
+      "Artículo 58. Protección del paisaje."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-227",
+      "Artículo 227. Competencia para autorizar construcciones"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-233",
+      "Artículo 233. Actuaciones sujetas a licencia urbanístic"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-68",
+      "Artículo 68. Normas de aplicación directa."
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title4",
+      "art-57",
+      "Artículo 57. Marco y criterios de protección."
     ]
   ],
   "ciemat": [
@@ -51803,6 +52829,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y naturaleza."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title4",
+      "art-50",
+      "Artículo 50. Actuaciones preventivas en el entorno digi"
     ]
   ],
   "ciberviolencia": [
@@ -51823,6 +52855,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-10",
       "Artículo 10. La Subdirección General de Estudios, Estad"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-95",
+      "Artículo 95. Sensibilización y concienciación."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title6",
+      "art-147",
+      "Artículo 147. Actuación de los servicios sociales con m"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title8",
+      "art-294",
+      "Artículo 294. Plan de intervención individualizada."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title4",
+      "art-50",
+      "Artículo 50. Actuaciones preventivas en el entorno digi"
     ]
   ],
   "cisa": [
@@ -51975,6 +53031,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title9",
       "art-72",
       "Artículo 72. Especialidades del recurso contra las deci"
+    ],
+    [
+      "BOE-A-2006-3158",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias de los municipios."
     ]
   ],
   "ciomc": [
@@ -52471,6 +53533,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Pleno."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-87",
+      "Artículo 87. Actuaciones en relación con la movilidad u"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-43",
+      "Artículo 43. Planes parciales."
     ]
   ],
   "circunstanciales": [
@@ -52751,6 +53825,252 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-64",
       "Artículo 64. Adición de un capítulo XIX al título XII d"
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-121",
+      "Artículo 121. Bases y tipos de gravamen."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-122",
+      "Artículo 122. Período impositivo y devengo."
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title5",
+      "art-55",
+      "Artículo 55. Apoyo a la comercialización de los product"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title1",
+      "art-5",
+      "Artículo 5. Custodia de la pureza genética, calidad y g"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title2",
+      "art-7",
+      "Artículo 7. Especies objeto de caza y de control de pob"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title2",
+      "art-9",
+      "Artículo 9. De la comercialización de piezas de caza."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title2",
+      "art-10",
+      "Artículo 10. De la captura y suelta de piezas de caza v"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title2",
+      "art-13",
+      "Artículo 13. Conservación de los hábitats."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-16",
+      "Artículo 16. Requisitos para cazar."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-17",
+      "Artículo 17. Licencia de caza."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-20",
+      "Artículo 20. Uso de armas."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-25",
+      "Artículo 25. De la propiedad de las piezas de caza y de"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-26",
+      "Artículo 26. Medios prohibidos de caza y de control de "
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-27",
+      "Artículo 27. Prohibiciones para la protección de poblac"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-29",
+      "Artículo 29. Calidad cinegética."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-30",
+      "Artículo 30. Clasificación y Áreas de Reserva."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-31",
+      "Artículo 31. Cotos de Caza."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-33",
+      "Artículo 33. Constitución y renovación de Cotos de Caza"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-37",
+      "Artículo 37. Inclusión de terrenos en las Zonas Colecti"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-44",
+      "Artículo 44. Titulares profesionales cinegéticos y orga"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-45",
+      "Artículo 45. Derechos y obligaciones."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-46",
+      "Artículo 46. Suspensión de la actividad cinegética."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-47",
+      "Artículo 47. Anulación de la condición de Coto de Caza "
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-49",
+      "Artículo 49. Terrenos enclavados."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-50",
+      "Artículo 50. Zonas de Seguridad."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title5",
+      "art-52",
+      "Artículo 52. Infraestructuras en terrenos cinegéticos."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title5",
+      "art-53",
+      "Artículo 53. Cerramientos cinegéticos y cerramientos es"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title5",
+      "art-54",
+      "Artículo 54. Autorizaciones y condiciones de los cerram"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title6",
+      "art-55",
+      "Artículo 55. Instrumentos de planificación del aprovech"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title6",
+      "art-56",
+      "Artículo 56. Planes de Ordenación Cinegética."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title6",
+      "art-57",
+      "Artículo 57. Planes Generales para las Especies de Inte"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title6",
+      "art-60",
+      "Artículo 60. Planes Zoosanitarios Cinegéticos."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title6",
+      "art-61",
+      "Artículo 61. Planes de Control Administrativo."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title8",
+      "art-65",
+      "Artículo 65. Registros públicos."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title8",
+      "art-70",
+      "Artículo 70. Funciones de los Agentes de la Autoridad p"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title9",
+      "art-73",
+      "Artículo 73. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title9",
+      "art-74",
+      "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title2",
+      "art-21",
+      "Artículo 21. Integración de la planificación cinegética"
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title2",
+      "art-22",
+      "Artículo 22. Supuestos particulares de responsabilidad "
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title4",
+      "art-61",
+      "Artículo 61. Indemnización de daños producidos por faun"
     ]
   ],
   "citandoles": [
@@ -52857,6 +54177,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-23",
       "Artículo 23. Contenido."
+    ],
+    [
+      "BOE-A-1991-6605",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-56",
+      "Artículo 56. Protección del medio ambiente."
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title3",
+      "art-38",
+      "Artículo 38. Entorno de los monumentos."
     ]
   ],
   "cinematograficos": [
@@ -53843,6 +55181,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-187",
       "Artículo 187. Modificación y revisión."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-120",
+      "Artículo 120. Prevención y detección del fracaso escola"
     ]
   ],
   "cinturones": [
@@ -54697,6 +56041,372 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-19",
       "Artículo 19. Funciones."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-121",
+      "Artículo 121. Bases y tipos de gravamen."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-122",
+      "Artículo 122. Período impositivo y devengo."
+    ],
+    [
+      "BOE-A-2025-18966",
+      "title5",
+      "art-21",
+      "Artículo 21. Ámbitos de actuación y funciones."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title1",
+      "art-1",
+      "Artículo 1. Objetivo y fines."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title1",
+      "art-3",
+      "Artículo 3. Ejercicio de la caza."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title1",
+      "art-4",
+      "Artículo 4. Promoción y comercialización de la caza."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title1",
+      "art-5",
+      "Artículo 5. Custodia de la pureza genética, calidad y g"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title2",
+      "art-9",
+      "Artículo 9. De la comercialización de piezas de caza."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title2",
+      "art-10",
+      "Artículo 10. De la captura y suelta de piezas de caza v"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title2",
+      "art-12",
+      "Artículo 12. Medidas de control y mejora del estado de "
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title2",
+      "art-13",
+      "Artículo 13. Conservación de los hábitats."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title2",
+      "art-14",
+      "Artículo 14. Prevención de enfermedades en las especies"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title2",
+      "art-15",
+      "Artículo 15. Agrupaciones de defensa sanitaria cinegéti"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-16",
+      "Artículo 16. Requisitos para cazar."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-22",
+      "Artículo 22. Modalidades de caza."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-23",
+      "Artículo 23. Suspensión o limitación del uso de medios "
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-24",
+      "Artículo 24. Responsabilidad en el ejercicio de la caza"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-25",
+      "Artículo 25. De la propiedad de las piezas de caza y de"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-27",
+      "Artículo 27. Prohibiciones para la protección de poblac"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-28",
+      "Artículo 28. Autorizaciones excepcionales para control "
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-29",
+      "Artículo 29. Calidad cinegética."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-30",
+      "Artículo 30. Clasificación y Áreas de Reserva."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-31",
+      "Artículo 31. Cotos de Caza."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-33",
+      "Artículo 33. Constitución y renovación de Cotos de Caza"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-34",
+      "Artículo 34. Cuartel de Caza Comercial en Cotos de Caza"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-35",
+      "Artículo 35. De los cuarteles comerciales de caza en zo"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-36",
+      "Artículo 36. Zonas Colectivas de Caza."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-39",
+      "Artículo 39. De los cotos sociales de caza."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-41",
+      "Artículo 41. Cotos de Caza y Zonas Colectivas de Caza c"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-42",
+      "Artículo 42. Terrenos cinegéticos en Áreas Protegidas."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-44",
+      "Artículo 44. Titulares profesionales cinegéticos y orga"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-45",
+      "Artículo 45. Derechos y obligaciones."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-46",
+      "Artículo 46. Suspensión de la actividad cinegética."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-47",
+      "Artículo 47. Anulación de la condición de Coto de Caza "
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-50",
+      "Artículo 50. Zonas de Seguridad."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title5",
+      "art-52",
+      "Artículo 52. Infraestructuras en terrenos cinegéticos."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title5",
+      "art-53",
+      "Artículo 53. Cerramientos cinegéticos y cerramientos es"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title5",
+      "art-54",
+      "Artículo 54. Autorizaciones y condiciones de los cerram"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title6",
+      "art-55",
+      "Artículo 55. Instrumentos de planificación del aprovech"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title6",
+      "art-56",
+      "Artículo 56. Planes de Ordenación Cinegética."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title6",
+      "art-58",
+      "Artículo 58. Órdenes Anuales de Vedas."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title6",
+      "art-59",
+      "Artículo 59. Memorias Anuales de Gestión."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title6",
+      "art-61",
+      "Artículo 61. Planes de Control Administrativo."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title7",
+      "art-63",
+      "Artículo 63. Las granjas cinegéticas."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title8",
+      "art-66",
+      "Artículo 66. Investigación, experimentación y colaborac"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title8",
+      "art-69",
+      "Artículo 69. Consejos de Caza."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title8",
+      "art-70",
+      "Artículo 70. Funciones de los Agentes de la Autoridad p"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title8",
+      "art-71",
+      "Artículo 71. Vigilancia y protección privada de Cotos d"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title9",
+      "art-73",
+      "Artículo 73. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title9",
+      "art-74",
+      "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title9",
+      "art-75",
+      "Artículo 75. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title9",
+      "art-76",
+      "Artículo 76. Sanción de las infracciones administrativa"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title9",
+      "art-78",
+      "Artículo 78. Responsabilidad de las infracciones."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title10",
+      "art-88",
+      "Artículo 88. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title10",
+      "art-91",
+      "Artículo 91. Autorización e inscripción en el Registro."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title2",
+      "art-21",
+      "Artículo 21. Integración de la planificación cinegética"
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title8",
+      "art-109",
+      "Artículo 109. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title8",
+      "art-111",
+      "Artículo 111. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title3",
+      "art-30",
+      "Artículo 30. Funciones de los cuerpos del grupo B."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title2",
+      "art-31",
+      "Artículo 31. Derechos y deberes de las personas propiet"
     ]
   ],
   "ciclismo": [
@@ -55151,6 +56861,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-2-bis",
       "Artículo 2 bis. Excepciones a la prohibición de tala."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title6",
+      "art-125",
+      "Artículo 125. Evaluación de los edificios e inspección "
     ]
   ],
   "cito": [
@@ -55263,6 +56979,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-11",
       "Artículo 11. La Oficina de cambio climático de Navarra."
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title2",
+      "art-8",
+      "Artículo 8. Naturaleza jurídica, competencias y funcion"
     ]
   ],
   "ciberresiliencia": [
@@ -55703,6 +57425,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-110",
       "Artículo 110. Modificación de la tasa por los permisos "
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-283",
+      "Artículo 283. Cuota tributaria de la tasa por inspecció"
     ]
   ],
   "cinca": [
@@ -56395,6 +58123,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-12",
       "Artículo 12. Derechos específicos en materia de investi"
+    ],
+    [
+      "BOE-A-2025-18966",
+      "title6",
+      "art-55",
+      "Artículo 55. Relación de servicios prestados por el Esp"
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title4",
+      "art-38",
+      "Artículo 38. Garantía de citas y coordinación de horari"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-210",
+      "Artículo 210. Deberes de las personas menores de edad e"
     ]
   ],
   "ciertamente": [
@@ -56501,6 +58247,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-58-septies",
       "Artículo 58 septies. Condicionantes del ejercicio de la"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title8",
+      "art-283",
+      "Artículo 283. Principios rectores de la actuación admin"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title8",
+      "art-298",
+      "Artículo 298. Sanción de las infracciones disciplinaria"
     ]
   ],
   "circense": [
@@ -57321,6 +59079,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title10",
       "art-93",
       "Artículo 93."
+    ],
+    [
+      "BOE-A-2020-12882",
+      "title4",
+      "art-14",
+      "Artículo 14. Creación y regulación de la Oficina de Sal"
     ]
   ],
   "circ": [
@@ -57517,6 +59281,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-12",
       "Artículo 12. Misión del Cuerpo General de la Policía Ca"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-66",
+      "Artículo 66. Principios de actuación en el marco educat"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-70",
+      "Artículo 70. Principios de actuación."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title2",
+      "art-20",
+      "Artículo 20. Garantía de los derechos de asociación y r"
     ]
   ],
   "ciberamenaza": [
@@ -58527,6 +60309,60 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title14",
       "art-226",
       "Artículo 226. Modificación del Decreto ley 1/2009 (Orde"
+    ]
+  ],
+  "cifrarse": [
+    [
+      "BOE-A-2013-2558",
+      "title3",
+      "art-24",
+      "Artículo 24. Cuantía."
+    ]
+  ],
+  "circunscribiendose": [
+    [
+      "BOE-A-2017-1373",
+      "title3",
+      "art-34",
+      "Artículo 34. Ámbito de aplicación."
+    ]
+  ],
+  "cirugias": [
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-55",
+      "Artículo 55. Derechos específicos de las personas trans"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-62",
+      "Artículo 62. Atención sanitaria a las personas trans."
+    ]
+  ],
+  "circunscribiendo": [
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-80",
+      "Artículo 80. Contenido."
+    ]
+  ],
+  "citaferesis": [
+    [
+      "BOE-A-2013-2253",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones."
+    ]
+  ],
+  "citarlas": [
+    [
+      "BOE-A-2018-806",
+      "title9",
+      "art-162",
+      "Artículo 162. La inspección urbanística."
     ]
   ]
 };

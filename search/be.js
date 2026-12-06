@@ -5791,6 +5791,24 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-10",
       "Artículo 10. Ámbito de actuación."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-56",
+      "Artículo 56. Promoción del ejercicio positivo de la par"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-198",
+      "Artículo 198. Causas de cese de la tutela de la diputac"
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "bellas": [
@@ -6333,6 +6351,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-27",
       "Artículo 27. Composición del Consejo Canario de Cultura"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-77",
+      "Artículo 77. Memoria histórica y democrática y visibili"
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-32",
+      "Artículo 32. Deducciones autonómicas a aplicar sobre la"
     ]
   ],
   "beneficas": [
@@ -6707,6 +6737,30 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title7",
       "art-68",
       "Artículo 68. De los bienes aprehendidos, incautados y d"
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title3",
+      "art-24",
+      "Artículo 24. Cuantía."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title3",
+      "art-25",
+      "Artículo 25. Creación, fijación y modificación de la cu"
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title3",
+      "art-32",
+      "Artículo 32. Revisión y actualización de las cuantías d"
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-72",
+      "Artículo 72. Tipos y cuotas tributarios."
     ]
   ],
   "benefico": [
@@ -6949,6 +7003,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-5",
       "Artículo 5. Recursos."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title5",
+      "art-105",
+      "Artículo 105. Disposición sobre los bienes de los patri"
     ]
   ],
   "becas": [
@@ -8579,6 +8639,72 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-25",
       "Artículo 25. Compatibilidad con otros tributos."
+    ],
+    [
+      "BOE-A-2001-3896",
+      "title5",
+      "art-20",
+      "Artículo 20. Prestaciones."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title2",
+      "art-7",
+      "Artículo 7. Concepto y hecho imponible."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title2",
+      "art-13",
+      "Artículo 13. Sujetos pasivos y responsables tributarios"
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title3",
+      "art-27",
+      "Artículo 27. Obligados principales y responsables del p"
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-65",
+      "Artículo 65. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2023-3125",
+      "title6",
+      "art-22",
+      "Artículo 22. Censo enfitéutico."
+    ],
+    [
+      "BOE-A-1991-6605",
+      "title3",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-58",
+      "Artículo 58. Medidas orientadas a promover un nivel bás"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-126",
+      "Artículo 126. Prevención y detección de la exclusión so"
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-34",
+      "Artículo 34. Entidades privadas y sociales."
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title2",
+      "art-11",
+      "Artículo 11. Zonificación y otros instrumentos de carac"
     ]
   ],
   "bebidas": [
@@ -9699,6 +9825,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-100",
       "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-2014-1368",
+      "title1",
+      "art-3-bis",
+      "Artículo 3 bis. Deducción por gastos de guardería."
     ]
   ],
   "beneficiarse": [
@@ -11149,6 +11281,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title7",
       "art-95",
       "Artículo 95. Sanciones."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title8",
+      "art-118",
+      "Artículo 118. Reparación del daño causado."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title9",
+      "art-165",
+      "Artículo 165. Muerte o extinción de las personas respon"
     ]
   ],
   "beneficencia": [
@@ -11791,6 +11935,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title7",
       "art-137",
       "Artículo 137."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-271",
+      "Artículo 271. Procedimientos de adopción internacional."
     ]
   ],
   "beneficia": [
@@ -12661,6 +12811,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-10",
       "Artículo 10. Controles."
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-44",
+      "Artículo 44. Hecho imponible."
     ]
   ],
   "beneficiados": [
@@ -12837,6 +12993,36 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title6",
       "art-117",
       "Artículo 117. La financiación universitaria."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title2",
+      "art-13",
+      "Artículo 13. Sujetos pasivos y responsables tributarios"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-133",
+      "Artículo 133. Supuestos expropiatorios."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-39",
+      "Artículo 39. Reducciones propias de la Comunidad Autóno"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title6",
+      "art-131",
+      "Artículo 131. Desarrollo de las actuaciones de reforma "
+    ],
+    [
+      "BOE-A-2018-806",
+      "title7",
+      "art-132",
+      "Artículo 132. Supuestos expropiatorios."
     ]
   ],
   "beneficiadas": [
@@ -12977,6 +13163,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-109",
       "Artículo 109. Legitimación de las expropiaciones."
+    ],
+    [
+      "BOE-A-1991-6605",
+      "title3",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title7",
+      "art-140",
+      "Artículo 140. Pago del justiprecio y valoración de bien"
     ]
   ],
   "benefactores": [
@@ -13113,6 +13311,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-33",
       "Artículo 33. Reducción de los residuos alimentarios."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-71",
+      "Artículo 71. Exenciones."
     ]
   ],
   "beca": [
@@ -13901,6 +14105,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-69",
       "Artículo 69. Los becarios de investigación."
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title4",
+      "art-33",
+      "Artículo 33. Contrato programa para enseñanzas no oblig"
     ]
   ],
   "becarios": [
@@ -14265,6 +14475,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title6",
       "art-61",
       "Artículo 61. Tipos tributarios."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-72",
+      "Artículo 72. Tipos y cuotas tributarios."
     ]
   ],
   "belicismo": [
@@ -14445,6 +14661,36 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-21",
       "Artículo 21. Marco legal."
+    ],
+    [
+      "BOE-A-2001-3896",
+      "title5",
+      "art-40",
+      "Artículo 40. Sanciones."
+    ],
+    [
+      "BOE-A-2011-2752",
+      "title14",
+      "art-88",
+      "Artículo 88. Sanciones."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-87",
+      "Artículo 87. Actuaciones en relación con la movilidad u"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-232",
+      "Artículo 232. Cese del acogimiento familiar."
+    ],
+    [
+      "BOE-A-1999-12089",
+      "title5",
+      "art-61",
+      "Artículo 61. Determinación de las sanciones."
     ]
   ],
   "beneficiosas": [
@@ -14639,6 +14885,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-59",
       "Artículo 59. Reducción en el precio de los bienes o ser"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-69",
+      "Artículo 69. Programas educativos para la promoción del"
     ]
   ],
   "belleza": [
@@ -14731,6 +14983,54 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title15",
       "art-239",
       "Artículo 239. Modificación de la Ley 16/2015 en relació"
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title5",
+      "art-54",
+      "Artículo 54. Puesta en valor de los servicios de los ec"
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title4",
+      "art-41",
+      "Artículo 41. Parques naturales."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title4",
+      "art-45",
+      "Artículo 45. Monumentos naturales."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title4",
+      "art-61",
+      "Artículo 61. Áreas naturales a incluir en la Red."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-92",
+      "Artículo 92. Publicidad dirigida a personas menores."
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title3",
+      "art-17",
+      "Artículo 17. Parques Naturales."
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title3",
+      "art-19",
+      "Artículo 19. Monumentos Naturales."
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title3",
+      "art-25",
+      "Artículo 25. Árboles Singulares."
     ]
   ],
   "becario": [
@@ -14909,6 +15209,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-11",
       "Artículo 11. Documentación a presentar."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-32",
+      "Artículo 32. Deducciones autonómicas a aplicar sobre la"
     ]
   ],
   "bellezas": [
@@ -14959,6 +15265,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-58",
+      "Artículo 58. Protección del paisaje."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-68",
+      "Artículo 68. Normas de aplicación directa."
     ]
   ],
   "beneficiaren": [
@@ -15337,6 +15655,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-44",
       "Artículo 44. Derecho a la prevención, la protección y l"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-196",
+      "Artículo 196. Consecuencias de la asunción de la tutela"
     ]
   ],
   "beneficiase": [
@@ -15727,6 +16051,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-81",
       "Art. 81."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-105",
+      "Artículo 105. Cuota tributaria."
     ]
   ],
   "beneficiencia": [
@@ -16217,6 +16547,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title6",
       "art-63",
       "Artículo 63. Infracciones graves."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title10",
+      "art-116",
+      "Artículo 116. Infracciones muy graves."
     ]
   ],
   "benissanet": [
@@ -16319,6 +16655,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas que deben reunir las ex"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-27",
+      "Artículo 27. Prohibiciones para la protección de poblac"
     ]
   ],
   "beneficiarlos": [
@@ -16409,6 +16751,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-127",
       "Artículo 127. Tarifas."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-350",
+      "Artículo 350. Cuota tributaria."
     ]
   ],
   "becerros": [
@@ -17365,6 +17713,26 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-49",
       "Artículo 49. El profesorado lector."
+    ]
+  ],
+  "bebe": [
+    [
+      "BOE-A-2024-4784",
+      "title2",
+      "art-17",
+      "Artículo 17. Deber de comunicación cualificado."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-105",
+      "Artículo 105. Prevención y detección de trastornos del "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-178",
+      "Artículo 178. Intervención desde los servicios sociales"
     ]
   ]
 };

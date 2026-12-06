@@ -395,6 +395,12 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title2",
       "art-100",
       "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-44",
+      "Artículo 44. Cuota tributaria."
     ]
   ],
   "zanja": [
@@ -981,6 +987,14 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title5",
       "art-30",
       "Artículo 30. Tipificación."
+    ]
+  ],
+  "zai": [
+    [
+      "BOE-A-1998-20256",
+      "title3",
+      "art-56-quinquies",
+      "Artículo 56 quinquies. Zonificación de la Red Natura 20"
     ]
   ]
 };

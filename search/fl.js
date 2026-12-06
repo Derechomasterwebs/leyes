@@ -1759,6 +1759,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-58-septies",
       "Artículo 58 septies. Condicionantes del ejercicio de la"
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-117",
+      "Artículo 117. Cuota tributaria."
     ]
   ],
   "flote": [
@@ -4643,6 +4649,36 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-43",
       "Artículo 43. Plan Estratégico de Atención a la Diversid"
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title4",
+      "art-34",
+      "Artículo 34. Plan de acción de apoyo a las empresas des"
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title4",
+      "art-46",
+      "Artículo 46. Acciones sobre los usos del tiempo."
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title4",
+      "art-41",
+      "Artículo 41. La atención social y servicios en materia "
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title5",
+      "art-48",
+      "Artículo 48. Creación y mantenimiento del empleo en el "
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title8",
+      "art-101",
+      "Artículo 101. Reducciones de jornada."
     ]
   ],
   "flora": [
@@ -6431,6 +6467,30 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title10",
       "art-197",
       "Artículo 197. Modificación del texto refundido de la le"
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title2",
+      "art-9",
+      "Artículo 9. Autorización de actuaciones que supongan da"
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title4",
+      "art-54",
+      "Artículo 54. Zonas sensibles. Definición."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title5",
+      "art-64",
+      "Artículo 64. Régimen general de protección."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title3",
+      "art-30",
+      "Artículo 30. Funciones de los cuerpos del grupo B."
     ]
   ],
   "flujo": [
@@ -7719,6 +7779,42 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del texto refundido de la legi"
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title2",
+      "art-7",
+      "Artículo 7. Demandas ambientales en la planificación hi"
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title4",
+      "art-40",
+      "Artículo 40. Categorías de espacios naturales protegido"
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title4",
+      "art-44",
+      "Artículo 44. Reservas fluviales."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title4",
+      "art-48",
+      "Artículo 48. Zonas periféricas de protección."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title8",
+      "art-109",
+      "Artículo 109. Infracciones graves."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title3",
+      "art-105",
+      "Artículo 105. Cooperativas marítimas, fluviales o lacus"
     ]
   ],
   "fletamento": [
@@ -9609,6 +9705,30 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-44",
       "Artículo 44. Necesidades específicas de apoyo educativo"
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title4",
+      "art-46",
+      "Artículo 46. Acciones sobre los usos del tiempo."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-57",
+      "Artículo 57. Promoción de la coparentalidad y de la con"
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-15683",
+      "title1",
+      "art-12",
+      "Artículo 12. Entornos de experimentación regulatoria."
     ]
   ],
   "fluye": [
@@ -10287,6 +10407,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-123-9",
       "Artículo 123-9. Vivienda."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-211",
+      "Artículo 211. Profesional de referencia."
     ]
   ],
   "flexibilizarse": [
@@ -10331,6 +10457,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-5-2002-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 5/200"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-236",
+      "Artículo 236. Programas de acogimiento residencial de c"
     ]
   ],
   "fluorados": [
@@ -11295,6 +11427,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-90",
       "Artículo 90. Servicios de las empresas concesionarias d"
+    ],
+    [
+      "BOE-A-1991-6605",
+      "title3",
+      "art-20-bis",
+      "Artículo 20 bis."
     ]
   ],
   "flamenco": [
@@ -12607,6 +12745,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-7",
       "Artículo 7. Empresas de alquiler de motos náuticas por "
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-20",
+      "Artículo 20. Uso de armas."
     ]
   ],
   "fli": [

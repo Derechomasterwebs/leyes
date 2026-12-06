@@ -5629,6 +5629,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title7",
       "art-79",
       "Artículo 79. Información y transmisión del conocimiento"
+    ],
+    [
+      "BOE-A-2014-11992",
+      "title4",
+      "art-52",
+      "Artículo 52. Uso de la tarjeta de estacionamiento y de "
     ]
   ],
   "utiles": [
@@ -15545,6 +15551,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title6",
       "art-187",
       "Artículo 187. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2006-3158",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación."
     ]
   ],
   "utensilios": [
@@ -16283,6 +16295,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-12",
       "Artículo 12. Información de bienes, productos y servici"
+    ],
+    [
+      "BOE-A-2014-11992",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title5",
+      "art-64",
+      "Artículo 64. Código de buen gobierno."
     ]
   ],
   "utiliza": [
@@ -17405,6 +17429,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title6",
       "art-39-bis",
       "Artículo 39 bis."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-83",
+      "Artículo 83. Instalaciones deportivas."
     ]
   ],
   "utilidades": [
@@ -17605,6 +17635,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title7",
       "art-561-6",
       "Artículo 561-6. Frutos y mejoras."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-144",
+      "Artículo 144. Reparcelación en régimen de propiedad hor"
     ]
   ],
   "utilizable": [
@@ -18427,6 +18463,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-35",
       "Artículo 35. Requisitos de los locales."
+    ],
+    [
+      "BOE-A-2002-18103",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de artesanía."
     ]
   ],
   "uterinos": [
@@ -18507,6 +18549,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-30",
       "Artículo 30. Normativa de funcionamiento interno."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title2",
+      "art-13",
+      "Artículo 13. Conservación de los hábitats."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title9",
+      "art-73",
+      "Artículo 73. Infracciones leves."
     ]
   ],
   "utillajes": [

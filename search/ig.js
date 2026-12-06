@@ -4249,6 +4249,42 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title4",
       "art-133",
       "Artículo 133. Género y sociedad de la información."
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidades."
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title4",
+      "art-51",
+      "Artículo 51. Cooperación al desarrollo y fomento de la "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-57",
+      "Artículo 57. Promoción de la coparentalidad y de la con"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-53",
+      "Artículo 53. Derecho a los tratamientos ofertados en la"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-90",
+      "Artículo 90. Fomento de la autorregulación de los medio"
+    ],
+    [
+      "BOE-A-2012-877",
+      "title3",
+      "art-97",
+      "Artículo 97. Cooperativas de viviendas. Concepto y cara"
     ]
   ],
   "iglesia": [
@@ -4731,6 +4767,18 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title6",
       "art-73",
       "Artículo 73. Autorización previa para intervenciones en"
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title1",
+      "art-3",
+      "Artículo 3. Otros sujetos del Patrimonio Histórico y Cu"
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title1",
+      "art-4",
+      "Artículo 4. Instituciones consultivas y órganos asesore"
     ]
   ],
   "ignorancia": [
@@ -4835,6 +4883,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title4",
       "art-147",
       "Artículo 147. Circunstancias atenuantes."
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title2",
+      "art-14",
+      "Artículo 14. Efectos de la inscripción."
     ]
   ],
   "igualitaria": [
@@ -5029,6 +5083,18 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-7",
       "Artículo 7. El alumnado."
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title4",
+      "art-51",
+      "Artículo 51. Cooperación al desarrollo y fomento de la "
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-86",
+      "Artículo 86. Igualdad de trato y no discriminación en l"
     ]
   ],
   "igc": [
@@ -5333,6 +5399,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title6",
+      "art-121",
+      "Artículo 121. Recepción de las obras de urbanización."
     ]
   ],
   "iguala": [
@@ -5721,6 +5793,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
       "Artículo primero. Modificación del articulado de la Ley"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-33",
+      "Artículo 33. Constitución y renovación de Cotos de Caza"
     ]
   ],
   "ignorarse": [
@@ -5977,6 +6055,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-10",
       "Artículo 10. Educación."
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title4",
+      "art-30",
+      "Artículo 30. Deportes."
     ]
   ],
   "igualitarias": [
@@ -6843,6 +6927,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-621-28",
       "Artículo 621-29. Notificación y conocimiento de la falt"
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title8",
+      "art-127",
+      "Artículo 127. Infracciones graves."
     ]
   ],
   "igic": [

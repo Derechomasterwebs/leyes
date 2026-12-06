@@ -301,6 +301,30 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-68",
       "Artículo 68."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title5",
+      "art-69-bis",
+      "Artículo 69 bis. Medidas de protección sanitaria."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-177",
+      "Artículo 177. Indicadores de riesgo."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-259",
+      "Artículo 259. Requisitos de idoneidad."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-62",
+      "Artículo 62. Atención sanitaria a las personas trans."
     ]
   ],
   "epoca": [
@@ -645,6 +669,36 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title4",
       "art-58-septies",
       "Artículo 58 septies. Condicionantes del ejercicio de la"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-27",
+      "Artículo 27. Prohibiciones para la protección de poblac"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-34",
+      "Artículo 34. Cuartel de Caza Comercial en Cotos de Caza"
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title2",
+      "art-30",
+      "Artículo 30. Garantía del derecho a la cultura, el ocio"
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title2",
+      "art-8",
+      "Artículo 8. Contenido del expediente."
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title3",
+      "art-46",
+      "Artículo 46. Usos incompatibles."
     ]
   ],
   "epidemiologica": [
@@ -1187,6 +1241,36 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-18",
       "Artículo 18. Condiciones sanitarias de los perros de as"
+    ],
+    [
+      "BOE-A-2001-3896",
+      "title5",
+      "art-26",
+      "Artículo 26. Funciones."
+    ],
+    [
+      "BOE-A-2001-3896",
+      "title5",
+      "art-27",
+      "Artículo 27. Salud Pública."
+    ],
+    [
+      "BOE-A-2001-3896",
+      "title6",
+      "art-50",
+      "Artículo 50. De la Atención Especializada."
+    ],
+    [
+      "BOE-A-2020-12882",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2020-12882",
+      "title3",
+      "art-12",
+      "Artículo 12. Recogida de información y coordinación asi"
     ]
   ],
   "epigrafes": [
@@ -3311,6 +3395,60 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title4",
       "art-58-septies",
       "Artículo 58 septies. Condicionantes del ejercicio de la"
+    ],
+    [
+      "BOE-A-2014-1368",
+      "title1",
+      "art-12-ter",
+      "Artículo 12 ter. Deducción por adquisición o rehabilita"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title2",
+      "art-12",
+      "Artículo 12. Medidas de control y mejora del estado de "
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title2",
+      "art-13",
+      "Artículo 13. Conservación de los hábitats."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-27",
+      "Artículo 27. Prohibiciones para la protección de poblac"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-46",
+      "Artículo 46. Suspensión de la actividad cinegética."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title6",
+      "art-58",
+      "Artículo 58. Órdenes Anuales de Vedas."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title4",
+      "art-46",
+      "Artículo 46. La prevención en el ámbito familiar."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-58-bis",
+      "Artículo 58 bis. Adquisición de la vivienda habitual."
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title3",
+      "art-33",
+      "Artículo 33. Criterios de intervención en inmuebles."
     ]
   ],
   "epidemiologicas": [
@@ -3681,6 +3819,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-10",
       "Artículo 10. Actuaciones de la Administración sanitaria"
+    ],
+    [
+      "BOE-A-2001-3896",
+      "title6",
+      "art-44",
+      "Artículo 44. Áreas de Salud."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-39",
+      "Artículo 39. Investigación."
     ]
   ],
   "epizootias": [
@@ -3977,6 +4127,66 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-6",
       "Artículo 6. El Servicio de Intervención Rápida."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title2",
+      "art-12",
+      "Artículo 12. Medidas de control y mejora del estado de "
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title2",
+      "art-14",
+      "Artículo 14. Prevención de enfermedades en las especies"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-27",
+      "Artículo 27. Prohibiciones para la protección de poblac"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-28",
+      "Artículo 28. Autorizaciones excepcionales para control "
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-46",
+      "Artículo 46. Suspensión de la actividad cinegética."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title8",
+      "art-70",
+      "Artículo 70. Funciones de los Agentes de la Autoridad p"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title9",
+      "art-75",
+      "Artículo 75. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title5",
+      "art-69-bis",
+      "Artículo 69 bis. Medidas de protección sanitaria."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title8",
+      "art-109",
+      "Artículo 109. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title8",
+      "art-111",
+      "Artículo 111. Infracciones leves."
     ]
   ],
   "episiotomia": [
@@ -4139,6 +4349,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title5",
       "art-102",
       "Artículo 102. Definición y concepto."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-177",
+      "Artículo 177. Indicadores de riesgo."
     ]
   ],
   "epidemiologia": [
@@ -4335,6 +4551,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-4",
       "Artículo 4. Estudios sistemáticos."
+    ],
+    [
+      "BOE-A-2001-3896",
+      "title6",
+      "art-51",
+      "Artículo 51. De la Atención Sanitaria Urgente."
     ]
   ],
   "epresa": [
@@ -4735,6 +4957,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-6",
       "Artículo 6. Funcionamiento de los centros de limpieza y"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title2",
+      "art-14",
+      "Artículo 14. Prevención de enfermedades en las especies"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title9",
+      "art-75",
+      "Artículo 75. Infracciones muy graves."
     ]
   ],
   "epizootico": [

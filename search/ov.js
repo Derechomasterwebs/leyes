@@ -765,6 +765,30 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title2",
       "art-123",
       "Artículo 123. Modificación de la tasa por actividades d"
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-101",
+      "Artículo 101. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-280",
+      "Artículo 280. Hecho imponible."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-283",
+      "Artículo 283. Cuota tributaria de la tasa por inspecció"
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-285",
+      "Artículo 285. Costes por suplidos."
     ]
   ],
   "ovalos": [
@@ -1037,6 +1061,42 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title2",
       "art-5",
       "Artículo 5. Ámbito territorial de los colegios."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-33",
+      "Artículo 33. Formación inicial y permanente del profeso"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-40",
+      "Artículo 40. Garantía de los derechos en el ámbito univ"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-41",
+      "Artículo 41. Obligaciones de la administración universi"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-42",
+      "Artículo 42. Formación y docencia en la Universidad de "
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-43",
+      "Artículo 43. Investigación en la Universidad de Oviedo."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-44",
+      "Artículo 44. Cátedra Interdisciplinar de la Diversidad "
     ]
   ],
   "overa": [
@@ -1497,6 +1557,18 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-280",
+      "Artículo 280. Hecho imponible."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-286",
+      "Artículo 286. Cuota tributaria de la tasa por controles"
     ]
   ],
   "ovejas": [

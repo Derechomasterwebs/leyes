@@ -3741,6 +3741,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-174",
       "Artículo 174. Modificación de la legislación en materia"
+    ],
+    [
+      "BOE-A-2017-1373",
+      "title2",
+      "art-17",
+      "Artículo 17. Información sobre convenios, encomiendas y"
     ]
   ],
   "tarifario": [
@@ -4295,6 +4301,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title10",
       "art-201",
       "Artículo 201. Modificación de la Ley 21/2015 (Financiac"
+    ],
+    [
+      "BOE-A-2006-3158",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2006-3158",
+      "title2",
+      "art-9",
+      "Artículo 9. Contenido."
+    ],
+    [
+      "BOE-A-2006-3158",
+      "title2",
+      "art-17",
+      "Artículo 17. Planes coordinados de servicios."
     ]
   ],
   "tasa": [
@@ -6587,6 +6611,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title9",
       "art-69",
       "Artículo 69. Normas procedimentales relativas a la apli"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title9",
+      "art-162",
+      "Artículo 162. La inspección urbanística."
     ]
   ],
   "tareas": [
@@ -8277,6 +8307,42 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-65",
       "Artículo 65. Medidas para el reconocimiento y la protec"
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title5",
+      "art-59",
+      "Artículo 59. Infracciones."
+    ],
+    [
+      "BOE-A-2011-2752",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos de las personas profesionales de "
+    ],
+    [
+      "BOE-A-2023-3125",
+      "title3",
+      "art-8",
+      "Artículo 8. Partenariados público-comunitarios."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-168",
+      "Artículo 168. Características del sistema de cooperació"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title9",
+      "art-172",
+      "Artículo 172. Información en las obras y obstaculizació"
+    ],
+    [
+      "BOE-A-2012-877",
+      "title5",
+      "art-115",
+      "Artículo 115. Interés público de la cooperación. Princi"
     ]
   ],
   "taquillas": [
@@ -9229,6 +9295,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title10",
       "art-197",
       "Artículo 197. Modificación del texto refundido de la le"
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-9",
+      "Artículo 9. Características de las modalidades."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title8",
+      "art-297",
+      "Artículo 297. Hechos constitutivos de infracción discip"
+    ],
+    [
+      "BOE-A-2012-10756",
+      "title1",
+      "art-15",
+      "Artículo 15. Exención de guardias para mayores de 55 añ"
+    ],
+    [
+      "BOE-A-1987-4255",
+      "title6",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "tacita": [
@@ -9831,6 +9921,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-140",
       "Artículo 140. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-11992",
+      "title7",
+      "art-73",
+      "Artículo 73. Interesados."
     ]
   ],
   "tablon": [
@@ -12901,6 +12997,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-17",
       "Artículo 17. Del destino de las sanciones impuestas."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title4",
+      "art-49",
+      "Artículo 49. Actuaciones preventivas en el ámbito sanit"
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-23",
+      "Artículo 23. Plan de actuaciones contra el tabaquismo."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title3",
+      "art-42",
+      "Artículo 42. Competencias del Gobierno de las Illes Bal"
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title3",
+      "art-43",
+      "Artículo 43. Competencias de la consejería competente e"
     ]
   ],
   "taxis": [
@@ -13065,6 +13185,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-29",
       "Artículo 29. Fomento de la cooperación."
+    ],
+    [
+      "BOE-A-2014-11992",
+      "title3",
+      "art-21",
+      "Artículo 21. Plan de implantación de la accesibilidad e"
     ]
   ],
   "tabaquica": [
@@ -14037,6 +14163,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-11-bis",
       "Artículo 11 bis."
+    ],
+    [
+      "BOE-A-2006-3158",
+      "title2",
+      "art-19",
+      "Artículo 19. Planes de movilidad."
+    ],
+    [
+      "BOE-A-1991-6605",
+      "title3",
+      "art-21-bis",
+      "Artículo 21 bis."
     ]
   ],
   "tardar": [
@@ -15995,6 +16133,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-122",
       "Artículo 122. Modificación de la tasa por autorizacione"
+    ],
+    [
+      "BOE-A-2017-1373",
+      "title2",
+      "art-16",
+      "Artículo 16. Información sobre contratación pública."
     ]
   ],
   "tasadora": [
@@ -16287,6 +16431,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-19",
       "Artículo 19. Aprobación y efectos."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-178",
+      "Artículo 178. Procedimiento de tasación conjunta."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title7",
+      "art-135",
+      "Artículo 135. Tramitación del procedimiento de tasación"
     ]
   ],
   "tarifa": [
@@ -17601,6 +17757,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-35",
       "Artículo 35. Justificación de las subvenciones públicas"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title2",
+      "art-24",
+      "Artículo 24. Definición y determinación del aprovechami"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-47",
+      "Artículo 47. Contenido de los estudios económicos del p"
     ]
   ],
   "talonarios": [
@@ -20677,6 +20845,42 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-75",
       "Artículo 75. Modificación del artículo 215 del texto re"
+    ],
+    [
+      "BOE-A-1991-6605",
+      "title4",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-229",
+      "Artículo 229. Autorizaciones de usos, construcciones, i"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title7",
+      "art-270",
+      "Artículo 270. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title8",
+      "art-146",
+      "Artículo 146. Actos sujetos a licencia urbanística muni"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title8",
+      "art-148",
+      "Artículo 148. Actos sujetos a comunicación previa."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title9",
+      "art-168",
+      "Artículo 168. Actos con incidencia en bienes o espacios"
     ]
   ],
   "tampones": [
@@ -21395,6 +21599,54 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-26",
       "Artículo 26. Clases."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-348",
+      "Artículo 348. Hecho imponible."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-350",
+      "Artículo 350. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-3",
+      "Artículo 3. Municipios con tradición."
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-5",
+      "Artículo 5. Autorización."
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-6",
+      "Artículo 6. Documentación para la autorización de un es"
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-12",
+      "Artículo 12. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-13",
+      "Artículo 13. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-15",
+      "Artículo 15. Sanciones."
     ]
   ],
   "tarjeta": [
@@ -24733,6 +24985,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-14",
       "Artículo 14. Recursos humanos del sistema público de cu"
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title5",
+      "art-48",
+      "Artículo 48. Creación y mantenimiento del empleo en el "
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title5",
+      "art-56",
+      "Artículo 56. Apoyo a la bioeconomía."
+    ],
+    [
+      "BOE-A-2026-15683",
+      "title1",
+      "art-32",
+      "Artículo 32. Programa autonómico de cofinanciación para"
     ]
   ],
   "tamanos": [
@@ -25831,6 +26101,60 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-76",
       "Artículo 76. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2023-3125",
+      "title6",
+      "art-21",
+      "Artículo 21. Ámbitos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2006-3158",
+      "title4",
+      "art-38",
+      "Artículo 38. Título habilitante y condiciones de presta"
+    ],
+    [
+      "BOE-A-2006-3158",
+      "title5",
+      "art-40",
+      "Artículo 40. Régimen jurídico de las licencias de autot"
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title4",
+      "art-35",
+      "Artículo 35. Tanteo y retracto."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-69",
+      "Artículo 69. Otras determinaciones del Plan General de "
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-202",
+      "Artículo 202. Bienes que integran el patrimonio municip"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-205",
+      "Artículo 205. Reservas de terrenos."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-215",
+      "Artículo 215. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-216",
+      "Artículo 216. Procedimiento."
     ]
   ],
   "tangible": [
@@ -26969,6 +27293,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-43",
       "Artículo 43. Órganos competentes."
+    ],
+    [
+      "BOE-A-2006-3158",
+      "title2",
+      "art-19",
+      "Artículo 19. Planes de movilidad."
+    ],
+    [
+      "BOE-A-2021-1859",
+      "title2",
+      "art-100",
+      "Artículo 100."
     ]
   ],
   "tardia": [
@@ -27145,6 +27481,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-44",
       "Artículo 44. Necesidades específicas de apoyo educativo"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title3",
+      "art-33",
+      "Artículo 33. Derecho a la educación."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-105",
+      "Artículo 105. Prevención y detección de trastornos del "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-236",
+      "Artículo 236. Programas de acogimiento residencial de c"
     ]
   ],
   "tacha": [
@@ -27701,6 +28055,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-4",
       "Artículo 4. Del ejercicio de la potestad de planeamient"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title3",
+      "art-49",
+      "Artículo 49. Régimen del suelo rústico de especial prot"
     ]
   ],
   "tasan": [
@@ -28271,6 +28631,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-29",
       "Artículo 29. Obligaciones."
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-53",
+      "Artículo 53. Cuota del canon para usos domésticos y asi"
     ]
   ],
   "tarifarios": [
@@ -28503,6 +28869,36 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-5",
       "Artículo 5. Medidas de fomento y protección en el ámbit"
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-5",
+      "Artículo 5. Autorización."
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-6",
+      "Artículo 6. Documentación para la autorización de un es"
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-8",
+      "Artículo 8. Funciones de los organizadores y controlado"
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-15",
+      "Artículo 15. Sanciones."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title1",
+      "art-6",
+      "Artículo 6. Protección de los menores."
     ]
   ],
   "tapa": [
@@ -28645,6 +29041,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-25",
       "Artículo 25. Normas particulares de la zona de dominio "
+    ],
+    [
+      "BOE-A-1991-6605",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1991-6605",
+      "title4",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "talar": [
@@ -28899,6 +29307,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-68",
+      "Artículo 68. Red de centros educativos y acceso a la ed"
     ]
   ],
   "tantum": [
@@ -29059,6 +29473,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-180",
+      "Artículo 180. Sujetos pasivos."
     ]
   ],
   "tallo": [
@@ -29539,6 +29959,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-87",
       "Artículo 87. Bienes arqueológicos de interés cultural."
+    ],
+    [
+      "BOE-A-2014-11992",
+      "title3",
+      "art-29",
+      "Artículo 29. Definiciones."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title3",
+      "art-26",
+      "Artículo 26. Derecho a ser oída y escuchada."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title10",
+      "art-312",
+      "Artículo 312. Formación específica en materia de infanc"
     ]
   ],
   "tangibles": [
@@ -30425,6 +30863,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-117",
       "Artículo 117. La financiación universitaria."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-63",
+      "Artículo 63. Base imponible."
     ]
   ],
   "tasarse": [
@@ -30753,6 +31197,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title8",
       "art-77",
       "Artículo 77. Infracciones graves."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-224",
+      "Artículo 224. Trato preferente en el ámbito de la educa"
     ]
   ],
   "tacitas": [
@@ -31101,6 +31551,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-6",
       "Artículo 6. Autorización para la instalación de sistema"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title2",
+      "art-13",
+      "Artículo 13. Conservación de los hábitats."
     ]
   ],
   "taurino": [
@@ -31211,6 +31667,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title8",
       "art-95",
       "Artículo 95. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-6",
+      "Artículo 6. Documentación para la autorización de un es"
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-10",
+      "Artículo 10. Prohibiciones."
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-12",
+      "Artículo 12. Infracciones muy graves."
     ]
   ],
   "tampon": [
@@ -32533,6 +33007,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title11",
+      "art-157",
+      "Artículo 157. Unidades electorales."
     ]
   ],
   "tablestacados": [
@@ -32767,6 +33247,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-51",
       "Artículo 51. Medidas respecto a las sustancias priorita"
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y siglas."
     ]
   ],
   "tariamente": [
@@ -32989,6 +33475,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-103",
       "Artículo 103. Modificación del capítulo V del título XX"
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-61",
+      "Artículo 61. Tarifas."
     ]
   ],
   "taludes": [
@@ -33337,6 +33829,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-8",
       "Artículo 8. Seguridad en caso de incendio."
+    ],
+    [
+      "BOE-A-2014-11992",
+      "title3",
+      "art-29",
+      "Artículo 29. Definiciones."
+    ],
+    [
+      "BOE-A-2014-11992",
+      "title3",
+      "art-33",
+      "Artículo 33. Accesibilidad en la comunicación en la rel"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title2",
+      "art-13",
+      "Artículo 13. Principios de actuación."
     ]
   ],
   "tactica": [
@@ -33867,6 +34377,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-426-26",
       "Artículo 426-26. Facultades del fiduciario."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title8",
+      "art-146",
+      "Artículo 146. Actos sujetos a licencia urbanística muni"
     ]
   ],
   "tablero": [
@@ -34105,6 +34621,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-7",
       "Artículo 7. Transporte y eliminación de material de rie"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title7",
+      "art-64",
+      "Artículo 64. Talleres de taxidermia."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title9",
+      "art-74",
+      "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title5",
+      "art-66",
+      "Artículo 66. Infracciones."
     ]
   ],
   "taquigrafia": [
@@ -35683,6 +36217,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-167-sexies",
       "Artículo 167 sexies. Obligaciones e incompatibilidades "
+    ],
+    [
+      "BOE-A-2018-806",
+      "title8",
+      "art-158-decies",
+      "Artículo 158 decies. Obligaciones de las entidades priv"
     ]
   ],
   "tanteadas": [
@@ -35835,6 +36375,38 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-18",
       "Artículo 18. Prohibiciones."
+    ]
+  ],
+  "tarifa1": [
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-265",
+      "Artículo 265. Cuota tributaria."
+    ]
+  ],
+  "tartrectomias": [
+    [
+      "BOE-A-2020-12882",
+      "title2",
+      "art-9",
+      "Artículo 9. Servicios incluidos en el Programa de atenc"
+    ]
+  ],
+  "taxidermias": [
+    [
+      "BOE-A-2015-6877",
+      "title2",
+      "art-11",
+      "Artículo 11. Traslado de las piezas de caza mayor muert"
+    ]
+  ],
+  "taxidermista": [
+    [
+      "BOE-A-1999-16378",
+      "title5",
+      "art-85",
+      "Artículo 85. Apropiación de cadáveres o restos de fauna"
     ]
   ]
 };

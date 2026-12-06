@@ -2453,6 +2453,18 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title2",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title6",
+      "art-139",
+      "Artículo 139. Actuaciones de prevención de la violencia"
+    ],
+    [
+      "BOE-A-2026-15683",
+      "title9",
+      "art-133",
+      "Artículo 133. Modificación del Decreto 10/2021, de 22 d"
     ]
   ],
   "bloqueada": [
@@ -3407,6 +3419,18 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title4",
       "art-33",
       "Artículo 33. Infracciones."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-91",
+      "Artículo 91. Obligaciones impuestas a los medios de com"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-55",
+      "Artículo 55. Derechos específicos de las personas trans"
     ]
   ],
   "bloque": [
@@ -4689,6 +4713,18 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-20",
+      "Artículo 20. Uso de armas."
     ]
   ],
   "blandas": [
@@ -4759,6 +4795,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "art-11",
       "Artículo 11. Mezclas de tipos de vinos."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-26",
+      "Artículo 26. Medios prohibidos de caza y de control de "
     ]
   ],
   "bloquearan": [

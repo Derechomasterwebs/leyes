@@ -421,6 +421,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title10",
       "art-64",
       "Artículo 64. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title4",
+      "art-46",
+      "Artículo 46. Transporte sensible a la demanda."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-84",
+      "Artículo 84. Actuaciones para la promoción del derecho "
+    ],
+    [
+      "BOE-A-2026-23274",
+      "title2",
+      "art-4",
+      "Artículo 4. Clasificación de Bienes de Interés Turístic"
     ]
   ],
   "rural": [
@@ -2445,6 +2463,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-6",
       "Artículo 6. Vocales."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-29",
+      "Artículo 29. Convocatoria."
     ]
   ],
   "rubrica": [
@@ -4269,6 +4293,450 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-7",
       "Artículo 7. Urbanización de las parcelas objeto de las "
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-44",
+      "Artículo 44. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-392",
+      "Artículo 392. Cuota tributaria."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title4",
+      "art-53",
+      "Artículo 53. Relación con el planeamiento del suelo."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title6",
+      "art-93",
+      "Artículo 93. Efectos en estudios de impacto y normas de"
+    ],
+    [
+      "BOE-A-1991-6605",
+      "title4",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title2",
+      "art-11",
+      "Artículo 11. Objeto, funciones, contenido y documentaci"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title2",
+      "art-14",
+      "Artículo 14. Objeto, funciones, contenido y documentaci"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title2",
+      "art-15",
+      "Artículo 15. Ámbito, procedimiento de elaboración y apr"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title3",
+      "art-34",
+      "Artículo 34. Las clases de suelo y su clasificación."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title3",
+      "art-35",
+      "Artículo 35. Clasificación del suelo en los municipios "
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title3",
+      "art-43",
+      "Artículo 43. Derechos en el suelo urbanizable."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title3",
+      "art-46",
+      "Artículo 46. Suelo rústico."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title3",
+      "art-47",
+      "Artículo 47. Derechos de los propietarios de suelo rúst"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title3",
+      "art-48",
+      "Artículo 48. Limitaciones de los propietarios en suelo "
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title3",
+      "art-49",
+      "Artículo 49. Régimen del suelo rústico de especial prot"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title3",
+      "art-50",
+      "Artículo 50. Régimen del suelo rústico de protección or"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title3",
+      "art-51",
+      "Artículo 51. Construcción de viviendas y otras actuacio"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title3",
+      "art-52",
+      "Artículo 52. Construcciones, instalaciones y usos en su"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-67",
+      "Artículo 67. Concepto de Plan General de Ordenación Urb"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-69",
+      "Artículo 69. Otras determinaciones del Plan General de "
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-72",
+      "Artículo 72. Determinaciones en suelo rústico."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-73",
+      "Artículo 73. Documentación."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-85",
+      "Artículo 85. Catálogos de Edificaciones en Suelo Rústic"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-86",
+      "Artículo 86. Áreas de Desarrollo Rural."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-88",
+      "Artículo 88. Plan General de Ordenación Urbana de los p"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-94",
+      "Artículo 94. Aprobación definitiva."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-104",
+      "Artículo 104. Aprobación de los Catálogos de Edificacio"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-147",
+      "Artículo 147. Dotaciones públicas y sistemas de obtenci"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-148",
+      "Artículo 148. Obtención de los sistemas generales."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-202",
+      "Artículo 202. Bienes que integran el patrimonio municip"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-227",
+      "Artículo 227. Competencia para autorizar construcciones"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-228",
+      "Artículo 228. Procedimiento para autorizar construccion"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-229",
+      "Artículo 229. Autorizaciones de usos, construcciones, i"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-251",
+      "Artículo 251. Régimen de autorización de las parcelacio"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-252",
+      "Artículo 252. Licencias de parcelación y segregación."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-253",
+      "Artículo 253. Deberes de uso y conservación."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title7",
+      "art-262",
+      "Artículo 262. Subrogación de la Comunidad Autónoma en l"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title7",
+      "art-265",
+      "Artículo 265. Protección de zonas verdes, espacios libr"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title7",
+      "art-269",
+      "Artículo 269. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title7",
+      "art-270",
+      "Artículo 270. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title7",
+      "art-275",
+      "Artículo 275. Tipos de sanciones y cuantía de las misma"
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-53-bis",
+      "Artículo 53 bis. Deducción aplicable a las agregaciones"
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title3",
+      "art-30",
+      "Artículo 30. Impacto ambiental y planeamiento urbanísti"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title1",
+      "art-10",
+      "Artículo 10. Interpretación de las determinaciones de l"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title2",
+      "art-18",
+      "Artículo 18. Clases de suelo."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title2",
+      "art-20",
+      "Artículo 20. El suelo urbanizable."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title2",
+      "art-21",
+      "Artículo 21. El suelo rústico."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title2",
+      "art-23",
+      "Artículo 23. Actuaciones urbanísticas."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title2",
+      "art-26",
+      "Artículo 26. Núcleos rurales."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title2",
+      "art-31",
+      "Artículo 31. Derechos y deberes de las personas propiet"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title2",
+      "art-32",
+      "Artículo 32. Actos de división calificados como suelo r"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title2",
+      "art-33",
+      "Artículo 33. Derechos y deberes de las personas propiet"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-35",
+      "Artículo 35. Plan general."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-36",
+      "Artículo 36. Objeto del plan general."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-36-bis",
+      "Artículo 36 bis. El plan general en municipios de hasta"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-37",
+      "Artículo 37. Determinaciones del plan general."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-40",
+      "Artículo 40. Planes de ordenación detallada."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-41",
+      "Artículo 41. Documentación de los planes de ordenación "
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-42",
+      "Artículo 42. Determinaciones de los planes de ordenació"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-49",
+      "Artículo 49. Ordenanzas municipales de edificación, urb"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-68-bis",
+      "Artículo 68 bis. Medidas para la reducción del consumo "
+    ],
+    [
+      "BOE-A-2018-806",
+      "title5",
+      "art-103",
+      "Artículo 103. Bienes y recursos integrantes de los patr"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title8",
+      "art-147",
+      "Artículo 147. Nulidad de pleno derecho."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title8",
+      "art-148",
+      "Artículo 148. Actos sujetos a comunicación previa."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title8",
+      "art-158-quater",
+      "Artículo 158 quater. Funciones de las entidades privada"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title8",
+      "art-159",
+      "Artículo 159. Parcelaciones urbanísticas."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title8",
+      "art-160",
+      "Artículo 160. Indivisibilidad de las parcelas."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title9",
+      "art-163",
+      "Artículo 163. Concepto, clases y consecuencias legales "
+    ],
+    [
+      "BOE-A-2018-806",
+      "title9",
+      "art-166",
+      "Artículo 166. Competencias municipales y supramunicipal"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title9",
+      "art-167",
+      "Artículo 167. Obras y usos."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title9",
+      "art-169",
+      "Artículo 169. Parcelaciones, segregaciones, divisiones "
+    ],
+    [
+      "BOE-A-2018-806",
+      "title9",
+      "art-185",
+      "Artículo 185. Suspensión y revisión de licencias y de ó"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title9",
+      "art-196",
+      "Artículo 196. Plazo máximo para iniciar el procedimient"
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title3",
+      "art-56-quinquies",
+      "Artículo 56 quinquies. Zonificación de la Red Natura 20"
     ]
   ],
   "ruina": [
@@ -4583,6 +5051,48 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title10",
       "art-138",
       "Artículo 138. Infracciones leves."
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title5",
+      "art-68",
+      "Artículo 68. Instrumentos de ordenación territorial y u"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-215",
+      "Artículo 215. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-253",
+      "Artículo 253. Deberes de uso y conservación."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-255",
+      "Artículo 255. Declaración de ruina."
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title3",
+      "art-35",
+      "Artículo 35. Ruina."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title6",
+      "art-127",
+      "Artículo 127. Ruina física inminente."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title8",
+      "art-148",
+      "Artículo 148. Actos sujetos a comunicación previa."
     ]
   ],
   "ruptura": [
@@ -4987,6 +5497,66 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title6",
       "art-552-11",
       "Artículo 552-11. Procedimiento de la división."
+    ],
+    [
+      "BOE-A-2011-2752",
+      "title4",
+      "art-37",
+      "Artículo 37. Prestaciones técnicas de Servicios Sociale"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title6",
+      "art-133",
+      "Artículo 133. Actuaciones de prevención de la violencia"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-169",
+      "Artículo 169. Medidas de apoyo en situaciones de ruptur"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-181",
+      "Artículo 181. Contenido del proyecto de intervención so"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-219",
+      "Artículo 219. Transiciones de entorno de convivencia."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-232",
+      "Artículo 232. Cese del acogimiento familiar."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title4",
+      "art-47",
+      "Artículo 47. Mediación familiar."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title3",
+      "art-37",
+      "Artículo 37. Suelo urbano."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-37-bis",
+      "Artículo 37 bis. Deducciones autonómicas en adquisicion"
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-41",
+      "Artículo 41. Deducción en adquisiciones inter vivos."
     ]
   ],
   "ruinosas": [
@@ -5013,6 +5583,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title7",
       "art-175",
       "Artículo 175. Obligación de edificar."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-192",
+      "Artículo 192. Deber de edificar los solares o de rehabi"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title6",
+      "art-114",
+      "Artículo 114. Obligación de edificar y rehabilitar."
     ]
   ],
   "rustica": [
@@ -5597,6 +6179,42 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-42",
       "Artículo 42. Distancias y emplazamientos."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title3",
+      "art-43",
+      "Artículo 43. Derechos en el suelo urbanizable."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-35",
+      "Artículo 35. Reducciones propias de la Comunidad Autóno"
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-39",
+      "Artículo 39. Reducciones propias de la Comunidad Autóno"
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-47",
+      "Artículo 47. Tipo impositivo superreducido aplicable a "
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-53-bis",
+      "Artículo 53 bis. Deducción aplicable a las agregaciones"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title2",
+      "art-30",
+      "Artículo 30. Derechos y deberes de las personas propiet"
     ]
   ],
   "rusticos": [
@@ -6139,6 +6757,48 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title6",
       "art-65",
       "Artículo 65. Lista de prioridades de actuación en mater"
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-392",
+      "Artículo 392. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title3",
+      "art-34",
+      "Artículo 34. Las clases de suelo y su clasificación."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title3",
+      "art-49",
+      "Artículo 49. Régimen del suelo rústico de especial prot"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title3",
+      "art-50",
+      "Artículo 50. Régimen del suelo rústico de protección or"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title7",
+      "art-265",
+      "Artículo 265. Protección de zonas verdes, espacios libr"
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-35",
+      "Artículo 35. Reducciones propias de la Comunidad Autóno"
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-47-bis",
+      "Artículo 47 bis. Bonificación en la cuota por arrendami"
     ]
   ],
   "ruedas": [
@@ -6861,6 +7521,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-25",
       "Artículo 25. Derechos y deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-32",
+      "Artículo 32. Deducciones autonómicas a aplicar sobre la"
     ]
   ],
   "rubi": [
@@ -8421,6 +9087,36 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-623-6",
       "Artículo 623-6. Cultivador directo y personal."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-35",
+      "Artículo 35. Reducciones propias de la Comunidad Autóno"
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-39",
+      "Artículo 39. Reducciones propias de la Comunidad Autóno"
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-47",
+      "Artículo 47. Tipo impositivo superreducido aplicable a "
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-47-bis",
+      "Artículo 47 bis. Bonificación en la cuota por arrendami"
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-53-bis",
+      "Artículo 53 bis. Deducción aplicable a las agregaciones"
     ]
   ],
   "ruinas": [
@@ -9081,6 +9777,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-58-septies",
       "Artículo 58 septies. Condicionantes del ejercicio de la"
+    ],
+    [
+      "BOE-A-2001-3896",
+      "title8",
+      "art-66",
+      "Artículo 66. De las Corporaciones Locales."
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title3",
+      "art-46",
+      "Artículo 46. Usos incompatibles."
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title5",
+      "art-66",
+      "Artículo 66. Infracciones."
     ]
   ],
   "rumania": [
@@ -9183,6 +9897,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-64",
       "Artículo 64. Titularidad y destino del producto de las "
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title4",
+      "art-50",
+      "Artículo 50. Intervenciones arqueológicas."
     ]
   ],
   "ruralidad": [
@@ -9453,6 +10173,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title8",
       "art-198",
       "Artículo 198. Declaración de estado ruinoso."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-255",
+      "Artículo 255. Declaración de ruina."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title6",
+      "art-126",
+      "Artículo 126. Declaración de estado ruinoso."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title6",
+      "art-127",
+      "Artículo 127. Ruina física inminente."
     ]
   ],
   "rubricados": [
@@ -9971,6 +10709,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-123",
       "Artículo 123. Modificación de la tasa por actividades d"
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-280",
+      "Artículo 280. Hecho imponible."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-283",
+      "Artículo 283. Cuota tributaria de la tasa por inspecció"
     ]
   ],
   "ruleta": [
@@ -10781,6 +11531,14 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title10",
       "art-139",
       "Artículo 139. Infracciones graves."
+    ]
+  ],
+  "ruderal": [
+    [
+      "BOE-A-1999-16378",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y siglas."
     ]
   ]
 };

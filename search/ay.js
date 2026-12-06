@@ -2905,6 +2905,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-70",
       "Artículo 70. Los ayudantes."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-285",
+      "Artículo 285. Costes por suplidos."
     ]
   ],
   "ayudar": [
@@ -3501,6 +3507,54 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-29",
       "Artículo 29. La educación infantil."
+    ],
+    [
+      "BOE-A-2009-13567",
+      "title2",
+      "art-6",
+      "Artículo 6. Imparcialidad y neutralidad de la persona m"
+    ],
+    [
+      "BOE-A-2002-18103",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-80",
+      "Artículo 80. Acceso a las actividades de ocio educativo"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-118",
+      "Artículo 118. Prevención y detección de la desescolariz"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-167",
+      "Artículo 167. Actuaciones de sensibilización y concienc"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-266",
+      "Artículo 266. Delegación de la guarda con fines de adop"
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title2",
+      "art-30",
+      "Artículo 30. Garantía del derecho a la cultura, el ocio"
     ]
   ],
   "ayuntamiento": [
@@ -4915,6 +4969,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-70",
       "Artículo 70. Los ayudantes."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-285",
+      "Artículo 285. Costes por suplidos."
     ]
   ],
   "ayudarse": [
@@ -5193,6 +5253,48 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-31",
       "Artículo 31. La educación secundaria obligatoria."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title1",
+      "art-3",
+      "Artículo 3. Impacto de las normas en la infancia y en l"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title6",
+      "art-138",
+      "Artículo 138. Delegado o delegada de protección."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-164",
+      "Artículo 164. Derechos en el marco de los procedimiento"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title9",
+      "art-304",
+      "Artículo 304. Técnicas de cooperación territorial y loc"
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title2",
+      "art-25",
+      "Artículo 25. Garantía del derecho a la educación y a la"
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title2",
+      "art-27",
+      "Artículo 27. Garantía del derecho a la protección de la"
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title2",
+      "art-10",
+      "Artículo 10. Contenido."
     ]
   ],
   "ayude": [
@@ -5453,6 +5555,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-4",
       "Artículo 4. Fines y funciones del Colegio."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-105",
+      "Artículo 105. Prevención y detección de trastornos del "
     ]
   ],
   "ayamonte": [
@@ -5507,6 +5615,18 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title4",
       "art-43",
       "Artículo 43. Sistema de Información de Servicios Social"
+    ],
+    [
+      "BOE-A-2011-2752",
+      "title3",
+      "art-26",
+      "Artículo 26. Sistema de información de servicios social"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-80",
+      "Artículo 80. Acceso a las actividades de ocio educativo"
     ]
   ],
   "ayudantia": [
@@ -5619,6 +5739,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-57",
       "Artículo 57. Educación en el tiempo libre."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title8",
+      "art-92",
+      "Artículo 92. Profesión de entrenador o entrenadora depo"
     ]
   ],
   "ayegui": [
@@ -5659,6 +5785,26 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-16",
       "Artículo 16. Obligación de realojamiento en determinado"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-168",
+      "Artículo 168. Medidas de apoyo a las funciones de crian"
+    ]
+  ],
+  "ayudarla": [
+    [
+      "BOE-A-2011-2752",
+      "title4",
+      "art-37",
+      "Artículo 37. Prestaciones técnicas de Servicios Sociale"
+    ],
+    [
+      "BOE-A-2012-10756",
+      "title2",
+      "art-30",
+      "Artículo 30. Modificación de la Ley 14/2010, de 16 de d"
     ]
   ]
 };

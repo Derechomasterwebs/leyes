@@ -697,6 +697,12 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title5",
       "art-35",
       "Artículo 35. Declaraciones de inicio y de modificación "
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-44",
+      "Artículo 44. Hecho imponible."
     ]
   ],
   "cnig": [

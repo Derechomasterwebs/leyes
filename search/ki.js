@@ -3165,6 +3165,30 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title1",
       "art-95",
       "Artículo 95. Tarifa para los ejercicios del 2018 y el 2"
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-109",
+      "Artículo 109. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-113",
+      "Artículo 113. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-121",
+      "Artículo 121. Bases y tipos de gravamen."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title2",
+      "art-26",
+      "Artículo 26. Cuota tributaria."
     ]
   ],
   "kilotoneladas": [

@@ -3477,6 +3477,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-31",
       "Artículo 31. Modificación del capítulo IV del título IV"
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-101",
+      "Artículo 101. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-6",
+      "Artículo 6. Documentación para la autorización de un es"
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-7",
+      "Artículo 7. Condiciones de seguridad."
     ]
   ],
   "bonos": [
@@ -5763,6 +5781,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-22",
       "Artículo 22. Enajenación y gravamen de los bienes de la"
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title5",
+      "art-62",
+      "Artículo 62. Vivienda."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title4",
+      "art-48",
+      "Artículo 48. Selección del personal funcionario interin"
     ]
   ],
   "bolsas": [
@@ -8525,6 +8555,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-23",
       "Artículo 23. Clasificación de los bienes de interés cul"
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title2",
+      "art-6",
+      "Artículo 6. Clasificación."
     ]
   ],
   "botella": [
@@ -9219,6 +9255,30 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title7",
       "art-561-27",
       "Artículo 561-27. Conjuntos de árboles que no son bosque"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-28",
+      "Artículo 28. Autorizaciones excepcionales para control "
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title5",
+      "art-65",
+      "Artículo 65. Supuestos de excepción al régimen general."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title6",
+      "art-93",
+      "Artículo 93. Efectos en estudios de impacto y normas de"
     ]
   ],
   "botanica": [
@@ -9973,6 +10033,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-29",
       "Artículo 29. Inadmisión de solicitudes."
+    ],
+    [
+      "BOE-A-2017-1373",
+      "title2",
+      "art-31",
+      "Artículo 31. Causas de inadmisión."
     ]
   ],
   "borrara": [
@@ -10523,6 +10589,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-19",
       "Artículo 19. Plan de Acción Anual."
+    ],
+    [
+      "BOE-A-2006-3158",
+      "title2",
+      "art-18",
+      "Artículo 18. Tramitación de los planes coordinados de s"
+    ],
+    [
+      "BOE-A-2026-15683",
+      "title1",
+      "art-14",
+      "Artículo 14. Precarga de datos en los formularios elect"
     ]
   ],
   "bonificara": [
@@ -10597,6 +10675,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-6",
       "Artículo 6. Medidas para evitar la pobreza energética."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-77",
+      "Artículo 77. Cuota tributaria."
     ]
   ],
   "bombeo": [
@@ -11323,6 +11407,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title7",
       "art-80",
       "Artículo 80. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-251",
+      "Artículo 251. Hecho imponible."
     ]
   ],
   "bocas": [
@@ -11457,6 +11547,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-100",
       "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title4",
+      "art-26",
+      "Artículo 26. Contenido mínimo de normas reguladoras del"
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-46",
+      "Artículo 46. Supuestos de no sujeción y exenciones."
     ]
   ],
   "bonificada": [
@@ -12505,6 +12607,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-128",
       "Artículo 128. Modificación de la tasa por la habilitaci"
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title3",
+      "art-15",
+      "Artículo 15. Planes de igualdad de mujeres y hombres de"
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "borde": [
@@ -12957,6 +13071,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones de las zonas de recuperación de"
+    ],
+    [
+      "BOE-A-1991-6605",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1991-6605",
+      "title4",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-86",
+      "Artículo 86. Áreas de Desarrollo Rural."
     ]
   ],
   "bombas": [
@@ -14451,6 +14583,36 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-292",
       "Artículo 292. Hecho imponible."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-101",
+      "Artículo 101. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-280",
+      "Artículo 280. Hecho imponible."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-283",
+      "Artículo 283. Cuota tributaria de la tasa por inspecció"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-27",
+      "Artículo 27. Prohibiciones para la protección de poblac"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title6",
+      "art-60",
+      "Artículo 60. Planes Zoosanitarios Cinegéticos."
     ]
   ],
   "bonn": [
@@ -15703,6 +15865,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-106",
       "Artículo 106. Modificación del capítulo XX del título X"
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-416",
+      "Artículo 416. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-421",
+      "Artículo 421. Exenciones y bonificaciones."
     ]
   ],
   "bonificado": [
@@ -15825,6 +15999,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-32",
       "Artículo 32. Reducciones en la base imponible."
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-74",
+      "Artículo 74. Repercusión del canon DMA."
+    ],
+    [
+      "BOE-A-2021-1859",
+      "title1",
+      "art-33",
+      "Artículo 33. Impuesto sobre viviendas vacías."
     ]
   ],
   "bolonia": [
@@ -16671,6 +16857,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-60",
       "Artículo 60. Base imponible."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-70",
+      "Artículo 70. Base imponible."
     ]
   ],
   "bocadillos": [
@@ -16907,6 +17099,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title7",
       "art-176",
       "Artículo 176. Alcance del dominio público."
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title3",
+      "art-39",
+      "Artículo 39. Parámetros físicos y ambientales."
     ]
   ],
   "bordillo": [
@@ -17031,6 +17229,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title6",
+      "art-93",
+      "Artículo 93. Efectos en estudios de impacto y normas de"
     ]
   ],
   "bosque": [
@@ -17735,6 +17939,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-42",
       "Artículo 42. Horario."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-253",
+      "Artículo 253. Cuota tributaria."
     ]
   ],
   "borrado": [
@@ -19769,6 +19979,44 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-35",
       "Artículo 35. Requisitos de los locales."
+    ]
+  ],
+  "bornizo": [
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-109",
+      "Artículo 109. Cuota tributaria."
+    ]
+  ],
+  "bolas": [
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-4",
+      "Artículo 4. Modalidades."
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-9",
+      "Artículo 9. Características de las modalidades."
+    ]
+  ],
+  "borregos": [
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-72",
+      "Artículo 72. Tipos y cuotas tributarios."
+    ]
+  ],
+  "boscosa": [
+    [
+      "BOE-A-2018-806",
+      "title2",
+      "art-20",
+      "Artículo 20. El suelo urbanizable."
     ]
   ]
 };

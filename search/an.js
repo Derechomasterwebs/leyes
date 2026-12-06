@@ -4765,6 +4765,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-95",
       "Artículo 95. Polvorines auxiliares de distribución."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-247",
+      "Artículo 247. Medidas de contención."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title8",
+      "art-295",
+      "Artículo 295. Medidas de vigilancia y seguridad."
     ]
   ],
   "anualmente": [
@@ -9331,6 +9343,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-112",
+      "Artículo 112. Medidas de prevención y detección."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title6",
+      "art-132",
+      "Artículo 132. Actuaciones de prevención de la violencia"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-168",
+      "Artículo 168. Medidas de apoyo a las funciones de crian"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-236",
+      "Artículo 236. Programas de acogimiento residencial de c"
     ]
   ],
   "anteriormente": [
@@ -16293,6 +16329,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-131",
       "Artículo 131. Estudios y encuestas sobre hábitos de con"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-209",
+      "Artículo 209. Derechos de las personas menores de edad "
     ]
   ],
   "analizar": [
@@ -17473,6 +17515,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-9",
       "Artículo 9. La planificación estratégica."
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title2",
+      "art-8",
+      "Artículo 8. Informe del impacto demográfico."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-45",
+      "Artículo 45. Planes especiales."
     ]
   ],
   "animo": [
@@ -19993,6 +20047,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-21",
       "Artículo 21. Exigibilidad de las obligaciones."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title7",
+      "art-132",
+      "Artículo 132. Supuestos expropiatorios."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title5",
+      "art-123",
+      "Artículo 123. Infracciones."
     ]
   ],
   "animales": [
@@ -22291,6 +22357,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-61",
       "Artículo 61. Comercio de bienes muebles."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title5",
+      "art-119",
+      "Artículo 119. Funcionamiento y contenido."
     ]
   ],
   "anomalias": [
@@ -23121,6 +23193,42 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-58-septies",
       "Artículo 58 septies. Condicionantes del ejercicio de la"
+    ],
+    [
+      "BOE-A-2014-11992",
+      "title3",
+      "art-36",
+      "Artículo 36. Definiciones."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title2",
+      "art-17",
+      "Artículo 17. Deber de comunicación cualificado."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-176",
+      "Artículo 176. Situación de riesgo."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-178",
+      "Artículo 178. Intervención desde los servicios sociales"
+    ],
+    [
+      "BOE-A-1999-12089",
+      "title5",
+      "art-62",
+      "Artículo 62. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title10",
+      "art-134",
+      "Artículo 134. Concurrencia de responsabilidades y grada"
     ]
   ],
   "anuncios": [
@@ -25305,6 +25413,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-34",
       "Artículo 34. Transmisión."
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title2",
+      "art-13",
+      "Artículo 13. Contenido del Registro."
     ]
   ],
   "anotadas": [
@@ -26739,6 +26853,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-43",
       "Artículo 43. Obligación de presentación e ingreso de un"
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-75",
+      "Artículo 75. Gestión de importes de canon DMA justifica"
+    ],
+    [
+      "BOE-A-2017-1373",
+      "title2",
+      "art-16",
+      "Artículo 16. Información sobre contratación pública."
     ]
   ],
   "anulados": [
@@ -27083,6 +27209,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-41",
       "Artículo 41. Temporalidad de los créditos."
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title4",
+      "art-39",
+      "Artículo 39. Responsable sindical de igualdad."
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title4",
+      "art-41",
+      "Artículo 41. Incorporación de la perspectiva de género "
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-75",
+      "Artículo 75. Gestión de importes de canon DMA justifica"
     ]
   ],
   "aneca": [
@@ -27867,6 +28011,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-9",
       "Artículo 9. Criterios adicionales para arsénico, cadmio"
+    ],
+    [
+      "BOE-A-2012-877",
+      "title1",
+      "art-5",
+      "Artículo 5. Denominación."
     ]
   ],
   "anexos": [
@@ -35057,6 +35207,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-45",
       "Artículo 45. Sanciones."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-285",
+      "Artículo 285. Costes por suplidos."
     ]
   ],
   "analogica": [
@@ -35233,6 +35389,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del título VIII del texto refu"
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title10",
+      "art-127",
+      "Artículo 127. Principios de legalidad y tipicidad."
     ]
   ],
   "anormal": [
@@ -35583,6 +35745,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-55",
       "Artículo 55. Deficiencias de las instalaciones y su sub"
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-8",
+      "Artículo 8. Funciones de los organizadores y controlado"
     ]
   ],
   "anualidades": [
@@ -37563,6 +37731,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-7",
       "Artículo 7. Representación y participación de los miemb"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-65",
+      "Artículo 65. Ejecutividad de los instrumentos de planea"
     ]
   ],
   "analogas": [
@@ -41505,6 +41679,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-64",
       "Artículo 64. Infracciones leves."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title2",
+      "art-15",
+      "Artículo 15. Garantía del derecho al honor, a la intimi"
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-27",
+      "Artículo 27. Inhalantes y colas."
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title3",
+      "art-41",
+      "Artículo 41. Contenido del planeamiento."
     ]
   ],
   "anejo": [
@@ -44169,6 +44361,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-33",
       "Artículo 33. Transmisibilidad."
+    ],
+    [
+      "BOE-A-2012-10756",
+      "title2",
+      "art-30",
+      "Artículo 30. Modificación de la Ley 14/2010, de 16 de d"
     ]
   ],
   "analoga": [
@@ -46553,6 +46751,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-63",
       "Artículo 63. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title2",
+      "art-12",
+      "Artículo 12. Ámbito, procedimiento de elaboración y apr"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-89",
+      "Artículo 89. Suspensión de licencias y de otros procedi"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title4",
+      "art-74",
+      "Artículo 74. Obtención de terrenos."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title4",
+      "art-96",
+      "Artículo 96. Ocupación directa."
     ]
   ],
   "analogo": [
@@ -47577,6 +47799,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-21",
       "Artículo 21. Régimen de garantías y pagos a cuenta o an"
+    ],
+    [
+      "BOE-A-2025-18966",
+      "title6",
+      "art-35",
+      "Artículo 35. Principios de la Administración digital."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-30",
+      "Artículo 30. Principios básicos."
     ]
   ],
   "anticipado": [
@@ -48589,6 +48823,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-46",
       "Artículo 46. Finalización del procedimiento."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title8",
+      "art-108",
+      "Artículo 108. Vacaciones."
     ]
   ],
   "anonimas": [
@@ -49703,6 +49943,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-20",
       "Artículo 20. Principios generales."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title6",
+      "art-82",
+      "Artículo 82. Movilidad voluntaria entre Administracione"
     ]
   ],
   "anticipo": [
@@ -51453,6 +51699,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-43",
       "Artículo 43. Notificación y publicación de la resolució"
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title2",
+      "art-12",
+      "Artículo 12. Régimen del Registro."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title4",
+      "art-99",
+      "Artículo 99. Publicidad e impugnación de los convenios."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title5",
+      "art-126",
+      "Artículo 126. Causas y procedimiento."
     ]
   ],
   "anejas": [
@@ -51755,6 +52019,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-43",
       "Artículo 43."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-285",
+      "Artículo 285. Costes por suplidos."
     ]
   ],
   "anotaciones": [
@@ -53847,6 +54117,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-7",
       "Artículo 7. Funciones de la Agencia Tributaria Canaria."
+    ],
+    [
+      "BOE-A-2001-3896",
+      "title9",
+      "art-76",
+      "Artículo 76. Del régimen jurídico."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title7",
+      "art-95",
+      "Artículo 95. Pagos indebidos."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-35",
+      "Artículo 35. Impugnación de acuerdos."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-41",
+      "Artículo 41. Impugnación de acuerdos del Consejo Rector"
     ]
   ],
   "anormalmente": [
@@ -54475,6 +54769,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-20",
       "Artículo 20. Información pública e informes sectoriales"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-55",
+      "Artículo 55. Tramitación del planeamiento."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title4",
+      "art-98",
+      "Artículo 98. Convenios municipales de planeamiento y de"
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-29",
+      "Artículo 29. Convocatoria."
     ]
   ],
   "anadido": [
@@ -56603,6 +56915,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-15",
       "Artículo 15. Presupuesto."
+    ],
+    [
+      "BOE-A-2025-18966",
+      "title6",
+      "art-53",
+      "Artículo 53. Información contenida en el Espacio Ciudad"
     ]
   ],
   "anunciados": [
@@ -57245,6 +57563,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-67",
       "Artículo 67. Pago anticipado o anticipos de pago del pr"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-92",
+      "Artículo 92. Publicidad dirigida a personas menores."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-228",
+      "Artículo 228. Procedimiento para autorizar construccion"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title6",
+      "art-117",
+      "Artículo 117. Procedimiento para el desarrollo de la ej"
     ]
   ],
   "antecedente": [
@@ -57649,6 +57985,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-35",
       "Artículo 35. Declaraciones de inicio y de modificación "
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title2",
+      "art-10",
+      "Artículo 10. Determinación de la base imponible."
     ]
   ],
   "anonimato": [
@@ -57981,6 +58323,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-60",
       "Artículo 60. Evaluación permanente de los servicios púb"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-162",
+      "Artículo 162. Criterios de la actuación administrativa."
     ]
   ],
   "anualizado": [
@@ -58453,6 +58801,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-52",
       "Artículo 52. Solicitud de inicio de la evaluación de im"
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title4",
+      "art-44",
+      "Artículo 44. Detección de necesidades y estudio de fact"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-91",
+      "Artículo 91. Otras actuaciones previas a la aprobación "
     ]
   ],
   "antiguedades": [
@@ -59449,6 +59809,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-40",
       "Artículo 40. Pago de la subvención."
+    ],
+    [
+      "BOE-A-2017-1373",
+      "title2",
+      "art-18",
+      "Artículo 18. Información sobre subvenciones y ayudas pú"
     ]
   ],
   "anticipadas": [
@@ -59793,6 +60159,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-67",
       "Artículo 67. Pago anticipado o anticipos de pago del pr"
+    ],
+    [
+      "BOE-A-2012-877",
+      "title5",
+      "art-123",
+      "Artículo 123. Infracciones."
     ]
   ],
   "anomalo": [
@@ -59861,6 +60233,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-8",
       "Artículo 8. Selección de los donantes."
+    ],
+    [
+      "BOE-A-2013-2253",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "analizada": [
@@ -60139,6 +60517,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-34",
       "Artículo 34. Informe del ayuntamiento en materias de su"
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-82",
+      "Artículo 82. Aplicación de oficio."
     ]
   ],
   "anadidos": [
@@ -60997,6 +61381,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-16",
       "Artículo 16. Cancelación, sustitución y modificación de"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title9",
+      "art-306",
+      "Artículo 306. Consejo Vasco para la Infancia y la Adole"
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title3",
+      "art-56-ter",
+      "Artículo 56 ter. Medidas de conservación."
     ]
   ],
   "anatomia": [
@@ -62565,6 +62961,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4",
       "Artículo 4. Supervisión de la actividad económica."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title4",
+      "art-51",
+      "Artículo 51. Pruebas selectivas."
     ]
   ],
   "angulo": [
@@ -64113,6 +64515,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-14",
       "Artículo 14. Efectos de la inscripción."
+    ],
+    [
+      "BOE-A-2025-18966",
+      "title7",
+      "art-69",
+      "Artículo 69. Sanciones."
     ]
   ],
   "antiguos": [
@@ -64673,6 +65081,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-9",
       "Artículo 9. Comisiones, régimen de funcionamiento y acu"
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title5",
+      "art-49",
+      "Artículo 49. Apoyo a la promoción económica y empresari"
+    ],
+    [
+      "BOE-A-2003-7873",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title2",
+      "art-6",
+      "Artículo 6. Clasificación."
     ]
   ],
   "andalucia": [
@@ -66197,6 +66623,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-29",
       "Artículo 29. Obligaciones."
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-14",
+      "Artículo 14. Infracciones leves."
     ]
   ],
   "anuncie": [
@@ -66951,6 +67383,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-14-bis",
       "Artículo 14 bis. Tramitación de urgencia."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-146",
+      "Artículo 146. Efectos de la reparcelación."
+    ],
+    [
+      "BOE-A-2003-7873",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title4",
+      "art-80",
+      "Artículo 80. Proyecto de reparcelación."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title4",
+      "art-81",
+      "Artículo 81. Efectos del proyecto de reparcelación."
     ]
   ],
   "animacion": [
@@ -67349,6 +67805,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title4",
+      "art-50",
+      "Artículo 50. Monitores deportivos."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title8",
+      "art-93",
+      "Artículo 93. Profesión de monitor o monitora deportivo."
     ]
   ],
   "anule": [
@@ -67585,6 +68053,36 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title9",
       "art-226",
       "Artículo 226. Actuaciones constitutivas de infracción a"
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-75",
+      "Artículo 75. Gestión de importes de canon DMA justifica"
+    ],
+    [
+      "BOE-A-2018-988",
+      "title3",
+      "art-10",
+      "Artículo 10. El pleno."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title9",
+      "art-179",
+      "Artículo 179. Anulación del acto o actos administrativo"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title9",
+      "art-196",
+      "Artículo 196. Plazo máximo para iniciar el procedimient"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title9",
+      "art-205",
+      "Artículo 205. Prescripción de las infracciones y las sa"
     ]
   ],
   "anular": [
@@ -68127,6 +68625,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-58",
       "Artículo 58. Dictamen ambiental."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title5",
+      "art-69",
+      "Artículo 69. Situaciones excepcionales de riesgo para l"
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title10",
+      "art-134",
+      "Artículo 134. Concurrencia de responsabilidades y grada"
     ]
   ],
   "ancianidad": [
@@ -68587,6 +69097,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-23",
       "Artículo 23.–Programas y proyectos educativos específic"
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title5",
+      "art-72",
+      "Artículo 72. Tecnologías de la información y la comunic"
     ]
   ],
   "analizando": [
@@ -69057,6 +69573,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-14",
       "Artículo 14. Los planes locales de vivienda."
+    ],
+    [
+      "BOE-A-2013-2253",
+      "title1",
+      "art-11",
+      "Artículo 11. Comités hospitalarios de transfusión."
     ]
   ],
   "anticipen": [
@@ -70247,6 +70769,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-16",
       "Artículo 16. Subdirección General de Servicios Aplicado"
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title2",
+      "art-14",
+      "Artículo 14. Órganos adscritos a la Consejería competen"
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title9",
+      "art-104",
+      "Artículo 104. Obligatoriedad del control del dopaje."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title9",
+      "art-107",
+      "Artículo 107. Comisión Andaluza Antidopaje."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title9",
+      "art-108",
+      "Artículo 108. Funciones."
     ]
   ],
   "anillos": [
@@ -70285,6 +70831,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4",
       "Artículo 4. Límite para la sustancia «NOGE»."
+    ],
+    [
+      "BOE-A-2014-11992",
+      "title3",
+      "art-29",
+      "Artículo 29. Definiciones."
     ]
   ],
   "anotado": [
@@ -71361,6 +71913,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-19",
       "Artículo 19. Prestaciones familiares de la Seguridad So"
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title4",
+      "art-43",
+      "Artículo 43. Inclusión de la perspectiva de género en l"
     ]
   ],
   "anatomica": [
@@ -71697,6 +72255,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-13567",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto de la mediación."
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title4",
+      "art-50",
+      "Artículo 50. Empoderamiento de las mujeres del mundo ru"
     ]
   ],
   "anonimizar": [
@@ -71941,6 +72511,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-20",
       "Artículo 20. Planes de auditoría."
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-100",
+      "Artículo 100. Tipo de gravamen."
     ]
   ],
   "anticipaciones": [
@@ -72263,6 +72839,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-35",
       "Artículo 35. Declaraciones de inicio y de modificación "
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title8",
+      "art-295",
+      "Artículo 295. Publicidad."
     ]
   ],
   "anclados": [
@@ -72771,6 +73353,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-15",
       "Artículo 15. Compensación de deudas."
+    ],
+    [
+      "BOE-A-2012-10756",
+      "title1",
+      "art-19",
+      "Artículo 19. Oferta de empleo Público del personal esta"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title6",
+      "art-129",
+      "Artículo 129. Edificaciones y construcciones inadecuada"
     ]
   ],
   "andamios": [
@@ -73369,6 +73963,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-213",
       "Artículo 213."
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-76",
+      "Artículo 76. Declaración y autoliquidación."
     ]
   ],
   "analiticos": [
@@ -74103,6 +74703,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-117",
       "Artículo 117. Compras de prueba, tomas de muestras y pr"
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title4",
+      "art-29",
+      "Artículo 29. Circunstancias, duración y efectos de la i"
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-82",
+      "Artículo 82. Aplicación de oficio."
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-83",
+      "Artículo 83. Aplicación a instancia del contribuyente."
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-100",
+      "Artículo 100. Tipo de gravamen."
     ]
   ],
   "analcoholica": [
@@ -75539,6 +76163,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-12",
       "Artículo 12. Información de bienes, productos y servici"
+    ],
+    [
+      "BOE-A-1999-12089",
+      "title2",
+      "art-12",
+      "Artículo 12. Obligaciones."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title5",
+      "art-123",
+      "Artículo 123. Infracciones."
     ]
   ],
   "anunciadores": [
@@ -75761,6 +76397,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-14",
       "Artículo 14. Actividad publicitaria."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title4",
+      "art-56",
+      "Artículo 56. Responsables."
     ]
   ],
   "anexas": [
@@ -76457,6 +77099,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-36",
       "Artículo 36. Fomento de la durabilidad de los productos"
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title2",
+      "art-19",
+      "Artículo 19. Principios generales aplicables a la gesti"
     ]
   ],
   "anticompetitivas": [
@@ -76539,6 +77187,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-35",
       "Artículo 35. Film no envase y embalajes no reutilizable"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title2",
+      "art-12",
+      "Artículo 12. Medidas de control y mejora del estado de "
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title9",
+      "art-73",
+      "Artículo 73. Infracciones leves."
     ]
   ],
   "anadidas": [
@@ -77083,6 +77743,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-159",
       "Artículo 159. Especialidades en la instrucción del proc"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-223",
+      "Artículo 223. Trato preferente en el ámbito de la atenc"
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title4",
+      "art-50",
+      "Artículo 50. Intervenciones arqueológicas."
     ]
   ],
   "anestesia": [
@@ -77145,6 +77817,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-8",
       "Artículo 8. Esterilización."
+    ],
+    [
+      "BOE-A-2013-2253",
+      "title1",
+      "art-11",
+      "Artículo 11. Comités hospitalarios de transfusión."
     ]
   ],
   "analizandolos": [
@@ -77215,6 +77893,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-31",
       "Artículo 31. Actuación frente al aborto forzoso y la es"
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title4",
+      "art-48",
+      "Artículo 48. Políticas de salud y servicios."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-107",
+      "Artículo 107. Prevención y detección en el ámbito de la"
     ]
   ],
   "anticipatoria": [
@@ -77549,6 +78239,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-117",
       "Artículo 117. Compras de prueba, tomas de muestras y pr"
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title2",
+      "art-22",
+      "Artículo 22. Revisión y actualización de las cuantías d"
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-82",
+      "Artículo 82. Aplicación de oficio."
     ]
   ],
   "antropologico": [
@@ -77605,6 +78307,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-26",
       "Artículo 26. Clases."
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "antenas": [
@@ -77781,6 +78489,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-79",
       "Artículo 79. Normas comunes."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title2",
+      "art-23",
+      "Artículo 23. Base imponible."
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title3",
+      "art-33",
+      "Artículo 33. Criterios de intervención en inmuebles."
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title3",
+      "art-41",
+      "Artículo 41. Contenido del planeamiento."
     ]
   ],
   "anilla": [
@@ -77935,6 +78661,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-128",
       "Artículo 128. Arbitraje de Consumo."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-96",
+      "Artículo 96. Planes supramunicipales."
     ]
   ],
   "anunciandola": [
@@ -77983,6 +78715,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-7-bis",
       "Artículo 7 bis. Atención a la salud reproductiva."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-40",
+      "Artículo 40. Garantía de los derechos en el ámbito univ"
     ]
   ],
   "andaluz": [
@@ -78159,6 +78897,216 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-30",
       "Artículo 30. Instituto Andaluz de la Mujer."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title2",
+      "art-11",
+      "Artículo 11. Competencias de la Administración de la Ju"
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title2",
+      "art-14",
+      "Artículo 14. Órganos adscritos a la Consejería competen"
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title2",
+      "art-15",
+      "Artículo 15. Instituto Andaluz del Deporte."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title2",
+      "art-16",
+      "Artículo 16. Centro Andaluz de Medicina del Deporte."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title2",
+      "art-17",
+      "Artículo 17. Consejo Andaluz del Deporte."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title2",
+      "art-18",
+      "Artículo 18. Consejo Andaluz de Federaciones Deportivas"
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title3",
+      "art-30",
+      "Artículo 30. Ámbitos de participación."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title3",
+      "art-34",
+      "Artículo 34. Deporte autóctono."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title4",
+      "art-38",
+      "Artículo 38. Deportistas de alto nivel de Andalucía."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title4",
+      "art-39",
+      "Artículo 39. Deportistas de alto rendimiento de Andaluc"
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title4",
+      "art-44",
+      "Artículo 44. Tarjeta deportiva sanitaria."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title4",
+      "art-47",
+      "Artículo 47. Entrenadores deportivos."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title4",
+      "art-48",
+      "Artículo 48. Árbitros y jueces deportivos."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title5",
+      "art-54",
+      "Artículo 54. Concepto."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title5",
+      "art-56",
+      "Artículo 56. Secciones deportivas."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title5",
+      "art-61",
+      "Artículo 61. Constitución."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title5",
+      "art-66",
+      "Artículo 66. Confederación Andaluza de Federaciones Dep"
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title5",
+      "art-67",
+      "Artículo 67. Registro Andaluz de Entidades Deportivas."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title5",
+      "art-68",
+      "Artículo 68. Inscripción en el Registro Andaluz de Enti"
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title6",
+      "art-70",
+      "Artículo 70. Plan Director de Instalaciones y Equipamie"
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title6",
+      "art-73",
+      "Artículo 73. Inventario Andaluz de Instalaciones y Equi"
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title6",
+      "art-77",
+      "Artículo 77. Instalaciones de interés deportivo autonóm"
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title7",
+      "art-79",
+      "Artículo 79. Acción honorífica de la Junta de Andalucía"
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title7",
+      "art-82",
+      "Artículo 82. Formación y enseñanzas deportivas."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title7",
+      "art-84",
+      "Artículo 84. Uso de medios electrónicos, informáticos y"
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title8",
+      "art-99",
+      "Artículo 99. El Registro Andaluz de Profesionales del D"
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title8",
+      "art-100",
+      "Artículo 100. Declaración responsable."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title8",
+      "art-101",
+      "Artículo 101. Comisión Asesora de las Profesiones del D"
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title9",
+      "art-109",
+      "Artículo 109. Objetivos."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title9",
+      "art-110",
+      "Artículo 110. Comisión Andaluza contra la Violencia, el"
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title10",
+      "art-117",
+      "Artículo 117. Infracciones graves."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title10",
+      "art-118",
+      "Artículo 118. Infracciones leves."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "andaluces": [
@@ -78287,6 +79235,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-30",
       "Artículo 30. Instituto Andaluz de la Mujer."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title3",
+      "art-31",
+      "Artículo 31. Plan de Deporte en Edad Escolar."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title3",
+      "art-34",
+      "Artículo 34. Deporte autóctono."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title5",
+      "art-54",
+      "Artículo 54. Concepto."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title10",
+      "art-124",
+      "Artículo 124. Ejercicio de la potestad disciplinaria."
     ]
   ],
   "andaluza": [
@@ -78385,6 +79357,120 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-1",
       "Artículo 1. Créditos iniciales y su financiación."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title2",
+      "art-11",
+      "Artículo 11. Competencias de la Administración de la Ju"
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title2",
+      "art-14",
+      "Artículo 14. Órganos adscritos a la Consejería competen"
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title3",
+      "art-25",
+      "Artículo 25. Licencias deportivas y títulos habilitante"
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title4",
+      "art-42",
+      "Artículo 42. Asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title5",
+      "art-56",
+      "Artículo 56. Secciones deportivas."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title5",
+      "art-59",
+      "Artículo 59. Estructura y organización."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title5",
+      "art-66",
+      "Artículo 66. Confederación Andaluza de Federaciones Dep"
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title6",
+      "art-71",
+      "Artículo 71. Planes locales de instalaciones deportivas"
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title6",
+      "art-73",
+      "Artículo 73. Inventario Andaluz de Instalaciones y Equi"
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title7",
+      "art-83",
+      "Artículo 83. Investigación e innovación deportivas."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title9",
+      "art-104",
+      "Artículo 104. Obligatoriedad del control del dopaje."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title9",
+      "art-107",
+      "Artículo 107. Comisión Andaluza Antidopaje."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title9",
+      "art-108",
+      "Artículo 108. Funciones."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title9",
+      "art-110",
+      "Artículo 110. Comisión Andaluza contra la Violencia, el"
+    ],
+    [
+      "BOE-A-2012-877",
+      "title1",
+      "art-5",
+      "Artículo 5. Denominación."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-78",
+      "Artículo 78. Transformación."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title4",
+      "art-112",
+      "Artículo 112. Objeto."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title5",
+      "art-115",
+      "Artículo 115. Interés público de la cooperación. Princi"
     ]
   ],
   "andaluzas": [
@@ -78585,6 +79671,444 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-77",
       "Artículo 77. Participación de las provincias, Comunidad"
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title1",
+      "art-9",
+      "Artículo 9. Deporte para personas con discapacidad."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title2",
+      "art-11",
+      "Artículo 11. Competencias de la Administración de la Ju"
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title2",
+      "art-13",
+      "Artículo 13. Relaciones interadministrativas."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title2",
+      "art-17",
+      "Artículo 17. Consejo Andaluz del Deporte."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title2",
+      "art-18",
+      "Artículo 18. Consejo Andaluz de Federaciones Deportivas"
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title3",
+      "art-21",
+      "Artículo 21. Competiciones deportivas."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title3",
+      "art-22",
+      "Artículo 22. Disposiciones generales de las competicion"
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title3",
+      "art-23",
+      "Artículo 23. Competiciones oficiales."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title3",
+      "art-26",
+      "Artículo 26. Selecciones andaluzas."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title3",
+      "art-31",
+      "Artículo 31. Plan de Deporte en Edad Escolar."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title3",
+      "art-33",
+      "Artículo 33. Deporte universitario."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title4",
+      "art-36",
+      "Artículo 36. Derechos de las personas deportistas."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title4",
+      "art-37",
+      "Artículo 37. Deberes de las personas deportistas."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title5",
+      "art-52",
+      "Artículo 52. Clases y régimen."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title5",
+      "art-53",
+      "Artículo 53. Declaración de utilidad pública."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title5",
+      "art-57",
+      "Artículo 57. Concepto y naturaleza."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title5",
+      "art-59",
+      "Artículo 59. Estructura y organización."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title5",
+      "art-60",
+      "Artículo 60. Funciones."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title5",
+      "art-62",
+      "Artículo 62. Tutela."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title5",
+      "art-63",
+      "Artículo 63. Régimen presupuestario."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title5",
+      "art-64",
+      "Artículo 64. Código de buen gobierno."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title5",
+      "art-65",
+      "Artículo 65. Disolución."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title5",
+      "art-68",
+      "Artículo 68. Inscripción en el Registro Andaluz de Enti"
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title6",
+      "art-70",
+      "Artículo 70. Plan Director de Instalaciones y Equipamie"
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title7",
+      "art-78",
+      "Artículo 78. Ayudas públicas."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title7",
+      "art-82",
+      "Artículo 82. Formación y enseñanzas deportivas."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title7",
+      "art-84",
+      "Artículo 84. Uso de medios electrónicos, informáticos y"
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title8",
+      "art-101",
+      "Artículo 101. Comisión Asesora de las Profesiones del D"
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title9",
+      "art-102",
+      "Artículo 102. Políticas de prevención, control y sanció"
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title9",
+      "art-108",
+      "Artículo 108. Funciones."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title9",
+      "art-109",
+      "Artículo 109. Objetivos."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title9",
+      "art-110",
+      "Artículo 110. Comisión Andaluza contra la Violencia, el"
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title10",
+      "art-111",
+      "Artículo 111. Ámbito y definición."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title10",
+      "art-116",
+      "Artículo 116. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title10",
+      "art-117",
+      "Artículo 117. Infracciones graves."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title10",
+      "art-121",
+      "Artículo 121. Concepto."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title10",
+      "art-122",
+      "Artículo 122. Ámbitos."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title10",
+      "art-124",
+      "Artículo 124. Ejercicio de la potestad disciplinaria."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title10",
+      "art-125",
+      "Artículo 125. Previsiones de obligado cumplimiento para"
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title10",
+      "art-127",
+      "Artículo 127. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title10",
+      "art-128",
+      "Artículo 128. Infracciones graves."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title10",
+      "art-129",
+      "Artículo 129. Infracciones leves."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title10",
+      "art-140",
+      "Artículo 140. El arbitraje y la mediación en materia de"
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title10",
+      "art-141",
+      "Artículo 141. Función inspectora."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title10",
+      "art-146",
+      "Artículo 146. Definición y naturaleza."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title10",
+      "art-147",
+      "Artículo 147. Competencias."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title1",
+      "art-5",
+      "Artículo 5. Denominación."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-8",
+      "Artículo 8. Constitución de la sociedad cooperativa."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-9",
+      "Artículo 9. Personalidad jurídica, responsabilidad cons"
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-35",
+      "Artículo 35. Impugnación de acuerdos."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-40",
+      "Artículo 40. Delegación de facultades del Consejo Recto"
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-46",
+      "Artículo 46. Régimen general."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-71",
+      "Artículo 71. Fondo de Formación y Sostenibilidad."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-72",
+      "Artículo 72. Documentación social."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-73",
+      "Artículo 73. Auditoría de cuentas."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-75",
+      "Artículo 75. Fusión."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-78",
+      "Artículo 78. Transformación."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-79",
+      "Artículo 79. Disolución."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title3",
+      "art-83",
+      "Artículo 83. Clasificación y normas generales."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title3",
+      "art-109",
+      "Artículo 109. Grupo cooperativo."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title4",
+      "art-113",
+      "Artículo 113. Régimen."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title4",
+      "art-114",
+      "Artículo 114. Procedimiento registral de constitución."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title5",
+      "art-115",
+      "Artículo 115. Interés público de la cooperación. Princi"
+    ],
+    [
+      "BOE-A-2012-877",
+      "title5",
+      "art-116",
+      "Artículo 116. Medidas especiales de promoción cooperati"
+    ],
+    [
+      "BOE-A-2012-877",
+      "title5",
+      "art-118",
+      "Artículo 118. Características generales."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title5",
+      "art-119",
+      "Artículo 119. Funcionamiento y contenido."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title5",
+      "art-120",
+      "Artículo 120. Inspección."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title5",
+      "art-123",
+      "Artículo 123. Infracciones."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title5",
+      "art-124",
+      "Artículo 124. Sanciones y su graduación."
     ]
   ],
   "anotando": [
@@ -78909,6 +80433,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-61",
       "Artículo 61. Derecho a formular propuestas y sugerencia"
+    ],
+    [
+      "BOE-A-2020-12882",
+      "title3",
+      "art-12",
+      "Artículo 12. Recogida de información y coordinación asi"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title10",
+      "art-308",
+      "Artículo 308. Sistema Vasco de Información sobre la Inf"
     ]
   ],
   "antimicrobianos": [
@@ -79359,6 +80895,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-40",
       "Artículo 40. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-207",
+      "Artículo 207. Cesiones onerosas."
+    ],
+    [
+      "BOE-A-1989-12125",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "anada": [
@@ -79519,6 +81067,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-111",
       "Artículo 111. Potestades del personal inspector."
+    ],
+    [
+      "BOE-A-2002-14086",
+      "title1",
+      "art-24",
+      "Artículo 24. Peticiones específicas de información esta"
     ]
   ],
   "anglosajon": [
@@ -79707,6 +81261,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-21",
       "Artículo 21. Procedimiento."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title2",
+      "art-9",
+      "Artículo 9. Cese del personal funcionario interino."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title1",
+      "art-4",
+      "Artículo 4. Planificación de recursos y evaluación de r"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-228",
+      "Artículo 228. Procedimiento para autorizar construccion"
     ]
   ],
   "ana": [
@@ -80717,6 +82289,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-32",
       "Artículo 32. Artistas en espectáculos públicos."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-12",
+      "Artículo 12. Actuaciones preventivas dentro del ámbito "
     ]
   ],
   "antartico": [
@@ -81429,6 +83007,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-231-9",
       "Artículo 231-9. Disposición de la vivienda familiar"
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-52",
+      "Artículo 52. Conflicto de intereses."
     ]
   ],
   "anualizadas": [
@@ -82163,6 +83747,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-92",
+      "Artículo 92. Publicidad dirigida a personas menores."
     ]
   ],
   "anuencia": [
@@ -82413,6 +84003,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-96",
       "Artículo 96. Concepto."
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title3",
+      "art-56-quinquies",
+      "Artículo 56 quinquies. Zonificación de la Red Natura 20"
     ]
   ],
   "antepondran": [
@@ -82441,6 +84037,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-14",
       "Artículo 14. Infracciones."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-112",
+      "Artículo 112. Medidas de prevención y detección."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-17",
+      "Artículo 17. De la publicidad."
     ]
   ],
   "angustia": [
@@ -82867,6 +84475,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title11",
       "art-331-6",
       "Artículo 331-6. Otras infracciones."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title4",
+      "art-49",
+      "Artículo 49. Actuaciones preventivas en el ámbito sanit"
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title8",
+      "art-127",
+      "Artículo 127. Infracciones graves."
     ]
   ],
   "analitos": [
@@ -82901,6 +84521,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-5",
       "Artículo 5. Principios de la acción preventiva."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-177",
+      "Artículo 177. Indicadores de riesgo."
     ]
   ],
   "anunciando": [
@@ -83121,6 +84747,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-113",
       "Artículo 113. Actas de la actuación inspectora."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title2",
+      "art-19",
+      "Artículo 19. Comunicación por parte de personas menores"
+    ],
+    [
+      "BOE-A-2013-2253",
+      "title1",
+      "art-3",
+      "Artículo 3. Gratuidad y carácter altruista."
     ]
   ],
   "antorcha": [
@@ -83309,6 +84947,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title10",
       "art-350",
       "Artículo 350. Infracciones."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title2",
+      "art-12",
+      "Artículo 12. Medidas de control y mejora del estado de "
     ]
   ],
   "anualizada": [
@@ -83323,6 +84967,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-21",
       "Artículo 21. Solicitud."
+    ],
+    [
+      "BOE-A-2023-3125",
+      "title7",
+      "art-26",
+      "Artículo 26. Sistema de indicadores."
     ]
   ],
   "anagrama": [
@@ -83375,6 +85025,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-25",
       "Artículo 25. Especialidades del número de identificació"
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "anhidrita": [
@@ -84437,6 +86093,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-34",
       "Artículo 34. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title10",
+      "art-127",
+      "Artículo 127. Infracciones muy graves."
     ]
   ],
   "anuente": [
@@ -84657,6 +86319,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title2",
+      "art-13",
+      "Artículo 13. Principios de actuación."
     ]
   ],
   "anticipatorias": [
@@ -84913,6 +86581,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Características técnicas."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title2",
+      "art-26",
+      "Artículo 26. Cuota tributaria."
     ]
   ],
   "antefirma": [
@@ -84985,6 +86659,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-48",
       "Artículo 48. Medidas y actuaciones para el empleo."
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title5",
+      "art-57",
+      "Artículo 57. El Síndic de Greuges."
     ]
   ],
   "anexionarse": [
@@ -85921,6 +87601,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-44",
       "Artículo 44. Identidad e imagen comunes."
+    ],
+    [
+      "BOE-A-2011-2752",
+      "title3",
+      "art-27",
+      "Artículo 27. Identificación del Sistema Público de Serv"
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title4",
+      "art-37",
+      "Artículo 37. Empleo de la denominación."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title8",
+      "art-111",
+      "Artículo 111. Infracciones leves."
     ]
   ],
   "anularen": [
@@ -86949,6 +88647,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-9",
       "Artículo 9. Clasificación de la cartuchería."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-20",
+      "Artículo 20. Uso de armas."
     ]
   ],
   "anac": [
@@ -87285,6 +88989,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-20",
       "Artículo 20. Documentación para la tramitación del régi"
+    ],
+    [
+      "BOE-A-2026-23274",
+      "title3",
+      "art-11",
+      "Artículo 11. Inicio."
     ]
   ],
   "antipedrisco": [
@@ -87873,6 +89583,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-136",
       "Artículo 136."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-228",
+      "Artículo 228. Procedimiento para autorizar construccion"
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
     ]
   ],
   "antenupciales": [
@@ -87889,6 +89611,36 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-24",
       "Artículo 24. Uso no sexista del lenguaje en el ámbito a"
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title3",
+      "art-15",
+      "Artículo 15. Planes de igualdad de mujeres y hombres de"
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title4",
+      "art-21",
+      "Artículo 21. Coeducación."
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title4",
+      "art-24",
+      "Artículo 24. Manifestaciones culturales."
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title4",
+      "art-25",
+      "Artículo 25. Medios de comunicación y tecnologías de la"
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title4",
+      "art-28",
+      "Artículo 28. Universidades e investigación."
     ]
   ],
   "androcentrista": [
@@ -87911,6 +89663,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-28",
       "Artículo 28. Planificación estratégica para la igualdad"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-31",
+      "Artículo 31. Promoción de los derechos de las personas "
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-37",
+      "Artículo 37. Obligaciones relativas al Servicio de Insp"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-40",
+      "Artículo 40. Garantía de los derechos en el ámbito univ"
     ]
   ],
   "androcentrismo": [
@@ -87919,6 +89695,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-121",
       "Artículo 121. Acciones positivas en la gestión cultural"
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title4",
+      "art-24",
+      "Artículo 24. Manifestaciones culturales."
     ]
   ],
   "angula": [
@@ -88187,6 +89969,108 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-130",
       "Artículo 130. Campañas informativas y actividades de di"
+    ]
+  ],
+  "androcentricos": [
+    [
+      "BOE-A-2015-9676",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de actuación de los poderes públ"
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title4",
+      "art-20",
+      "Artículo 20. Participación social de las mujeres."
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title4",
+      "art-21",
+      "Artículo 21. Coeducación."
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title4",
+      "art-49",
+      "Artículo 49. Investigación en ciencias de la salud."
+    ]
+  ],
+  "anularlo": [
+    [
+      "BOE-A-2015-6877",
+      "title6",
+      "art-56",
+      "Artículo 56. Planes de Ordenación Cinegética."
+    ]
+  ],
+  "ancestros": [
+    [
+      "BOE-A-1999-16378",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y siglas."
+    ]
+  ],
+  "animaciones": [
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-92",
+      "Artículo 92. Publicidad dirigida a personas menores."
+    ]
+  ],
+  "anonimizaran": [
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-15",
+      "Artículo 15. Estadísticas y estudios."
+    ]
+  ],
+  "antincendios": [
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-131",
+      "Artículo 131. Gastos de urbanización."
+    ]
+  ],
+  "anei": [
+    [
+      "BOE-A-2018-806",
+      "title9",
+      "art-166",
+      "Artículo 166. Competencias municipales y supramunicipal"
+    ]
+  ],
+  "antideportiva": [
+    [
+      "BOE-A-2016-7566",
+      "title4",
+      "art-38",
+      "Artículo 38. Deportistas de alto nivel de Andalucía."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title4",
+      "art-39",
+      "Artículo 39. Deportistas de alto rendimiento de Andaluc"
+    ]
+  ],
+  "anuda": [
+    [
+      "BOE-A-2012-877",
+      "title3",
+      "art-91",
+      "Artículo 91. Socios y socias temporales."
     ]
   ]
 };

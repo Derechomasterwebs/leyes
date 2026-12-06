@@ -4281,6 +4281,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-60",
       "Artículo 60. Fines."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title4",
+      "art-41",
+      "Artículo 41. Parques naturales."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title4",
+      "art-61",
+      "Artículo 61. Áreas naturales a incluir en la Red."
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "hundimiento": [
@@ -9687,6 +9705,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-12",
       "Artículo 12. Proyecciones climáticas."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-105",
+      "Artículo 105. Cuota tributaria."
     ]
   ],
   "huida": [
@@ -10347,6 +10371,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-63",
       "Artículo 63. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title7",
+      "art-94",
+      "Artículo 94. Deducción de retribuciones."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title8",
+      "art-97",
+      "Artículo 97. Derechos individuales ejercidos colectivam"
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title10",
+      "art-134",
+      "Artículo 134. Faltas muy graves."
     ]
   ],
   "huespedes": [
@@ -10385,6 +10427,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-33",
       "Artículo 33. Modalidades."
+    ],
+    [
+      "BOE-A-1999-12089",
+      "title3",
+      "art-26",
+      "Artículo 26. Establecimientos hoteleros."
     ]
   ],
   "humo": [
@@ -10567,6 +10615,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-546-13",
       "Artículo 546-13. Inmisiones ilegítimas."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-27",
+      "Artículo 27. Prohibiciones para la protección de poblac"
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-21",
+      "Artículo 21. De las limitaciones de la venta y del cons"
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-23",
+      "Artículo 23. Plan de actuaciones contra el tabaquismo."
     ]
   ],
   "humos": [
@@ -11417,6 +11483,30 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-13",
       "Artículo 13. La ayuda humanitaria: General y de emergen"
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title4",
+      "art-51",
+      "Artículo 51. Cooperación al desarrollo y fomento de la "
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title6",
+      "art-80",
+      "Artículo 80. Misiones de cooperación internacional."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title8",
+      "art-107",
+      "Artículo 107. Otros permisos del personal funcionario."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title2",
+      "art-17",
+      "Artículo 17. Deber de comunicación cualificado."
     ]
   ],
   "huelgas": [
@@ -11979,6 +12069,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-167",
       "Artículo 167. Exenciones."
+    ],
+    [
+      "BOE-A-2012-10756",
+      "title2",
+      "art-29",
+      "Artículo 29. Modificación de la Ley 3/2003, de 13 de fe"
     ]
   ],
   "huevos": [
@@ -12509,6 +12605,72 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-14",
       "Artículo 14. Zonas de repoblación marina."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-101",
+      "Artículo 101. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-273",
+      "Artículo 273. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-277",
+      "Artículo 277. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title7",
+      "art-63",
+      "Artículo 63. Las granjas cinegéticas."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title9",
+      "art-74",
+      "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title9",
+      "art-75",
+      "Artículo 75. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y siglas."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title5",
+      "art-64",
+      "Artículo 64. Régimen general de protección."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title5",
+      "art-77",
+      "Artículo 77. Prohibiciones en relación con las especies"
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title4",
+      "art-59",
+      "Artículo 59. Catálogo de Especies Amenazadas de Extrema"
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title5",
+      "art-66",
+      "Artículo 66. Infracciones."
     ]
   ],
   "humanidades": [
@@ -13297,6 +13459,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-27",
       "Artículo 27. El currículo."
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title4",
+      "art-21",
+      "Artículo 21. Coeducación."
     ]
   ],
   "humillen": [
@@ -13753,6 +13921,42 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-73",
       "Artículo 73. Sumideros de carbono."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-26",
+      "Artículo 26. Medios prohibidos de caza y de control de "
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title2",
+      "art-7",
+      "Artículo 7. Demandas ambientales en la planificación hi"
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title2",
+      "art-9",
+      "Artículo 9. Autorización de actuaciones que supongan da"
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title4",
+      "art-48",
+      "Artículo 48. Zonas periféricas de protección."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title8",
+      "art-109",
+      "Artículo 109. Infracciones graves."
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title3",
+      "art-27-quater",
+      "Artículo 27 quáter. Áreas Protegidas por instrumentos i"
     ]
   ],
   "huerfanos": [
@@ -14471,6 +14675,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-6",
       "Artículo 6. Finalidades."
+    ],
+    [
+      "BOE-A-2001-3896",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios informadores."
     ]
   ],
   "humanisticos": [
@@ -14697,6 +14907,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-7",
       "Artículo 7. Misión del estudio."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title10",
+      "art-313",
+      "Artículo 313. Formación en el ámbito de la educación su"
     ]
   ],
   "humedas": [
@@ -15005,6 +15221,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title10",
       "art-195",
       "Artículo 195. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title5",
+      "art-66",
+      "Artículo 66. Infracciones."
     ]
   ],
   "huerfano": [
@@ -15683,6 +15905,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-555-8",
       "Artículo 555-8. Medianería de vallado."
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-44",
+      "Artículo 44. Hecho imponible."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-50",
+      "Artículo 50. Zonas de Seguridad."
     ]
   ],
   "hulla": [
@@ -16783,6 +17017,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-130",
       "Artículo 130. Campañas informativas y actividades de di"
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title5",
+      "art-55",
+      "Artículo 55. Apoyo a la comercialización de los product"
     ]
   ],
   "hurtados": [
@@ -16871,6 +17111,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-221-39",
       "Artículo 221-39. Relaciones personales."
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title4",
+      "art-52",
+      "Artículo 52. Trata, explotación sexual y prostitución."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title1",
+      "art-11",
+      "Artículo 11. Protección contra la violencia."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title2",
+      "art-14",
+      "Artículo 14. Garantía del derecho a la vida y a la inte"
     ]
   ],
   "hundimientos": [
@@ -16983,6 +17241,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-7",
       "Artículo 7. Ámbitos de la LGBTI-fobia."
+    ],
+    [
+      "BOE-A-2014-11992",
+      "title7",
+      "art-67",
+      "Artículo 67. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "huertas": [
@@ -17173,6 +17443,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-79",
       "Artículo 79. Normas comunes."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-227",
+      "Artículo 227. Competencia para autorizar construcciones"
     ]
   ],
   "hules": [
@@ -17331,6 +17607,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-133",
       "Artículo 133. Cesión de la tasa por los servicios facul"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-21",
+      "Artículo 21. Utilización de perros y otros animales en "
     ]
   ],
   "huron": [
@@ -17829,6 +18111,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-64",
       "Artículo 64. Adaptación al cambio climático en el medio"
+    ],
+    [
+      "BOE-A-2026-15683",
+      "title7",
+      "art-118",
+      "Artículo 118. Modificación de la Ley 5/2018, de 6 de ma"
     ]
   ],
   "huso": [
@@ -17925,6 +18213,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-283",
+      "Artículo 283. Cuota tributaria de la tasa por inspecció"
     ]
   ],
   "huevo": [
@@ -18155,6 +18449,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-130",
       "Artículo 130. Campañas informativas y actividades de di"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title3",
+      "art-37",
+      "Artículo 37. Suelo urbano."
     ]
   ],
   "hurtada": [
@@ -18611,6 +18911,14 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title14",
       "art-233",
       "Artículo 233. Modificación de la Ley 3/2016 (Prórroga d"
+    ]
+  ],
+  "hub": [
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-61",
+      "Artículo 61. Espacios libres y equipamientos de sistema"
     ]
   ]
 };

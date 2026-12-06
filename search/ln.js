@@ -258,5 +258,31 @@ window.BOE_SEARCH_SHARDS["ln"] = {
       "art-96",
       "Artículo 96. Infracciones leves."
     ]
+  ],
+  "lnformacion": [
+    [
+      "BOE-A-2011-7752",
+      "title3",
+      "art-28",
+      "Artículo 28. Funciones de los cuerpos del subgrupo A1."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title3",
+      "art-29",
+      "Artículo 29. Funciones de los cuerpos del subgrupo A2."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title3",
+      "art-30",
+      "Artículo 30. Funciones de los cuerpos del grupo B."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title3",
+      "art-31",
+      "Artículo 31. Funciones de los cuerpos del subgrupo C1."
+    ]
   ]
 };

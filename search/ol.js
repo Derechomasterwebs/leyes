@@ -1159,6 +1159,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title5",
+      "art-60",
+      "Artículo 60. Funciones."
     ]
   ],
   "olores": [

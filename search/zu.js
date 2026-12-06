@@ -408,5 +408,21 @@ window.BOE_SEARCH_SHARDS["zu"] = {
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
+  ],
+  "zurrones": [
+    [
+      "BOE-A-2015-6877",
+      "title8",
+      "art-70",
+      "Artículo 70. Funciones de los Agentes de la Autoridad p"
+    ]
+  ],
+  "zug": [
+    [
+      "BOE-A-1998-20256",
+      "title3",
+      "art-56-quinquies",
+      "Artículo 56 quinquies. Zonificación de la Red Natura 20"
+    ]
   ]
 };

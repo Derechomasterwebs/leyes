@@ -226,5 +226,27 @@ window.BOE_SEARCH_SHARDS["oj"] = {
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
     ]
+  ],
+  "ojeadores": [
+    [
+      "BOE-A-2015-6877",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "ojeo": [
+    [
+      "BOE-A-2015-6877",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-27",
+      "Artículo 27. Prohibiciones para la protección de poblac"
+    ]
   ]
 };

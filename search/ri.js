@@ -493,6 +493,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title7",
       "art-561-28",
       "Artículo 561-28. Árboles o arbustos que se renuevan o r"
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title2",
+      "art-9",
+      "Artículo 9. Autorización de actuaciones que supongan da"
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title8",
+      "art-109",
+      "Artículo 109. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-229",
+      "Artículo 229. Autorizaciones de usos, construcciones, i"
     ]
   ],
   "rias": [
@@ -797,6 +815,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-91",
       "Artículo 91. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2026-15683",
+      "title7",
+      "art-112",
+      "Artículo 112. Modificación del Decreto 272/2019, de 27 "
     ]
   ],
   "rios": [
@@ -2651,6 +2675,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-64",
       "Artículo 64. Faltas leves."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title10",
+      "art-116",
+      "Artículo 116. Infracciones muy graves."
     ]
   ],
   "rigiendose": [
@@ -3199,6 +3229,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-18",
       "Artículo 18. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title3",
+      "art-83",
+      "Artículo 83. Clasificación y normas generales."
     ]
   ],
   "rinones": [
@@ -4513,6 +4555,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-54",
       "Artículo 54. Infracciones."
+    ],
+    [
+      "BOE-A-2002-14086",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title3",
+      "art-26",
+      "Artículo 26. Derecho a ser oída y escuchada."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title10",
+      "art-312",
+      "Artículo 312. Formación específica en materia de infanc"
     ]
   ],
   "ritmo": [
@@ -4869,6 +4929,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-40",
       "Artículo 40. Pago de la subvención."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-158",
+      "Artículo 158. Elección del sistema."
     ]
   ],
   "rigen": [
@@ -7413,6 +7479,30 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-18",
       "Artículo 18. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2006-3158",
+      "title3",
+      "art-29",
+      "Artículo 29. Áreas urbanas."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title2",
+      "art-11",
+      "Artículo 11. Personal laboral."
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title1",
+      "art-3",
+      "Artículo 3. Otros sujetos del Patrimonio Histórico y Cu"
+    ],
+    [
+      "BOE-A-1991-23616",
+      "title1",
+      "art-16",
+      "Artículo 16. Elecciones parciales."
     ]
   ],
   "riego": [
@@ -8877,6 +8967,30 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-29",
       "Artículo 29. Autorización de inicio de la actividad en "
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title6",
+      "art-149",
+      "Artículo 149. Supervisión de los recursos de acogimient"
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title7",
+      "art-82",
+      "Artículo 82. Definición, catálogo y depósito de bienes "
     ]
   ],
   "rite": [
@@ -10381,6 +10495,66 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-19",
       "Artículo 19. Funciones."
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidades."
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de actuación de los poderes públ"
+    ],
+    [
+      "BOE-A-2011-2752",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos del Sistema Público de Servicios "
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title5",
+      "art-70",
+      "Artículo 70. Fomento de las energías renovables en el m"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-46",
+      "Artículo 46. Suspensión de la actividad cinegética."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title6",
+      "art-56",
+      "Artículo 56. Planes de Ordenación Cinegética."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-60",
+      "Artículo 60. Medidas orientadas a promover la inclusión"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title3",
+      "art-46",
+      "Artículo 46. Suelo rústico."
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title2",
+      "art-6",
+      "Artículo 6. Clasificación."
     ]
   ],
   "riadas": [
@@ -10463,6 +10637,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-16",
       "Artículo 16. Medidas de fomento de la convivencia y la "
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title9",
+      "art-109",
+      "Artículo 109. Objetivos."
     ]
   ],
   "rigurosas": [
@@ -12559,6 +12739,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-18",
       "Artículo 18. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title2",
+      "art-13",
+      "Artículo 13. Principios de actuación."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title2",
+      "art-24",
+      "Artículo 24. Definición y determinación del aprovechami"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title2",
+      "art-29",
+      "Artículo 29. Deberes de las personas propietarias de su"
     ]
   ],
   "ritmos": [
@@ -12755,6 +12953,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-6",
       "Artículo 6. Clases de miembros."
+    ],
+    [
+      "BOE-A-2014-1368",
+      "title1",
+      "art-10",
+      "Artículo 10. Deducción por cantidades donadas para la c"
     ]
   ],
   "rinv": [
@@ -13263,6 +13467,36 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-61",
       "Artículo 61. Concursos y sorteos."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-70",
+      "Artículo 70. Base imponible."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-71",
+      "Artículo 71. Exenciones."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-72",
+      "Artículo 72. Tipos y cuotas tributarios."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-73",
+      "Artículo 73. Devengo."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-74",
+      "Artículo 74. Pago e ingreso."
     ]
   ],
   "rinda": [
@@ -13487,6 +13721,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-159",
       "Artículo 159. Medidas para promover la libre concurrenc"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title9",
+      "art-77",
+      "Artículo 77. Graduación de las sanciones."
     ]
   ],
   "rina": [
@@ -14397,6 +14637,42 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title7",
       "art-87",
       "Artículo 87. Porcentajes de participación de las Comuni"
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title2",
+      "art-3",
+      "Artículo 3. Creación, naturaleza y finalidad."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title2",
+      "art-5",
+      "Artículo 5. Hecho imponible."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title2",
+      "art-18",
+      "Artículo 18. Naturaleza y finalidad del impuesto."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title2",
+      "art-19",
+      "Artículo 19. Hecho imponible."
     ]
   ],
   "rico": [
@@ -14485,6 +14761,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-16",
       "Artículo 16. Suelo no urbanizable de protección."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios inspiradores y fines de la orden"
     ]
   ],
   "rioseco": [
@@ -15347,6 +15629,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-13",
       "Artículo 13. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title2",
+      "art-9",
+      "Artículo 9. Autorización de actuaciones que supongan da"
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title8",
+      "art-109",
+      "Artículo 109. Infracciones graves."
     ]
   ],
   "riparios": [
@@ -15383,6 +15677,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title3",
+      "art-22",
+      "Artículo 22. Corredores Ecológicos y de Biodiversidad."
     ]
   ],
   "rical": [
@@ -15517,6 +15817,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-1-bis",
       "Artículo 1 bis. Definiciones."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title3",
+      "art-37",
+      "Artículo 37. Suelo urbano."
     ]
   ],
   "ribazos": [
@@ -15569,6 +15875,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-32",
+      "Artículo 32. Deducciones autonómicas a aplicar sobre la"
     ]
   ],
   "riojano": [
@@ -15601,6 +15913,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title4",
+      "art-77",
+      "Artículo 77. Defensoría del contribuyente riojano."
     ]
   ],
   "rivadedeva": [
@@ -16177,6 +16495,22 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title10",
       "art-197",
       "Artículo 197. Modificación del texto refundido de la le"
+    ]
+  ],
+  "rincones": [
+    [
+      "BOE-A-1999-13022",
+      "title2",
+      "art-6",
+      "Artículo 6. Clasificación."
+    ]
+  ],
+  "riae": [
+    [
+      "BOE-A-2018-806",
+      "title6",
+      "art-125",
+      "Artículo 125. Evaluación de los edificios e inspección "
     ]
   ]
 };

@@ -6907,6 +6907,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-64",
       "Artículo 64. Modificación del artículo 187 del texto re"
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title4",
+      "art-43",
+      "Artículo 43. Adaptaciones razonables."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title8",
+      "art-158-quater",
+      "Artículo 158 quater. Funciones de las entidades privada"
     ]
   ],
   "otorgue": [
@@ -10217,6 +10229,36 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-19",
       "Artículo 19. Pérdida de la condición de perro de asiste"
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title8",
+      "art-127",
+      "Artículo 127. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title6",
+      "art-129",
+      "Artículo 129. Edificaciones y construcciones inadecuada"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title8",
+      "art-152",
+      "Artículo 152. Proyecto técnico y licencia urbanística."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title8",
+      "art-156",
+      "Artículo 156. Modificaciones durante la ejecución de la"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title9",
+      "art-187",
+      "Artículo 187. Medida cautelar de suspensión."
     ]
   ],
   "otorgaron": [
@@ -10297,6 +10339,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-231-20",
       "Artículo 231-20. Pactos en previsión de una ruptura mat"
+    ],
+    [
+      "BOE-A-2006-3158",
+      "title5",
+      "art-40",
+      "Artículo 40. Régimen jurídico de las licencias de autot"
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title4",
+      "art-37",
+      "Artículo 37. Deberes de las personas deportistas."
     ]
   ],
   "otorgante": [
@@ -11015,6 +11069,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-45",
       "Artículo 45. Análisis técnico del expediente."
+    ],
+    [
+      "BOE-A-2014-11992",
+      "title7",
+      "art-74",
+      "Artículo 74. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-90",
+      "Artículo 90. Elaboración."
     ]
   ],
   "otorgantes": [
@@ -11599,6 +11665,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-143",
       "Artículo 143. Modificación de la Ley 19/2010 (Impuesto "
+    ],
+    [
+      "BOE-A-2018-806",
+      "title4",
+      "art-76",
+      "Artículo 76. Gastos de urbanización a cargo de las pers"
     ]
   ],
   "otorgaran": [
@@ -13833,6 +13905,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-7",
       "Artículo 7. Ventajas de los fundadores."
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title2",
+      "art-21",
+      "Artículo 21. Definición."
     ]
   ],
   "otorgasen": [
@@ -14281,6 +14359,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-61",
       "Artículo 61. Inicio de la actividad."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-110",
+      "Artículo 110. Declaración de idoneidad para la adopción"
     ]
   ],
   "otorgaren": [
@@ -14459,6 +14543,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title9",
       "art-80",
       "Artículo 80. Tipificación de las infracciones en relaci"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-94",
+      "Artículo 94. Aprobación definitiva."
     ]
   ],
   "otorgandose": [
@@ -14753,6 +14843,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-47",
       "Artículo 47. El certificado de aeropuerto."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-50",
+      "Artículo 50. Actuaciones para la promoción del derecho "
     ]
   ],
   "otorgarsele": [
@@ -14823,6 +14919,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title10",
       "art-195",
       "Artículo 195. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title8",
+      "art-151",
+      "Artículo 151. Procedimiento de otorgamiento de las lice"
     ]
   ],
   "otorgare": [
@@ -14943,6 +15045,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-82",
       "Artículo 82. Avales."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-51",
+      "Artículo 51. Suspensión de aprobaciones y otorgamientos"
     ]
   ],
   "otorgandoles": [
@@ -14975,6 +15083,24 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-19",
       "Artículo 19. Incumplimiento de las obligaciones y condi"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-132",
+      "Artículo 132. Concepto y supuestos de la normalización "
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-162",
+      "Artículo 162. Aprobación de los Estatutos y constitució"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-200",
+      "Artículo 200. Normas de procedimiento del realojo."
     ]
   ],
   "otorgaba": [
@@ -15073,6 +15199,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-17",
       "Artículo 17. Áreas funcionales."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-62",
+      "Artículo 62. Atención sanitaria a las personas trans."
     ]
   ],
   "other": [

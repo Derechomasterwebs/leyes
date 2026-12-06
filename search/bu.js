@@ -7327,6 +7327,30 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title7",
       "art-70",
       "Artículo 70. Infracciones graves."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title2",
+      "art-11",
+      "Artículo 11. Competencias de la Administración de la Ju"
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title8",
+      "art-86",
+      "Artículo 86. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title10",
+      "art-116",
+      "Artículo 116. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title10",
+      "art-117",
+      "Artículo 117. Infracciones graves."
     ]
   ],
   "bursatil": [
@@ -7717,6 +7741,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-5",
       "Artículo 5. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2017-1373",
+      "title2",
+      "art-18",
+      "Artículo 18. Información sobre subvenciones y ayudas pú"
     ]
   ],
   "busingen": [
@@ -8971,6 +9001,138 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-34-bis",
       "Artículo 34 bis. Recargo para la ciudad de Barcelona"
+    ],
+    [
+      "BOE-A-2003-7873",
+      "title1",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2003-7873",
+      "title1",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2003-7873",
+      "title1",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-2003-7873",
+      "title3",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title3",
+      "art-52",
+      "Artículo 52. Elaboración y aprobación del Plan."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-38",
+      "Artículo 38. Documentación de los planes generales."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-51",
+      "Artículo 51. Suspensión de aprobaciones y otorgamientos"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-55",
+      "Artículo 55. Tramitación del planeamiento."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-62",
+      "Artículo 62. Suspensión de la vigencia del planeamiento"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-65",
+      "Artículo 65. Ejecutividad de los instrumentos de planea"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title4",
+      "art-73",
+      "Artículo 73. Procedimiento de delimitación de las unida"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title4",
+      "art-83",
+      "Artículo 83. La Junta de Compensación."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title4",
+      "art-95",
+      "Artículo 95. Liberación de bienes en el sistema de expr"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title4",
+      "art-98",
+      "Artículo 98. Convenios municipales de planeamiento y de"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title6",
+      "art-117",
+      "Artículo 117. Procedimiento para el desarrollo de la ej"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title6",
+      "art-118",
+      "Artículo 118. Tramitación y adjudicación de programas d"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title7",
+      "art-135",
+      "Artículo 135. Tramitación del procedimiento de tasación"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title8",
+      "art-158-quater",
+      "Artículo 158 quater. Funciones de las entidades privada"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title8",
+      "art-158-octies",
+      "Artículo 158 octies. Autorización administrativa."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title8",
+      "art-158-undecies",
+      "Artículo 158 undecies. Suspensión de la autorización de"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title8",
+      "art-158-duodecies",
+      "Artículo 158 duodecies. Extinción de la autorización de"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title8",
+      "art-158-ter-2",
+      "Artículo 158 terdecies. Fijación de precios."
     ]
   ],
   "busquedas": [
@@ -9627,6 +9789,102 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-8",
       "Artículo 8. Actividades."
+    ],
+    [
+      "BOE-A-2001-3896",
+      "title5",
+      "art-28",
+      "Artículo 28. Asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2020-12882",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2020-12882",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2020-12882",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-12882",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios informadores y de actuación."
+    ],
+    [
+      "BOE-A-2020-12882",
+      "title1",
+      "art-5",
+      "Artículo 5. Promoción de la salud bucodental."
+    ],
+    [
+      "BOE-A-2020-12882",
+      "title2",
+      "art-6",
+      "Artículo 6. Creación y objeto del Programa de atención "
+    ],
+    [
+      "BOE-A-2020-12882",
+      "title2",
+      "art-7",
+      "Artículo 7. Destinatarios del Programa de atención dent"
+    ],
+    [
+      "BOE-A-2020-12882",
+      "title2",
+      "art-8",
+      "Artículo 8. Personas con diversidad funcional."
+    ],
+    [
+      "BOE-A-2020-12882",
+      "title2",
+      "art-9",
+      "Artículo 9. Servicios incluidos en el Programa de atenc"
+    ],
+    [
+      "BOE-A-2020-12882",
+      "title2",
+      "art-10",
+      "Artículo 10. Provisión de los servicios incluidos en el"
+    ],
+    [
+      "BOE-A-2020-12882",
+      "title2",
+      "art-11",
+      "Artículo 11. Planificación profesional."
+    ],
+    [
+      "BOE-A-2020-12882",
+      "title3",
+      "art-12",
+      "Artículo 12. Recogida de información y coordinación asi"
+    ],
+    [
+      "BOE-A-2020-12882",
+      "title3",
+      "art-13",
+      "Artículo 13. Seguimiento de la práctica odontológica."
+    ],
+    [
+      "BOE-A-2020-12882",
+      "title4",
+      "art-14",
+      "Artículo 14. Creación y regulación de la Oficina de Sal"
+    ],
+    [
+      "BOE-A-2020-12882",
+      "title4",
+      "art-15",
+      "Artículo 15. Funciones de la Oficina de Salud Bucodenta"
     ]
   ],
   "buscando": [
@@ -9869,6 +10127,24 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-132",
       "Artículo 132. Educación en materia de consumo."
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title5",
+      "art-51",
+      "Artículo 51. Apoyo al sector agrícola, ganadero y fores"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title1",
+      "art-3",
+      "Artículo 3. Impacto de las normas en la infancia y en l"
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title3",
+      "art-28",
+      "Artículo 28. Deporte de ocio."
     ]
   ],
   "buscaran": [
@@ -10259,6 +10535,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-14",
       "Artículo 14. La coordinación."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-164",
+      "Artículo 164. Derechos en el marco de los procedimiento"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-92",
+      "Artículo 92. Principios de actuación."
     ]
   ],
   "burgos": [
@@ -10947,6 +11235,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-23",
       "Artículo 23. Participación política."
+    ],
+    [
+      "BOE-A-2014-11992",
+      "title3",
+      "art-29",
+      "Artículo 29. Definiciones."
     ]
   ],
   "buscara": [
@@ -11113,6 +11407,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-57",
       "Artículo 57. Requisitos técnicos del medio electrónico "
+    ],
+    [
+      "BOE-A-2025-18966",
+      "title2",
+      "art-8",
+      "Artículo 8. Buzón de Simplificación Administrativa."
+    ],
+    [
+      "BOE-A-2026-15683",
+      "title1",
+      "art-9",
+      "Artículo 9. Buzón en materia regulatoria."
     ]
   ],
   "buscadores": [
@@ -11269,6 +11575,42 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-79",
       "Artículo 79. Contenido de la prestación."
+    ],
+    [
+      "BOE-A-2020-12882",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2020-12882",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2020-12882",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios informadores y de actuación."
+    ],
+    [
+      "BOE-A-2020-12882",
+      "title1",
+      "art-5",
+      "Artículo 5. Promoción de la salud bucodental."
+    ],
+    [
+      "BOE-A-2020-12882",
+      "title2",
+      "art-8",
+      "Artículo 8. Personas con diversidad funcional."
+    ],
+    [
+      "BOE-A-2020-12882",
+      "title3",
+      "art-13",
+      "Artículo 13. Seguimiento de la práctica odontológica."
     ]
   ],
   "butroe": [
@@ -12093,6 +12435,24 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-49",
       "Artículo 49. Extensión de la red."
+    ],
+    [
+      "BOE-A-2014-11992",
+      "title3",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title2",
+      "art-12",
+      "Artículo 12. Devengo."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-20",
+      "Artículo 20. Limitaciones a la promoción."
     ]
   ],
   "bubalus": [
@@ -12433,6 +12793,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-64",
       "Artículo 64. Jóvenes y sociedad de la información."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title2",
+      "art-18",
+      "Artículo 18. Garantía del derecho a la libertad de expr"
     ]
   ],
   "burocracia": [
@@ -12447,6 +12813,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title7",
       "art-82",
       "Artículo 82. Finalidades."
+    ],
+    [
+      "BOE-A-2023-3125",
+      "title7",
+      "art-26",
+      "Artículo 26. Sistema de indicadores."
     ]
   ],
   "bulimia": [
@@ -12473,6 +12845,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title11",
       "art-331-6",
       "Artículo 331-6. Otras infracciones."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title4",
+      "art-49",
+      "Artículo 49. Actuaciones preventivas en el ámbito sanit"
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title8",
+      "art-127",
+      "Artículo 127. Infracciones graves."
     ]
   ],
   "built": [
@@ -12481,6 +12865,22 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-23",
       "Artículo 23. Modificaciones de parques eólicos y planta"
+    ]
+  ],
+  "buchonas": [
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-27",
+      "Artículo 27. Prohibiciones para la protección de poblac"
+    ]
+  ],
+  "butlletin": [
+    [
+      "BOE-A-2018-806",
+      "title4",
+      "art-83",
+      "Artículo 83. La Junta de Compensación."
     ]
   ]
 };

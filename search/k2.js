@@ -20,5 +20,21 @@ window.BOE_SEARCH_SHARDS["k2"] = {
       "art-5",
       "Artículo 5. Obligación de registrar las operaciones de "
     ]
+  ],
+  "k270": [
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-105",
+      "Artículo 105. Cuota tributaria."
+    ]
+  ],
+  "k232": [
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-105",
+      "Artículo 105. Cuota tributaria."
+    ]
   ]
 };

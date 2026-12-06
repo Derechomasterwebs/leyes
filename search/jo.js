@@ -3803,6 +3803,12 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title1",
       "art-2",
       "Artículo 2. Transporte marítimo o aéreo de mercancías c"
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-32",
+      "Artículo 32. Deducciones autonómicas a aplicar sobre la"
     ]
   ],
   "josep": [

@@ -6671,6 +6671,66 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title12",
       "art-213",
       "Artículo 213. Modificación de la Ley 14/2010 (Derechos "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title1",
+      "art-4",
+      "Artículo 4. Prioridad presupuestaria."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title3",
+      "art-22",
+      "Artículo 22. Instrumentos jurídicos de reconocimiento d"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title3",
+      "art-23",
+      "Artículo 23. Medidas para garantizar el ejercicio de lo"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title3",
+      "art-24",
+      "Artículo 24. Derecho a la prevalencia del interés super"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title3",
+      "art-32",
+      "Artículo 32. Derecho a la salud."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-46",
+      "Artículo 46. Deber de promoción del bienestar de la inf"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-51",
+      "Artículo 51. Actuaciones para la promoción del derecho "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-89",
+      "Artículo 89. Actuaciones de promoción del derecho a la "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-105",
+      "Artículo 105. Prevención y detección de trastornos del "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-106",
+      "Artículo 106. Atención temprana."
     ]
   ],
   "nivelacion": [
@@ -6979,6 +7039,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title5",
       "art-72",
       "Artículo 72. Proyectos de urbanización."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-227",
+      "Artículo 227. Competencia para autorizar construcciones"
     ]
   ],
   "niquel": [
@@ -8401,6 +8467,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title4",
       "art-632-24",
       "Artículo 632-24. Requisitos."
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-72",
+      "Artículo 72. Procedimiento para la bonificación de la c"
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-75",
+      "Artículo 75. Gestión de importes de canon DMA justifica"
     ]
   ],
   "nietos": [
@@ -8607,6 +8685,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title6",
       "art-451-8",
       "Artículo 451-8. Imputación de donaciones y atribuciones"
+    ],
+    [
+      "BOE-A-2009-13567",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto de la mediación."
     ]
   ],
   "ninas": [
@@ -9461,6 +9545,54 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title3",
       "art-29",
       "Artículo 29. La educación infantil."
+    ],
+    [
+      "BOE-A-2014-1368",
+      "title1",
+      "art-3-bis",
+      "Artículo 3 bis. Deducción por gastos de guardería."
+    ],
+    [
+      "BOE-A-2011-2752",
+      "title4",
+      "art-37",
+      "Artículo 37. Prestaciones técnicas de Servicios Sociale"
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title5",
+      "art-60",
+      "Artículo 60. La atención a la infancia y el apoyo a las"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title1",
+      "art-6",
+      "Artículo 6. Conceptos."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-51",
+      "Artículo 51. Actuaciones para la promoción del derecho "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-86",
+      "Artículo 86. Actuaciones para la promoción del derecho "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-105",
+      "Artículo 105. Prevención y detección de trastornos del "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-106",
+      "Artículo 106. Atención temprana."
     ]
   ],
   "nina": [
@@ -9613,6 +9745,252 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title5",
       "art-33",
       "Artículo 33. Promoción de plazas de educación infantil "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title3",
+      "art-32",
+      "Artículo 32. Derecho a la salud."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-51",
+      "Artículo 51. Actuaciones para la promoción del derecho "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-105",
+      "Artículo 105. Prevención y detección de trastornos del "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-106",
+      "Artículo 106. Atención temprana."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-168",
+      "Artículo 168. Medidas de apoyo a las funciones de crian"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-178",
+      "Artículo 178. Intervención desde los servicios sociales"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-184",
+      "Artículo 184. Obligatoriedad de la declaración de riesg"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-212",
+      "Artículo 212. Principios de aplicación de las medidas d"
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title2",
+      "art-29",
+      "Artículo 29. Garantía del derecho a la formación y acce"
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-53",
+      "Artículo 53. Clases de medidas de protección."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-60",
+      "Artículo 60. Situación de riesgo."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-62",
+      "Artículo 62. Resolución del procedimiento."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-63",
+      "Artículo 63. Notificación y comunicación."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-64",
+      "Artículo 64. Cese de la declaración de riesgo."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-65",
+      "Artículo 65. Guarda provisional."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-66",
+      "Artículo 66. Guarda voluntaria."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-67",
+      "Artículo 67. Guarda de hecho y tutela."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-68",
+      "Artículo 68. Guarda judicial."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-69",
+      "Artículo 69. Concepto y situación de desamparo."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-70",
+      "Artículo 70. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-71",
+      "Artículo 71. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-73",
+      "Artículo 73. Resolución del procedimiento."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-75",
+      "Artículo 75. Declaración de desamparo con carácter de u"
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-76",
+      "Artículo 76. Inscripción de la tutela en el Registro Ci"
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-78",
+      "Artículo 78. Ejercicio de la guarda."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-80",
+      "Artículo 80. Regulación de visitas."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-81",
+      "Artículo 81. Concepto y finalidad."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-82",
+      "Artículo 82. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-83",
+      "Artículo 83. Acogimiento familiar especializado."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-89",
+      "Artículo 89. Criterios para la selección de las persona"
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-91",
+      "Artículo 91. Constitución y formalización del acogimien"
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-93",
+      "Artículo 93. Seguimiento y apoyo al acogimiento familia"
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-94",
+      "Artículo 94. Programas de respiro."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-95",
+      "Artículo 95. Relación entre la persona menor de edad y "
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-97",
+      "Artículo 97. Aspectos generales."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-98",
+      "Artículo 98. Recursos de acogimiento residencial."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-99",
+      "Artículo 99. Atención inmediata."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-108",
+      "Artículo 108. Delegación de guarda con fines de adopció"
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-110",
+      "Artículo 110. Declaración de idoneidad para la adopción"
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title8",
+      "art-127",
+      "Artículo 127. Infracciones graves."
     ]
   ],
   "niegan": [
@@ -9675,6 +10053,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-621-15",
       "Artículo 621-16. Entrega frustrada."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title3",
+      "art-32",
+      "Artículo 32. Derecho a la salud."
     ]
   ],
   "nitratos": [
@@ -10213,6 +10597,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title3",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-27",
+      "Artículo 27. Prohibiciones para la protección de poblac"
     ]
   ],
   "nicotina": [
@@ -10553,6 +10943,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title4",
       "art-14",
       "Artículo 14. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-61",
+      "Artículo 61. Principios de actuación para la promoción "
     ]
   ],
   "niepi": [
@@ -11475,6 +11871,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title11",
       "art-209",
       "Artículo 209. Modificación de la 18/2001 (Orientación a"
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-105",
+      "Artículo 105. Cuota tributaria."
     ]
   ],
   "niif": [
@@ -11503,6 +11905,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-7",
       "Artículo 7. Sistema informatizado ECOGAN."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-27",
+      "Artículo 27. Inhalantes y colas."
     ]
   ],
   "nib": [
@@ -11745,6 +12159,36 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen jurídico de protección."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title9",
+      "art-74",
+      "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title5",
+      "art-64",
+      "Artículo 64. Régimen general de protección."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title5",
+      "art-77",
+      "Artículo 77. Prohibiciones en relación con las especies"
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title4",
+      "art-59",
+      "Artículo 59. Catálogo de Especies Amenazadas de Extrema"
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title5",
+      "art-66",
+      "Artículo 66. Infracciones."
     ]
   ],
   "nitrico": [
@@ -11861,6 +12305,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-26",
+      "Artículo 26. Medios prohibidos de caza y de control de "
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-27",
+      "Artículo 27. Prohibiciones para la protección de poblac"
     ]
   ],
   "nieblas": [
@@ -12371,6 +12827,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-9",
       "Artículo 9. Mantenimiento de las líneas eléctricas."
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title3",
+      "art-56-quinquies",
+      "Artículo 56 quinquies. Zonificación de la Red Natura 20"
     ]
   ],
   "nigra": [

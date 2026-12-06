@@ -603,6 +603,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title3",
       "art-35",
       "Artículo 35. Responsabilidad y personas a las que es ex"
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-47",
+      "Artículo 47. La Dirección."
     ]
   ],
   "girar": [
@@ -791,6 +797,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title4",
       "art-61",
       "Artículo 61. Inicio de la actividad."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title9",
+      "art-178",
+      "Artículo 178. Destino de las multas."
     ]
   ],
   "giros": [
@@ -1263,6 +1275,30 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title9",
       "art-93",
       "Artículo 93. Tramitación de la tasación pericial contra"
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-57",
+      "Artículo 57. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-122",
+      "Artículo 122. Período impositivo y devengo."
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-92",
+      "Artículo 92. Período de liquidación."
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-99",
+      "Artículo 99. Período de liquidación."
     ]
   ],
   "girada": [
@@ -1301,6 +1337,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title5",
       "art-545",
       "Artículo 545. Devengo y pago."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-53",
+      "Artículo 53. Devengo y gestión."
     ]
   ],
   "girando": [
@@ -1699,6 +1741,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title4",
       "art-39",
       "Artículo 39. Salud."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-62",
+      "Artículo 62. Atención sanitaria a las personas trans."
     ]
   ],
   "ginecologie": [
@@ -3067,6 +3115,18 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title2",
       "art-2",
       "Artículo 2. De los fisioterapeutas."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-32",
+      "Artículo 32. Deducciones autonómicas a aplicar sobre la"
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title8",
+      "art-93",
+      "Artículo 93. Profesión de monitor o monitora deportivo."
     ]
   ],
   "gimnasia": [

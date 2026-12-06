@@ -1595,6 +1595,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-33",
       "Artículo 33. La formación profesional."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-82",
+      "Artículo 82. Promoción de derechos en el ámbito laboral"
     ]
   ],
   "duelo": [
@@ -2783,6 +2789,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-82",
       "Artículo 82. Adición de un capítulo IV al título XVIII "
+    ],
+    [
+      "BOE-A-2002-14086",
+      "title1",
+      "art-6",
+      "Artículo 6. Cooperación con las restantes Administracio"
     ]
   ],
   "duplicidad": [
@@ -3181,6 +3193,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-101",
       "Artículo 101. Competencias propias de las Entidades Loc"
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title8",
+      "art-115",
+      "Artículo 115. Sanción de infracciones concurrentes."
     ]
   ],
   "duplicidades": [
@@ -3561,6 +3579,36 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-43",
       "Artículo 43. Sistema de Información de Servicios Social"
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-62",
+      "Artículo 62. Tipo de gravamen aplicable a las pérdidas "
+    ],
+    [
+      "BOE-A-2011-2752",
+      "title3",
+      "art-23",
+      "Artículo 23. Plan de Atención Social."
+    ],
+    [
+      "BOE-A-2011-2752",
+      "title3",
+      "art-26",
+      "Artículo 26. Sistema de información de servicios social"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title2",
+      "art-13",
+      "Artículo 13. Principios de actuación."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "duplo": [
@@ -3809,6 +3857,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title6",
       "art-67",
       "Artículo 67. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title9",
+      "art-76",
+      "Artículo 76. Sanción de las infracciones administrativa"
     ]
   ],
   "dudas": [
@@ -6283,6 +6337,42 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-122",
       "Artículo 122. Modificación de la tasa por autorizacione"
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-61",
+      "Artículo 61. Tarifas."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-91",
+      "Artículo 91. Hecho imponible."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-93",
+      "Artículo 93. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-97",
+      "Artículo 97. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-101",
+      "Artículo 101. Cuota tributaria."
+    ],
+    [
+      "BOE-A-1999-12089",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines de la actuación administrativa."
     ]
   ],
   "duda": [
@@ -7005,6 +7095,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-624-5",
       "Artículo 624-5. Pago de la pensión."
+    ],
+    [
+      "BOE-A-2009-13567",
+      "title2",
+      "art-6",
+      "Artículo 6. Imparcialidad y neutralidad de la persona m"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-25",
+      "Artículo 25. De la propiedad de las piezas de caza y de"
     ]
   ],
   "duren": [
@@ -7157,6 +7259,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-37",
       "Artículo 37. Plazo de permanencia en destino forzoso."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-50",
+      "Artículo 50. Zonas de Seguridad."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-10",
+      "Artículo 10. Actuaciones informativas."
     ]
   ],
   "dueno": [
@@ -8213,6 +8327,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title15",
       "art-529-duodecies",
       "Artículo 529 duodecies. Categorías de consejeros."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title8",
+      "art-158-octies",
+      "Artículo 158 octies. Autorización administrativa."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title8",
+      "art-158-duodecies",
+      "Artículo 158 duodecies. Extinción de la autorización de"
     ]
   ],
   "duotricies": [
@@ -10121,6 +10247,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title12",
       "art-211",
       "Artículo 211. Modificación de la Ley 12/2007 (Servicios"
+    ],
+    [
+      "BOE-A-2026-15683",
+      "title7",
+      "art-101",
+      "Artículo 101. Modificación del Decreto Legislativo 1/20"
     ]
   ],
   "duplicadas": [
@@ -11183,6 +11315,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación del artículo 2 del texto refu"
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-44",
+      "Artículo 44. Hecho imponible."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-83",
+      "Artículo 83. Instalaciones deportivas."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title5",
+      "art-119",
+      "Artículo 119. Infracciones."
     ]
   ],
   "duenos": [
@@ -11671,6 +11821,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-169",
       "Artículo 169. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title9",
+      "art-86",
+      "Artículo 86. Decomisos."
     ]
   ],
   "duplicaran": [
@@ -12487,6 +12643,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1987-4255",
+      "title6",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "durabilidad": [
@@ -13279,6 +13441,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-47",
       "Artículo 47. Equipamiento radioeléctrico prescrito para"
+    ],
+    [
+      "BOE-A-2002-14086",
+      "title3",
+      "art-41",
+      "Artículo 41. Otras estadísticas."
+    ],
+    [
+      "BOE-A-1991-6605",
+      "title2",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "duros": [
@@ -13687,6 +13861,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title44",
       "art-21-7",
       "Artículo 21. Productos inflamables."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-173",
+      "Artículo 173. Expediente administrativo."
     ]
   ],
   "duque": [

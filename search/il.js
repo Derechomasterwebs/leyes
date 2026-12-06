@@ -601,6 +601,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title6",
       "art-79",
       "Artículo 79. Normas comunes."
+    ],
+    [
+      "BOE-A-2014-11992",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title4",
+      "art-55",
+      "Artículo 55. Seguridad."
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-7",
+      "Artículo 7. Condiciones de seguridad."
     ]
   ],
   "ilicitas": [
@@ -981,6 +999,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-41",
       "Artículo 41. Información de los bienes, productos y ser"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title6",
+      "art-156",
+      "Artículo 156. Actuaciones en casos de traslados y reten"
     ]
   ],
   "ilegal": [
@@ -2721,6 +2745,48 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-28",
       "Artículo 28. Denuncias de consumidores y usuarios."
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title4",
+      "art-25",
+      "Artículo 25. Medios de comunicación y tecnologías de la"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title9",
+      "art-86",
+      "Artículo 86. Decomisos."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title8",
+      "art-106",
+      "Artículo 106. Vigilancia e inspección."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title8",
+      "art-117",
+      "Artículo 117. Decomisos."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-249",
+      "Artículo 249. Registros personales y materiales."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title2",
+      "art-15",
+      "Artículo 15. Garantía del derecho al honor, a la intimi"
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title9",
+      "art-93",
+      "Artículo 93. Responsabilidad, reparación y decomiso."
     ]
   ],
   "ilicito": [
@@ -4053,6 +4119,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-8",
       "Artículo 8. Derecho de acceso al entorno."
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-6",
+      "Artículo 6. Documentación para la autorización de un es"
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-9",
+      "Artículo 9. Personalidad jurídica, responsabilidad cons"
     ]
   ],
   "ilegalidades": [
@@ -4315,6 +4393,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-40",
       "Artículo 40. Obligaciones de los gestores de los residu"
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title2",
+      "art-13",
+      "Artículo 13. Garantía del derecho a la identidad, al no"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-85",
+      "Artículo 85. Catálogos de Edificaciones en Suelo Rústic"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title6",
+      "art-129",
+      "Artículo 129. Edificaciones y construcciones inadecuada"
     ]
   ],
   "ilicitos": [
@@ -4833,6 +4929,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-13",
       "Artículo 13. Infracciones cometidas por jugadores y vis"
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title4",
+      "art-52",
+      "Artículo 52. Trata, explotación sexual y prostitución."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title9",
+      "art-77",
+      "Artículo 77. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-95",
+      "Artículo 95. Sensibilización y concienciación."
     ]
   ],
   "ilustrisima": [
@@ -6561,6 +6675,120 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-64",
       "Artículo 64. Faltas graves."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title8",
+      "art-70",
+      "Artículo 70. Funciones de los Agentes de la Autoridad p"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title9",
+      "art-83",
+      "Artículo 83. Procedimiento sancionador. Medidas de cará"
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title8",
+      "art-106",
+      "Artículo 106. Vigilancia e inspección."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title8",
+      "art-117",
+      "Artículo 117. Decomisos."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title10",
+      "art-134",
+      "Artículo 134. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title10",
+      "art-135",
+      "Artículo 135. Faltas graves."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-134",
+      "Artículo 134. Expropiación por incumplimiento de la fun"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-250",
+      "Artículo 250. Parcelaciones ilegales. Efectos."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title7",
+      "art-272",
+      "Artículo 272. Personas responsables."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title8",
+      "art-287",
+      "Artículo 287. Acción pública."
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title3",
+      "art-34",
+      "Artículo 34. Licencias."
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title3",
+      "art-42",
+      "Artículo 42. Conjuntos Históricos. Autorización de obra"
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title4",
+      "art-55",
+      "Artículo 55. Descubrimientos casuales y titularidad de "
+    ],
+    [
+      "BOE-A-2018-806",
+      "title1",
+      "art-14",
+      "Artículo 14. Acción pública."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title8",
+      "art-159",
+      "Artículo 159. Parcelaciones urbanísticas."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title9",
+      "art-182",
+      "Artículo 182. Exclusión de beneficio económico."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title9",
+      "art-189",
+      "Artículo 189. Legalización de actos o de usos ilegales."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title9",
+      "art-196",
+      "Artículo 196. Plazo máximo para iniciar el procedimient"
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title3",
+      "art-23",
+      "Artículo 23. Competiciones oficiales."
     ]
   ],
   "ilegitimamente": [
@@ -6647,6 +6875,30 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title6",
       "art-553-41",
       "Artículo 553-40. Prohibiciones y restricciones de uso d"
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title10",
+      "art-135",
+      "Artículo 135. Faltas graves."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-23",
+      "Artículo 23. Baja voluntaria."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-35",
+      "Artículo 35. Impugnación de acuerdos."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-41",
+      "Artículo 41. Impugnación de acuerdos del Consejo Rector"
     ]
   ],
   "ilicitud": [
@@ -6979,6 +7231,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title13",
       "art-73",
       "Artículo 73. Uso de contenidos protegidos por parte de "
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-77",
+      "Artículo 77. Memoria histórica y democrática y visibili"
     ]
   ],
   "ilegibles": [
@@ -7041,6 +7299,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-33",
       "Artículo 33. Cláusulas abusivas y prácticas comerciales"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title8",
+      "art-70",
+      "Artículo 70. Funciones de los Agentes de la Autoridad p"
     ]
   ],
   "ilicitamente": [
@@ -7199,6 +7463,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-12",
       "Artículo 12. Comisión de los elementos de juego y de lo"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title9",
+      "art-74",
+      "Artículo 74. Infracciones graves."
     ]
   ],
   "ilustrada": [
@@ -7741,6 +8011,30 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores del Decreto-ley."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-50",
+      "Artículo 50. Actuaciones para la promoción del derecho "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title6",
+      "art-157",
+      "Artículo 157. Actuaciones en casos de violencia ejercid"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title12",
+      "art-327",
+      "Artículo 327. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title8",
+      "art-127",
+      "Artículo 127. Infracciones graves."
     ]
   ],
   "ilmo": [
@@ -7825,6 +8119,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-9",
       "Artículo 9. Instalaciones de alumbrado exterior."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-86",
+      "Artículo 86. Actuaciones para la promoción del derecho "
     ]
   ],
   "ilegalizacion": [
@@ -7975,6 +8275,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-546-13",
       "Artículo 546-13. Inmisiones ilegítimas."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title2",
+      "art-15",
+      "Artículo 15. Garantía del derecho al honor, a la intimi"
     ]
   ],
   "ilegitimidad": [
@@ -8077,6 +8383,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-52",
       "Artículo 52. Reglas de funcionamiento de equipos e inst"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-26",
+      "Artículo 26. Medios prohibidos de caza y de control de "
     ]
   ],
   "ilevadas": [
@@ -8695,6 +9007,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-67",
       "Artículo 67. Modificación del artículo 205 del texto re"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title9",
+      "art-188",
+      "Artículo 188. Inicio del procedimiento de restablecimie"
     ]
   ],
   "iluminaran": [

@@ -4341,6 +4341,24 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title11",
+      "art-147",
+      "Artículo 147. Negociación colectiva."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title9",
+      "art-166",
+      "Artículo 166. Competencias municipales y supramunicipal"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title9",
+      "art-203",
+      "Artículo 203. Cobro de las multas."
     ]
   ],
   "ostentada": [
@@ -6201,6 +6219,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title7",
       "art-96",
       "Artículo 96. Concepto."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-42",
+      "Artículo 42. Personas administradoras."
     ]
   ],
   "ostentando": [
@@ -6737,6 +6761,24 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title5",
       "art-50",
       "Artículo 50. Comprobación e investigación del canon de "
+    ],
+    [
+      "BOE-A-2017-1373",
+      "title4",
+      "art-52",
+      "Artículo 52. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-194",
+      "Artículo 194. Oposición a las resoluciones y otras deci"
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-39",
+      "Artículo 39. Organización, funcionamiento y mandato del"
     ]
   ],
   "ostentaria": [
@@ -6803,6 +6845,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-14",
       "Artículo 14. Efectos del cumplimiento de los planes de "
+    ],
+    [
+      "BOE-A-2018-988",
+      "title3",
+      "art-10",
+      "Artículo 10. El pleno."
     ]
   ],
   "ostentadas": [
@@ -7065,6 +7113,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title3",
+      "art-85",
+      "Artículo 85. Periodos de prueba."
     ]
   ],
   "oscilara": [
@@ -7145,6 +7199,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title8",
       "art-54",
       "Artículo 54. Sanciones."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-43",
+      "Artículo 43. Comité Técnico."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-44",
+      "Artículo 44. Intervención."
     ]
   ],
   "ostensiblemente": [
@@ -7435,6 +7501,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title7",
       "art-46",
       "Artículo 46. Condecoraciones de la Medalla Militar Cole"
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title4",
+      "art-49",
+      "Artículo 49. Órganos de selección."
     ]
   ],
   "ostentaban": [
@@ -7829,6 +7901,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-119",
       "Artículo 119. Tipos de medidas de corrección del mercad"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-74",
+      "Artículo 74. Premios, distinciones, subvenciones y equi"
     ]
   ],
   "oscile": [
@@ -8137,6 +8215,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-5",
       "Artículo 5. Retirada del reconocimiento."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title10",
+      "art-139",
+      "Artículo 139. Personas responsables."
     ]
   ],
   "oscilaran": [
@@ -8479,6 +8563,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-2253",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "oseo": [
@@ -8493,6 +8583,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2020-12882",
+      "title2",
+      "art-9",
+      "Artículo 9. Servicios incluidos en el Programa de atenc"
     ]
   ],
   "oscurecidos": [
@@ -8545,6 +8641,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-4",
       "Artículo 4. Conceptos subvencionables."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title6",
+      "art-56",
+      "Artículo 56. Planes de Ordenación Cinegética."
     ]
   ],
   "osp": [
@@ -8567,6 +8669,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-14",
       "Artículo 14. Contraposición de intereses."
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-67",
+      "Artículo 67. Competencias en cuanto a la aplicación del"
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-103",
+      "Artículo 103. Compensación de deudas."
     ]
   ],
   "ostentarlo": [
@@ -8687,6 +8801,24 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-56",
       "Artículo 56. Jóvenes y salud."
+    ],
+    [
+      "BOE-A-2013-2253",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación del Banco de Sangre. Objeto de la "
+    ],
+    [
+      "BOE-A-2013-2253",
+      "title1",
+      "art-9",
+      "Artículo 9. Comisión de Hemoterapia."
+    ],
+    [
+      "BOE-A-2013-2253",
+      "title1",
+      "art-10",
+      "Artículo 10. Comisión Técnica de Tejidos."
     ]
   ],
   "oseas": [
@@ -8695,6 +8827,50 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title7",
       "art-87",
       "Artículo 87. Bienes arqueológicos de interés cultural."
+    ]
+  ],
+  "osakidetza": [
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-56",
+      "Artículo 56. Promoción del ejercicio positivo de la par"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-64",
+      "Artículo 64. Cartilla de salud infantil y tarjeta indiv"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-104",
+      "Artículo 104. Prevención y detección de enfermedades y "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-105",
+      "Artículo 105. Prevención y detección de trastornos del "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-108",
+      "Artículo 108. Atención en el ámbito de la salud sexual "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-114",
+      "Artículo 114. Atención sociosanitaria."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-115",
+      "Artículo 115. Atención terapéutico-educativa."
     ]
   ]
 };

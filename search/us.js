@@ -2111,6 +2111,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-78",
       "Artículo 78. Limitación de riesgos."
+    ],
+    [
+      "BOE-A-1999-12089",
+      "title2",
+      "art-9",
+      "Artículo 9. Deberes."
+    ],
+    [
+      "BOE-A-1999-12089",
+      "title2",
+      "art-15",
+      "Artículo 15. Requisitos."
     ]
   ],
   "uso": [
@@ -5251,6 +5263,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-20",
+      "Artículo 20. Uso de armas."
     ]
   ],
   "usados": [
@@ -7411,6 +7429,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "art-554-5",
       "Artículo 554-5. Título de constitución."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-20",
+      "Artículo 20. Uso de armas."
     ]
   ],
   "usando": [
@@ -7605,6 +7629,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-100",
+      "Artículo 100. Tipo de gravamen."
     ]
   ],
   "usufructo": [
@@ -8637,6 +8667,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-2014-11992",
+      "title3",
+      "art-26",
+      "Artículo 26. Condiciones de accesibilidad de los servic"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-26",
+      "Artículo 26. Medios prohibidos de caza y de control de "
     ]
   ],
   "usaran": [
@@ -10029,6 +10071,30 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title14",
       "art-218",
       "Artículo 218. Modificación de la Ley 11/2009 (Espectácu"
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-44",
+      "Artículo 44. Hecho imponible."
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-45",
+      "Artículo 45. Sujetos pasivos y otros obligados tributar"
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-81",
+      "Artículo 81. Normas generales."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "usufructuario": [
@@ -10807,6 +10873,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title7",
       "art-561-32",
       "Artículo 561-32. Régimen aplicable."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-32",
+      "Artículo 32. Deducciones autonómicas a aplicar sobre la"
     ]
   ],
   "usan": [
@@ -11321,6 +11393,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title5",
       "art-42",
       "Artículo 42. Recogida separada de residuos para su valo"
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-44",
+      "Artículo 44. Hecho imponible."
+    ],
+    [
+      "BOE-A-2017-1373",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "usual": [
@@ -11587,6 +11671,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-42",
       "Artículo 42. Derecho de información sobre productos, se"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-143",
+      "Artículo 143. Contenido documental del proyecto de repa"
     ]
   ],
   "usura": [
@@ -11827,6 +11917,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title5",
       "art-39",
       "Artículo 39. Uso de la marca."
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-45",
+      "Artículo 45. Sujetos pasivos y otros obligados tributar"
     ]
   ],
   "usa": [
@@ -12201,6 +12297,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-21-bis",
       "Artículo 21 bis. Criterios generales."
+    ],
+    [
+      "BOE-A-2014-11992",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "usada": [
@@ -12347,6 +12449,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title8",
       "art-132",
       "Artículo 132. Requisitos para transmitir o ceder el uso"
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-48",
+      "Artículo 48. Base imponible y métodos de determinación."
     ]
   ],
   "usb": [
@@ -12445,6 +12553,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-14",
       "Artículo 14. Calles de rodaje."
+    ],
+    [
+      "BOE-A-2014-11992",
+      "title3",
+      "art-13",
+      "Artículo 13. Condiciones de accesibilidad de los edific"
     ]
   ],
   "usarla": [
@@ -12817,6 +12931,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-9-bis",
       "Artículo 9 bis. Deducción autonómica para arrendadores "
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-197",
+      "Artículo 197. Los derechos de realojo y retorno."
     ]
   ],
   "usufructuarias": [
@@ -12955,6 +13075,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-3",
       "Artículo 3. Medidas para evitar actos violentos, racist"
+    ],
+    [
+      "BOE-A-2014-11992",
+      "title3",
+      "art-19",
+      "Artículo 19. Condiciones de accesibilidad del transport"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title2",
+      "art-33",
+      "Artículo 33. Derechos y deberes de las personas propiet"
     ]
   ],
   "usurpacion": [
@@ -13101,6 +13233,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-7",
       "Artículo 7. Obligaciones de los poderes públicos."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title10",
+      "art-127",
+      "Artículo 127. Infracciones muy graves."
     ]
   ],
   "usurpados": [

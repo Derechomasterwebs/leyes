@@ -222,5 +222,13 @@ window.BOE_SEARCH_SHARDS["eh"] = {
       "art-4",
       "Artículo 4. Estudios sistemáticos."
     ]
+  ],
+  "ehu": [
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-224",
+      "Artículo 224. Trato preferente en el ámbito de la educa"
+    ]
   ]
 };

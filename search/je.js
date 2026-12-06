@@ -2465,6 +2465,54 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title4",
       "art-108",
       "Artículo 108. Vigilancia del mercado."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title5",
+      "art-63",
+      "Artículo 63. Carrera profesional vertical."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title5",
+      "art-64",
+      "Artículo 64. Carrera profesional horizontal."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title11",
+      "art-151",
+      "Artículo 151. Materias objeto de negociación."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-270",
+      "Artículo 270. Comisión Técnica de Adopción Internaciona"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title9",
+      "art-303",
+      "Artículo 303. Órgano Interinstitucional e Intersectoria"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title9",
+      "art-306",
+      "Artículo 306. Consejo Vasco para la Infancia y la Adole"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title9",
+      "art-307",
+      "Artículo 307. Foro de la Infancia y la Adolescencia."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-112",
+      "Artículo 112. Obligatoriedad."
     ]
   ],
   "jerarquicamente": [
@@ -3091,6 +3139,60 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title2",
       "art-9",
       "Artículo 9. La dirección."
+    ],
+    [
+      "BOE-A-2001-3896",
+      "title9",
+      "art-74",
+      "Artículo 74. De las Gerencias."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title5",
+      "art-66",
+      "Artículo 66. Evaluación del desempeño."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title8",
+      "art-96",
+      "Artículo 96. Derechos individuales."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title10",
+      "art-134",
+      "Artículo 134. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title10",
+      "art-135",
+      "Artículo 135. Faltas graves."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title2",
+      "art-16",
+      "Artículo 16. Concepto y objetivos."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title2",
+      "art-18",
+      "Artículo 18. Concepto, objeto y clases."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-75",
+      "Artículo 75. Objeto del Plan Parcial."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title10",
+      "art-146",
+      "Artículo 146. Definición y naturaleza."
     ]
   ],
   "jerarquico": [
@@ -6919,6 +7021,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title6",
       "art-101",
       "Artículo 101. Del recurso de alzada."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title6",
+      "art-70",
+      "Artículo 70. Libre designación con convocatoria pública"
     ]
   ],
   "jerez": [
@@ -7139,6 +7247,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title4",
       "art-42",
       "Artículo 42. Delimitación y coordinación."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-34",
+      "Artículo 34. Instrumentos de planeamiento."
     ]
   ],
   "jei": [
@@ -7199,6 +7313,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-39",
       "Artículo 39. Comisión de Garantía del Derecho de Acceso"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title7",
+      "art-143",
+      "Artículo 143. Carácter, función y composición de la Com"
     ]
   ],
   "jeringuillas": [
@@ -7355,6 +7475,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title2",
       "art-39",
       "Artículo 39. Planes Especiales de protección."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-38",
+      "Artículo 38. Niveles asistenciales."
     ]
   ],
   "jerarquizaran": [
@@ -7399,6 +7525,14 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "jerarquizado": [
+    [
+      "BOE-A-2018-806",
+      "title1",
+      "art-9",
+      "Artículo 9. Sistema jerárquico."
     ]
   ]
 };

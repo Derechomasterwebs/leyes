@@ -253,6 +253,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-59",
       "Artículo 59. Cultura."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-101",
+      "Artículo 101. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-77",
+      "Artículo 77. Memoria histórica y democrática y visibili"
     ]
   ],
   "ceuta": [
@@ -4613,6 +4625,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-626-7",
       "Artículo 626-7. Redención."
+    ],
+    [
+      "BOE-A-2009-13567",
+      "title4",
+      "art-21",
+      "Artículo 21. Funciones del Centro de Mediación de Catal"
+    ],
+    [
+      "BOE-A-2018-988",
+      "title4",
+      "art-26",
+      "Artículo 26. El censo electoral."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title6",
+      "art-56",
+      "Artículo 56. Planes de Ordenación Cinegética."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title3",
+      "art-37",
+      "Artículo 37. Suelo urbano."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title7",
+      "art-84",
+      "Artículo 84. Uso de medios electrónicos, informáticos y"
     ]
   ],
   "cesion": [
@@ -13567,6 +13609,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Art. 3."
+    ],
+    [
+      "BOE-A-2017-1373",
+      "title2",
+      "art-8",
+      "Artículo 8. Portal de Transparencia."
+    ],
+    [
+      "BOE-A-2012-10756",
+      "title2",
+      "art-29",
+      "Artículo 29. Modificación de la Ley 3/2003, de 13 de fe"
     ]
   ],
   "cerdas": [
@@ -13993,6 +14047,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas de las explotaciones po"
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-288",
+      "Artículo 288. Hecho imponible."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-290",
+      "Artículo 290. Cuota tributaria."
     ]
   ],
   "certificacion": [
@@ -15287,6 +15353,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title15",
       "art-239",
       "Artículo 239. Modificación de la Ley 16/2015 en relació"
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-105",
+      "Artículo 105. Cuota tributaria."
     ]
   ],
   "cebo": [
@@ -15595,6 +15667,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-205",
       "Artículo 205. Modificación de la Ley 22/2009 (pesca en "
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-101",
+      "Artículo 101. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title7",
+      "art-63",
+      "Artículo 63. Las granjas cinegéticas."
     ]
   ],
   "censo": [
@@ -19125,6 +19209,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-330",
       "Artículo 330. Tarifa."
+    ],
+    [
+      "BOE-A-2012-14979",
+      "title3",
+      "art-12",
+      "Artículo 12. Requisitos de certificación."
     ]
   ],
   "certificar": [
@@ -20479,6 +20569,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2017-1373",
+      "title3",
+      "art-46",
+      "Artículo 46. Contenido mínimo del Registro."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-81",
+      "Artículo 81. Fiestas de interés turístico."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-72",
+      "Artículo 72. Tipos y cuotas tributarios."
     ]
   ],
   "cedidas": [
@@ -26873,6 +26981,60 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-9",
       "Artículo 9. Principios de actuación."
+    ],
+    [
+      "BOE-A-2017-1373",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title10",
+      "art-143",
+      "Artículo 143. Normas generales."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title2",
+      "art-13",
+      "Artículo 13. Principios de actuación."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-51",
+      "Artículo 51. Actuaciones para la promoción del derecho "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-123",
+      "Artículo 123. Prestaciones y ayudas económicas."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-162",
+      "Artículo 162. Criterios de la actuación administrativa."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-171",
+      "Artículo 171. Ejercicio de la atención inmediata en el "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-199",
+      "Artículo 199. Actuaciones en caso de obstáculos a la ej"
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "cesionaria": [
@@ -27337,6 +27499,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-37",
       "Artículo 37. Liquidación y cesión global de las fundaci"
+    ],
+    [
+      "BOE-A-2014-1368",
+      "title1",
+      "art-16-bis",
+      "Artículo 16 bis. Reducciones de la base imponible por l"
     ]
   ],
   "cedente": [
@@ -29883,6 +30051,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-73",
       "Artículo 73."
+    ],
+    [
+      "BOE-A-1991-23616",
+      "title1",
+      "art-15",
+      "Artículo 15. Proclamación de electos."
     ]
   ],
   "cesar": [
@@ -31249,6 +31423,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-36",
       "Artículo 36. Competencias de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-1991-2826",
+      "title2",
+      "art-5",
+      "Artículo 5. Nombramiento y mandato."
     ]
   ],
   "cerradas": [
@@ -31707,6 +31887,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-89",
       "Artículo 89. Prohibición de amortización."
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-4",
+      "Artículo 4. Modalidades."
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-48",
+      "Artículo 48. Base imponible y métodos de determinación."
     ]
   ],
   "cerrado": [
@@ -33993,6 +34185,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-89",
       "Artículo 89. Composición."
+    ],
+    [
+      "BOE-A-2018-988",
+      "title3",
+      "art-16",
+      "Artículo 16. Las vicepresidencias."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title5",
+      "art-59",
+      "Artículo 59. Estructura y organización."
     ]
   ],
   "cesado": [
@@ -35379,6 +35583,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-139",
       "Artículo 139. Modificación de la Ley de Patrimonio."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-251",
+      "Artículo 251. Supervisión y control."
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title8",
+      "art-90",
+      "Artículo 90. Cesiones de uso y explotación."
     ]
   ],
   "cerrada": [
@@ -36041,6 +36257,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-421-14",
       "Artículo 421-14. Redacción del testamento cerrado."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title5",
+      "art-53",
+      "Artículo 53. Cerramientos cinegéticos y cerramientos es"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title6",
+      "art-118",
+      "Artículo 118. Tramitación y adjudicación de programas d"
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title10",
+      "art-131",
+      "Artículo 131. Sanciones por infracciones graves."
     ]
   ],
   "celebra": [
@@ -38651,6 +38885,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-232-32",
       "Artículo 232-32. Bienes privativos."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cesa": [
@@ -39175,6 +39415,48 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-542-10",
       "Artículo 542-10. Presunción de buena fe."
+    ],
+    [
+      "BOE-A-2001-3896",
+      "title5",
+      "art-24",
+      "Artículo 24. Naturaleza y composición."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title2",
+      "art-9",
+      "Artículo 9. Cese del personal funcionario interino."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title2",
+      "art-10",
+      "Artículo 10. Régimen jurídico del personal funcionario "
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title6",
+      "art-71",
+      "Artículo 71. Toma de posesión y cese en los procedimien"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-211",
+      "Artículo 211. Profesional de referencia."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-65",
+      "Artículo 65. Guarda provisional."
+    ],
+    [
+      "BOE-A-1989-12125",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "cedido": [
@@ -40727,6 +41009,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-623-30",
       "Artículo 623-30. Aparcería."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title2",
+      "art-14",
+      "Artículo 14. Elementos de cuantificación de las tasas."
     ]
   ],
   "certificaran": [
@@ -40831,6 +41119,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-13",
       "Artículo 13. Informe de maternidad."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-142",
+      "Artículo 142. Cuenta de liquidación provisional y liqui"
     ]
   ],
   "centrales": [
@@ -43089,6 +43383,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-11",
       "Artículo 11. Funciones."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-27",
+      "Artículo 27. Prohibiciones para la protección de poblac"
     ]
   ],
   "certificarse": [
@@ -43429,6 +43729,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-7",
       "Artículo 7. Comisión de Evaluación."
+    ],
+    [
+      "BOE-A-2017-1373",
+      "title2",
+      "art-16",
+      "Artículo 16. Información sobre contratación pública."
     ]
   ],
   "cederan": [
@@ -43575,6 +43881,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-54",
       "Artículo 54."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title3",
+      "art-44",
+      "Artículo 44. Deberes en el suelo urbanizable."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-166",
+      "Artículo 166. Obras de urbanización."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title2",
+      "art-29",
+      "Artículo 29. Deberes de las personas propietarias de su"
     ]
   ],
   "ceder": [
@@ -45761,6 +46085,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-84",
       "Artículo 84. Funciones de la Tesorería."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-65",
+      "Artículo 65. Medidas para la mejora de la eficiencia en"
     ]
   ],
   "celebro": [
@@ -46227,6 +46557,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Ejecución forzosa de las obras necesarias p"
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title2",
+      "art-14",
+      "Artículo 14. Elementos de cuantificación de las tasas."
     ]
   ],
   "cedulas": [
@@ -46691,6 +47027,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-70",
       "Artículo 70. Modificación del artículo 209 del texto re"
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-28",
+      "Artículo 28. Competencias."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-33",
+      "Artículo 33. Adopción de acuerdos."
     ]
   ],
   "cedula": [
@@ -48701,6 +49049,90 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-73",
       "Artículo 73. Autorización previa para intervenciones en"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-26",
+      "Artículo 26. Medios prohibidos de caza y de control de "
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-45",
+      "Artículo 45. Derechos y obligaciones."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title5",
+      "art-53",
+      "Artículo 53. Cerramientos cinegéticos y cerramientos es"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title5",
+      "art-54",
+      "Artículo 54. Autorizaciones y condiciones de los cerram"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title6",
+      "art-60",
+      "Artículo 60. Planes Zoosanitarios Cinegéticos."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title9",
+      "art-73",
+      "Artículo 73. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title9",
+      "art-74",
+      "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title9",
+      "art-75",
+      "Artículo 75. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title10",
+      "art-89",
+      "Artículo 89. Funciones."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title3",
+      "art-52",
+      "Artículo 52. Construcciones, instalaciones y usos en su"
+    ],
+    [
+      "BOE-A-2026-15683",
+      "title7",
+      "art-106",
+      "Artículo 106. Modificación del Decreto 178/2005, de 18 "
+    ],
+    [
+      "BOE-A-2012-14979",
+      "title3",
+      "art-12",
+      "Artículo 12. Requisitos de certificación."
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title4",
+      "art-57",
+      "Artículo 57. Marco y criterios de protección."
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title5",
+      "art-66",
+      "Artículo 66. Infracciones."
     ]
   ],
   "cerveza": [
@@ -49883,6 +50315,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-68",
       "Artículo 68. Competencias."
+    ],
+    [
+      "BOE-A-2001-3896",
+      "title8",
+      "art-66",
+      "Artículo 66. De las Corporaciones Locales."
     ]
   ],
   "centralicen": [
@@ -50621,6 +51059,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title10",
       "art-197",
       "Artículo 197. Modificación del texto refundido de la le"
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-61",
+      "Artículo 61. Tarifas."
     ]
   ],
   "cesionarios": [
@@ -51025,6 +51469,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-27-bis",
       "Artículo 27 bis. Hoteles en régimen de propiedad horizo"
+    ],
+    [
+      "BOE-A-2017-1373",
+      "title2",
+      "art-16",
+      "Artículo 16. Información sobre contratación pública."
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title8",
+      "art-90",
+      "Artículo 90. Cesiones de uso y explotación."
     ]
   ],
   "cedan": [
@@ -51285,6 +51741,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-12",
       "Artículo 12. Cambio de titularidad de carreteras entre "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-219",
+      "Artículo 219. Transiciones de entorno de convivencia."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-44",
+      "Artículo 44. Documentación de los planes parciales."
     ]
   ],
   "cero": [
@@ -52333,6 +52801,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-87",
       "Artículo 87. Bienes arqueológicos de interés cultural."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-424",
+      "Artículo 424. Hecho imponible."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-32",
+      "Artículo 32. Deducciones autonómicas a aplicar sobre la"
     ]
   ],
   "certifiquen": [
@@ -53123,6 +53603,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-130",
       "Artículo 130. Cuota tributaria primaria."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-230",
+      "Artículo 230. Disposiciones comunes a las actuaciones d"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-234",
+      "Artículo 234. Actuaciones sujetas a declaración respons"
+    ],
+    [
+      "BOE-A-2012-14979",
+      "title3",
+      "art-12",
+      "Artículo 12. Requisitos de certificación."
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title3",
+      "art-30",
+      "Artículo 30. Impacto ambiental y planeamiento urbanísti"
     ]
   ],
   "centesima": [
@@ -54243,6 +54747,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-104",
       "Artículo 104."
+    ],
+    [
+      "BOE-A-1987-4255",
+      "title5",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-8",
+      "Artículo 8. Constitución de la sociedad cooperativa."
     ]
   ],
   "censal": [
@@ -55039,6 +55555,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones de las Consejerías de Turismo."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-178",
+      "Artículo 178. Intervención desde los servicios sociales"
     ]
   ],
   "cesaran": [
@@ -56777,6 +57299,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-36",
       "Artículo 36. Redes públicas."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title3",
+      "art-23",
+      "Artículo 23. Competiciones oficiales."
     ]
   ],
   "cesaren": [
@@ -57855,6 +58383,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-14",
       "Artículo 14. Actividad publicitaria."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title8",
+      "art-70",
+      "Artículo 70. Funciones de los Agentes de la Autoridad p"
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title8",
+      "art-106",
+      "Artículo 106. Vigilancia e inspección."
     ]
   ],
   "censales": [
@@ -58237,6 +58777,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-56",
       "Artículo 56. Educación infantil."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-49",
+      "Artículo 49. Actuaciones para la promoción del derecho "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-65",
+      "Artículo 65. Programas educativos para la promoción de "
     ]
   ],
   "cementerio": [
@@ -58553,6 +59105,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-85",
       "Artículo 85. Renovación y vacantes."
+    ],
+    [
+      "BOE-A-2018-988",
+      "title3",
+      "art-10",
+      "Artículo 10. El pleno."
     ]
   ],
   "centralizara": [
@@ -58827,6 +59385,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-19",
       "Artículo 19. Subdirección General de Investigación en T"
+    ],
+    [
+      "BOE-A-2013-2253",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "cesce": [
@@ -59005,6 +59569,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-79",
       "Artículo 79. Fondos de inversión cotizados y SICAV índi"
+    ],
+    [
+      "BOE-A-2014-1368",
+      "title1",
+      "art-12-quinquies",
+      "Artículo 12 quinquies. Deducción extraordinaria para co"
     ]
   ],
   "cedex": [
@@ -59511,6 +60081,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-12",
       "Artículo 12. Órganos de la Agencia."
+    ],
+    [
+      "BOE-A-2018-988",
+      "title3",
+      "art-17",
+      "Artículo 17. La tesorería."
     ]
   ],
   "centraran": [
@@ -59549,6 +60125,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-22",
       "Artículo 22. Controles."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-118",
+      "Artículo 118. Prevención y detección de la desescolariz"
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title4",
+      "art-49",
+      "Artículo 49. Actuaciones preventivas en el ámbito sanit"
     ]
   ],
   "celebran": [
@@ -59659,6 +60247,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title11",
       "art-208",
       "Artículo 208. Modificación de la Ley 34/2010 (Fiestas t"
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-4",
+      "Artículo 4. Modalidades."
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-12",
+      "Artículo 12. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-13",
+      "Artículo 13. Infracciones graves."
     ]
   ],
   "cerebrales": [
@@ -59801,6 +60413,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios de organización y funcionamiento"
+    ],
+    [
+      "BOE-A-2001-3896",
+      "title9",
+      "art-70",
+      "Artículo 70. Órganos."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-62",
+      "Artículo 62. Atención sanitaria a las personas trans."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios inspiradores y fines de la orden"
     ]
   ],
   "cederse": [
@@ -60127,6 +60757,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-50-bis",
       "Artículo 50 bis. Concepto."
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title8",
+      "art-90",
+      "Artículo 90. Cesiones de uso y explotación."
     ]
   ],
   "cercanas": [
@@ -60345,6 +60981,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-32",
       "Artículo 32. Jóvenes y voluntariado."
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title4",
+      "art-53",
+      "Artículo 53. Planificación de las políticas de medio am"
     ]
   ],
   "centenario": [
@@ -61007,6 +61649,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-100",
       "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-26",
+      "Artículo 26. Medios prohibidos de caza y de control de "
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-37",
+      "Artículo 37. Inclusión de terrenos en las Zonas Colecti"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title5",
+      "art-53",
+      "Artículo 53. Cerramientos cinegéticos y cerramientos es"
     ]
   ],
   "centimetros": [
@@ -61555,6 +62215,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-227",
+      "Artículo 227. Competencia para autorizar construcciones"
     ]
   ],
   "cervezas": [
@@ -62511,6 +63177,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title9",
       "art-179",
       "Artículo 179. Modificación de la Ley 7/2011 en relación"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title5",
+      "art-53",
+      "Artículo 53. Cerramientos cinegéticos y cerramientos es"
     ]
   ],
   "cercarlo": [
@@ -62961,6 +63633,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-84",
       "Artículo 84. De la relación con la ciudadanía."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title3",
+      "art-43",
+      "Artículo 43. Competencias de la consejería competente e"
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-67",
+      "Artículo 67. Gestión."
     ]
   ],
   "celestes": [
@@ -63333,6 +64017,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-17",
       "Artículo 17. Biodiversidad."
+    ],
+    [
+      "BOE-A-2025-18966",
+      "title6",
+      "art-50",
+      "Artículo 50. Principios."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-236",
+      "Artículo 236. Programas de acogimiento residencial de c"
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-106",
+      "Artículo 106. Principios de actuación respecto de menor"
     ]
   ],
   "cercanos": [
@@ -63575,6 +64277,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-76",
       "Artículo 76. Farmacéutico responsable."
+    ],
+    [
+      "BOE-A-2011-2752",
+      "title4",
+      "art-37",
+      "Artículo 37. Prestaciones técnicas de Servicios Sociale"
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title4",
+      "art-29",
+      "Artículo 29. Disposiciones comunes."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title3",
+      "art-28",
+      "Artículo 28. Derecho a la participación."
+    ],
+    [
+      "BOE-A-2012-10756",
+      "title2",
+      "art-30",
+      "Artículo 30. Modificación de la Ley 14/2010, de 16 de d"
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title3",
+      "art-48",
+      "Artículo 48. Reproducción, restauración y conservación."
     ]
   ],
   "cerramiento": [
@@ -63895,6 +64627,54 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-11-bis",
       "Artículo 11 bis. Deducción por adquisición o rehabilita"
+    ],
+    [
+      "BOE-A-2014-1368",
+      "title1",
+      "art-12-ter",
+      "Artículo 12 ter. Deducción por adquisición o rehabilita"
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-121",
+      "Artículo 121. Bases y tipos de gravamen."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title5",
+      "art-53",
+      "Artículo 53. Cerramientos cinegéticos y cerramientos es"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title5",
+      "art-54",
+      "Artículo 54. Autorizaciones y condiciones de los cerram"
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title2",
+      "art-21",
+      "Artículo 21. Integración de la planificación cinegética"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title3",
+      "art-52",
+      "Artículo 52. Construcciones, instalaciones y usos en su"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-65",
+      "Artículo 65. Medidas para la mejora de la eficiencia en"
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-58-bis",
+      "Artículo 58 bis. Adquisición de la vivienda habitual."
     ]
   ],
   "certificadoras": [
@@ -64485,6 +65265,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-119",
       "Artículo 119. Museos arqueológicos y de sitio."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-181",
+      "Artículo 181. Contenido del proyecto de intervención so"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title8",
+      "art-293",
+      "Artículo 293. Derechos y deberes de las personas menore"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-197",
+      "Artículo 197. Los derechos de realojo y retorno."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-198",
+      "Artículo 198. Contenido del derecho de realojo y de ret"
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-30",
+      "Artículo 30. Principios básicos."
     ]
   ],
   "certificable": [
@@ -65135,6 +65945,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-13",
       "Artículo 13. Composición del Consejo de Administración."
+    ],
+    [
+      "BOE-A-2001-3896",
+      "title9",
+      "art-74",
+      "Artículo 74. De las Gerencias."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title6",
+      "art-70",
+      "Artículo 70. Libre designación con convocatoria pública"
     ]
   ],
   "celebrase": [
@@ -65585,6 +66407,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios rectores."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-49",
+      "Artículo 49. Actuaciones para la promoción del derecho "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-80",
+      "Artículo 80. Acceso a las actividades de ocio educativo"
     ]
   ],
   "cederlas": [
@@ -65715,6 +66549,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-426-6",
       "Artículo 426-6. Delación del fideicomiso."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-56",
+      "Artículo 56. Aportaciones voluntarias."
     ]
   ],
   "centimos": [
@@ -66029,6 +66869,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-55",
       "Artículo 55. Tipos tributarios y cuotas fijas."
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-58",
+      "Artículo 58. Tipo de gravamen para usos no domésticos e"
     ]
   ],
   "centralizando": [
@@ -66455,6 +67301,42 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-205",
       "Artículo 205. Modificación de la Ley 22/2009 (pesca en "
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-26",
+      "Artículo 26. Medios prohibidos de caza y de control de "
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title9",
+      "art-75",
+      "Artículo 75. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title2",
+      "art-22",
+      "Artículo 22. Supuestos particulares de responsabilidad "
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title5",
+      "art-69-bis",
+      "Artículo 69 bis. Medidas de protección sanitaria."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title8",
+      "art-109",
+      "Artículo 109. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title8",
+      "art-111",
+      "Artículo 111. Infracciones leves."
     ]
   ],
   "centralizadamente": [
@@ -66721,6 +67603,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-45",
       "Art. 45. Bibliotecas especializadas."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-110",
+      "Artículo 110. Atención a la obesidad."
     ]
   ],
   "centesimas": [
@@ -66779,6 +67667,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-72",
       "Artículo 72. Obligaciones de los conductores que se inc"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-131",
+      "Artículo 131. Gastos de urbanización."
     ]
   ],
   "celula": [
@@ -66933,6 +67827,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-105",
+      "Artículo 105. Prevención y detección de trastornos del "
     ]
   ],
   "cesantes": [
@@ -67099,6 +67999,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title9",
       "art-304",
       "Artículo 304. Mesas electorales."
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-55",
+      "Artículo 55. Bonificaciones de la cuota para usos domés"
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-60",
+      "Artículo 60. Bonificaciones de la cuota para usos no do"
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-63",
+      "Artículo 63. Consumos públicos."
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-74",
+      "Artículo 74. Repercusión del canon DMA."
+    ],
+    [
+      "BOE-A-1987-4053",
+      "title3",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "cerqueros": [
@@ -67993,6 +68923,54 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-19",
       "Artículo 19. Subdirección General de Investigación en T"
+    ],
+    [
+      "BOE-A-2013-2253",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
+    ],
+    [
+      "BOE-A-2013-2253",
+      "title1",
+      "art-3",
+      "Artículo 3. Gratuidad y carácter altruista."
+    ],
+    [
+      "BOE-A-2013-2253",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2013-2253",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2013-2253",
+      "title1",
+      "art-6",
+      "Artículo 6. Red de Transfusión y de Células y Tejidos H"
+    ],
+    [
+      "BOE-A-2013-2253",
+      "title1",
+      "art-7",
+      "Artículo 7. Depósitos de sangre y servicios de transfus"
+    ],
+    [
+      "BOE-A-2013-2253",
+      "title1",
+      "art-8",
+      "Artículo 8. Unidades de obtención y/o implantación de c"
+    ],
+    [
+      "BOE-A-2013-2253",
+      "title1",
+      "art-10",
+      "Artículo 10. Comisión Técnica de Tejidos."
     ]
   ],
   "ceguera": [
@@ -68013,6 +68991,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Misión y fines."
+    ],
+    [
+      "BOE-A-2014-11992",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "celular": [
@@ -68537,6 +69521,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-17",
       "Artículo 17. Funcionamiento del sistema público de cult"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-27",
+      "Artículo 27. Prohibiciones para la protección de poblac"
     ]
   ],
   "cerraran": [
@@ -69629,6 +70619,66 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title2",
+      "art-10",
+      "Artículo 10. De la captura y suelta de piezas de caza v"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-21",
+      "Artículo 21. Utilización de perros y otros animales en "
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-51",
+      "Artículo 51. Señalización de los terrenos."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title6",
+      "art-58",
+      "Artículo 58. Órdenes Anuales de Vedas."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title8",
+      "art-65",
+      "Artículo 65. Registros públicos."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title8",
+      "art-70",
+      "Artículo 70. Funciones de los Agentes de la Autoridad p"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title9",
+      "art-73",
+      "Artículo 73. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title9",
+      "art-75",
+      "Artículo 75. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title5",
+      "art-71",
+      "Artículo 71. Tenencia, cría en cautividad y comercio de"
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title5",
+      "art-82",
+      "Artículo 82. Regulación de la reproducción en cautivida"
     ]
   ],
   "cer": [
@@ -69717,6 +70767,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación y categorización de la"
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-3",
+      "Artículo 3. Municipios con tradición."
+    ],
+    [
+      "BOE-A-2026-23274",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos."
     ]
   ],
   "certificante": [
@@ -69749,6 +70811,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-23",
       "Artículo 23. Facultad de certificar."
+    ],
+    [
+      "BOE-A-2018-988",
+      "title5",
+      "art-32",
+      "Artículo 32. Liquidación de los presupuestos y cuentas "
     ]
   ],
   "cevhc": [
@@ -70577,6 +71645,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-226",
       "Artículo 226. Ocupaciones temporales."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-121",
+      "Artículo 121. Bases y tipos de gravamen."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title2",
+      "art-7",
+      "Artículo 7. Especies objeto de caza y de control de pob"
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title3",
+      "art-42",
+      "Artículo 42. Indemnizaciones y ayudas."
     ]
   ],
   "cenira": [
@@ -70661,6 +71747,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-9",
       "Artículo 9. Proveedores de servicios de instalación."
+    ],
+    [
+      "BOE-A-2012-14979",
+      "title3",
+      "art-12",
+      "Artículo 12. Requisitos de certificación."
     ]
   ],
   "censurar": [
@@ -70795,6 +71887,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-6-2",
       "Artículo 6. Prescripciones de seguridad de la instalaci"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-25",
+      "Artículo 25. De la propiedad de las piezas de caza y de"
     ]
   ],
   "centigramos": [
@@ -73469,6 +74567,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y siglas."
     ]
   ],
   "centroide": [
@@ -73973,6 +75077,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-21",
       "Artículo 21. Selección del personal investigador."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title2",
+      "art-11",
+      "Artículo 11. Objeto, funciones, contenido y documentaci"
+    ],
+    [
+      "BOE-A-2012-877",
+      "title1",
+      "art-6",
+      "Artículo 6. Domicilio social."
     ]
   ],
   "censurados": [
@@ -74149,6 +75265,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-2",
       "Artículo 2. Definiciones y denominación."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-105",
+      "Artículo 105. Cuota tributaria."
     ]
   ],
   "cementado": [
@@ -74319,6 +75441,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-14",
       "Artículo 14. Infracciones."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-26",
+      "Artículo 26. Medios prohibidos de caza y de control de "
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title8",
+      "art-109",
+      "Artículo 109. Infracciones graves."
     ]
   ],
   "cesario": [
@@ -74813,6 +75947,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Elementos básicos de la imagen corporativa "
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-210",
+      "Artículo 210. Derecho de readquisición preferente."
     ]
   ],
   "cementosos": [
@@ -75161,6 +76301,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-34",
       "Artículo 34. Edificios."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-27",
+      "Artículo 27. Prohibiciones para la protección de poblac"
     ]
   ],
   "cercada": [
@@ -76085,6 +77231,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-612-15",
       "Artículo 612-15. Deducción por enfermedad celiaca."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-32",
+      "Artículo 32. Deducciones autonómicas a aplicar sobre la"
     ]
   ],
   "cerquen": [
@@ -76177,6 +77329,72 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-114",
       "Artículo 114. Funciones inspectoras y comprobación de l"
+    ]
+  ],
+  "centenar": [
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-101",
+      "Artículo 101. Cuota tributaria."
+    ]
+  ],
+  "ceranae": [
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-105",
+      "Artículo 105. Cuota tributaria."
+    ]
+  ],
+  "cerril": [
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de fiestas tradicionales con toros"
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-4",
+      "Artículo 4. Modalidades."
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-7",
+      "Artículo 7. Condiciones de seguridad."
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-8",
+      "Artículo 8. Funciones de los organizadores y controlado"
+    ]
+  ],
+  "cerriles": [
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-10",
+      "Artículo 10. Prohibiciones."
+    ]
+  ],
+  "cegados": [
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-26",
+      "Artículo 26. Medios prohibidos de caza y de control de "
+    ]
+  ],
+  "cerealistas": [
+    [
+      "BOE-A-1999-16378",
+      "title4",
+      "art-46",
+      "Artículo 46. Paisajes protegidos."
     ]
   ]
 };

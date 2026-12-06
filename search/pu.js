@@ -21119,6 +21119,54 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-25",
       "Artículo 25. Material vegetal de reproducción."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-105",
+      "Artículo 105. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title1",
+      "art-5",
+      "Artículo 5. Custodia de la pureza genética, calidad y g"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title2",
+      "art-12",
+      "Artículo 12. Medidas de control y mejora del estado de "
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title2",
+      "art-13",
+      "Artículo 13. Conservación de los hábitats."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title5",
+      "art-63",
+      "Artículo 63. Principios generales."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title5",
+      "art-73",
+      "Artículo 73. Preservación de la pureza genética."
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title2",
+      "art-6",
+      "Artículo 6. Clasificación."
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title4",
+      "art-57",
+      "Artículo 57. Marco y criterios de protección."
     ]
   ],
   "puro": [
@@ -22005,6 +22053,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-141",
       "Artículo 141. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-18103",
+      "title3",
+      "art-16",
+      "Artículo 16. Actuaciones de promoción."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title9",
+      "art-109",
+      "Artículo 109. Objetivos."
     ]
   ],
   "publicara": [
@@ -25527,6 +25587,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-39",
       "Artículo 39. Estatutos."
+    ],
+    [
+      "BOE-A-2012-14979",
+      "title2",
+      "art-6",
+      "Artículo 6. Seguro de responsabilidad civil."
     ]
   ],
   "publicado": [
@@ -28721,6 +28787,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-40",
       "Artículo 40. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-92",
+      "Artículo 92. Publicidad dirigida a personas menores."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-73",
+      "Artículo 73. Devengo."
     ]
   ],
   "pura": [
@@ -30003,6 +30081,66 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-117",
       "Artículo 117. Compras de prueba, tomas de muestras y pr"
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-82",
+      "Artículo 82. Aplicación de oficio."
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title8",
+      "art-108",
+      "Artículo 108. Infracciones."
+    ],
+    [
+      "BOE-A-2011-2752",
+      "title3",
+      "art-21",
+      "Artículo 21. Urgencia social."
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-59",
+      "Artículo 59. Actuaciones previas."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title2",
+      "art-33",
+      "Artículo 33. Incumplimiento en la ejecución."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title3",
+      "art-37",
+      "Artículo 37. Suelo urbano."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-62",
+      "Artículo 62. Espacios libres y equipamientos de sistema"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-86",
+      "Artículo 86. Áreas de Desarrollo Rural."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-58",
+      "Artículo 58. Revisión del plan general y de los planes "
     ]
   ],
   "puestas": [
@@ -31099,6 +31237,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-46",
       "Artículo 46. Absentismo escolar y abandono escolar temp"
+    ],
+    [
+      "BOE-A-1991-2826",
+      "title3",
+      "art-14",
+      "Artículo 14. Régimen de incompatibilidades y retribucio"
     ]
   ],
   "publicandose": [
@@ -31419,6 +31563,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-22-bis",
       "Artículo 22 bis. Escalafón."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title2",
+      "art-15",
+      "Artículo 15. Ámbito, procedimiento de elaboración y apr"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-162",
+      "Artículo 162. Aprobación de los Estatutos y constitució"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-224",
+      "Artículo 224. Sustitución Forzosa."
     ]
   ],
   "publicaciones": [
@@ -35889,6 +36051,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-43",
       "Artículo 43. Condecoraciones de la Laureada Colectiva."
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-82",
+      "Artículo 82. Aplicación de oficio."
     ]
   ],
   "pubica": [
@@ -36625,6 +36793,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-68",
       "Artículo 68. Concurrencia de sanciones."
+    ],
+    [
+      "BOE-A-2001-3896",
+      "title5",
+      "art-43",
+      "Artículo 43. Financiación."
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title8",
+      "art-113",
+      "Artículo 113. Infracción tributaria por repercutir inco"
+    ],
+    [
+      "BOE-A-1999-12089",
+      "title3",
+      "art-21",
+      "Artículo 21. Declaración responsable."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title2",
+      "art-32",
+      "Artículo 32. Ejecución de los Proyectos Singulares de I"
     ]
   ],
   "publicarlas": [
@@ -36999,6 +37191,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title9",
       "art-262-3",
       "Artículo 262-3. Comunicaciones comerciales y publicidad"
+    ],
+    [
+      "BOE-A-2018-988",
+      "title7",
+      "art-53",
+      "Artículo 53. Transparencia."
+    ],
+    [
+      "BOE-A-2017-1373",
+      "title2",
+      "art-16",
+      "Artículo 16. Información sobre contratación pública."
     ]
   ],
   "puja": [
@@ -38543,6 +38747,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-102",
       "Artículo 102. Medidas de carácter provisional."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title9",
+      "art-83",
+      "Artículo 83. Procedimiento sancionador. Medidas de cará"
     ]
   ],
   "publicandolos": [
@@ -39197,6 +39407,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-132",
       "Artículo 132. Modificación de la tasa por la utilizació"
+    ],
+    [
+      "BOE-A-1991-6605",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title2",
+      "art-6",
+      "Artículo 6. Clasificación."
     ]
   ],
   "publicitarios": [
@@ -39907,6 +40129,36 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-7",
       "Artículo 7. Publicidad."
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title4",
+      "art-25",
+      "Artículo 25. Medios de comunicación y tecnologías de la"
+    ],
+    [
+      "BOE-A-2001-3896",
+      "title5",
+      "art-37",
+      "Artículo 37. Infracciones leves."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title2",
+      "art-15",
+      "Artículo 15. Garantía del derecho al honor, a la intimi"
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-17",
+      "Artículo 17. De la publicidad."
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title3",
+      "art-41",
+      "Artículo 41. Contenido del planeamiento."
     ]
   ],
   "publicitario": [
@@ -40359,6 +40611,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-88",
       "Artículo 88. Servicios de marca."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title12",
+      "art-333",
+      "Artículo 333. Publicidad de las sanciones."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-17",
+      "Artículo 17. De la publicidad."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-19",
+      "Artículo 19. De las prohibiciones relativas a la public"
     ]
   ],
   "puros": [
@@ -40505,6 +40775,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-32",
+      "Artículo 32. Deducciones autonómicas a aplicar sobre la"
     ]
   ],
   "puritos": [
@@ -41319,6 +41595,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-63",
       "Artículo 63. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-58-bis",
+      "Artículo 58 bis. Adquisición de la vivienda habitual."
     ]
   ],
   "puntuales": [
@@ -41921,6 +42203,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-37",
       "Artículo 37. Urgencia social."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-61",
+      "Artículo 61. Tarifas."
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-85",
+      "Artículo 85. Revisión."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-109",
+      "Artículo 109. Modificación del planeamiento urbanístico"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-110",
+      "Artículo 110. Competencia y procedimiento para la modif"
     ]
   ],
   "punible": [
@@ -42783,6 +43089,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-119",
       "Artículo 119. Tipos de medidas de corrección del mercad"
+    ],
+    [
+      "BOE-A-2025-18966",
+      "title5",
+      "art-30",
+      "Artículo 30. Póliza de seguro."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title4",
+      "art-54",
+      "Artículo 54. Zonas sensibles. Definición."
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title9",
+      "art-95",
+      "Artículo 95. Órganos competentes."
     ]
   ],
   "pudiere": [
@@ -43529,6 +43853,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-72",
       "Artículo 72. Prescripción."
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-79",
+      "Artículo 79. Resolución de determinación del canon DMA "
     ]
   ],
   "publiquen": [
@@ -44053,6 +44383,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-79",
       "Artículo 79. Información y transmisión del conocimiento"
+    ],
+    [
+      "BOE-A-2002-14086",
+      "title1",
+      "art-23",
+      "Artículo 23. Publicación, difusión y comunicación de lo"
     ]
   ],
   "pudo": [
@@ -44473,6 +44809,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-47",
       "Artículo 47. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-12089",
+      "title5",
+      "art-58",
+      "Artículo 58. Infracciones graves."
     ]
   ],
   "puerta": [
@@ -44961,6 +45303,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-44",
       "Artículo 44. Dotación de contenedores en la Comunitat V"
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-7",
+      "Artículo 7. Condiciones de seguridad."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title10",
+      "art-131",
+      "Artículo 131. Sanciones por infracciones graves."
     ]
   ],
   "publicitadas": [
@@ -46025,6 +46379,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-8",
       "Artículo 8. Delimitación de las tramas urbanas consolid"
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title8",
+      "art-96",
+      "Artículo 96. Obligaciones de los profesionales del depo"
     ]
   ],
   "publicandolas": [
@@ -46283,6 +46643,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-11-quinquies",
       "Artículo 11 quinquies. Deducción en la cuota íntegra au"
+    ],
+    [
+      "BOE-A-2014-1368",
+      "title1",
+      "art-11-bis",
+      "Artículo 11 bis. Deducciones por donaciones de bienes c"
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-32",
+      "Artículo 32. Deducciones autonómicas a aplicar sobre la"
     ]
   ],
   "puntualmente": [
@@ -46723,6 +47095,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-22-bis",
       "Artículo 22 bis. Escalafón."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-248",
+      "Artículo 248. Aislamiento provisional de la persona men"
+    ],
+    [
+      "BOE-A-2003-7873",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title5",
+      "art-60",
+      "Artículo 60. Funciones."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title5",
+      "art-123",
+      "Artículo 123. Infracciones."
     ]
   ],
   "puntuaciones": [
@@ -47079,6 +47475,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-13",
       "Artículo 13. Transparencia en la contratación pública."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title4",
+      "art-48",
+      "Artículo 48. Selección del personal funcionario interin"
     ]
   ],
   "pulverulentos": [
@@ -48573,6 +48975,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title11",
+      "art-157",
+      "Artículo 157. Unidades electorales."
     ]
   ],
   "puntuadas": [
@@ -48609,6 +49017,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-52",
+      "Artículo 52. Derecho al asesoramiento."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-55",
+      "Artículo 55. Derechos específicos de las personas trans"
     ]
   ],
   "purines": [
@@ -49025,6 +49445,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "articulo-tercero-modificacion-del-real-decreto-1338-2018-de-",
       "Artículo tercero. Modificación del Real Decreto 1338/20"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-125",
+      "Artículo 125. Entidades urbanísticas colaboradoras."
     ]
   ],
   "pulpitos": [
@@ -49461,6 +49887,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title10",
       "art-93",
       "Artículo 93. Exclusión de la prestación farmacéutica de"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title2",
+      "art-19",
+      "Artículo 19. Comunicación por parte de personas menores"
     ]
   ],
   "punitivo": [
@@ -49601,6 +50033,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-37",
       "Artículo 37. Fases del proceso selectivo."
+    ],
+    [
+      "BOE-A-1989-12125",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "pupilo": [
@@ -50829,6 +51267,14 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-41",
       "Artículo 41. Naturaleza y funciones."
+    ]
+  ],
+  "pulpares": [
+    [
+      "BOE-A-2020-12882",
+      "title2",
+      "art-9",
+      "Artículo 9. Servicios incluidos en el Programa de atenc"
     ]
   ]
 };

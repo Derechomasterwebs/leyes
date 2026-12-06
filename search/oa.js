@@ -167,6 +167,12 @@ window.BOE_SEARCH_SHARDS["oa"] = {
       "title1",
       "art-8",
       "Artículo 8. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2026-15683",
+      "title1",
+      "art-13",
+      "Artículo 13. Personal funcionario habilitado."
     ]
   ],
   "oadis": [

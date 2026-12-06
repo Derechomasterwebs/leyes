@@ -12441,6 +12441,24 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-67",
       "Artículo 67. Modificación del artículo 205 del texto re"
+    ],
+    [
+      "BOE-A-2014-11992",
+      "title6",
+      "art-61",
+      "Artículo 61. Control administrativo previo."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-273",
+      "Artículo 273. Organismos de intermediación en adopción "
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-141",
+      "Artículo 141. Reglas de la reparcelación."
     ]
   ],
   "efectuara": [
@@ -22975,6 +22993,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-28",
       "Artículo 28. Verificación formal y admisión a trámite."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-173",
+      "Artículo 173. Efectos de la sustitución del sistema por"
     ]
   ],
   "efectuarla": [
@@ -23439,6 +23463,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title5",
       "art-110",
       "Artículo 110. Revocación."
+    ],
+    [
+      "BOE-A-2014-11992",
+      "title6",
+      "art-61",
+      "Artículo 61. Control administrativo previo."
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-6",
+      "Artículo 6. Documentación para la autorización de un es"
     ]
   ],
   "eficazmente": [
@@ -24059,6 +24095,36 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-19",
       "Artículo 19. Responsabilidades por la distribución, ven"
+    ],
+    [
+      "BOE-A-2020-12882",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title4",
+      "art-50",
+      "Artículo 50. Tipos de planes y contenido."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-236",
+      "Artículo 236. Programas de acogimiento residencial de c"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title5",
+      "art-100",
+      "Artículo 100. Clases y constitución de los patrimonios "
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title4",
+      "art-57",
+      "Artículo 57. Marco y criterios de protección."
     ]
   ],
   "eficientes": [
@@ -24895,6 +24961,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title5",
+      "art-58",
+      "Artículo 58. Fomento de la investigación, desarrollo e "
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios inspiradores y fines de la orden"
     ]
   ],
   "efectuando": [
@@ -26163,6 +26241,24 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-67",
       "Artículo 67. Sanciones."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title10",
+      "art-138",
+      "Artículo 138. Sanciones que pueden imponerse según la g"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-188",
+      "Artículo 188. Deberes del agente urbanizador."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title8",
+      "art-151",
+      "Artículo 151. Procedimiento de otorgamiento de las lice"
     ]
   ],
   "efluente": [
@@ -26261,6 +26357,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title5",
       "art-117",
       "Artículo 117. Condiciones de las autorizaciones de vert"
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "efluentes": [
@@ -26575,6 +26677,24 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-3",
       "Artículo 3. Competencias de la Generalitat."
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title4",
+      "art-23",
+      "Artículo 23. Garantía de evacuación y tratamiento."
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title4",
+      "art-27",
+      "Artículo 27. Contenido mínimo de las normas reguladoras"
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title4",
+      "art-28",
+      "Artículo 28. Supuestos de intervención subsidiaria."
     ]
   ],
   "efectuarle": [
@@ -26707,6 +26827,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios de gestión de los servicios de a"
+    ],
+    [
+      "BOE-A-2011-2752",
+      "title5",
+      "art-44",
+      "Artículo 44. Plan Estratégico de Servicios Sociales."
     ]
   ],
   "efe": [

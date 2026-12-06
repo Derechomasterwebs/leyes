@@ -2283,6 +2283,24 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title3",
       "art-11",
       "Artículo 11. Conflictos."
+    ],
+    [
+      "BOE-A-2006-3158",
+      "title3",
+      "art-25",
+      "Artículo 25. Prohibición de coincidencia."
+    ],
+    [
+      "BOE-A-2006-3158",
+      "title3",
+      "art-27",
+      "Artículo 27. Paradas urbanas de servicios interurbanos "
+    ],
+    [
+      "BOE-A-2006-3158",
+      "title3",
+      "art-29",
+      "Artículo 29. Áreas urbanas."
     ]
   ],
   "zonificacion": [
@@ -2639,6 +2657,102 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-4",
       "Artículo 4. Autorización para la construcción y reconst"
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title3",
+      "art-16",
+      "Artículo 16. Contenido del Plan Director de Depuración "
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title3",
+      "art-10",
+      "Artículo 10. Criterios para la categorización del medio"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title6",
+      "art-57",
+      "Artículo 57. Planes Generales para las Especies de Inte"
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title4",
+      "art-50",
+      "Artículo 50. Tipos de planes y contenido."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title5",
+      "art-87",
+      "Artículo 87. Contenido."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title9",
+      "art-132",
+      "Artículo 132. Contenido."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title2",
+      "art-13",
+      "Artículo 13. Objeto, funciones, contenido, documentació"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title7",
+      "art-265",
+      "Artículo 265. Protección de zonas verdes, espacios libr"
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title3",
+      "art-41",
+      "Artículo 41. Contenido del planeamiento."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-60",
+      "Artículo 60. Modificación de los sistemas urbanísticos "
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title2",
+      "art-11",
+      "Artículo 11. Zonificación y otros instrumentos de carac"
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title3",
+      "art-33",
+      "Artículo 33. Declaración de los Espacios Naturales Prot"
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title3",
+      "art-44",
+      "Artículo 44. Régimen de usos."
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title3",
+      "art-50",
+      "Artículo 50. Contenido."
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title3",
+      "art-56-ter",
+      "Artículo 56 ter. Medidas de conservación."
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title3",
+      "art-56-quinquies",
+      "Artículo 56 quinquies. Zonificación de la Red Natura 20"
     ]
   ],
   "zonificaran": [
@@ -2847,6 +2961,60 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title3",
       "art-12",
       "Artículo 12. Informe previo."
+    ],
+    [
+      "BOE-A-2006-3158",
+      "title2",
+      "art-19",
+      "Artículo 19. Planes de movilidad."
+    ],
+    [
+      "BOE-A-2006-3158",
+      "title3",
+      "art-26",
+      "Artículo 26. Coordinación previa."
+    ],
+    [
+      "BOE-A-2006-3158",
+      "title3",
+      "art-27",
+      "Artículo 27. Paradas urbanas de servicios interurbanos "
+    ],
+    [
+      "BOE-A-2006-3158",
+      "title4",
+      "art-33",
+      "Artículo 33. Concepto."
+    ],
+    [
+      "BOE-A-2006-3158",
+      "title4",
+      "art-34",
+      "Artículo 34. Ámbito de los transportes zonales."
+    ],
+    [
+      "BOE-A-2006-3158",
+      "title4",
+      "art-35",
+      "Artículo 35. Establecimiento de transportes zonales."
+    ],
+    [
+      "BOE-A-2006-3158",
+      "title4",
+      "art-36",
+      "Artículo 36. Condiciones de prestación."
+    ],
+    [
+      "BOE-A-2006-3158",
+      "title5",
+      "art-45",
+      "Artículo 45. Capacidad y modalidad de contratación."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title2",
+      "art-14",
+      "Artículo 14. Programas agroambientales y orientaciones "
     ]
   ],
   "zoonosis": [
@@ -3065,6 +3233,30 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title3",
       "art-18",
       "Artículo 18. Condiciones sanitarias de los perros de as"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title2",
+      "art-12",
+      "Artículo 12. Medidas de control y mejora del estado de "
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title2",
+      "art-14",
+      "Artículo 14. Prevención de enfermedades en las especies"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-46",
+      "Artículo 46. Suspensión de la actividad cinegética."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title9",
+      "art-75",
+      "Artículo 75. Infracciones muy graves."
     ]
   ],
   "zootecnica": [
@@ -4187,6 +4379,60 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title6",
       "art-78",
       "Artículo 78. Entidades o agrupaciones ganaderas."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-101",
+      "Artículo 101. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title2",
+      "art-9",
+      "Artículo 9. De la comercialización de piezas de caza."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title2",
+      "art-15",
+      "Artículo 15. Agrupaciones de defensa sanitaria cinegéti"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-45",
+      "Artículo 45. Derechos y obligaciones."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title6",
+      "art-55",
+      "Artículo 55. Instrumentos de planificación del aprovech"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title6",
+      "art-56",
+      "Artículo 56. Planes de Ordenación Cinegética."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title6",
+      "art-60",
+      "Artículo 60. Planes Zoosanitarios Cinegéticos."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title9",
+      "art-75",
+      "Artículo 75. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title2",
+      "art-21",
+      "Artículo 21. Integración de la planificación cinegética"
     ]
   ],
   "zoosanitario": [
@@ -4339,6 +4585,24 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title6",
       "art-78",
       "Artículo 78. Entidades o agrupaciones ganaderas."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title2",
+      "art-10",
+      "Artículo 10. De la captura y suelta de piezas de caza v"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title7",
+      "art-63",
+      "Artículo 63. Las granjas cinegéticas."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title9",
+      "art-74",
+      "Artículo 74. Infracciones graves."
     ]
   ],
   "zoologico": [
@@ -5067,6 +5331,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-7",
       "Artículo 7. Certificados veterinarios."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-21",
+      "Artículo 21. Utilización de perros y otros animales en "
     ]
   ],
   "zone": [
@@ -5103,6 +5373,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-10",
       "Artículo 10. Requisitos adicionales en comarcas o unida"
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title3",
+      "art-9",
+      "Artículo 9. Delimitación de las zonas rurales que integ"
     ]
   ],
   "zooplancton": [
@@ -5133,6 +5409,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title5",
       "art-23",
       "Artículo 23. Zonificación del litoral."
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title3",
+      "art-56-quinquies",
+      "Artículo 56 quinquies. Zonificación de la Red Natura 20"
     ]
   ],
   "zonifica": [

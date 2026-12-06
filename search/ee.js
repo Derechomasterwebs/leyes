@@ -500,5 +500,39 @@ window.BOE_SEARCH_SHARDS["ee"] = {
       "art-233-10",
       "Artículo 233-10. Eercicio de la guarda."
     ]
+  ],
+  "eebccv": [
+    [
+      "BOE-A-2026-15683",
+      "title1",
+      "art-24",
+      "Artículo 24. De las empresas emergentes de la Comunitat"
+    ],
+    [
+      "BOE-A-2026-15683",
+      "title1",
+      "art-27",
+      "Artículo 27. Adscripción a EEBCCV para investigadores p"
+    ],
+    [
+      "BOE-A-2026-15683",
+      "title1",
+      "art-29",
+      "Artículo 29. Contratos para personas investigadoras dis"
+    ],
+    [
+      "BOE-A-2026-15683",
+      "title1",
+      "art-32",
+      "Artículo 32. Programa autonómico de cofinanciación para"
+    ]
+  ],
+  "eecv": [
+    [
+      "BOE-A-2026-15683",
+      "title1",
+      "art-24",
+      "Artículo 24. De las empresas emergentes de la Comunitat"
+    ]
   ]
 };

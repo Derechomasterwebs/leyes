@@ -577,6 +577,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title2",
       "art-6",
       "Artículo 6. Regiones, subregiones y demarcaciones marin"
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title3",
+      "art-28",
+      "Artículo 28. Concepto."
     ]
   ],
   "iban": [
@@ -693,6 +699,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title2",
       "art-12",
       "Artículo 12. Reintegros de cantidades: mandamientos de "
+    ],
+    [
+      "BOE-A-2017-1373",
+      "title2",
+      "art-21",
+      "Artículo 21. Información sobre cuentas abiertas."
     ]
   ],
   "ibiza": [

@@ -283,6 +283,24 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title4",
       "art-41",
       "Artículo 41. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-2020-12882",
+      "title2",
+      "art-10",
+      "Artículo 10. Provisión de los servicios incluidos en el"
+    ],
+    [
+      "BOE-A-2020-12882",
+      "title3",
+      "art-13",
+      "Artículo 13. Seguimiento de la práctica odontológica."
+    ],
+    [
+      "BOE-A-2020-12882",
+      "title4",
+      "art-14",
+      "Artículo 14. Creación y regulación de la Oficina de Sal"
     ]
   ],
   "odio": [
@@ -615,6 +633,72 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title5",
       "art-78",
       "Artículo 78. Acusación popular."
+    ],
+    [
+      "BOE-A-2014-11992",
+      "title7",
+      "art-67",
+      "Artículo 67. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title1",
+      "art-11",
+      "Artículo 11. Protección contra la violencia."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-80",
+      "Artículo 80. Acceso a las actividades de ocio educativo"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-91",
+      "Artículo 91. Obligaciones impuestas a los medios de com"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-38",
+      "Artículo 38. Obligaciones del personal docente y no doc"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-73",
+      "Artículo 73. Apoyo a iniciativas de promoción de la igu"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-74",
+      "Artículo 74. Premios, distinciones, subvenciones y equi"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-87",
+      "Artículo 87. Eliminación de contenido LGTBI-fóbico."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-106",
+      "Artículo 106. Cooperación con otras Administraciones y "
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title4",
+      "art-116",
+      "Artículo 116. Campañas de información y sensibilización"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title5",
+      "art-119",
+      "Artículo 119. Infracciones."
     ]
   ],
   "odontologo": [
@@ -1123,6 +1207,12 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title8",
       "art-50",
       "Artículo 50. Competencias."
+    ],
+    [
+      "BOE-A-2020-12882",
+      "title3",
+      "art-13",
+      "Artículo 13. Seguimiento de la práctica odontológica."
     ]
   ],
   "odontologicos": [
@@ -1131,6 +1221,12 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title3",
       "art-17",
       "Artículo 17. La autopsia judicial."
+    ],
+    [
+      "BOE-A-2020-12882",
+      "title2",
+      "art-9",
+      "Artículo 9. Servicios incluidos en el Programa de atenc"
     ]
   ],
   "odon": [
@@ -1193,6 +1289,14 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title7",
       "art-43",
       "Artículo 43. Competencia."
+    ]
+  ],
+  "odontologicas": [
+    [
+      "BOE-A-2020-12882",
+      "title4",
+      "art-15",
+      "Artículo 15. Funciones de la Oficina de Salud Bucodenta"
     ]
   ]
 };

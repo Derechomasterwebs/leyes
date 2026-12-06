@@ -2491,6 +2491,108 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title10",
       "art-138",
       "Artículo 138. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-1368",
+      "title1",
+      "art-19",
+      "Artículo 19. Tipos aplicables en la modalidad de transm"
+    ],
+    [
+      "BOE-A-2014-1368",
+      "title1",
+      "art-23",
+      "Artículo 23. Deducciones en transmisiones onerosas de e"
+    ],
+    [
+      "BOE-A-2014-1368",
+      "title1",
+      "art-27",
+      "Artículo 27. Bonificaciones de la cuota tributaria en l"
+    ],
+    [
+      "BOE-A-2014-1368",
+      "title2",
+      "art-39",
+      "Artículo 39. Plazo de presentación de autoliquidaciones"
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title4",
+      "art-35",
+      "Artículo 35. Tanteo y retracto."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-207",
+      "Artículo 207. Cesiones onerosas."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-215",
+      "Artículo 215. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-44",
+      "Artículo 44. Tipo impositivo general en la modalidad de"
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-47",
+      "Artículo 47. Tipo impositivo superreducido aplicable a "
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-47-bis",
+      "Artículo 47 bis. Bonificación en la cuota por arrendami"
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-53",
+      "Artículo 53. Documentos presentados a liquidación por a"
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-54",
+      "Artículo 54. Obligación formal de los empresarios dedic"
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title3",
+      "art-25",
+      "Artículo 25. Subastas y transmisiones de la propiedad."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title5",
+      "art-107",
+      "Artículo 107. Delimitación de áreas."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title5",
+      "art-109",
+      "Artículo 109. Ejercicio del retracto."
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title3",
+      "art-41",
+      "Artículo 41. Efectos de la declaración."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-23",
+      "Artículo 23. Baja voluntaria."
     ]
   ],
   "onzas": [
@@ -3053,6 +3155,54 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-10",
       "Artículo 10. Normas generales."
+    ],
+    [
+      "BOE-A-2014-1368",
+      "title1",
+      "art-19",
+      "Artículo 19. Tipos aplicables en la modalidad de transm"
+    ],
+    [
+      "BOE-A-2014-1368",
+      "title1",
+      "art-20",
+      "Artículo 20. Tipo de gravamen en la transmisión de bien"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-128",
+      "Artículo 128. Aprovechamiento medio."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-215",
+      "Artículo 215. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-217",
+      "Artículo 217. Notificación de transmisión."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-218",
+      "Artículo 218. Ejercicio del retracto."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-46",
+      "Artículo 46. Tipo reducido aplicable a la adquisición d"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title5",
+      "art-108",
+      "Artículo 108. Notificación de transmisión."
     ]
   ],
   "onomastica": [
@@ -3569,6 +3719,18 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title11",
       "art-334",
       "Artículo 334-1. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title10",
+      "art-311",
+      "Artículo 311. Especialización profesional a través de l"
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title8",
+      "art-127",
+      "Artículo 127. Infracciones graves."
     ]
   ],
   "ondas": [
@@ -3997,6 +4159,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title6",
       "art-79",
       "Artículo 79. Normas comunes."
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title3",
+      "art-41",
+      "Artículo 41. Contenido del planeamiento."
     ]
   ],
   "ondeara": [
@@ -4613,6 +4781,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-13",
       "Artículo 13. Formación en protección radiológica."
+    ],
+    [
+      "BOE-A-2013-2253",
+      "title1",
+      "art-11",
+      "Artículo 11. Comités hospitalarios de transfusión."
     ]
   ],
   "oncologica": [

@@ -9651,6 +9651,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-123",
       "Artículo 123. Modificación de la tasa por actividades d"
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-283",
+      "Artículo 283. Cuota tributaria de la tasa por inspecció"
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title8",
+      "art-107",
+      "Artículo 107. Otros permisos del personal funcionario."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title8",
+      "art-108",
+      "Artículo 108. Vacaciones."
     ]
   ],
   "laborable": [
@@ -11295,6 +11313,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title7",
       "art-218",
       "Artículo 218. Servicios de transporte de personas."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title3",
+      "art-105",
+      "Artículo 105. Cooperativas marítimas, fluviales o lacus"
     ]
   ],
   "lagunas": [
@@ -11663,6 +11687,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title10",
       "art-109",
       "Artículo 109. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title3",
+      "art-105",
+      "Artículo 105. Cooperativas marítimas, fluviales o lacus"
     ]
   ],
   "laboratorio": [
@@ -13025,6 +13055,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-48",
       "Artículo 48. Modificación del anexo 6 del texto refundi"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-242",
+      "Artículo 242. Tipología y aplicación de las medidas edu"
     ]
   ],
   "laser": [
@@ -14111,6 +14147,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-26",
+      "Artículo 26. Medios prohibidos de caza y de control de "
     ]
   ],
   "lamina": [
@@ -14281,6 +14323,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title10",
       "art-197",
       "Artículo 197. Modificación del texto refundido de la le"
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-48",
+      "Artículo 48. Base imponible y métodos de determinación."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-68-bis",
+      "Artículo 68 bis. Medidas para la reducción del consumo "
     ]
   ],
   "lateral": [
@@ -14715,6 +14769,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-11-octies",
       "Artículo 11 octies. Deducción destinada a los enfermos "
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-32",
+      "Artículo 32. Deducciones autonómicas a aplicar sobre la"
     ]
   ],
   "laminados": [
@@ -15451,6 +15511,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-59",
       "Artículo 59. Reducción en el precio de los bienes o ser"
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-10",
+      "Artículo 10. Prohibiciones."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title2",
+      "art-8",
+      "Artículo 8. Nombramiento de personal funcionario interi"
     ]
   ],
   "largas": [
@@ -15591,6 +15663,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-11",
       "Artículo 11. Se modifica el artículo 14 del capítulo II"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-20",
+      "Artículo 20. Uso de armas."
     ]
   ],
   "lados": [
@@ -15929,6 +16007,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-136",
       "Artículo 136. Elementos de cuantificación de la tasa."
+    ],
+    [
+      "BOE-A-1991-6605",
+      "title4",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-1991-6605",
+      "title4",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-1991-6605",
+      "title4",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "lapso": [
@@ -16021,6 +16117,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title10",
       "art-69",
       "Artículo 69. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-29",
+      "Artículo 29. Convocatoria."
     ]
   ],
   "laminada": [
@@ -16157,6 +16259,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title7",
       "art-99",
       "Artículo 99. Obligación de reponer y multas coercitivas"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title9",
+      "art-84",
+      "Artículo 84. Multas coercitivas."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title8",
+      "art-124",
+      "Artículo 124. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title7",
+      "art-266",
+      "Artículo 266. Suspensión de suministros, demolición de "
     ]
   ],
   "laboratoriales": [
@@ -17107,6 +17227,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-280",
+      "Artículo 280. Hecho imponible."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-286",
+      "Artículo 286. Cuota tributaria de la tasa por controles"
     ]
   ],
   "largos": [
@@ -17223,6 +17355,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-222-58",
       "Artículo 222-58. Rendición periódica y final de cuentas"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-195",
+      "Artículo 195. Ejecución subsidiaria por incumplimiento "
     ]
   ],
   "latentes": [
@@ -18397,6 +18535,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-4",
       "Artículo 4. Certificado acreditativo de un seguro."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title3",
+      "art-105",
+      "Artículo 105. Cooperativas marítimas, fluviales o lacus"
     ]
   ],
   "largado": [
@@ -18629,6 +18773,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-124",
       "Artículo 124. Tasa por la realización de análisis de la"
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title5",
+      "art-77",
+      "Artículo 77. Prohibiciones en relación con las especies"
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title4",
+      "art-59",
+      "Artículo 59. Catálogo de Especies Amenazadas de Extrema"
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title5",
+      "art-66",
+      "Artículo 66. Infracciones."
     ]
   ],
   "lazaretos": [
@@ -18817,6 +18979,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-227",
+      "Artículo 227. Competencia para autorizar construcciones"
     ]
   ],
   "lanzadera": [
@@ -19471,6 +19639,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas de las explotaciones po"
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-44",
+      "Artículo 44. Hecho imponible."
     ]
   ],
   "laboratorial": [
@@ -19729,6 +19903,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-7",
       "Artículo 7. Condiciones de permanencia en el recinto."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title1",
+      "art-3",
+      "Artículo 3. Ejercicio de la caza."
     ]
   ],
   "laude": [
@@ -20383,6 +20563,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title16",
       "art-10-6",
       "Artículo 10. Comportamiento ante un incendio en un loca"
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title2",
+      "art-21",
+      "Artículo 21. Definición."
     ]
   ],
   "lavabos": [
@@ -20533,6 +20719,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-7",
       "Artículo 7. Emisión de perturbaciones y contaminantes."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-20",
+      "Artículo 20. Uso de armas."
     ]
   ],
   "lazarillos": [
@@ -20721,6 +20913,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2014-11992",
+      "title3",
+      "art-29",
+      "Artículo 29. Definiciones."
     ]
   ],
   "largometraje": [
@@ -20943,6 +21141,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-44",
       "Artículo 44. Cobertura de necesidades."
+    ],
+    [
+      "BOE-A-2003-990",
+      "title5",
+      "art-14",
+      "Artículo 14. Fomento de la inserción sociolaboral."
     ]
   ],
   "lavadero": [
@@ -21141,6 +21345,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title15",
       "art-239",
       "Artículo 239. Modificación de la Ley 16/2015 en relació"
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title4",
+      "art-41",
+      "Artículo 41. La atención social y servicios en materia "
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title4",
+      "art-42",
+      "Artículo 42. La promoción de la autonomía personal y la"
     ]
   ],
   "lavable": [
@@ -21405,6 +21621,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-297",
       "Artículo 297. Conceptos objeto de deducción."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "latiguillos": [
@@ -22365,6 +22587,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-3",
       "Artículo 3. Emblema oficial y bandera."
+    ],
+    [
+      "BOE-A-2021-1859",
+      "title1",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "lasentidades": [

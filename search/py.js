@@ -1239,6 +1239,18 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title2",
       "art-4",
       "Artículo 4. Objetivos de financiación."
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title4",
+      "art-21",
+      "Artículo 21. Contratación del sector público."
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title5",
+      "art-49",
+      "Artículo 49. Apoyo a la promoción económica y empresari"
     ]
   ],
   "pygmaeus": [

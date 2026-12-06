@@ -9189,6 +9189,48 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-58-septies",
       "Artículo 58 septies. Condicionantes del ejercicio de la"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title2",
+      "art-7",
+      "Artículo 7. Especies objeto de caza y de control de pob"
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title5",
+      "art-64",
+      "Artículo 64. Régimen general de protección."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title5",
+      "art-77",
+      "Artículo 77. Prohibiciones en relación con las especies"
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title3",
+      "art-46",
+      "Artículo 46. Usos incompatibles."
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title4",
+      "art-59",
+      "Artículo 59. Catálogo de Especies Amenazadas de Extrema"
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title5",
+      "art-66",
+      "Artículo 66. Infracciones."
     ]
   ],
   "muladares": [
@@ -9571,6 +9613,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-58-septies",
       "Artículo 58 septies. Condicionantes del ejercicio de la"
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y siglas."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title2",
+      "art-22",
+      "Artículo 22. Supuestos particulares de responsabilidad "
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title5",
+      "art-85",
+      "Artículo 85. Apropiación de cadáveres o restos de fauna"
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title5",
+      "art-73",
+      "Artículo 73. Ocupación y comiso."
     ]
   ],
   "muestreo": [
@@ -10901,6 +10967,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-14",
       "Artículo 14. Limitaciones al derecho de acceso al entor"
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title5",
+      "art-71",
+      "Artículo 71. Reducción de la multa."
     ]
   ],
   "multidisciplinar": [
@@ -11431,6 +11503,66 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-43",
       "Artículo 43. Plan Estratégico de Atención a la Diversid"
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title4",
+      "art-41",
+      "Artículo 41. La atención social y servicios en materia "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-110",
+      "Artículo 110. Atención a la obesidad."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-163",
+      "Artículo 163. Órgano colegiado de valoración de la enti"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-211",
+      "Artículo 211. Profesional de referencia."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-244",
+      "Artículo 244. Autorización judicial de ingreso."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title8",
+      "art-298",
+      "Artículo 298. Sanción de las infracciones disciplinaria"
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-61",
+      "Artículo 61. Iniciación y tramitación del procedimiento"
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-70",
+      "Artículo 70. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-52",
+      "Artículo 52. Derecho al asesoramiento."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-62",
+      "Artículo 62. Atención sanitaria a las personas trans."
     ]
   ],
   "multilingues": [
@@ -11765,6 +11897,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-7",
       "Artículo 7. Funciones de información y asesoramiento a "
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-10",
+      "Artículo 10. Prohibiciones."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-78",
+      "Artículo 78. Respeto a la diversidad LGTBI en la promoc"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-89",
+      "Artículo 89. Códigos deontológicos."
     ]
   ],
   "multidisciplinares": [
@@ -11983,6 +12133,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-82",
       "Artículo 82. Información suplementaria."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-106",
+      "Artículo 106. Principios de actuación respecto de menor"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-62",
+      "Artículo 62. Atención sanitaria a las personas trans."
     ]
   ],
   "mundial": [
@@ -13415,6 +13577,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-32",
       "Artículo 32. El bachillerato."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-77",
+      "Artículo 77. Memoria histórica y democrática y visibili"
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title2",
+      "art-21",
+      "Artículo 21. Definición."
     ]
   ],
   "mutuo": [
@@ -22961,6 +23135,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-9",
       "Artículo 9. Niveles de protección."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-37",
+      "Artículo 37. Inclusión de terrenos en las Zonas Colecti"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title5",
+      "art-53",
+      "Artículo 53. Cerramientos cinegéticos y cerramientos es"
+    ],
+    [
+      "BOE-A-1991-6605",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-58",
+      "Artículo 58. Protección del paisaje."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-68",
+      "Artículo 68. Normas de aplicación directa."
     ]
   ],
   "multilaterales": [
@@ -25421,6 +25625,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-26",
       "Artículo 26. Información entre administraciones."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title11",
+      "art-152",
+      "Artículo 152. Proceso de negociación."
     ]
   ],
   "mutua": [
@@ -30475,6 +30685,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-105",
       "Artículo 105. Modificación del capítulo XIX del título "
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title8",
+      "art-108",
+      "Artículo 108. Infracciones."
     ]
   ],
   "multiplo": [
@@ -30833,6 +31049,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-27",
       "Artículo 27. Composición del Consejo Canario de Cultura"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title2",
+      "art-13",
+      "Artículo 13. Principios de actuación."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-32",
+      "Artículo 32. Deducciones autonómicas a aplicar sobre la"
     ]
   ],
   "murales": [
@@ -32357,6 +32585,48 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-102",
       "Artículo 102. Definición y concepto."
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title4",
+      "art-48",
+      "Artículo 48. Políticas de salud y servicios."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title1",
+      "art-11",
+      "Artículo 11. Protección contra la violencia."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title6",
+      "art-143",
+      "Artículo 143. Actuaciones de los servicios de salud."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-177",
+      "Artículo 177. Indicadores de riesgo."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title2",
+      "art-14",
+      "Artículo 14. Garantía del derecho a la vida y a la inte"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-63",
+      "Artículo 63. Atención sanitaria a las personas intersex"
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title3",
+      "art-46",
+      "Artículo 46. Usos incompatibles."
     ]
   ],
   "mutualismo": [
@@ -34237,6 +34507,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-63",
       "Artículo 63. Infracciones graves."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title8",
+      "art-93",
+      "Artículo 93. Profesión de monitor o monitora deportivo."
     ]
   ],
   "municipalizacion": [
@@ -35273,6 +35549,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-22",
       "Artículo 22. Fundamento, ejercicio y garantía de la inv"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title2",
+      "art-13",
+      "Artículo 13. Principios de actuación."
     ]
   ],
   "museisticas": [
@@ -35859,6 +36141,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-87",
       "Artículo 87. Bienes arqueológicos de interés cultural."
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title2",
+      "art-21",
+      "Artículo 21. Definición."
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title5",
+      "art-59",
+      "Artículo 59. Bienes muebles de carácter etnológico."
     ]
   ],
   "mutualista": [
@@ -36859,6 +37153,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-96",
       "Artículo 96. Cotización a las Mutualidades Generales de"
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "mutilaciones": [
@@ -37517,6 +37817,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-96",
       "Artículo 96. Cotización a las Mutualidades Generales de"
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "multiplicara": [
@@ -38011,6 +38317,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-93",
       "Artículo 93. Aplicación del Fondo de Garantía del Siste"
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-50",
+      "Artículo 50. Determinación de la base imponible mediant"
     ]
   ],
   "mueran": [
@@ -38219,6 +38531,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-22",
       "Artículo 22. Modificación de la Ley 39/1988, de 28 de d"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title2",
+      "art-24",
+      "Artículo 24. Definición y determinación del aprovechami"
     ]
   ],
   "multiplicadores": [
@@ -39031,6 +39349,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-4",
       "Artículo 4. Certificado sanitario."
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-4",
+      "Artículo 4. Modalidades."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-118",
+      "Artículo 118. Prevención y detección de la desescolariz"
     ]
   ],
   "mutualizacion": [
@@ -42329,6 +42659,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title19",
       "art-2-15",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title9",
+      "art-304",
+      "Artículo 304. Técnicas de cooperación territorial y loc"
     ]
   ],
   "multilinguismo": [
@@ -42983,6 +43319,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-46",
       "Artículo 46. Pensiones no concurrentes del extinguido S"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-26",
+      "Artículo 26. Medios prohibidos de caza y de control de "
     ]
   ],
   "mutatis": [
@@ -43957,6 +44299,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-13",
       "Artículo 13. Cultivo de la vid."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title2",
+      "art-11",
+      "Artículo 11. Traslado de las piezas de caza mayor muert"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-25",
+      "Artículo 25. De la propiedad de las piezas de caza y de"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title8",
+      "art-70",
+      "Artículo 70. Funciones de los Agentes de la Autoridad p"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title9",
+      "art-74",
+      "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title9",
+      "art-75",
+      "Artículo 75. Infracciones muy graves."
     ]
   ],
   "multidivisa": [
@@ -45413,6 +45785,42 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-49",
       "Artículo 49. Apoyo al desarrollo rural."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title1",
+      "art-5",
+      "Artículo 5. Deber de corresponsabilidad."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-47",
+      "Artículo 47. Colaboración interinstitucional y multisec"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-110",
+      "Artículo 110. Atención a la obesidad."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-116",
+      "Artículo 116. Prevención de accidentes."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-127",
+      "Artículo 127. Atención a personas menores a cargo de pe"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title2",
+      "art-30",
+      "Artículo 30. Derechos y deberes de las personas propiet"
     ]
   ],
   "musculatura": [
@@ -45637,6 +46045,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-28",
       "Artículo 28. Medidas para garantizar la accesibilidad a"
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y siglas."
     ]
   ],
   "muriese": [
@@ -45945,6 +46359,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-segundo-impuesto-sobre-los-gases-fluorados-de-efect",
       "Artículo segundo. Impuesto sobre los Gases Fluorados de"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-26",
+      "Artículo 26. Medios prohibidos de caza y de control de "
     ]
   ],
   "mutacion": [
@@ -46127,6 +46547,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-153",
       "Artículo 153. Efectos del sistema de expropiación sobre"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-121",
+      "Artículo 121. Régimen de los bienes de dominio público "
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-28",
+      "Artículo 28. Competencias."
     ]
   ],
   "mutilado": [
@@ -46293,6 +46725,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-1",
       "Artículo 1. Prohibición."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title2",
+      "art-13",
+      "Artículo 13. Conservación de los hábitats."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-20",
+      "Artículo 20. Uso de armas."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-26",
+      "Artículo 26. Medios prohibidos de caza y de control de "
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title9",
+      "art-73",
+      "Artículo 73. Infracciones leves."
     ]
   ],
   "multipunto": [
@@ -46853,6 +47315,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-211-2",
       "Artículo 211-2. Conmoriencia y muerte consecutiva deriv"
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title5",
+      "art-90",
+      "Artículo 90. Programas y comisiones técnicas de seguimi"
     ]
   ],
   "muere": [
@@ -47549,6 +48017,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-624-7",
       "Artículo 624-7. Extinción."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-25",
+      "Artículo 25. De la propiedad de las piezas de caza y de"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title9",
+      "art-73",
+      "Artículo 73. Infracciones leves."
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title5",
+      "art-73",
+      "Artículo 73. Ocupación y comiso."
     ]
   ],
   "muda": [
@@ -47577,6 +48063,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title5",
+      "art-77",
+      "Artículo 77. Prohibiciones en relación con las especies"
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title4",
+      "art-59",
+      "Artículo 59. Catálogo de Especies Amenazadas de Extrema"
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title5",
+      "art-66",
+      "Artículo 66. Infracciones."
     ]
   ],
   "mutaciones": [
@@ -47639,6 +48143,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-71",
       "Artículo 71. Concepto y clases."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-64",
+      "Artículo 64. Ejercicio económico."
     ]
   ],
   "musicas": [
@@ -47881,6 +48391,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title10",
       "art-65",
       "Artículo 65. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "multiespecificas": [
@@ -48097,6 +48613,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-136",
       "Artículo 136. Modificación de la tasa por ocupación pri"
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title5",
+      "art-71",
+      "Artículo 71. Tenencia, cría en cautividad y comercio de"
     ]
   ],
   "multinivel": [
@@ -48309,6 +48831,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-122",
       "Artículo 122. Registro de Museos y Colecciones de Canar"
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title1",
+      "art-4",
+      "Artículo 4. Instituciones consultivas y órganos asesore"
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title2",
+      "art-18",
+      "Artículo 18. Procedimiento."
     ]
   ],
   "muera": [
@@ -48867,6 +49401,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Edición digital del DOGC."
+    ],
+    [
+      "BOE-A-2025-18966",
+      "title6",
+      "art-38",
+      "Artículo 38. Sistema multicanal de interacción y atenci"
     ]
   ],
   "museografica": [
@@ -49327,6 +49867,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de la Ley 12/2012, de 26 de di"
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title4",
+      "art-44",
+      "Artículo 44. Recursos residenciales."
     ]
   ],
   "munidades": [
@@ -49429,6 +49975,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-59",
       "Artículo 59. Medidas de vigilancia y seguridad."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-242",
+      "Artículo 242. Tipología y aplicación de las medidas edu"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-247",
+      "Artículo 247. Medidas de contención."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title8",
+      "art-295",
+      "Artículo 295. Medidas de vigilancia y seguridad."
     ]
   ],
   "muleta": [
@@ -49569,6 +50133,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-10",
       "Artículo 10. Registro de Etiquetado Multiespecie (ETIMU"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title2",
+      "art-15",
+      "Artículo 15. Agrupaciones de defensa sanitaria cinegéti"
     ]
   ],
   "multifactorial": [
@@ -49639,6 +50209,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
     ]
   ],
   "multiuso": [
@@ -50267,6 +50843,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-8",
       "Artículo 8. Principios orientadores de la actuación de "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title3",
+      "art-31",
+      "Artículo 31. Derecho a un nivel básico de bienestar mat"
     ]
   ],
   "muflones": [
@@ -50283,6 +50865,46 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-17",
       "Artículo 17."
+    ]
+  ],
+  "multicentrica": [
+    [
+      "BOE-A-2001-3896",
+      "title7",
+      "art-62",
+      "Artículo 62. Investigación sanitaria."
+    ]
+  ],
+  "mucosa": [
+    [
+      "BOE-A-2020-12882",
+      "title2",
+      "art-9",
+      "Artículo 9. Servicios incluidos en el Programa de atenc"
+    ]
+  ],
+  "mudables": [
+    [
+      "BOE-A-1999-16378",
+      "title5",
+      "art-85",
+      "Artículo 85. Apropiación de cadáveres o restos de fauna"
+    ]
+  ],
+  "multiproblematicas": [
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-12",
+      "Artículo 12. Actuaciones preventivas dentro del ámbito "
+    ]
+  ],
+  "musealizacio": [
+    [
+      "BOE-A-1999-13022",
+      "title4",
+      "art-52",
+      "Artículo 52. Intervenciones arqueológicas."
     ]
   ]
 };

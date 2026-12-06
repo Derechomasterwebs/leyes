@@ -517,6 +517,48 @@ window.BOE_SEARCH_SHARDS["xe"] = {
       "title3",
       "art-28",
       "Artículo 28. Planificación estratégica para la igualdad"
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title2",
+      "art-11",
+      "Artículo 11. Competencias de la Administración de la Ju"
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title2",
+      "art-14",
+      "Artículo 14. Órganos adscritos a la Consejería competen"
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title3",
+      "art-29",
+      "Artículo 29. Principios rectores."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title4",
+      "art-37",
+      "Artículo 37. Deberes de las personas deportistas."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title9",
+      "art-109",
+      "Artículo 109. Objetivos."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title9",
+      "art-110",
+      "Artículo 110. Comisión Andaluza contra la Violencia, el"
     ]
   ],
   "xenofobos": [
@@ -609,6 +651,18 @@ window.BOE_SEARCH_SHARDS["xe"] = {
       "title7",
       "art-129",
       "Artículo 129."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-90",
+      "Artículo 90. Obligaciones impuestas a los medios de com"
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title10",
+      "art-116",
+      "Artículo 116. Infracciones muy graves."
     ]
   ],
   "xenofobo": [
@@ -765,6 +819,12 @@ window.BOE_SEARCH_SHARDS["xe"] = {
       "title2",
       "art-15",
       "Artículo 15. Actuaciones administrativas."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title9",
+      "art-109",
+      "Artículo 109. Objetivos."
     ]
   ],
   "xenon": [

@@ -6907,6 +6907,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title7",
       "art-561-30",
       "Artículo 561-30. Árboles muertos y dañados."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title2",
+      "art-10",
+      "Artículo 10. Memoria económico-financiera."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title5",
+      "art-84",
+      "Artículo 84. Centros de manejo de especies amenazadas."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title8",
+      "art-111",
+      "Artículo 111. Infracciones leves."
     ]
   ],
   "dato": [
@@ -11165,6 +11183,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title8",
       "art-110",
       "Artículo 110. Funciones de los museos."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-110",
+      "Artículo 110. Competencia y procedimiento para la modif"
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-32",
+      "Artículo 32. Deducciones autonómicas a aplicar sobre la"
     ]
   ],
   "dada": [
@@ -12429,6 +12459,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-26",
       "Artículo 26. Códigos de buenas prácticas."
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title3",
+      "art-14",
+      "Artículo 14. Plan estratégico de políticas de igualdad "
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title4",
+      "art-49",
+      "Artículo 49. Actuaciones preventivas en el ámbito sanit"
     ]
   ],
   "danoso": [
@@ -13219,6 +13261,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-36",
       "Artículo 36. Las enseñanzas artísticas."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-424",
+      "Artículo 424. Hecho imponible."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-427",
+      "Artículo 427. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-32",
+      "Artículo 32. Deducciones autonómicas a aplicar sobre la"
     ]
   ],
   "darsele": [
@@ -13583,6 +13643,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-97",
       "Artículo 97. Supuesto especial de vigencia."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-249",
+      "Artículo 249. Registros personales y materiales."
     ]
   ],
   "dados": [
@@ -14721,6 +14787,36 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-58",
       "Artículo 58. Gestión y recaudación de tasas por máquina"
+    ],
+    [
+      "BOE-A-2011-2752",
+      "title4",
+      "art-36",
+      "Artículo 36. Prestaciones técnicas de Servicios Sociale"
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title5",
+      "art-77",
+      "Artículo 77. Prohibiciones en relación con las especies"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-71",
+      "Artículo 71. Protocolo de actuación para la atención de"
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title4",
+      "art-59",
+      "Artículo 59. Catálogo de Especies Amenazadas de Extrema"
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title5",
+      "art-66",
+      "Artículo 66. Infracciones."
     ]
   ],
   "dacion": [
@@ -15053,6 +15149,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-33",
       "Artículo 33. Cláusulas abusivas y prácticas comerciales"
+    ],
+    [
+      "BOE-A-2014-1368",
+      "title1",
+      "art-9-bis",
+      "Artículo 9 bis. Deducción por arrendamiento de vivienda"
+    ],
+    [
+      "BOE-A-2014-1368",
+      "title1",
+      "art-27",
+      "Artículo 27. Bonificaciones de la cuota tributaria en l"
     ]
   ],
   "danosa": [
@@ -15595,6 +15703,54 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-62",
       "Artículo 62. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2025-18966",
+      "title4",
+      "art-12",
+      "Artículo 12. Efectos del silencio administrativo en pro"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title2",
+      "art-13",
+      "Artículo 13. Conservación de los hábitats."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title9",
+      "art-74",
+      "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title2",
+      "art-22",
+      "Artículo 22. Supuestos particulares de responsabilidad "
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title5",
+      "art-64",
+      "Artículo 64. Régimen general de protección."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title8",
+      "art-109",
+      "Artículo 109. Infracciones graves."
+    ],
+    [
+      "BOE-A-1991-6605",
+      "title5",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title3",
+      "art-46",
+      "Artículo 46. Usos incompatibles."
     ]
   ],
   "danando": [
@@ -16427,6 +16583,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-426-23",
       "Artículo 426-23. Protección del derecho de los fideicom"
+    ],
+    [
+      "BOE-A-2026-15683",
+      "title7",
+      "art-102",
+      "Artículo 102. Modificación de la Ley 2/2025, de 15 de a"
+    ],
+    [
+      "BOE-A-2026-15683",
+      "title8",
+      "art-126",
+      "Artículo 126. Modificación del Decreto-ley 19/2024, de "
     ]
   ],
   "dandoseles": [
@@ -16749,6 +16917,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-6",
       "Artículo 6. Deber de abstención."
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-82",
+      "Artículo 82. Aplicación de oficio."
     ]
   ],
   "danen": [
@@ -16829,6 +17003,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-11992",
+      "title7",
+      "art-67",
+      "Artículo 67. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title3",
+      "art-44",
+      "Artículo 44. Deberes relativos al ámbito escolar."
     ]
   ],
   "danada": [
@@ -17031,6 +17217,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-19",
       "Artículo 19. Pérdida de la condición de perro de asiste"
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title2",
+      "art-22",
+      "Artículo 22. Supuestos particulares de responsabilidad "
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title5",
+      "art-64",
+      "Artículo 64. Criterios generales."
     ]
   ],
   "damasquinados": [
@@ -17339,6 +17537,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-7",
       "Artículo 7. Supuestos excluidos de evaluación ambiental"
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title5",
+      "art-64",
+      "Artículo 64. Criterios generales."
     ]
   ],
   "data": [
@@ -17789,6 +17993,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-623-13",
       "Artículo 623-13. Duración."
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-9",
+      "Artículo 9. Características de las modalidades."
     ]
   ],
   "davis": [
@@ -17933,6 +18143,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-del-notariado-de-28-",
       "Artículo primero. Modificación de la Ley del Notariado,"
+    ],
+    [
+      "BOE-A-2014-11992",
+      "title3",
+      "art-29",
+      "Artículo 29. Definiciones."
     ]
   ],
   "dativo": [
@@ -18541,6 +18757,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-1987-4255",
+      "title8",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "dakar": [
@@ -19395,6 +19617,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-11-quinquies",
       "Artículo 11 quinquies. Deducción en la cuota íntegra au"
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-32",
+      "Artículo 32. Deducciones autonómicas a aplicar sobre la"
     ]
   ],
   "darlas": [

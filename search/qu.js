@@ -8725,6 +8725,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-625-12",
       "Artículo 625-12. Extinción."
+    ],
+    [
+      "BOE-A-2003-990",
+      "title5",
+      "art-14",
+      "Artículo 14. Fomento de la inserción sociolaboral."
+    ],
+    [
+      "BOE-A-2023-3125",
+      "title5",
+      "art-17",
+      "Artículo 17. Programa memoria de intervención integral."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-66",
+      "Artículo 66. Guarda voluntaria."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title8",
+      "art-158-undecies",
+      "Artículo 158 undecies. Suspensión de la autorización de"
     ]
   ],
   "quality": [
@@ -8933,6 +8957,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-39",
       "Artículo 39. Salud."
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title4",
+      "art-48",
+      "Artículo 48. Políticas de salud y servicios."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title8",
+      "art-107",
+      "Artículo 107. Otros permisos del personal funcionario."
     ]
   ],
   "quinientos": [
@@ -9295,6 +9331,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-43",
       "Artículo 43. Plan Estratégico de Atención a la Diversid"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title3",
+      "art-51",
+      "Artículo 51. Construcción de viviendas y otras actuacio"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-86",
+      "Artículo 86. Áreas de Desarrollo Rural."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-29",
+      "Artículo 29. Convocatoria."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-48",
+      "Artículo 48. Incapacidades, prohibiciones e incompatibi"
     ]
   ],
   "quorum": [
@@ -14235,6 +14295,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-40",
       "Artículo 40. Composición y designación."
+    ],
+    [
+      "BOE-A-2023-3125",
+      "title5",
+      "art-18",
+      "Artículo 18. Comisión de gestión del Fondo."
     ]
   ],
   "queja": [
@@ -16295,6 +16361,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title9",
       "art-52",
       "Artículo 52. Devengo."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-121",
+      "Artículo 121. Bases y tipos de gravamen."
     ]
   ],
   "quintos": [
@@ -16585,6 +16657,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title20",
       "art-68",
       "Artículo 68. Procedimiento."
+    ],
+    [
+      "BOE-A-2017-1373",
+      "title5",
+      "art-62",
+      "Artículo 62. Designación, nombramiento y cese de las pe"
+    ],
+    [
+      "BOE-A-1991-2826",
+      "title2",
+      "art-4",
+      "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title1",
+      "art-6",
+      "Artículo 6. Consejo Asesor de Medio Ambiente."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-33",
+      "Artículo 33. Adopción de acuerdos."
     ]
   ],
   "quieran": [
@@ -17901,6 +17997,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-46",
       "Artículo 46."
+    ],
+    [
+      "BOE-A-2025-18966",
+      "title4",
+      "art-19",
+      "Artículo 19. Potestad de comprobación de la Administrac"
+    ],
+    [
+      "BOE-A-1991-6605",
+      "title4",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-56",
+      "Artículo 56. Aportaciones voluntarias."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-69",
+      "Artículo 69. Imputación de pérdidas."
     ]
   ],
   "quedado": [
@@ -20589,6 +20709,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-6",
       "Artículo 6. Sanciones administrativas."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-34",
+      "Artículo 34. Asamblea General de personas delegadas."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-41",
+      "Artículo 41. Impugnación de acuerdos del Consejo Rector"
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-81",
+      "Artículo 81. Liquidación, nombramiento y atribuciones d"
     ]
   ],
   "quepa": [
@@ -21455,6 +21593,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title9",
       "art-96",
       "Artículo 96."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title8",
+      "art-132",
+      "Artículo 132. Reducción de las sanciones."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title2",
+      "art-28",
+      "Artículo 28. Efectos de la aprobación definitiva."
     ]
   ],
   "quaterdecies": [
@@ -21559,6 +21709,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title15",
       "art-529-quater-2",
       "Artículo 529 quaterdecies. Comisión de auditoría."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title8",
+      "art-158-undecies",
+      "Artículo 158 undecies. Suspensión de la autorización de"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title8",
+      "art-158-duodecies",
+      "Artículo 158 duodecies. Extinción de la autorización de"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title8",
+      "art-158-quater-2",
+      "Artículo 158 quaterdecies. Régimen de responsabilidad d"
     ]
   ],
   "quinquiesdecies": [
@@ -22395,6 +22563,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-14",
       "Artículo 14. Ámbito objetivo de las licencias de instal"
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title8",
+      "art-106",
+      "Artículo 106. Vigilancia e inspección."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title8",
+      "art-156",
+      "Artículo 156. Modificaciones durante la ejecución de la"
     ]
   ],
   "quisiera": [
@@ -23517,6 +23697,36 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-68",
       "Artículo 68. Criterios para sancionar."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title8",
+      "art-286",
+      "Artículo 286. Tipos de medidas."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title10",
+      "art-116",
+      "Artículo 116. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title10",
+      "art-117",
+      "Artículo 117. Infracciones graves."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title10",
+      "art-127",
+      "Artículo 127. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title10",
+      "art-128",
+      "Artículo 128. Infracciones graves."
     ]
   ],
   "quebrantado": [
@@ -26197,6 +26407,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title15",
       "art-529-3",
       "Artículo 529 quindecies. Comisión de nombramientos y re"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title8",
+      "art-158-3",
+      "Artículo 158 quindecies. Sanciones."
     ]
   ],
   "quintuplo": [
@@ -26553,6 +26769,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-42",
       "Artículo 42. Sanciones."
+    ],
+    [
+      "BOE-A-2001-3896",
+      "title5",
+      "art-40",
+      "Artículo 40. Sanciones."
     ]
   ],
   "quincena": [
@@ -26741,6 +26963,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title9",
       "art-77",
       "Artículo 77. Suministro de información por las entidade"
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-60",
+      "Artículo 60. Suministro de información por los registra"
     ]
   ],
   "quirurgicos": [
@@ -27195,6 +27423,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-11-2",
       "Artículo 11 nonies. Deducción en la cuota íntegra auton"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title3",
+      "art-32",
+      "Artículo 32. Derecho a la salud."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-92",
+      "Artículo 92. Publicidad dirigida a personas menores."
     ]
   ],
   "queriendo": [
@@ -28189,6 +28429,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-15",
       "Artículo 15. Normas de aplicación en las zonas de domin"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title9",
+      "art-168",
+      "Artículo 168. Actos con incidencia en bienes o espacios"
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title3",
+      "art-46",
+      "Artículo 46. Usos incompatibles."
     ]
   ],
   "quieren": [
@@ -28389,6 +28641,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-36",
       "Artículo 36. Las enseñanzas artísticas."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title3",
+      "art-46",
+      "Artículo 46. Suelo rústico."
     ]
   ],
   "quemador": [
@@ -30253,6 +30511,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-23",
       "Artículo 23. Publicación del registro de la marca."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title7",
+      "art-261",
+      "Artículo 261. Actuaciones sujetas a control administrat"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title7",
+      "art-264",
+      "Artículo 264. Actuaciones sujetas a control administrat"
     ]
   ],
   "quehaceres": [
@@ -30319,6 +30589,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1987-4255",
+      "title5",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "quincenas": [
@@ -30577,6 +30853,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-3-7",
       "Artículo 3. Clasificación de productos."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-116",
+      "Artículo 116. Prevención de accidentes."
     ]
   ],
   "quitarle": [
@@ -30723,6 +31005,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-7",
       "Artículo 7. Registro de entregas de leche, recibo de en"
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-273",
+      "Artículo 273. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-277",
+      "Artículo 277. Cuota tributaria."
     ]
   ],
   "quelados": [

@@ -519,6 +519,24 @@ window.BOE_SEARCH_SHARDS["sc"] = {
       "title9",
       "art-29",
       "Artículo 29. Tarjeta de implantación."
+    ],
+    [
+      "BOE-A-2013-2253",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2013-2253",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2013-2253",
+      "title1",
+      "art-7",
+      "Artículo 7. Depósitos de sangre y servicios de transfus"
     ]
   ],
   "scb": [

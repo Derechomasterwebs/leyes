@@ -6929,6 +6929,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-35",
       "Artículo 35. Actuaciones de protección."
+    ],
+    [
+      "BOE-A-2018-988",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2017-1373",
+      "title2",
+      "art-31",
+      "Artículo 31. Causas de inadmisión."
     ]
   ],
   "elaboracion": [
@@ -17155,6 +17167,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-13",
       "Artículo 13. Fase de mediación."
+    ],
+    [
+      "BOE-A-2009-13567",
+      "title2",
+      "art-7",
+      "Artículo 7. Confidencialidad."
     ]
   ],
   "eliminar": [
@@ -26163,6 +26181,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-17",
       "Artículo 17. Funcionamiento del sistema público de cult"
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title4",
+      "art-36",
+      "Artículo 36. Planes de igualdad en las empresas."
+    ],
+    [
+      "BOE-A-1991-6605",
+      "title2",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "elegir": [
@@ -27625,6 +27655,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-146",
       "Artículo 146. Circunstancias agravantes."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-24",
+      "Artículo 24. Baja obligatoria."
     ]
   ],
   "elegiran": [
@@ -28161,6 +28197,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-50",
       "Artículo 50."
+    ],
+    [
+      "BOE-A-1991-23616",
+      "title1",
+      "art-5",
+      "Artículo 5. Circunscripciones electorales."
+    ],
+    [
+      "BOE-A-1991-23616",
+      "title1",
+      "art-16",
+      "Artículo 16. Elecciones parciales."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title3",
+      "art-102",
+      "Artículo 102. Régimen jurídico."
     ]
   ],
   "electorales": [
@@ -29635,6 +29689,48 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-52",
       "Artículo 52. El mapa escolar de Canarias y los distrito"
+    ],
+    [
+      "BOE-A-2014-11992",
+      "title3",
+      "art-35",
+      "Artículo 35. Condiciones de accesibilidad de las activi"
+    ],
+    [
+      "BOE-A-2023-3125",
+      "title7",
+      "art-25",
+      "Artículo 25. Seguimiento y evaluación de los proyectos."
+    ],
+    [
+      "BOE-A-2017-1373",
+      "title3",
+      "art-42",
+      "Artículo 42. Promoción de mecanismos de colaboración."
+    ],
+    [
+      "BOE-A-2002-14086",
+      "title1",
+      "art-4",
+      "Artículo 4. Elaboración de estadísticas."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title3",
+      "art-19",
+      "Artículo 19. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-61",
+      "Artículo 61. Iniciación y tramitación del procedimiento"
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title3",
+      "art-56-ter",
+      "Artículo 56 ter. Medidas de conservación."
     ]
   ],
   "electoral": [
@@ -33935,6 +34031,48 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-20",
       "Artículo 20. Derechos electorales."
+    ],
+    [
+      "BOE-A-2018-988",
+      "title4",
+      "art-24",
+      "Artículo 24. Condición de elector."
+    ],
+    [
+      "BOE-A-2018-988",
+      "title4",
+      "art-25",
+      "Artículo 25. Condición de elegible."
+    ],
+    [
+      "BOE-A-1991-23616",
+      "title1",
+      "art-4",
+      "Artículo 4. Sufragio pasivo."
+    ],
+    [
+      "BOE-A-1991-23616",
+      "title1",
+      "art-15",
+      "Artículo 15. Proclamación de electos."
+    ],
+    [
+      "BOE-A-1987-4255",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1987-4255",
+      "title6",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1987-4255",
+      "title8",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "elige": [
@@ -34069,6 +34207,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title4",
+      "art-80",
+      "Artículo 80. Proyecto de reparcelación."
     ]
   ],
   "electos": [
@@ -36235,6 +36379,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-14",
       "Artículo 14. Medios personales al servicio del Consejo "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-267",
+      "Artículo 267. Adopción abierta."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title2",
+      "art-12",
+      "Artículo 12. Ámbito, procedimiento de elaboración y apr"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-94",
+      "Artículo 94. Aprobación definitiva."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title9",
+      "art-164",
+      "Artículo 164. Personas responsables."
     ]
   ],
   "eluda": [
@@ -36439,6 +36607,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-32",
       "Artículo 32. Estimación objetiva del consumo de agua en"
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-21",
+      "Artículo 21. De las limitaciones de la venta y del cons"
     ]
   ],
   "elabora": [
@@ -38413,6 +38587,42 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-13",
       "Artículo 13. Patronos."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-97",
+      "Artículo 97. Aspectos generales."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-158",
+      "Artículo 158. Elección del sistema."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-224",
+      "Artículo 224. Sustitución Forzosa."
+    ],
+    [
+      "BOE-A-2003-7873",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1991-2826",
+      "title3",
+      "art-15",
+      "Artículo 15. Los Vicepresidentes."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-39",
+      "Artículo 39. Organización, funcionamiento y mandato del"
     ]
   ],
   "els": [
@@ -38627,6 +38837,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-427-3",
       "Artículo 427-3. Designación del beneficiario del legado"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title3",
+      "art-23",
+      "Artículo 23. Medidas para garantizar el ejercicio de lo"
     ]
   ],
   "eligen": [
@@ -40687,6 +40903,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-20",
       "Artículo 20. Órgano colegiado."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title1",
+      "art-4",
+      "Artículo 4. Promoción y comercialización de la caza."
     ]
   ],
   "elegible": [
@@ -41343,6 +41565,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-9-bis",
       "Artículo 9 bis. Medidas de mejora de la aceptación soci"
+    ],
+    [
+      "BOE-A-2018-988",
+      "title4",
+      "art-25",
+      "Artículo 25. Condición de elegible."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-19",
+      "Artículo 19. Derechos de los socios y socias."
     ]
   ],
   "elevaran": [
@@ -42053,6 +42287,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-108",
       "Artículo 108. Informes de actuación y seguimiento de me"
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title4",
+      "art-49",
+      "Artículo 49. Definición y régimen de protección."
     ]
   ],
   "elevado": [
@@ -43379,6 +43619,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-424",
       "Artículo 424-1. Designación de heredero por el cónyuge "
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title2",
+      "art-19",
+      "Artículo 19. Procedimiento de elaboración y aprobación."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-145",
+      "Artículo 145. Tramitación."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-156",
+      "Artículo 156. Actuaciones integradas."
     ]
   ],
   "electivos": [
@@ -43939,6 +44197,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-41",
       "Artículo 41."
+    ],
+    [
+      "BOE-A-2018-988",
+      "title3",
+      "art-10",
+      "Artículo 10. El pleno."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title9",
+      "art-115",
+      "Artículo 115. Servicios especiales."
     ]
   ],
   "elaborarlo": [
@@ -44269,6 +44539,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title11",
       "art-333-2",
       "Artículo 333-2. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-1999-12089",
+      "title3",
+      "art-26",
+      "Artículo 26. Establecimientos hoteleros."
     ]
   ],
   "electrica": [
@@ -46279,6 +46555,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-90",
       "Artículo 90. Actividades arqueológicas."
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title4",
+      "art-50",
+      "Artículo 50. Intervenciones arqueológicas."
     ]
   ],
   "eludan": [
@@ -46667,6 +46949,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-127",
       "Artículo 127. Mediación."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-254",
+      "Artículo 254. Órdenes de ejecución."
     ]
   ],
   "elegidas": [
@@ -47137,6 +47425,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-21",
       "Artículo 21. Composición."
+    ],
+    [
+      "BOE-A-2001-3896",
+      "title5",
+      "art-24",
+      "Artículo 24. Naturaleza y composición."
+    ],
+    [
+      "BOE-A-2017-1373",
+      "title5",
+      "art-62",
+      "Artículo 62. Designación, nombramiento y cese de las pe"
     ]
   ],
   "elevados": [
@@ -47781,6 +48081,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title3",
+      "art-17",
+      "Artículo 17. Procedimiento de elaboración, aprobación y"
     ]
   ],
   "elevando": [
@@ -48089,6 +48395,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-63",
       "Artículo 63. Competencias en materia de variedades come"
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
     ]
   ],
   "electas": [
@@ -48513,6 +48825,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2018-988",
+      "title3",
+      "art-10",
+      "Artículo 10. El pleno."
+    ],
+    [
+      "BOE-A-2018-988",
+      "title4",
+      "art-24",
+      "Artículo 24. Condición de elector."
+    ],
+    [
+      "BOE-A-1991-23616",
+      "title1",
+      "art-15",
+      "Artículo 15. Proclamación de electos."
     ]
   ],
   "eliminatorias": [
@@ -50987,6 +51317,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-82",
       "Artículo 82. Finalidades."
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title4",
+      "art-47",
+      "Artículo 47. Políticas de bienestar social y familia."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title2",
+      "art-6",
+      "Artículo 6. Exenciones."
     ]
   ],
   "eliminando": [
@@ -51265,6 +51607,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales de los servicios de ac"
+    ],
+    [
+      "BOE-A-1999-12089",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines de la actuación administrativa."
     ]
   ],
   "elegibilidad": [
@@ -51963,6 +52311,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-19",
       "Artículo 19. Políticas públicas de la Generalitat."
+    ],
+    [
+      "BOE-A-2018-988",
+      "title3",
+      "art-10",
+      "Artículo 10. El pleno."
+    ],
+    [
+      "BOE-A-2018-988",
+      "title6",
+      "art-38",
+      "Artículo 38. El pleno."
+    ],
+    [
+      "BOE-A-2026-15683",
+      "title1",
+      "art-12",
+      "Artículo 12. Entornos de experimentación regulatoria."
     ]
   ],
   "elusion": [
@@ -53085,6 +53451,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-54",
       "Artículo 54. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-12089",
+      "title3",
+      "art-33",
+      "Artículo 33. Definición."
     ]
   ],
   "electroliticos": [
@@ -53445,6 +53817,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-unico-aprobacion-del-reglamento-electrotecnico-para",
       "Artículo único. Aprobación del Reglamento electrotécnic"
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title2",
+      "art-21",
+      "Artículo 21. Exenciones."
     ]
   ],
   "electrodependencia": [
@@ -54925,6 +55303,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-86",
+      "Artículo 86. Actuaciones para la promoción del derecho "
     ]
   ],
   "elevarle": [
@@ -55185,6 +55569,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-30",
       "Artículo 30. Modalidades de determinación."
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "electrodomesticos": [
@@ -56051,6 +56441,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-106",
       "Artículo 106. Concepto."
+    ],
+    [
+      "BOE-A-2002-14086",
+      "title1",
+      "art-24",
+      "Artículo 24. Peticiones específicas de información esta"
+    ],
+    [
+      "BOE-A-2026-23274",
+      "title2",
+      "art-4",
+      "Artículo 4. Clasificación de Bienes de Interés Turístic"
+    ],
+    [
+      "BOE-A-2026-23274",
+      "title2",
+      "art-7",
+      "Artículo 7. Acreditación de los requisitos."
     ]
   ],
   "electromovilidad": [
@@ -56289,6 +56697,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "articulo-octavo-extincion-del-contrato-de-trabajo",
       "Artículo octavo. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title12",
+      "art-327",
+      "Artículo 327. Infracciones muy graves."
     ]
   ],
   "elite": [
@@ -56303,6 +56717,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-69",
       "Artículo 69. Efectos de las sanciones."
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title4",
+      "art-30",
+      "Artículo 30. Deportes."
     ]
   ],
   "elipsoide": [
@@ -57441,6 +57861,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-43",
       "Artículo 43. De la disolución de la Asamblea."
+    ],
+    [
+      "BOE-A-1987-4255",
+      "title5",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "elche": [
@@ -57773,6 +58199,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-128",
       "Artículo 128. Representación paritaria de mujeres y hom"
+    ],
+    [
+      "BOE-A-2012-877",
+      "title5",
+      "art-123",
+      "Artículo 123. Infracciones."
     ]
   ],
   "elisa": [
@@ -57817,6 +58249,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-124",
       "Artículo 124. Tasa por la realización de análisis de la"
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-105",
+      "Artículo 105. Cuota tributaria."
     ]
   ],
   "electroforesis": [
@@ -58039,6 +58477,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-67",
       "Artículo 67. Disposiciones comunes a cualquier alteraci"
+    ],
+    [
+      "BOE-A-2026-15683",
+      "title4",
+      "art-89",
+      "Artículo 89. Modificación del Decreto 20/2019, de 15 de"
     ]
   ],
   "eligio": [
@@ -58649,6 +59093,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-7",
       "Artículo 7. Deducción autonómica para los contribuyente"
+    ],
+    [
+      "BOE-A-2023-3125",
+      "title5",
+      "art-19",
+      "Artículo 19. Determinación de los proyectos a financiar"
     ]
   ],
   "elevador": [
@@ -58901,6 +59351,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-39",
       "Artículo 39. Transmisiones de participaciones entre soc"
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title2",
+      "art-12",
+      "Artículo 12. Garantía del derecho a la igualdad y a la "
     ]
   ],
   "ela": [
@@ -58939,6 +59395,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-32",
+      "Artículo 32. Deducciones autonómicas a aplicar sobre la"
     ]
   ],
   "elasticidad": [
@@ -59865,6 +60327,14 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-72",
       "Artículo 72. Hecho imponible."
+    ]
+  ],
+  "electrocutantes": [
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-26",
+      "Artículo 26. Medios prohibidos de caza y de control de "
     ]
   ]
 };

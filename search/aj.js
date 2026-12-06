@@ -3663,6 +3663,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-8",
       "Artículo 8. Supervisión del cumplimiento de los códigos"
+    ],
+    [
+      "BOE-A-1991-6605",
+      "title3",
+      "art-21-bis",
+      "Artículo 21 bis."
     ]
   ],
   "ajustadas": [
@@ -3983,6 +3989,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-43",
       "Artículo 43. Plan Estratégico de Atención a la Diversid"
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-76",
+      "Artículo 76. Declaración y autoliquidación."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-228",
+      "Artículo 228. Procedimiento para autorizar construccion"
     ]
   ],
   "ajena": [
@@ -11001,6 +11019,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-5",
       "Artículo 5. Finalidad y objetivos del sistema educativo"
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-98",
+      "Artículo 98. Recursos de acogimiento residencial."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title4",
+      "art-36",
+      "Artículo 36. Derechos de las personas deportistas."
     ]
   ],
   "ajustandose": [
@@ -11795,6 +11825,48 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-34",
       "Artículo 34. Procedimiento de elaboración."
+    ],
+    [
+      "BOE-A-2009-13567",
+      "title3",
+      "art-14",
+      "Artículo 14. Deberes de la persona mediadora."
+    ],
+    [
+      "BOE-A-2011-2752",
+      "title4",
+      "art-42",
+      "Artículo 42. Concertación con entidades de la administr"
+    ],
+    [
+      "BOE-A-2017-1373",
+      "title3",
+      "art-35",
+      "Artículo 35. Principios generales y de actuación."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-21",
+      "Artículo 21. Utilización de perros y otros animales en "
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title5",
+      "art-55",
+      "Artículo 55. Constitución de los clubes deportivos."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title5",
+      "art-59",
+      "Artículo 59. Estructura y organización."
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title4",
+      "art-63",
+      "Artículo 63. Organismos modificados genéticamente."
     ]
   ],
   "ajusten": [
@@ -15951,6 +16023,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "articulo-cincuenta-y-ocho",
       "Artículo cincuenta y ocho."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title10",
+      "art-310",
+      "Artículo 310. Medidas para garantizar la calidad de la "
     ]
   ],
   "ajustandolas": [
@@ -16107,6 +16185,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title6",
       "art-553-56",
       "Artículo 553-55. Elementos comunes."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y siglas."
     ]
   ],
   "ajos": [
@@ -16237,6 +16321,14 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-18",
       "Artículo 18. Admisión a trámite de la solicitud."
+    ]
+  ],
+  "ajustarlo": [
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-235",
+      "Artículo 235. Actuaciones promovidas por las Administra"
     ]
   ]
 };

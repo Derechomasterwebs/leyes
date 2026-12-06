@@ -11789,6 +11789,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-426-22",
       "Artículo 426-22. Obligaciones respecto a los bienes fid"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-25",
+      "Artículo 25. Derecho a la elección de uniforme."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-56",
+      "Artículo 56. Aportaciones voluntarias."
     ]
   ],
   "operadores": [
@@ -18217,6 +18229,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-31",
       "Artículo 31. Extinción y suspensión."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title7",
+      "art-83",
+      "Artículo 83. Retribuciones del personal funcionario de "
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-59",
+      "Artículo 59. Regularización del balance y actualización"
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-78",
+      "Artículo 78. Transformación."
     ]
   ],
   "optara": [
@@ -18447,6 +18477,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-45",
       "Artículo 45. Contenido sustantivo."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-227",
+      "Artículo 227. Determinación de la modalidad de acogimie"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-267",
+      "Artículo 267. Adopción abierta."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-97",
+      "Artículo 97. Aspectos generales."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-104",
+      "Artículo 104. Niñas, niños y adolescentes extranjeros y"
     ]
   ],
   "optar": [
@@ -30845,6 +30899,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-7",
       "Artículo 7. Principios de la política autonómica en mat"
+    ],
+    [
+      "BOE-A-2011-2752",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios rectores del Sistema Público de "
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title5",
+      "art-51",
+      "Artículo 51. Apoyo al sector agrícola, ganadero y fores"
     ]
   ],
   "optarse": [
@@ -30979,6 +31045,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-39",
       "Artículo 39. Destino a puestos de trabajo de superior e"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-197",
+      "Artículo 197. Ejercicio de la tutela por la diputación "
     ]
   ],
   "opera": [
@@ -31947,6 +32019,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-65",
       "Artículo 65. Planes parciales urbanísticos."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-43",
+      "Artículo 43. Planes parciales."
     ]
   ],
   "oponer": [
@@ -32971,6 +33049,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-21",
       "Artículo 21. Derechos de las asociaciones de consumidor"
+    ],
+    [
+      "BOE-A-1999-12089",
+      "title5",
+      "art-51",
+      "Artículo 51. Facultades y deberes."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-55",
+      "Artículo 55. Tramitación del planeamiento."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title8",
+      "art-156",
+      "Artículo 156. Modificaciones durante la ejecución de la"
     ]
   ],
   "optase": [
@@ -33057,6 +33153,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-1955-2000-de-",
       "Artículo segundo. Modificación del Real Decreto 1955/20"
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-32",
+      "Artículo 32. Deducciones autonómicas a aplicar sobre la"
     ]
   ],
   "opticos": [
@@ -33425,6 +33527,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-41",
       "Artículo 41. Preparación para la reutilización, recicla"
+    ],
+    [
+      "BOE-A-2014-11992",
+      "title3",
+      "art-29",
+      "Artículo 29. Definiciones."
     ]
   ],
   "optico": [
@@ -33547,6 +33655,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-7",
       "Artículo 7. Documentos registrales."
+    ],
+    [
+      "BOE-A-2014-11992",
+      "title3",
+      "art-29",
+      "Artículo 29. Definiciones."
     ]
   ],
   "opalo": [
@@ -34495,6 +34609,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-25",
       "Artículo 25. Disposición derogatoria."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title1",
+      "art-9",
+      "Artículo 9. Deporte para personas con discapacidad."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-35",
+      "Artículo 35. Impugnación de acuerdos."
     ]
   ],
   "oponga": [
@@ -35751,6 +35877,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-10",
       "Artículo 10. Deducción autonómica por la compra de mate"
+    ],
+    [
+      "BOE-A-2014-1368",
+      "title1",
+      "art-7",
+      "Artículo 7. Deducción por acogimiento familiar no remun"
+    ],
+    [
+      "BOE-A-2014-1368",
+      "title1",
+      "art-8",
+      "Artículo 8. Deducción por acogimiento no remunerado de "
     ]
   ],
   "optativo": [
@@ -36117,6 +36255,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-72",
+      "Artículo 72. Procedimiento para la bonificación de la c"
     ]
   ],
   "optimizar": [
@@ -37675,6 +37819,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-25",
       "Artículo 25. Plan integral de residuos de la Comunitat "
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-80",
+      "Artículo 80. Contenido."
     ]
   ],
   "optimicen": [
@@ -37955,6 +38105,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title10",
       "art-201",
       "Artículo 201. Modificación de la Ley 21/2015 (Financiac"
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title5",
+      "art-72",
+      "Artículo 72. Tecnologías de la información y la comunic"
     ]
   ],
   "operadora": [
@@ -38389,6 +38545,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title14",
       "art-227",
       "Artículo 227. Modificación de la Ley 15/1984 (Juego)."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-63",
+      "Artículo 63. Base imponible."
     ]
   ],
   "optima": [
@@ -38763,6 +38925,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-43",
       "Artículo 43. Composición."
+    ],
+    [
+      "BOE-A-2001-3896",
+      "title9",
+      "art-69",
+      "Artículo 69. Funciones."
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
     ]
   ],
   "oponible": [
@@ -39591,6 +39765,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-60",
       "Artículo 60. Fines."
+    ],
+    [
+      "BOE-A-2014-11992",
+      "title3",
+      "art-36",
+      "Artículo 36. Definiciones."
+    ],
+    [
+      "BOE-A-2011-2752",
+      "title4",
+      "art-37",
+      "Artículo 37. Prestaciones técnicas de Servicios Sociale"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-262",
+      "Artículo 262. Selección de las familias adoptantes."
     ]
   ],
   "opusieron": [
@@ -41231,6 +41423,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-12",
       "Artículo 12. La evaluación."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-249",
+      "Artículo 249. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title2",
+      "art-13",
+      "Artículo 13. Principios de actuación."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-66",
+      "Artículo 66. Principios de actuación en el marco educat"
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title3",
+      "art-41",
+      "Artículo 41. Contenido del planeamiento."
     ]
   ],
   "opcionales": [
@@ -42421,6 +42637,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-25",
       "Artículo 25. Derechos y deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2009-13567",
+      "title3",
+      "art-11",
+      "Artículo 11. Sesión previa."
     ]
   ],
   "opuestos": [
@@ -42697,6 +42919,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title8",
       "art-85",
       "Artículo 85. Plan de calidad."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title2",
+      "art-15",
+      "Artículo 15. Agrupaciones de defensa sanitaria cinegéti"
+    ],
+    [
+      "BOE-A-2006-3158",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "opiaceos": [
@@ -42849,6 +43083,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title12",
       "art-63",
       "Artículo 63. Relaciones con otros colegiados y colegiad"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title6",
+      "art-152",
+      "Artículo 152. Actuaciones en el ámbito judicial."
     ]
   ],
   "opuesta": [

@@ -759,6 +759,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-64",
       "Artículo 64. Investigación, desarrollo e innovación."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-96",
+      "Artículo 96. Actuaciones de promoción del derecho a las"
     ]
   ],
   "rojo": [
@@ -1983,6 +1989,54 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias de la Administración de la Gen"
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title4",
+      "art-21",
+      "Artículo 21. Coeducación."
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title4",
+      "art-54",
+      "Artículo 54. Justicia."
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title4",
+      "art-56",
+      "Artículo 56. Adecuación de estadísticas y estudios."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title10",
+      "art-311",
+      "Artículo 311. Especialización profesional a través de l"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-19",
+      "Artículo 19. Garantía de los derechos de las personas L"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-92",
+      "Artículo 92. Principios de actuación."
     ]
   ],
   "rodeado": [
@@ -2295,6 +2349,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-61",
+      "Artículo 61. Espacios libres y equipamientos de sistema"
     ]
   ],
   "robos": [
@@ -2843,6 +2903,48 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-116",
       "Artículo 116. Modificación de la tasa por la prestación"
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-83",
+      "Artículo 83. Hecho imponible."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-84",
+      "Artículo 84. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-85",
+      "Artículo 85. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-344",
+      "Artículo 344. Hecho imponible."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-345",
+      "Artículo 345. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-346",
+      "Artículo 346. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-346-bis",
+      "Artículo 346 bis Exenciones."
     ]
   ],
   "rodio": [
@@ -3147,6 +3249,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title15",
       "art-239",
       "Artículo 239. Modificación de la Ley 16/2015 en relació"
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-44",
+      "Artículo 44. Hecho imponible."
     ]
   ],
   "ropas": [
@@ -3317,6 +3425,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title8",
+      "art-295",
+      "Artículo 295. Medidas de vigilancia y seguridad."
     ]
   ],
   "ronda": [
@@ -3367,6 +3481,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2014-11992",
+      "title3",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "rompa": [
@@ -3429,6 +3549,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title5",
+      "art-66",
+      "Artículo 66. Infracciones."
     ]
   ],
   "rollet": [
@@ -3693,6 +3819,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-553-15",
       "Artículo 553-15. Organización de la comunidad."
+    ],
+    [
+      "BOE-A-2018-988",
+      "title6",
+      "art-40",
+      "Artículo 40. La presidencia."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-37",
+      "Artículo 37. Determinaciones del plan general."
     ]
   ],
   "rotulacion": [
@@ -3815,6 +3953,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-24",
       "Artículo 24. Lugares, bienes y servicios de interés tur"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-55",
+      "Artículo 55. Normas técnicas de planeamiento."
     ]
   ],
   "roca": [
@@ -4239,6 +4383,30 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-23",
       "Artículo 23. Modificaciones de parques eólicos y planta"
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-344",
+      "Artículo 344. Hecho imponible."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-345",
+      "Artículo 345. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-346",
+      "Artículo 346. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-346-bis",
+      "Artículo 346 bis Exenciones."
     ]
   ],
   "rodaje": [
@@ -5029,6 +5197,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-141",
       "Artículo 141. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-12089",
+      "title5",
+      "art-58",
+      "Artículo 58. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title3",
+      "art-41",
+      "Artículo 41. Contenido del planeamiento."
     ]
   ],
   "rodadura": [
@@ -5917,6 +6097,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-24",
       "Artículo 24. Transportes y movilidad."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title3",
+      "art-37",
+      "Artículo 37. Suelo urbano."
     ]
   ],
   "rotulo": [
@@ -6403,6 +6589,24 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-29",
       "Artículo 29. Infracciones."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title2",
+      "art-13",
+      "Artículo 13. Principios de actuación."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-68",
+      "Artículo 68. Normas de aplicación directa."
     ]
   ],
   "rodea": [
@@ -6489,6 +6693,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-43",
       "Artículo 43. Plan Estratégico de Atención a la Diversid"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-181",
+      "Artículo 181. Contenido del proyecto de intervención so"
     ]
   ],
   "romanos": [
@@ -7237,6 +7447,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-12",
       "Artículo 12. Exigencias básicas de seguridad de utiliza"
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title3",
+      "art-26",
+      "Artículo 26. Corredores Ecoculturales."
     ]
   ],
   "rodantes": [
@@ -7281,6 +7497,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-164",
       "Artículo 164. Hecho imponible."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title7",
+      "art-267",
+      "Artículo 267. Infracciones urbanísticas y compatibilida"
     ]
   ],
   "ropax": [
@@ -8241,6 +8463,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-623-12",
       "Artículo 623-12. Renta."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title8",
+      "art-109",
+      "Artículo 109. Infracciones graves."
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title5",
+      "art-66",
+      "Artículo 66. Infracciones."
     ]
   ],
   "romfea": [
@@ -8883,6 +9117,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title33",
       "art-479",
       "Artículo 479."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-58",
+      "Artículo 58. Protección del paisaje."
     ]
   ],
   "rocodromos": [
@@ -8911,6 +9151,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title2",
+      "art-26",
+      "Artículo 26. Núcleos rurales."
     ]
   ],
   "rompiese": [
@@ -9555,6 +9801,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-10",
       "Artículo 10. Etiquetado."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-105",
+      "Artículo 105. Cuota tributaria."
     ]
   ],
   "rosado": [
@@ -9657,6 +9909,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-8",
       "Artículo 8. Instalación y comprobación del funcionamien"
+    ],
+    [
+      "BOE-A-2009-13567",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto de la mediación."
     ]
   ],
   "rohs": [
@@ -9737,6 +9995,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title26",
       "art-9-5",
       "Artículo 9. Cubetos."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-37",
+      "Artículo 37. Inclusión de terrenos en las Zonas Colecti"
     ]
   ],
   "roscas": [
@@ -10007,6 +10271,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-13567",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto de la mediación."
     ]
   ],
   "rodrigo": [
@@ -10461,6 +10731,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-58",
       "Artículo 58."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title2",
+      "art-15",
+      "Artículo 15. Descuajes y roturaciones que afecten a rec"
     ]
   ],
   "romafobia": [
@@ -10509,6 +10785,20 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-2",
       "Artículo 2. Sistema universitario de Cataluña."
+    ]
+  ],
+  "rotacionales": [
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-61",
+      "Artículo 61. Espacios libres y equipamientos de sistema"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-69",
+      "Artículo 69. Otras determinaciones del Plan General de "
     ]
   ]
 };

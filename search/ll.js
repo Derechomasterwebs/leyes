@@ -7955,6 +7955,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-209",
+      "Artículo 209. Derechos de las personas menores de edad "
     ]
   ],
   "llevando": [
@@ -8659,6 +8665,42 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-32",
       "Artículo 32. Facultades de la inspección."
+    ],
+    [
+      "BOE-A-2011-2752",
+      "title3",
+      "art-13",
+      "Artículo 13. Relación entre los niveles de atención."
+    ],
+    [
+      "BOE-A-2018-988",
+      "title4",
+      "art-27",
+      "Artículo 27. Funcionamiento de los órganos de gobierno "
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-62",
+      "Artículo 62. Resolución del procedimiento."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-159",
+      "Artículo 159. Características del sistema de compensaci"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-168",
+      "Artículo 168. Características del sistema de cooperació"
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title3",
+      "art-56-quater",
+      "Artículo 56 quáter. Régimen de evaluación de actividade"
     ]
   ],
   "llevan": [
@@ -10313,6 +10355,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-72",
       "Artículo 72. Prescripción."
+    ],
+    [
+      "BOE-A-2018-988",
+      "title7",
+      "art-52",
+      "Artículo 52. Extinción y liquidación de las Cámaras."
     ]
   ],
   "llegue": [
@@ -13477,6 +13525,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-63",
       "Artículo 63. Modificación de la instalación."
+    ],
+    [
+      "BOE-A-2014-11992",
+      "title7",
+      "art-71",
+      "Artículo 71. Cumplimiento de las obligaciones en materi"
+    ],
+    [
+      "BOE-A-2012-877",
+      "title5",
+      "art-123",
+      "Artículo 123. Infracciones."
     ]
   ],
   "llegasen": [
@@ -14845,6 +14905,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title4",
+      "art-80",
+      "Artículo 80. Proyecto de reparcelación."
     ]
   ],
   "llegado": [
@@ -15687,6 +15753,30 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-14",
       "Artículo 14. Acuerdos de la Comisión de Vivienda y Asis"
+    ],
+    [
+      "BOE-A-2025-18966",
+      "title4",
+      "art-12",
+      "Artículo 12. Efectos del silencio administrativo en pro"
+    ],
+    [
+      "BOE-A-2002-14086",
+      "title1",
+      "art-24",
+      "Artículo 24. Peticiones específicas de información esta"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-171",
+      "Artículo 171. Ejercicio de la atención inmediata en el "
+    ],
+    [
+      "BOE-A-2018-806",
+      "title7",
+      "art-136",
+      "Artículo 136. Aprobación y efectos de la tasación conju"
     ]
   ],
   "llevaron": [
@@ -16501,6 +16591,30 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-20",
       "Artículo 20. Misión."
+    ],
+    [
+      "BOE-A-2009-13567",
+      "title4",
+      "art-21",
+      "Artículo 21. Funciones del Centro de Mediación de Catal"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-45",
+      "Artículo 45. Derechos y obligaciones."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title4",
+      "art-32",
+      "Artículo 32. Procedimiento."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title8",
+      "art-108",
+      "Artículo 108. Infracciones muy graves."
     ]
   ],
   "llegaren": [
@@ -17067,6 +17181,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-17",
       "Artículo 17. Funciones de los servicios sociales básico"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title9",
+      "art-80",
+      "Artículo 80. Daños y perjuicios."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title2",
+      "art-13",
+      "Artículo 13. Principios de actuación."
     ]
   ],
   "llamada": [
@@ -18825,6 +18951,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-102",
       "Artículo 102. Oficinas Municipales de Información de Co"
+    ],
+    [
+      "BOE-A-2006-3158",
+      "title6",
+      "art-50",
+      "Artículo 50. Responsabilidad."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title6",
+      "art-133",
+      "Artículo 133. Actuaciones de prevención de la violencia"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title7",
+      "art-262",
+      "Artículo 262. Subrogación de la Comunidad Autónoma en l"
     ]
   ],
   "llamados": [
@@ -19373,6 +19517,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-72",
       "Artículo 72. Prescripción."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-27",
+      "Artículo 27. Prohibiciones para la protección de poblac"
     ]
   ],
   "llamando": [
@@ -20549,6 +20699,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-16",
       "Artículo 16. Vigencia, modificación y revisión."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-197",
+      "Artículo 197. Los derechos de realojo y retorno."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title2",
+      "art-27",
+      "Artículo 27. Periodo impositivo y devengo del impuesto."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title5",
+      "art-123",
+      "Artículo 123. Infracciones."
     ]
   ],
   "llevare": [
@@ -20811,6 +20979,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title8",
       "art-111",
       "Artículo 111."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title2",
+      "art-27",
+      "Artículo 27. Periodo impositivo y devengo del impuesto."
     ]
   ],
   "llevarlos": [
@@ -20933,6 +21107,30 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-67",
       "Artículo 67. Modificación del artículo 205 del texto re"
+    ],
+    [
+      "BOE-A-2003-990",
+      "title3",
+      "art-9",
+      "Artículo 9. Competencias de las administraciones públic"
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title4",
+      "art-28",
+      "Artículo 28. Supuestos de intervención subsidiaria."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-16",
+      "Artículo 16. Requisitos para cazar."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title5",
+      "art-123",
+      "Artículo 123. Infracciones."
     ]
   ],
   "llenado": [
@@ -21949,6 +22147,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title8",
       "art-58",
       "Artículo 58. Restauración de la realidad física alterad"
+    ],
+    [
+      "BOE-A-2014-11992",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title3",
+      "art-18",
+      "Artículo 18. Coordinación con la planificación territor"
     ]
   ],
   "llano": [
@@ -22029,6 +22239,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-5",
       "Artículo 5. Reducción de tarifas eléctricas de consumid"
+    ],
+    [
+      "BOE-A-2014-11992",
+      "title3",
+      "art-29",
+      "Artículo 29. Definiciones."
     ]
   ],
   "llevaria": [
@@ -22571,6 +22787,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-19",
       "Artículo 19. Realización de las actividades inspectoras"
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-85",
+      "Artículo 85. Revisión."
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title2",
+      "art-11",
+      "Artículo 11. Extinción del carácter de Bien de Interés "
     ]
   ],
   "llama": [
@@ -22923,6 +23151,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-569-41",
       "Artículo 569-41. Hipoteca en caso de sustitución fideic"
+    ],
+    [
+      "BOE-A-1991-23616",
+      "title1",
+      "art-15",
+      "Artículo 15. Proclamación de electos."
     ]
   ],
   "llegarse": [
@@ -24403,6 +24637,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-27",
+      "Artículo 27. Prohibiciones para la protección de poblac"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-39",
+      "Artículo 39. Contenido de la memoria del plan general."
     ]
   ],
   "llevandolas": [
@@ -24963,6 +25209,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-9",
       "Artículo 9. Zona de policía."
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title3",
+      "art-22",
+      "Artículo 22. Corredores Ecológicos y de Biodiversidad."
     ]
   ],
   "lleno": [

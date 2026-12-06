@@ -4405,6 +4405,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-178",
+      "Artículo 178. Procedimiento de tasación conjunta."
     ]
   ],
   "oiran": [
@@ -4611,6 +4617,18 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title4",
       "art-125",
       "Artículo 125. Características del sistema de ejecución "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-198",
+      "Artículo 198. Causas de cese de la tutela de la diputac"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-216",
+      "Artículo 216. Delegación de guarda para estancias con f"
     ]
   ],
   "oirle": [

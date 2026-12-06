@@ -2911,6 +2911,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-47",
       "Artículo 47. Efecto de la inclusión de un bien en el ca"
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title5",
+      "art-53",
+      "Artículo 53. Declaración de utilidad pública."
     ]
   ],
   "gozar": [
@@ -3531,6 +3537,60 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-50",
       "Artículo 50. Catálogos municipales de bienes patrimonia"
+    ],
+    [
+      "BOE-A-2014-11992",
+      "title5",
+      "art-53",
+      "Artículo 53. Ayudas a las actuaciones de promoción de l"
+    ],
+    [
+      "BOE-A-2014-1368",
+      "title1",
+      "art-3",
+      "Artículo 3. Deducciones por gastos en la adquisición de"
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title4",
+      "art-43",
+      "Artículo 43. Adaptaciones razonables."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title3",
+      "art-28",
+      "Artículo 28. Derecho a la participación."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title3",
+      "art-31",
+      "Artículo 31. Derecho a un nivel básico de bienestar mat"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-86",
+      "Artículo 86. Actuaciones para la promoción del derecho "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-167",
+      "Artículo 167. Actuaciones de sensibilización y concienc"
+    ],
+    [
+      "BOE-A-1984-15211",
+      "title3",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title2",
+      "art-17",
+      "Artículo 17. Definición."
     ]
   ],
   "gobiernos": [
@@ -4307,6 +4367,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-8",
       "Artículo 8. El plan director."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title6",
+      "art-80",
+      "Artículo 80. Misiones de cooperación internacional."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title9",
+      "art-115",
+      "Artículo 115. Servicios especiales."
     ]
   ],
   "goce": [
@@ -5035,6 +5107,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-56",
       "Artículo 56. Licencias y excedencias para el fomento de"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title1",
+      "art-4",
+      "Artículo 4. La función pública de la ordenación del ter"
     ]
   ],
   "gozara": [
@@ -6779,6 +6857,30 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title6",
       "art-117",
       "Artículo 117. La financiación universitaria."
+    ],
+    [
+      "BOE-A-2017-1373",
+      "title2",
+      "art-9",
+      "Artículo 9. Información institucional y organizativa."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title2",
+      "art-9",
+      "Artículo 9. Garantía del ejercicio de los derechos."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title10",
+      "art-123",
+      "Artículo 123. Procedimiento."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title10",
+      "art-142",
+      "Artículo 142. Personal de la Inspección de Deporte."
     ]
   ],
   "goza": [
@@ -7303,6 +7405,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-14",
       "Artículo 14. Entidad Pública de Saneamiento de Aguas Re"
+    ],
+    [
+      "BOE-A-2002-14086",
+      "title4",
+      "art-45",
+      "Artículo 45. Infracciones de los que realizan actividad"
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title9",
+      "art-114",
+      "Artículo 114. Servicio activo."
     ]
   ],
   "gocen": [
@@ -8145,6 +8259,66 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-55",
       "Artículo 55. Información pública y audiencia a colindan"
+    ],
+    [
+      "BOE-A-2011-2752",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos de las personas usuarias de servic"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-98",
+      "Artículo 98. Actuaciones de promoción del derecho como "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title8",
+      "art-283",
+      "Artículo 283. Principios rectores de la actuación admin"
+    ],
+    [
+      "BOE-A-1984-15211",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1984-15211",
+      "title3",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2026-23274",
+      "title1",
+      "art-3",
+      "Artículo 3. Compatibilidad con otras declaraciones."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title2",
+      "art-13",
+      "Artículo 13. Objeto, funciones, contenido, documentació"
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title2",
+      "art-17",
+      "Artículo 17. Definición."
+    ],
+    [
+      "BOE-A-1987-4255",
+      "title2",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1987-4053",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "gob": [
@@ -11151,6 +11325,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title7",
       "art-36",
       "Artículo 36. Infracciones."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "gomero": [
@@ -11495,6 +11675,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title15",
       "art-239",
       "Artículo 239. Modificación de la Ley 16/2015 en relació"
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-44",
+      "Artículo 44. Hecho imponible."
     ]
   ],
   "gonzalo": [
@@ -11597,6 +11783,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-68",
       "Artículo 68. Usufructo universal capitular."
+    ],
+    [
+      "BOE-A-2023-3125",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios para el desarrollo."
     ]
   ],
   "gotas": [
@@ -12235,6 +12427,22 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-5",
       "Artículo 5. Finalidades."
+    ]
+  ],
+  "gosp": [
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-8",
+      "Artículo 8. Funciones de los organizadores y controlado"
+    ]
+  ],
+  "gonadas": [
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-54",
+      "Artículo 54. Derechos específicos de las personas inter"
     ]
   ]
 };

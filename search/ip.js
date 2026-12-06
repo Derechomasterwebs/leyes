@@ -391,6 +391,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title2",
       "art-123",
       "Artículo 123."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-31-ter",
+      "Artículo 31 ter. Deflactación del tramo autonómico de l"
     ]
   ],
   "iprem": [
@@ -963,6 +969,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title2",
       "art-5",
       "Artículo 5. Deducción autonómica por cuidado de familia"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-118",
+      "Artículo 118. Prevención y detección de la desescolariz"
     ]
   ],
   "ipeem": [

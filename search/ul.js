@@ -3663,6 +3663,18 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title4",
       "art-127",
       "Artículo 127. Contenido y efectos de la resolución por "
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-172",
+      "Artículo 172. Aplicación sustitutoria del sistema de co"
+    ],
+    [
+      "BOE-A-2012-877",
+      "title3",
+      "art-101",
+      "Artículo 101. Concepto y objeto."
     ]
   ],
   "ultimada": [
@@ -3731,6 +3743,18 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title3",
       "art-62",
       "Artículo 62. Aprobación definitiva de los Planes de Ord"
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title2",
+      "art-12",
+      "Artículo 12. Procedimiento de elaboración."
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title3",
+      "art-51",
+      "Artículo 51. Aprobación y vigencia."
     ]
   ],
   "ultimas": [
@@ -7695,6 +7719,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title2",
       "art-23",
       "Artículo 23. Educación sobre cambio climático y transic"
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title5",
+      "art-72",
+      "Artículo 72. Tecnologías de la información y la comunic"
     ]
   ],
   "ultraligeros": [

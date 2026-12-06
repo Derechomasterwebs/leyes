@@ -511,6 +511,54 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-33",
       "Artículo 33. Cláusulas abusivas y prácticas comerciales"
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title4",
+      "art-35",
+      "Artículo 35. Distintivo catalán de excelencia empresari"
+    ],
+    [
+      "BOE-A-2017-1373",
+      "title4",
+      "art-49",
+      "Artículo 49. Infracciones en materia de buen gobierno, "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title2",
+      "art-13",
+      "Artículo 13. Principios de actuación."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title8",
+      "art-127",
+      "Artículo 127. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title7",
+      "art-267",
+      "Artículo 267. Infracciones urbanísticas y compatibilida"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title8",
+      "art-288",
+      "Artículo 288. Acciones civiles."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title10",
+      "art-121",
+      "Artículo 121. Concepto."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title10",
+      "art-122",
+      "Artículo 122. Ámbitos."
     ]
   ],
   "vulnerar": [
@@ -867,6 +915,84 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title8",
       "art-86",
       "Artículo 86. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-2752",
+      "title14",
+      "art-85",
+      "Artículo 85. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title8",
+      "art-108",
+      "Artículo 108. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title8",
+      "art-109",
+      "Artículo 109. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title8",
+      "art-111",
+      "Artículo 111. Infracciones leves."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title2",
+      "art-13",
+      "Artículo 13. Principios de actuación."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title9",
+      "art-302",
+      "Artículo 302. Deber de cooperación y coordinación admin"
+    ],
+    [
+      "BOE-A-2026-23274",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos."
+    ],
+    [
+      "BOE-A-2026-23274",
+      "title2",
+      "art-7",
+      "Artículo 7. Acreditación de los requisitos."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title8",
+      "art-127",
+      "Artículo 127. Infracciones graves."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title8",
+      "art-128",
+      "Artículo 128. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-181",
+      "Artículo 181. Principios y régimen de la concesión de o"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title8",
+      "art-158-quater-2",
+      "Artículo 158 quaterdecies. Régimen de responsabilidad d"
+    ],
+    [
+      "BOE-A-2012-877",
+      "title5",
+      "art-123",
+      "Artículo 123. Infracciones."
     ]
   ],
   "vulnerado": [
@@ -1097,6 +1223,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title6",
       "art-85",
       "Artículo 85. Infracciones constitutivas de delito o fal"
+    ],
+    [
+      "BOE-A-2014-11992",
+      "title6",
+      "art-62",
+      "Artículo 62. Control administrativo posterior."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title7",
+      "art-273",
+      "Artículo 273. Responsabilidad de las personas jurídicas"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title9",
+      "art-168",
+      "Artículo 168. Actos con incidencia en bienes o espacios"
     ]
   ],
   "vuelva": [
@@ -5397,6 +5541,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-4",
       "Artículo 4. Del ejercicio de la potestad de planeamient"
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title4",
+      "art-47",
+      "Artículo 47. Políticas de bienestar social y familia."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title2",
+      "art-13",
+      "Artículo 13. Principios de actuación."
     ]
   ],
   "vuelta": [
@@ -7017,6 +7173,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-14",
       "Artículo 14. Prescripción de las infracciones."
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-18",
+      "Artículo 18. Prescripción y caducidad."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title8",
+      "art-158-4",
+      "Artículo 158 sexdecies. Prescripción de las infraccione"
     ]
   ],
   "vulnerada": [
@@ -7319,6 +7487,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title6",
       "art-121",
       "Artículo 121. Principios contables públicos."
+    ],
+    [
+      "BOE-A-1991-6605",
+      "title5",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-88",
+      "Artículo 88. Sensibilización y concienciación."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title2",
+      "art-15",
+      "Artículo 15. Garantía del derecho al honor, a la intimi"
     ]
   ],
   "vuelvan": [
@@ -8189,6 +8375,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-86",
       "Artículo 86. Pobreza energética y vulnerabilidad económ"
+    ],
+    [
+      "BOE-A-2023-3125",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos generales."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title8",
+      "art-111",
+      "Artículo 111. Infracciones leves."
     ]
   ],
   "vui": [
@@ -8303,6 +8501,30 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-6",
       "Artículo 6. Finalidades."
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title5",
+      "art-57",
+      "Artículo 57. El Síndic de Greuges."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title1",
+      "art-7",
+      "Artículo 7. Ejes de actuación."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title1",
+      "art-9",
+      "Artículo 9. Prevención."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title6",
+      "art-128",
+      "Artículo 128. Estrategia integral contra la violencia h"
     ]
   ],
   "vulnerabilidades": [
@@ -8665,6 +8887,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-8",
       "Artículo 8. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title9",
+      "art-303",
+      "Artículo 303. Órgano Interinstitucional e Intersectoria"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title9",
+      "art-307",
+      "Artículo 307. Foro de la Infancia y la Adolescencia."
     ]
   ],
   "vulnerando": [
@@ -8781,6 +9015,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-18",
       "Artículo 18. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title8",
+      "art-111",
+      "Artículo 111. Infracciones leves."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title5",
+      "art-123",
+      "Artículo 123. Infracciones."
     ]
   ],
   "vuelto": [
@@ -8931,6 +9177,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-426-40",
       "Artículo 426-40. Disposición de bienes libres de fideic"
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title4",
+      "art-59",
+      "Artículo 59. Catálogo de Especies Amenazadas de Extrema"
     ]
   ],
   "vueltas": [
@@ -9401,6 +9653,22 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-24",
       "Artículo 24. Clasificación de las infracciones."
+    ]
+  ],
+  "vulnerabilizadas": [
+    [
+      "BOE-A-2020-12882",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
+    ]
+  ],
+  "vulnerabilizacion": [
+    [
+      "BOE-A-2023-3125",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios para el desarrollo."
     ]
   ]
 };

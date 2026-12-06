@@ -228,5 +228,13 @@ window.BOE_SEARCH_SHARDS["ms"] = {
       "art-4",
       "Artículo 4. Secretaría General de Comercio Exterior."
     ]
+  ],
+  "msms": [
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-105",
+      "Artículo 105. Cuota tributaria."
+    ]
   ]
 };

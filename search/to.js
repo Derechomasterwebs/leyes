@@ -3705,6 +3705,36 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-9",
       "Artículo 9. Deber de información a las personas consumi"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-177",
+      "Artículo 177. Indicadores de riesgo."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title8",
+      "art-297",
+      "Artículo 297. Hechos constitutivos de infracción discip"
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title4",
+      "art-49",
+      "Artículo 49. Actuaciones preventivas en el ámbito sanit"
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title8",
+      "art-127",
+      "Artículo 127. Infracciones graves."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title10",
+      "art-116",
+      "Artículo 116. Infracciones muy graves."
     ]
   ],
   "totalmente": [
@@ -6051,6 +6081,60 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-58-septies",
       "Artículo 58 septies. Condicionantes del ejercicio de la"
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title7",
+      "art-104",
+      "Artículo 104. Protección de las áreas de captación del "
+    ],
+    [
+      "BOE-A-2011-2752",
+      "title3",
+      "art-12",
+      "Artículo 12. Niveles de atención del Sistema Público de"
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title3",
+      "art-14",
+      "Artículo 14. Zonas rurales intermedias."
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title3",
+      "art-17",
+      "Artículo 17. Instrumentos de planificación."
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title5",
+      "art-63",
+      "Artículo 63. Promoción de la cultura."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title1",
+      "art-7",
+      "Artículo 7. Ejes de actuación."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-66",
+      "Artículo 66. Principios de actuación en el marco educat"
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title4",
+      "art-47",
+      "Artículo 47. Entrenadores deportivos."
     ]
   ],
   "torax": [
@@ -8391,6 +8475,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title8",
       "art-172",
       "Artículo 172. Modificación de la Ley 18/2010 (Sindicatu"
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-100",
+      "Artículo 100. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2020-12882",
+      "title1",
+      "art-5",
+      "Artículo 5. Promoción de la salud bucodental."
+    ],
+    [
+      "BOE-A-2002-14086",
+      "title4",
+      "art-46",
+      "Artículo 46. Cuantía de las sanciones."
     ]
   ],
   "tomo": [
@@ -8603,6 +8705,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-59",
       "Artículo 59. Supuestos de exención de responsabilidad."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-35",
+      "Artículo 35. Impugnación de acuerdos."
     ]
   ],
   "toxicomania": [
@@ -13219,6 +13327,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-3",
       "Artículo 3. Características mínimas."
+    ],
+    [
+      "BOE-A-2001-3896",
+      "title5",
+      "art-39",
+      "Artículo 39. Infracciones muy graves."
     ]
   ],
   "toxinicas": [
@@ -17609,6 +17723,30 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-45",
       "Artículo 45. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2018-988",
+      "title3",
+      "art-16",
+      "Artículo 16. Las vicepresidencias."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title5",
+      "art-65",
+      "Artículo 65. Promoción interna."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title6",
+      "art-71",
+      "Artículo 71. Toma de posesión y cese en los procedimien"
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title9",
+      "art-122",
+      "Artículo 122. Excedencia voluntaria por interés particu"
     ]
   ],
   "tomen": [
@@ -18397,6 +18535,42 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-43",
       "Artículo 43. Comisiones gestoras."
+    ],
+    [
+      "BOE-A-2009-13567",
+      "title3",
+      "art-13",
+      "Artículo 13. Actuación de la persona mediadora."
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-46",
+      "Artículo 46. Supuestos de no sujeción y exenciones."
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-100",
+      "Artículo 100. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2011-2752",
+      "title2",
+      "art-11",
+      "Artículo 11. Deberes de las personas profesionales de l"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title2",
+      "art-13",
+      "Artículo 13. Principios de actuación."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-54",
+      "Artículo 54. Actuaciones para la promoción del derecho "
     ]
   ],
   "toxicomanos": [
@@ -20479,6 +20653,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-55",
       "Artículo 55. Modificación del capítulo VII del título X"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-227",
+      "Artículo 227. Competencia para autorizar construcciones"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-234",
+      "Artículo 234. Actuaciones sujetas a declaración respons"
     ]
   ],
   "toxico": [
@@ -21205,6 +21391,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 8/2008 en relación c"
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-283",
+      "Artículo 283. Cuota tributaria de la tasa por inspecció"
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-286",
+      "Artículo 286. Cuota tributaria de la tasa por controles"
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title2",
+      "art-11",
+      "Artículo 11. Tipo de gravamen y cuota tributaria."
     ]
   ],
   "toponimia": [
@@ -21431,6 +21635,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-47",
       "Artículo 47. Función de los planes parciales."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title2",
+      "art-24",
+      "Artículo 24. Documentación."
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title3",
+      "art-41",
+      "Artículo 41. Contenido del planeamiento."
     ]
   ],
   "topograficas": [
@@ -21571,6 +21787,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-11",
       "Artículo 11. Sistema viario."
+    ],
+    [
+      "BOE-A-1991-6605",
+      "title4",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title4",
+      "art-76",
+      "Artículo 76. Gastos de urbanización a cargo de las pers"
     ]
   ],
   "torneo": [
@@ -22495,6 +22723,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-13",
       "Artículo 13. Red de Alerta de Productos de Consumo."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-101",
+      "Artículo 101. Limitaciones en relación con sustancias."
     ]
   ],
   "totalizacion": [
@@ -23537,6 +23771,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-105",
       "Artículo 105. Concepto."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-13",
+      "Artículo 13. Actuaciones relativas a los establecimient"
     ]
   ],
   "totalizados": [
@@ -24417,6 +24657,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-159",
       "Artículo 159. Especialidades en la instrucción del proc"
+    ],
+    [
+      "BOE-A-2017-1373",
+      "title3",
+      "art-43",
+      "Artículo 43. Concepto."
+    ],
+    [
+      "BOE-A-2026-15683",
+      "title9",
+      "art-133",
+      "Artículo 133. Modificación del Decreto 10/2021, de 22 d"
     ]
   ],
   "tolerancias": [
@@ -24557,6 +24809,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-11",
       "Artículo 11. Requisitos y aceptación del equipamiento."
+    ],
+    [
+      "BOE-A-2001-3896",
+      "title5",
+      "art-39",
+      "Artículo 39. Infracciones muy graves."
     ]
   ],
   "totalizador": [
@@ -24583,6 +24841,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title11",
       "art-2-7",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-48",
+      "Artículo 48. Base imponible y métodos de determinación."
     ]
   ],
   "toxicologicos": [
@@ -24857,6 +25121,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title2",
+      "art-23",
+      "Artículo 23. Determinaciones de los Proyectos."
     ]
   ],
   "tocante": [
@@ -25165,6 +25435,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-64",
       "Artículo 64. Faltas graves."
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title2",
+      "art-11",
+      "Artículo 11. Zonificación y otros instrumentos de carac"
     ]
   ],
   "torre": [
@@ -25475,6 +25751,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-52",
       "Artículo 52. Causas de nulidad relativa."
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title3",
+      "art-11",
+      "Artículo 11. Ayudas públicas."
     ]
   ],
   "tornilleria": [
@@ -26619,6 +26901,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title11",
+      "art-157",
+      "Artículo 157. Unidades electorales."
     ]
   ],
   "tortugas": [
@@ -27061,6 +27349,84 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title14",
       "art-218",
       "Artículo 218. Modificación de la Ley 11/2009 (Espectácu"
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-350",
+      "Artículo 350. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de fiestas tradicionales con toros"
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-3",
+      "Artículo 3. Municipios con tradición."
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-4",
+      "Artículo 4. Modalidades."
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-5",
+      "Artículo 5. Autorización."
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-6",
+      "Artículo 6. Documentación para la autorización de un es"
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-7",
+      "Artículo 7. Condiciones de seguridad."
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-8",
+      "Artículo 8. Funciones de los organizadores y controlado"
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-9",
+      "Artículo 9. Características de las modalidades."
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-10",
+      "Artículo 10. Prohibiciones."
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-11",
+      "Artículo 11. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-15",
+      "Artículo 15. Sanciones."
     ]
   ],
   "totalizadas": [
@@ -27929,6 +28295,36 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-61",
       "Artículo 61. Concursos y sorteos."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-70",
+      "Artículo 70. Base imponible."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-71",
+      "Artículo 71. Exenciones."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-72",
+      "Artículo 72. Tipos y cuotas tributarios."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-73",
+      "Artículo 73. Devengo."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-74",
+      "Artículo 74. Pago e ingreso."
     ]
   ],
   "torremolinos": [
@@ -29193,6 +29589,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2013-2253",
+      "title1",
+      "art-11",
+      "Artículo 11. Comités hospitalarios de transfusión."
     ]
   ],
   "tomates": [
@@ -29305,6 +29707,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-8",
       "Artículo 8. Tolerancias."
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title4",
+      "art-27",
+      "Artículo 27. Contenido mínimo de las normas reguladoras"
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title7",
+      "art-106",
+      "Artículo 106. Vertidos prohibidos y tolerados en las re"
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title3",
+      "art-44",
+      "Artículo 44. Régimen de usos."
     ]
   ],
   "toleradas": [
@@ -30047,6 +30467,42 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de fiestas tradicionales con toros"
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-4",
+      "Artículo 4. Modalidades."
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-6",
+      "Artículo 6. Documentación para la autorización de un es"
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-7",
+      "Artículo 7. Condiciones de seguridad."
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-8",
+      "Artículo 8. Funciones de los organizadores y controlado"
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-9",
+      "Artículo 9. Características de las modalidades."
     ]
   ],
   "toreo": [
@@ -30109,6 +30565,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-325",
       "Artículo 325."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-350",
+      "Artículo 350. Cuota tributaria."
     ]
   ],
   "torilero": [
@@ -30565,6 +31027,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-75",
       "Artículo 75. Responsabilidad patrimonial de la Administ"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-176",
+      "Artículo 176. Situación de riesgo."
     ]
   ],
   "tomelloso": [
@@ -30579,6 +31047,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title11",
+      "art-157",
+      "Artículo 157. Unidades electorales."
     ]
   ],
   "tonnage": [
@@ -31193,6 +31667,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-51",
       "Artículo 51."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title6",
+      "art-129",
+      "Artículo 129. Situaciones de violencia susceptibles de "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title6",
+      "art-146",
+      "Artículo 146. Actuaciones de los servicios sociales."
     ]
   ],
   "tomasen": [
@@ -31291,6 +31777,14 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ]
+  ],
+  "torean": [
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de fiestas tradicionales con toros"
     ]
   ]
 };

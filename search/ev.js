@@ -775,6 +775,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-12",
       "Artículo 12. Informe previo."
+    ],
+    [
+      "BOE-A-2026-23274",
+      "title3",
+      "art-12",
+      "Artículo 12. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title9",
+      "art-190",
+      "Artículo 190. Actuaciones de urbanización o de edificac"
     ]
   ],
   "evaluacion": [
@@ -3561,6 +3573,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-32",
       "Artículo 32. Atención sanitaria de urgencia."
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-6",
+      "Artículo 6. Documentación para la autorización de un es"
     ]
   ],
   "evaluar": [
@@ -7763,6 +7781,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2026-15683",
+      "title2",
+      "art-48",
+      "Artículo 48. Notificaciones administrativas."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades y atribuciones de la actividad "
     ]
   ],
   "evaluara": [
@@ -10549,6 +10579,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-27",
       "Artículo 27. Activación de los planes de protección civ"
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-85",
+      "Artículo 85. Información para el acogimiento familiar."
     ]
   ],
   "evento": [
@@ -14179,6 +14215,60 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-621-41",
       "Artículo 621-42. Resolución del contrato."
+    ],
+    [
+      "BOE-A-2020-12882",
+      "title1",
+      "art-5",
+      "Artículo 5. Promoción de la salud bucodental."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title1",
+      "art-3",
+      "Artículo 3. Impacto de las normas en la infancia y en l"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-105",
+      "Artículo 105. Prevención y detección de trastornos del "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title11",
+      "art-319",
+      "Artículo 319. Competencias del Gobierno Vasco."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title1",
+      "art-8",
+      "Artículo 8. Sistema integrado de información en materia"
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title2",
+      "art-25",
+      "Artículo 25. Garantía del derecho a la educación y a la"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-55",
+      "Artículo 55. Derechos específicos de las personas trans"
+    ],
+    [
+      "BOE-A-2013-2253",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "evaluaran": [
@@ -14823,6 +14913,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-44",
       "Artículo 44. Necesidades específicas de apoyo educativo"
+    ],
+    [
+      "BOE-A-2026-15683",
+      "title1",
+      "art-22",
+      "Artículo 22. Promoción de la unidad de mercado."
     ]
   ],
   "evaluaciones": [
@@ -16435,6 +16531,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de actuación de los poderes públ"
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title4",
+      "art-21",
+      "Artículo 21. Coeducación."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-89",
+      "Artículo 89. Actuaciones de promoción del derecho a la "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-164",
+      "Artículo 164. Derechos en el marco de los procedimiento"
     ]
   ],
   "evaluada": [
@@ -16893,6 +17013,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-26",
       "Artículo 26. Especialidades procedimentales."
+    ],
+    [
+      "BOE-A-2025-18966",
+      "title5",
+      "art-26",
+      "Artículo 26. Obligaciones."
+    ],
+    [
+      "BOE-A-2012-10756",
+      "title2",
+      "art-32",
+      "Artículo 32. Modificación de la Ley 6/2010, de 24 de ju"
     ]
   ],
   "evita": [
@@ -16961,6 +17093,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-27",
+      "Artículo 27. Prohibiciones para la protección de poblac"
     ]
   ],
   "evidentes": [
@@ -17059,6 +17197,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-14",
       "Artículo 14. Limitaciones al derecho de acceso al entor"
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-9",
+      "Artículo 9. Características de las modalidades."
     ]
   ],
   "evaluen": [
@@ -17585,6 +17729,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-27",
       "Artículo 27. Información a la persona consumidora."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title2",
+      "art-13",
+      "Artículo 13. Principios de actuación."
     ]
   ],
   "evacuar": [
@@ -18049,6 +18199,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-21",
       "Artículo 21. Plan Regional de Ordenación de la Acuicult"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title8",
+      "art-284",
+      "Artículo 284. El Consejo de Ordenación del Territorio y"
+    ],
+    [
+      "BOE-A-1991-2826",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title3",
+      "art-56-bis",
+      "Artículo 56 bis. Declaración de las Zonas de la Red Nat"
     ]
   ],
   "evaluadas": [
@@ -18483,6 +18651,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-27",
       "Artículo 27. Adscripción de personal investigador."
+    ],
+    [
+      "BOE-A-2023-3125",
+      "title7",
+      "art-25",
+      "Artículo 25. Seguimiento y evaluación de los proyectos."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-209",
+      "Artículo 209. Derechos de las personas menores de edad "
     ]
   ],
   "evaluables": [
@@ -18749,6 +18929,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-16",
       "Artículo 16. Aprobación de modelos de pliegos."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-102",
+      "Artículo 102. Limitaciones en el acceso a servicios."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-54",
+      "Artículo 54. Capital social."
     ]
   ],
   "evacuados": [
@@ -19027,6 +19219,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-56",
       "Artículo 56. Informes de otros órganos de la misma u ot"
+    ],
+    [
+      "BOE-A-2026-23274",
+      "title3",
+      "art-12",
+      "Artículo 12. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title2",
+      "art-12",
+      "Artículo 12. Ámbito, procedimiento de elaboración y apr"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title2",
+      "art-15",
+      "Artículo 15. Ámbito, procedimiento de elaboración y apr"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title2",
+      "art-17",
+      "Artículo 17. Procedimiento de elaboración y aprobación."
     ]
   ],
   "evacuara": [
@@ -19727,6 +19943,42 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-19",
       "Artículo 19. Pérdida de la condición de perro de asiste"
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-9",
+      "Artículo 9. Características de las modalidades."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-177",
+      "Artículo 177. Indicadores de riesgo."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-188",
+      "Artículo 188. Indicadores de desamparo."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-236",
+      "Artículo 236. Programas de acogimiento residencial de c"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-199",
+      "Artículo 199. Obligados a dar cumplimiento al deber de "
+    ],
+    [
+      "BOE-A-2018-806",
+      "title8",
+      "art-147",
+      "Artículo 147. Nulidad de pleno derecho."
     ]
   ],
   "evaporada": [
@@ -20705,6 +20957,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-464-14",
       "Artículo 464-14. Rectificación de la partición."
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-17",
+      "Artículo 17. Responsabilidades."
     ]
   ],
   "evacuaran": [
@@ -20865,6 +21123,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title10",
+      "art-134",
+      "Artículo 134. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title10",
+      "art-135",
+      "Artículo 135. Faltas graves."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title8",
+      "art-297",
+      "Artículo 297. Hechos constitutivos de infracción discip"
     ]
   ],
   "eviten": [
@@ -21641,6 +21917,42 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-90",
       "Artículo 90. Funciones respecto a la comunidad universi"
+    ],
+    [
+      "BOE-A-2011-2752",
+      "title3",
+      "art-23",
+      "Artículo 23. Plan de Atención Social."
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title5",
+      "art-66",
+      "Artículo 66. Recursos públicos de información y protecc"
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title5",
+      "art-71",
+      "Artículo 71. Tenencia, cría en cautividad y comercio de"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-73",
+      "Artículo 73. Principios de actuación."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-101",
+      "Artículo 101. Limitaciones en relación con sustancias."
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title3",
+      "art-33",
+      "Artículo 33. Declaración de los Espacios Naturales Prot"
     ]
   ],
   "evitarse": [
@@ -21937,6 +22249,42 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-621-46",
       "Artículo 621-47. Adaptación del contrato y corrección d"
+    ],
+    [
+      "BOE-A-2009-13567",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto de la mediación."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title4",
+      "art-56",
+      "Artículo 56. Régimen de evaluación de actividades en Zo"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title3",
+      "art-36",
+      "Artículo 36. Derecho a la actividad física y al deporte"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-92",
+      "Artículo 92. Publicidad dirigida a personas menores."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-113",
+      "Artículo 113. Atención sanitaria a personas menores con"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-114",
+      "Artículo 114. Atención sociosanitaria."
     ]
   ],
   "evaluarle": [
@@ -22145,6 +22493,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title9",
       "art-89",
       "Artículo 89. Criterios para la determinación de sancion"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-188",
+      "Artículo 188. Indicadores de desamparo."
     ]
   ],
   "evangelicas": [
@@ -23521,6 +23875,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-90",
       "Artículo 90. Actividades arqueológicas."
+    ],
+    [
+      "BOE-A-2020-12882",
+      "title2",
+      "art-9",
+      "Artículo 9. Servicios incluidos en el Programa de atenc"
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title4",
+      "art-43",
+      "Artículo 43. Prioridad de la prevención y ejes de actua"
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title4",
+      "art-49",
+      "Artículo 49. Actuaciones preventivas en el ámbito sanit"
     ]
   ],
   "evolucionar": [
@@ -23595,6 +23967,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-102",
       "Artículo 102. Definición y concepto."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-177",
+      "Artículo 177. Indicadores de riesgo."
     ]
   ],
   "evidencien": [
@@ -23675,6 +24053,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-555-8",
       "Artículo 555-8. Medianería de vallado."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title6",
+      "art-69",
+      "Artículo 69. Remoción de puestos de trabajo."
     ]
   ],
   "evasivas": [
@@ -24257,6 +24641,42 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-41",
       "Artículo 41. Condiciones técnicas de espectáculos y loc"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-28",
+      "Artículo 28. Autorizaciones excepcionales para control "
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title8",
+      "art-70",
+      "Artículo 70. Funciones de los Agentes de la Autoridad p"
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title4",
+      "art-54",
+      "Artículo 54. Zonas sensibles. Definición."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title5",
+      "art-67",
+      "Artículo 67. Medidas de prevención y evitación de daños"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-105",
+      "Artículo 105. Prevención y detección de trastornos del "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title12",
+      "art-337",
+      "Artículo 337. Medidas provisionales."
     ]
   ],
   "evacuen": [
@@ -25135,6 +25555,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-23",
       "Artículo 23. Instrumento de planificación estratégica p"
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title2",
+      "art-12",
+      "Artículo 12. Procedimiento de elaboración."
     ]
   ],
   "evitarlo": [
@@ -25247,6 +25673,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-39",
       "Artículo 39. Salud."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-109",
+      "Artículo 109. Prevención y detección de la obesidad."
     ]
   ],
   "evaluando": [
@@ -25567,6 +25999,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-4",
       "Artículo 4. Supervisión de la actividad económica."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-260",
+      "Artículo 260. Declaración de idoneidad."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title1",
+      "art-4",
+      "Artículo 4. Planificación de recursos y evaluación de r"
     ]
   ],
   "evacue": [
@@ -26101,6 +26545,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-8",
       "Artículo 8. El Consejo General de Empleo."
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title4",
+      "art-32",
+      "Artículo 32. Promoción de la igualdad de trato y de opo"
     ]
   ],
   "evaluadoras": [
@@ -26335,6 +26785,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-5",
       "Artículo 5. Integración de la prevención de riesgos lab"
+    ],
+    [
+      "BOE-A-2026-23274",
+      "title3",
+      "art-17",
+      "Artículo 17. Causas de revocación."
     ]
   ],
   "evitaran": [
@@ -26655,6 +27111,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-28",
       "Artículo 28. Requisitos de las operaciones de carga y d"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title3",
+      "art-44",
+      "Artículo 44. Deberes relativos al ámbito escolar."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-80",
+      "Artículo 80. Acceso a las actividades de ocio educativo"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-92",
+      "Artículo 92. Publicidad dirigida a personas menores."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-171",
+      "Artículo 171. Ejercicio de la atención inmediata en el "
     ]
   ],
   "eventualidad": [
@@ -26863,6 +27343,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-70",
       "Artículo 70. Procedimiento."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title2",
+      "art-32",
+      "Artículo 32. Ejecución de los Proyectos Singulares de I"
     ]
   ],
   "evaluativa": [
@@ -27379,6 +27865,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title33",
       "art-1690",
       "Artículo 1690."
+    ],
+    [
+      "BOE-A-1999-12089",
+      "title2",
+      "art-15",
+      "Artículo 15. Requisitos."
     ]
   ],
   "evadir": [
@@ -27405,6 +27897,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-64",
       "Artículo 64. Faltas graves."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title10",
+      "art-135",
+      "Artículo 135. Faltas graves."
     ]
   ],
   "evalua": [
@@ -28155,6 +28653,108 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-36",
       "Artículo 36. Protección de los conjuntos históricos."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title2",
+      "art-19",
+      "Artículo 19. Principios generales aplicables a la gesti"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title3",
+      "art-26",
+      "Artículo 26. Derecho a ser oída y escuchada."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title3",
+      "art-28",
+      "Artículo 28. Derecho a la participación."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title3",
+      "art-32",
+      "Artículo 32. Derecho a la salud."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title3",
+      "art-41",
+      "Artículo 41. Derecho a la información y al uso de las t"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-61",
+      "Artículo 61. Principios de actuación para la promoción "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-66",
+      "Artículo 66. Principios de actuación en el marco educat"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-69",
+      "Artículo 69. Programas educativos para la promoción del"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title6",
+      "art-152",
+      "Artículo 152. Actuaciones en el ámbito judicial."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-182",
+      "Artículo 182. Deber de participación y colaboración de "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-212",
+      "Artículo 212. Principios de aplicación de las medidas d"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-213",
+      "Artículo 213. Plan individualizado de protección."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-219",
+      "Artículo 219. Transiciones de entorno de convivencia."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-240",
+      "Artículo 240. Formalización del acogimiento residencial"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-279",
+      "Artículo 279. Derecho a conocer los datos sobre los orí"
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title2",
+      "art-30",
+      "Artículo 30. Garantía del derecho a la cultura, el ocio"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-50",
+      "Artículo 50. Derecho a la identidad sexual y expresión "
     ]
   ],
   "evolucionen": [
@@ -28341,6 +28941,42 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-90",
       "Artículo 90. Actividades arqueológicas."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-56",
+      "Artículo 56. Promoción del ejercicio positivo de la par"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-66",
+      "Artículo 66. Principios de actuación en el marco educat"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-70",
+      "Artículo 70. Principios de actuación."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-80",
+      "Artículo 80. Acceso a las actividades de ocio educativo"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-96",
+      "Artículo 96. Actuaciones de promoción del derecho a las"
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title2",
+      "art-30",
+      "Artículo 30. Garantía del derecho a la cultura, el ocio"
     ]
   ],
   "evitandose": [
@@ -28707,6 +29343,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-29",
       "Artículo 29. La educación infantil."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title2",
+      "art-25",
+      "Artículo 25. Garantía del derecho a la educación y a la"
     ]
   ],
   "evacua": [
@@ -28969,6 +29611,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-10",
       "Artículo 10. Medidas administrativas de reacción para g"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title9",
+      "art-78",
+      "Artículo 78. Responsabilidad de las infracciones."
     ]
   ],
   "eventulaes": [

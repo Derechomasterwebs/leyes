@@ -635,6 +635,12 @@ window.BOE_SEARCH_SHARDS["ei"] = {
       "title1",
       "art-13",
       "Artículo 13. Medios materiales."
+    ],
+    [
+      "BOE-A-2003-7873",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "einecs": [
@@ -825,6 +831,12 @@ window.BOE_SEARCH_SHARDS["ei"] = {
       "title1",
       "art-2",
       "Artículo 2. Características y compatibilidad de las sub"
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title6",
+      "art-74",
+      "Artículo 74. Financiación desde los Fondos Estructurale"
     ]
   ],
   "eibar": [

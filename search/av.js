@@ -4173,6 +4173,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-9",
       "Artículo 9. Avocación."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title5",
+      "art-62",
+      "Artículo 62. Tutela."
     ]
   ],
   "avocado": [
@@ -4623,6 +4629,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title7",
       "art-31",
       "Artículo 31. Información al Parlamento de Andalucía."
+    ],
+    [
+      "BOE-A-2003-7873",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "avalados": [
@@ -5779,6 +5791,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title7",
       "art-565-32",
       "Artículo 565-32. Pago de la pensión."
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
     ]
   ],
   "avalista": [
@@ -10049,6 +10067,30 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores de la ley."
+    ],
+    [
+      "BOE-A-2014-11992",
+      "title3",
+      "art-28",
+      "Artículo 28. Derecho a recibir atención personalizada."
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title3",
+      "art-17",
+      "Artículo 17. Leyes de presupuestos."
+    ],
+    [
+      "BOE-A-2023-3125",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos generales."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-24",
+      "Artículo 24. El juego patológico."
     ]
   ],
   "averiguacion": [
@@ -10687,6 +10729,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title7",
       "art-88",
       "Artículo 88. Actuaciones previas."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-171",
+      "Artículo 171. Ejercicio de la atención inmediata en el "
     ]
   ],
   "avenidas": [
@@ -12501,6 +12549,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-58-septies",
       "Artículo 58 septies. Condicionantes del ejercicio de la"
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-9",
+      "Artículo 9. Características de las modalidades."
     ]
   ],
   "avenencia": [
@@ -14365,6 +14419,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-119",
       "Artículo 119. Tipos de medidas de corrección del mercad"
+    ],
+    [
+      "BOE-A-2011-2752",
+      "title4",
+      "art-36",
+      "Artículo 36. Prestaciones técnicas de Servicios Sociale"
+    ],
+    [
+      "BOE-A-2025-18966",
+      "title6",
+      "art-41",
+      "Artículo 41. Actuación administrativa automatizada."
+    ],
+    [
+      "BOE-A-2025-18966",
+      "title6",
+      "art-55",
+      "Artículo 55. Relación de servicios prestados por el Esp"
     ]
   ],
   "avisado": [
@@ -15317,6 +15389,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-46",
       "Artículo 46. Obligación de instalar y mantener aparatos"
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-91",
+      "Artículo 91. Base imponible."
     ]
   ],
   "avanzaran": [
@@ -16387,6 +16465,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-95",
       "Artículo 95"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title8",
+      "art-283",
+      "Artículo 283. La Comisión Regional de Ordenación del Te"
     ]
   ],
   "avanzan": [
@@ -17907,6 +17991,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-2-bis",
       "Artículo 2 bis. Excepciones a la prohibición de tala."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-73",
+      "Artículo 73. Documentación."
     ]
   ],
   "avd": [
@@ -18837,6 +18927,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-89",
       "Artículo 89. Infracciones."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-47",
+      "Artículo 47. Prohibición de terapias de conversión."
     ]
   ],
   "avestruces": [
@@ -18871,6 +18967,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title10",
       "art-167",
       "Artículo 167. Normas generales."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "avocarse": [
@@ -19109,6 +19211,14 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title12",
       "art-116",
       "Artículo 116. Órganos competentes."
+    ]
+  ],
+  "avisan": [
+    [
+      "BOE-A-2014-11992",
+      "title3",
+      "art-29",
+      "Artículo 29. Definiciones."
     ]
   ]
 };

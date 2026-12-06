@@ -1725,6 +1725,36 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-46",
       "Artículo 46."
+    ],
+    [
+      "BOE-A-2014-11992",
+      "title3",
+      "art-14",
+      "Artículo 14. Reserva de viviendas para personas con dis"
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-65",
+      "Artículo 65. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-73",
+      "Artículo 73. Documentación."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-197",
+      "Artículo 197. Los derechos de realojo y retorno."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title8",
+      "art-158",
+      "Artículo 158. Autorizaciones urbanísticas para la ocupa"
     ]
   ],
   "oceanografia": [
@@ -3765,6 +3795,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-7",
       "Artículo 7. Estatuto de los vocales."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-125",
+      "Artículo 125. Atención a personas menores en riesgo o s"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title8",
+      "art-290",
+      "Artículo 290. Objeto y capacidad general."
     ]
   ],
   "octubre": [
@@ -5329,6 +5371,42 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-140",
       "Artículo 140. Infracciones leves."
+    ],
+    [
+      "BOE-A-2001-3896",
+      "title5",
+      "art-38",
+      "Artículo 38. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-3896",
+      "title5",
+      "art-39",
+      "Artículo 39. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2025-18966",
+      "title7",
+      "art-63",
+      "Artículo 63. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2025-18966",
+      "title7",
+      "art-68",
+      "Artículo 68. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-203",
+      "Artículo 203. Asunción de la guarda voluntaria."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title10",
+      "art-116",
+      "Artículo 116. Infracciones muy graves."
     ]
   ],
   "ocasion": [
@@ -7091,6 +7169,36 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-62",
       "Artículo 62. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title8",
+      "art-108",
+      "Artículo 108. Infracciones."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-27",
+      "Artículo 27. Prohibiciones para la protección de poblac"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-162",
+      "Artículo 162. Criterios de la actuación administrativa."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-195",
+      "Artículo 195. Procedimiento de urgencia para la declara"
+    ],
+    [
+      "BOE-A-1999-12089",
+      "title5",
+      "art-57",
+      "Artículo 57. Infracciones leves."
     ]
   ],
   "ocupada": [
@@ -7891,6 +7999,42 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-52",
       "Artículo 52. Contenido de los catálogos municipales."
+    ],
+    [
+      "BOE-A-2014-1368",
+      "title1",
+      "art-12-septies",
+      "Artículo 12 septies. Deducción por inversión en entidad"
+    ],
+    [
+      "BOE-A-1991-6605",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title2",
+      "art-9",
+      "Artículo 9. Cese del personal funcionario interino."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-138",
+      "Artículo 138. Procedimiento de la ocupación directa."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-32",
+      "Artículo 32. Deducciones autonómicas a aplicar sobre la"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title7",
+      "art-138",
+      "Artículo 138. Ocupación e inscripción en el Registro de"
     ]
   ],
   "ocasione": [
@@ -9451,6 +9595,36 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-10",
       "Artículo 10. Los Consejos Insulares de Formación y Empl"
+    ],
+    [
+      "BOE-A-2014-11992",
+      "title5",
+      "art-58",
+      "Artículo 58. La accesibilidad en los planes de estudio."
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title4",
+      "art-32",
+      "Artículo 32. Promoción de la igualdad de trato y de opo"
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title4",
+      "art-42",
+      "Artículo 42. La promoción de la autonomía personal y la"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-82",
+      "Artículo 82. Promoción de derechos en el ámbito laboral"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-106",
+      "Artículo 106. Atención temprana."
     ]
   ],
   "ocupaciones": [
@@ -11171,6 +11345,54 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-2",
       "Artículo 2. Derecho de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2011-2752",
+      "title4",
+      "art-42",
+      "Artículo 42. Concertación con entidades de la administr"
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title4",
+      "art-35",
+      "Artículo 35. Adecuación de la oferta de formación profe"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title8",
+      "art-70",
+      "Artículo 70. Funciones de los Agentes de la Autoridad p"
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title6",
+      "art-93",
+      "Artículo 93. Efectos en estudios de impacto y normas de"
+    ],
+    [
+      "BOE-A-2012-10756",
+      "title2",
+      "art-30",
+      "Artículo 30. Modificación de la Ley 14/2010, de 16 de d"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-65",
+      "Artículo 65. Medidas para la mejora de la eficiencia en"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title7",
+      "art-138",
+      "Artículo 138. Ocupación e inscripción en el Registro de"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title9",
+      "art-162",
+      "Artículo 162. La inspección urbanística."
     ]
   ],
   "octies": [
@@ -11527,6 +11749,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-58-octies",
       "Artículo 58 octies. Reconocimiento de embarcaciones e i"
+    ],
+    [
+      "BOE-A-2014-1368",
+      "title1",
+      "art-12-octies",
+      "Artículo 12 octies. Deducción por ahorro-inversión en l"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title8",
+      "art-158-octies",
+      "Artículo 158 octies. Autorización administrativa."
     ]
   ],
   "ocupados": [
@@ -13927,6 +14161,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-21",
       "Artículo 21. Composición."
+    ],
+    [
+      "BOE-A-2001-3896",
+      "title5",
+      "art-24",
+      "Artículo 24. Naturaleza y composición."
     ]
   ],
   "ocupe": [
@@ -16713,6 +16953,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-127",
       "Artículo 127. La Conferencia General."
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-17",
+      "Artículo 17. Responsabilidades."
+    ],
+    [
+      "BOE-A-2017-1373",
+      "title2",
+      "art-9",
+      "Artículo 9. Información institucional y organizativa."
+    ],
+    [
+      "BOE-A-1999-12089",
+      "title3",
+      "art-26",
+      "Artículo 26. Establecimientos hoteleros."
     ]
   ],
   "ocurra": [
@@ -16967,6 +17225,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-15",
       "Artículo 15. La Dirección."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-58",
+      "Artículo 58. Revisión del plan general y de los planes "
     ]
   ],
   "octavo": [
@@ -19729,6 +19993,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-21",
       "Artículo 21. Promoción interna a otras subescalas."
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-17",
+      "Artículo 17. Responsabilidades."
     ]
   ],
   "ocasionar": [
@@ -21515,6 +21785,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-62",
       "Artículo 62. El profesorado y la profesión docente."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title6",
+      "art-77",
+      "Artículo 77. Movilidad por motivos de salud."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title6",
+      "art-78",
+      "Artículo 78. Movilidad por causa de violencia de género"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title4",
+      "art-96",
+      "Artículo 96. Ocupación directa."
     ]
   ],
   "ocupando": [
@@ -22105,6 +22393,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-198",
+      "Artículo 198. Contenido del derecho de realojo y de ret"
     ]
   ],
   "oculten": [
@@ -24423,6 +24717,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-12",
       "Artículo 12. La evaluación."
+    ],
+    [
+      "BOE-A-2011-2752",
+      "title3",
+      "art-20",
+      "Artículo 20. Equipamientos de Servicios Sociales de Ate"
     ]
   ],
   "occitano": [
@@ -24763,6 +25063,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-139",
       "Artículo 139. Modificación de la Ley de Patrimonio."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-197",
+      "Artículo 197. Los derechos de realojo y retorno."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-207",
+      "Artículo 207. Cesiones onerosas."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-208",
+      "Artículo 208. Cesiones gratuitas."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title4",
+      "art-76",
+      "Artículo 76. Gastos de urbanización a cargo de las pers"
     ]
   ],
   "ocde": [
@@ -25659,6 +25983,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-73",
       "Artículo 73. Autorización previa para intervenciones en"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-190",
+      "Artículo 190. Recepción de las obras de urbanización."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title6",
+      "art-121",
+      "Artículo 121. Recepción de las obras de urbanización."
     ]
   ],
   "ocasionalmente": [
@@ -25985,6 +26321,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title8",
+      "art-86",
+      "Artículo 86. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title5",
+      "art-66",
+      "Artículo 66. Infracciones."
     ]
   ],
   "octiesdecies": [
@@ -26663,6 +27011,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-198",
       "Artículo 198. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2026-15683",
+      "title1",
+      "art-5",
+      "Artículo 5. Simplificación normativa."
     ]
   ],
   "ocasionan": [
@@ -27205,6 +27559,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-63",
       "Artículo 63. El acceso y el ejercicio de la función púb"
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title8",
+      "art-117",
+      "Artículo 117. Decomisos."
     ]
   ],
   "ocuparen": [
@@ -28139,6 +28499,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-59",
       "Artículo 59. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title2",
+      "art-13",
+      "Artículo 13. Sujetos pasivos y responsables tributarios"
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title3",
+      "art-27",
+      "Artículo 27. Obligados principales y responsables del p"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title2",
+      "art-28",
+      "Artículo 28. Efectos de la aprobación definitiva."
     ]
   ],
   "ocasionadas": [
@@ -28773,6 +29151,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-28",
       "Artículo 28. Medidas especiales en caso de perturbacion"
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title5",
+      "art-60",
+      "Artículo 60. Sanciones."
     ]
   ],
   "ocultando": [
@@ -29847,6 +30231,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-232",
+      "Artículo 232. Declaración responsable y la comunicación"
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title4",
+      "art-45",
+      "Artículo 45. Seguro de responsabilidad civil."
     ]
   ],
   "ocupaba": [
@@ -29999,6 +30395,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-46",
       "Artículo 46."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title7",
+      "art-88",
+      "Artículo 88. Retribuciones del personal funcionario pen"
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title9",
+      "art-115",
+      "Artículo 115. Servicios especiales."
     ]
   ],
   "ocurrido": [
@@ -30923,6 +31331,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-40",
       "Artículo 40. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2011-2752",
+      "title14",
+      "art-89",
+      "Artículo 89. Graduación."
+    ],
+    [
+      "BOE-A-2017-1373",
+      "title4",
+      "art-48",
+      "Artículo 48. Infracciones en materia de transparencia."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title9",
+      "art-74",
+      "Artículo 74. Infracciones graves."
     ]
   ],
   "ocasionara": [
@@ -31285,6 +31711,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-123",
       "Artículo 123. Modificación de la tasa por actividades d"
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-283",
+      "Artículo 283. Cuota tributaria de la tasa por inspecció"
     ]
   ],
   "ochoa": [
@@ -31319,6 +31751,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-3",
       "Artículo 3. Documentación técnica."
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-54",
+      "Artículo 54. Cálculo de la cuota para usos domésticos y"
     ]
   ],
   "ocuparse": [
@@ -31483,6 +31921,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-50-sexies",
       "Artículo 50 sexies. Capacidad."
+    ],
+    [
+      "BOE-A-2013-2253",
+      "title1",
+      "art-7",
+      "Artículo 7. Depósitos de sangre y servicios de transfus"
     ]
   ],
   "ocvv": [
@@ -32425,6 +32869,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-522-5",
       "Artículo 522-5. Deterioro o pérdida."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-160",
+      "Artículo 160. Deber de corresponsabilidad en la prevenc"
     ]
   ],
   "ocupandose": [
@@ -33159,6 +33609,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-23",
       "Artículo 23. Cuantía y ejecución de la garantía."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-46",
+      "Artículo 46. Estudios de detalle."
     ]
   ],
   "ocasionarle": [
@@ -33279,6 +33735,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-42",
       "Artículo 42. Recogida separada de residuos para su valo"
+    ],
+    [
+      "BOE-A-1991-6605",
+      "title5",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-2003-7873",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "oct": [
@@ -33857,6 +34325,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title3",
+      "art-18",
+      "Artículo 18. Estrategia Regional frente a la Despoblaci"
     ]
   ],
   "occ": [
@@ -34069,6 +34543,114 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-54",
       "Artículo 54. Subsanación de la solicitud."
+    ],
+    [
+      "BOE-A-2012-14979",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-14979",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto."
+    ],
+    [
+      "BOE-A-2012-14979",
+      "title1",
+      "art-3",
+      "Artículo 3. De los colegios profesionales que se consti"
+    ],
+    [
+      "BOE-A-2012-14979",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de los OCA."
+    ],
+    [
+      "BOE-A-2012-14979",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones generales de los OCA."
+    ],
+    [
+      "BOE-A-2012-14979",
+      "title2",
+      "art-6",
+      "Artículo 6. Seguro de responsabilidad civil."
+    ],
+    [
+      "BOE-A-2012-14979",
+      "title2",
+      "art-7",
+      "Artículo 7. Medios personales y materiales."
+    ],
+    [
+      "BOE-A-2012-14979",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos de los medios personales."
+    ],
+    [
+      "BOE-A-2012-14979",
+      "title3",
+      "art-9",
+      "Artículo 9. Funciones de los OCA."
+    ],
+    [
+      "BOE-A-2012-14979",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligaciones de los OCA."
+    ],
+    [
+      "BOE-A-2012-14979",
+      "title3",
+      "art-11",
+      "Artículo 11. Supuestos de comprobación."
+    ],
+    [
+      "BOE-A-2012-14979",
+      "title3",
+      "art-12",
+      "Artículo 12. Requisitos de certificación."
+    ],
+    [
+      "BOE-A-2012-14979",
+      "title3",
+      "art-13",
+      "Artículo 13. Contenido mínimo del documento resumen emi"
+    ],
+    [
+      "BOE-A-2012-14979",
+      "title3",
+      "art-14",
+      "Artículo 14. Información a remitir a las administracion"
+    ],
+    [
+      "BOE-A-2012-14979",
+      "title3",
+      "art-15",
+      "Artículo 15. Confidencialidad en el ejercicio de las fu"
+    ],
+    [
+      "BOE-A-2012-14979",
+      "title3",
+      "art-16",
+      "Artículo 16. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2012-14979",
+      "title3",
+      "art-17",
+      "Artículo 17. Control de los OCA."
+    ],
+    [
+      "BOE-A-2012-14979",
+      "title3",
+      "art-18",
+      "Artículo 18. Del Registro de Organismos de Certificació"
     ]
   ],
   "ocuparia": [
@@ -34411,6 +34993,20 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-25",
       "Artículo 25. Acceso parcial a la información y a la doc"
+    ]
+  ],
+  "ocultamientos": [
+    [
+      "BOE-A-2011-7752",
+      "title10",
+      "art-134",
+      "Artículo 134. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title10",
+      "art-135",
+      "Artículo 135. Faltas graves."
     ]
   ]
 };

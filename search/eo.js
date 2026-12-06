@@ -379,6 +379,24 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title10",
       "art-194",
       "Artículo 194. Modificación de la Ley 12/2006 (Medioambi"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-50",
+      "Artículo 50. Zonas de Seguridad."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title2",
+      "art-18",
+      "Artículo 18. Naturaleza y finalidad del impuesto."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title2",
+      "art-26",
+      "Artículo 26. Cuota tributaria."
     ]
   ],
   "eolicas": [
@@ -625,6 +643,12 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title4",
       "art-22",
       "Artículo 22. Caducidad y revocación de la autorización "
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title2",
+      "art-23",
+      "Artículo 23. Base imponible."
     ]
   ],
   "eot": [

@@ -1539,6 +1539,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-42",
       "Artículo 42. Recogida separada de residuos para su valo"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title2",
+      "art-18",
+      "Artículo 18. Concepto, objeto y clases."
     ]
   ],
   "lograr": [
@@ -3039,6 +3045,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-9",
       "Artículo 9. Deducción autonómica por arrendamiento de v"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-30",
+      "Artículo 30. Clasificación y Áreas de Reserva."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-32",
+      "Artículo 32. Deducciones autonómicas a aplicar sobre la"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title2",
+      "art-23",
+      "Artículo 23. Actuaciones urbanísticas."
     ]
   ],
   "localizacion": [
@@ -7753,6 +7777,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-76",
       "Artículo 76. Clasificación de servicios."
+    ],
+    [
+      "BOE-A-2002-18103",
+      "title3",
+      "art-13",
+      "Artículo 13. Distintivo de calidad «Artesanías de Casti"
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title2",
+      "art-15",
+      "Artículo 15. Expedición de un título para los bienes de"
     ]
   ],
   "localizara": [
@@ -7779,6 +7815,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-32",
       "Artículo 32. Normativa aplicable y exacción del Impuest"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-39",
+      "Artículo 39. Contenido de la memoria del plan general."
     ]
   ],
   "logica": [
@@ -7955,6 +7997,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-40-bis",
       "Artículo 40 bis. Servicios proactivos y personalizados."
+    ],
+    [
+      "BOE-A-2025-18966",
+      "title6",
+      "art-48",
+      "Artículo 48. Derecho de información de las personas int"
     ]
   ],
   "logicos": [
@@ -11055,6 +11103,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-181",
       "Artículo 181. Elementos de cuantificación de la tasa."
+    ],
+    [
+      "BOE-A-2018-988",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "localizados": [
@@ -11683,6 +11737,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-15",
       "Artículo 15. Competencias de la Administración pública "
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y siglas."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title2",
+      "art-23",
+      "Artículo 23. Actuaciones urbanísticas."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title7",
+      "art-133",
+      "Artículo 133. Expropiación de actuaciones aisladas."
     ]
   ],
   "logra": [
@@ -11897,6 +11969,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title7",
       "art-186",
       "Artículo 186. Carácter de utilidad pública."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title1",
+      "art-1",
+      "Artículo 1. Objetivo y fines."
     ]
   ],
   "logisticas": [
@@ -12261,6 +12339,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-48",
       "Artículo 48. Objetivos de reducción del depósito en ver"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-65",
+      "Artículo 65. Medidas para la mejora de la eficiencia en"
     ]
   ],
   "loterias": [
@@ -12803,6 +12887,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-22",
       "Artículo 22. Radiobalizas de localización de siniestros"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-55",
+      "Artículo 55. Tramitación del planeamiento."
     ]
   ],
   "localidades": [
@@ -13875,6 +13965,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-6",
       "Artículo 6. Formas de violencia LGBTI-fóbica."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title7",
+      "art-63",
+      "Artículo 63. Las granjas cinegéticas."
     ]
   ],
   "lograre": [
@@ -14089,6 +14185,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-131",
       "Artículo 131. Ayudas a la adquisición de tierras."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-39",
+      "Artículo 39. Organización, funcionamiento y mandato del"
     ]
   ],
   "longitudinal": [
@@ -14373,6 +14475,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title7",
       "art-14",
       "Artículo 14. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-1991-6605",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "logros": [
@@ -14519,6 +14627,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-123",
       "Artículo 123. Medidas para promover el deporte femenino"
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "locomocion": [
@@ -14689,6 +14803,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-6",
       "Artículo 6. Gratificaciones e indemnizaciones al person"
+    ],
+    [
+      "BOE-A-1991-2826",
+      "title2",
+      "art-4-bis",
+      "Artículo 4 bis. Grupo de Enlace."
+    ],
+    [
+      "BOE-A-1991-2826",
+      "title2",
+      "art-5",
+      "Artículo 5. Nombramiento y mandato."
+    ],
+    [
+      "BOE-A-1991-2826",
+      "title3",
+      "art-15",
+      "Artículo 15. Los Vicepresidentes."
     ]
   ],
   "localizado": [
@@ -16543,6 +16675,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-26",
       "Artículo 26. Bonificaciones."
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title3",
+      "art-16",
+      "Artículo 16. Contenido del Plan Director de Depuración "
     ]
   ],
   "logran": [
@@ -16649,6 +16787,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-14",
       "Artículo 14. Conductas gravemente perjudiciales para la"
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title2",
+      "art-12",
+      "Artículo 12. Aprovechamientos mineros en áreas protegid"
     ]
   ],
   "lo3": [
@@ -16689,6 +16833,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-11",
       "Artículo 11. Supervisión y seguimiento del Doctorado."
+    ],
+    [
+      "BOE-A-2017-1373",
+      "title2",
+      "art-18",
+      "Artículo 18. Información sobre subvenciones y ayudas pú"
     ]
   ],
   "longevidad": [
@@ -17181,6 +17331,36 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-57",
       "Artículo 57. Planes de ordenación urbanística municipal"
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title4",
+      "art-27",
+      "Artículo 27. Acceso a equipamientos y servicios básicos"
+    ],
+    [
+      "BOE-A-2017-1373",
+      "title2",
+      "art-24",
+      "Artículo 24. Deberes de colaboración, formación y divul"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-202",
+      "Artículo 202. Guarda voluntaria."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-139",
+      "Artículo 139. Concepto de reparcelación."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-172",
+      "Artículo 172. Aplicación sustitutoria del sistema de co"
     ]
   ],
   "logo": [
@@ -17479,6 +17659,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-13",
       "Artículo 13. Control del desarrollo del programa."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-80",
+      "Artículo 80. Protocolos contra la LGTBI-fobia en los es"
     ]
   ],
   "lobo": [
@@ -18225,6 +18411,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title2",
+      "art-13",
+      "Artículo 13. Conservación de los hábitats."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title5",
+      "art-64",
+      "Artículo 64. Régimen general de protección."
     ]
   ],
   "locomotores": [
@@ -19103,6 +19301,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-4",
       "Artículo 4. Principios de continuidad territorial y lib"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios inspiradores y fines de la orden"
     ]
   ],
   "localizables": [
@@ -19259,6 +19463,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-6",
       "Artículo 6. Puestos de Pedagogía Terapéutica y de Audic"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-106",
+      "Artículo 106. Atención temprana."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-62",
+      "Artículo 62. Atención sanitaria a las personas trans."
     ]
   ],
   "lorenzo": [
@@ -20311,6 +20527,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-23",
       "Artículo 23. Alimentos para animales de compañía y otro"
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-105",
+      "Artículo 105. Cuota tributaria."
     ]
   ],
   "locutor": [
@@ -20573,6 +20795,14 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title7",
       "art-94",
       "Artículo 94. Hallazgos casuales."
+    ]
+  ],
+  "logfpv": [
+    [
+      "BOE-A-2021-1859",
+      "title2",
+      "art-83",
+      "Artículo 83."
     ]
   ]
 };

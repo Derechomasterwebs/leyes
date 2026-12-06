@@ -12155,6 +12155,42 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title1",
+      "art-9",
+      "Artículo 9. Prevención."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-103",
+      "Artículo 103. Deber de prevención, detección y atención"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title6",
+      "art-131",
+      "Artículo 131. Actuaciones generales de prevención de la"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title10",
+      "art-310",
+      "Artículo 310. Medidas para garantizar la calidad de la "
+    ],
+    [
+      "BOE-A-2018-806",
+      "title2",
+      "art-20",
+      "Artículo 20. El suelo urbanizable."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-68-ter",
+      "Artículo 68 ter. Régimen excepcional aplicable a las nu"
     ]
   ],
   "vayan": [
@@ -14297,6 +14333,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-55",
       "Artículo 55. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-56",
+      "Artículo 56. Instrumentos de valoración."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title4",
+      "art-98",
+      "Artículo 98. Convenios municipales de planeamiento y de"
     ]
   ],
   "valorada": [
@@ -14851,6 +14899,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-6",
       "Artículo 6. Fomento de la participación del personal al"
+    ],
+    [
+      "BOE-A-2011-2752",
+      "title4",
+      "art-36",
+      "Artículo 36. Prestaciones técnicas de Servicios Sociale"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-263",
+      "Artículo 263. Propuesta de adopción."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-69",
+      "Artículo 69. Concepto y situación de desamparo."
     ]
   ],
   "validaciones": [
@@ -15197,6 +15263,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-79",
       "Artículo 79. Normas comunes."
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-4",
+      "Artículo 4. Modalidades."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-37",
+      "Artículo 37. Inclusión de terrenos en las Zonas Colecti"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title5",
+      "art-53",
+      "Artículo 53. Cerramientos cinegéticos y cerramientos es"
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title4",
+      "art-57",
+      "Artículo 57. Marco y criterios de protección."
     ]
   ],
   "valores": [
@@ -16185,6 +16275,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-25",
       "Artículo 25. Fines."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-69",
+      "Artículo 69. Otras determinaciones del Plan General de "
     ]
   ],
   "validez": [
@@ -19519,6 +19615,66 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-46",
       "Artículo 46. Objetivos de preparación para la reutiliza"
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title3",
+      "art-10",
+      "Artículo 10. Contratación del sector público."
+    ],
+    [
+      "BOE-A-2011-2752",
+      "title3",
+      "art-18",
+      "Artículo 18. Los Servicios Sociales de Atención Especia"
+    ],
+    [
+      "BOE-A-2006-3158",
+      "title2",
+      "art-21",
+      "Artículo 21. Financiación pública."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-188",
+      "Artículo 188. Indicadores de desamparo."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-202",
+      "Artículo 202. Guarda voluntaria."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-206",
+      "Artículo 206. Guarda por resolución judicial."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-213",
+      "Artículo 213. Plan individualizado de protección."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-221",
+      "Artículo 221. Seguimiento posterior a la reintegración "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-240",
+      "Artículo 240. Formalización del acogimiento residencial"
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-89",
+      "Artículo 89. Criterios para la selección de las persona"
     ]
   ],
   "variables": [
@@ -23849,6 +24005,42 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-158",
       "Artículo 158. Especialidades en la iniciación del proce"
+    ],
+    [
+      "BOE-A-2009-13567",
+      "title2",
+      "art-8",
+      "Artículo 8. Carácter personalísimo."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title6",
+      "art-77",
+      "Artículo 77. Movilidad por motivos de salud."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title8",
+      "art-101",
+      "Artículo 101. Reducciones de jornada."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title9",
+      "art-119",
+      "Artículo 119. Excedencia por cuidado de familiares."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-90",
+      "Artículo 90. Elaboración."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title5",
+      "art-64",
+      "Artículo 64. Código de buen gobierno."
     ]
   ],
   "valoraciones": [
@@ -26327,6 +26519,84 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-20",
       "Artículo 20. Suspensión de la condición de perro de asi"
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title5",
+      "art-66",
+      "Artículo 66. Evaluación del desempeño."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title2",
+      "art-17",
+      "Artículo 17. Deber de comunicación cualificado."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-105",
+      "Artículo 105. Prevención y detección de trastornos del "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title6",
+      "art-147",
+      "Artículo 147. Actuación de los servicios sociales con m"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-178",
+      "Artículo 178. Intervención desde los servicios sociales"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-179",
+      "Artículo 179. Intervención desde los servicios territor"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-198",
+      "Artículo 198. Causas de cese de la tutela de la diputac"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-221",
+      "Artículo 221. Seguimiento posterior a la reintegración "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-240",
+      "Artículo 240. Formalización del acogimiento residencial"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title8",
+      "art-294",
+      "Artículo 294. Plan de intervención individualizada."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title1",
+      "art-4",
+      "Artículo 4. Planificación de recursos y evaluación de r"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-87",
+      "Artículo 87. Eliminación de contenido LGTBI-fóbico."
+    ],
+    [
+      "BOE-A-1989-12125",
+      "title1",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "valorando": [
@@ -28029,6 +28299,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title10",
       "art-143",
       "Artículo 143. Selección y nombramiento del director o d"
+    ],
+    [
+      "BOE-A-1989-12125",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "vasco": [
@@ -29883,6 +30159,36 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-34",
       "Artículo 34. Informe del ayuntamiento en materias de su"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title3",
+      "art-24",
+      "Artículo 24. Derecho a la prevalencia del interés super"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title6",
+      "art-147",
+      "Artículo 147. Actuación de los servicios sociales con m"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-179",
+      "Artículo 179. Intervención desde los servicios territor"
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title4",
+      "art-46",
+      "Artículo 46. La prevención en el ámbito familiar."
     ]
   ],
   "valoren": [
@@ -30125,6 +30431,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2014-11992",
+      "title3",
+      "art-15",
+      "Artículo 15. Condiciones de accesibilidad de los edific"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title3",
+      "art-29",
+      "Artículo 29. Derecho a la crianza, a la convivencia y a"
     ]
   ],
   "variar": [
@@ -30799,6 +31117,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-40",
       "Artículo 40. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2006-3158",
+      "title4",
+      "art-35",
+      "Artículo 35. Establecimiento de transportes zonales."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title8",
+      "art-156",
+      "Artículo 156. Modificaciones durante la ejecución de la"
     ]
   ],
   "valorativas": [
@@ -31145,6 +31475,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title11",
       "art-332-4",
       "Artículo 332-4. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto."
     ]
   ],
   "valer": [
@@ -32259,6 +32595,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title9",
       "art-74",
       "Artículo 74. Duración, renovación y extinción de los co"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title3",
+      "art-38",
+      "Artículo 38. Actuaciones en el suelo urbano."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title2",
+      "art-28",
+      "Artículo 28. Obligaciones formales y deber de colaborac"
     ]
   ],
   "validas": [
@@ -33553,6 +33901,48 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-134",
       "Artículo 134. Nuevos modelos económicos emergentes."
+    ],
+    [
+      "BOE-A-1991-6605",
+      "title2",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-1991-6605",
+      "title2",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-1991-6605",
+      "title2",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-1991-6605",
+      "title4",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1991-6605",
+      "title4",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-1991-6605",
+      "title4",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-1991-6605",
+      "title4",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "variaran": [
@@ -34175,6 +34565,66 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-622-22",
       "Artículo 622-42. Resarcimiento e indemnización por la g"
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title3",
+      "art-25",
+      "Artículo 25. Otros instrumentos de gestión del empleo p"
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title5",
+      "art-64",
+      "Artículo 64. Carrera profesional horizontal."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title5",
+      "art-65",
+      "Artículo 65. Promoción interna."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title5",
+      "art-66",
+      "Artículo 66. Evaluación del desempeño."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title6",
+      "art-68",
+      "Artículo 68. Provisión de puestos de trabajo mediante c"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title3",
+      "art-26",
+      "Artículo 26. Derecho a ser oída y escuchada."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title6",
+      "art-129",
+      "Artículo 129. Situaciones de violencia susceptibles de "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-214",
+      "Artículo 214. Revisión del plan individualizado de prot"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title11",
+      "art-321",
+      "Artículo 321. Competencias de los ayuntamientos."
+    ],
+    [
+      "BOE-A-1989-12125",
+      "title1",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "valorados": [
@@ -34981,6 +35431,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-27",
       "Artículo 27. El currículo."
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title3",
+      "art-24",
+      "Artículo 24. Derecho a la prevalencia del interés super"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-177",
+      "Artículo 177. Indicadores de riesgo."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-212",
+      "Artículo 212. Principios de aplicación de las medidas d"
     ]
   ],
   "valorizacion": [
@@ -36349,6 +36823,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-15",
       "Artículo 15. Acoso escolar."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-32",
+      "Artículo 32. Deducciones autonómicas a aplicar sobre la"
     ]
   ],
   "valencia": [
@@ -38581,6 +39061,54 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-7",
       "Artículo 7. Plan Director de Saneamiento y Depuración d"
+    ],
+    [
+      "BOE-A-2026-15683",
+      "title2",
+      "art-54",
+      "Artículo 54. Modificación de la Ley 4/1998, de 11 de ju"
+    ],
+    [
+      "BOE-A-2026-15683",
+      "title3",
+      "art-69",
+      "Artículo 69. Modificación del Decreto 59/2019, de 12 de"
+    ],
+    [
+      "BOE-A-2026-15683",
+      "title4",
+      "art-81",
+      "Artículo 81. Modificación del Decreto legislativo 1/199"
+    ],
+    [
+      "BOE-A-2026-15683",
+      "title7",
+      "art-107",
+      "Artículo 107. Modificación del Decreto 70/2009, de 22 d"
+    ],
+    [
+      "BOE-A-2026-15683",
+      "title7",
+      "art-119",
+      "Artículo 119. Modificación de la Ley 4/1991, de 13 de m"
+    ],
+    [
+      "BOE-A-2026-15683",
+      "title9",
+      "art-129",
+      "Artículo 129. Modificación del Decreto 62/1996, de 25 d"
+    ],
+    [
+      "BOE-A-2021-1859",
+      "title1",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-2021-1859",
+      "title3",
+      "art-110",
+      "Artículo 110."
     ]
   ],
   "valencianos": [
@@ -38749,6 +39277,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-56",
       "Artículo 56. Residuos textiles."
+    ],
+    [
+      "BOE-A-2026-15683",
+      "title1",
+      "art-18",
+      "Artículo 18. Régimen de actuación de las administracion"
     ]
   ],
   "valencianes": [
@@ -38923,6 +39457,66 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-18",
       "Artículo 18. Asistencia farmacéutica continuada."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-47",
+      "Artículo 47. Colaboración interinstitucional y multisec"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-57",
+      "Artículo 57. Promoción de la coparentalidad y de la con"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-60",
+      "Artículo 60. Medidas orientadas a promover la inclusión"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-80",
+      "Artículo 80. Acceso a las actividades de ocio educativo"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-126",
+      "Artículo 126. Prevención y detección de la exclusión so"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-235",
+      "Artículo 235. Obligaciones de los recursos de acogimien"
+    ],
+    [
+      "BOE-A-2012-10756",
+      "title2",
+      "art-22",
+      "Artículo 22. Nombramiento de personal docente, personal"
+    ],
+    [
+      "BOE-A-1999-12089",
+      "title3",
+      "art-28",
+      "Artículo 28. Campamentos de turismo."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title2",
+      "art-25",
+      "Artículo 25. Garantía del derecho a la educación y a la"
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-97",
+      "Artículo 97. Aspectos generales."
     ]
   ],
   "valorarlo": [
@@ -39645,6 +40239,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-84",
       "Artículo 84. Sanciones aplicables a otras personas por "
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title5",
+      "art-66",
+      "Artículo 66. Evaluación del desempeño."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title6",
+      "art-135",
+      "Artículo 135. Persona coordinadora de bienestar y prote"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title6",
+      "art-138",
+      "Artículo 138. Delegado o delegada de protección."
     ]
   ],
   "vacacional": [
@@ -40057,6 +40675,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title10",
       "art-197",
       "Artículo 197. Modificación del texto refundido de la le"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-172",
+      "Artículo 172. Recepción del caso y valoración de la sit"
     ]
   ],
   "variabilidad": [
@@ -40329,6 +40953,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y siglas."
     ]
   ],
   "valuable": [
@@ -40379,6 +41009,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-13",
       "Artículo 13. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-48",
+      "Artículo 48. Tipo de gravamen general para documentos n"
     ]
   ],
   "vaciado": [
@@ -41281,6 +41917,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-170",
       "Artículo 170. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2023-3125",
+      "title3",
+      "art-11",
+      "Artículo 11. Criterios para determinar las áreas de ate"
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title5",
+      "art-64",
+      "Artículo 64. Régimen general de protección."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-42",
+      "Artículo 42. Determinaciones de los planes de ordenació"
     ]
   ],
   "variado": [
@@ -41613,6 +42267,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-47",
       "Artículo 47. Normas generales."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title7",
+      "art-261",
+      "Artículo 261. Actuaciones sujetas a control administrat"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title9",
+      "art-191",
+      "Artículo 191. Propuesta de restablecimiento de la reali"
     ]
   ],
   "variedades": [
@@ -43057,6 +43723,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-169",
       "Artículo 169. Modificación de la Ley 6/2001 (ordenación"
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-105",
+      "Artículo 105. Cuota tributaria."
     ]
   ],
   "variante": [
@@ -43203,6 +43875,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-4",
+      "Artículo 4. Modalidades."
+    ],
+    [
+      "BOE-A-1991-6605",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1991-6605",
+      "title2",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-1991-6605",
+      "title6",
+      "art-43",
+      "Artículo 43."
     ]
   ],
   "vaselina": [
@@ -43527,6 +44223,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades y atribuciones de la actividad "
     ]
   ],
   "valle": [
@@ -44029,6 +44731,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-7",
+      "Artículo 7. Condiciones de seguridad."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-254",
+      "Artículo 254. Órdenes de ejecución."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title2",
+      "art-26",
+      "Artículo 26. Cuota tributaria."
     ]
   ],
   "valorizar": [
@@ -44085,6 +44805,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-47",
       "Artículo 47. Eliminación de residuos."
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de actuación de los poderes públ"
     ]
   ],
   "vainilla": [
@@ -44495,6 +45221,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-9-bis",
       "Artículo 9 bis. Deducción autonómica para arrendadores "
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title5",
+      "art-62",
+      "Artículo 62. Vivienda."
+    ],
+    [
+      "BOE-A-2021-1859",
+      "title1",
+      "art-33",
+      "Artículo 33. Impuesto sobre viviendas vacías."
     ]
   ],
   "varian": [
@@ -45237,6 +45975,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-53",
       "Artículo 53. Residuos de construcción, demolición y des"
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title2",
+      "art-17",
+      "Artículo 17. Normas especiales aplicables a la entrega "
     ]
   ],
   "valorizables": [
@@ -45323,6 +46067,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-51",
       "Artículo 51. Biorresiduos."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title2",
+      "art-11",
+      "Artículo 11. Tipo de gravamen y cuota tributaria."
     ]
   ],
   "valoricen": [
@@ -46829,6 +47579,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-18",
       "Artículo 18. Condiciones sanitarias de los perros de as"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title3",
+      "art-32",
+      "Artículo 32. Derecho a la salud."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-104",
+      "Artículo 104. Prevención y detección de enfermedades y "
     ]
   ],
   "variados": [
@@ -46951,6 +47713,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title15",
       "art-529-7",
       "Artículo 529 novodecies. Aprobación de la política de r"
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title1",
+      "art-4",
+      "Artículo 4. Finalidades de la ley."
     ]
   ],
   "valide": [
@@ -47209,6 +47977,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-4",
       "Artículo 4. Tipos de construcciones en los bienes inmue"
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title2",
+      "art-12",
+      "Artículo 12. Procedimiento de elaboración."
     ]
   ],
   "vajdmi": [
@@ -47833,6 +48607,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2014-1368",
+      "title1",
+      "art-12-2",
+      "Artículo 12 nonies. Deducción por gastos derivados de c"
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-32",
+      "Artículo 32. Programas de atención."
     ]
   ],
   "varsovia": [
@@ -48415,6 +49201,540 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-48",
       "Artículo 48. Principios generales."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title1",
+      "art-4",
+      "Artículo 4. Prioridad presupuestaria."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title1",
+      "art-5",
+      "Artículo 5. Deber de corresponsabilidad."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title1",
+      "art-7",
+      "Artículo 7. Ejes de actuación."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title1",
+      "art-9",
+      "Artículo 9. Prevención."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title1",
+      "art-10",
+      "Artículo 10. Atención."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title1",
+      "art-11",
+      "Artículo 11. Protección contra la violencia."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title2",
+      "art-13",
+      "Artículo 13. Principios de actuación."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title2",
+      "art-15",
+      "Artículo 15. Fomento de la iniciativa social sin ánimo "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title2",
+      "art-20",
+      "Artículo 20. Confidencialidad y seguridad en las comuni"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title2",
+      "art-21",
+      "Artículo 21. Deber de reserva."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title3",
+      "art-25",
+      "Artículo 25. Derecho a la igualdad y no discriminación."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title3",
+      "art-26",
+      "Artículo 26. Derecho a ser oída y escuchada."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title3",
+      "art-29",
+      "Artículo 29. Derecho a la crianza, a la convivencia y a"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title3",
+      "art-36",
+      "Artículo 36. Derecho a la actividad física y al deporte"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title3",
+      "art-40",
+      "Artículo 40. Derechos como personas consumidoras y usua"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-46",
+      "Artículo 46. Deber de promoción del bienestar de la inf"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-47",
+      "Artículo 47. Colaboración interinstitucional y multisec"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-48",
+      "Artículo 48. Colaboración con los agentes sociales impl"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-49",
+      "Artículo 49. Actuaciones para la promoción del derecho "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-50",
+      "Artículo 50. Actuaciones para la promoción del derecho "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-51",
+      "Artículo 51. Actuaciones para la promoción del derecho "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-52",
+      "Artículo 52. Actuaciones para la promoción del derecho "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-53",
+      "Artículo 53. Actuaciones para la promoción del derecho "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-54",
+      "Artículo 54. Actuaciones para la promoción del derecho "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-55",
+      "Artículo 55. Apoyos a las familias en el ejercicio de s"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-56",
+      "Artículo 56. Promoción del ejercicio positivo de la par"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-57",
+      "Artículo 57. Promoción de la coparentalidad y de la con"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-58",
+      "Artículo 58. Medidas orientadas a promover un nivel bás"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-59",
+      "Artículo 59. Medidas orientadas a promover el acceso a "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-60",
+      "Artículo 60. Medidas orientadas a promover la inclusión"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-63",
+      "Artículo 63. Sensibilización y concienciación."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-69",
+      "Artículo 69. Programas educativos para la promoción del"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-70",
+      "Artículo 70. Principios de actuación."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-71",
+      "Artículo 71. Sensibilización y concienciación."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-72",
+      "Artículo 72. Acceso a bienes y medios culturales."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-73",
+      "Artículo 73. Principios de actuación."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-74",
+      "Artículo 74. Sensibilización y concienciación."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-75",
+      "Artículo 75. Acceso a la actividad física y al deporte."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-76",
+      "Artículo 76. Deporte de competición."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-78",
+      "Artículo 78. Principios de actuación."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-79",
+      "Artículo 79. Sensibilización y concienciación."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-80",
+      "Artículo 80. Acceso a las actividades de ocio educativo"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-82",
+      "Artículo 82. Promoción de derechos en el ámbito laboral"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-84",
+      "Artículo 84. Actuaciones para la promoción del derecho "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-87",
+      "Artículo 87. Actuaciones en relación con la movilidad u"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-89",
+      "Artículo 89. Actuaciones de promoción del derecho a la "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-95",
+      "Artículo 95. Sensibilización y concienciación."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-96",
+      "Artículo 96. Actuaciones de promoción del derecho a las"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-102",
+      "Artículo 102. Limitaciones en el acceso a servicios."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-103",
+      "Artículo 103. Deber de prevención, detección y atención"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-104",
+      "Artículo 104. Prevención y detección de enfermedades y "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-109",
+      "Artículo 109. Prevención y detección de la obesidad."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-111",
+      "Artículo 111. Prevención y detección."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-114",
+      "Artículo 114. Atención sociosanitaria."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-116",
+      "Artículo 116. Prevención de accidentes."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-123",
+      "Artículo 123. Prestaciones y ayudas económicas."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-126",
+      "Artículo 126. Prevención y detección de la exclusión so"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-127",
+      "Artículo 127. Atención a personas menores a cargo de pe"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title6",
+      "art-128",
+      "Artículo 128. Estrategia integral contra la violencia h"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title6",
+      "art-130",
+      "Artículo 130. Principio de prioridad a la permanencia e"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title6",
+      "art-131",
+      "Artículo 131. Actuaciones generales de prevención de la"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title6",
+      "art-137",
+      "Artículo 137. Entidades, centros y organizaciones para "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title6",
+      "art-138",
+      "Artículo 138. Delegado o delegada de protección."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title6",
+      "art-140",
+      "Artículo 140. Derecho a una atención integral y acceso "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title6",
+      "art-142",
+      "Artículo 142. Protocolos sectoriales de actuación frent"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title6",
+      "art-144",
+      "Artículo 144. Actuaciones de los centros educativos."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title6",
+      "art-145",
+      "Artículo 145. Actuaciones en el ámbito de la actividad "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title6",
+      "art-152",
+      "Artículo 152. Actuaciones en el ámbito judicial."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-160",
+      "Artículo 160. Deber de corresponsabilidad en la prevenc"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-161",
+      "Artículo 161. Principios de actuación en relación con l"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-162",
+      "Artículo 162. Criterios de la actuación administrativa."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-180",
+      "Artículo 180. Solución de las discrepancias en la valor"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-188",
+      "Artículo 188. Indicadores de desamparo."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-222",
+      "Artículo 222. Preparación para la vida independiente."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title8",
+      "art-287",
+      "Artículo 287. Ejecución de medidas en el propio entorno"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title9",
+      "art-302",
+      "Artículo 302. Deber de cooperación y coordinación admin"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title9",
+      "art-303",
+      "Artículo 303. Órgano Interinstitucional e Intersectoria"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title9",
+      "art-305",
+      "Artículo 305. Garantía de participación."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title9",
+      "art-306",
+      "Artículo 306. Consejo Vasco para la Infancia y la Adole"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title10",
+      "art-308",
+      "Artículo 308. Sistema Vasco de Información sobre la Inf"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title10",
+      "art-309",
+      "Artículo 309. Calidad de la atención a la infancia y la"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title10",
+      "art-310",
+      "Artículo 310. Medidas para garantizar la calidad de la "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title10",
+      "art-311",
+      "Artículo 311. Especialización profesional a través de l"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title10",
+      "art-312",
+      "Artículo 312. Formación específica en materia de infanc"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title10",
+      "art-313",
+      "Artículo 313. Formación en el ámbito de la educación su"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title10",
+      "art-316",
+      "Artículo 316. Funciones."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title11",
+      "art-319",
+      "Artículo 319. Competencias del Gobierno Vasco."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title12",
+      "art-332",
+      "Artículo 332. Aplicación de las sanciones."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title12",
+      "art-335",
+      "Artículo 335. Procedimiento sancionador."
     ]
   ],
   "vall": [
@@ -48977,6 +50297,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-1991-2826",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación, denominación y sede."
     ]
   ],
   "valoran": [
@@ -49297,6 +50623,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-104",
       "Artículo 104. Carga y recarga de cartuchería por partic"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title2",
+      "art-13",
+      "Artículo 13. Conservación de los hábitats."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title9",
+      "art-73",
+      "Artículo 73. Infracciones leves."
     ]
   ],
   "vandalismo": [
@@ -50099,6 +51437,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación del artículo 2 del texto refu"
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-44",
+      "Artículo 44. Hecho imponible."
     ]
   ],
   "valedero": [
@@ -50187,6 +51531,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-7",
       "Artículo 7. Publicación de los originales."
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-9",
+      "Artículo 9. Características de las modalidades."
     ]
   ],
   "varaderos": [
@@ -50761,6 +52111,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-123",
       "Artículo 123. Modificación de la tasa por actividades d"
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-283",
+      "Artículo 283. Cuota tributaria de la tasa por inspecció"
     ]
   ],
   "valorizara": [
@@ -51131,6 +52487,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title3",
+      "art-33",
+      "Artículo 33. Consejo Autonómico de Participación de la "
     ]
   ],
   "vab": [
@@ -51165,6 +52527,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title11",
+      "art-157",
+      "Artículo 157. Unidades electorales."
     ]
   ],
   "valorables": [
@@ -51413,6 +52781,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-11-2",
       "Artículo 11 nonies. Deducción en la cuota íntegra auton"
+    ],
+    [
+      "BOE-A-2014-1368",
+      "title1",
+      "art-12-2",
+      "Artículo 12 nonies. Deducción por gastos derivados de c"
     ]
   ],
   "vaga": [
@@ -51643,6 +53017,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-27",
       "Artículo 27. El currículo."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-80",
+      "Artículo 80. Acceso a las actividades de ocio educativo"
     ]
   ],
   "vascos": [
@@ -51711,6 +53091,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-25",
       "Artículo 25. Normativa aplicable y exacción del Impuest"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title3",
+      "art-25",
+      "Artículo 25. Derecho a la igualdad y no discriminación."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title10",
+      "art-311",
+      "Artículo 311. Especialización profesional a través de l"
     ]
   ],
   "valija": [
@@ -51855,6 +53253,36 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title2",
+      "art-17",
+      "Artículo 17. Deber de comunicación cualificado."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-51",
+      "Artículo 51. Actuaciones para la promoción del derecho "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-63",
+      "Artículo 63. Sensibilización y concienciación."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title6",
+      "art-135",
+      "Artículo 135. Persona coordinadora de bienestar y prote"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title6",
+      "art-138",
+      "Artículo 138. Delegado o delegada de protección."
     ]
   ],
   "varela": [
@@ -52007,6 +53435,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-5",
       "Artículo 5. Actividades subvencionables."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-227",
+      "Artículo 227. Competencia para autorizar construcciones"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-233",
+      "Artículo 233. Actuaciones sujetas a licencia urbanístic"
+    ],
+    [
+      "BOE-A-2026-15683",
+      "title7",
+      "art-106",
+      "Artículo 106. Modificación del Decreto 178/2005, de 18 "
     ]
   ],
   "valiosa": [
@@ -52089,6 +53535,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2026-15683",
+      "title7",
+      "art-111",
+      "Artículo 111. Modificación del Decreto 81/2017, de 23 d"
+    ],
+    [
+      "BOE-A-2026-15683",
+      "title7",
+      "art-118",
+      "Artículo 118. Modificación de la Ley 5/2018, de 6 de ma"
     ]
   ],
   "vacas": [
@@ -52381,6 +53839,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-546-4",
       "Artículo 546-4. Distancia de árboles a vallas o balcone"
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title2",
+      "art-23",
+      "Artículo 23. Base imponible."
     ]
   ],
   "valvula": [
@@ -53093,6 +54557,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-55",
       "Artículo 55. Concepto."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title4",
+      "art-61",
+      "Artículo 61. Áreas naturales a incluir en la Red."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title6",
+      "art-91",
+      "Artículo 91. Catálogo de hábitats y elementos geomorfol"
     ]
   ],
   "vacunal": [
@@ -53763,6 +55239,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title11",
       "art-96",
       "Artículo 96. Instituciones consultivas."
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de actuación de los poderes públ"
     ]
   ],
   "valorase": [
@@ -54403,6 +55885,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-7",
       "Artículo 7. Instituciones consultivas y órganos asesore"
+    ],
+    [
+      "BOE-A-2021-1859",
+      "title3",
+      "art-112",
+      "Artículo 112."
     ]
   ],
   "valorizaran": [
@@ -54721,6 +56209,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-26",
+      "Artículo 26. Medios prohibidos de caza y de control de "
     ]
   ],
   "vandeadvokaat": [
@@ -54887,6 +56381,22 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-42",
       "Artículo 42. Distancias y emplazamientos."
+    ]
+  ],
+  "varroa": [
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-105",
+      "Artículo 105. Cuota tributaria."
+    ]
+  ],
+  "vascular": [
+    [
+      "BOE-A-2013-2253",
+      "title1",
+      "art-11",
+      "Artículo 11. Comités hospitalarios de transfusión."
     ]
   ]
 };

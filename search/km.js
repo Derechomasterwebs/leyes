@@ -219,6 +219,30 @@ window.BOE_SEARCH_SHARDS["km"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title3",
+      "art-12",
+      "Artículo 12. Zonas escasamente pobladas."
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title3",
+      "art-13",
+      "Artículo 13. Zonas en riesgo de despoblación."
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title3",
+      "art-14",
+      "Artículo 14. Zonas rurales intermedias."
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title3",
+      "art-15",
+      "Artículo 15. Zonas rurales periurbanas."
     ]
   ],
   "kmy": [

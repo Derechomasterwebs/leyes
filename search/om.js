@@ -2901,6 +2901,24 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title4",
       "art-140",
       "Artículo 140. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-13",
+      "Artículo 13. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-14",
+      "Artículo 14. Infracciones leves."
+    ],
+    [
+      "BOE-A-2017-1373",
+      "title4",
+      "art-48",
+      "Artículo 48. Infracciones en materia de transparencia."
     ]
   ],
   "omitido": [
@@ -3425,6 +3443,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title5",
       "art-103",
       "Artículo 103. Omisión de fiscalización."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title5",
+      "art-109",
+      "Artículo 109. Ejercicio del retracto."
     ]
   ],
   "omitida": [
@@ -3517,6 +3541,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title3",
       "art-68",
       "Artículo 68. Revisión de los Planes de Ordenación Urban"
+    ],
+    [
+      "BOE-A-2017-1373",
+      "title2",
+      "art-25",
+      "Artículo 25. Límites al derecho de acceso a la informac"
     ]
   ],
   "omite": [
@@ -3653,6 +3683,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title2",
       "art-14",
       "Artículo 14. Integración y coordinación con el procedim"
+    ],
+    [
+      "BOE-A-2017-1373",
+      "title2",
+      "art-25",
+      "Artículo 25. Límites al derecho de acceso a la informac"
     ]
   ],
   "omita": [
@@ -4139,6 +4175,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-109",
+      "Artículo 109. Prevención y detección de la obesidad."
     ]
   ],
   "omitira": [
@@ -4295,6 +4337,18 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title5",
       "art-184",
       "Artículo 184. Notificación al registro administrativo d"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-94",
+      "Artículo 94. Aprobación definitiva."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-98",
+      "Artículo 98. Procedimiento de aprobación de los Planes "
     ]
   ],
   "omitiesen": [
@@ -4493,6 +4547,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title3",
       "art-72",
       "Artículo 72. Responsabilidad de la entidad directora."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title8",
+      "art-112",
+      "Artículo 112. Responsabilidad en la comisión de infracc"
     ]
   ],
   "omisiva": [
@@ -4529,6 +4589,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title5",
       "art-209",
       "Artículo 209."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-218",
+      "Artículo 218. Ejercicio del retracto."
     ]
   ],
   "omitieren": [

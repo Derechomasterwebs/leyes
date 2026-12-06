@@ -547,6 +547,360 @@ window.BOE_SEARCH_SHARDS["lg"] = {
       "title2",
       "art-4",
       "Artículo 4. Determinación de las víctimas."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title10",
+      "art-134",
+      "Artículo 134. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title10",
+      "art-135",
+      "Artículo 135. Faltas graves."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title10",
+      "art-136",
+      "Artículo 136. Faltas leves."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title2",
+      "art-4",
+      "Artículo 4. Transversalidad de la actuación de los pode"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title2",
+      "art-6",
+      "Artículo 6. Deber de protección."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title2",
+      "art-8",
+      "Artículo 8. Formación del personal al servicio de las A"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title2",
+      "art-9",
+      "Artículo 9. Contratación pública."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title2",
+      "art-10",
+      "Artículo 10. Subvenciones."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title2",
+      "art-12",
+      "Artículo 12. Conseyu de Participación LGTBI."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-13",
+      "Artículo 13. Estrategia autonómica para la igualdad de "
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-14",
+      "Artículo 14. Adaptación de los formularios administrati"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-15",
+      "Artículo 15. Estadísticas y estudios."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-16",
+      "Artículo 16. Medidas de acción positiva."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-17",
+      "Artículo 17. Participación de las personas LGTBI y sus "
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-18",
+      "Artículo 18. Visibilización."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-19",
+      "Artículo 19. Garantía de los derechos de las personas L"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-21",
+      "Artículo 21. Objetivos de la educación y derechos de la"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-22",
+      "Artículo 22. Abandono escolar."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-23",
+      "Artículo 23. Educación no formal."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-27",
+      "Artículo 27. Derecho a la igualdad y la no discriminaci"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-28",
+      "Artículo 28. Derecho a la integridad física y moral."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-31",
+      "Artículo 31. Promoción de los derechos de las personas "
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-32",
+      "Artículo 32. Pruebas de acceso a los cuerpos docentes y"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-33",
+      "Artículo 33. Formación inicial y permanente del profeso"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-34",
+      "Artículo 34. Obligaciones relativas al desarrollo del c"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-35",
+      "Artículo 35. Selección de materiales."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-37",
+      "Artículo 37. Obligaciones relativas al Servicio de Insp"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-38",
+      "Artículo 38. Obligaciones del personal docente y no doc"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-39",
+      "Artículo 39. Obligaciones de los equipos directivos."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-40",
+      "Artículo 40. Garantía de los derechos en el ámbito univ"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-41",
+      "Artículo 41. Obligaciones de la administración universi"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-42",
+      "Artículo 42. Formación y docencia en la Universidad de "
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-43",
+      "Artículo 43. Investigación en la Universidad de Oviedo."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-44",
+      "Artículo 44. Cátedra Interdisciplinar de la Diversidad "
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-45",
+      "Artículo 45. Garantía de los derechos de las personas L"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-46",
+      "Artículo 46. Transversalidad."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-47",
+      "Artículo 47. Prohibición de terapias de conversión."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-51",
+      "Artículo 51. Derecho a la salud sexual y reproductiva."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-52",
+      "Artículo 52. Derecho al asesoramiento."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-53",
+      "Artículo 53. Derecho a los tratamientos ofertados en la"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-57",
+      "Artículo 57. Derecho de participación."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-58",
+      "Artículo 58. Obligaciones relativas a la formación espe"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-59",
+      "Artículo 59. Obligaciones relativas a la salud sexual."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-60",
+      "Artículo 60. Evaluación e investigación."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-61",
+      "Artículo 61. Prevención del suicidio."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-64",
+      "Artículo 64. Atención prioritaria en las políticas de e"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-65",
+      "Artículo 65. Empleo público."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-66",
+      "Artículo 66. Derecho a la no discriminación e igualdad "
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-67",
+      "Artículo 67. Planes LGTBI en el empleo público."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-68",
+      "Artículo 68. Igualdad de trato y de oportunidades de la"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-70",
+      "Artículo 70. Medidas planificadas y recursos para la ig"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-71",
+      "Artículo 71. Protocolo de actuación para la atención de"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-72",
+      "Artículo 72. Planes para la cultura, ocio, turismo y de"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-73",
+      "Artículo 73. Apoyo a iniciativas de promoción de la igu"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-74",
+      "Artículo 74. Premios, distinciones, subvenciones y equi"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-75",
+      "Artículo 75. Igualdad de trato."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-76",
+      "Artículo 76. Fondos documentales LGTBI."
     ]
   ],
   "lgtbifobia": [

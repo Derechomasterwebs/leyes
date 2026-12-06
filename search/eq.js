@@ -5845,6 +5845,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-30",
       "Artículo 30. Bonificación en la cuota en las adquisicio"
+    ],
+    [
+      "BOE-A-2009-13567",
+      "title4",
+      "art-21",
+      "Artículo 21. Funciones del Centro de Mediación de Catal"
+    ],
+    [
+      "BOE-A-2014-1368",
+      "title2",
+      "art-39",
+      "Artículo 39. Plazo de presentación de autoliquidaciones"
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "equidad": [
@@ -7041,6 +7059,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title15",
       "art-238",
       "Artículo 238. Modificación de la Ley 16/2015 en relació"
+    ],
+    [
+      "BOE-A-2012-10756",
+      "title1",
+      "art-15",
+      "Artículo 15. Exención de guardias para mayores de 55 añ"
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-32",
+      "Artículo 32. Representación."
     ]
   ],
   "eqar": [
@@ -8445,6 +8475,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-27",
       "Artículo 27. Reducción en las donaciones de participaci"
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title7",
+      "art-86",
+      "Artículo 86. Retribuciones del personal destinado en el"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-95",
+      "Artículo 95. Protección de las familias e infancias LGT"
     ]
   ],
   "equivalentes": [
@@ -9667,6 +9709,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-56",
       "Artículo 56. Modificación del artículo 70 de la Ley 11/"
+    ],
+    [
+      "BOE-A-2012-10756",
+      "title1",
+      "art-20",
+      "Artículo 20. Complemento por incapacidad temporal."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-198",
+      "Artículo 198. Contenido del derecho de realojo y de ret"
+    ],
+    [
+      "BOE-A-2021-1859",
+      "title1",
+      "art-33",
+      "Artículo 33. Impuesto sobre viviendas vacías."
     ]
   ],
   "equipajes": [
@@ -11731,6 +11791,36 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-64",
       "Artículo 64. Formación y promoción de la carrera docent"
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title4",
+      "art-21",
+      "Artículo 21. Contratación del sector público."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-52",
+      "Artículo 52. Derecho al asesoramiento."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-9",
+      "Artículo 9. Principios rectores."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades y atribuciones de la actividad "
+    ],
+    [
+      "BOE-A-2012-877",
+      "title5",
+      "art-115",
+      "Artículo 115. Interés público de la cooperación. Princi"
     ]
   ],
   "equilibrio": [
@@ -12707,6 +12797,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-427-38",
       "Artículo 427-38. Extinción de los legados."
+    ],
+    [
+      "BOE-A-2006-3158",
+      "title3",
+      "art-25",
+      "Artículo 25. Prohibición de coincidencia."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title9",
+      "art-117",
+      "Artículo 117. Expectativa de destino."
     ]
   ],
   "equipararan": [
@@ -13183,6 +13285,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title7",
       "art-97",
       "Artículo 97. Infracciones."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-283",
+      "Artículo 283. Cuota tributaria de la tasa por inspecció"
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-285",
+      "Artículo 285. Costes por suplidos."
     ]
   ],
   "equitativo": [
@@ -13821,6 +13935,54 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-41",
       "Artículo 41. Líneas de acción institucional para atende"
+    ],
+    [
+      "BOE-A-2009-13567",
+      "title4",
+      "art-25",
+      "Artículo 25. Los registros de personas mediadoras."
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de actuación de los poderes públ"
+    ],
+    [
+      "BOE-A-2020-12882",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title5",
+      "art-70",
+      "Artículo 70. Fomento de las energías renovables en el m"
+    ],
+    [
+      "BOE-A-2006-3158",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title3",
+      "art-40",
+      "Artículo 40. Deberes en el suelo urbano."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title3",
+      "art-44",
+      "Artículo 44. Deberes en el suelo urbanizable."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title3",
+      "art-102",
+      "Artículo 102. Régimen jurídico."
     ]
   ],
   "equiparada": [
@@ -13883,6 +14045,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-332-9",
       "Artículo 332-9. Conflicto de intereses y autocontrataci"
+    ],
+    [
+      "BOE-A-2014-1368",
+      "title1",
+      "art-2-bis",
+      "Artículo 2 bis. Deducción por familia monoparental."
     ]
   ],
   "equipararse": [
@@ -16033,6 +16201,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito, alcance y domicilio."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title2",
+      "art-13",
+      "Artículo 13. Objeto, funciones, contenido, documentació"
     ]
   ],
   "equilibrar": [
@@ -16221,6 +16395,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-117",
       "Artículo 117. Modulación de la cuota líquida de las tas"
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title4",
+      "art-28",
+      "Artículo 28. Universidades e investigación."
     ]
   ],
   "equitativos": [
@@ -16899,6 +17079,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-8",
       "Artículo 8. Supuestos especiales por motivos urbanístic"
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-44",
+      "Artículo 44. Tipo impositivo general en la modalidad de"
     ]
   ],
   "equiparadas": [
@@ -17055,6 +17241,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-50",
       "Artículo 50. Funciones de los planes especiales."
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title5",
+      "art-51",
+      "Artículo 51. Apoyo al sector agrícola, ganadero y fores"
     ]
   ],
   "equipaje": [
@@ -17459,6 +17651,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-25",
       "Artículo 25. Derechos y deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-32",
+      "Artículo 32. Deducciones autonómicas a aplicar sobre la"
     ]
   ],
   "equipan": [
@@ -17919,6 +18117,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-21",
       "Artículo 21. Prestaciones económicas complementarias a "
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title4",
+      "art-30",
+      "Artículo 30. Deportes."
     ]
   ],
   "eqf": [
@@ -18345,6 +18549,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-13",
       "Artículo 13. Actividades de promoción."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title7",
+      "art-270",
+      "Artículo 270. Infracciones graves."
     ]
   ],
   "equavet": [
@@ -18471,6 +18681,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-52",
       "Artículo 52. Determinación de los conceptos en la aplic"
+    ],
+    [
+      "BOE-A-2014-1368",
+      "title1",
+      "art-18",
+      "Artículo 18. Normas para la aplicación de las bonificac"
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-32",
+      "Artículo 32. Deducciones autonómicas a aplicar sobre la"
     ]
   ],
   "equino": [
@@ -18659,6 +18881,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-123",
       "Artículo 123. Modificación de la tasa por actividades d"
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-101",
+      "Artículo 101. Cuota tributaria."
     ]
   ],
   "equilibrios": [
@@ -18721,6 +18949,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores del Decreto-ley."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title5",
+      "art-63",
+      "Artículo 63. Principios generales."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title5",
+      "art-72",
+      "Artículo 72. Protección de las especies autóctonas fren"
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title4",
+      "art-57",
+      "Artículo 57. Marco y criterios de protección."
     ]
   ],
   "equivalga": [
@@ -18871,6 +19117,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-118",
       "Artículo 118. Polígonos de actuación urbanística."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-209",
+      "Artículo 209. Derechos de las personas menores de edad "
     ]
   ],
   "equivalen": [
@@ -18957,6 +19209,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-21",
       "Artículo 21. Naturaleza."
+    ],
+    [
+      "BOE-A-2012-14979",
+      "title2",
+      "art-7",
+      "Artículo 7. Medios personales y materiales."
     ]
   ],
   "equinoccial": [
@@ -19403,6 +19661,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-46",
+      "Artículo 46. Supuestos de no sujeción y exenciones."
     ]
   ],
   "equiparse": [
@@ -19919,6 +20183,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-98",
       "Artículo 98. Modificación de la tasa por la gestión téc"
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-280",
+      "Artículo 280. Hecho imponible."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-283",
+      "Artículo 283. Cuota tributaria de la tasa por inspecció"
     ]
   ],
   "equidistribucion": [
@@ -20089,6 +20365,156 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-7",
       "Artículo 7. Urbanización de las parcelas objeto de las "
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title3",
+      "art-38",
+      "Artículo 38. Actuaciones en el suelo urbano."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title3",
+      "art-39",
+      "Artículo 39. Derechos en el suelo urbano."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title3",
+      "art-40",
+      "Artículo 40. Deberes en el suelo urbano."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title3",
+      "art-43",
+      "Artículo 43. Derechos en el suelo urbanizable."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title3",
+      "art-44",
+      "Artículo 44. Deberes en el suelo urbanizable."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-68",
+      "Artículo 68. Determinaciones mínimas del Plan General."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-70",
+      "Artículo 70. Determinaciones en suelo urbano."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-71",
+      "Artículo 71. Determinaciones en suelo urbanizable."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-75",
+      "Artículo 75. Objeto del Plan Parcial."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-76",
+      "Artículo 76. Determinaciones de los Planes Parciales."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-128",
+      "Artículo 128. Aprovechamiento medio."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-129",
+      "Artículo 129. Aprovechamiento privado."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-130",
+      "Artículo 130. Diferencias de aprovechamiento entre Unid"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-141",
+      "Artículo 141. Reglas de la reparcelación."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-156",
+      "Artículo 156. Actuaciones integradas."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-198",
+      "Artículo 198. Contenido del derecho de realojo y de ret"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-42",
+      "Artículo 42. Determinaciones de los planes de ordenació"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-45",
+      "Artículo 45. Planes especiales."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title4",
+      "art-72",
+      "Artículo 72. Ámbitos de las actuaciones."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title4",
+      "art-74",
+      "Artículo 74. Obtención de terrenos."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title4",
+      "art-78",
+      "Artículo 78. La reparcelación."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title4",
+      "art-80",
+      "Artículo 80. Proyecto de reparcelación."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title4",
+      "art-81",
+      "Artículo 81. Efectos del proyecto de reparcelación."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title4",
+      "art-82",
+      "Artículo 82. Inscripción en el Registro de la Propiedad"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title6",
+      "art-118",
+      "Artículo 118. Tramitación y adjudicación de programas d"
     ]
   ],
   "equitativamente": [
@@ -20319,6 +20745,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-11",
       "Artículo 11. Participación social y gestión pública."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-139",
+      "Artículo 139. Concepto de reparcelación."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title2",
+      "art-29",
+      "Artículo 29. Deberes de las personas propietarias de su"
     ]
   ],
   "equitacion": [
@@ -21249,6 +21687,14 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-5",
       "Artículo 5. Objetivos en el ámbito del desarrollo rural"
+    ]
+  ],
+  "equidistribuir": [
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-150",
+      "Artículo 150. Actuaciones aisladas en el suelo urbano."
     ]
   ]
 };

@@ -7049,6 +7049,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-33",
       "Artículo 33. La formación profesional."
+    ],
+    [
+      "BOE-A-2012-14979",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos de los medios personales."
     ]
   ],
   "ecologia": [
@@ -7105,6 +7111,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-612-8",
       "Artículo 612-8. Deducción por donaciones a determinadas"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-83",
+      "Artículo 83. Sensibilización y concienciación."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-104",
+      "Artículo 104. Prevención y detección de enfermedades y "
     ]
   ],
   "ecosistemas": [
@@ -8727,6 +8745,42 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del texto refundido de la legi"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-42",
+      "Artículo 42. Terrenos cinegéticos en Áreas Protegidas."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title4",
+      "art-58",
+      "Artículo 58. Planes de gestión de Zonas Sensibles."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title4",
+      "art-61",
+      "Artículo 61. Áreas naturales a incluir en la Red."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades y atribuciones de la actividad "
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title3",
+      "art-56-ter",
+      "Artículo 56 ter. Medidas de conservación."
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title4",
+      "art-57",
+      "Artículo 57. Marco y criterios de protección."
     ]
   ],
   "ecologicos": [
@@ -9711,6 +9765,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-9",
       "Artículo 9. Definición del buen estado ambiental."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title2",
+      "art-28",
+      "Artículo 28. Garantía del derecho al medio ambiente sal"
     ]
   ],
   "eclesiasticas": [
@@ -9869,6 +9929,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title8",
       "art-118",
       "Artículo 118. Política de museos."
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title3",
+      "art-25",
+      "Artículo 25. Subastas y transmisiones de la propiedad."
     ]
   ],
   "eclesiastica": [
@@ -11183,6 +11249,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-30",
       "Artículo 30. Composición y régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title1",
+      "art-6",
+      "Artículo 6. Consejo Asesor de Medio Ambiente."
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title3",
+      "art-33",
+      "Artículo 33. Declaración de los Espacios Naturales Prot"
     ]
   ],
   "ecodiseno": [
@@ -11645,6 +11723,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title5",
+      "art-54",
+      "Artículo 54. Puesta en valor de los servicios de los ec"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios inspiradores y fines de la orden"
     ]
   ],
   "ecoinnovacion": [
@@ -12631,6 +12721,48 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title10",
       "art-195",
       "Artículo 195. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y siglas."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title2",
+      "art-9",
+      "Artículo 9. Autorización de actuaciones que supongan da"
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title8",
+      "art-109",
+      "Artículo 109. Infracciones graves."
+    ],
+    [
+      "BOE-A-2026-15683",
+      "title1",
+      "art-23",
+      "Artículo 23. Colaboración de la Comunitat Valenciana en"
+    ],
+    [
+      "BOE-A-2026-15683",
+      "title1",
+      "art-24",
+      "Artículo 24. De las empresas emergentes de la Comunitat"
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title4",
+      "art-57",
+      "Artículo 57. Marco y criterios de protección."
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title5",
+      "art-66",
+      "Artículo 66. Infracciones."
     ]
   ],
   "ecr": [
@@ -15605,6 +15737,108 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title5",
       "art-52",
       "Artículo 52. Recursos y reclamaciones."
+    ]
+  ],
+  "ecn": [
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-105",
+      "Artículo 105. Cuota tributaria."
+    ]
+  ],
+  "ecac": [
+    [
+      "BOE-A-2015-6877",
+      "title10",
+      "art-88",
+      "Artículo 88. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title10",
+      "art-89",
+      "Artículo 89. Funciones."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title10",
+      "art-90",
+      "Artículo 90. Requisitos para la autorización."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title10",
+      "art-91",
+      "Artículo 91. Autorización e inscripción en el Registro."
+    ]
+  ],
+  "ecologista": [
+    [
+      "BOE-A-1999-16378",
+      "title7",
+      "art-101",
+      "Artículo 101. Asociaciones cuyo objeto sea la conservac"
+    ]
+  ],
+  "eclipsados": [
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-113",
+      "Artículo 113. Atención sanitaria a personas menores con"
+    ]
+  ],
+  "eclipsador": [
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-114",
+      "Artículo 114. Atención sociosanitaria."
+    ]
+  ],
+  "ecuv": [
+    [
+      "BOE-A-2021-1859",
+      "title1",
+      "art-28",
+      "Artículo 28."
+    ]
+  ],
+  "ecoculturales": [
+    [
+      "BOE-A-1998-20256",
+      "title3",
+      "art-16",
+      "Artículo 16. Tipología."
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title3",
+      "art-26",
+      "Artículo 26. Corredores Ecoculturales."
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title3",
+      "art-39",
+      "Artículo 39. Otros órganos de gestión."
+    ]
+  ],
+  "ecoitinerarios": [
+    [
+      "BOE-A-1998-20256",
+      "title3",
+      "art-26",
+      "Artículo 26. Corredores Ecoculturales."
+    ]
+  ],
+  "ecocultural": [
+    [
+      "BOE-A-1998-20256",
+      "title3",
+      "art-55",
+      "Artículo 55. Planes Especiales."
     ]
   ]
 };

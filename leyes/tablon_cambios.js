@@ -1,7 +1,7 @@
 // Tablón cronológico de cambios normativos consolidados.
 window.BOE_TABLON_CAMBIOS = {
-  "generado": "2026-12-06T02:32:15.461773+00:00",
-  "total": 83,
+  "generado": "2026-12-06T03:02:52.106588+00:00",
+  "total": 87,
   "entradas": [
     {
       "fecha": "2026-12-03",
@@ -4253,6 +4253,456 @@ window.BOE_TABLON_CAMBIOS = {
     },
     {
       "fecha": "2026-11-06",
+      "idBoe": "BOE-A-2026-23274",
+      "titulo": "Ley 3/2026, de 8 de octubre, por la que se regulan los Bienes de Interés Turístico de la Región de Murcia y se modifica la Ley 12/2013, de 20 de diciembre, de Turismo de la Región de Murcia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "estado": "Nueva",
+      "proximaVigencia": "",
+      "articulosAfectados": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-23274 (vigencia 2026-11-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definición.",
+          "nota": "Ref. BOE-A-2026-23274 (vigencia 2026-11-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Compatibilidad con otras declaraciones.",
+          "nota": "Ref. BOE-A-2026-23274 (vigencia 2026-11-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Clasificación de Bienes de Interés Turístico.",
+          "nota": "Ref. BOE-A-2026-23274 (vigencia 2026-11-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Competencia.",
+          "nota": "Ref. BOE-A-2026-23274 (vigencia 2026-11-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Requisitos.",
+          "nota": "Ref. BOE-A-2026-23274 (vigencia 2026-11-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Acreditación de los requisitos.",
+          "nota": "Ref. BOE-A-2026-23274 (vigencia 2026-11-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Efectos de la declaración.",
+          "nota": "Ref. BOE-A-2026-23274 (vigencia 2026-11-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Libro Registro.",
+          "nota": "Ref. BOE-A-2026-23274 (vigencia 2026-11-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Publicidad y transparencia.",
+          "nota": "Ref. BOE-A-2026-23274 (vigencia 2026-11-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Inicio.",
+          "nota": "Ref. BOE-A-2026-23274 (vigencia 2026-11-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Instrucción del procedimiento.",
+          "nota": "Ref. BOE-A-2026-23274 (vigencia 2026-11-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Resolución.",
+          "nota": "Ref. BOE-A-2026-23274 (vigencia 2026-11-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Inicio.",
+          "nota": "Ref. BOE-A-2026-23274 (vigencia 2026-11-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Instrucción del procedimiento.",
+          "nota": "Ref. BOE-A-2026-23274 (vigencia 2026-11-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Resolución.",
+          "nota": "Ref. BOE-A-2026-23274 (vigencia 2026-11-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Causas de revocación.",
+          "nota": "Ref. BOE-A-2026-23274 (vigencia 2026-11-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Iniciación e instrucción del procedimiento.",
+          "nota": "Ref. BOE-A-2026-23274 (vigencia 2026-11-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Resolución y efectos de la revocación.",
+          "nota": "Ref. BOE-A-2026-23274 (vigencia 2026-11-04)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-23274/indice.js"
+    },
+    {
+      "fecha": "2026-11-06",
+      "idBoe": "BOE-A-2026-23272",
+      "titulo": "Ley del Principado de Asturias 8/2026, de 15 de octubre, de Infancia y Adolescencia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "estado": "Nueva",
+      "proximaVigencia": "",
+      "articulosAfectados": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-23272 (vigencia 2026-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2026-23272 (vigencia 2026-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principios rectores.",
+          "nota": "Ref. BOE-A-2026-23272 (vigencia 2026-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Planificación de recursos y evaluación de resultados.",
+          "nota": "Ref. BOE-A-2026-23272 (vigencia 2026-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Plan Estratégico de Atención a la Infancia y la Adolescencia del Principado de Asturias.",
+          "nota": "Ref. BOE-A-2026-23272 (vigencia 2026-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Informes de impacto en la infancia y la adolescencia.",
+          "nota": "Ref. BOE-A-2026-23272 (vigencia 2026-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Observatorio de la Infancia y la Adolescencia del Principado de Asturias.",
+          "nota": "Ref. BOE-A-2026-23272 (vigencia 2026-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Sistema integrado de información en materia de infancia y adolescencia.",
+          "nota": "Ref. BOE-A-2026-23272 (vigencia 2026-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Garantía del ejercicio de los derechos.",
+          "nota": "Ref. BOE-A-2026-23272 (vigencia 2026-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Medidas para facilitar la efectividad de los derechos.",
+          "nota": "Ref. BOE-A-2026-23272 (vigencia 2026-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Aplicación de los límites a los derechos.",
+          "nota": "Ref. BOE-A-2026-23272 (vigencia 2026-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Garantía del derecho a la igualdad y a la no discriminación.",
+          "nota": "Ref. BOE-A-2026-23272 (vigencia 2026-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Garantía del derecho a la identidad, al nombre, a la nacionalidad y a conocer los orígenes.",
+          "nota": "Ref. BOE-A-2026-23272 (vigencia 2026-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Garantía del derecho a la vida y a la integridad física y moral.",
+          "nota": "Ref. BOE-A-2026-23272 (vigencia 2026-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Garantía del derecho al honor, a la intimidad, a la propia imagen y a la protección de datos de carácter personal.",
+          "nota": "Ref. BOE-A-2026-23272 (vigencia 2026-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Garantía del derecho a la libertad ideológica, de conciencia y de religión.",
+          "nota": "Ref. BOE-A-2026-23272 (vigencia 2026-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Garantía del derecho a la libertad personal y de circulación.",
+          "nota": "Ref. BOE-A-2026-23272 (vigencia 2026-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Garantía del derecho a la libertad de expresión y libertad de información.",
+          "nota": "Ref. BOE-A-2026-23272 (vigencia 2026-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Derecho al desarrollo de la competencia digital y la ciudadanía digital, y al uso responsable y seguro de internet.",
+          "nota": "Ref. BOE-A-2026-23272 (vigencia 2026-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Garantía de los derechos de asociación y reunión.",
+          "nota": "Ref. BOE-A-2026-23272 (vigencia 2026-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Garantía de los derechos de participación ciudadana.",
+          "nota": "Ref. BOE-A-2026-23272 (vigencia 2026-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Garantía del derecho de la persona menor de edad a ser oída y escuchada.",
+          "nota": "Ref. BOE-A-2026-23272 (vigencia 2026-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Derecho al desarrollo y al crecimiento en el seno de una familia.",
+          "nota": "Ref. BOE-A-2026-23272 (vigencia 2026-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Garantía del derecho a un nivel básico de bienestar y a la integración social.",
+          "nota": "Ref. BOE-A-2026-23272 (vigencia 2026-11-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Garantía del derecho a la educación y a la atención educativa.",
+          "nota": "Ref. BOE-A-2026-23272 (vigencia 2026-11-23)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-23272/indice.js"
+    },
+    {
+      "fecha": "2026-11-06",
+      "idBoe": "BOE-A-2026-23271",
+      "titulo": "Ley del Principado de Asturias 7/2026, de 15 de octubre, para la erradicación de la discriminación y para la igualdad real y efectiva de derechos de las personas lesbianas, gais, trans, bisexuales e intersexuales y de sus familias.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "estado": "Nueva",
+      "proximaVigencia": "2026-12-23",
+      "articulosAfectados": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-23271 (vigencia 2026-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito subjetivo de aplicación.",
+          "nota": "Ref. BOE-A-2026-23271 (vigencia 2026-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Ref. BOE-A-2026-23271 (vigencia 2026-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Transversalidad de la actuación de los poderes públicos.",
+          "nota": "Ref. BOE-A-2026-23271 (vigencia 2026-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Coordinación y cooperación de la actuación administrativa.",
+          "nota": "Ref. BOE-A-2026-23271 (vigencia 2026-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Deber de protección.",
+          "nota": "Ref. BOE-A-2026-23271 (vigencia 2026-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Trato respetuoso de la diversidad sexual personal y familiar y expresión de género.",
+          "nota": "Ref. BOE-A-2026-23271 (vigencia 2026-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Formación del personal al servicio de las Administraciones públicas.",
+          "nota": "Ref. BOE-A-2026-23271 (vigencia 2026-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Contratación pública.",
+          "nota": "Ref. BOE-A-2026-23271 (vigencia 2026-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Subvenciones.",
+          "nota": "Ref. BOE-A-2026-23271 (vigencia 2026-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Divulgación y sensibilización.",
+          "nota": "Ref. BOE-A-2026-23271 (vigencia 2026-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Conseyu de Participación LGTBI.",
+          "nota": "Ref. BOE-A-2026-23271 (vigencia 2026-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Estrategia autonómica para la igualdad de trato y no discriminación de las personas LGTBI.",
+          "nota": "Ref. BOE-A-2026-23271 (vigencia 2026-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Adaptación de los formularios administrativos.",
+          "nota": "Ref. BOE-A-2026-23271 (vigencia 2026-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Estadísticas y estudios.",
+          "nota": "Ref. BOE-A-2026-23271 (vigencia 2026-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Medidas de acción positiva.",
+          "nota": "Ref. BOE-A-2026-23271 (vigencia 2026-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Participación de las personas LGTBI y sus familias.",
+          "nota": "Ref. BOE-A-2026-23271 (vigencia 2026-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Visibilización.",
+          "nota": "Ref. BOE-A-2026-23271 (vigencia 2026-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Garantía de los derechos de las personas LGTBI.",
+          "nota": "Ref. BOE-A-2026-23271 (vigencia 2026-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Interés superior de las personas menores de edad.",
+          "nota": "Ref. BOE-A-2026-23271 (vigencia 2026-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Objetivos de la educación y derechos de las personas LGTBI.",
+          "nota": "Ref. BOE-A-2026-23271 (vigencia 2026-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Abandono escolar.",
+          "nota": "Ref. BOE-A-2026-23271 (vigencia 2026-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Educación no formal.",
+          "nota": "Ref. BOE-A-2026-23271 (vigencia 2026-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Derecho a la identidad personal y a la protección de datos.",
+          "nota": "Ref. BOE-A-2026-23271 (vigencia 2026-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Derecho a la elección de uniforme.",
+          "nota": "Ref. BOE-A-2026-23271 (vigencia 2026-12-23)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-23271/indice.js"
+    },
+    {
+      "fecha": "2026-11-06",
       "idBoe": "BOE-A-2026-23267",
       "titulo": "Real Decreto 952/2026, de 4 de noviembre, por el que se regula el registro y las condiciones de autorización, fabricación, comercialización y uso de biocidas.",
       "rango": "Real Decreto",
@@ -7538,6 +7988,168 @@ window.BOE_TABLON_CAMBIOS = {
         }
       ],
       "indiceScript": "leyes/BOE-A-2026-16011/indice.js"
+    },
+    {
+      "fecha": "2026-07-18",
+      "idBoe": "BOE-A-2026-15683",
+      "titulo": "Ley 3/2026, de 29 de junio, de la Generalitat, de medidas urgentes frente a la hiperregulación, la agilización de procedimientos y la garantía de la unidad de mercado.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "estado": "Nueva",
+      "proximaVigencia": "",
+      "articulosAfectados": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto del capítulo.",
+          "nota": "Ref. BOE-A-2026-15683 (vigencia 2026-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2026-15683 (vigencia 2026-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Evaluación ex ante y ex post del impacto regulatorio.",
+          "nota": "Ref. BOE-A-2026-15683 (vigencia 2026-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Estabilidad normativa.",
+          "nota": "Ref. BOE-A-2026-15683 (vigencia 2026-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Simplificación normativa.",
+          "nota": "Ref. BOE-A-2026-15683 (vigencia 2026-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Lenguaje claro.",
+          "nota": "Ref. BOE-A-2026-15683 (vigencia 2026-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Regulación directamente aplicable.",
+          "nota": "Ref. BOE-A-2026-15683 (vigencia 2026-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Revisión sistemática mediante inteligencia artificial y análisis de datos.",
+          "nota": "Ref. BOE-A-2026-15683 (vigencia 2026-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Buzón en materia regulatoria.",
+          "nota": "Ref. BOE-A-2026-15683 (vigencia 2026-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Cuadro de mando público de carga normativa.",
+          "nota": "Ref. BOE-A-2026-15683 (vigencia 2026-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Rendición de cuentas sobre carga regulatoria.",
+          "nota": "Ref. BOE-A-2026-15683 (vigencia 2026-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Entornos de experimentación regulatoria.",
+          "nota": "Ref. BOE-A-2026-15683 (vigencia 2026-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Personal funcionario habilitado.",
+          "nota": "Ref. BOE-A-2026-15683 (vigencia 2026-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Precarga de datos en los formularios electrónicos.",
+          "nota": "Ref. BOE-A-2026-15683 (vigencia 2026-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Inexigibilidad de licencia.",
+          "nota": "Ref. BOE-A-2026-15683 (vigencia 2026-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Objeto.",
+          "nota": "Ref. BOE-A-2026-15683 (vigencia 2026-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2026-15683 (vigencia 2026-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Régimen de actuación de las administraciones públicas valencianas.",
+          "nota": "Ref. BOE-A-2026-15683 (vigencia 2026-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Actuaciones que limitan las libertades de establecimiento y de circulación.",
+          "nota": "Ref. BOE-A-2026-15683 (vigencia 2026-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Eficacia extraterritorial.",
+          "nota": "Ref. BOE-A-2026-15683 (vigencia 2026-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Excepciones.",
+          "nota": "Ref. BOE-A-2026-15683 (vigencia 2026-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Promoción de la unidad de mercado.",
+          "nota": "Ref. BOE-A-2026-15683 (vigencia 2026-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Colaboración de la Comunitat Valenciana en la certificación de las empresas emergentes.",
+          "nota": "Ref. BOE-A-2026-15683 (vigencia 2026-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. De las empresas emergentes de la Comunitat Valenciana y de las empresas emergentes basadas en el conocimiento de la Comunitat Valenciana.",
+          "nota": "Ref. BOE-A-2026-15683 (vigencia 2026-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Startups de estudiantes.",
+          "nota": "Ref. BOE-A-2026-15683 (vigencia 2026-07-03)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-15683/indice.js"
     },
     {
       "fecha": "2026-07-17",

@@ -3993,6 +3993,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-40",
       "Artículo 40. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title4",
+      "art-48",
+      "Artículo 48. Selección del personal funcionario interin"
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title4",
+      "art-54",
+      "Artículo 54. Adjudicación de puestos de trabajo al pers"
     ]
   ],
   "ofrecer": [
@@ -6467,6 +6479,96 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-60",
       "Artículo 60. Obsequios."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-39",
+      "Artículo 39. De los cotos sociales de caza."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-99",
+      "Artículo 99. Limitaciones en relación con las publicaci"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-216",
+      "Artículo 216. Delegación de guarda para estancias con f"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-257",
+      "Artículo 257. Ofrecimiento para la adopción."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-259",
+      "Artículo 259. Requisitos de idoneidad."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-260",
+      "Artículo 260. Declaración de idoneidad."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-261",
+      "Artículo 261. Vigencia de la declaración de idoneidad."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-262",
+      "Artículo 262. Selección de las familias adoptantes."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-263",
+      "Artículo 263. Propuesta de adopción."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-264",
+      "Artículo 264. Propuesta de adopción sin ofrecimiento pr"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-273",
+      "Artículo 273. Organismos de intermediación en adopción "
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-109",
+      "Artículo 109. Ofrecimiento para la adopción."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title1",
+      "art-6",
+      "Artículo 6. Protección de los menores."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-20",
+      "Artículo 20. Limitaciones a la promoción."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title3",
+      "art-90",
+      "Artículo 90. Trabajo por cuenta ajena y sucesión de emp"
     ]
   ],
   "oficiales": [
@@ -10719,6 +10821,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-130",
       "Artículo 130. Campañas informativas y actividades de di"
+    ],
+    [
+      "BOE-A-2003-990",
+      "title3",
+      "art-9",
+      "Artículo 9. Competencias de las administraciones públic"
+    ],
+    [
+      "BOE-A-2011-2752",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos de las personas usuarias de servic"
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title4",
+      "art-54",
+      "Artículo 54. Adjudicación de puestos de trabajo al pers"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-53",
+      "Artículo 53. Derecho a los tratamientos ofertados en la"
     ]
   ],
   "oficina": [
@@ -12923,6 +13049,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-39",
       "Artículo 39. Programación anual de enseñanzas y pruebas"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-69",
+      "Artículo 69. Programas educativos para la promoción del"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-222",
+      "Artículo 222. Preparación para la vida independiente."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-257",
+      "Artículo 257. Ofrecimiento para la adopción."
     ]
   ],
   "ofertadas": [
@@ -13579,6 +13723,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-58",
       "Artículo 58. Requisitos en materia de consumo para las "
+    ],
+    [
+      "BOE-A-2001-3896",
+      "title5",
+      "art-20",
+      "Artículo 20. Prestaciones."
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title4",
+      "art-36",
+      "Artículo 36. Garantía en la atención primaria y servici"
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title3",
+      "art-19",
+      "Artículo 19. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title4",
+      "art-41",
+      "Artículo 41. Reserva de plazas."
     ]
   ],
   "ofertada": [
@@ -13791,6 +13959,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-40",
       "Artículo 40. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title5",
+      "art-72",
+      "Artículo 72. Tecnologías de la información y la comunic"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-62",
+      "Artículo 62. Atención sanitaria a las personas trans."
     ]
   ],
   "ofertar": [
@@ -14201,6 +14381,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-48",
       "Artículo 48. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title2",
+      "art-23",
+      "Artículo 23. Regulación de la actividad de empresas de "
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title8",
+      "art-111",
+      "Artículo 111. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title4",
+      "art-54",
+      "Artículo 54. Adjudicación de puestos de trabajo al pers"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-254",
+      "Artículo 254. Órdenes de ejecución."
     ]
   ],
   "ofrecido": [
@@ -15061,6 +15265,48 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-140",
       "Artículo 140. Infracciones leves."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-216",
+      "Artículo 216. Delegación de guarda para estancias con f"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-256",
+      "Artículo 256. Personas menores adoptables."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-257",
+      "Artículo 257. Ofrecimiento para la adopción."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-261",
+      "Artículo 261. Vigencia de la declaración de idoneidad."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-263",
+      "Artículo 263. Propuesta de adopción."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-274",
+      "Artículo 274. Acreditación de los organismos de interme"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-78",
+      "Artículo 78. Respeto a la diversidad LGTBI en la promoc"
     ]
   ],
   "ofensas": [
@@ -15213,6 +15459,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-138",
       "Artículo 138. Incumplimientos de deberes gravemente per"
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title10",
+      "art-128",
+      "Artículo 128. Infracciones graves."
     ]
   ],
   "ofrezca": [
@@ -18577,6 +18829,72 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-31",
       "Artículo 31. La educación secundaria obligatoria."
+    ],
+    [
+      "BOE-A-2011-2752",
+      "title4",
+      "art-36",
+      "Artículo 36. Prestaciones técnicas de Servicios Sociale"
+    ],
+    [
+      "BOE-A-2011-2752",
+      "title4",
+      "art-37",
+      "Artículo 37. Prestaciones técnicas de Servicios Sociale"
+    ],
+    [
+      "BOE-A-2025-18966",
+      "title6",
+      "art-55",
+      "Artículo 55. Relación de servicios prestados por el Esp"
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title5",
+      "art-58",
+      "Artículo 58. Fomento de la investigación, desarrollo e "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-61",
+      "Artículo 61. Principios de actuación para la promoción "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-182",
+      "Artículo 182. Deber de participación y colaboración de "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title8",
+      "art-301",
+      "Artículo 301. Actuaciones posteriores a la ejecución de"
+    ],
+    [
+      "BOE-A-1999-12089",
+      "title5",
+      "art-71",
+      "Artículo 71. Conciliaciones y subsanaciones."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-111",
+      "Artículo 111. Programas posadoptivos."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title4",
+      "art-76",
+      "Artículo 76. Gastos de urbanización a cargo de las pers"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title4",
+      "art-80",
+      "Artículo 80. Proyecto de reparcelación."
     ]
   ],
   "ofertado": [
@@ -18987,6 +19305,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-10",
       "Artículo 10. Ámbito de actuación."
+    ],
+    [
+      "BOE-A-2003-990",
+      "title3",
+      "art-9",
+      "Artículo 9. Competencias de las administraciones públic"
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title8",
+      "art-111",
+      "Artículo 111. Infracciones leves."
     ]
   ],
   "ofreceran": [
@@ -19463,6 +19793,54 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-17",
       "Artículo 17. Funcionamiento del sistema público de cult"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-69",
+      "Artículo 69. Programas educativos para la promoción del"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-70",
+      "Artículo 70. Principios de actuación."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-222",
+      "Artículo 222. Preparación para la vida independiente."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title10",
+      "art-312",
+      "Artículo 312. Formación específica en materia de infanc"
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-102",
+      "Artículo 102. Programas de transición a la vida adulta."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-103",
+      "Artículo 103. Apoyos tras la mayoría de edad."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-111",
+      "Artículo 111. Programas posadoptivos."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-54",
+      "Artículo 54. Derechos específicos de las personas inter"
     ]
   ],
   "ofreciera": [
@@ -19557,6 +19935,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title14",
       "art-218",
       "Artículo 218. Modificación de la Ley 11/2009 (Espectácu"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-225",
+      "Artículo 225. Definición de acogimiento familiar."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-231",
+      "Artículo 231. Seguimiento del acogimiento familiar."
     ]
   ],
   "ofrecidas": [
@@ -20315,6 +20705,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-19",
       "Artículo 19. Creación e investigación cultural."
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title4",
+      "art-46",
+      "Artículo 46. Transporte sensible a la demanda."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-72",
+      "Artículo 72. Tipos y cuotas tributarios."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title5",
+      "art-123",
+      "Artículo 123. Infracciones."
     ]
   ],
   "oficinales": [
@@ -20885,6 +21293,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-143",
       "Artículo 143. Petición de excusas y reparación de los d"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-242",
+      "Artículo 242. Tipología y aplicación de las medidas edu"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title8",
+      "art-298",
+      "Artículo 298. Sanción de las infracciones disciplinaria"
     ]
   ],
   "ofertaran": [
@@ -21067,6 +21487,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-26",
       "Artículo 26. Modalidades de alojamiento turístico."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-162",
+      "Artículo 162. Criterios de la actuación administrativa."
+    ],
+    [
+      "BOE-A-1999-12089",
+      "title3",
+      "art-25",
+      "Artículo 25. Modalidades."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-85",
+      "Artículo 85. Información para el acogimiento familiar."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-86",
+      "Artículo 86. Formación para el acogimiento."
     ]
   ],
   "ofendido": [
@@ -21559,6 +22003,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-8",
       "Artículo 8. Formación mediante teleformación."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title4",
+      "art-54",
+      "Artículo 54. Adjudicación de puestos de trabajo al pers"
     ]
   ],
   "oficios": [
@@ -21999,6 +22449,78 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title5",
+      "art-49",
+      "Artículo 49. Apoyo a la promoción económica y empresari"
+    ],
+    [
+      "BOE-A-2002-18103",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2002-18103",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de las actividades artesanas."
+    ],
+    [
+      "BOE-A-2002-18103",
+      "title2",
+      "art-5",
+      "Artículo 5. Repertorio de Actividades y Oficios Artesan"
+    ],
+    [
+      "BOE-A-2002-18103",
+      "title2",
+      "art-6",
+      "Artículo 6. Reconocimiento oficial de la condición de A"
+    ],
+    [
+      "BOE-A-2002-18103",
+      "title2",
+      "art-7",
+      "Artículo 7. Reconocimiento oficial de la condición de e"
+    ],
+    [
+      "BOE-A-2002-18103",
+      "title2",
+      "art-9",
+      "Artículo 9. Registro de Actividades Artesanas."
+    ],
+    [
+      "BOE-A-2002-18103",
+      "title2",
+      "art-10",
+      "Artículo 10. La Comisión de Artesanía de Castilla-La Ma"
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title2",
+      "art-11",
+      "Artículo 11. Personal laboral."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title10",
+      "art-314",
+      "Artículo 314. Procedimientos y requisitos para el acces"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title12",
+      "art-327",
+      "Artículo 327. Infracciones muy graves."
     ]
   ],
   "ofimaticos": [
@@ -23079,6 +23601,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-14",
       "Artículo 14. Las directrices de ordenación del litoral."
+    ],
+    [
+      "BOE-A-2001-3896",
+      "title5",
+      "art-20",
+      "Artículo 20. Prestaciones."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-63",
+      "Artículo 63. Sensibilización y concienciación."
+    ],
+    [
+      "BOE-A-1999-12089",
+      "title3",
+      "art-26",
+      "Artículo 26. Establecimientos hoteleros."
     ]
   ],
   "ofrecerla": [
@@ -23145,6 +23685,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-10",
       "Artículo 10. Procedimiento para la atribución de actuac"
+    ],
+    [
+      "BOE-A-2011-2752",
+      "title4",
+      "art-37",
+      "Artículo 37. Prestaciones técnicas de Servicios Sociale"
     ]
   ],
   "ofrecerseles": [
@@ -23281,6 +23827,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-31",
       "Artículo 31. La educación secundaria obligatoria."
+    ],
+    [
+      "BOE-A-2001-3896",
+      "title6",
+      "art-50",
+      "Artículo 50. De la Atención Especializada."
+    ],
+    [
+      "BOE-A-2012-10756",
+      "title2",
+      "art-33",
+      "Artículo 33. Modificación de la Ley 24/2002, de 5 de di"
     ]
   ],
   "ofrecerles": [
@@ -23385,6 +23943,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-11",
       "Artículo 11. La evaluación sistémica."
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title4",
+      "art-43",
+      "Artículo 43. La atención y el cuidado de las personas m"
     ]
   ],
   "ofenda": [
@@ -23531,6 +24095,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-7",
       "Artículo 7. Ámbitos de la LGBTI-fobia."
+    ],
+    [
+      "BOE-A-2014-11992",
+      "title7",
+      "art-67",
+      "Artículo 67. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title5",
+      "art-59",
+      "Artículo 59. Infracciones."
     ]
   ],
   "off": [
@@ -24147,6 +24729,36 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-17",
       "Artículo 17. Requisitos generales de acceso a viviendas"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-257",
+      "Artículo 257. Ofrecimiento para la adopción."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-271",
+      "Artículo 271. Procedimientos de adopción internacional."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-272",
+      "Artículo 272. Actividad de intermediación en materia de"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-275",
+      "Artículo 275. Tramitación de los ofrecimientos para la "
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-110",
+      "Artículo 110. Declaración de idoneidad para la adopción"
     ]
   ],
   "ofrecerlos": [
@@ -24199,6 +24811,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-3",
       "Artículo 3. Servicios comunes en el área de las Tecnolo"
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title3",
+      "art-32",
+      "Artículo 32. Funciones del Cuerpo Auxiliar."
     ]
   ],
   "ofico": [
@@ -24729,6 +25347,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-21",
       "Artículo 21. Sistemas de evaluación."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title3",
+      "art-31",
+      "Artículo 31. Funciones de los cuerpos del subgrupo C1."
     ]
   ],
   "ofendan": [
@@ -24901,6 +25525,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-50",
       "Artículo 50. Fase de valoración económica de las oferta"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-224",
+      "Artículo 224. Sustitución Forzosa."
     ]
   ],
   "ofimatico": [
@@ -25125,6 +25755,20 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-9-ter",
       "Artículo 9 ter. Deducción autonómica por inversiones en"
+    ]
+  ],
+  "ofrecersela": [
+    [
+      "BOE-A-2011-2752",
+      "title4",
+      "art-37",
+      "Artículo 37. Prestaciones técnicas de Servicios Sociale"
+    ],
+    [
+      "BOE-A-2012-10756",
+      "title2",
+      "art-30",
+      "Artículo 30. Modificación de la Ley 14/2010, de 16 de d"
     ]
   ]
 };

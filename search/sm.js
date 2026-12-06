@@ -271,6 +271,12 @@ window.BOE_SEARCH_SHARDS["sm"] = {
       "title2",
       "art-10",
       "Artículo 10. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2026-15683",
+      "title1",
+      "art-23",
+      "Artículo 23. Colaboración de la Comunitat Valenciana en"
     ]
   ],
   "smn": [

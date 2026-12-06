@@ -7181,6 +7181,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-5",
       "Artículo 5. Personas usuarias."
+    ],
+    [
+      "BOE-A-2009-13567",
+      "title4",
+      "art-26",
+      "Artículo 26. Comunicación de datos."
+    ],
+    [
+      "BOE-A-2014-11992",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-11992",
+      "title3",
+      "art-37",
+      "Artículo 37. Mantenimiento de la accesibilidad en los e"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title3",
+      "art-42",
+      "Artículo 42. Suelo Urbanizable."
     ]
   ],
   "garantizara": [
@@ -11487,6 +11511,42 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-7",
       "Artículo 7. Principios Rectores."
+    ],
+    [
+      "BOE-A-2018-988",
+      "title3",
+      "art-8",
+      "Artículo 8. Censo público."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title8",
+      "art-105",
+      "Artículo 105. Disposiciones comunes a los permisos por "
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-167",
+      "Artículo 167. Procedimiento abreviado."
+    ],
+    [
+      "BOE-A-2012-14979",
+      "title3",
+      "art-16",
+      "Artículo 16. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title7",
+      "art-78",
+      "Artículo 78. Ayudas públicas."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title3",
+      "art-98",
+      "Artículo 98. Régimen jurídico de las cooperativas de vi"
     ]
   ],
   "garantizando": [
@@ -21815,6 +21875,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-8",
       "Artículo 8. Estructura y contenidos."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-197",
+      "Artículo 197. Los derechos de realojo y retorno."
     ]
   ],
   "gases": [
@@ -26181,6 +26247,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-80",
       "Artículo 80. Información previa de las empresas prestad"
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title5",
+      "art-58",
+      "Artículo 58. Observatorio de la Igualdad de Género."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title8",
+      "art-290",
+      "Artículo 290. Inspección de los centros."
     ]
   ],
   "garantes": [
@@ -26375,6 +26453,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-569-24",
       "Artículo 569-24. Constitución."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title6",
+      "art-128",
+      "Artículo 128. Estrategia integral contra la violencia h"
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-62",
+      "Artículo 62. Resolución del procedimiento."
     ]
   ],
   "gaciones": [
@@ -27773,6 +27863,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-79",
       "Artículo 79. Normas comunes."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-392",
+      "Artículo 392. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-227",
+      "Artículo 227. Competencia para autorizar construcciones"
+    ],
+    [
+      "BOE-A-2012-877",
+      "title3",
+      "art-97",
+      "Artículo 97. Cooperativas de viviendas. Concepto y cara"
     ]
   ],
   "galvanicos": [
@@ -29005,6 +29113,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-9-bis",
       "Artículo 9 bis. Deducción autonómica para arrendadores "
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-58-bis",
+      "Artículo 58 bis. Adquisición de la vivienda habitual."
     ]
   ],
   "gaseosas": [
@@ -30457,6 +30571,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-17",
       "Artículo 17. Gabinetes de apoyo a los servicios policia"
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title6",
+      "art-70",
+      "Artículo 70. Libre designación con convocatoria pública"
     ]
   ],
   "garantista": [
@@ -30899,6 +31019,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-11-bis",
       "Artículo 11 bis. Deducción por adquisición o rehabilita"
+    ],
+    [
+      "BOE-A-2014-1368",
+      "title1",
+      "art-12-ter",
+      "Artículo 12 ter. Deducción por adquisición o rehabilita"
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-32",
+      "Artículo 32. Deducciones autonómicas a aplicar sobre la"
     ]
   ],
   "gama": [
@@ -31653,6 +31785,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-631-32",
       "Artículo 631-32. Bienes comunes de los cónyuges."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-32",
+      "Artículo 32. Deducciones autonómicas a aplicar sobre la"
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-45",
+      "Artículo 45. Tipos impositivos reducidos en la adquisic"
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-49",
+      "Artículo 49. Tipo impositivo reducido y deducción en la"
     ]
   ],
   "gastronomia": [
@@ -31715,6 +31865,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-1999-12089",
+      "title4",
+      "art-47",
+      "Artículo 47. Objetivos."
+    ],
+    [
+      "BOE-A-2026-23274",
+      "title2",
+      "art-4",
+      "Artículo 4. Clasificación de Bienes de Interés Turístic"
     ]
   ],
   "ganados": [
@@ -32149,6 +32311,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-3",
       "Artículo 3. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-50",
+      "Artículo 50. Zonas de Seguridad."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title5",
+      "art-67",
+      "Artículo 67. Medidas de prevención y evitación de daños"
     ]
   ],
   "garantizarlo": [
@@ -32537,6 +32711,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-32",
+      "Artículo 32. Deducciones autonómicas a aplicar sobre la"
     ]
   ],
   "gasoleo": [
@@ -33421,6 +33601,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-40",
       "Artículo 40. Protección del derecho a la salud física, "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title10",
+      "art-311",
+      "Artículo 311. Especialización profesional a través de l"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-44",
+      "Artículo 44. Cátedra Interdisciplinar de la Diversidad "
     ]
   ],
   "garantizaba": [
@@ -35263,6 +35461,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-27",
+      "Artículo 27. Prohibiciones para la protección de poblac"
     ]
   ],
   "gamba": [
@@ -35413,6 +35623,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-39",
       "Artículo 39. Salud."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y siglas."
     ]
   ],
   "garantizandoles": [
@@ -37213,6 +37429,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-24",
       "Artículo 24. Impulso de proyectos empresariales estraté"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-43",
+      "Artículo 43. Planes parciales."
     ]
   ],
   "ganaderias": [
@@ -37425,6 +37647,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-10",
       "Artículo 10. Promoción y comercialización de la gastron"
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
     ]
   ],
   "gana": [
@@ -38337,6 +38565,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos para la instalación y funcionami"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-27",
+      "Artículo 27. Prohibiciones para la protección de poblac"
     ]
   ],
   "gaj": [
@@ -38441,6 +38681,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-123",
       "Artículo 123. Modificación de la tasa por actividades d"
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-283",
+      "Artículo 283. Cuota tributaria de la tasa por inspecció"
     ]
   ],
   "gasteropodos": [
@@ -38649,6 +38895,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-106",
       "Artículo 106. Concepto."
+    ],
+    [
+      "BOE-A-2026-23274",
+      "title2",
+      "art-7",
+      "Artículo 7. Acreditación de los requisitos."
+    ],
+    [
+      "BOE-A-2026-15683",
+      "title7",
+      "art-122",
+      "Artículo 122. Modificación de la Orden 12/2023, de 17 d"
     ]
   ],
   "gastadores": [
@@ -39079,6 +39337,36 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-623-11",
       "Artículo 623-11. Derechos y obligaciones de las partes."
+    ]
+  ],
+  "gastronomico": [
+    [
+      "BOE-A-1999-12089",
+      "title4",
+      "art-47",
+      "Artículo 47. Objetivos."
+    ],
+    [
+      "BOE-A-2026-23274",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
+    ]
+  ],
+  "gastronomicos": [
+    [
+      "BOE-A-2026-23274",
+      "title2",
+      "art-4",
+      "Artículo 4. Clasificación de Bienes de Interés Turístic"
+    ]
+  ],
+  "garantizarlos": [
+    [
+      "BOE-A-2026-23272",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ]
 };

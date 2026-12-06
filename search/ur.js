@@ -5551,6 +5551,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-2",
       "Artículo 2. Urnas."
+    ],
+    [
+      "BOE-A-1991-23616",
+      "title1",
+      "art-13",
+      "Artículo 13. Mesas Electorales."
     ]
   ],
   "urbano": [
@@ -12125,6 +12131,42 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title6",
       "art-65",
       "Artículo 65. Lista de prioridades de actuación en mater"
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title5",
+      "art-68",
+      "Artículo 68. Instrumentos de ordenación territorial y u"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title3",
+      "art-37",
+      "Artículo 37. Suelo urbano."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title3",
+      "art-42",
+      "Artículo 42. Suelo Urbanizable."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-64",
+      "Artículo 64. Otras determinaciones sustantivas."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-183",
+      "Artículo 183. Ejecución de la actuación y retribución d"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title2",
+      "art-19",
+      "Artículo 19. El suelo urbano."
     ]
   ],
   "url": [
@@ -12615,6 +12657,66 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-11",
       "Artículo 11. Especificidades del derecho de acceso al e"
+    ],
+    [
+      "BOE-A-2009-13567",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto de la mediación."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-44",
+      "Artículo 44. Cuota tributaria."
+    ],
+    [
+      "BOE-A-1991-6605",
+      "title3",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title3",
+      "art-48",
+      "Artículo 48. Limitaciones de los propietarios en suelo "
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title3",
+      "art-52",
+      "Artículo 52. Construcciones, instalaciones y usos en su"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-62",
+      "Artículo 62. Espacios libres y equipamientos de sistema"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-155",
+      "Artículo 155. Conexiones y urbanización."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-64",
+      "Artículo 64. Publicidad de los planes."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title4",
+      "art-71",
+      "Artículo 71. Instrumentos de la ejecución."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title6",
+      "art-120",
+      "Artículo 120. Deber de conservación de las obras de urb"
     ]
   ],
   "urbanas": [
@@ -13741,6 +13843,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title9",
       "art-311",
       "Artículo 311. Escrutinio."
+    ],
+    [
+      "BOE-A-1991-23616",
+      "title1",
+      "art-13",
+      "Artículo 13. Mesas Electorales."
     ]
   ],
   "urgencias": [
@@ -14025,6 +14133,60 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-14",
       "Artículo 14. Limitaciones al derecho de acceso al entor"
+    ],
+    [
+      "BOE-A-2001-3896",
+      "title5",
+      "art-20",
+      "Artículo 20. Prestaciones."
+    ],
+    [
+      "BOE-A-2001-3896",
+      "title5",
+      "art-28",
+      "Artículo 28. Asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2001-3896",
+      "title6",
+      "art-51",
+      "Artículo 51. De la Atención Sanitaria Urgente."
+    ],
+    [
+      "BOE-A-2011-2752",
+      "title3",
+      "art-21",
+      "Artículo 21. Urgencia social."
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title4",
+      "art-37",
+      "Artículo 37. Garantía de acceso a servicios de emergenc"
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title11",
+      "art-157",
+      "Artículo 157. Unidades electorales."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title11",
+      "art-320",
+      "Artículo 320. Competencias de las diputaciones forales."
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title4",
+      "art-51",
+      "Artículo 51. Urgencias arqueológicas."
+    ],
+    [
+      "BOE-A-2013-2253",
+      "title1",
+      "art-11",
+      "Artículo 11. Comités hospitalarios de transfusión."
     ]
   ],
   "urbanizado": [
@@ -14459,6 +14621,24 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-53",
       "Artículo 53. Modificación del artículo 160 del texto re"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-73",
+      "Artículo 73. Documentación."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title2",
+      "art-23",
+      "Artículo 23. Actuaciones urbanísticas."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title7",
+      "art-140",
+      "Artículo 140. Pago del justiprecio y valoración de bien"
     ]
   ],
   "urbanizables": [
@@ -14629,6 +14809,30 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title4",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title3",
+      "art-34",
+      "Artículo 34. Las clases de suelo y su clasificación."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title2",
+      "art-20",
+      "Artículo 20. El suelo urbanizable."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title2",
+      "art-21",
+      "Artículo 21. El suelo rústico."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-42",
+      "Artículo 42. Determinaciones de los planes de ordenació"
     ]
   ],
   "urbanisticamente": [
@@ -14753,6 +14957,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title3",
+      "art-41",
+      "Artículo 41. Solar."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-42",
+      "Artículo 42. Determinaciones de los planes de ordenació"
     ]
   ],
   "urbanizada": [
@@ -14803,6 +15019,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title4",
       "art-90",
       "Artículo 90. Condiciones generales respecto a la obtenc"
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y siglas."
     ]
   ],
   "urbanizar": [
@@ -14961,6 +15183,66 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-51",
       "Artículo 51. Modificación del artículo 157 del texto re"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title3",
+      "art-43",
+      "Artículo 43. Derechos en el suelo urbanizable."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title3",
+      "art-52",
+      "Artículo 52. Construcciones, instalaciones y usos en su"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-68",
+      "Artículo 68. Determinaciones mínimas del Plan General."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-130",
+      "Artículo 130. Diferencias de aprovechamiento entre Unid"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-154",
+      "Artículo 154. Reglas de aplicación del sistema de cesió"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title4",
+      "art-76",
+      "Artículo 76. Gastos de urbanización a cargo de las pers"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title4",
+      "art-79",
+      "Artículo 79. Procedimiento."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title4",
+      "art-88",
+      "Artículo 88. Modalidad de cooperación."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title6",
+      "art-113",
+      "Artículo 113. Obligación de urbanizar."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title3",
+      "art-97",
+      "Artículo 97. Cooperativas de viviendas. Concepto y cara"
     ]
   ],
   "urbanizador": [
@@ -15041,6 +15323,90 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-7",
       "Artículo 7. Documentación de los Proyectos Estratégicos"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-142",
+      "Artículo 142. Cuenta de liquidación provisional y liqui"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-144",
+      "Artículo 144. Reparcelación en régimen de propiedad hor"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-173",
+      "Artículo 173. Efectos de la sustitución del sistema por"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-180",
+      "Artículo 180. Características del sistema de concesión "
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-181",
+      "Artículo 181. Principios y régimen de la concesión de o"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-182",
+      "Artículo 182. Procedimiento y adjudicación del concurso"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-183",
+      "Artículo 183. Ejecución de la actuación y retribución d"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-184",
+      "Artículo 184. Responsabilidad por la actuación."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-185",
+      "Artículo 185. Relaciones entre el agente urbanizador y "
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-186",
+      "Artículo 186. Derechos de los propietarios."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-187",
+      "Artículo 187. Derechos del agente urbanizador."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-188",
+      "Artículo 188. Deberes del agente urbanizador."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-189",
+      "Artículo 189. Caducidad de la concesión."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-197",
+      "Artículo 197. Los derechos de realojo y retorno."
     ]
   ],
   "urbanizarse": [
@@ -15147,6 +15513,24 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title6",
       "art-151",
       "Artículo 151. Efectos de la declaración de incumplimien"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-162",
+      "Artículo 162. Aprobación de los Estatutos y constitució"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title4",
+      "art-84",
+      "Artículo 84. Incorporación a la Junta de Compensación."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title9",
+      "art-164",
+      "Artículo 164. Personas responsables."
     ]
   ],
   "urgentemente": [
@@ -15433,6 +15817,84 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title6",
       "art-142",
       "Artículo 142. Concepto e iniciativa."
+    ],
+    [
+      "BOE-A-2017-1373",
+      "title2",
+      "art-19",
+      "Artículo 19. Información sobre ordenación territorial, "
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y siglas."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-124",
+      "Artículo 124. Sociedades urbanísticas."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-141",
+      "Artículo 141. Reglas de la reparcelación."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-142",
+      "Artículo 142. Cuenta de liquidación provisional y liqui"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-157",
+      "Artículo 157. Sistemas de actuación y fines de las actu"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-168",
+      "Artículo 168. Características del sistema de cooperació"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-180",
+      "Artículo 180. Características del sistema de concesión "
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-181",
+      "Artículo 181. Principios y régimen de la concesión de o"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-188",
+      "Artículo 188. Deberes del agente urbanizador."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-197",
+      "Artículo 197. Los derechos de realojo y retorno."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title8",
+      "art-293",
+      "Artículo 293. Convenios de gestión."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-63",
+      "Artículo 63. Planes de iniciativa particular."
     ]
   ],
   "urgel": [
@@ -15781,6 +16243,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title9",
       "art-36",
       "Artículo 36. La concertación interinstitucional; Conven"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-133",
+      "Artículo 133. Supuestos expropiatorios."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-159",
+      "Artículo 159. Características del sistema de compensaci"
     ]
   ],
   "urinarios": [
@@ -16007,6 +16481,22 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-6",
       "Artículo 6. Formas de violencia LGBTI-fóbica."
+    ]
+  ],
+  "urologia": [
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-62",
+      "Artículo 62. Atención sanitaria a las personas trans."
+    ]
+  ],
+  "urbaniza": [
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-174",
+      "Artículo 174. Características del sistema de expropiaci"
     ]
   ]
 };

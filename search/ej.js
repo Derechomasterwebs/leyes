@@ -9299,6 +9299,30 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-151",
       "Artículo 151. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title12",
+      "art-334",
+      "Artículo 334. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title8",
+      "art-125",
+      "Artículo 125. Prescripción."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title8",
+      "art-158-4",
+      "Artículo 158 sexdecies. Prescripción de las infraccione"
+    ],
+    [
+      "BOE-A-2012-877",
+      "title5",
+      "art-125",
+      "Artículo 125. Prescripción de infracciones y sanciones."
     ]
   ],
   "ejercitar": [
@@ -11785,6 +11809,354 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-18",
       "Artículo 18. Fianzas."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-36",
+      "Artículo 36. Devengo y pago."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-45",
+      "Artículo 45. Devengo y pago."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-49",
+      "Artículo 49. Devengo y pago."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-58",
+      "Artículo 58. Devengo y pago."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-78",
+      "Artículo 78. Devengo y pago."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-86",
+      "Artículo 86. Devengo y pago."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-94",
+      "Artículo 94. Devengo y pago."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-98",
+      "Artículo 98. Devengo y pago."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-102",
+      "Artículo 102. Devengo y Pago."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-106",
+      "Artículo 106. Devengo y pago."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-110",
+      "Artículo 110. Devengo y pago."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-114",
+      "Artículo 114. Devengo y pago."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-118",
+      "Artículo 118. Devengo y pago."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-122",
+      "Artículo 122. Período impositivo y devengo."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-126",
+      "Artículo 126. Devengo y pago."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-130",
+      "Artículo 130. Devengo y pago."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-138",
+      "Artículo 138. Devengo y Pago."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-142",
+      "Artículo 142. Devengo y pago."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-146",
+      "Artículo 146. Devengo y pago."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-150",
+      "Artículo 150. Devengo y pago."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-154",
+      "Artículo 154. Devengo y pago."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-162",
+      "Artículo 162. Devengo y pago."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-166",
+      "Artículo 166. Devengo y pago."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-170",
+      "Artículo 170. Devengo y pago."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-174",
+      "Artículo 174. Devengo y pago."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-178",
+      "Artículo 178. Devengo y pago."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-182",
+      "Artículo 182. Devengo y pago."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-186",
+      "Artículo 186. Devengo y pago."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-191",
+      "Artículo 191. Devengo y Pago."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-195",
+      "Artículo 195. Devengo y pago."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-199",
+      "Artículo 199. Devengo y pago."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-207",
+      "Artículo 207. Devengo y pago."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-211",
+      "Artículo 211. Devengo y pago."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-219",
+      "Artículo 219. Devengo y pago."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-236",
+      "Artículo 236. Devengo y pago."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-250",
+      "Artículo 250. Devengo y pago."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-254",
+      "Artículo 254. Devengo y pago."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-258",
+      "Artículo 258. Devengo y pago."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-262",
+      "Artículo 262. Devengo y pago."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-266",
+      "Artículo 266. Devengo y pago."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-270",
+      "Artículo 270. Devengo y pago."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-274",
+      "Artículo 274. Devengo y pago."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-278",
+      "Artículo 278. Devengo y pago."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-287",
+      "Artículo 287. Devengo y pago."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-291",
+      "Artículo 291. Devengo y pago."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-295",
+      "Artículo 295. Devengo y pago."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-351",
+      "Artículo 351. Devengo y pago."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-367",
+      "Artículo 367. Devengo y pago."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-389",
+      "Artículo 389. Devengo y pago."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-393",
+      "Artículo 393. Devengo y pago."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-397",
+      "Artículo 397. Devengo y pago."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-404",
+      "Artículo 404. Devengo y pago."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-409-2",
+      "Artículo 409. Devengo y pago."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-413",
+      "Artículo 413. Devengo y pago."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-418",
+      "Artículo 418. Devengo y pago."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-423",
+      "Artículo 423. Devengo y pago."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-141",
+      "Artículo 141. Reglas de la reparcelación."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-168",
+      "Artículo 168. Características del sistema de cooperació"
     ]
   ],
   "ejecutar": [
@@ -13169,6 +13541,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-34",
       "Artículo 34. Resolución."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-65",
+      "Artículo 65. Ejecutividad de los instrumentos de planea"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title7",
+      "art-142",
+      "Artículo 142. Expropiación por ministerio de la ley."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title3",
+      "art-86",
+      "Artículo 86. Régimen disciplinario."
     ]
   ],
   "ejes": [
@@ -13621,6 +14011,42 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2020-12882",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios informadores y de actuación."
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title6",
+      "art-74",
+      "Artículo 74. Financiación desde los Fondos Estructurale"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title1",
+      "art-7",
+      "Artículo 7. Ejes de actuación."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title4",
+      "art-43",
+      "Artículo 43. Prioridad de la prevención y ejes de actua"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-74",
+      "Artículo 74. Sectores."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title7",
+      "art-83",
+      "Artículo 83. Investigación e innovación deportivas."
     ]
   ],
   "eje": [
@@ -14163,6 +14589,36 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-41",
       "Artículo 41. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title4",
+      "art-50",
+      "Artículo 50. Empoderamiento de las mujeres del mundo ru"
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title3",
+      "art-18",
+      "Artículo 18. Estrategia Regional frente a la Despoblaci"
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title3",
+      "art-19",
+      "Artículo 19. Estrategia Regional de Desarrollo Rural."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title2",
+      "art-13",
+      "Artículo 13. Principios de actuación."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas preventivas desde la Administración"
     ]
   ],
   "ejecutiva": [
@@ -22095,6 +22551,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-22",
       "Artículo 22. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title9",
+      "art-122",
+      "Artículo 122. Excedencia voluntaria por interés particu"
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-61",
+      "Artículo 61. Transmisión de las aportaciones."
     ]
   ],
   "ejercitarse": [
@@ -23161,6 +23629,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title3",
+      "art-109",
+      "Artículo 109. Grupo cooperativo."
     ]
   ],
   "ejercerlos": [
@@ -23519,6 +23993,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-188",
+      "Artículo 188. Indicadores de desamparo."
     ]
   ],
   "ejecutarse": [
@@ -27031,6 +27511,36 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-37",
       "Artículo 37. Ejercicio de la inspección."
+    ],
+    [
+      "BOE-A-2025-18966",
+      "title4",
+      "art-13",
+      "Artículo 13. Falta de resolución expresa en procedimien"
+    ],
+    [
+      "BOE-A-2006-3158",
+      "title6",
+      "art-49",
+      "Artículo 49. Inspección."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title8",
+      "art-120",
+      "Artículo 120. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title3",
+      "art-102",
+      "Artículo 102. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title5",
+      "art-122",
+      "Artículo 122. Órganos competentes y procedimiento."
     ]
   ],
   "ejemplo": [
@@ -29197,6 +29707,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-14",
       "Artículo 14. Control de la legalidad e impugnación de l"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title12",
+      "art-336",
+      "Artículo 336. Órganos sancionadores."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title2",
+      "art-15",
+      "Artículo 15. Garantía del derecho al honor, a la intimi"
     ]
   ],
   "ejecutoriedad": [
@@ -29615,6 +30137,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-53",
       "Artículo 53. Solicitud."
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title3",
+      "art-13",
+      "Artículo 13. Planes de igualdad y actuación transversal"
     ]
   ],
   "ejercerse": [
@@ -34017,6 +34545,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-47",
       "Artículo 47. Competencia para la resolución del procedi"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-255",
+      "Artículo 255. Declaración de ruina."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title4",
+      "art-79",
+      "Artículo 79. Procedimiento."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title4",
+      "art-88",
+      "Artículo 88. Modalidad de cooperación."
     ]
   ],
   "ejecutarla": [
@@ -34175,6 +34721,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-116",
       "Artículo 116. Ejecución."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title1",
+      "art-15",
+      "Artículo 15. Ejercicio de las competencias en materia u"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title9",
+      "art-166",
+      "Artículo 166. Competencias municipales y supramunicipal"
     ]
   ],
   "ejecutando": [
@@ -34357,6 +34915,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-16",
       "Artículo 16. Competencias de los cabildos insulares."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title7",
+      "art-260",
+      "Artículo 260. Actuaciones sujetas a control administrat"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title7",
+      "art-263",
+      "Artículo 263. Actuaciones sujetas a control administrat"
     ]
   ],
   "ejecutase": [
@@ -34401,6 +34971,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-9",
       "Artículo 9. Extensión de las redes de distribución."
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title3",
+      "art-23",
+      "Artículo 23. Requerimiento y ejecución forzosa."
     ]
   ],
   "ejecutaran": [
@@ -35117,6 +35693,60 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-22",
       "Artículo 22. De las subvenciones."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title8",
+      "art-288",
+      "Artículo 288. Ejecución de medidas de internamiento."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title3",
+      "art-52",
+      "Artículo 52. Construcciones, instalaciones y usos en su"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-254",
+      "Artículo 254. Órdenes de ejecución."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title7",
+      "art-266",
+      "Artículo 266. Suspensión de suministros, demolición de "
+    ],
+    [
+      "BOE-A-2018-806",
+      "title2",
+      "art-30",
+      "Artículo 30. Derechos y deberes de las personas propiet"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title6",
+      "art-123",
+      "Artículo 123. Órdenes de ejecución."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title8",
+      "art-156",
+      "Artículo 156. Modificaciones durante la ejecución de la"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title9",
+      "art-179",
+      "Artículo 179. Anulación del acto o actos administrativo"
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title2",
+      "art-12",
+      "Artículo 12. Competencias de las entidades locales."
     ]
   ],
   "ejecutarlas": [
@@ -37443,6 +38073,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-100",
       "Artículo 100. De los límites a la revisión."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title6",
+      "art-117",
+      "Artículo 117. Procedimiento para el desarrollo de la ej"
     ]
   ],
   "ejercio": [
@@ -37969,6 +38605,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-72",
       "Artículo 72. Revocación de las donaciones entre cónyuge"
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-51",
+      "Artículo 51. Acciones de responsabilidad."
     ]
   ],
   "ejerciten": [
@@ -38601,6 +39243,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-2",
       "Artículo 2. Transferencias de derechos al sistema de pr"
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title5",
+      "art-65",
+      "Artículo 65. Promoción interna."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title7",
+      "art-94",
+      "Artículo 94. Deducción de retribuciones."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title9",
+      "art-115",
+      "Artículo 115. Servicios especiales."
     ]
   ],
   "ejercerlo": [
@@ -38753,6 +39413,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-2",
       "Artículo 2. Derecho de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title2",
+      "art-17",
+      "Artículo 17. Garantía del derecho a la libertad persona"
     ]
   ],
   "ejecutables": [
@@ -38851,6 +39517,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-32",
       "Artículo 32. Adición de un nuevo artículo, el 86 bis, a"
+    ],
+    [
+      "BOE-A-2026-15683",
+      "title1",
+      "art-7",
+      "Artículo 7. Regulación directamente aplicable."
     ]
   ],
   "ejecutoria": [
@@ -39411,6 +40083,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-5",
       "Artículo 5. Finalidades."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title8",
+      "art-97",
+      "Artículo 97. Derechos individuales ejercidos colectivam"
     ]
   ],
   "ejemplaridad": [
@@ -40303,6 +40981,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title8",
       "art-68",
       "Artículo 68. Condiciones de elegibilidad."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title8",
+      "art-97",
+      "Artículo 97. Aseguramiento de la responsabilidad profes"
     ]
   ],
   "ejerciente": [
@@ -40961,6 +41645,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-34",
       "Artículo 34. Prevención."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title2",
+      "art-14",
+      "Artículo 14. Garantía del derecho a la vida y a la inte"
     ]
   ],
   "ejercitasen": [
@@ -41413,6 +42103,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-8",
       "Artículo 8. Coordinación de intereses."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title12",
+      "art-336",
+      "Artículo 336. Órganos sancionadores."
     ]
   ],
   "ejecutoriados": [
@@ -43507,6 +44203,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-5",
       "Artículo 5. Agentes del sistema de investigación, desar"
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title2",
+      "art-22",
+      "Artículo 22. Supuestos particulares de responsabilidad "
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title8",
+      "art-112",
+      "Artículo 112. Responsabilidad en la comisión de infracc"
     ]
   ],
   "ejecutores": [
@@ -43593,6 +44301,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-336-2",
       "Artículo 336-2. Funciones."
+    ],
+    [
+      "BOE-A-1991-6605",
+      "title5",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "ejerciere": [
@@ -43741,6 +44455,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-6",
       "Artículo 6. Derechos de los ciudadanos."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-197",
+      "Artículo 197. Los derechos de realojo y retorno."
     ]
   ],
   "ejecuto": [
@@ -43919,6 +44639,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-33",
       "Artículo 33. Opción por tributar por obligación persona"
+    ],
+    [
+      "BOE-A-2012-877",
+      "title3",
+      "art-89",
+      "Artículo 89. Transmisión de participaciones."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title3",
+      "art-102",
+      "Artículo 102. Régimen jurídico."
     ]
   ],
   "ejecutoras": [
@@ -45171,6 +45903,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-18",
       "Artículo 18. Ejecución y puesta en servicio de las inst"
+    ],
+    [
+      "BOE-A-2012-14979",
+      "title3",
+      "art-16",
+      "Artículo 16. Incompatibilidades."
     ]
   ],
   "ejercito": [
@@ -46283,6 +47021,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "articulo-tercero-regimen-fiscal-de-entidades-dedicadas-al-ar",
       "Artículo tercero. Régimen fiscal de entidades dedicadas"
+    ],
+    [
+      "BOE-A-2011-2752",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-199",
+      "Artículo 199. Obligados a dar cumplimiento al deber de "
     ]
   ],
   "ejercieran": [
@@ -46351,6 +47101,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-1987-4255",
+      "title3",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "ejecutarlos": [
@@ -46371,6 +47127,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-69",
       "Artículo 69. Régimen jurídico de los contratos."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-36",
+      "Artículo 36. Objeto del plan general."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title9",
+      "art-196",
+      "Artículo 196. Plazo máximo para iniciar el procedimient"
     ]
   ],
   "ejercitan": [
@@ -46427,6 +47195,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
       "Artículo primero. Reforma del articulado de la Ley Orgá"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-272",
+      "Artículo 272. Actividad de intermediación en materia de"
     ]
   ],
   "ejeme": [
@@ -46529,6 +47303,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-43",
       "Artículo 43. Tipo de gravamen reducido aplicable a la t"
+    ],
+    [
+      "BOE-A-2014-1368",
+      "title1",
+      "art-19",
+      "Artículo 19. Tipos aplicables en la modalidad de transm"
     ]
   ],
   "ejecutivamente": [

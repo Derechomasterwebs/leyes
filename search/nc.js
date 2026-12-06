@@ -83,6 +83,24 @@ window.BOE_SEARCH_SHARDS["nc"] = {
       "title12",
       "art-80",
       "Artículo 80. Subvención para financiar prestaciones bás"
+    ],
+    [
+      "BOE-A-2026-15683",
+      "title7",
+      "art-111",
+      "Artículo 111. Modificación del Decreto 81/2017, de 23 d"
+    ],
+    [
+      "BOE-A-2026-15683",
+      "title7",
+      "art-112",
+      "Artículo 112. Modificación del Decreto 272/2019, de 27 "
+    ],
+    [
+      "BOE-A-2026-15683",
+      "title7",
+      "art-118",
+      "Artículo 118. Modificación de la Ley 5/2018, de 6 de ma"
     ]
   ],
   "nca": [

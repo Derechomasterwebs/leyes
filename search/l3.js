@@ -91,6 +91,12 @@ window.BOE_SEARCH_SHARDS["l3"] = {
       "title6",
       "art-44",
       "Artículo 44. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-32",
+      "Artículo 32. Deducciones autonómicas a aplicar sobre la"
     ]
   ],
   "l352": [

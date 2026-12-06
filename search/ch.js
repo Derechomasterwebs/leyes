@@ -1043,6 +1043,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-72",
+      "Artículo 72. Tipos y cuotas tributarios."
     ]
   ],
   "champinones": [
@@ -1617,6 +1623,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title5",
+      "art-66",
+      "Artículo 66. Infracciones."
     ]
   ],
   "children": [
@@ -2997,6 +3009,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title4",
       "art-38",
       "Artículo 38. Contenido básico de los planes especiales "
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title2",
+      "art-6",
+      "Artículo 6. Clasificación."
     ]
   ],
   "chequeos": [
@@ -3369,6 +3387,24 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title7",
       "art-72",
       "Artículo 72."
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-4",
+      "Artículo 4. Modalidades."
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-7",
+      "Artículo 7. Condiciones de seguridad."
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-8",
+      "Artículo 8. Funciones de los organizadores y controlado"
     ]
   ],
   "chapata": [
@@ -3959,6 +3995,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title3",
       "art-76",
       "Artículo 76. Prevención de la ablación o la mutilación "
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title4",
+      "art-21",
+      "Artículo 21. Coeducación."
     ]
   ],
   "chicos": [
@@ -3967,6 +4009,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title1",
       "art-10",
       "Artículo 10. Perspectiva de género y de diversidad func"
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title4",
+      "art-21",
+      "Artículo 21. Coeducación."
     ]
   ],
   "chica": [
@@ -3997,6 +4045,28 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title5",
       "art-24",
       "Artículo 24."
+    ]
+  ],
+  "chacinerias": [
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-273",
+      "Artículo 273. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-277",
+      "Artículo 277. Cuota tributaria."
+    ]
+  ],
+  "chatbot": [
+    [
+      "BOE-A-2025-18966",
+      "title6",
+      "art-38",
+      "Artículo 38. Sistema multicanal de interacción y atenci"
     ]
   ]
 };

@@ -7147,6 +7147,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-44",
       "Artículo 44. Necesidades específicas de apoyo educativo"
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title11",
+      "art-150",
+      "Artículo 150. Constitución y composición de las mesas d"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-68",
+      "Artículo 68. Red de centros educativos y acceso a la ed"
     ]
   ],
   "nulo": [
@@ -8891,6 +8903,36 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title6",
       "art-73",
       "Artículo 73. Autorización previa para intervenciones en"
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title4",
+      "art-52",
+      "Artículo 52. Relación de personas aprobadas."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-82",
+      "Artículo 82. Promoción de derechos en el ámbito laboral"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-126",
+      "Artículo 126. Prevención y detección de la exclusión so"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-181",
+      "Artículo 181. Principios y régimen de la concesión de o"
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-33-bis",
+      "Artículo 33 bis. Bonificación general."
     ]
   ],
   "nulas": [
@@ -9619,6 +9661,36 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title6",
       "art-75",
       "Artículo 75."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-112",
+      "Artículo 112. Obligatoriedad."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title8",
+      "art-291",
+      "Artículo 291. Límites."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title1",
+      "art-11",
+      "Artículo 11. Nulidad de las reservas de dispensación."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title4",
+      "art-97",
+      "Artículo 97. Concepto, principios, objeto y límites de "
+    ],
+    [
+      "BOE-A-2018-806",
+      "title8",
+      "art-147",
+      "Artículo 147. Nulidad de pleno derecho."
     ]
   ],
   "nulos": [
@@ -11171,6 +11243,84 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-41",
       "Artículo 41. Tipo de gravamen reducido en la adquisició"
+    ],
+    [
+      "BOE-A-2014-1368",
+      "title1",
+      "art-2",
+      "Artículo 2. Deducción por familia numerosa."
+    ],
+    [
+      "BOE-A-2014-1368",
+      "title1",
+      "art-3",
+      "Artículo 3. Deducciones por gastos en la adquisición de"
+    ],
+    [
+      "BOE-A-2014-1368",
+      "title1",
+      "art-9-ter",
+      "Artículo 9 ter. Deducción por arrendamiento de vivienda"
+    ],
+    [
+      "BOE-A-2014-1368",
+      "title1",
+      "art-19",
+      "Artículo 19. Tipos aplicables en la modalidad de transm"
+    ],
+    [
+      "BOE-A-2014-1368",
+      "title1",
+      "art-21",
+      "Artículo 21. Tipos aplicables a la modalidad de actos j"
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-55",
+      "Artículo 55. Bonificaciones de la cuota para usos domés"
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-72",
+      "Artículo 72. Procedimiento para la bonificación de la c"
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-74",
+      "Artículo 74. Repercusión del canon DMA."
+    ],
+    [
+      "BOE-A-2011-2752",
+      "title4",
+      "art-37",
+      "Artículo 37. Prestaciones técnicas de Servicios Sociale"
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title8",
+      "art-104",
+      "Artículo 104. Permiso de paternidad."
+    ],
+    [
+      "BOE-A-2012-10756",
+      "title2",
+      "art-31",
+      "Artículo 31. Modificación de la Ley 17/2010, de 29 de d"
+    ],
+    [
+      "BOE-A-2026-15683",
+      "title3",
+      "art-71",
+      "Artículo 71. Modificación del Decreto 14/2021, de 29 de"
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-45",
+      "Artículo 45. Tipos impositivos reducidos en la adquisic"
     ]
   ],
   "nuclear": [
@@ -13811,6 +13961,72 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-13",
       "Artículo 13. Aplicación de las deducciones."
+    ],
+    [
+      "BOE-A-2014-1368",
+      "title1",
+      "art-2",
+      "Artículo 2. Deducción por familia numerosa."
+    ],
+    [
+      "BOE-A-2014-1368",
+      "title1",
+      "art-9-ter",
+      "Artículo 9 ter. Deducción por arrendamiento de vivienda"
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-368",
+      "Artículo 368. Bonificaciones y exenciones."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-416",
+      "Artículo 416. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-421",
+      "Artículo 421. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-426",
+      "Artículo 426. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-55",
+      "Artículo 55. Bonificaciones de la cuota para usos domés"
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-72",
+      "Artículo 72. Procedimiento para la bonificación de la c"
+    ],
+    [
+      "BOE-A-2011-2752",
+      "title4",
+      "art-37",
+      "Artículo 37. Prestaciones técnicas de Servicios Sociale"
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones y siglas."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title8",
+      "art-104",
+      "Artículo 104. Permiso de paternidad."
     ]
   ],
   "nucleo": [
@@ -15201,6 +15417,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title7",
       "art-54",
       "Artículo 54. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title3",
+      "art-28",
+      "Artículo 28. Definición."
     ]
   ],
   "numismatico": [
@@ -16373,6 +16595,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-128",
+      "Artículo 128. Aprovechamiento medio."
     ]
   ],
   "numeradas": [
@@ -17713,6 +17941,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-135",
       "Artículo 135. Medios de comunicación social."
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title3",
+      "art-44",
+      "Artículo 44. Definición."
     ]
   ],
   "nucleares": [
@@ -19405,6 +19639,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-109",
+      "Artículo 109. Prevención y detección de la obesidad."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-110",
+      "Artículo 110. Atención a la obesidad."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title2",
+      "art-26",
+      "Artículo 26. Garantía del derecho a la alimentación ade"
     ]
   ],
   "number": [
@@ -19667,6 +19919,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-18",
       "Artículo 18. Patrimonio y bienes."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-70",
+      "Artículo 70. Fondo de Reserva Obligatorio."
     ]
   ],
   "nuda": [
@@ -21277,6 +21535,36 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-75",
       "Artículo 75. Empresas que prestan servicios."
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title5",
+      "art-68",
+      "Artículo 68. Instrumentos de ordenación territorial y u"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title1",
+      "art-6",
+      "Artículo 6. Conceptos."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-39",
+      "Artículo 39. Investigación."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title3",
+      "art-34",
+      "Artículo 34. Deporte autóctono."
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title4",
+      "art-59",
+      "Artículo 59. Catálogo de Especies Amenazadas de Extrema"
     ]
   ],
   "nube": [
@@ -21467,6 +21755,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title6",
+      "art-135",
+      "Artículo 135. Persona coordinadora de bienestar y prote"
     ]
   ],
   "nutrientes": [
@@ -21805,6 +22099,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title12",
       "art-211",
       "Artículo 211. Modificación de la Ley 12/2007 (Servicios"
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-27",
+      "Artículo 27. Prohibiciones para la protección de poblac"
     ]
   ],
   "numera": [
@@ -22303,6 +22603,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "articulo-decimoquinto-adaptaciones-en-la-ley-general-de-la-s",
       "Artículo decimoquinto. Adaptaciones en la Ley General d"
+    ],
+    [
+      "BOE-A-2014-11992",
+      "title4",
+      "art-51",
+      "Artículo 51. Registro."
     ]
   ],
   "numerarios": [
@@ -22731,6 +23037,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-63",
       "Artículo 63. Expediente."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-111",
+      "Artículo 111. Publicación y entrada en vigor."
     ]
   ],
   "numerado": [
@@ -23373,6 +23685,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-3896",
+      "title5",
+      "art-38",
+      "Artículo 38. Infracciones graves."
     ]
   ],
   "nutritivas": [
@@ -24005,6 +24323,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-109",
+      "Artículo 109. Prevención y detección de la obesidad."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title4",
+      "art-49",
+      "Artículo 49. Actuaciones preventivas en el ámbito sanit"
     ]
   ],
   "nucleicos": [

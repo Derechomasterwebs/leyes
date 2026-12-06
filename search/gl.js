@@ -343,6 +343,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title7",
+      "art-85",
+      "Artículo 85. Retribuciones complementarias."
     ]
   ],
   "globales": [
@@ -2293,6 +2299,24 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title3",
       "art-41",
       "Artículo 41. Líneas de acción institucional para atende"
+    ],
+    [
+      "BOE-A-2011-2752",
+      "title3",
+      "art-24",
+      "Artículo 24. Profesional de referencia."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-49",
+      "Artículo 49. Actuaciones para la promoción del derecho "
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "glp": [
@@ -2769,6 +2793,18 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title5",
       "art-79",
       "Artículo 79. Tarifas."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-32",
+      "Artículo 32. Deducciones autonómicas a aplicar sobre la"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title8",
+      "art-148",
+      "Artículo 148. Actos sujetos a comunicación previa."
     ]
   ],
   "globos": [
@@ -3499,6 +3535,14 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title4",
       "art-13",
       "Artículo 13. Distribución y venta."
+    ]
+  ],
+  "glucurolactona": [
+    [
+      "BOE-A-2005-9061",
+      "title1",
+      "art-6",
+      "Artículo 6. Protección de los menores."
     ]
   ]
 };

@@ -1012,5 +1012,13 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
     ]
+  ],
+  "ivia": [
+    [
+      "BOE-A-2026-15683",
+      "title7",
+      "art-119",
+      "Artículo 119. Modificación de la Ley 4/1991, de 13 de m"
+    ]
   ]
 };

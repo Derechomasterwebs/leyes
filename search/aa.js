@@ -222,5 +222,13 @@ window.BOE_SEARCH_SHARDS["aa"] = {
       "art-22",
       "Artículo 22. Información y participación ciudadana en e"
     ]
+  ],
+  "aanp": [
+    [
+      "BOE-A-2018-806",
+      "title9",
+      "art-166",
+      "Artículo 166. Competencias municipales y supramunicipal"
+    ]
   ]
 };

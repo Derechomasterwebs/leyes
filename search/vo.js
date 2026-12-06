@@ -12383,6 +12383,36 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-151",
       "Artículo 151. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title8",
+      "art-126",
+      "Artículo 126. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title6",
+      "art-74",
+      "Artículo 74. Comisión de servicios."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title8",
+      "art-125",
+      "Artículo 125. Prescripción."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title10",
+      "art-139",
+      "Artículo 139. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title5",
+      "art-68",
+      "Artículo 68. Prescripción."
     ]
   ],
   "votado": [
@@ -13099,6 +13129,30 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-13",
       "Artículo 13. Patronos."
+    ],
+    [
+      "BOE-A-2018-988",
+      "title4",
+      "art-24",
+      "Artículo 24. Condición de elector."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title7",
+      "art-272",
+      "Artículo 272. Personas responsables."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title9",
+      "art-164",
+      "Artículo 164. Personas responsables."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-35",
+      "Artículo 35. Impugnación de acuerdos."
     ]
   ],
   "vote": [
@@ -16097,6 +16151,30 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-13",
       "Artículo 13. Composición de la Red de Equipamientos Cul"
+    ],
+    [
+      "BOE-A-2009-13567",
+      "title2",
+      "art-5",
+      "Artículo 5. Voluntariedad."
+    ],
+    [
+      "BOE-A-2009-13567",
+      "title3",
+      "art-16",
+      "Artículo 16. Acta inicial de la mediación."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-62",
+      "Artículo 62. Atención sanitaria a las personas trans."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title1",
+      "art-4",
+      "Artículo 4. De los derechos."
     ]
   ],
   "volado": [
@@ -16733,6 +16811,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-46",
       "Artículo 46."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title12",
+      "art-334",
+      "Artículo 334. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title9",
+      "art-194",
+      "Artículo 194. Incumplimiento de la orden de restablecim"
     ]
   ],
   "voluntarios": [
@@ -18525,6 +18615,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-22",
       "Artículo 22. Del procedimiento electivo."
+    ],
+    [
+      "BOE-A-1987-4255",
+      "title6",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "votara": [
@@ -18661,6 +18757,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-16",
       "Artículo 16. Separación y exclusión de socios."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-50",
+      "Artículo 50. Responsabilidad social."
     ]
   ],
   "volveran": [
@@ -21395,6 +21497,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-14",
       "Artículo 14. El Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2001-3896",
+      "title5",
+      "art-24",
+      "Artículo 24. Naturaleza y composición."
+    ],
+    [
+      "BOE-A-2026-15683",
+      "title2",
+      "art-39",
+      "Artículo 39. Modificación del Decreto 43/2021, de 18 de"
     ]
   ],
   "voluminosos": [
@@ -22085,6 +22199,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-15",
       "Artículo 15. Modificación del artículo 50 del texto ref"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title3",
+      "art-49",
+      "Artículo 49. Régimen del suelo rústico de especial prot"
     ]
   ],
   "vota": [
@@ -22503,6 +22623,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-17",
       "Artículo 17. Incorporación al Inventario Español del Pa"
+    ],
+    [
+      "BOE-A-2017-1373",
+      "title2",
+      "art-27",
+      "Artículo 27. Datos abiertos."
     ]
   ],
   "vot": [
@@ -22803,6 +22929,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-8",
       "Artículo 8. Supuestos especiales por motivos urbanístic"
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-105",
+      "Artículo 105. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-42",
+      "Artículo 42. Determinaciones de los planes de ordenació"
     ]
   ],
   "voladizos": [
@@ -22823,6 +22961,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title20",
       "art-583",
       "Artículo 583."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-65",
+      "Artículo 65. Medidas para la mejora de la eficiencia en"
     ]
   ],
   "volcanicos": [
@@ -22999,6 +23143,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-6",
       "Artículo 6. Consumidores cualificados de energía eléctr"
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title2",
+      "art-21",
+      "Artículo 21. Exenciones."
     ]
   ],
   "vodka": [
@@ -23415,6 +23565,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-71",
       "Artículo 71. Personas LGTBI con discapacidad o en situa"
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-24",
+      "Artículo 24. El juego patológico."
     ]
   ],
   "voltaje": [
@@ -23435,6 +23597,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-30",
       "Artículo 30. Equipos de seguridad de la navegación."
+    ],
+    [
+      "BOE-A-2026-15683",
+      "title9",
+      "art-133",
+      "Artículo 133. Modificación del Decreto 10/2021, de 22 d"
     ]
   ],
   "vomiten": [
@@ -23647,6 +23815,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-74",
       "Artículo 74. Intervenciones en bienes inmuebles."
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title3",
+      "art-33",
+      "Artículo 33. Criterios de intervención en inmuebles."
     ]
   ],
   "volumetrias": [
@@ -23669,6 +23843,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-546-10",
       "Artículo 546-10. Luces, vistas y ventanas."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title8",
+      "art-144",
+      "Artículo 144. Potestades administrativas y presupuestos"
     ]
   ],
   "volcanes": [

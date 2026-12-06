@@ -4053,6 +4053,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-36",
       "Artículo 36. Criterios de planificación."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title2",
+      "art-14",
+      "Artículo 14. Objeto, funciones, contenido y documentaci"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-70",
+      "Artículo 70. Determinaciones en suelo urbano."
     ]
   ],
   "ubicaciones": [
@@ -4409,6 +4421,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title7",
       "art-65",
       "Artículo 65."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-39",
+      "Artículo 39. Contenido de la memoria del plan general."
     ]
   ],
   "ubiquen": [
@@ -6945,6 +6963,24 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title4",
       "art-29",
       "Artículo 29. Niveles de atención del Sistema de Servici"
+    ],
+    [
+      "BOE-A-2023-3125",
+      "title3",
+      "art-7",
+      "Artículo 7. Beneficiarios del Fondo."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title4",
+      "art-45",
+      "Artículo 45. Monumentos naturales."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-65",
+      "Artículo 65. Medidas para la mejora de la eficiencia en"
     ]
   ],
   "ubicado": [
@@ -7975,6 +8011,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-22",
       "Artículo 22. Procedimiento de autorización de nuevas of"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-38",
+      "Artículo 38. Documentación de los planes generales."
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title2",
+      "art-11",
+      "Artículo 11. Zonificación y otros instrumentos de carac"
     ]
   ],
   "ubicar": [
@@ -8193,6 +8241,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title5",
       "art-42",
       "Artículo 42. Distancias y emplazamientos."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title3",
+      "art-49",
+      "Artículo 49. Régimen del suelo rústico de especial prot"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-109",
+      "Artículo 109. Modificación del planeamiento urbanístico"
     ]
   ],
   "ubicara": [

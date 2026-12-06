@@ -7737,6 +7737,30 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title3",
+      "art-32",
+      "Artículo 32. Derecho a la salud."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-109",
+      "Artículo 109. Prevención y detección de la obesidad."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-110",
+      "Artículo 110. Atención a la obesidad."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-112",
+      "Artículo 112. Medidas de prevención y detección."
     ]
   ],
   "europe": [
@@ -7763,6 +7787,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title8",
       "art-32",
       "Artículo 32. Relaciones científicas y culturales."
+    ],
+    [
+      "BOE-A-2014-11992",
+      "title3",
+      "art-29",
+      "Artículo 29. Definiciones."
     ]
   ],
   "eus": [
@@ -7837,6 +7867,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-224",
+      "Artículo 224. Trato preferente en el ámbito de la educa"
     ]
   ],
   "euskera": [
@@ -7887,6 +7923,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title4",
       "art-65",
       "Artículo 65. Jóvenes y euskera."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-89",
+      "Artículo 89. Actuaciones de promoción del derecho a la "
     ]
   ],
   "euskaltzaindia": [

@@ -45,6 +45,18 @@ window.BOE_SEARCH_SHARDS["ts"] = {
       "title3",
       "art-5",
       "Artículo 5. Características de la receta médica oficial"
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-346",
+      "Artículo 346. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-346-bis",
+      "Artículo 346 bis Exenciones."
     ]
   ]
 };

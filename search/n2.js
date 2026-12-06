@@ -25,6 +25,12 @@ window.BOE_SEARCH_SHARDS["n2"] = {
       "title5",
       "art-1-5",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-27",
+      "Artículo 27. Inhalantes y colas."
     ]
   ],
   "n27": [

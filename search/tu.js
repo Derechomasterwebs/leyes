@@ -3475,6 +3475,132 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-59",
       "Artículo 59. Modificación del artículo 167 del texto re"
+    ],
+    [
+      "BOE-A-2018-988",
+      "title2",
+      "art-5",
+      "Artículo 5. Delegaciones territoriales."
+    ],
+    [
+      "BOE-A-2018-988",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2018-988",
+      "title3",
+      "art-10",
+      "Artículo 10. El pleno."
+    ],
+    [
+      "BOE-A-2018-988",
+      "title3",
+      "art-11",
+      "Artículo 11. Funciones del pleno."
+    ],
+    [
+      "BOE-A-2018-988",
+      "title3",
+      "art-12",
+      "Artículo 12. El comité ejecutivo."
+    ],
+    [
+      "BOE-A-2018-988",
+      "title3",
+      "art-18",
+      "Artículo 18. La secretaría general."
+    ],
+    [
+      "BOE-A-2018-988",
+      "title3",
+      "art-21",
+      "Artículo 21. Reglamento de régimen interior."
+    ],
+    [
+      "BOE-A-2018-988",
+      "title4",
+      "art-23",
+      "Artículo 23. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-2018-988",
+      "title4",
+      "art-27",
+      "Artículo 27. Funcionamiento de los órganos de gobierno "
+    ],
+    [
+      "BOE-A-2018-988",
+      "title5",
+      "art-28",
+      "Artículo 28. Financiación."
+    ],
+    [
+      "BOE-A-2018-988",
+      "title5",
+      "art-29",
+      "Artículo 29. Contabilidad y patrimonio."
+    ],
+    [
+      "BOE-A-2018-988",
+      "title5",
+      "art-30",
+      "Artículo 30. Presupuestos."
+    ],
+    [
+      "BOE-A-2018-988",
+      "title5",
+      "art-31",
+      "Artículo 31. Elaboración y aprobación de los presupuest"
+    ],
+    [
+      "BOE-A-2018-988",
+      "title5",
+      "art-32",
+      "Artículo 32. Liquidación de los presupuestos y cuentas "
+    ],
+    [
+      "BOE-A-2018-988",
+      "title6",
+      "art-34",
+      "Artículo 34. Naturaleza y finalidad."
+    ],
+    [
+      "BOE-A-2018-988",
+      "title6",
+      "art-36",
+      "Artículo 36. Funciones."
+    ],
+    [
+      "BOE-A-2018-988",
+      "title6",
+      "art-38",
+      "Artículo 38. El pleno."
+    ],
+    [
+      "BOE-A-2018-988",
+      "title6",
+      "art-41",
+      "Artículo 41. La secretaria general."
+    ],
+    [
+      "BOE-A-2018-988",
+      "title6",
+      "art-46",
+      "Artículo 46. Reglamento de régimen interior y régimen j"
+    ],
+    [
+      "BOE-A-2018-988",
+      "title7",
+      "art-49",
+      "Artículo 49. Celebración infructuosa de una primera con"
+    ],
+    [
+      "BOE-A-2018-988",
+      "title7",
+      "art-50",
+      "Artículo 50. Suspensión y disolución de los órganos de "
     ]
   ],
   "tuviere": [
@@ -6399,6 +6525,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-65",
       "Artículo 65. Políticas públicas de investigación e inno"
+    ],
+    [
+      "BOE-A-2003-990",
+      "title5",
+      "art-14",
+      "Artículo 14. Fomento de la inserción sociolaboral."
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title5",
+      "art-49",
+      "Artículo 49. Apoyo a la promoción económica y empresari"
+    ],
+    [
+      "BOE-A-2012-877",
+      "title3",
+      "art-93",
+      "Artículo 93. Cooperativas de impulso empresarial."
     ]
   ],
   "tutorizado": [
@@ -6991,6 +7135,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-22",
       "Artículo 22. Permisos de flexibilidad horaria recuperab"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title6",
+      "art-134",
+      "Artículo 134. Actuaciones de prevención de la violencia"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title6",
+      "art-135",
+      "Artículo 135. Persona coordinadora de bienestar y prote"
+    ],
+    [
+      "BOE-A-2012-877",
+      "title3",
+      "art-93",
+      "Artículo 93. Cooperativas de impulso empresarial."
     ]
   ],
   "tutora": [
@@ -7401,6 +7563,48 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title7",
       "art-569-39",
       "Artículo 569-39. Hipoteca por razón de tutela o adminis"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-188",
+      "Artículo 188. Indicadores de desamparo."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-190",
+      "Artículo 190. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-202",
+      "Artículo 202. Guarda voluntaria."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-207",
+      "Artículo 207. Guarda provisional en casos de atención i"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-208",
+      "Artículo 208. Cese de la guarda provisional en casos de"
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-65",
+      "Artículo 65. Guarda provisional."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-67",
+      "Artículo 67. Guarda de hecho y tutela."
     ]
   ],
   "tutor": [
@@ -16377,6 +16581,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title12",
       "art-215",
       "Artículo 215. Modificación del Decreto 142/2010 (Carter"
+    ],
+    [
+      "BOE-A-2020-12882",
+      "title2",
+      "art-7",
+      "Artículo 7. Destinatarios del Programa de atención dent"
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title5",
+      "art-60",
+      "Artículo 60. La atención a la infancia y el apoyo a las"
     ]
   ],
   "turistico": [
@@ -17775,6 +17991,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-132",
       "Artículo 132. Modificación de la tasa por la utilizació"
+    ],
+    [
+      "BOE-A-1991-6605",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "turisticas": [
@@ -18653,6 +18875,30 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-58-bis",
       "Artículo 58 bis. Personas que pueden desarrollar las ac"
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title8",
+      "art-111",
+      "Artículo 111. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-12089",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-12089",
+      "title1",
+      "art-3",
+      "Artículo 3. Sujetos de la actividad turística."
+    ],
+    [
+      "BOE-A-1999-12089",
+      "title1",
+      "art-5",
+      "Artículo 5. Accesibilidad."
     ]
   ],
   "tumbas": [
@@ -19555,6 +19801,60 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-129",
       "Artículo 129. Formalización del acogimiento."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title6",
+      "art-135",
+      "Artículo 135. Persona coordinadora de bienestar y prote"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title6",
+      "art-137",
+      "Artículo 137. Entidades, centros y organizaciones para "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title6",
+      "art-138",
+      "Artículo 138. Delegado o delegada de protección."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-177",
+      "Artículo 177. Indicadores de riesgo."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-197",
+      "Artículo 197. Ejercicio de la tutela por la diputación "
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title4",
+      "art-46",
+      "Artículo 46. La prevención en el ámbito familiar."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-53",
+      "Artículo 53. Clases de medidas de protección."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-67",
+      "Artículo 67. Guarda de hecho y tutela."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-92",
+      "Artículo 92. Principios de actuación."
     ]
   ],
   "tuteladas": [
@@ -19737,6 +20037,30 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-105",
       "Artículo 105. Modificación de la tasa por la inscripció"
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title4",
+      "art-44",
+      "Artículo 44. Recursos residenciales."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-64",
+      "Artículo 64. Cartilla de salud infantil y tarjeta indiv"
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-110",
+      "Artículo 110. Declaración de idoneidad para la adopción"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-61",
+      "Artículo 61. Espacios libres y equipamientos de sistema"
     ]
   ],
   "tutelando": [
@@ -21153,6 +21477,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-102",
       "Artículo 102. Servicio de carga, estiba, descarga, dese"
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-57",
+      "Artículo 57. Cuota del canon para usos no domésticos."
     ]
   ],
   "tutorias": [
@@ -21645,6 +21975,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-129",
       "Artículo 129. Modificación de la tasa por los servicios"
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-32",
+      "Artículo 32. Deducciones autonómicas a aplicar sobre la"
     ]
   ],
   "turba": [
@@ -22007,6 +22343,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-88",
       "Artículo 88. Modificación de la disposición transitoria"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title7",
+      "art-139",
+      "Artículo 139. Adquisición de las fincas."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title8",
+      "art-151",
+      "Artículo 151. Procedimiento de otorgamiento de las lice"
     ]
   ],
   "tutelante": [
@@ -22207,6 +22555,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title8",
       "art-116",
       "Artículo 116. Museos concertados."
+    ],
+    [
+      "BOE-A-2018-988",
+      "title5",
+      "art-30",
+      "Artículo 30. Presupuestos."
+    ],
+    [
+      "BOE-A-2018-988",
+      "title5",
+      "art-31",
+      "Artículo 31. Elaboración y aprobación de los presupuest"
+    ],
+    [
+      "BOE-A-2018-988",
+      "title6",
+      "art-39",
+      "Artículo 39. Funciones del pleno."
     ]
   ],
   "tutelantes": [
@@ -22681,6 +23047,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-61",
       "Artículo 61. Planificación educativa y gestión democrát"
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title1",
+      "art-6",
+      "Artículo 6. Protección de los menores."
     ]
   ],
   "tutoras": [
@@ -22899,6 +23271,120 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-222-16",
       "Artículo 222-16. Tutela por personas jurídicas."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-92",
+      "Artículo 92. Publicidad dirigida a personas menores."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title6",
+      "art-135",
+      "Artículo 135. Persona coordinadora de bienestar y prote"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title6",
+      "art-137",
+      "Artículo 137. Entidades, centros y organizaciones para "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title6",
+      "art-138",
+      "Artículo 138. Delegado o delegada de protección."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-177",
+      "Artículo 177. Indicadores de riesgo."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-185",
+      "Artículo 185. Declaración de riesgo."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-187",
+      "Artículo 187. Situación de desamparo."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-194",
+      "Artículo 194. Oposición a las resoluciones y otras deci"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-196",
+      "Artículo 196. Consecuencias de la asunción de la tutela"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-201",
+      "Artículo 201. Supuestos de guarda."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-203",
+      "Artículo 203. Asunción de la guarda voluntaria."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title2",
+      "art-15",
+      "Artículo 15. Garantía del derecho al honor, a la intimi"
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title2",
+      "art-16",
+      "Artículo 16. Garantía del derecho a la libertad ideológ"
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title2",
+      "art-19",
+      "Artículo 19. Derecho al desarrollo de la competencia di"
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title2",
+      "art-22",
+      "Artículo 22. Garantía del derecho de la persona menor d"
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title2",
+      "art-27",
+      "Artículo 27. Garantía del derecho a la protección de la"
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-91",
+      "Artículo 91. Constitución y formalización del acogimien"
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title8",
+      "art-127",
+      "Artículo 127. Infracciones graves."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-48",
+      "Artículo 48. Incapacidades, prohibiciones e incompatibi"
     ]
   ],
   "turbinacion": [
@@ -23327,6 +23813,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title12",
       "art-421",
       "Artículo 421. Comisario."
+    ],
+    [
+      "BOE-A-2006-3158",
+      "title2",
+      "art-15",
+      "Artículo 15. Derechos y deberes de las personas usuaria"
     ]
   ],
   "turones": [
@@ -23951,6 +24443,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title7",
       "art-74-quater",
       "Artículo 74 quater. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2026-23274",
+      "title2",
+      "art-7",
+      "Artículo 7. Acreditación de los requisitos."
     ]
   ],
   "tundido": [
@@ -24263,6 +24761,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-105",
       "Artículo 105. Modificación de la tasa por la inscripció"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-197",
+      "Artículo 197. Ejercicio de la tutela por la diputación "
     ]
   ],
   "turnada": [
@@ -24291,6 +24795,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-53",
       "Artículo 53"
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
     ]
   ],
   "tupinambo": [
@@ -24357,6 +24867,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title5",
+      "art-64",
+      "Artículo 64. Régimen general de protección."
     ]
   ],
   "turista": [
@@ -24811,6 +25327,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-6",
       "Artículo 6. Prohibiciones."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-54",
+      "Artículo 54. Derechos específicos de las personas inter"
     ]
   ],
   "tutoriales": [
@@ -25317,6 +25839,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title7",
       "art-104",
       "Artículo 104. Reducciones de jornada para conciliar la "
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title8",
+      "art-107",
+      "Artículo 107. Otros permisos del personal funcionario."
     ]
   ],
   "tubular": [
@@ -25575,6 +26103,14 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title7",
       "art-561-36",
       "Artículo 561-36. Derechos de los usufructuarios."
+    ]
+  ],
+  "turisimo": [
+    [
+      "BOE-A-1999-12089",
+      "title4",
+      "art-45",
+      "Artículo 45. Empresas y organismos de promoción."
     ]
   ]
 };

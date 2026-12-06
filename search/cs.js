@@ -531,6 +531,12 @@ window.BOE_SEARCH_SHARDS["cs"] = {
       "title1",
       "art-6",
       "Artículo 6. Documento de movimiento."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-59",
+      "Artículo 59. Obligaciones formales de los notarios en l"
     ]
   ],
   "csc": [

@@ -911,6 +911,12 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title5",
+      "art-72",
+      "Artículo 72. Tecnologías de la información y la comunic"
     ]
   ],
   "startups": [
@@ -931,6 +937,12 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title7",
       "art-37",
       "Artículo 37. I+D+i en ciberseguridad 5G."
+    ],
+    [
+      "BOE-A-2026-15683",
+      "title1",
+      "art-25",
+      "Artículo 25. Startups de estudiantes."
     ]
   ],
   "station": [
@@ -1269,6 +1281,14 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title2",
       "art-27",
       "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ]
+  ],
+  "startup": [
+    [
+      "BOE-A-2026-15683",
+      "title1",
+      "art-25",
+      "Artículo 25. Startups de estudiantes."
     ]
   ]
 };

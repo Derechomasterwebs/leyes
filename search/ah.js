@@ -1767,6 +1767,18 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title2",
       "art-23",
       "Artículo 23. Fondo Ambiental de Política de Residuos y "
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-70",
+      "Artículo 70. Determinaciones en suelo urbano."
+    ],
+    [
+      "BOE-A-2026-15683",
+      "title4",
+      "art-81",
+      "Artículo 81. Modificación del Decreto legislativo 1/199"
     ]
   ],
   "ahorradores": [
@@ -2017,6 +2029,20 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title2",
       "art-2",
       "Artículo 2. Retribuciones especiales por sustituciones "
+    ]
+  ],
+  "ahuyentar": [
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-28",
+      "Artículo 28. Autorizaciones excepcionales para control "
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title5",
+      "art-66",
+      "Artículo 66. Autorizaciones excepcionales."
     ]
   ]
 };

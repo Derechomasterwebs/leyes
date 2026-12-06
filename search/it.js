@@ -1865,6 +1865,18 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title4",
       "art-132",
       "Artículo 132. Educación en materia de consumo."
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title4",
+      "art-42",
+      "Artículo 42. La promoción de la autonomía personal y la"
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title4",
+      "art-44",
+      "Artículo 44. Recursos residenciales."
     ]
   ],
   "italia": [
@@ -3261,6 +3273,24 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title4",
+      "art-45",
+      "Artículo 45. La inclusión social de las personas con di"
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title5",
+      "art-60",
+      "Artículo 60. La atención a la infancia y el apoyo a las"
     ]
   ],
   "its": [
@@ -3757,6 +3787,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title5",
       "art-27",
       "Artículo 27. Inspección."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-70",
+      "Artículo 70. Devengo y pago."
     ]
   ],
   "items": [
@@ -4169,6 +4205,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title1",
       "art-2",
       "Artículo 2. Beneficiarios."
+    ],
+    [
+      "BOE-A-2023-3125",
+      "title7",
+      "art-25",
+      "Artículo 25. Seguimiento y evaluación de los proyectos."
     ]
   ],
   "iterativo": [

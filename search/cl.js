@@ -511,6 +511,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-11",
       "Artículo 11. Tipos de intervención."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-80",
+      "Artículo 80. Contenido."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-88",
+      "Artículo 88. Plan General de Ordenación Urbana de los p"
     ]
   ],
   "clasificacion": [
@@ -2551,6 +2563,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-25",
       "Artículo 25. Libro del edificio."
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-14",
+      "Artículo 14. Infracciones leves."
+    ],
+    [
+      "BOE-A-2026-23274",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title2",
+      "art-20",
+      "Artículo 20. El suelo urbanizable."
     ]
   ],
   "clausulas": [
@@ -16821,6 +16851,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-45",
       "Artículo 45. Bonificaciones."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-121",
+      "Artículo 121. Bases y tipos de gravamen."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title3",
+      "art-30",
+      "Artículo 30. Ámbitos de participación."
     ]
   ],
   "climatica": [
@@ -17237,6 +17279,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-3125",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2023-3125",
+      "title4",
+      "art-12",
+      "Artículo 12. Ámbitos de actuación."
+    ],
+    [
+      "BOE-A-2026-15683",
+      "title7",
+      "art-122",
+      "Artículo 122. Modificación de la Orden 12/2023, de 17 d"
+    ],
+    [
+      "BOE-A-2026-15683",
+      "title8",
+      "art-125",
+      "Artículo 125. Modificación del Decreto-ley 14/2020, de "
     ]
   ],
   "claramente": [
@@ -18537,6 +18603,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-14",
       "Artículo 14. Conductas gravemente perjudiciales para la"
+    ],
+    [
+      "BOE-A-2002-14086",
+      "title1",
+      "art-19",
+      "Artículo 19. Conservación y destrucción de los datos am"
     ]
   ],
   "clave": [
@@ -19887,6 +19959,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-60",
       "Artículo 60. Obsequios."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title2",
+      "art-28",
+      "Artículo 28. Garantía del derecho al medio ambiente sal"
     ]
   ],
   "clasificaciones": [
@@ -20525,6 +20603,66 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-30",
       "Artículo 30. Créditos y programas presupuestarios."
+    ],
+    [
+      "BOE-A-2001-3896",
+      "title9",
+      "art-82",
+      "Artículo 82. Del presupuesto."
+    ],
+    [
+      "BOE-A-2002-14086",
+      "title1",
+      "art-13",
+      "Artículo 13. Homogeneidad, comparabilidad y especialida"
+    ],
+    [
+      "BOE-A-2002-14086",
+      "title2",
+      "art-26",
+      "Artículo 26. Funciones de la Consejería competente en m"
+    ],
+    [
+      "BOE-A-2002-14086",
+      "title2",
+      "art-34",
+      "Artículo 34. Unidades estadísticas de las Consejerías."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-73",
+      "Artículo 73. Principios de actuación."
+    ],
+    [
+      "BOE-A-2026-23274",
+      "title2",
+      "art-7",
+      "Artículo 7. Acreditación de los requisitos."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title6",
+      "art-248",
+      "Artículo 248. Indivisibilidad de las parcelas."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title2",
+      "art-18",
+      "Artículo 18. Clases de suelo."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title4",
+      "art-38",
+      "Artículo 38. Deportistas de alto nivel de Andalucía."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title4",
+      "art-39",
+      "Artículo 39. Deportistas de alto rendimiento de Andaluc"
     ]
   ],
   "clemencia": [
@@ -22411,6 +22549,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-81",
       "Artículo 81. Inscripción registral de la clasificación."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-273",
+      "Artículo 273. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-277",
+      "Artículo 277. Cuota tributaria."
     ]
   ],
   "clasificara": [
@@ -22755,6 +22905,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-67",
+      "Artículo 67. Concepto de Plan General de Ordenación Urb"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title2",
+      "art-18",
+      "Artículo 18. Clases de suelo."
     ]
   ],
   "claros": [
@@ -24121,6 +24283,114 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-80",
       "Artículo 80. Información previa de las empresas prestad"
+    ],
+    [
+      "BOE-A-2025-18966",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos de la simplificación administrati"
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title5",
+      "art-50",
+      "Artículo 50. Programas de financiación a la actividad e"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title3",
+      "art-26",
+      "Artículo 26. Derecho a ser oída y escuchada."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-69",
+      "Artículo 69. Programas educativos para la promoción del"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-92",
+      "Artículo 92. Publicidad dirigida a personas menores."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-126",
+      "Artículo 126. Prevención y detección de la exclusión so"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title6",
+      "art-148",
+      "Artículo 148. Actuaciones de los recursos de acogimient"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title6",
+      "art-152",
+      "Artículo 152. Actuaciones en el ámbito judicial."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-164",
+      "Artículo 164. Derechos en el marco de los procedimiento"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-182",
+      "Artículo 182. Deber de participación y colaboración de "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-193",
+      "Artículo 193. Resolución."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-209",
+      "Artículo 209. Derechos de las personas menores de edad "
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title8",
+      "art-293",
+      "Artículo 293. Derechos y deberes de las personas menore"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-19",
+      "Artículo 19. Garantía de los derechos de las personas L"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-28",
+      "Artículo 28. Derecho a la integridad física y moral."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-92",
+      "Artículo 92. Principios de actuación."
+    ],
+    [
+      "BOE-A-2026-15683",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto del capítulo."
+    ],
+    [
+      "BOE-A-2026-15683",
+      "title1",
+      "art-6",
+      "Artículo 6. Lenguaje claro."
     ]
   ],
   "clinicos": [
@@ -25397,6 +25667,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-21",
       "Artículo 21. Exenciones."
+    ],
+    [
+      "BOE-A-2022-4920",
+      "title6",
+      "art-44",
+      "Artículo 44. Hecho imponible."
     ]
   ],
   "clinicas": [
@@ -30577,6 +30853,48 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title7",
       "art-102",
       "Artículo 102. Clasificación."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title2",
+      "art-4",
+      "Artículo 4. Concepto y clases de personal empleado públ"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-226",
+      "Artículo 226. Modalidades de acogimiento familiar."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title5",
+      "art-81",
+      "Artículo 81. Concepto y finalidad."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title3",
+      "art-34",
+      "Artículo 34. Las clases de suelo y su clasificación."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title3",
+      "art-35",
+      "Artículo 35. Clasificación del suelo en los municipios "
+    ],
+    [
+      "BOE-A-2018-806",
+      "title2",
+      "art-22",
+      "Artículo 22. Servicios urbanísticos básicos."
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title3",
+      "art-20",
+      "Artículo 20. Tipología del deporte."
     ]
   ],
   "clasifiquen": [
@@ -30929,6 +31247,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-8-bis",
       "Artículo 8 bis. Eficacia y eficiencia en materia urbaní"
+    ],
+    [
+      "BOE-A-2012-10756",
+      "title1",
+      "art-2",
+      "Artículo 2. Horario de trabajo."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title3",
+      "art-42",
+      "Artículo 42. Suelo Urbanizable."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-73",
+      "Artículo 73. Documentación."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title2",
+      "art-20",
+      "Artículo 20. El suelo urbanizable."
     ]
   ],
   "climaticos": [
@@ -31417,6 +31759,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-21",
       "Artículo 21. Naturaleza."
+    ],
+    [
+      "BOE-A-2023-3125",
+      "title3",
+      "art-11",
+      "Artículo 11. Criterios para determinar las áreas de ate"
     ]
   ],
   "cloro": [
@@ -31969,6 +32317,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2001-3896",
+      "title6",
+      "art-51",
+      "Artículo 51. De la Atención Sanitaria Urgente."
     ]
   ],
   "clarificar": [
@@ -32231,6 +32585,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-23",
       "Artículo 23. Organización y funcionamiento."
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-12",
+      "Artículo 12. Infracciones muy graves."
     ]
   ],
   "clarificacion": [
@@ -32415,6 +32775,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-50",
       "Art. 50."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title2",
+      "art-30",
+      "Artículo 30. Garantía del derecho a la cultura, el ocio"
     ]
   ],
   "clasificando": [
@@ -32677,6 +33043,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-88",
       "Artículo 88. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-3158",
+      "title6",
+      "art-50",
+      "Artículo 50. Responsabilidad."
     ]
   ],
   "clausurar": [
@@ -32981,6 +33353,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-16",
       "Artículo 16. Las Direcciones Funcionales."
+    ],
+    [
+      "BOE-A-2001-3896",
+      "title6",
+      "art-44",
+      "Artículo 44. Áreas de Salud."
     ]
   ],
   "climatizado": [
@@ -33079,6 +33457,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title6",
+      "art-91",
+      "Artículo 91. Catálogo de hábitats y elementos geomorfol"
     ]
   ],
   "clausurada": [
@@ -33161,6 +33545,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title2",
+      "art-13",
+      "Artículo 13. Conservación de los hábitats."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title4",
+      "art-46",
+      "Artículo 46. Suspensión de la actividad cinegética."
     ]
   ],
   "clorocianogeno": [
@@ -34605,6 +35001,14 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-32",
       "Artículo 32. Medidas de prevención."
+    ]
+  ],
+  "clarificadora": [
+    [
+      "BOE-A-2022-13844",
+      "title4",
+      "art-90",
+      "Artículo 90. Elaboración."
     ]
   ]
 };

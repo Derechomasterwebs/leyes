@@ -92,5 +92,13 @@ window.BOE_SEARCH_SHARDS["zi"] = {
       "art-2",
       "Artículo 2. Características mínimas de las bocas de hom"
     ]
+  ],
+  "zip": [
+    [
+      "BOE-A-1998-20256",
+      "title3",
+      "art-56-quinquies",
+      "Artículo 56 quinquies. Zonificación de la Red Natura 20"
+    ]
   ]
 };

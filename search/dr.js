@@ -1657,6 +1657,18 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title4",
       "art-64",
       "Artículo 64. Adaptación al cambio climático en el medio"
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title2",
+      "art-24",
+      "Artículo 24. Documentación."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title3",
+      "art-68-bis",
+      "Artículo 68 bis. Medidas para la reducción del consumo "
     ]
   ],
   "dragados": [
@@ -2077,6 +2089,18 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title3",
       "art-36",
       "Artículo 36. Las enseñanzas artísticas."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-424",
+      "Artículo 424. Hecho imponible."
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-427",
+      "Artículo 427. Cuota tributaria."
     ]
   ],
   "drenajes": [
@@ -2229,6 +2253,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title4",
       "art-64",
       "Artículo 64. Adaptación al cambio climático en el medio"
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title5",
+      "art-66",
+      "Artículo 66. Infracciones."
     ]
   ],
   "drogodependencias": [
@@ -2351,6 +2381,228 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title1",
       "art-10",
       "Artículo 10. Actuaciones de la Administración sanitaria"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-92",
+      "Artículo 92. Publicidad dirigida a personas menores."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-101",
+      "Artículo 101. Limitaciones en relación con sustancias."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-113",
+      "Artículo 113. Atención sanitaria a personas menores con"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-114",
+      "Artículo 114. Atención sociosanitaria."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la ley."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title1",
+      "art-4",
+      "Artículo 4. De los derechos."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title1",
+      "art-6",
+      "Artículo 6. Protección de los menores."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-8",
+      "Artículo 8. Objetivos generales."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-9",
+      "Artículo 9. Principios rectores."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-10",
+      "Artículo 10. Actuaciones informativas."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-11",
+      "Artículo 11. Actuaciones en el ámbito docente."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-12",
+      "Artículo 12. Actuaciones preventivas dentro del ámbito "
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-14",
+      "Artículo 14. Actuaciones en el ámbito familiar y juveni"
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-16",
+      "Artículo 16. Actuaciones en el ámbito laboral."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-30",
+      "Artículo 30. Principios básicos."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-31",
+      "Artículo 31. Centros y servicios de atención integrados"
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-32",
+      "Artículo 32. Programas de atención."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-33",
+      "Artículo 33. Autorización de centros y servicios."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-34",
+      "Artículo 34. Entidades privadas y sociales."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-35",
+      "Artículo 35. Registro de entidades, centros y servicios"
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-37",
+      "Artículo 37. Los programas de incorporación social."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-38",
+      "Artículo 38. Niveles asistenciales."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-39",
+      "Artículo 39. Investigación."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-40",
+      "Artículo 40. Formación."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title3",
+      "art-42",
+      "Artículo 42. Competencias del Gobierno de las Illes Bal"
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title3",
+      "art-43",
+      "Artículo 43. Competencias de la consejería competente e"
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title3",
+      "art-44",
+      "Artículo 44. Los consejos insulares."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title3",
+      "art-45",
+      "Artículo 45. Los municipios."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title3",
+      "art-47",
+      "Artículo 47. Funciones y objetivos."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title3",
+      "art-48",
+      "Artículo 48. Comisión Institucional en materia de droga"
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title3",
+      "art-49",
+      "Artículo 49. Comisiones insulares de coordinación."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title3",
+      "art-50",
+      "Artículo 50. Naturaleza y características."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title3",
+      "art-51",
+      "Artículo 51. Contenido del Plan."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title3",
+      "art-52",
+      "Artículo 52. Elaboración y aprobación del Plan."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title4",
+      "art-54",
+      "Artículo 54. Régimen de infracciones y sanciones."
     ]
   ],
   "drogodependientes": [
@@ -2395,6 +2647,96 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title1",
       "art-3",
       "Artículo 3. Destinatarios y beneficiarios."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title1",
+      "art-5",
+      "Artículo 5. Contenido de los derechos."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-15",
+      "Artículo 15. Actuaciones en el ámbito judicial y penite"
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-16",
+      "Artículo 16. Actuaciones en el ámbito laboral."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-30",
+      "Artículo 30. Principios básicos."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-31",
+      "Artículo 31. Centros y servicios de atención integrados"
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-33",
+      "Artículo 33. Autorización de centros y servicios."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-37",
+      "Artículo 37. Los programas de incorporación social."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-38",
+      "Artículo 38. Niveles asistenciales."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-40",
+      "Artículo 40. Formación."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title3",
+      "art-43",
+      "Artículo 43. Competencias de la consejería competente e"
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title3",
+      "art-44",
+      "Artículo 44. Los consejos insulares."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title3",
+      "art-48",
+      "Artículo 48. Comisión Institucional en materia de droga"
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title4",
+      "art-55",
+      "Artículo 55. Tipos de infracciones."
     ]
   ],
   "droga": [
@@ -2487,6 +2829,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title2",
       "art-47",
       "Artículo 47. Consumo de drogas, estupefacientes o susta"
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "drv": [
@@ -2689,6 +3037,42 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title2",
       "art-11",
       "Artículo 11. Salud."
+    ],
+    [
+      "BOE-A-2022-13844",
+      "title5",
+      "art-199",
+      "Artículo 199. Obligados a dar cumplimiento al deber de "
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la ley."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-31",
+      "Artículo 31. Centros y servicios de atención integrados"
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title3",
+      "art-52",
+      "Artículo 52. Elaboración y aprobación del Plan."
     ]
   ],
   "drogadiccion": [
@@ -2721,6 +3105,18 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title5",
       "art-43",
       "Artículo 43. Drogadicción y demás conductas que generan"
+    ],
+    [
+      "BOE-A-2003-990",
+      "title1",
+      "art-2",
+      "Artículo 2. Destinatarios de la inserción sociolaboral."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-32",
+      "Artículo 32. Programas de atención."
     ]
   ],
   "dragonera": [
@@ -2759,6 +3155,30 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-31",
+      "Artículo 31. Centros y servicios de atención integrados"
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-32",
+      "Artículo 32. Programas de atención."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-36",
+      "Artículo 36. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2005-9061",
+      "title2",
+      "art-37",
+      "Artículo 37. Los programas de incorporación social."
     ]
   ],
   "dramaturgia": [

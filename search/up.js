@@ -98,5 +98,13 @@ window.BOE_SEARCH_SHARDS["up"] = {
       "art-19",
       "Artículo 19. Composición"
     ]
+  ],
+  "upv": [
+    [
+      "BOE-A-2024-4784",
+      "title7",
+      "art-224",
+      "Artículo 224. Trato preferente en el ámbito de la educa"
+    ]
   ]
 };

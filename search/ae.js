@@ -13931,6 +13931,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-9",
       "Artículo 9. Mapas de capacidad acústica."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title8",
+      "art-158-quinquies",
+      "Artículo 158 quinquies. Intervención y alcance de las e"
     ]
   ],
   "aeroespaciales": [
@@ -14349,6 +14355,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-6",
       "Artículo 6. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title2",
+      "art-26",
+      "Artículo 26. Cuota tributaria."
     ]
   ],
   "aerogeneradores": [
@@ -14453,6 +14465,24 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-8",
       "Artículo 8. Criterios específicos para la implantación "
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title2",
+      "art-22",
+      "Artículo 22. Obligados tributarios."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title2",
+      "art-23",
+      "Artículo 23. Base imponible."
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title2",
+      "art-26",
+      "Artículo 26. Cuota tributaria."
     ]
   ],
   "aeroespacial": [
@@ -20961,6 +20991,14 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-8",
       "Artículo 8. Recursos de las agrupaciones tradicionales."
+    ]
+  ],
+  "aes": [
+    [
+      "BOE-A-2013-2558",
+      "title4",
+      "art-105",
+      "Artículo 105. Cuota tributaria."
     ]
   ]
 };

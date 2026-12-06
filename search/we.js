@@ -1005,6 +1005,12 @@ window.BOE_SEARCH_SHARDS["we"] = {
       "title1",
       "art-6",
       "Artículo 6. Formas de violencia LGBTI-fóbica."
+    ],
+    [
+      "BOE-A-2014-11992",
+      "title3",
+      "art-25",
+      "Artículo 25. Condiciones de accesibilidad de los servic"
     ]
   ],
   "western": [

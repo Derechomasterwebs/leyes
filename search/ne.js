@@ -11161,6 +11161,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-87",
       "Artículo 87. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-2752",
+      "title4",
+      "art-37",
+      "Artículo 37. Prestaciones técnicas de Servicios Sociale"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title1",
+      "art-11",
+      "Artículo 11. Protección contra la violencia."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title2",
+      "art-14",
+      "Artículo 14. Garantía del derecho a la vida y a la inte"
+    ],
+    [
+      "BOE-A-2016-7566",
+      "title10",
+      "art-117",
+      "Artículo 117. Infracciones graves."
     ]
   ],
   "negarse": [
@@ -12057,6 +12081,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title8",
       "art-86",
       "Artículo 86. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title5",
+      "art-59",
+      "Artículo 59. Infracciones."
     ]
   ],
   "negra": [
@@ -14013,6 +14043,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-51",
       "Artículo 51. Autorizaciones."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-17",
+      "Artículo 17. Licencia de caza."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-25",
+      "Artículo 25. De la propiedad de las piezas de caza y de"
     ]
   ],
   "negociados": [
@@ -15541,6 +15583,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-46",
       "Artículo 46. Eficacia jurídica en España de las disposi"
+    ],
+    [
+      "BOE-A-2009-13567",
+      "title2",
+      "art-8",
+      "Artículo 8. Carácter personalísimo."
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title4",
+      "art-40",
+      "Artículo 40. Presencia de mujeres y hombres en la negoc"
     ]
   ],
   "negociadoras": [
@@ -15843,6 +15897,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-81",
       "Artículo 81. Promoción de la participación de las mujer"
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title11",
+      "art-148",
+      "Artículo 148. Mesas de negociación."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title11",
+      "art-150",
+      "Artículo 150. Constitución y composición de las mesas d"
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title11",
+      "art-154",
+      "Artículo 154. Vigencia de los pactos y acuerdos."
     ]
   ],
   "negociacion": [
@@ -18453,6 +18525,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-49",
       "Artículo 49. Incorporaciones de créditos."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title8",
+      "art-107",
+      "Artículo 107. Otros permisos del personal funcionario."
     ]
   ],
   "negociar": [
@@ -19417,6 +19495,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-21",
       "Artículo 21. Solicitud de la prestación económica por m"
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title8",
+      "art-102",
+      "Artículo 102. Permiso por maternidad."
     ]
   ],
   "negocios": [
@@ -23051,6 +23135,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title9",
       "art-79",
       "Artículo 79. Obligaciones formales de las entidades de "
+    ],
+    [
+      "BOE-A-2021-11513",
+      "title4",
+      "art-21",
+      "Artículo 21. Contratación del sector público."
+    ],
+    [
+      "BOE-A-2017-1373",
+      "title2",
+      "art-16",
+      "Artículo 16. Información sobre contratación pública."
     ]
   ],
   "negociaran": [
@@ -23585,6 +23681,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-80",
       "Artículo 80. Intervenciones en conjuntos históricos."
+    ],
+    [
+      "BOE-A-2002-14086",
+      "title3",
+      "art-41",
+      "Artículo 41. Otras estadísticas."
+    ],
+    [
+      "BOE-A-1987-4255",
+      "title6",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "negociadores": [
@@ -24115,6 +24223,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-3896",
+      "title6",
+      "art-52",
+      "Artículo 52. De la Atención Sociosanitaria."
     ]
   ],
   "negociara": [
@@ -24409,6 +24523,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-622-5",
       "Artículo 622-25. Autocontratación y conflictos de inter"
+    ],
+    [
+      "BOE-A-2009-13567",
+      "title1",
+      "art-1",
+      "Artículo 1. Concepto y finalidad de la mediación."
+    ],
+    [
+      "BOE-A-2011-2752",
+      "title4",
+      "art-37",
+      "Artículo 37. Prestaciones técnicas de Servicios Sociale"
     ]
   ],
   "negocian": [
@@ -28917,6 +29043,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-123",
       "Artículo 123. Actuación de las administraciones pública"
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title3",
+      "art-15",
+      "Artículo 15. Definición."
     ]
   ],
   "negase": [
@@ -29081,6 +29213,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-18",
       "Artículo 18. Comprobación del contenido de los envíos."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-25",
+      "Artículo 25. De la propiedad de las piezas de caza y de"
     ]
   ],
   "negada": [
@@ -30435,6 +30573,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 7/1998, de 13 de abr"
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title11",
+      "art-147",
+      "Artículo 147. Negociación colectiva."
     ]
   ],
   "necesitan": [
@@ -30929,6 +31073,54 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-48",
       "Artículo 48. Atención integral de carácter social y san"
+    ],
+    [
+      "BOE-A-2009-13567",
+      "title3",
+      "art-12",
+      "Artículo 12. Inicio de la mediación."
+    ],
+    [
+      "BOE-A-2009-13567",
+      "title3",
+      "art-19",
+      "Artículo 19. Acuerdos y comunicación del resultado de l"
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title2",
+      "art-7",
+      "Artículo 7. Organización administrativa."
+    ],
+    [
+      "BOE-A-2011-2752",
+      "title6",
+      "art-47",
+      "Artículo 47. Atención social y sanitaria."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title3",
+      "art-32",
+      "Artículo 32. Derecho a la salud."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title4",
+      "art-58",
+      "Artículo 58. Medidas orientadas a promover un nivel bás"
+    ],
+    [
+      "BOE-A-1991-23616",
+      "title1",
+      "art-7",
+      "Artículo 7. Presentación de candidaturas."
+    ],
+    [
+      "BOE-A-2018-806",
+      "title8",
+      "art-158-octies",
+      "Artículo 158 octies. Autorización administrativa."
     ]
   ],
   "negar": [
@@ -31195,6 +31387,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-140",
       "Artículo 140. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-16138",
+      "title1",
+      "art-12",
+      "Artículo 12. Infracciones muy graves."
     ]
   ],
   "negociable": [
@@ -32095,6 +32293,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-60",
       "Artículo 60. La autonomía de los centros sostenidos con"
+    ],
+    [
+      "BOE-A-2002-18103",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
     ]
   ],
   "negros": [
@@ -32471,6 +32675,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-621-76",
       "Artículo 621-77. Resolución del contrato."
+    ],
+    [
+      "BOE-A-1984-15211",
+      "title2",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "negrita": [
@@ -32647,6 +32857,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-52",
       "Artículo 52. Valor probatorio de las declaraciones de l"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-55",
+      "Artículo 55. Derechos específicos de las personas trans"
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-107",
+      "Artículo 107. Cooperación internacional para el desarro"
     ]
   ],
   "negociada": [
@@ -32781,6 +33003,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios informadores."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-67",
+      "Artículo 67. Planes LGTBI en el empleo público."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-70",
+      "Artículo 70. Medidas planificadas y recursos para la ig"
     ]
   ],
   "neutro": [
@@ -33059,6 +33293,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-5",
       "Artículo 5. Discriminación LGBTI-fóbica."
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title4",
+      "art-32",
+      "Artículo 32. Promoción de la igualdad de trato y de opo"
     ]
   ],
   "neonatal": [
@@ -33079,6 +33325,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-21",
       "Artículo 21. Actualización de la cartera de servicios d"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-105",
+      "Artículo 105. Prevención y detección de trastornos del "
     ]
   ],
   "neurodegenerativos": [
@@ -35681,6 +35933,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-10",
       "Artículo 10. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title3",
+      "art-27",
+      "Artículo 27. Prohibiciones para la protección de poblac"
     ]
   ],
   "neumatico": [
@@ -35993,6 +36251,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-4",
       "Artículo 4. Conceptos legales."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title5",
+      "art-125",
+      "Artículo 125. Atención a personas menores en riesgo o s"
     ]
   ],
   "nerja": [
@@ -37039,6 +37303,14 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-511-2",
       "Artículo 511-2. Bienes inmuebles y muebles."
+    ]
+  ],
+  "nefrologia": [
+    [
+      "BOE-A-2013-2253",
+      "title1",
+      "art-11",
+      "Artículo 11. Comités hospitalarios de transfusión."
     ]
   ]
 };

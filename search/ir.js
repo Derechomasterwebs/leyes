@@ -289,6 +289,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-120",
       "Artículo 120. Procedimiento de adopción de medidas caut"
+    ],
+    [
+      "BOE-A-2013-2558",
+      "title2",
+      "art-10",
+      "Artículo 10. Memoria económico-financiera."
     ]
   ],
   "iran": [
@@ -3265,6 +3271,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-87",
       "Artículo 87. Procedimiento."
+    ],
+    [
+      "BOE-A-2015-9676",
+      "title5",
+      "art-62",
+      "Artículo 62. Competencia y procedimiento."
+    ],
+    [
+      "BOE-A-2011-7752",
+      "title10",
+      "art-128",
+      "Artículo 128. Principio de irretroactividad."
     ]
   ],
   "irregulares": [
@@ -4627,6 +4645,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-11-quinquies",
       "Artículo 11 quinquies. Deducción en la cuota íntegra au"
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-32",
+      "Artículo 32. Deducciones autonómicas a aplicar sobre la"
     ]
   ],
   "irrevocabilidad": [
@@ -5459,6 +5483,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-117",
       "Artículo 117. Compras de prueba, tomas de muestras y pr"
+    ],
+    [
+      "BOE-A-2014-11992",
+      "title7",
+      "art-74",
+      "Artículo 74. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-1987-4053",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "irrevocable": [
@@ -6187,6 +6223,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-46",
       "Artículo 46. Obligación de instalar y mantener aparatos"
+    ],
+    [
+      "BOE-A-2011-2752",
+      "title14",
+      "art-87",
+      "Artículo 87. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-13022",
+      "title9",
+      "art-92",
+      "Artículo 92. Clasificación de las infracciones."
     ]
   ],
   "irrelevante": [
@@ -6689,6 +6737,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-5",
       "Artículo 5. Daños a particulares."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-50",
+      "Artículo 50. Responsabilidad social."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title5",
+      "art-124",
+      "Artículo 124. Sanciones y su graduación."
     ]
   ],
   "irrespetuosas": [
@@ -7053,6 +7113,42 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-47",
       "Artículo 47. Eliminación de residuos."
+    ],
+    [
+      "BOE-A-2025-18966",
+      "title7",
+      "art-68",
+      "Artículo 68. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-16378",
+      "title8",
+      "art-116",
+      "Artículo 116. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title3",
+      "art-24",
+      "Artículo 24. Derecho a la prevalencia del interés super"
+    ],
+    [
+      "BOE-A-2024-4784",
+      "title12",
+      "art-327",
+      "Artículo 327. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2026-23272",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-22",
+      "Artículo 22. Abandono escolar."
     ]
   ],
   "irrogarian": [
@@ -7263,6 +7359,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "art-226",
       "Artículo 226. Tala y derribo de árboles."
+    ],
+    [
+      "BOE-A-1998-20256",
+      "title5",
+      "art-67",
+      "Artículo 67. Sanciones."
     ]
   ],
   "irrenunciables": [
@@ -7385,6 +7487,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-3",
       "Artículo 3. Derechos de los consumidores y usuarios."
+    ],
+    [
+      "BOE-A-1989-12125",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "irrelevantes": [
@@ -8013,6 +8121,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-6",
       "Artículo 6. Deducción autonómica por cuidado de hijos m"
+    ],
+    [
+      "BOE-A-2017-13750",
+      "title3",
+      "art-31-ter",
+      "Artículo 31 ter. Deflactación del tramo autonómico de l"
     ]
   ],
   "irrogase": [
@@ -8829,6 +8943,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-6877",
+      "title2",
+      "art-8",
+      "Artículo 8. Responsabilidad por daños causados por espe"
     ]
   ],
   "irredimible": [
@@ -9003,6 +9123,36 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-67",
       "Artículo 67. Fusión especial."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-68",
+      "Artículo 68. Aplicación de resultados positivos."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-70",
+      "Artículo 70. Fondo de Reserva Obligatorio."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-71",
+      "Artículo 71. Fondo de Formación y Sostenibilidad."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-75",
+      "Artículo 75. Fusión."
+    ],
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-78",
+      "Artículo 78. Transformación."
     ]
   ],
   "iris": [
@@ -9089,6 +9239,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title50",
       "art-844",
       "Artículo 844."
+    ],
+    [
+      "BOE-A-2011-2752",
+      "title14",
+      "art-86",
+      "Artículo 86. Infracciones graves."
     ]
   ],
   "irrepartibles": [
@@ -9365,6 +9521,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-10",
       "Artículo 10. Reglas de interpretación del planeamiento "
+    ],
+    [
+      "BOE-A-2018-806",
+      "title1",
+      "art-10",
+      "Artículo 10. Interpretación de las determinaciones de l"
     ]
   ],
   "irrisorias": [
@@ -9409,6 +9571,30 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-64",
       "Artículo 64. Investigación, desarrollo e innovación."
+    ]
+  ],
+  "irreprimible": [
+    [
+      "BOE-A-2005-9061",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "irrespetuoso": [
+    [
+      "BOE-A-1998-20256",
+      "title5",
+      "art-66",
+      "Artículo 66. Infracciones."
+    ]
+  ],
+  "irrepartibilidad": [
+    [
+      "BOE-A-2012-877",
+      "title2",
+      "art-78",
+      "Artículo 78. Transformación."
     ]
   ]
 };

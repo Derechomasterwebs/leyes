@@ -2052,5 +2052,13 @@ window.BOE_SEARCH_SHARDS["um"] = {
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
+  ],
+  "umap": [
+    [
+      "BOE-A-2026-23271",
+      "title3",
+      "art-62",
+      "Artículo 62. Atención sanitaria a las personas trans."
+    ]
   ]
 };

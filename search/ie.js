@@ -373,6 +373,18 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title6",
       "art-44",
       "Artículo 44. Delegación de las tareas de verificación d"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title8",
+      "art-158-ter",
+      "Artículo 158 ter. Concepto de entidades privadas de cer"
+    ],
+    [
+      "BOE-A-2018-806",
+      "title8",
+      "art-158-octies",
+      "Artículo 158 octies. Autorización administrativa."
     ]
   ],
   "iet": [
