@@ -4553,6 +4553,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-59",
       "Artículo 59. T8: Tasa de suministros."
+    ],
+    [
+      "BOE-A-2023-25012",
+      "title5",
+      "art-26",
+      "Artículo 26. Fomento del sistema tarifario único."
     ]
   ],
   "tasa": [
@@ -6977,6 +6983,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title2",
+      "art-16",
+      "Artículo 16. Concurso de normas."
     ]
   ],
   "tareas": [
@@ -10563,6 +10575,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-71",
       "Artículo 71. Régimen de aplicación."
+    ],
+    [
+      "BOE-A-2023-13763",
+      "title3",
+      "art-17",
+      "Artículo 17. Prórroga del convenio."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title7",
+      "art-139",
+      "Artículo 139. Infracciones en materia de contratos con "
     ]
   ],
   "tablon": [
@@ -18931,6 +18955,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-65",
       "Artículo 65. Definición."
+    ],
+    [
+      "BOE-A-2023-13763",
+      "title5",
+      "art-39",
+      "Artículo 39. Vigencia y renovación."
     ]
   ],
   "tasador": [
@@ -20053,6 +20083,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-61",
       "Artículo 61. Técnicas de drenaje sostenibles."
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title3",
+      "art-23",
+      "Artículo 23. Las directrices de ordenación del litoral."
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title5",
+      "art-55",
+      "Artículo 55. Usos de la cadena mar-industria alimentari"
     ]
   ],
   "tarjetas": [
@@ -27235,6 +27277,48 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-49",
       "Artículo 49. Perspectiva de género en la universidad y "
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-4",
+      "Artículo 4. Fines del Sistema Educativo Vasco."
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title5",
+      "art-44",
+      "Artículo 44. Líneas de intervención."
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos generales."
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title2",
+      "art-18",
+      "Artículo 18. Personal de la investigación del Sistema R"
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title2",
+      "art-23",
+      "Artículo 23. Captación, retorno y retención del talento"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title4",
+      "art-36",
+      "Artículo 36. Actuaciones en el ámbito de la cultura emp"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-62",
+      "Artículo 62. Fomento del deporte en el medio rural."
     ]
   ],
   "tamanos": [
@@ -27423,6 +27507,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-22",
       "Artículo 22. Limitaciones."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title7",
+      "art-137",
+      "Artículo 137. Infracciones en materia de información, c"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title7",
+      "art-139",
+      "Artículo 139. Infracciones en materia de contratos con "
     ]
   ],
   "tacticos": [
@@ -28635,6 +28731,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-92",
       "Artículo 92. La comprobación material del gasto."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title5",
+      "art-44",
+      "Artículo 44. Patrimonio digital madrileño."
     ]
   ],
   "tablados": [
@@ -30577,6 +30679,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-19",
       "Artículo 19. Utilización de las lenguas cooficiales en "
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title13",
+      "art-124",
+      "Artículo 124. Infracciones graves."
     ]
   ],
   "tacha": [
@@ -30829,6 +30937,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2023-26637",
+      "title2",
+      "art-15",
+      "Artículo 15. Personal."
+    ],
+    [
+      "BOE-A-2023-26637",
+      "title3",
+      "art-23",
+      "Artículo 23. Grupos de clasificación."
     ]
   ],
   "tachas": [
@@ -33117,6 +33237,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-13",
       "Artículo 13. Requisitos exigidos para la concesión de l"
+    ],
+    [
+      "BOE-A-2023-10346",
+      "title4",
+      "art-9",
+      "Artículo 9. Uso de los símbolos."
     ]
   ],
   "tajo": [
@@ -33723,6 +33849,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-20",
       "Artículo 20. Áreas Patrimoniales de interés cultural."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-54",
+      "Artículo 54. Promoción de la innovación."
     ]
   ],
   "tacitos": [
@@ -38189,6 +38321,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-7",
       "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title7",
+      "art-73",
+      "Artículo 73. Funciones y características."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title10",
+      "art-95",
+      "Artículo 95. Programas de apoyo."
     ]
   ],
   "tacticas": [
@@ -38341,6 +38485,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-21",
       "Artículo 21. Comisión Técnica de Atención y Gestión de "
+    ],
+    [
+      "BOE-A-2023-26637",
+      "title2",
+      "art-3",
+      "Artículo 3. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-2023-26637",
+      "title2",
+      "art-5",
+      "Artículo 5. Facultades."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tarifadas": [
@@ -39509,6 +39671,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-17",
       "Artículo 17. Categorías de los bienes inmateriales."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-111",
+      "Artículo 111. Cooperativas de servicios empresariales y"
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-129",
+      "Artículo 129. Cooperativas sanitarias, cooperativas de "
     ]
   ],
   "talada": [
@@ -40061,6 +40235,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-10",
       "Artículo 10. Dispositivos de asistencia sanitaria duran"
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-101",
+      "Artículo 101. Clasificación: carácter y régimen jurídic"
     ]
   ],
   "tasables": [
@@ -41369,6 +41549,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title9",
       "art-163",
       "Artículo 163. Cuota."
+    ],
+    [
+      "BOE-A-2023-17646",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "tanatologica": [
@@ -41821,6 +42007,22 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "tambe": [
+    [
+      "BOE-A-2023-13669",
+      "title9",
+      "art-131",
+      "Artículo 131. Violencia derivada de los acontecimientos"
+    ]
+  ],
+  "tablao": [
+    [
+      "BOE-A-2023-10786",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

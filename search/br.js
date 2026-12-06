@@ -2023,6 +2023,48 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-75",
       "Artículo 75. Mujeres mayores."
+    ],
+    [
+      "BOE-A-2023-25012",
+      "title3",
+      "art-19",
+      "Artículo 19. Indicadores de evaluación y seguimiento."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title4",
+      "art-88",
+      "Artículo 88. Utilización de medios electrónicos y telem"
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title5",
+      "art-44",
+      "Artículo 44. Líneas de intervención."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title1",
+      "art-14",
+      "Artículo 14. Conectividad."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-75",
+      "Artículo 75. Expedición de certificados electrónicos."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-78",
+      "Artículo 78. Medidas para favorecer la calidad de vida "
     ]
   ],
   "breve": [
@@ -6465,6 +6507,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-8",
+      "Artículo 8. Convivir."
     ]
   ],
   "breves": [
@@ -6915,6 +6963,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-23",
       "Artículo 23. Enfoque de género en el proyecto de ley de"
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title5",
+      "art-42",
+      "Artículo 42. Criterios para la aprobación del plan."
+    ],
+    [
+      "BOE-A-2023-9097",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios y enfoques."
     ]
   ],
   "brinden": [
@@ -6967,6 +7027,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-50",
       "Artículo 50. Atención de las necesidades puntuales de c"
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title3",
+      "art-12",
+      "Artículo 12. Atención a la salud mental."
     ]
   ],
   "brindara": [
@@ -7689,6 +7755,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-45",
       "Artículo 45. Derechos."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-20",
+      "Artículo 20. Deber general de seguridad."
     ]
   ],
   "brea": [
@@ -8209,6 +8281,24 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title4",
       "art-55-bis",
       "Artículo 55 bis. Procedimiento para la adopción de medi"
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title4",
+      "art-28",
+      "Artículo 28. Competencias profesionales."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title7",
+      "art-74",
+      "Artículo 74. Actuaciones de prevención frente a problem"
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title9",
+      "art-112",
+      "Artículo 112. Medidas de aislamiento o cuarentena en ca"
     ]
   ],
   "bromo": [
@@ -8223,6 +8313,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos y condiciones higiénico-sanitari"
     ]
   ],
   "bromofenol": [
@@ -8539,6 +8635,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por la prestación de servicios de aná"
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos y condiciones higiénico-sanitari"
     ]
   ],
   "brucella": [
@@ -10193,6 +10295,30 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title2",
       "art-35",
       "Artículo 35. Funciones."
+    ]
+  ],
+  "brilla": [
+    [
+      "BOE-A-2023-10346",
+      "title4",
+      "art-9",
+      "Artículo 9. Uso de los símbolos."
+    ]
+  ],
+  "brujula": [
+    [
+      "BOE-A-2023-10346",
+      "title4",
+      "art-9",
+      "Artículo 9. Uso de los símbolos."
+    ]
+  ],
+  "brindandoles": [
+    [
+      "BOE-A-2023-9773",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
     ]
   ]
 };

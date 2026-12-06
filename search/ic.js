@@ -1347,6 +1347,18 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title1",
       "art-2",
       "Artículo 2. Secretaría de Estado de Turismo y Comercio."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title1",
+      "art-1",
+      "Artículo 1. Conceptos."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title3",
+      "art-35",
+      "Artículo 35. Medidas en relación con la diversidad."
     ]
   ],
   "ices": [

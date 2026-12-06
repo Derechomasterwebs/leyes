@@ -6253,6 +6253,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title11",
       "art-79",
       "Artículo 79. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title9",
+      "art-108",
+      "Artículo 108. Control sanitario de actividades."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title5",
+      "art-44",
+      "Artículo 44. Patrimonio digital madrileño."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title5",
+      "art-49",
+      "Artículo 49. Catálogo Colectivo del Patrimonio Bibliogr"
     ]
   ],
   "gravemente": [
@@ -11949,6 +11967,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-2",
+      "Artículo 2. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title7",
+      "art-95",
+      "Artículo 95. Ayudas y subvenciones públicas."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title8",
+      "art-98",
+      "Artículo 98. Incentivos fiscales."
     ]
   ],
   "grafica": [
@@ -15483,6 +15519,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-47",
       "Artículo 47. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "grados": [
@@ -19135,6 +19177,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-30",
       "Artículo 30. Renta familiar estandarizada."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title12",
+      "art-177",
+      "Artículo 177. Composición."
     ]
   ],
   "grabarse": [
@@ -19391,6 +19439,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title9",
       "art-121",
       "Artículo 121. Faltas disciplinarias."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title13",
+      "art-122",
+      "Artículo 122. Clases de infracciones y tipificación."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title13",
+      "art-126",
+      "Artículo 126. Sanciones."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title14",
+      "art-141",
+      "Artículo 141. Infracciones administrativas y responsabl"
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title2",
+      "art-4",
+      "Artículo 4. Tipicidad."
     ]
   ],
   "gravedad": [
@@ -20691,6 +20763,36 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-91",
       "Artículo 91. Concurrencia de sanciones."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title5",
+      "art-130",
+      "Artículo 130. Concurrencia de sanciones y relaciones co"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title7",
+      "art-149",
+      "Artículo 149. Criterios de graduación."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title12",
+      "art-169",
+      "Artículo 169. Normas básicas de los procedimientos sanc"
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title2",
+      "art-18",
+      "Artículo 18. Non bis in idem."
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title3",
+      "art-26",
+      "Artículo 26. Concurrencia con procedimiento sancionador"
     ]
   ],
   "graduaran": [
@@ -21299,6 +21401,36 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-88",
       "Artículo 88. Sanciones."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title10",
+      "art-117",
+      "Artículo 117. Criterios para la graduación de las sanci"
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title2",
+      "art-171",
+      "Artículo 171. Infracciones."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title2",
+      "art-172",
+      "Artículo 172. Sanciones."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title3",
+      "art-142",
+      "Artículo 142. Sanciones y procedimiento aplicable."
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title8",
+      "art-73",
+      "Artículo 73. Graduación de las sanciones."
     ]
   ],
   "grandes": [
@@ -23805,6 +23937,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-65",
       "Artículo 65. Alcance de los proyectos tractores de la i"
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "granel": [
@@ -26959,6 +27097,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title5",
+      "art-53",
+      "Artículo 53. Medidas para el fomento de la participació"
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "gratuitos": [
@@ -27795,6 +27945,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-88",
       "Artículo 88. Cuotas."
+    ],
+    [
+      "BOE-A-2023-13763",
+      "title3",
+      "art-21",
+      "Artículo 21. Junta directiva."
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title6",
+      "art-53",
+      "Artículo 53. De los servicios de información juvenil."
     ]
   ],
   "gramos": [
@@ -29553,6 +29715,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-37",
       "Artículo 37. Estatuto personal."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "gravados": [
@@ -35345,6 +35513,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-237",
       "Artículo 237. Infracciones en materia de edificación."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title5",
+      "art-36",
+      "Artículo 36. Coordinación de las actuaciones en materia"
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title3",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "grabado": [
@@ -36299,6 +36479,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-12",
       "Artículo 12. Patrimonio."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title5",
+      "art-103",
+      "Artículo 103. Presupuesto y gestión económica."
     ]
   ],
   "gravimetrica": [
@@ -36757,6 +36943,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-115",
       "Artículo 115."
+    ],
+    [
+      "BOE-A-2023-10923",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito objetivo."
     ]
   ],
   "gradualmente": [
@@ -36951,6 +37143,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-26",
       "Artículo 26. Condiciones básicas de accesibilidad y no "
+    ],
+    [
+      "BOE-A-2024-901",
+      "title3",
+      "art-28",
+      "Artículo 28. Garantías para una escolarización inclusiv"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-63",
+      "Artículo 63. Personal docente."
+    ],
+    [
+      "BOE-A-2023-9097",
+      "title5",
+      "art-26",
+      "Artículo 26. Financiación."
     ]
   ],
   "granjas": [
@@ -38861,6 +39071,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-50",
       "Artículo 50. Publicidad activa. Principios generales."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title3",
+      "art-14",
+      "Artículo 14. Acuerdos y convenios."
     ]
   ],
   "grande": [
@@ -39575,6 +39791,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-39",
       "Artículo 39. Procedimiento para la adhesión a la inicia"
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title5",
+      "art-44",
+      "Artículo 44. Patrimonio digital madrileño."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title5",
+      "art-49",
+      "Artículo 49. Catálogo Colectivo del Patrimonio Bibliogr"
     ]
   ],
   "granada": [
@@ -41383,6 +41611,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-5-bis",
       "Artículo 5 bis."
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title4",
+      "art-32",
+      "Artículo 32. Miembros de pleno derecho."
     ]
   ],
   "graduando": [
@@ -43177,6 +43411,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-63",
       "Artículo 63. Sanciones."
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title7",
+      "art-78",
+      "Artículo 78. Sanciones y criterios de graduación."
+    ],
+    [
+      "BOE-A-2023-10057",
+      "title6",
+      "art-59",
+      "Artículo 59. Sanciones."
     ]
   ],
   "grabo": [
@@ -43333,6 +43579,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-8",
       "Artículo 8. Actividades significativas de las personas "
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-124",
+      "Artículo 124. Principios de actuación."
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title2",
+      "art-15",
+      "Artículo 15. Funciones de la Atención Social Primaria."
     ]
   ],
   "grupaje": [
@@ -43815,6 +44073,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-8",
       "Artículo 8. Actividades significativas de las personas "
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-58",
+      "Artículo 58. Medidas generales para la detección, atenc"
     ]
   ],
   "grafes": [
@@ -44547,6 +44811,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-36",
       "Artículo 36. Concienciación y formación sobre prevenció"
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title3",
+      "art-22",
+      "Artículo 22. De las asociaciones profesionales."
     ]
   ],
   "gruista": [
@@ -44967,6 +45237,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title9",
       "art-179",
       "Artículo 179. Cuota."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-18",
+      "Artículo 18. Evitación del despilfarro alimentario."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title7",
+      "art-142",
+      "Artículo 142. Otras infracciones."
     ]
   ],
   "griferias": [
@@ -45325,6 +45607,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-30",
       "Artículo 30. Tramitación abreviada."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title2",
+      "art-172",
+      "Artículo 172. Sanciones."
     ]
   ],
   "graduales": [
@@ -45735,6 +46023,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-28",
       "Artículo 28. Señalización, publicidad y promoción de la"
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title3",
+      "art-21",
+      "Artículo 21. Identificación y señalización de las ofici"
     ]
   ],
   "graduable": [
@@ -45797,6 +46091,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-156",
       "Artículo 156. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-34",
+      "Artículo 34. Adquisición de productos textiles."
     ]
   ],
   "gremio": [
@@ -45887,6 +46187,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-20",
       "Artículo 20. Condiciones de la publicidad."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-41",
+      "Artículo 41. Limitaciones a la publicidad dirigida a lo"
     ]
   ],
   "graveras": [
@@ -48903,6 +49209,22 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-8",
       "Artículo 8."
+    ]
+  ],
+  "grafitos": [
+    [
+      "BOE-A-2023-13669",
+      "title14",
+      "art-197",
+      "Artículo 197. Infracciones leves."
+    ]
+  ],
+  "grevio": [
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-55",
+      "Artículo 55. Investigación y recogida, comunicación y d"
     ]
   ]
 };

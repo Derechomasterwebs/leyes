@@ -2727,6 +2727,48 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title5",
       "art-75",
       "Artículo 75. Los municipios."
+    ],
+    [
+      "BOE-A-2023-13801",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-13801",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-13801",
+      "title2",
+      "art-5",
+      "Artículo 5. Miembros."
+    ],
+    [
+      "BOE-A-2023-13801",
+      "title2",
+      "art-7",
+      "Artículo 7. Reconocimiento oficial de las comunidades b"
+    ],
+    [
+      "BOE-A-2023-13801",
+      "title3",
+      "art-10",
+      "Artículo 10. Integración de la especificidad en las pol"
+    ],
+    [
+      "BOE-A-2023-13801",
+      "title3",
+      "art-11",
+      "Artículo 11. Apoyo institucional."
+    ],
+    [
+      "BOE-A-2023-13801",
+      "title4",
+      "art-12",
+      "Artículo 12. El Consejo de las Illes Balears en el Exte"
     ]
   ],
   "islenas": [
@@ -2735,6 +2777,96 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title2",
       "art-11",
       "Artículo 11. Comunidades isleñas fuera del territorio."
+    ],
+    [
+      "BOE-A-2023-13801",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-13801",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-13801",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades."
+    ],
+    [
+      "BOE-A-2023-13801",
+      "title2",
+      "art-4",
+      "Artículo 4. Concepto y definición."
+    ],
+    [
+      "BOE-A-2023-13801",
+      "title2",
+      "art-5",
+      "Artículo 5. Miembros."
+    ],
+    [
+      "BOE-A-2023-13801",
+      "title2",
+      "art-6",
+      "Artículo 6. Apoyo institucional."
+    ],
+    [
+      "BOE-A-2023-13801",
+      "title2",
+      "art-7",
+      "Artículo 7. Reconocimiento oficial de las comunidades b"
+    ],
+    [
+      "BOE-A-2023-13801",
+      "title2",
+      "art-8",
+      "Artículo 8. Revocación del reconocimiento oficial."
+    ],
+    [
+      "BOE-A-2023-13801",
+      "title2",
+      "art-9",
+      "Artículo 9. El Registro de las comunidades baleares o i"
+    ],
+    [
+      "BOE-A-2023-13801",
+      "title3",
+      "art-10",
+      "Artículo 10. Integración de la especificidad en las pol"
+    ],
+    [
+      "BOE-A-2023-13801",
+      "title3",
+      "art-11",
+      "Artículo 11. Apoyo institucional."
+    ],
+    [
+      "BOE-A-2023-13801",
+      "title4",
+      "art-12",
+      "Artículo 12. El Consejo de las Illes Balears en el Exte"
+    ],
+    [
+      "BOE-A-2023-13801",
+      "title4",
+      "art-14",
+      "Artículo 14. Órgano de participación entre el Consejo d"
+    ],
+    [
+      "BOE-A-2023-13801",
+      "title5",
+      "art-15",
+      "Artículo 15. Los símbolos de las Illes Balears."
+    ],
+    [
+      "BOE-A-2023-13801",
+      "title5",
+      "art-16",
+      "Artículo 16. Institucionalización de fiestas."
     ]
   ],
   "isin": [
@@ -4593,6 +4725,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "isra": [
@@ -5265,6 +5403,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title3",
       "art-28",
       "Artículo 28. Planificación estratégica para la igualdad"
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "isofona": [
@@ -5437,6 +5581,54 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por la prestación de servicios de aná"
+    ]
+  ],
+  "isei": [
+    [
+      "BOE-A-2024-901",
+      "title6",
+      "art-84",
+      "Artículo 84. Funciones del Instituto Vasco de Evaluació"
+    ]
+  ],
+  "islena": [
+    [
+      "BOE-A-2023-13801",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-13801",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades."
+    ],
+    [
+      "BOE-A-2023-13801",
+      "title2",
+      "art-7",
+      "Artículo 7. Reconocimiento oficial de las comunidades b"
+    ],
+    [
+      "BOE-A-2023-13801",
+      "title3",
+      "art-11",
+      "Artículo 11. Apoyo institucional."
+    ]
+  ],
+  "isdt": [
+    [
+      "BOE-A-2023-10878",
+      "title2",
+      "art-21",
+      "Artículo 21. Instrumentos de valoración y clasificación"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title2",
+      "art-28",
+      "Artículo 28. Asentamientos de carácter rural a efectos "
     ]
   ]
 };

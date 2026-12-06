@@ -18865,6 +18865,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-52-bis",
       "Artículo 52 bis. Ejecución del presupuesto de gastos."
+    ],
+    [
+      "BOE-A-2024-446",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos generales de las entidades desti"
     ]
   ],
   "gestionan": [
@@ -20683,6 +20689,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-46",
       "Artículo 46. Reservas Genéticas."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title7",
+      "art-74",
+      "Artículo 74. Actuaciones de prevención frente a problem"
     ]
   ],
   "genetica": [
@@ -24179,6 +24191,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-71",
       "Artículo 71. Cuotas."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title1",
+      "art-4",
+      "Artículo 4. Función social y valores de la actividad fí"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title3",
+      "art-24",
+      "Artículo 24. Actividad física y deportiva en el medio n"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-43",
+      "Artículo 43. Economía verde y sostenible."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-44",
+      "Artículo 44. Agricultura y ganadería."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-46",
+      "Artículo 46. Agroindustria."
     ]
   ],
   "generalista": [
@@ -24861,6 +24903,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-129",
       "Artículo 129. Denominación de los centros públicos."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title4",
+      "art-92",
+      "Artículo 92. Composición de las mesas de contratación."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title4",
+      "art-111",
+      "Artículo 111. Solicitud de información pública."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title4",
+      "art-36",
+      "Artículo 36. Actuaciones en el ámbito de la cultura emp"
     ]
   ],
   "gestionado": [
@@ -26835,6 +26895,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-55",
       "Artículo 55. Derechos individuales."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title8",
+      "art-98",
+      "Artículo 98. Derechos individuales y derechos individua"
     ]
   ],
   "generasen": [
@@ -29323,6 +29389,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-159",
       "Artículo 159. Infracciones cooperativas."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title6",
+      "art-93",
+      "Artículo 93. Papel del profesorado en la transformación"
+    ],
+    [
+      "BOE-A-2023-9097",
+      "title5",
+      "art-25",
+      "Artículo 25. Medios humanos y materiales."
     ]
   ],
   "generalizado": [
@@ -29877,6 +29955,54 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-83",
       "Artículo 83. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios y valores."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-13",
+      "Artículo 13. Derechos objeto de especial protección."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-53",
+      "Artículo 53. Campañas específicas de información."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-55",
+      "Artículo 55. Funciones de las oficinas de información."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-74",
+      "Artículo 74. Colaboración entre asociaciones de persona"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title7",
+      "art-143",
+      "Artículo 143. Calificación y graduación de las infracci"
+    ],
+    [
+      "BOE-A-2023-11946",
+      "title3",
+      "art-16",
+      "Artículo 16. Declaración de zonas de protección agraria"
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-16",
+      "Artículo 16. Concepto y clases."
     ]
   ],
   "generada": [
@@ -31417,6 +31543,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title3",
+      "art-16",
+      "Artículo 16. Apoyo a la creación y a la promoción de lo"
     ]
   ],
   "geotermicos": [
@@ -35465,6 +35597,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-130",
+      "Artículo 130. Cooperativas de cesión de uso de vivienda"
+    ],
+    [
+      "BOE-A-2023-13801",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-13801",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades."
+    ],
+    [
+      "BOE-A-2023-13801",
+      "title3",
+      "art-11",
+      "Artículo 11. Apoyo institucional."
     ]
   ],
   "generado": [
@@ -36861,6 +37017,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-9",
       "Artículo 9. Apoyos para la inserción sociolaboral."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-67",
+      "Artículo 67. Respeto a la vida familiar como ámbito ade"
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title2",
+      "art-12",
+      "Artículo 12. Parques científico-tecnológicos."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-45",
+      "Artículo 45. Sector forestal."
     ]
   ],
   "generadora": [
@@ -37175,6 +37349,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-27",
       "Artículo 27. Integración de la perspectiva de género en"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-43",
+      "Artículo 43. Economía verde y sostenible."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title4",
+      "art-17",
+      "Artículo 17. Estadísticas y estudios."
     ]
   ],
   "gestiones": [
@@ -42029,6 +42215,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-6",
       "Artículo 6. De la renovación urbana."
+    ],
+    [
+      "BOE-A-2023-13671",
+      "title5",
+      "art-25",
+      "Artículo 25. Tesorería."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title3",
+      "art-80",
+      "Artículo 80. Perfil de contratante."
     ]
   ],
   "generosos": [
@@ -45561,6 +45759,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title4",
+      "art-19",
+      "Artículo 19. Normativa y actividad administrativa."
     ]
   ],
   "gestacion": [
@@ -45953,6 +46157,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-42",
       "Artículo 42. Reserva de aparcamiento para las familias."
+    ],
+    [
+      "BOE-A-2023-26637",
+      "title3",
+      "art-25",
+      "Artículo 25. Promoción interna."
+    ],
+    [
+      "BOE-A-2023-26637",
+      "title3",
+      "art-29",
+      "Artículo 29. Segunda actividad."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho a la protección de la salud y a la"
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title1",
+      "art-4",
+      "Artículo 4. Transversalidad de género."
     ]
   ],
   "gestiona": [
@@ -47079,6 +47307,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-65",
       "Artículo 65. Alcance de los proyectos tractores de la i"
+    ],
+    [
+      "BOE-A-2023-13763",
+      "title3",
+      "art-13",
+      "Artículo 13. Autorización y constitución."
     ]
   ],
   "genital": [
@@ -47375,6 +47609,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-18",
       "Artículo 18. Prohibición de la mutilación y modificació"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-34",
+      "Artículo 34. Medidas específicas en el ámbito familiar."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-48",
+      "Artículo 48. Salud."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-54",
+      "Artículo 54. Definición, tipología y principios."
     ]
   ],
   "genocidio": [
@@ -49513,6 +49765,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-145",
       "Artículo 145. Finalidad y organización de los bancos mu"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title3",
+      "art-58",
+      "Artículo 58. Planificación de actuaciones, recursos y e"
+    ],
+    [
+      "BOE-A-2023-13763",
+      "title2",
+      "art-4",
+      "Artículo 4. Definición de las AMIC."
+    ],
+    [
+      "BOE-A-2023-13763",
+      "title4",
+      "art-35",
+      "Artículo 35. Gestión del cobro de cuotas."
     ]
   ],
   "gestoria": [
@@ -49551,6 +49821,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de la Ley 3/1993, de 22 de mar"
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-118",
+      "Artículo 118. Empresas prestadoras de servicios de gest"
     ]
   ],
   "generando": [
@@ -49967,6 +50243,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-11",
       "Artículo 11. Discriminación sexista múltiple e intersec"
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-141",
+      "Artículo 141. Objeto."
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title2",
+      "art-10",
+      "Artículo 10. Instrumentos de la cooperación para la tra"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title4",
+      "art-40",
+      "Artículo 40. Actuaciones en el ámbito de la actividad e"
     ]
   ],
   "generaria": [
@@ -50331,6 +50625,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-5",
       "Artículo 5. Finalidad."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones esenciales del Sistema de Salud P"
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title4",
+      "art-28",
+      "Artículo 28. Competencias profesionales."
+    ],
+    [
+      "BOE-A-2023-13671",
+      "title2",
+      "art-5",
+      "Artículo 5. Fines y funciones de la Agencia."
+    ],
+    [
+      "BOE-A-2023-13671",
+      "title3",
+      "art-9",
+      "Artículo 9. Área de apoyo jurídico."
+    ],
+    [
+      "BOE-A-2023-10057",
+      "title3",
+      "art-34",
+      "Artículo 34. Colaboración con otras entidades territori"
     ]
   ],
   "genericamente": [
@@ -51191,6 +51515,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-15",
       "Artículo 15. Medidas de investigación e innovación tecn"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title3",
+      "art-30",
+      "Artículo 30. Competiciones de ámbito de las Illes Balea"
     ]
   ],
   "geofisicos": [
@@ -51701,6 +52031,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-54",
       "Artículo 54. Delimitación de las áreas de regeneración "
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title3",
+      "art-31",
+      "Artículo 31. Competiciones profesionales."
     ]
   ],
   "gerenciales": [
@@ -54003,6 +54339,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-144",
       "Artículo 144. Requisitos para la delimitación de unidad"
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title4",
+      "art-21",
+      "Artículo 21. Fomento de la participación juvenil."
     ]
   ],
   "generarse": [
@@ -55517,6 +55859,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-65",
       "Artículo 65. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title10",
+      "art-115",
+      "Artículo 115. Tipos de infracciones."
     ]
   ],
   "generase": [
@@ -57107,6 +57455,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-73",
       "Artículo 73. Infracciones."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title5",
+      "art-74",
+      "Artículo 74. Uso ambiental del euskera y responsabilida"
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title10",
+      "art-115",
+      "Artículo 115. Tipos de infracciones."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-71",
+      "Artículo 71. Actuaciones de prevención."
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title8",
+      "art-90",
+      "Artículo 90. Financiación por la Comunidad de Madrid."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-38",
+      "Artículo 38. Corresponsabilidad."
     ]
   ],
   "generalizaran": [
@@ -57799,6 +58177,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-55",
       "Artículo 55. Vedados de pesca."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title7",
+      "art-84",
+      "Artículo 84. Actuaciones a desarrollar por el Laborator"
     ]
   ],
   "gerontologica": [
@@ -59697,6 +60081,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "geodesica": [
@@ -60401,6 +60791,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-9",
       "Artículo 9. Generalidades."
+    ],
+    [
+      "BOE-A-2023-13763",
+      "title4",
+      "art-37",
+      "Artículo 37. Presupuesto/generalidades."
     ]
   ],
   "gerona": [
@@ -61671,6 +62067,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-8",
       "Artículo 8. Ordenación del territorio y urbanismo."
+    ],
+    [
+      "BOE-A-2023-10057",
+      "title3",
+      "art-14",
+      "Artículo 14. Ordenación del territorio y urbanismo."
     ]
   ],
   "geotecnicos": [
@@ -62419,6 +62821,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title9",
       "art-163",
       "Artículo 163. Criterios modificativos de la responsabil"
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title7",
+      "art-77",
+      "Artículo 77. Faltas disciplinarias."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title12",
+      "art-113",
+      "Artículo 113. Objetivos y medidas en materia de prevenc"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title13",
+      "art-125",
+      "Artículo 125. Infracciones leves."
     ]
   ],
   "gel": [
@@ -62797,6 +63217,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-109-3",
       "Artículo 109 quinto. Tarifas."
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title1",
+      "art-8",
+      "Artículo 8. Gestión integrada del litoral."
     ]
   ],
   "geriatricas": [
@@ -63417,6 +63843,54 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y fines."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title6",
+      "art-77",
+      "Artículo 77. Prospectiva."
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title3",
+      "art-22",
+      "Artículo 22. La estrategia de economía azul de Galicia."
+    ],
+    [
+      "BOE-A-2023-13801",
+      "title2",
+      "art-6",
+      "Artículo 6. Apoyo institucional."
+    ],
+    [
+      "BOE-A-2023-11946",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title4",
+      "art-36",
+      "Artículo 36. Actuaciones en el ámbito de la cultura emp"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-44",
+      "Artículo 44. Agricultura y ganadería."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-83",
+      "Artículo 83. Medidas de apoyo a la juventud."
     ]
   ],
   "genica": [
@@ -63999,6 +64473,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-109-3",
       "Artículo 109 quinto. Tarifas."
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines de la ley."
     ]
   ],
   "georeferenciada": [
@@ -65001,6 +65481,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title5",
+      "art-18",
+      "Artículo 18. Divulgación de la memoria histórica."
     ]
   ],
   "gelves": [
@@ -65297,6 +65783,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-46",
       "Artículo 46. Infracciones leves."
+    ],
+    [
+      "BOE-A-2024-446",
+      "title2",
+      "art-7",
+      "Artículo 7. Apoyo a los planes de acción para el foment"
     ]
   ],
   "gec": [
@@ -65623,6 +66115,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-88",
       "Artículo 88. Claustro Universitario."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-73",
+      "Artículo 73. Incompatibilidades, incapacidades y prohib"
     ]
   ],
   "geoparque": [
@@ -65725,6 +66223,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-128",
       "Artículo 128. Interlocución con el Estado en el ámbito "
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "geominero": [
@@ -65819,6 +66323,14 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-36",
       "Artículo 36. Actuaciones específicas en materia de salu"
+    ]
+  ],
+  "geografias": [
+    [
+      "BOE-A-2023-26638",
+      "title9",
+      "art-99",
+      "Artículo 99. Principios informadores de la intervención"
     ]
   ]
 };

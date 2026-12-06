@@ -11311,6 +11311,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-9",
       "Artículo 9. Tipificación de las conductas que perturban"
+    ],
+    [
+      "BOE-A-2023-26637",
+      "title3",
+      "art-32",
+      "Artículo 32. Faltas graves."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title13",
+      "art-124",
+      "Artículo 124. Infracciones graves."
     ]
   ],
   "negarse": [
@@ -12697,6 +12709,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-189",
       "Artículo 189. Cuotas."
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "negociaciones": [
@@ -16329,6 +16347,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-131",
       "Artículo 131. La Comisión Consultiva Autonómica para la"
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title8",
+      "art-124",
+      "Artículo 124. Funcionamiento."
     ]
   ],
   "negociacion": [
@@ -24581,6 +24605,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-5",
       "Artículo 5. Tipología y régimen jurídico del personal d"
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-163",
+      "Artículo 163. Régimen social."
     ]
   ],
   "negociadores": [
@@ -25007,6 +25037,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-69",
       "Artículo 69. Actuación inspectora."
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title8",
+      "art-64",
+      "Artículo 64. Actas de inspección."
     ]
   ],
   "necesitados": [
@@ -25291,6 +25327,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-7",
       "Artículo 7. Medidas contra la transfobia."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios y valores."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-67",
+      "Artículo 67. Respeto a la vida familiar como ámbito ade"
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title3",
+      "art-14",
+      "Artículo 14. Contenido mínimo."
     ]
   ],
   "negociara": [
@@ -25475,6 +25529,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-69",
       "Artículo 69. Derechos de las personas."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title5",
+      "art-77",
+      "Artículo 77. Responsabilidad de las entidades deportiva"
     ]
   ],
   "neutral": [
@@ -25681,6 +25741,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-5",
       "Artículo 5. Calidad estadística."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "negocian": [
@@ -26321,6 +26387,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-25-bis",
       "Artículo 25 bis. Formación en el ámbito de los servicio"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title6",
+      "art-65",
+      "Artículo 65. Integridad de las competiciones deportivas"
     ]
   ],
   "neta": [
@@ -30753,6 +30825,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-57",
       "Artículo 57. Sistema voluntario de créditos de carbono "
+    ],
+    [
+      "BOE-A-2023-10346",
+      "title2",
+      "art-4",
+      "Artículo 4. Estatus y reconocimiento del movimiento esc"
+    ],
+    [
+      "BOE-A-2023-9097",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios y enfoques."
     ]
   ],
   "negativas": [
@@ -32705,6 +32789,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-3",
       "Artículo 3. Tipología de centros de carácter residencia"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-95",
+      "Artículo 95. Ofrecimientos para el acogimiento familiar"
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-16",
+      "Artículo 16. Concepto y clases."
     ]
   ],
   "negar": [
@@ -33169,6 +33265,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios orientadores de la actuación de "
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-36",
+      "Artículo 36. Derecho de información."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-122",
+      "Artículo 122. Garantías informativas y de participación"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title7",
+      "art-142",
+      "Artículo 142. Otras infracciones."
     ]
   ],
   "negociable": [
@@ -33515,6 +33629,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-81",
       "Artículo 81. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title7",
+      "art-139",
+      "Artículo 139. Infracciones en materia de contratos con "
     ]
   ],
   "neutralizacion": [
@@ -33649,6 +33769,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-66",
       "Artículo 66. Medidas administrativas para la corrección"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-72",
+      "Artículo 72. Objetivo de la actuación administrativa en"
     ]
   ],
   "nes": [
@@ -34489,6 +34615,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-42",
       "Artículo 42. Estudio ambiental estratégico."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title5",
+      "art-67",
+      "Artículo 67. Lenguas oficiales y lenguas extranjeras."
     ]
   ],
   "negros": [
@@ -34967,6 +35099,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title8",
       "art-109",
       "Artículo 109. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-56",
+      "Artículo 56. Operaciones con terceros."
     ]
   ],
   "negrita": [
@@ -36833,6 +36971,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-36",
+      "Artículo 36. Medidas específicas en el ámbito sanitario"
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title6",
+      "art-23",
+      "Artículo 23. Formación para los y las profesionales."
     ]
   ],
   "neos": [
@@ -37053,6 +37209,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-5",
       "Artículo 5. Perspectiva de género y evaluación del impa"
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title4",
+      "art-20",
+      "Artículo 20. Evaluación previa del impacto en función d"
     ]
   ],
   "negandoles": [
@@ -37067,6 +37229,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-81",
       "Artículo 81. Infracciones leves."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title7",
+      "art-139",
+      "Artículo 139. Infracciones en materia de contratos con "
     ]
   ],
   "negocia": [
@@ -37399,6 +37567,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-32",
       "Artículo 32. Economía circular."
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de discriminación."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "neutrales": [
@@ -37515,6 +37695,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-9",
       "Artículo 9. Determinación de los Ingresos Tributarios d"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-73",
+      "Artículo 73. Inclusión de infraestructuras de soporte p"
     ]
   ],
   "necesitado": [
@@ -37613,6 +37799,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-45",
       "Artículo 45. Tasas por realización de actividades sujet"
+    ],
+    [
+      "BOE-A-2023-10134",
+      "title3",
+      "art-16",
+      "Artículo 16. Concepto de viviendas colaborativas de int"
     ]
   ],
   "necesitare": [
@@ -38077,6 +38269,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho a la protección de la salud y a la"
     ]
   ],
   "negarla": [
@@ -38815,6 +39013,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-4",
       "Artículo 4. Condiciones generales de almacenamiento de "
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-33",
+      "Artículo 33. Fomento de la alimentación sostenible."
     ]
   ],
   "neutralizante": [
@@ -39491,6 +39695,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-44",
       "Artículo 44. Iniciación a solicitud de los interesados "
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-8",
+      "Artículo 8. Convivir."
     ]
   ],
   "nerja": [
@@ -40087,6 +40297,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title3",
+      "art-32",
+      "Artículo 32. Medidas específicas."
     ]
   ],
   "nervios": [
@@ -40479,6 +40695,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-3",
       "Artículo 3. Acción pública en materia de protección civ"
+    ],
+    [
+      "BOE-A-2023-15467",
+      "title1",
+      "art-2",
+      "Artículo 2. Acción pública en materia de protección civ"
     ]
   ],
   "neutronica": [
@@ -40597,6 +40819,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-4",
       "Artículo 4. Certificado de capacidad física."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-5",
+      "Artículo 5. Derecho a la vida y a la integridad física "
     ]
   ],
   "negruzca": [
@@ -41197,6 +41425,14 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-75",
       "Artículo 75. Tarifas."
+    ]
+  ],
+  "necesitamos": [
+    [
+      "BOE-A-2023-13802",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ]
 };

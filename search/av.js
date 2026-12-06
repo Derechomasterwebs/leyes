@@ -4329,6 +4329,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-77",
       "Artículo 77. Modificaciones presupuestarias."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title5",
+      "art-101",
+      "Artículo 101. Tutela de las competencias públicas."
     ]
   ],
   "avocado": [
@@ -4959,6 +4965,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-36",
       "Artículo 36. Adquisición de medicamentos."
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title4",
+      "art-32",
+      "Artículo 32. Espacios del área de protección ambiental."
     ]
   ],
   "avalados": [
@@ -6487,6 +6499,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-11",
       "Artículo 11. Planes específicos de actuación."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-7",
+      "Artículo 7. Saber."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title6",
+      "art-81",
+      "Artículo 81. Finalidades de la evaluación."
     ]
   ],
   "avalista": [
@@ -10713,6 +10737,30 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2023-26637",
+      "title2",
+      "art-3",
+      "Artículo 3. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-2023-25012",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title7",
+      "art-77",
+      "Artículo 77. Calidad de los servicios sociales."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-10",
+      "Artículo 10. Profesionalización."
     ]
   ],
   "avanzar": [
@@ -11573,6 +11621,48 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-50",
       "Artículo 50. Universidades públicas de Galicia."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-4",
+      "Artículo 4. Fines del Sistema Educativo Vasco."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-8",
+      "Artículo 8. Convivir."
+    ],
+    [
+      "BOE-A-2024-446",
+      "title2",
+      "art-9",
+      "Artículo 9. Reconocimiento de las competencias y los ap"
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title3",
+      "art-14",
+      "Artículo 14. Acuerdos y convenios."
+    ],
+    [
+      "BOE-A-2023-13763",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones."
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "averiguacion": [
@@ -12277,6 +12367,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-88",
       "Artículo 88. Sanciones."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title13",
+      "art-120",
+      "Artículo 120. Incoación de expediente en el procedimien"
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title3",
+      "art-35",
+      "Artículo 35. Necesidad del procedimiento e iniciación."
     ]
   ],
   "avenidas": [
@@ -12687,6 +12789,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-36-quater",
       "Artículo 36 quáter. Consideración de los riesgos."
+    ],
+    [
+      "BOE-A-2023-25012",
+      "title2",
+      "art-8",
+      "Artículo 8. Fomento de la movilidad activa."
     ]
   ],
   "avance": [
@@ -14071,6 +14179,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-16",
       "Artículo 16. Unidad Especializada de Atención a la Tran"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title6",
+      "art-88",
+      "Artículo 88. Los servicios de apoyo a la educación. Car"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title1",
+      "art-14",
+      "Artículo 14. Conectividad."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-72",
+      "Artículo 72. Fomento de la conectividad rural."
     ]
   ],
   "avisar": [
@@ -14827,6 +14953,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-52",
       "Artículo 52. Colaboración con la inspección de protecci"
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title7",
+      "art-84",
+      "Artículo 84. Actuaciones inspectoras."
     ]
   ],
   "averiguar": [
@@ -15395,6 +15527,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-58",
       "Artículo 58. Operaciones de crédito."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-117",
+      "Artículo 117. Régimen de las cooperativas de viviendas."
+    ],
+    [
+      "BOE-A-2023-10134",
+      "title3",
+      "art-16",
+      "Artículo 16. Concepto de viviendas colaborativas de int"
     ]
   ],
   "averiguados": [
@@ -19041,6 +19185,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title3",
+      "art-33",
+      "Artículo 33. Convivencia, coeducación e interculturalid"
     ]
   ],
   "avituallarse": [
@@ -20875,6 +21025,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-15",
       "Artículo 15. Actividades reglamentadas."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title11",
+      "art-108",
+      "Artículo 108. Actividades deportivas de riesgo en el me"
     ]
   ],
   "avalan": [
@@ -21501,6 +21657,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-16",
       "Artículo 16. Salud."
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "avestruces": [
@@ -22159,6 +22321,14 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-156-4",
       "Artículo 156 sexto. Hecho imponible."
+    ]
+  ],
+  "avalia": [
+    [
+      "BOE-A-2023-10878",
+      "title7",
+      "art-96",
+      "Artículo 96. Financiación y apoyo para el trabajo autón"
     ]
   ]
 };

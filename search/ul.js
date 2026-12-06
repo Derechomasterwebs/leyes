@@ -6045,6 +6045,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title5",
       "art-35",
       "Artículo 35. Subproductos."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-54",
+      "Artículo 54. Promoción de la innovación."
     ]
   ],
   "ultimacion": [
@@ -7431,6 +7437,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title5",
       "art-54",
       "Artículo 54. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2023-13801",
+      "title3",
+      "art-11",
+      "Artículo 11. Apoyo institucional."
     ]
   ],
   "ultimara": [
@@ -8031,6 +8043,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-18",
+      "Artículo 18. Promoción de hábitos de vida y alimentació"
     ]
   ],
   "ultraligeros": [

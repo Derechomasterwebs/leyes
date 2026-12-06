@@ -12865,6 +12865,48 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-59",
       "Artículo 59. Planeamiento urbanístico y patrimonio cult"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-15",
+      "Artículo 15. Bachillerato."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-54",
+      "Artículo 54. Ámbitos de la programación general de la e"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title7",
+      "art-99",
+      "Artículo 99. Autonomía pedagógica."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title10",
+      "art-115",
+      "Artículo 115. Tipos de infracciones."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho a la información."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-21",
+      "Artículo 21. Derecho a la participación."
     ]
   ],
   "criticos": [
@@ -13545,6 +13587,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-42",
       "Artículo 42. Infraestructuras críticas y sensibles."
+    ],
+    [
+      "BOE-A-2023-15467",
+      "title4",
+      "art-43",
+      "Artículo 43. Sistemas de información y comunicaciones."
     ]
   ],
   "creadas": [
@@ -17033,6 +17081,36 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-20",
       "Artículo 20. Directrices generales de la transición ene"
+    ],
+    [
+      "BOE-A-2023-26637",
+      "title3",
+      "art-23",
+      "Artículo 23. Grupos de clasificación."
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title2",
+      "art-18",
+      "Artículo 18. Atención Social Especializada."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios de interpretación."
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title3",
+      "art-16",
+      "Artículo 16. Registro y supervisión."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "crearse": [
@@ -21999,6 +22077,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-7",
       "Artículo 7. Participación activa y autonomía profesiona"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-68",
+      "Artículo 68. Promoción y dinamización cultural."
     ]
   ],
   "crueldad": [
@@ -23005,6 +23089,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-43",
       "Artículo 43. Erradicación de prejuicios en los centros "
+    ],
+    [
+      "BOE-A-2024-901",
+      "title1",
+      "art-1",
+      "Artículo 1. Conceptos."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios del Sistema Educativo Vasco."
     ]
   ],
   "creatividad": [
@@ -23751,6 +23847,48 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y fines."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-4",
+      "Artículo 4. Fines del Sistema Educativo Vasco."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-13",
+      "Artículo 13. Educación primaria."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title3",
+      "art-25",
+      "Artículo 25. Derecho a la educación."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title3",
+      "art-33",
+      "Artículo 33. Convivencia, coeducación e interculturalid"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title6",
+      "art-75",
+      "Artículo 75. Innovación educativa."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title3",
+      "art-16",
+      "Artículo 16. Apoyo a la creación y a la promoción de lo"
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title5",
+      "art-44",
+      "Artículo 44. Líneas de intervención."
     ]
   ],
   "crimen": [
@@ -25095,6 +25233,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-26",
       "Artículo 26. Plantillas presupuestarias."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-111",
+      "Artículo 111. Cooperativas de servicios empresariales y"
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-112",
+      "Artículo 112. Cooperativas financieras: de crédito y de"
     ]
   ],
   "criticas": [
@@ -26603,6 +26753,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-16",
       "Artículo 16. La prevención en el ámbito sanitario."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title7",
+      "art-73",
+      "Artículo 73. Prevención de los problemas de salud."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title7",
+      "art-74",
+      "Artículo 74. Actuaciones de prevención frente a problem"
     ]
   ],
   "crisis": [
@@ -29111,6 +29279,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title9",
       "art-120",
       "Artículo 120. Ejercicio de la potestad disciplinaria."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title9",
+      "art-141",
+      "Artículo 141. Ejercicio de la potestad disciplinaria."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-71",
+      "Artículo 71. Iniciación."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-73",
+      "Artículo 73. Finalización."
     ]
   ],
   "credenciales": [
@@ -29557,6 +29743,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title8",
       "art-100",
       "Artículo 100. Personal de la Inspección de Comercio."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title9",
+      "art-108",
+      "Artículo 108. Control sanitario de actividades."
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title6",
+      "art-55",
+      "Artículo 55. Promoción de servicios juveniles."
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title8",
+      "art-63",
+      "Artículo 63. Actuación inspectora."
     ]
   ],
   "creaciones": [
@@ -29841,6 +30045,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-20",
       "Artículo 20. Áreas Patrimoniales de interés cultural."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title6",
+      "art-27",
+      "Artículo 27. Protección."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title6",
+      "art-29",
+      "Artículo 29. Patrimonio mueble."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title7",
+      "art-35",
+      "Artículo 35. Difusión del flamenco mediante las tecnolo"
     ]
   ],
   "creibles": [
@@ -30665,6 +30887,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
     ]
   ],
   "cruzadas": [
@@ -31047,6 +31275,60 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-6",
       "Artículo 6. Declaración de interés social a instancia d"
+    ],
+    [
+      "BOE-A-2023-16401",
+      "title3",
+      "art-28",
+      "Artículo 28. Declaración de interés social a instancia "
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios y valores."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title2",
+      "art-9",
+      "Artículo 9. Planes de actuación."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title3",
+      "art-11",
+      "Artículo 11. Sobre la cadena de valor del libro."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title3",
+      "art-14",
+      "Artículo 14. Acuerdos y convenios."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title3",
+      "art-16",
+      "Artículo 16. Apoyo a la creación y a la promoción de lo"
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title7",
+      "art-35",
+      "Artículo 35. Difusión del flamenco mediante las tecnolo"
     ]
   ],
   "critica": [
@@ -31859,6 +32141,72 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-35",
       "Artículo 35. Actuaciones en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios del Sistema Educativo Vasco."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-4",
+      "Artículo 4. Fines del Sistema Educativo Vasco."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title3",
+      "art-25",
+      "Artículo 25. Derecho a la educación."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title3",
+      "art-32",
+      "Artículo 32. Inclusión e igualdad."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title5",
+      "art-18",
+      "Artículo 18. Divulgación de la memoria histórica."
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title3",
+      "art-26",
+      "Artículo 26. Las organizaciones no gubernamentales para"
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title3",
+      "art-32",
+      "Artículo 32. Los medios de comunicación."
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title5",
+      "art-44",
+      "Artículo 44. Líneas de intervención."
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title2",
+      "art-7",
+      "Artículo 7. Universidad de La Rioja y otras institucion"
     ]
   ],
   "crecidas": [
@@ -32673,6 +33021,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-13",
       "Artículo 13. Medicación de enfermos crónicos."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title7",
+      "art-74",
+      "Artículo 74. Actuaciones de prevención frente a problem"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias de los consejos insulares."
     ]
   ],
   "criaderos": [
@@ -34485,6 +34845,48 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-70",
       "Artículo 70. Gestión de residuos de construcción y demo"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title1",
+      "art-1",
+      "Artículo 1. Conceptos."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-58",
+      "Artículo 58. El Consejo de la Escuela Pública Vasca."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-60",
+      "Artículo 60. Los consejos educativos municipales."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-124",
+      "Artículo 124. Principios de actuación."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title3",
+      "art-20",
+      "Artículo 20. Actividad física y deportiva para personas"
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title5",
+      "art-44",
+      "Artículo 44. Líneas de intervención."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-27",
+      "Artículo 27. Asociaciones y organizaciones."
     ]
   ],
   "creativa": [
@@ -34655,6 +35057,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y fines."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title2",
+      "art-10",
+      "Artículo 10. Medios de comunicación social y otras acci"
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title2",
+      "art-9",
+      "Artículo 9. Museo del Flamenco de Andalucía."
     ]
   ],
   "criticamente": [
@@ -35033,6 +35447,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-33",
       "Artículo 33. Colaboración socio-sanitaria."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title7",
+      "art-84",
+      "Artículo 84. Actuaciones a desarrollar por el Laborator"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-54",
+      "Artículo 54. Modelo asistencial en el medio rural."
     ]
   ],
   "crece": [
@@ -35325,6 +35757,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos de la Educación y Formación Perma"
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title3",
+      "art-16",
+      "Artículo 16. Apoyo a la creación y a la promoción de lo"
     ]
   ],
   "cruzamientos": [
@@ -35911,6 +36349,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-36",
       "Artículo 36. Actuaciones específicas en materia de salu"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-19",
+      "Artículo 19. Derecho a la educación y a la atención edu"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-71",
+      "Artículo 71. Actuaciones de prevención."
     ]
   ],
   "criminalizacion": [
@@ -36435,6 +36885,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title7",
+      "art-84",
+      "Artículo 84. Actuaciones a desarrollar por el Laborator"
     ]
   ],
   "cruda": [
@@ -38427,6 +38883,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-40",
       "Artículo 40. Recuperación voluntaria de suelos contamin"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-37",
+      "Artículo 37. Planificación estratégica y contrato progr"
+    ],
+    [
+      "BOE-A-2023-13763",
+      "title3",
+      "art-14",
+      "Artículo 14. Plan de actuación."
     ]
   ],
   "creador": [
@@ -38507,6 +38975,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-56",
       "Artículo 56. Responsables."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title3",
+      "art-16",
+      "Artículo 16. Apoyo a la creación y a la promoción de lo"
     ]
   ],
   "cruceros": [
@@ -38697,6 +39171,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-22",
       "Artículo 22. Composición, funcionamiento y facultades."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title2",
+      "art-5",
+      "Artículo 5. La lectura."
     ]
   ],
   "crien": [
@@ -38899,6 +39379,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-20",
       "Artículo 20. Estándar de excelencia social y territoria"
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title3",
+      "art-39",
+      "Artículo 39. Financiación privada, mecenazgo y platafor"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title7",
+      "art-96",
+      "Artículo 96. Financiación y apoyo para el trabajo autón"
     ]
   ],
   "crowdlending": [
@@ -40237,6 +40729,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-78",
       "Artículo 78. Régimen del derecho a la protección del pe"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title6",
+      "art-79",
+      "Artículo 79. Principios de la evaluación."
+    ],
+    [
+      "BOE-A-2023-9097",
+      "title2",
+      "art-8",
+      "Artículo 8. Transparencia, rendición de cuentas y evalu"
     ]
   ],
   "cromatografico": [
@@ -40723,6 +41227,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-10",
       "Artículo 10. Crímenes contra la humanidad y comparecenc"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title3",
+      "art-13",
+      "Artículo 13. Colaboración con la justicia internacional"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title9",
+      "art-33",
+      "Artículo 33. Documentos de la memoria histórica de Eusk"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title12",
+      "art-47",
+      "Artículo 47. Infracciones."
     ]
   ],
   "crearla": [
@@ -41621,6 +42143,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-32",
       "Artículo 32. Servicios de farmacia de atención primaria"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho a la protección de la salud y a la"
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title3",
+      "art-11",
+      "Artículo 11. Titularidad y funciones de la oficina de f"
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title3",
+      "art-14",
+      "Artículo 14. Sistemas personalizados de dosificación."
     ]
   ],
   "cristianas": [
@@ -41899,6 +42439,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-39",
       "Artículo 39. Medidas para la eliminación de la infraviv"
+    ],
+    [
+      "BOE-A-2024-446",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "crustacea": [
@@ -42975,6 +43521,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-25",
       "Artículo 25. Bien mueble inventariado."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title7",
+      "art-78",
+      "Artículo 78. Medidas de respuesta y adaptación del Sist"
     ]
   ],
   "crt": [
@@ -43719,6 +44271,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-4",
       "Artículo 4. Clases de carreteras."
+    ],
+    [
+      "BOE-A-2023-9097",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios y enfoques."
     ]
   ],
   "crearlas": [
@@ -44233,6 +44791,14 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-7",
       "Artículo 7. Publicidad y promoción."
+    ]
+  ],
+  "cruzando": [
+    [
+      "BOE-A-2023-23216",
+      "title2",
+      "art-7",
+      "Artículo 7. Informe de vulneraciones de derechos humano"
     ]
   ]
 };

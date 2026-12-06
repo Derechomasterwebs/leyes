@@ -3657,6 +3657,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-9",
       "Artículo 9. Razones imperiosas de interés general que j"
+    ],
+    [
+      "BOE-A-2023-11946",
+      "title2",
+      "art-10",
+      "Artículo 10. Medidas de preferencia o de apoyo específi"
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title6",
+      "art-68",
+      "Artículo 68. Adscripción provisional de personal funcio"
     ]
   ],
   "pierdan": [
@@ -4061,6 +4073,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-27",
       "Artículo 27. Baja obligatoria."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-40",
+      "Artículo 40. Baja obligatoria."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-19",
+      "Artículo 19. Baja obligatoria."
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title3",
+      "art-32",
+      "Artículo 32. Medidas provisionales o cautelares."
     ]
   ],
   "piden": [
@@ -5207,6 +5237,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-7",
       "Artículo 7. Medidas contra la transfobia."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-106",
+      "Artículo 106. Tipología de los centros de acogimiento r"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-123",
+      "Artículo 123. Apoyo a los jóvenes que salen del sistema"
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-61",
+      "Artículo 61. Prestaciones económicas."
     ]
   ],
   "pignoraticios": [
@@ -6197,6 +6245,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-15",
       "Artículo 15. Registro insular de caminos públicos."
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title6",
+      "art-50",
+      "Artículo 50. Personal funcionario en prácticas."
     ]
   ],
   "pignoracion": [
@@ -6487,6 +6541,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-92",
       "Artículo 92. Áreas instrumentales y metodología."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios del Sistema Educativo Vasco."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-5",
+      "Artículo 5. Valores del Sistema Educativo Vasco."
     ]
   ],
   "pinacotecas": [
@@ -6961,6 +7027,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2023-10923",
+      "title1",
+      "art-6",
+      "Artículo 6. Supuestos de no sujeción."
     ]
   ],
   "pintados": [
@@ -8503,6 +8575,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-79",
       "Artículo 79. Obligación de resolver."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-65",
+      "Artículo 65. Auditoría de cuentas."
     ]
   ],
   "pidieren": [
@@ -10479,6 +10557,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-25",
       "Artículo 25. Zonas aptas y zonas de interés."
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title3",
+      "art-20",
+      "Artículo 20. Limitaciones y exclusiones del derecho de "
     ]
   ],
   "pivat": [
@@ -13459,6 +13543,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-31",
       "Artículo 31. Creación de ficheros."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title7",
+      "art-120",
+      "Artículo 120. Formación y enseñanzas deportivas."
     ]
   ],
   "pide": [
@@ -14107,6 +14197,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-89",
       "Artículo 89. Fondo de educación y promoción cooperativa"
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-96",
+      "Artículo 96. Fondo de educación y promoción."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-62",
+      "Artículo 62. El fondo de educación y promoción del coop"
     ]
   ],
   "pidiere": [
@@ -14537,6 +14639,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-100",
       "Artículo 100. Definiciones."
+    ],
+    [
+      "BOE-A-2023-13671",
+      "title3",
+      "art-8",
+      "Artículo 8. Plan Individualizado de Intervención."
     ]
   ],
   "pilotajes": [
@@ -15119,6 +15227,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho a la información."
     ]
   ],
   "pictograma": [
@@ -15347,6 +15461,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-118",
       "Artículo 118. Fomento de la profesionalización del teji"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title3",
+      "art-31",
+      "Artículo 31. La convivencia positiva como eje vertebrad"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-54",
+      "Artículo 54. Ámbitos de la programación general de la e"
     ]
   ],
   "pirotecnia": [
@@ -16095,6 +16221,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-17",
       "Artículo 17. Actuaciones en el ámbito comunitario."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-23",
+      "Artículo 23. Derecho a jugar, al ocio, al esparcimiento"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title13",
+      "art-124",
+      "Artículo 124. Infracciones graves."
     ]
   ],
   "pignorado": [
@@ -16121,6 +16259,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "articulo-decimoseptimo-determinacion-de-la-ley-aplicable",
       "Artículo decimoséptimo. Determinación de la ley aplicab"
+    ],
+    [
+      "BOE-A-2023-10134",
+      "title3",
+      "art-17",
+      "Artículo 17. Normas especiales para las cooperativas ti"
     ]
   ],
   "pignorarse": [
@@ -17605,6 +17749,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-16",
       "Artículo 16. Menores."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho a la protección de la salud y a la"
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "picadas": [
@@ -20009,6 +20165,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-8",
       "Artículo 8. Ejercicio del derecho."
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title3",
+      "art-17",
+      "Artículo 17. Ejercicio del derecho de acceso en los med"
     ]
   ],
   "piezometrica": [
@@ -20499,6 +20661,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-116",
       "Artículo 116. Cuotas de la tasa por inspecciones y cont"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title14",
+      "art-197",
+      "Artículo 197. Infracciones leves."
     ]
   ],
   "pistolas": [
@@ -22821,6 +22989,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title8",
       "art-105",
       "Artículo 105. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title6",
+      "art-62",
+      "Artículo 62. Ordenación, organización, calificación y a"
     ]
   ],
   "pisar": [
@@ -23147,6 +23321,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-6",
       "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title3",
+      "art-30",
+      "Artículo 30. Competiciones de ámbito de las Illes Balea"
     ]
   ],
   "pirotecnicas": [
@@ -23957,6 +24137,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-60",
       "Artículo 60. Personas instituidas."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title3",
+      "art-30",
+      "Artículo 30. Competiciones de ámbito de las Illes Balea"
     ]
   ],
   "pitiuses": [
@@ -23971,6 +24157,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2023-13801",
+      "title2",
+      "art-7",
+      "Artículo 7. Reconocimiento oficial de las comunidades b"
     ]
   ],
   "pias": [
@@ -24705,6 +24897,60 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-12",
       "Artículo 12. Informe anual."
+    ]
+  ],
+  "piensen": [
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-6",
+      "Artículo 6. Ser."
+    ]
+  ],
+  "pitiuso": [
+    [
+      "BOE-A-2023-13802",
+      "title3",
+      "art-24",
+      "Artículo 24. Agentes baleares de cooperación para la tr"
+    ]
+  ],
+  "piedib": [
+    [
+      "BOE-A-2023-13669",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias del Gobierno de las Illes Bale"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias de los consejos insulares."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title2",
+      "art-10",
+      "Artículo 10. Competencias de los ayuntamientos."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title10",
+      "art-138",
+      "Artículo 138. Plan de Instalaciones y Equipamientos Dep"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title10",
+      "art-139",
+      "Artículo 139. Contenido mínimo del Plan de Instalacione"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title10",
+      "art-140",
+      "Artículo 140. Características generales."
     ]
   ]
 };

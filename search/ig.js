@@ -3993,6 +3993,48 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title8",
       "art-88",
       "Artículo 88. Contenido del patrimonio arquitectónico."
+    ],
+    [
+      "BOE-A-2023-17646",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-17646",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios y derechos."
+    ],
+    [
+      "BOE-A-2023-17646",
+      "title2",
+      "art-6",
+      "Artículo 6. Determinación de los usos religiosos por lo"
+    ],
+    [
+      "BOE-A-2023-17646",
+      "title3",
+      "art-11",
+      "Artículo 11. Acreditación para la obtención de licencia"
+    ],
+    [
+      "BOE-A-2023-17646",
+      "title4",
+      "art-15",
+      "Artículo 15. Creación del Consejo Interreligioso Vasco "
+    ],
+    [
+      "BOE-A-2023-17646",
+      "title4",
+      "art-16",
+      "Artículo 16. Funciones."
+    ],
+    [
+      "BOE-A-2023-16401",
+      "title3",
+      "art-25",
+      "Artículo 25. Personas y entidades beneficiarias del mec"
     ]
   ],
   "iguale": [
@@ -4411,6 +4453,42 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-71",
       "Artículo 71. Deporte."
+    ],
+    [
+      "BOE-A-2023-17646",
+      "title2",
+      "art-5",
+      "Artículo 5. Utilización esporádica de equipamientos o e"
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title6",
+      "art-56",
+      "Artículo 56. Recursos y equipamientos juveniles."
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas para la igualdad efectiva."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title1",
+      "art-14",
+      "Artículo 14. Conectividad."
+    ],
+    [
+      "BOE-A-2023-9097",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios y enfoques."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-29",
+      "Artículo 29. Medios de comunicación social, publicidad "
     ]
   ],
   "iglesia": [
@@ -5043,6 +5121,30 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-10",
       "Artículo 10. Cooperación con la Iglesia católica y otra"
+    ],
+    [
+      "BOE-A-2023-17646",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios y derechos."
+    ],
+    [
+      "BOE-A-2023-17646",
+      "title1",
+      "art-4",
+      "Artículo 4. Definición de lugar o centro de culto."
+    ],
+    [
+      "BOE-A-2023-17646",
+      "title3",
+      "art-9",
+      "Artículo 9. Comunicación de apertura de lugares o centr"
+    ],
+    [
+      "BOE-A-2023-16401",
+      "title3",
+      "art-25",
+      "Artículo 25. Personas y entidades beneficiarias del mec"
     ]
   ],
   "ignorancia": [
@@ -5201,6 +5303,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title8",
       "art-170",
       "Artículo 170. Responsabilidad de los interventores y or"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title7",
+      "art-151",
+      "Artículo 151. Circunstancias atenuantes."
     ]
   ],
   "igualitaria": [
@@ -5635,6 +5743,36 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title4",
       "art-96",
       "Artículo 96. Medidas de bienestar laboral."
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title1",
+      "art-4",
+      "Artículo 4. Enfoques."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-58",
+      "Artículo 58. Distribución de beneficios y excedentes. E"
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title5",
+      "art-44",
+      "Artículo 44. Líneas de intervención."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title1",
+      "art-6",
+      "Artículo 6. Sensibilización y atracción del medio rural"
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "igc": [
@@ -6489,6 +6627,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title4",
       "art-60",
       "Artículo 60. Solicitud de modificación sustancial."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title12",
+      "art-183",
+      "Artículo 183. Notificaciones y comunicaciones electróni"
     ]
   ],
   "ignorarse": [
@@ -6823,6 +6967,24 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines y objetivos."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-11",
+      "Artículo 11. Educación infantil."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-33",
+      "Artículo 33. Derecho de voto: atribución y ejercicio."
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title6",
+      "art-48",
+      "Artículo 48. Formación juvenil no formal."
     ]
   ],
   "igualitarias": [
@@ -6957,6 +7119,30 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-71",
       "Artículo 71. Deporte."
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de actuación."
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title5",
+      "art-44",
+      "Artículo 44. Líneas de intervención."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "igps": [
@@ -8381,6 +8567,14 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-54",
       "Artículo 54. Pago de las viviendas de promoción pública"
+    ]
+  ],
+  "igualadas": [
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-42",
+      "Artículo 42. Criterios sociales de desempate."
     ]
   ]
 };

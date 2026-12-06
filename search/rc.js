@@ -679,6 +679,12 @@ window.BOE_SEARCH_SHARDS["rc"] = {
       "title5",
       "art-70",
       "Artículo 70. Gestión de residuos de construcción y demo"
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-30",
+      "Artículo 30. Prevención de generación de residuos."
     ]
   ],
   "rcds": [

@@ -24687,6 +24687,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-169",
       "Artículo 169. El procedimiento informal de solución."
+    ],
+    [
+      "BOE-A-2023-26637",
+      "title2",
+      "art-13",
+      "Artículo 13. Mecanismos de cooperación."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title12",
+      "art-169",
+      "Artículo 169. Normas básicas de los procedimientos sanc"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title6",
+      "art-63",
+      "Artículo 63. Errores arbitrales y rectificaciones en co"
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title2",
+      "art-18",
+      "Artículo 18. Non bis in idem."
     ]
   ],
   "circunscrita": [
@@ -29437,6 +29461,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-32",
       "Artículo 32. Accesibilidad en la comunicación en activi"
+    ],
+    [
+      "BOE-A-2023-16401",
+      "title3",
+      "art-47",
+      "Artículo 47. Gastos en actividades de interés general y"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title7",
+      "art-97",
+      "Artículo 97. Bonificaciones para el acceso a determinad"
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title3",
+      "art-16",
+      "Artículo 16. Determinación de los lugares y espacios a "
     ]
   ],
   "cigarritos": [
@@ -32089,6 +32131,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-9",
       "Artículo 9. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2024-446",
+      "title5",
+      "art-35",
+      "Artículo 35. Agencia Catalana de Fomento del Asociacion"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-124",
+      "Artículo 124. Principios de actuación."
     ]
   ],
   "cinegeticos": [
@@ -33817,6 +33871,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-15",
       "Artículo 15. De las actividades de los teatros, salas, "
+    ],
+    [
+      "BOE-A-2023-16401",
+      "title3",
+      "art-26",
+      "Artículo 26. Concepto de proyecto o actividad cultural."
     ]
   ],
   "cibir": [
@@ -34193,6 +34253,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-56",
       "Artículo 56. Inspección."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title6",
+      "art-127",
+      "Artículo 127. Diligencias."
     ]
   ],
   "circular": [
@@ -40351,6 +40417,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-14",
       "Artículo 14. Registro público andaluz de análisis de ci"
+    ],
+    [
+      "BOE-A-2023-10923",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-33",
+      "Artículo 33. Fomento de la alimentación sostenible."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title4",
+      "art-22",
+      "Artículo 22. Colaboración con el Sistema Estadístico y "
     ]
   ],
   "cigarrillos": [
@@ -46243,6 +46327,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Tipología de centros de carácter residencia"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-11",
+      "Artículo 11. Educación infantil."
+    ],
+    [
+      "BOE-A-2024-446",
+      "title2",
+      "art-18",
+      "Artículo 18. Fomento del trabajo en red."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title1",
+      "art-4",
+      "Artículo 4. Función social y valores de la actividad fí"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title3",
+      "art-34",
+      "Artículo 34. Fomento de la actividad física y el deport"
     ]
   ],
   "circuito": [
@@ -47613,6 +47721,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-27",
       "Art. 27."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-82",
+      "Artículo 82. Otros órganos sociales. Letrado asesor o l"
     ]
   ],
   "cia": [
@@ -48559,6 +48673,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-6",
       "Artículo 6. El apoyo para la activación del proyecto de"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-43",
+      "Artículo 43. Economía verde y sostenible."
+    ],
+    [
+      "BOE-A-2023-10346",
+      "title4",
+      "art-9",
+      "Artículo 9. Uso de los símbolos."
     ]
   ],
   "cinematografia": [
@@ -49233,6 +49359,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Conceptos de mecenazgo cultural, científico"
+    ],
+    [
+      "BOE-A-2023-16401",
+      "title3",
+      "art-26",
+      "Artículo 26. Concepto de proyecto o actividad cultural."
     ]
   ],
   "circunscriban": [
@@ -49483,6 +49615,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-31",
       "Artículo 31. Movilidad sostenible."
+    ],
+    [
+      "BOE-A-2023-25012",
+      "title3",
+      "art-18",
+      "Artículo 18. Planeamiento urbanístico y movilidad soste"
     ]
   ],
   "ciberneticos": [
@@ -53337,6 +53475,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-14",
       "Artículo 14. Pases de pesca."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-121",
+      "Artículo 121. Normas básicas de la promoción."
     ]
   ],
   "cite": [
@@ -54667,6 +54811,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-67",
       "Artículo 67. Empleo y trabajo digital con perspectiva d"
+    ],
+    [
+      "BOE-A-2024-900",
+      "title2",
+      "art-9",
+      "Artículo 9. El Consejo Consultivo de la Autoridad Vasca"
     ]
   ],
   "circulada": [
@@ -55721,6 +55871,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-33",
       "Artículo 33. Descarbonización de procesos industriales."
+    ],
+    [
+      "BOE-A-2023-10923",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y finalidad."
     ]
   ],
   "citi": [
@@ -56121,6 +56277,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-34",
       "Artículo 34. Educación superior e investigación."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title8",
+      "art-97",
+      "Artículo 97. Investigación e innovación en salud públic"
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title1",
+      "art-8",
+      "Artículo 8. Gestión integrada del litoral."
     ]
   ],
   "cin": [
@@ -56641,6 +56809,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-99",
       "Artículo 99. Medidas especiales para integrar la perspe"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title7",
+      "art-97",
+      "Artículo 97. Proyecto educativo."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-35",
+      "Artículo 35. Medidas específicas en el ámbito educativo"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-45",
+      "Artículo 45. Deberes de los niños."
     ]
   ],
   "cinta": [
@@ -57097,6 +57283,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-38",
       "Artículo 38. Determinación de los municipios turísticos"
+    ],
+    [
+      "BOE-A-2024-900",
+      "title2",
+      "art-11",
+      "Artículo 11. Personal competente para realizar la activ"
     ]
   ],
   "cierres": [
@@ -57633,6 +57825,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-65",
       "Artículo 65. Alcance de los proyectos tractores de la i"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title7",
+      "art-136",
+      "Artículo 136. Infracciones por alteración, adulteración"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title7",
+      "art-145",
+      "Artículo 145. Sanción de multa."
     ]
   ],
   "ciemat": [
@@ -58715,6 +58919,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-24",
       "Artículo 24. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-8",
+      "Artículo 8. Convivir."
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title2",
+      "art-14",
+      "Artículo 14. Régimen y aplicación de la sanción."
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title2",
+      "art-15",
+      "Artículo 15. Fraccionamiento, suspensión, reducción o s"
     ]
   ],
   "ciclistas": [
@@ -59161,6 +59383,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-23",
       "Artículo 23. Movilidad sostenible y accesibilidad a los"
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title5",
+      "art-56",
+      "Artículo 56. Red de sendas litorales."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas en materia de transporte, carreter"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title11",
+      "art-106",
+      "Artículo 106. Plan territorial sectorial de equipamient"
     ]
   ],
   "circunstanciales": [
@@ -59259,6 +59499,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-107",
       "Artículo 107. Asignación temporal de funciones."
+    ],
+    [
+      "BOE-A-2024-900",
+      "title2",
+      "art-10",
+      "Artículo 10. Ámbito de la potestad de investigación."
     ]
   ],
   "cinegetico": [
@@ -60563,6 +60809,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title8",
       "art-110",
       "Artículo 110. Patrimonio bibliográfico de Galicia."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title5",
+      "art-53",
+      "Artículo 53. Medidas para el fomento de la participació"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-68",
+      "Artículo 68. Promoción y dinamización cultural."
     ]
   ],
   "circunscritos": [
@@ -66351,6 +66609,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title5",
+      "art-113",
+      "Artículo 113. Realización de análisis en un único acto."
     ]
   ],
   "cisticercosis": [
@@ -66939,6 +67203,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-18",
       "Artículo 18. Deberes de los internos."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title10",
+      "art-145",
+      "Artículo 145. De los derechos y las obligaciones de las"
     ]
   ],
   "cifrara": [
@@ -67081,6 +67351,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-10",
       "Artículo 10. Comisión para el Fomento del Civismo en Zo"
+    ],
+    [
+      "BOE-A-2024-446",
+      "title2",
+      "art-8",
+      "Artículo 8. Reconocimiento institucional."
+    ],
+    [
+      "BOE-A-2024-446",
+      "title2",
+      "art-9",
+      "Artículo 9. Reconocimiento de las competencias y los ap"
     ]
   ],
   "ciberamenaza": [
@@ -69043,6 +69325,22 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-48",
       "Artículo 48. Aguas de Pesca Intensiva."
+    ]
+  ],
+  "cientificotecnologicas": [
+    [
+      "BOE-A-2023-11338",
+      "title4",
+      "art-42",
+      "Artículo 42. Estímulo de la actividad científica e inno"
+    ]
+  ],
+  "cimentado": [
+    [
+      "BOE-A-2023-10922",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ]
 };

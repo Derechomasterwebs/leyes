@@ -2493,6 +2493,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title3",
       "art-148",
       "Artículo 148. Tarifas."
+    ],
+    [
+      "BOE-A-2023-10923",
+      "title1",
+      "art-11",
+      "Artículo 11. Tipo impositivo."
     ]
   ],
   "kioto": [

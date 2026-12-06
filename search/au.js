@@ -19699,6 +19699,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-8",
       "Artículo 8. Administraciones públicas titulares de infr"
+    ],
+    [
+      "BOE-A-2023-23218",
+      "title4",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title11",
+      "art-151",
+      "Artículo 151. Obligaciones de las personas profesionale"
+    ],
+    [
+      "BOE-A-2023-11946",
+      "title2",
+      "art-10",
+      "Artículo 10. Medidas de preferencia o de apoyo específi"
     ]
   ],
   "autonomo": [
@@ -22183,6 +22201,84 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-19",
       "Artículo 19. Unidades para la igualdad."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-23",
+      "Artículo 23. Centros privados concertados."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-40",
+      "Artículo 40. Equipo directivo."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-47",
+      "Artículo 47. El director o la directora de centros educ"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-55",
+      "Artículo 55. Naturaleza."
+    ],
+    [
+      "BOE-A-2024-446",
+      "title5",
+      "art-33",
+      "Artículo 33. Coordinación de las administraciones públi"
+    ],
+    [
+      "BOE-A-2023-26637",
+      "title2",
+      "art-3",
+      "Artículo 3. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-2023-26637",
+      "title2",
+      "art-15",
+      "Artículo 15. Personal."
+    ],
+    [
+      "BOE-A-2023-26637",
+      "title3",
+      "art-24",
+      "Artículo 24. Ingreso."
+    ],
+    [
+      "BOE-A-2023-26637",
+      "title3",
+      "art-29",
+      "Artículo 29. Segunda actividad."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias de los ayuntamientos."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title8",
+      "art-102",
+      "Artículo 102. Carrera horizontal del personal funcionar"
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title3",
+      "art-10",
+      "Artículo 10. Administraciones forales, locales y otras "
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title4",
+      "art-19",
+      "Artículo 19. Normativa y actividad administrativa."
     ]
   ],
   "autoempleo": [
@@ -22761,6 +22857,48 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-123",
       "Artículo 123. Medidas de acción positiva en las activid"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title4",
+      "art-36",
+      "Artículo 36. Actuaciones en el ámbito de la cultura emp"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title4",
+      "art-40",
+      "Artículo 40. Actuaciones en el ámbito de la actividad e"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-62",
+      "Artículo 62. Fomento del deporte en el medio rural."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-83",
+      "Artículo 83. Medidas de apoyo a la juventud."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-40",
+      "Artículo 40. Servicios de empleo."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-42",
+      "Artículo 42. Planes de formación y gestión avanzada."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-50",
+      "Artículo 50. Medio ambiente, ordenación del territorio,"
     ]
   ],
   "autonomicos": [
@@ -24343,6 +24481,42 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-50",
       "Artículo 50. Autorregulación y corregulación."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title3",
+      "art-33",
+      "Artículo 33. Convivencia, coeducación e interculturalid"
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title9",
+      "art-100",
+      "Artículo 100. Corresponsabilidad y autocontrol."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title9",
+      "art-104",
+      "Artículo 104. Actuaciones de las agentes y los agentes "
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title10",
+      "art-115",
+      "Artículo 115. Tipos de infracciones."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-18",
+      "Artículo 18. Promoción de hábitos de vida y alimentació"
     ]
   ],
   "automatico": [
@@ -35435,6 +35609,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-91",
       "Artículo 91. Fines y principios de actuación."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones del personal funcionario y del pe"
     ]
   ],
   "aulas": [
@@ -35935,6 +36115,36 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-134",
       "Artículo 134. Dotación tecnológica."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-43",
+      "Artículo 43. El claustro del profesorado."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title5",
+      "art-72",
+      "Artículo 72. Formación del personal docente en la enseñ"
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title7",
+      "art-77",
+      "Artículo 77. Faltas disciplinarias."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-74",
+      "Artículo 74. Información sobre servicios digitales y us"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas en materia de educación."
     ]
   ],
   "audiovisuales": [
@@ -37289,6 +37499,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-159",
       "Artículo 159. Investigación e innovación."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title5",
+      "art-70",
+      "Artículo 70. Alumnado proveniente de fuera de la Comuni"
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title3",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title6",
+      "art-54",
+      "Artículo 54."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-19",
+      "Artículo 19. Derecho a la educación y a la atención edu"
     ]
   ],
   "automaticas": [
@@ -37729,6 +37963,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-25",
+      "Artículo 25. Documento justificativo de la relación de "
     ]
   ],
   "auxiliar": [
@@ -39215,6 +39455,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-53",
       "Artículo 53. Derechos de las trabajadoras."
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title3",
+      "art-18",
+      "Artículo 18. Farmacéuticos de las oficinas de farmacia."
     ]
   ],
   "ausentarse": [
@@ -41557,6 +41803,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title9",
       "art-124",
       "Artículo 124. Pago y justificación."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title3",
+      "art-75",
+      "Artículo 75. Tramitación electrónica del procedimiento."
     ]
   ],
   "audioconferencias": [
@@ -41691,6 +41943,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-75",
       "Artículo 75. Administración digital."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title5",
+      "art-74",
+      "Artículo 74. Convocatorias y sesiones de los órganos de"
     ]
   ],
   "autenticidad": [
@@ -43219,6 +43477,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title8",
       "art-108",
       "Artículo 108. Infracciones graves."
+    ],
+    [
+      "BOE-A-2024-900",
+      "title2",
+      "art-12",
+      "Artículo 12. Alcance de la actividad de investigación."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title3",
+      "art-74",
+      "Artículo 74. Utilización de registros distribuidos."
     ]
   ],
   "auditadas": [
@@ -46739,6 +47009,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-144",
       "Artículo 144. Contenido de los programas municipales de"
+    ],
+    [
+      "BOE-A-2023-25012",
+      "title2",
+      "art-8",
+      "Artículo 8. Fomento de la movilidad activa."
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title3",
+      "art-16",
+      "Artículo 16. Determinación de los lugares y espacios a "
     ]
   ],
   "autentico": [
@@ -47011,6 +47293,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-12",
       "Artículo 12. Justificación de los préstamos de uso o co"
+    ],
+    [
+      "BOE-A-2023-16401",
+      "title3",
+      "art-48",
+      "Artículo 48. Requisitos comunes para la aplicación de l"
     ]
   ],
   "autentican": [
@@ -52753,6 +53041,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-145",
       "Artículo 145. Auditoría de cuentas."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-100",
+      "Artículo 100. Auditoría de cuentas."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-44",
+      "Artículo 44. Nombramiento y funciones de los intervento"
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-65",
+      "Artículo 65. Auditoría de cuentas."
     ]
   ],
   "automoviles": [
@@ -54305,6 +54611,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-81",
       "Artículo 81. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title7",
+      "art-137",
+      "Artículo 137. Infracciones en materia de información, c"
     ]
   ],
   "auditores": [
@@ -55539,6 +55851,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-19",
       "Artículo 19. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title2",
+      "art-9",
+      "Artículo 9. Responsabilidad conjunta, por omisión o por"
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title2",
+      "art-14",
+      "Artículo 14. Régimen y aplicación de la sanción."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-54",
+      "Artículo 54. Definición, tipología y principios."
     ]
   ],
   "autores": [
@@ -60299,6 +60629,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito."
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title3",
+      "art-16",
+      "Artículo 16. Determinación de los lugares y espacios a "
     ]
   ],
   "aumenten": [
@@ -60715,6 +61051,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-47",
       "Artículo 47. Sector agroforestal, ganadero y pesquero."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title7",
+      "art-86",
+      "Artículo 86. Promoción de la salud."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-71",
+      "Artículo 71. Movilidad y transporte."
     ]
   ],
   "autorizarla": [
@@ -63533,6 +63881,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-55",
       "Artículo 55. Cuentas anuales y auditoría externa."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-105",
+      "Artículo 105. Procedimiento de fusión."
     ]
   ],
   "autocar": [
@@ -63807,6 +64161,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-75",
       "Artículo 75. Facultad de inspección."
+    ],
+    [
+      "BOE-A-2023-10057",
+      "title4",
+      "art-46",
+      "Artículo 46. Facultad de inspección."
     ]
   ],
   "auditiva": [
@@ -64595,6 +64955,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-14",
       "Artículo 14. Principio de universalidad en el acceso al"
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title2",
+      "art-4",
+      "Artículo 4. Clasificación de los perros de asistencia."
     ]
   ],
   "aumentandose": [
@@ -65285,6 +65651,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-39",
+      "Artículo 39. Baja voluntaria."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-84",
+      "Artículo 84. Capital social."
     ]
   ],
   "autorizare": [
@@ -65715,6 +66093,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-132",
       "Artículo 132. Principios de gestión de los edificios ad"
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title8",
+      "art-137",
+      "Artículo 137. Deberes. Código de conducta."
     ]
   ],
   "autoctona": [
@@ -67069,6 +67453,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-14",
       "Artículo 14. Pases de pesca."
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title6",
+      "art-62",
+      "Artículo 62."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title5",
+      "art-33",
+      "Artículo 33. Organización del deporte federado."
     ]
   ],
   "auditada": [
@@ -67955,6 +68351,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-37",
       "Artículo 37. Sumideros de carbono."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title4",
+      "art-40",
+      "Artículo 40. Bibliotecas especializadas."
+    ],
+    [
+      "BOE-A-2023-9097",
+      "title5",
+      "art-26",
+      "Artículo 26. Financiación."
     ]
   ],
   "autoliquidaran": [
@@ -68079,6 +68487,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-23-bis",
       "Artículo 23 bis. Mínimo personal y familiar."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title4",
+      "art-105",
+      "Artículo 105. Participación previa de empresas."
     ]
   ],
   "autoevaluacion": [
@@ -68483,6 +68897,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-171",
       "Artículo 171. Evaluación de los centros educativos."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title6",
+      "art-80",
+      "Artículo 80. Ámbitos de los procesos de evaluación educ"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title6",
+      "art-81",
+      "Artículo 81. Finalidades de la evaluación."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title6",
+      "art-87",
+      "Artículo 87. La inspección del Sistema Educativo Vasco."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title6",
+      "art-92",
+      "Artículo 92. Formación continua del personal docente en"
     ]
   ],
   "autosuficiencia": [
@@ -68815,6 +69253,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title2",
+      "art-23",
+      "Artículo 23. Clasificación de los asentamientos de cará"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-56",
+      "Artículo 56. Organización y recursos humanos."
     ]
   ],
   "automatizacion": [
@@ -69123,6 +69573,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-10",
       "Artículo 10. Planes generales de inversión."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-37",
+      "Artículo 37. Planificación estratégica y contrato progr"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-54",
+      "Artículo 54. Ámbitos de la programación general de la e"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title7",
+      "art-101",
+      "Artículo 101. Autonomía de gestión de los centros públi"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
     ]
   ],
   "autofinanciacion": [
@@ -69525,6 +69999,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-24",
       "Artículo 24. Ámbito y plazo."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-107",
+      "Artículo 107. Transformación de una sociedad cooperativ"
+    ],
+    [
+      "BOE-A-2023-13671",
+      "title7",
+      "art-36",
+      "Artículo 36. Memoria de Actividades."
     ]
   ],
   "autorizando": [
@@ -71007,6 +71493,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-144",
       "Artículo 144. Contenido de los programas municipales de"
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-84",
+      "Artículo 84. Capital social."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-90",
+      "Artículo 90. Causas de disolución."
     ]
   ],
   "auna": [
@@ -71217,6 +71715,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-25",
       "Artículo 25. Entidades beneficiarias."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-4",
+      "Artículo 4. Fines del Sistema Educativo Vasco."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title7",
+      "art-101",
+      "Artículo 101. Autonomía de gestión de los centros públi"
     ]
   ],
   "aumenta": [
@@ -71351,6 +71861,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "autoliquidar": [
@@ -71623,6 +72139,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-42",
       "Artículo 42. Liquidación y pago."
+    ],
+    [
+      "BOE-A-2023-10923",
+      "title1",
+      "art-15",
+      "Artículo 15. Normas generales de gestión."
     ]
   ],
   "aumentarse": [
@@ -72357,6 +72879,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-48",
       "Artículo 48. Control de los medios propios y servicios "
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-134",
+      "Artículo 134. Objeto y finalidad social."
     ]
   ],
   "auditado": [
@@ -72845,6 +73373,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-16",
       "Artículo 16. Demás valores representativos de la partic"
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-107",
+      "Artículo 107. Transformación de una sociedad cooperativ"
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-83",
+      "Artículo 83. Acuerdo de transformación."
     ]
   ],
   "autoconsumidos": [
@@ -73647,6 +74187,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-63",
       "Artículo 63. Nuevas tecnologías y sociedad de la inform"
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title2",
+      "art-9",
+      "Artículo 9. Responsabilidad conjunta, por omisión o por"
     ]
   ],
   "autoliquidada": [
@@ -74463,6 +75009,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Asambleas generales ordinarias."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-27",
+      "Artículo 27. Composición y competencias."
     ]
   ],
   "autoproductores": [
@@ -76443,6 +76995,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-4",
+      "Artículo 4. Fines del Sistema Educativo Vasco."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title3",
+      "art-33",
+      "Artículo 33. Convivencia, coeducación e interculturalid"
     ]
   ],
   "autoproteccion": [
@@ -77509,6 +78073,54 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-7",
       "Artículo 7. Medidas contra la transfobia."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-4",
+      "Artículo 4. Fines del Sistema Educativo Vasco."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-6",
+      "Artículo 6. Ser."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title3",
+      "art-31",
+      "Artículo 31. La convivencia positiva como eje vertebrad"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title3",
+      "art-33",
+      "Artículo 33. Convivencia, coeducación e interculturalid"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title6",
+      "art-93",
+      "Artículo 93. Papel del profesorado en la transformación"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title7",
+      "art-95",
+      "Artículo 95. Autonomía de centros educativos."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title3",
+      "art-16",
+      "Artículo 16. Medidas en materia de servicios sociales."
     ]
   ],
   "autoaprendizaje": [
@@ -77601,6 +78213,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-122",
       "Artículo 122. Finalidad y principios."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-7",
+      "Artículo 7. Saber."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-54",
+      "Artículo 54. Ámbitos de la programación general de la e"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-57",
+      "Artículo 57. Funciones del Consejo Escolar de Euskadi."
     ]
   ],
   "automatizado": [
@@ -78797,6 +79427,42 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-57",
       "Artículo 57. Medios de comunicación privados."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-22",
+      "Artículo 22. Centros públicos."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-40",
+      "Artículo 40. Impulso de buenas prácticas."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-74",
+      "Artículo 74. Colaboración entre asociaciones de persona"
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title2",
+      "art-20",
+      "Artículo 20. Medidas en el ámbito de la comunicación y "
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-29",
+      "Artículo 29. Medios de comunicación social, publicidad "
     ]
   ],
   "autoctonos": [
@@ -79063,6 +79729,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-38",
       "Artículo 38. Mejora de la conectividad."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title3",
+      "art-40",
+      "Artículo 40. Deportes autóctonos."
     ]
   ],
   "automocion": [
@@ -81299,6 +81971,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-75",
       "Artículo 75. Observatorio de Datos de las Universidades"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios del Sistema Educativo Vasco."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title7",
+      "art-101",
+      "Artículo 101. Autonomía de gestión de los centros públi"
     ]
   ],
   "autentificada": [
@@ -82051,6 +82735,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-116",
       "Artículo 116. Fomento de la contratación de mujeres en "
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title2",
+      "art-4",
+      "Artículo 4. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos de los y las pacientes."
     ]
   ],
   "aumentados": [
@@ -84009,6 +84711,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Personas trans e intersexuales."
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "autocuidado": [
@@ -86609,6 +87323,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-6",
       "Artículo 6. Oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title3",
+      "art-16",
+      "Artículo 16. Secciones en oficinas de farmacia."
     ]
   ],
   "autocertificacion": [
@@ -86811,6 +87531,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2023-13671",
+      "title4",
+      "art-21",
+      "Artículo 21. Funciones de la dirección de la Agencia Ma"
     ]
   ],
   "audifonos": [
@@ -87471,6 +88197,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-37",
       "Artículo 37. Regeneración urbana."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title2",
+      "art-23",
+      "Artículo 23. Clasificación de los asentamientos de cará"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-58",
+      "Artículo 58. Oferta educativa y formativa."
     ]
   ],
   "autoliquidarse": [
@@ -87939,6 +88677,48 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-17",
       "Artículo 17. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title12",
+      "art-46",
+      "Artículo 46. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title13",
+      "art-127",
+      "Artículo 127. Responsables."
+    ],
+    [
+      "BOE-A-2023-10057",
+      "title6",
+      "art-55",
+      "Artículo 55. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title2",
+      "art-8",
+      "Artículo 8. Personas responsables."
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title2",
+      "art-9",
+      "Artículo 9. Responsabilidad conjunta, por omisión o por"
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title3",
+      "art-35",
+      "Artículo 35. Necesidad del procedimiento e iniciación."
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title3",
+      "art-37",
+      "Artículo 37. Acuerdo de iniciación."
     ]
   ],
   "autosostenida": [
@@ -88343,6 +89123,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-55",
       "Artículo 55. De la calidad."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-44",
+      "Artículo 44. Discriminación retributiva."
     ]
   ],
   "auspiciados": [
@@ -89505,6 +90291,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-119",
       "Artículo 119. Infracciones."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-15",
+      "Artículo 15. Derecho a la protección de la salud mental"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-35",
+      "Artículo 35. Medidas específicas en el ámbito educativo"
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
     ]
   ],
   "autofinanciarse": [
@@ -90835,6 +91639,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de cooperativa."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-111",
+      "Artículo 111. Cooperativas de servicios empresariales y"
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title4",
+      "art-19",
+      "Artículo 19. Modelo de atención de salud mental y adicc"
     ]
   ],
   "autocuidados": [
@@ -91373,6 +92195,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto y denominación."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de cooperativa."
     ]
   ],
   "autofinanciados": [
@@ -91911,6 +92739,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-81",
       "Artículo 81. Liquidación."
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title2",
+      "art-12",
+      "Artículo 12. Competencias de las entidades instrumental"
     ]
   ],
   "autobaremacion": [
@@ -92057,6 +92891,68 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-46",
       "Artículo 46. Reservas Genéticas."
+    ]
+  ],
+  "autogestionarse": [
+    [
+      "BOE-A-2024-901",
+      "title6",
+      "art-76",
+      "Artículo 76. Estructuras para la innovación y mejora co"
+    ]
+  ],
+  "auroras": [
+    [
+      "BOE-A-2023-16401",
+      "title3",
+      "art-26",
+      "Artículo 26. Concepto de proyecto o actividad cultural."
+    ]
+  ],
+  "autoinfligida": [
+    [
+      "BOE-A-2023-14347",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores de la actuación adminis"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-15",
+      "Artículo 15. Derecho a la protección de la salud mental"
+    ]
+  ],
+  "aumentandola": [
+    [
+      "BOE-A-2023-13539",
+      "title3",
+      "art-30",
+      "Artículo 30. Modificación de instalaciones y local."
+    ]
+  ],
+  "autoconfianza": [
+    [
+      "BOE-A-2023-10922",
+      "title2",
+      "art-29",
+      "Artículo 29. Programas de mentoría en las asociaciones."
+    ]
+  ],
+  "autogestionar": [
+    [
+      "BOE-A-2023-10134",
+      "title3",
+      "art-14",
+      "Artículo 14. Deberes de la entidad titular de las vivie"
+    ]
+  ],
+  "autoagresion": [
+    [
+      "BOE-A-2023-9773",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ]
 };

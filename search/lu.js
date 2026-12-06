@@ -4753,6 +4753,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title4",
       "art-119",
       "Artículo 119. Deducciones."
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title3",
+      "art-25",
+      "Artículo 25. Horarios de las oficinas de farmacia."
     ]
   ],
   "lucrativos": [
@@ -6119,6 +6125,54 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-81",
       "Artículo 81. Erradicación de la pobreza y perspectiva d"
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title1",
+      "art-4",
+      "Artículo 4. Enfoques."
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title3",
+      "art-36",
+      "Artículo 36. Las administraciones de los países y terri"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias del Gobierno de las Illes Bale"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias de los consejos insulares."
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title2",
+      "art-17",
+      "Artículo 17. Medidas en el ámbito de la vivienda."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title4",
+      "art-106",
+      "Artículo 106. Protocolos de legalidad para las empresas"
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title5",
+      "art-20",
+      "Artículo 20. Programas de prevención en salud mental y "
     ]
   ],
   "lugano": [
@@ -6831,6 +6885,30 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación de la ley."
+    ],
+    [
+      "BOE-A-2023-13763",
+      "title5",
+      "art-41",
+      "Artículo 41. Liquidación."
+    ],
+    [
+      "BOE-A-2023-10134",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de vivienda colaborativa."
+    ],
+    [
+      "BOE-A-2023-10134",
+      "title3",
+      "art-15",
+      "Artículo 15. Normas especiales aplicables a todas las c"
+    ],
+    [
+      "BOE-A-2023-10134",
+      "title3",
+      "art-16",
+      "Artículo 16. Concepto de viviendas colaborativas de int"
     ]
   ],
   "lubricantes": [
@@ -8629,6 +8707,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-13",
       "Artículo 13. Cooperación administrativa para el desarro"
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-130",
+      "Artículo 130. Cooperativas de cesión de uso de vivienda"
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-37",
+      "Artículo 37. El consejo rector y los administradores. C"
     ]
   ],
   "luminica": [
@@ -9421,6 +9511,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title11",
       "art-79",
       "Artículo 79. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title14",
+      "art-197",
+      "Artículo 197. Infracciones leves."
     ]
   ],
   "lucernarios": [
@@ -9757,6 +9853,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title5",
       "art-144",
       "Artículo 144. Contenido de los programas municipales de"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title3",
+      "art-22",
+      "Artículo 22. Fomento de la lengua catalana por medio de"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title7",
+      "art-73",
+      "Artículo 73. Funciones y características."
     ]
   ],
   "ludicas": [
@@ -9915,6 +10029,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title5",
       "art-32",
       "Artículo 32. Participación en el ámbito cultural."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-24",
+      "Artículo 24. Derecho a un medio ambiente saludable y a "
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title3",
+      "art-36",
+      "Artículo 36. Programas de actividad física y deporte en"
+    ],
+    [
+      "BOE-A-2023-10134",
+      "title3",
+      "art-15",
+      "Artículo 15. Normas especiales aplicables a todas las c"
     ]
   ],
   "lujo": [
@@ -10003,6 +10135,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-6",
       "Artículo 6. El Plan sectorial eólico de Galicia."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias del Gobierno de las Illes Bale"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias de los consejos insulares."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores, fines de la ley y crit"
     ]
   ],
   "luc": [
@@ -10291,6 +10441,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title12",
       "art-235",
       "Artículo 235. Tasa por ocupación privativa y utilizació"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-23",
+      "Artículo 23. Derecho a jugar, al ocio, al esparcimiento"
     ]
   ],
   "lusitania": [
@@ -10327,6 +10483,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title9",
       "art-182",
       "Artículo 182. Infracciones."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title2",
+      "art-171",
+      "Artículo 171. Infracciones."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title3",
+      "art-141",
+      "Artículo 141. Infracciones: responsabilidad, tipificaci"
     ]
   ],
   "lucharan": [
@@ -10419,6 +10587,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-107",
       "Artículo 107. Criterios generales de competencia munici"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title10",
+      "art-146",
+      "Artículo 146. Regulación específica de los derechos y d"
     ]
   ],
   "luminosas": [
@@ -10589,6 +10763,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-21",
       "Artículo 21. Artes, medios y modalidades de pesca prohi"
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title3",
+      "art-21",
+      "Artículo 21. Identificación y señalización de las ofici"
     ]
   ],
   "luna": [
@@ -10697,6 +10877,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-6",
       "Artículo 6. Contenido de las actividades inspectoras."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title11",
+      "art-45",
+      "Artículo 45. Oficinas municipales y territoriales."
     ]
   ],
   "lucharon": [
@@ -10729,6 +10915,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-16",
       "Artículo 16. Reconocimiento de las víctimas."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title1",
+      "art-4",
+      "Artículo 4. Personas destinatarias."
     ]
   ],
   "ludico": [
@@ -10875,6 +11067,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-7",
       "Artículo 7. Medidas contra la transfobia."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title1",
+      "art-5",
+      "Artículo 5. Finalidades."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title3",
+      "art-18",
+      "Artículo 18. Actividad física y deporte recreativo."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title7",
+      "art-73",
+      "Artículo 73. Funciones y características."
     ]
   ],
   "lumbreras": [
@@ -12147,6 +12357,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-9",
       "Artículo 9. Brecha digital."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores, fines de la ley y crit"
     ]
   ],
   "lucrado": [

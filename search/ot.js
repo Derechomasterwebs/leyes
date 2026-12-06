@@ -7111,6 +7111,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-15",
       "Artículo 15. Loterías."
+    ],
+    [
+      "BOE-A-2024-446",
+      "title2",
+      "art-17",
+      "Artículo 17. Apoyo económico y financiación pública."
     ]
   ],
   "otorgue": [
@@ -11391,6 +11397,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2024-446",
+      "title2",
+      "art-17",
+      "Artículo 17. Apoyo económico y financiación pública."
     ]
   ],
   "otorgandole": [
@@ -12289,6 +12301,36 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title6",
       "art-51",
       "Artículo 51. Contratación de personal con cargo a los c"
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-18",
+      "Artículo 18. Escritura de constitución."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-12",
+      "Artículo 12. Escritura de constitución."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-86",
+      "Artículo 86. Escritura pública de transformación."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-88",
+      "Artículo 88. Transformación de otras entidades en coope"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title5",
+      "art-68",
+      "Artículo 68. Acta fundacional."
     ]
   ],
   "otorgaran": [
@@ -15139,6 +15181,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-7",
       "Artículo 7. Coordinación y garantía de los servicios mu"
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-28",
+      "Artículo 28. Elementos de consumo energético."
+    ],
+    [
+      "BOE-A-2023-10057",
+      "title3",
+      "art-19",
+      "Artículo 19. Plan Territorial de Protección Civil de la"
     ]
   ],
   "otorgaren": [
@@ -15729,6 +15783,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-4",
       "Artículo 4. Secretaría General de Comercio Exterior."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-43",
+      "Artículo 43. Economía verde y sostenible."
     ]
   ],
   "otorgarlo": [
@@ -15909,6 +15969,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title9",
       "art-194",
       "Artículo 194. Sujeción a autorizaciones y licencias."
+    ],
+    [
+      "BOE-A-2024-446",
+      "title2",
+      "art-17",
+      "Artículo 17. Apoyo económico y financiación pública."
     ]
   ],
   "otorgare": [

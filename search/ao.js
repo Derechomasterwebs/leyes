@@ -95,6 +95,42 @@ window.BOE_SEARCH_SHARDS["ao"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title2",
+      "art-14",
+      "Artículo 14. Otras consejerías y entes del sector públi"
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title3",
+      "art-18",
+      "Artículo 18. Recursos humanos."
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title3",
+      "art-19",
+      "Artículo 19. Recursos económicos."
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title3",
+      "art-20",
+      "Artículo 20. Financiación y control."
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title3",
+      "art-23",
+      "Artículo 23. Transparencia, rendición de cuentas y eval"
+    ],
+    [
+      "BOE-A-2023-9097",
+      "title3",
+      "art-12",
+      "Artículo 12. La Administración de la Comunidad Autónoma"
     ]
   ],
   "aotds": [

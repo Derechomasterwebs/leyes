@@ -3705,6 +3705,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-4",
       "Artículo 4. Dimensión local de las políticas públicas d"
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title9",
+      "art-103",
+      "Artículo 103. Funciones de la autoridad sanitaria."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title9",
+      "art-109",
+      "Artículo 109. Medidas especiales y cautelares."
     ]
   ],
   "ajustadas": [
@@ -4181,6 +4193,30 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title5",
       "art-16",
       "Artículo 16. Formación en materia agraria, agroalimenta"
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-56",
+      "Artículo 56. Operaciones con terceros."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-103",
+      "Artículo 103. Trabajo asalariado y trabajo societario."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title4",
+      "art-52",
+      "Artículo 52. Duración."
     ]
   ],
   "ajena": [
@@ -16477,6 +16513,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-69",
       "Artículo 69. Ámbito y contenido de los planes especiale"
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title6",
+      "art-59",
+      "Artículo 59. Escuelas municipales de la Policía Local a"
     ]
   ],
   "ajustarla": [
@@ -17097,6 +17139,14 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-44",
       "Artículo 44. Áreas territoriales de prestación conjunta"
+    ]
+  ],
+  "ajo": [
+    [
+      "BOE-A-2023-11946",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos para el reconocimiento de explot"
     ]
   ]
 };

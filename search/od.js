@@ -897,6 +897,54 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title4",
       "art-99",
       "Artículo 99. Medidas especiales para integrar la perspe"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title12",
+      "art-47",
+      "Artículo 47. Infracciones."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-30",
+      "Artículo 30. Sensibilización."
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title2",
+      "art-19",
+      "Artículo 19. Medidas en el ámbito de la seguridad, la p"
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title2",
+      "art-20",
+      "Artículo 20. Medidas en el ámbito de la comunicación y "
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title12",
+      "art-111",
+      "Artículo 111. Prohibición de la violencia, la intoleran"
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title6",
+      "art-23",
+      "Artículo 23. Formación para los y las profesionales."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-28",
+      "Artículo 28. Actividades culturales."
     ]
   ],
   "odontologo": [
@@ -1333,6 +1381,12 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title6",
       "art-70",
       "Artículo 70. Incompatibilidades de los farmacéuticos."
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title2",
+      "art-7",
+      "Artículo 7. Incompatibilidades profesionales."
     ]
   ],
   "ods": [
@@ -1359,6 +1413,24 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title4",
       "art-45",
       "Artículo 45. Contribución de las empresas a la consecuc"
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title2",
+      "art-12",
+      "Artículo 12. El Consejo de Gobierno de las Illes Balear"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title4",
+      "art-35",
+      "Artículo 35. Objetivos en relación con el fomento y pro"
     ]
   ],
   "odorizacion": [

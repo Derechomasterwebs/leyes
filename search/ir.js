@@ -3509,6 +3509,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-56",
       "Artículo 56. La función docente."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "irretroactividad": [
@@ -4167,6 +4173,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-14",
       "Art. 14."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title9",
+      "art-142",
+      "Artículo 142. Faltas disciplinarias."
     ]
   ],
   "irregularidades": [
@@ -5233,6 +5245,36 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2023-16401",
+      "title3",
+      "art-15",
+      "Artículo 15. Donaciones."
+    ],
+    [
+      "BOE-A-2023-16401",
+      "title3",
+      "art-24",
+      "Artículo 24. Concepto y modalidades de mecenazgo cultur"
+    ],
+    [
+      "BOE-A-2023-16401",
+      "title3",
+      "art-33",
+      "Artículo 33. Concepto y modalidades de mecenazgo social"
+    ],
+    [
+      "BOE-A-2023-16401",
+      "title3",
+      "art-36",
+      "Artículo 36. Concepto y modalidades de mecenazgo medioa"
+    ],
+    [
+      "BOE-A-2023-16401",
+      "title3",
+      "art-39",
+      "Artículo 39. Concepto y modalidades de mecenazgo deport"
     ]
   ],
   "irrevocabilidad": [
@@ -6245,6 +6287,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-8",
       "Artículo 8. Actividad de comprobación y verificación."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title10",
+      "art-115",
+      "Artículo 115. Tipos de infracciones."
     ]
   ],
   "irrevocable": [
@@ -6829,6 +6877,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2023-16401",
+      "title3",
+      "art-48",
+      "Artículo 48. Requisitos comunes para la aplicación de l"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-113",
+      "Artículo 113. Entregas voluntarias para la adopción."
     ]
   ],
   "irse": [
@@ -7913,6 +7973,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-214",
       "Artículo 214. Incumplimiento del concesionario."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-76",
+      "Artículo 76. Responsabilidad."
     ]
   ],
   "irrespetuosas": [
@@ -8457,6 +8523,30 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-33",
       "Artículo 33. Pérdida de valores y procedimiento para de"
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title4",
+      "art-38",
+      "Artículo 38. Espacios del área de mejora ambiental y pa"
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title4",
+      "art-44",
+      "Artículo 44. Espacios del área de reordenación."
+    ],
+    [
+      "BOE-A-2023-16401",
+      "title3",
+      "art-48",
+      "Artículo 48. Requisitos comunes para la aplicación de l"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title5",
+      "art-103",
+      "Artículo 103. Presupuesto y gestión económica."
     ]
   ],
   "irrogarian": [
@@ -8539,6 +8629,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-5",
       "Artículo 5. Irrenunciabilidad de los derechos."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-14",
+      "Artículo 14. Irrenunciabilidad de los derechos."
     ]
   ],
   "irreducibles": [
@@ -9865,6 +9961,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "art-93",
       "Artículo 93. Suspensión del funcionamiento de instalaci"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho a la protección de la salud y a la"
     ]
   ],
   "irrecuperable": [
@@ -10635,6 +10737,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-62",
       "Artículo 62. Responsabilidad por los daños que causan l"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-54",
+      "Artículo 54. Ámbitos de la programación general de la e"
     ]
   ],
   "irredimible": [
@@ -10929,6 +11037,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-71",
       "Artículo 71. Fondo de Reserva Obligatorio."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-96",
+      "Artículo 96. Fondo de educación y promoción."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-60",
+      "Artículo 60. El fondo de reserva obligatorio."
+    ],
+    [
+      "BOE-A-2023-10134",
+      "title3",
+      "art-17",
+      "Artículo 17. Normas especiales para las cooperativas ti"
     ]
   ],
   "iris": [
@@ -10995,6 +11121,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title9",
       "art-153",
       "Artículo 153. Condiciones de permanencia en el recinto."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title12",
+      "art-161",
+      "Artículo 161. Infracciones graves."
     ]
   ],
   "irresponsable": [
@@ -11101,6 +11233,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-159",
       "Artículo 159. Infracciones cooperativas."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title2",
+      "art-171",
+      "Artículo 171. Infracciones."
     ]
   ],
   "irreemplazable": [
@@ -11501,6 +11639,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title8",
       "art-108",
       "Artículo 108. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title7",
+      "art-77",
+      "Artículo 77. Faltas disciplinarias."
     ]
   ],
   "irrepartibilidad": [
@@ -11647,6 +11791,22 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-11",
       "Artículo 11. Criterios de graduación."
+    ]
+  ],
+  "irradiaran": [
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-5",
+      "Artículo 5. Valores del Sistema Educativo Vasco."
+    ]
+  ],
+  "irrogacion": [
+    [
+      "BOE-A-2023-10879",
+      "title2",
+      "art-9",
+      "Artículo 9. Pérdida de la condición de perro de asisten"
     ]
   ]
 };

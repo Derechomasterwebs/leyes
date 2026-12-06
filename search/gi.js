@@ -133,6 +133,24 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title4",
       "art-28",
       "Artículo 28. Currículos."
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title3",
+      "art-32",
+      "Artículo 32. Medidas específicas."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title1",
+      "art-4",
+      "Artículo 4. Finalidad."
     ]
   ],
   "giro": [
@@ -705,6 +723,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title5",
       "art-173",
       "Artículo 173. Sistema de cooperación."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-68",
+      "Artículo 68. La dirección o gerencia."
     ]
   ],
   "girar": [
@@ -1221,6 +1245,18 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title3",
       "art-20",
       "Artículo 20. Significado de la transversalidad y criter"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-22",
+      "Artículo 22. Derecho a la cultura."
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "gire": [
@@ -2395,6 +2431,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-10",
       "Artículo 10. Interpretación de las normas relativas a l"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
     ]
   ],
   "ginecologicas": [
@@ -3221,6 +3263,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title4",
       "art-116",
       "Artículo 116. Fomento de la contratación de mujeres en "
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-49",
+      "Artículo 49. Inclusión social."
     ]
   ],
   "gipuzkoa": [

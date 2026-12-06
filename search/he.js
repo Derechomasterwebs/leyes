@@ -7569,6 +7569,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-29",
       "Artículo 29. Del público en la recepción escénica."
+    ],
+    [
+      "BOE-A-2023-9097",
+      "title3",
+      "art-16",
+      "Artículo 16. Los agentes."
     ]
   ],
   "hechas": [
@@ -11819,6 +11825,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos para obtener la ayuda."
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos y condiciones higiénico-sanitari"
     ]
   ],
   "hemofilia": [
@@ -12233,6 +12245,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-121",
       "Artículo 121. Concepto y situaciones de desamparo."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-33",
+      "Artículo 33. Derecho de voto: atribución y ejercicio."
     ]
   ],
   "heligoland": [
@@ -13695,6 +13713,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-98",
       "Artículo 98. Normas especiales para adquisiciones hered"
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title7",
+      "art-74",
+      "Artículo 74. Actuaciones de prevención frente a problem"
     ]
   ],
   "hereditaria": [
@@ -15659,6 +15683,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones y denominaciones."
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title1",
+      "art-5",
+      "Artículo 5. Perspectiva de género transversal e interse"
     ]
   ],
   "hectareas": [
@@ -17341,6 +17371,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-9",
       "Artículo 9. Limitaciones del derecho de acceso al entor"
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title3",
+      "art-20",
+      "Artículo 20. Limitaciones y exclusiones del derecho de "
     ]
   ],
   "heladas": [
@@ -20297,6 +20333,24 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title9",
       "art-109",
       "Artículo 109. Objetivos."
+    ],
+    [
+      "BOE-A-2023-13801",
+      "title3",
+      "art-11",
+      "Artículo 11. Apoyo institucional."
+    ],
+    [
+      "BOE-A-2023-13801",
+      "title4",
+      "art-14",
+      "Artículo 14. Órgano de participación entre el Consejo d"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title12",
+      "art-113",
+      "Artículo 113. Objetivos y medidas en materia de prevenc"
     ]
   ],
   "herbemont": [
@@ -20359,6 +20413,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title3",
+      "art-5",
+      "Artículo 5. De la Administración de la Comunidad Autóno"
     ]
   ],
   "hechuras": [
@@ -20965,6 +21025,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title3",
+      "art-23",
+      "Artículo 23. Salud en todas las políticas."
     ]
   ],
   "hectometricas": [
@@ -21075,6 +21147,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-29",
       "Artículo 29. Información de los precios."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-47",
+      "Artículo 47. Información sobre precios."
     ]
   ],
   "heterosexual": [
@@ -21917,6 +21995,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-27",
       "Artículo 27. Supuestos de transmisión."
+    ],
+    [
+      "BOE-A-2023-10134",
+      "title3",
+      "art-10",
+      "Artículo 10. Régimen de entidad titular de viviendas co"
     ]
   ],
   "heniles": [
@@ -21963,6 +22047,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title8",
       "art-110",
       "Artículo 110. Patrimonio bibliográfico de Galicia."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title5",
+      "art-43",
+      "Artículo 43. Bienes integrantes del patrimonio bibliogr"
     ]
   ],
   "heredante": [
@@ -22589,6 +22679,14 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito del servicio público de comunicación"
+    ]
+  ],
+  "hegemonico": [
+    [
+      "BOE-A-2023-13802",
+      "title1",
+      "art-4",
+      "Artículo 4. Enfoques."
     ]
   ]
 };

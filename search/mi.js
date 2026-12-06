@@ -2863,6 +2863,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-82",
       "Artículo 82. Evaluación del desempeño del personal empl"
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title8",
+      "art-99",
+      "Artículo 99. Evaluación del desempeño y criterios para "
     ]
   ],
   "millas": [
@@ -13063,6 +13069,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones para la garantía y el restablec"
+    ],
+    [
+      "BOE-A-2024-900",
+      "title3",
+      "art-29",
+      "Artículo 29. Publicidad de las sanciones."
     ]
   ],
   "mientras": [
@@ -16151,6 +16163,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-16",
       "Artículo 16. Documentación general a aportar según la s"
+    ],
+    [
+      "BOE-A-2023-13801",
+      "title2",
+      "art-6",
+      "Artículo 6. Apoyo institucional."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "migratorios": [
@@ -16405,6 +16429,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-20",
       "Artículo 20. Líneas de intervención de la Estrategia Va"
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title2",
+      "art-7",
+      "Artículo 7. El plan estratégico."
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title3",
+      "art-29",
+      "Artículo 29. Agentes vinculados con la transformación g"
     ]
   ],
   "micromodulos": [
@@ -21951,6 +21987,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-91",
       "Artículo 91. Concurrencia de sanciones."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title5",
+      "art-130",
+      "Artículo 130. Concurrencia de sanciones y relaciones co"
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title3",
+      "art-26",
+      "Artículo 26. Concurrencia con procedimiento sancionador"
     ]
   ],
   "mixtas": [
@@ -29763,6 +29811,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-31",
       "Artículo 31. Financiación."
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title2",
+      "art-11",
+      "Artículo 11. Modalidades de la cooperación al desarroll"
     ]
   ],
   "minoraran": [
@@ -30475,6 +30529,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-58",
       "Artículo 58. Plan General Municipal."
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title3",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "mitigacion": [
@@ -34481,6 +34541,48 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-66",
       "Artículo 66. El derecho y el deber de convivencia."
+    ],
+    [
+      "BOE-A-2023-16401",
+      "title3",
+      "art-34",
+      "Artículo 34. Entidades beneficiarias del mecenazgo soci"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho a la inclusión social, a una vivien"
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-149",
+      "Artículo 149. Objeto y normas aplicables."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-104",
+      "Artículo 104. Cooperativas de iniciativa social."
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title2",
+      "art-9",
+      "Artículo 9. Planes de lucha contra el racismo y la xeno"
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title2",
+      "art-13",
+      "Artículo 13. Consejo Navarro para la Lucha contra el Ra"
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title2",
+      "art-30",
+      "Artículo 30. Reconocimiento y participación de las asoc"
     ]
   ],
   "microfilmes": [
@@ -39653,6 +39755,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-22",
       "Artículo 22. Obligación de informar."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title5",
+      "art-47",
+      "Artículo 47. Especiales medidas de preservación del pat"
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title2",
+      "art-7",
+      "Artículo 7. El plan estratégico."
+    ],
+    [
+      "BOE-A-2023-9097",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios y enfoques."
     ]
   ],
   "minoria": [
@@ -40333,6 +40453,60 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos del titular."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title1",
+      "art-4",
+      "Artículo 4. Personas destinatarias."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho a la identidad."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-122",
+      "Artículo 122. Derecho de las personas adoptadas a conoc"
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-99",
+      "Artículo 99. Contabilidad y cuentas anuales."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-100",
+      "Artículo 100. Auditoría de cuentas."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-150",
+      "Artículo 150. Objeto y normas aplicables."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-32",
+      "Artículo 32. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-125",
+      "Artículo 125. Cooperativas de integración social."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "miras": [
@@ -40503,6 +40677,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title4",
+      "art-26",
+      "Artículo 26. Obligaciones de las administraciones públi"
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title9",
+      "art-101",
+      "Artículo 101. Deber de tutelar la salud pública y de co"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title3",
+      "art-10",
+      "Artículo 10. Medidas generales y especiales."
     ]
   ],
   "ministras": [
@@ -42141,6 +42333,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-17",
       "Artículo 17. Empresas y agrupaciones empresariales inno"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-50",
+      "Artículo 50. Declaración de interés autonómico."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title7",
+      "art-96",
+      "Artículo 96. Financiación y apoyo para el trabajo autón"
     ]
   ],
   "miento": [
@@ -44487,6 +44691,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-43",
       "Artículo 43. Protección del territorio, de la estructur"
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title9",
+      "art-99",
+      "Artículo 99. Principios informadores de la intervención"
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title3",
+      "art-27",
+      "Artículo 27. Los planes especiales de las playas."
     ]
   ],
   "microrredes": [
@@ -45501,6 +45717,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Factores de riesgo de exclusión cultural."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-113",
+      "Artículo 113. Cooperativas de consumidores y usuarios."
     ]
   ],
   "minorando": [
@@ -46183,6 +46405,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-45",
       "Artículo 45. Devengo de retribuciones."
+    ],
+    [
+      "BOE-A-2023-11946",
+      "title3",
+      "art-16",
+      "Artículo 16. Declaración de zonas de protección agraria"
     ]
   ],
   "miradores": [
@@ -49475,6 +49703,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-49",
       "Artículo 49. Minoración de créditos."
+    ],
+    [
+      "BOE-A-2023-16401",
+      "title2",
+      "art-9",
+      "Artículo 9. Cuota líquida y cuota reducida."
+    ],
+    [
+      "BOE-A-2023-10923",
+      "title1",
+      "art-13",
+      "Artículo 13. Deducciones."
     ]
   ],
   "miercoles": [
@@ -49843,6 +50083,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "minimice": [
@@ -50885,6 +51131,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-32",
       "Artículo 32. Participación en el ámbito cultural."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-28",
+      "Artículo 28. Actividades culturales."
     ]
   ],
   "mida": [
@@ -51301,6 +51553,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-28",
       "Artículo 28. Tipología de respuestas ante los diferente"
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title6",
+      "art-53",
+      "Artículo 53. Funciones del Instituto Vasco de Salud Púb"
     ]
   ],
   "micro": [
@@ -51393,6 +51651,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-12-ter",
       "Artículo 12 ter. Objetivos y funciones de la Oficina de"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title7",
+      "art-96",
+      "Artículo 96. Financiación y apoyo para el trabajo autón"
     ]
   ],
   "minoritarias": [
@@ -51551,6 +51815,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-78",
       "Artículo 78. Mujeres de etnias minoritarias."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title7",
+      "art-75",
+      "Artículo 75. Programas y actividades de actividad físic"
     ]
   ],
   "minimizaran": [
@@ -51607,6 +51877,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-41",
       "Artículo 41. Criterios de adjudicación."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title9",
+      "art-108",
+      "Artículo 108. Control sanitario de actividades."
     ]
   ],
   "minimizando": [
@@ -51915,6 +52191,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-72",
       "Artículo 72. Impulso de la rehabilitación de viviendas "
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title9",
+      "art-110",
+      "Artículo 110. Procedimiento para la adopción de medidas"
+    ],
+    [
+      "BOE-A-2023-25012",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "mimeticas": [
@@ -52751,6 +53039,36 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-116",
       "Artículo 116. Fomento de la contratación de mujeres en "
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-16",
+      "Artículo 16. Educación de las personas adultas."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho a la inclusión social, a una vivien"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-87",
+      "Artículo 87. Medidas de apoyo a la inclusión social en "
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title7",
+      "art-96",
+      "Artículo 96. Financiación y apoyo para el trabajo autón"
     ]
   ],
   "mitos": [
@@ -54033,6 +54351,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-89",
       "Artículo 89. Procedimiento y medidas cautelares."
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title3",
+      "art-32",
+      "Artículo 32. Medidas provisionales o cautelares."
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title3",
+      "art-33",
+      "Artículo 33. Adopción excepcional de medidas cautelares"
     ]
   ],
   "microcreditos": [
@@ -54161,6 +54491,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-10",
       "Artículo 10. Objetivos e instrumentos económicos de fin"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title7",
+      "art-96",
+      "Artículo 96. Financiación y apoyo para el trabajo autón"
     ]
   ],
   "midan": [
@@ -55755,6 +56091,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title2",
+      "art-23",
+      "Artículo 23. Atención frente al racismo y la xenofobia."
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title3",
+      "art-33",
+      "Artículo 33. Litigios estratégicos."
     ]
   ],
   "minos": [
@@ -56249,6 +56597,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-108",
       "Artículo 108. Cuotas."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title7",
+      "art-71",
+      "Artículo 71. La Red de Vigilancia de la Salud Pública."
     ]
   ],
   "migas": [
@@ -56695,6 +57049,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios rectores que informan esta ley f"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-86",
+      "Artículo 86. Transversalidad."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-87",
+      "Artículo 87. Medidas de apoyo a la inclusión social en "
     ]
   ],
   "mintur": [
@@ -57417,6 +57783,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-71",
       "Artículo 71. Cuotas."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "minimizara": [
@@ -58055,6 +58427,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por la prestación de servicios de aná"
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title4",
+      "art-28",
+      "Artículo 28. Competencias profesionales."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title7",
+      "art-84",
+      "Artículo 84. Actuaciones a desarrollar por el Laborator"
     ]
   ],
   "miera": [
@@ -58775,6 +59159,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-22",
       "Artículo 22. Resolución del procedimiento."
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title2",
+      "art-14",
+      "Artículo 14. Medidas en el ámbito de la educación."
     ]
   ],
   "minorador": [
@@ -58789,6 +59179,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title13",
       "art-132",
       "Artículo 132. Criterios para la graduación de las sanci"
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title2",
+      "art-14",
+      "Artículo 14. Régimen y aplicación de la sanción."
     ]
   ],
   "microplataforma": [
@@ -59225,6 +59621,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title2",
+      "art-14",
+      "Artículo 14. Medidas en el ámbito de la educación."
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-9097",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios y enfoques."
     ]
   ],
   "microclima": [
@@ -59351,6 +59765,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title5",
+      "art-60",
+      "Artículo 60. Dotaciones públicas esenciales para el aba"
     ]
   ],
   "mitma": [
@@ -60105,6 +60525,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-6",
       "Artículo 6. Enfoque e implantación efectiva de la persp"
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title2",
+      "art-12",
+      "Artículo 12. Contratación y subvenciones públicas."
     ]
   ],
   "minetur": [
@@ -61029,6 +61455,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-20",
       "Artículo 20. Líneas de intervención de la Estrategia Va"
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-49",
+      "Artículo 49. Inclusión social."
     ]
   ],
   "minuteras": [
@@ -61529,6 +61961,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-7",
       "Artículo 7. Reglamentación de las intervenciones en fos"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title6",
+      "art-20",
+      "Artículo 20. Recuperación de personas desaparecidas dur"
     ]
   ],
   "mitjans": [
@@ -61879,6 +62317,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-12",
       "Artículo 12. Financiación privada de la investigación, "
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title7",
+      "art-96",
+      "Artículo 96. Financiación y apoyo para el trabajo autón"
     ]
   ],
   "militen": [
@@ -62165,6 +62609,154 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ]
+  ],
+  "minorizada": [
+    [
+      "BOE-A-2024-446",
+      "title2",
+      "art-11",
+      "Artículo 11. Principios generales."
+    ]
+  ],
+  "milicianas": [
+    [
+      "BOE-A-2023-23216",
+      "title6",
+      "art-20",
+      "Artículo 20. Recuperación de personas desaparecidas dur"
+    ]
+  ],
+  "miticultora": [
+    [
+      "BOE-A-2023-19356",
+      "title3",
+      "art-22",
+      "Artículo 22. La estrategia de economía azul de Galicia."
+    ]
+  ],
+  "miticultura": [
+    [
+      "BOE-A-2023-19356",
+      "title3",
+      "art-25",
+      "Artículo 25. El plan de ordenación marina."
+    ]
+  ],
+  "microcooperativas": [
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-13",
+      "Artículo 13. Número mínimo de personas socias."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-62",
+      "Artículo 62. Composición."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-109",
+      "Artículo 109. Disolución."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-158",
+      "Artículo 158. Límites al número de personas socias."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-159",
+      "Artículo 159. Constitución."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-161",
+      "Artículo 161. Duración máxima de la microcooperativa."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-162",
+      "Artículo 162. Adaptación de los estatutos sociales como"
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-163",
+      "Artículo 163. Régimen social."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-164",
+      "Artículo 164. Aportaciones sociales."
+    ]
+  ],
+  "microcooperativa": [
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-157",
+      "Artículo 157. Concepto de microcooperativa."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-159",
+      "Artículo 159. Constitución."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-160",
+      "Artículo 160. Denominación."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-161",
+      "Artículo 161. Duración máxima de la microcooperativa."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-162",
+      "Artículo 162. Adaptación de los estatutos sociales como"
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-163",
+      "Artículo 163. Régimen social."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-165",
+      "Artículo 165. Límites a la contratación de personal por"
+    ]
+  ],
+  "microcoop": [
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-160",
+      "Artículo 160. Denominación."
+    ]
+  ],
+  "minyons": [
+    [
+      "BOE-A-2023-10346",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

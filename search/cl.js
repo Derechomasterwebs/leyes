@@ -727,6 +727,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-23",
       "Artículo 23. Atribuciones."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-101",
+      "Artículo 101. Clasificación: carácter y régimen jurídic"
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title2",
+      "art-4",
+      "Artículo 4. Tipicidad."
     ]
   ],
   "clasificacion": [
@@ -2929,6 +2941,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-4",
       "Artículo 4. Modalidades de las actividades artesanales."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-43",
+      "Artículo 43. Principio de tipicidad."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title5",
+      "art-91",
+      "Artículo 91. Secciónes deportivas de entidades no depor"
     ]
   ],
   "clausulas": [
@@ -17385,6 +17409,48 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-25",
       "Artículo 25. Procedimiento de otorgamiento."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title5",
+      "art-87",
+      "Artículo 87. Condición de miembro asociado de un club d"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title5",
+      "art-89",
+      "Artículo 89. Clubes deportivos de régimen simplificado."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title5",
+      "art-105",
+      "Artículo 105. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title12",
+      "art-161",
+      "Artículo 161. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title5",
+      "art-28",
+      "Artículo 28. Denominaciones."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title5",
+      "art-34",
+      "Artículo 34. Estatutos."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title6",
+      "art-66",
+      "Artículo 66. Participación de clubes y agrupaciones en "
     ]
   ],
   "climatica": [
@@ -19713,6 +19779,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-12",
       "Artículo 12. Asamblea Ciudadana de Transición Energétic"
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "clave": [
@@ -20797,6 +20869,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title11",
       "art-189",
       "Artículo 189. Libertad de estipulaciones."
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title5",
+      "art-58",
+      "Artículo 58. Intervenciones sobre el patrimonio cultura"
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title6",
+      "art-62",
+      "Artículo 62. Resiliencia costera."
     ]
   ],
   "claras": [
@@ -21165,6 +21249,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-56",
+      "Artículo 56. Operaciones con terceros."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-103",
+      "Artículo 103. Trabajo asalariado y trabajo societario."
     ]
   ],
   "clasificaciones": [
@@ -24459,6 +24555,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-38",
       "Artículo 38. Clasificación."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-114",
+      "Artículo 114. Recepción y tramitación de ofrecimientos "
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title4",
+      "art-40",
+      "Artículo 40. Clasificación del personal laboral."
     ]
   ],
   "claros": [
@@ -25199,6 +25307,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-11",
       "Artículo 11. Protocolos de fomento de la integridad."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-28",
+      "Artículo 28. Contenido de las ofertas comerciales."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title4",
+      "art-110",
+      "Artículo 110. Acceso al conocimiento en materia de cont"
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "claro": [
@@ -31147,6 +31273,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-79",
       "Artículo 79. Competiciones oficiales."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title3",
+      "art-26",
+      "Artículo 26. Competiciones oficiales."
     ]
   ],
   "clasificatorios": [
@@ -31179,6 +31311,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-6",
       "Artículo 6. Red de Vías Pecuarias de la Comunitat Valen"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title13",
+      "art-126",
+      "Artículo 126. Sanciones."
     ]
   ],
   "climaticas": [
@@ -32769,6 +32907,126 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-38",
+      "Artículo 38. Órganos de gobierno de los centros educati"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-40",
+      "Artículo 40. Equipo directivo."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-43",
+      "Artículo 43. El claustro del profesorado."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-46",
+      "Artículo 46. Órganos de gobierno y de coordinación doce"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-48",
+      "Artículo 48. El claustro del profesorado en los centros"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-50",
+      "Artículo 50. Órganos de gobierno y de coordinación doce"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-52",
+      "Artículo 52. El claustro del profesorado."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title6",
+      "art-94",
+      "Artículo 94. Personal de apoyo a la función docente."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title7",
+      "art-100",
+      "Artículo 100. Ámbito de la autonomía organizativa de ce"
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title3",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title6",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title6",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title6",
+      "art-33-bis",
+      "Artículo 33 bis. Procedimiento de selección."
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title6",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title6",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title6",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title6",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title6",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title6",
+      "art-50",
+      "Artículo 50."
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title6",
+      "art-67",
+      "Artículo 67."
     ]
   ],
   "clasico": [
@@ -33283,6 +33541,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-42",
       "Artículo 42. Personal de investigación de la Universida"
+    ],
+    [
+      "BOE-A-2023-23219",
+      "title5",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-2023-12668",
+      "title3",
+      "art-36",
+      "Artículo 36. Carácter de las deliberaciones y documenta"
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title2",
+      "art-18",
+      "Artículo 18. Personal de la investigación del Sistema R"
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title2",
+      "art-4",
+      "Artículo 4. Concepto y clases de empleados públicos."
     ]
   ],
   "clasifiquen": [
@@ -33591,6 +33873,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-24",
       "Artículo 24. Grupos de clasificación profesional."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title2",
+      "art-20",
+      "Artículo 20. Medio rural."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title8",
+      "art-104",
+      "Artículo 104. El grado personal."
     ]
   ],
   "clasifique": [
@@ -34609,6 +34903,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-43",
       "Artículo 43. Protección del territorio, de la estructur"
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title1",
+      "art-8",
+      "Artículo 8. Gestión integrada del litoral."
     ]
   ],
   "cloro": [
@@ -35331,6 +35631,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-67",
       "Artículo 67. Tipos de medidas de corrección del mercado"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-81",
+      "Artículo 81. Guarda provisional."
     ]
   ],
   "cluster": [
@@ -35841,6 +36147,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-12",
       "Artículo 12. Derecho de acceso a lugares y espacios pri"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title7",
+      "art-120",
+      "Artículo 120. Formación y enseñanzas deportivas."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title10",
+      "art-142",
+      "Artículo 142. Obligaciones de los titulares de las inst"
     ]
   ],
   "clasificando": [
@@ -35885,6 +36203,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2023-11946",
+      "title3",
+      "art-18",
+      "Artículo 18. Plan de Zona de Protección Agraria."
     ]
   ],
   "clon": [
@@ -35997,6 +36321,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-17",
       "Artículo 17. Empresas y agrupaciones empresariales inno"
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title2",
+      "art-14",
+      "Artículo 14. Agrupaciones empresariales innovadoras y o"
     ]
   ],
   "clinometrico": [
@@ -36833,6 +37163,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-32",
       "Artículo 32. Responsabilidad disciplinaria."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title13",
+      "art-121",
+      "Artículo 121. Disposiciones disciplinarias en el ámbito"
     ]
   ],
   "climas": [
@@ -37269,6 +37605,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-7",
       "Artículo 7. Controles oficiales y otras actividades ofi"
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title2",
+      "art-14",
+      "Artículo 14. Otras consejerías y entes del sector públi"
     ]
   ],
   "clasificable": [
@@ -38833,6 +39175,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-125",
       "Artículo 125. Objeto."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-139",
+      "Artículo 139. Objeto."
     ]
   ],
   "clusters": [

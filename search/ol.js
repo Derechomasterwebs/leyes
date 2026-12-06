@@ -377,6 +377,18 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title11",
       "art-50",
       "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title5",
+      "art-93",
+      "Artículo 93. Definición, concepto y naturaleza."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores, fines de la ley y crit"
     ]
   ],
   "oleaginosos": [
@@ -1045,6 +1057,18 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title4",
       "art-58",
       "Artículo 58. Órganos de gobierno, de representación y d"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title5",
+      "art-98",
+      "Artículo 98. Procesos electorales."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title2",
+      "art-8",
+      "Artículo 8. Fundación Basque Team Fundazioa."
     ]
   ],
   "olimpiadas": [
@@ -1667,6 +1691,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title2",
       "art-11",
       "Artículo 11. Criterios generales de publicación."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title10",
+      "art-116",
+      "Artículo 116. Sanciones."
     ]
   ],
   "olas": [

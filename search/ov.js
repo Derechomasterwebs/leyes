@@ -1325,6 +1325,42 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title6",
       "art-65",
       "Artículo 65. Procedimiento de contratación para la tran"
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title2",
+      "art-9",
+      "Artículo 9. Personal eventual."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title2",
+      "art-10",
+      "Artículo 10. Personal directivo profesional."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title4",
+      "art-34",
+      "Artículo 34. Cuerpos de personal funcionario."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title8",
+      "art-101",
+      "Artículo 101. Concepto, principios y modalidades de la "
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title8",
+      "art-128",
+      "Artículo 128. Órganos de representación."
     ]
   ],
   "overa": [

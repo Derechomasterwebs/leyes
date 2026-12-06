@@ -8701,6 +8701,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-5",
       "Artículo 5. Obligaciones de las empresas."
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title3",
+      "art-17",
+      "Artículo 17. Ejercicio del derecho de acceso en los med"
     ]
   ],
   "billetes": [
@@ -10247,6 +10253,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-4",
       "Artículo 4. Techo insular de vehículos."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-57",
+      "Artículo 57. Funciones del Consejo Escolar de Euskadi."
     ]
   ],
   "biblioteca": [
@@ -13355,6 +13367,36 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-135",
       "Artículo 135. La biblioteca escolar."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title4",
+      "art-23",
+      "Artículo 23. Funciones de la Comunidad de Madrid."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title4",
+      "art-24",
+      "Artículo 24. Composición."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title4",
+      "art-29",
+      "Artículo 29. Mapa de la Red de Servicios Públicos de Le"
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title4",
+      "art-30",
+      "Artículo 30. Estructura de las bibliotecas integrantes "
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title4",
+      "art-36",
+      "Artículo 36. De los profesionales de las bibliotecas in"
     ]
   ],
   "bibliografico": [
@@ -14607,6 +14649,48 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-92",
       "Artículo 92. Documentos y bienes bibliográficos de cará"
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title2",
+      "art-9",
+      "Artículo 9. Planes de actuación."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title4",
+      "art-26",
+      "Artículo 26. Deber de información."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title4",
+      "art-35",
+      "Artículo 35. De las colecciones en las bibliotecas inte"
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title4",
+      "art-41",
+      "Artículo 41. La Biblioteca Regional de Madrid."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title5",
+      "art-43",
+      "Artículo 43. Bienes integrantes del patrimonio bibliogr"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title3",
+      "art-23",
+      "Artículo 23. Cultura e historia de la actividad física "
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-67",
+      "Artículo 67. Derechos culturales en el medio rural."
     ]
   ],
   "biometricos": [
@@ -17657,6 +17741,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-14",
       "Artículo 14. Cultura, ocio y deporte."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title3",
+      "art-17",
+      "Artículo 17. Derechos y diversidad en la actividad físi"
     ]
   ],
   "bibliotecaria": [
@@ -17875,6 +17965,60 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title9",
       "art-73",
       "Artículo 73. Bienes integrantes del Patrimonio Bibliogr"
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title4",
+      "art-23",
+      "Artículo 23. Funciones de la Comunidad de Madrid."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title4",
+      "art-28",
+      "Artículo 28. Composición."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title4",
+      "art-29",
+      "Artículo 29. Mapa de la Red de Servicios Públicos de Le"
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title4",
+      "art-30",
+      "Artículo 30. Estructura de las bibliotecas integrantes "
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title4",
+      "art-31",
+      "Artículo 31. Red Urbana Integrada de Bibliotecas Públic"
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title4",
+      "art-34",
+      "Artículo 34. De las instalaciones de las bibliotecas in"
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title4",
+      "art-38",
+      "Artículo 38. Bibliotecas universitarias."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title6",
+      "art-55",
+      "Artículo 55. Composición."
     ]
   ],
   "bibliotecarias": [
@@ -17907,6 +18051,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-26",
       "Artículo 26. Personal de las bibliotecas públicas de la"
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios y valores."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title6",
+      "art-54",
+      "Artículo 54. Creación."
     ]
   ],
   "bibliograficas": [
@@ -18095,6 +18251,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-12",
       "Artículo 12. Redacción del Catálogo municipal de camino"
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title2",
+      "art-9",
+      "Artículo 9. Planes de actuación."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title4",
+      "art-24",
+      "Artículo 24. Composición."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title5",
+      "art-43",
+      "Artículo 43. Bienes integrantes del patrimonio bibliogr"
     ]
   ],
   "bibliotecarios": [
@@ -18493,6 +18667,90 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-60",
       "Artículo 60. Órganos competentes."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title3",
+      "art-19",
+      "Artículo 19. La edición institucional."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title4",
+      "art-23",
+      "Artículo 23. Funciones de la Comunidad de Madrid."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title4",
+      "art-26",
+      "Artículo 26. Deber de información."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title4",
+      "art-27",
+      "Artículo 27. Definición."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title4",
+      "art-28",
+      "Artículo 28. Composición."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title4",
+      "art-29",
+      "Artículo 29. Mapa de la Red de Servicios Públicos de Le"
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title4",
+      "art-30",
+      "Artículo 30. Estructura de las bibliotecas integrantes "
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title4",
+      "art-31",
+      "Artículo 31. Red Urbana Integrada de Bibliotecas Públic"
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title4",
+      "art-33",
+      "Artículo 33. De los servicios de las bibliotecas integr"
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title4",
+      "art-35",
+      "Artículo 35. De las colecciones en las bibliotecas inte"
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title4",
+      "art-36",
+      "Artículo 36. De los profesionales de las bibliotecas in"
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title4",
+      "art-41",
+      "Artículo 41. La Biblioteca Regional de Madrid."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title6",
+      "art-55",
+      "Artículo 55. Composición."
     ]
   ],
   "bicentenario": [
@@ -22573,6 +22831,42 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-21",
       "Artículo 21. Plan de uso de las lenguas en el ámbito no"
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title2",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title6",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-80",
+      "Artículo 80. Información sobre bienes y servicios."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-82",
+      "Artículo 82. Entidades públicas."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-83",
+      "Artículo 83. Servicios de carácter básico de interés ge"
     ]
   ],
   "bilingues": [
@@ -23061,6 +23355,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-10",
       "Artículo 10. Investigación en materia de pesca continen"
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "biopsicosocial": [
@@ -23081,6 +23381,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-57",
       "Artículo 57. Actuaciones en el ámbito de la salud."
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title4",
+      "art-19",
+      "Artículo 19. Modelo de atención de salud mental y adicc"
     ]
   ],
   "biopsicosociales": [
@@ -23115,6 +23427,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-5",
       "Artículo 5. Funciones de las comunidades autónomas."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-43",
+      "Artículo 43. Economía verde y sostenible."
     ]
   ],
   "bioeconomia": [
@@ -23237,6 +23555,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-51",
       "Artículo 51. Coordinación en materia de bioeconomía cir"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-43",
+      "Artículo 43. Economía verde y sostenible."
     ]
   ],
   "bicicleta": [
@@ -23581,6 +23905,36 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-31",
       "Artículo 31. Movilidad sostenible."
+    ],
+    [
+      "BOE-A-2023-25012",
+      "title2",
+      "art-8",
+      "Artículo 8. Fomento de la movilidad activa."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-71",
+      "Artículo 71. Movilidad y transporte."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title3",
+      "art-10",
+      "Artículo 10. Medidas generales y especiales."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas en materia de transporte, carreter"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title3",
+      "art-14",
+      "Artículo 14. Medidas en materia de urbanismo."
     ]
   ],
   "bianualmente": [
@@ -24555,6 +24909,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title6",
+      "art-25",
+      "Artículo 25. Identificación genética y banco de ADN de "
     ]
   ],
   "bifobico": [
@@ -25295,6 +25655,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-32",
       "Artículo 32. Limitaciones al uso."
+    ],
+    [
+      "BOE-A-2023-25012",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2023-25012",
+      "title2",
+      "art-8",
+      "Artículo 8. Fomento de la movilidad activa."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas en materia de educación."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas en materia de transporte, carreter"
     ]
   ],
   "biosfera": [
@@ -25989,6 +26373,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-104",
       "Artículo 104. Prevención y detección de enfermedades y "
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title7",
+      "art-84",
+      "Artículo 84. Actuaciones a desarrollar por el Laborator"
     ]
   ],
   "bibliografica": [
@@ -26201,6 +26591,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-87",
       "Artículo 87. Patrimonio Bibliográfico."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title4",
+      "art-41",
+      "Artículo 41. La Biblioteca Regional de Madrid."
     ]
   ],
   "bibliometria": [
@@ -26389,6 +26785,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-56",
       "Artículo 56. T5: Tasa a embarcaciones deportivas y de r"
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title3",
+      "art-12",
+      "Artículo 12. Análisis del sector del libro y los hábito"
     ]
   ],
   "bizkaia": [
@@ -28193,6 +28595,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title3",
+      "art-13",
+      "Artículo 13. Acto de dispensación."
     ]
   ],
   "bianual": [
@@ -28665,6 +29073,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-11",
       "Artículo 11. Adscripción a ramas de conocimiento de las"
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title4",
+      "art-41",
+      "Artículo 41. La Biblioteca Regional de Madrid."
     ]
   ],
   "binomial": [
@@ -28957,6 +29371,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-15",
       "Artículo 15. Planes y contenidos educativos."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-32",
+      "Artículo 32. Currículo."
     ]
   ],
   "binarias": [
@@ -31063,6 +31483,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-11",
+      "Artículo 11. Educación infantil."
     ]
   ],
   "biosicosocial": [
@@ -31349,6 +31775,38 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-12",
       "Artículo 12. Medidas ambientales de las prescripciones "
+    ]
+  ],
+  "bibliometro": [
+    [
+      "BOE-A-2023-15469",
+      "title4",
+      "art-30",
+      "Artículo 30. Estructura de las bibliotecas integrantes "
+    ]
+  ],
+  "bibliobuses": [
+    [
+      "BOE-A-2023-15469",
+      "title4",
+      "art-30",
+      "Artículo 30. Estructura de las bibliotecas integrantes "
+    ]
+  ],
+  "biofertilizantes": [
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-43",
+      "Artículo 43. Economía verde y sostenible."
+    ]
+  ],
+  "biohabitabilidad": [
+    [
+      "BOE-A-2023-10134",
+      "title2",
+      "art-9",
+      "Artículo 9. Principios de las normas de diseño y calida"
     ]
   ]
 };

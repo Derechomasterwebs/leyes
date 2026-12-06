@@ -781,6 +781,36 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-144",
       "Artículo 144. Contenido de los programas municipales de"
+    ],
+    [
+      "BOE-A-2023-13763",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-48",
+      "Artículo 48. Espacios rurales de actividad económica y "
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas en materia de educación."
+    ],
+    [
+      "BOE-A-2023-10134",
+      "title2",
+      "art-8",
+      "Artículo 8. Exigencias básicas de habitabilidad."
+    ],
+    [
+      "BOE-A-2023-10134",
+      "title2",
+      "art-9",
+      "Artículo 9. Principios de las normas de diseño y calida"
     ]
   ],
   "ilicitas": [
@@ -1299,6 +1329,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title7",
       "art-82",
       "Artículo 82. Sanciones."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-29",
+      "Artículo 29. Prácticas comerciales ilícitas."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-73",
+      "Artículo 73. Derechos de las asociaciones de personas c"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title7",
+      "art-154",
+      "Artículo 154. Publicación de infracciones cometidas."
     ]
   ],
   "ilegal": [
@@ -5613,6 +5661,36 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title6",
       "art-8",
       "Artículo 8. Conductas que perturban la convivencia."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho a la información."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-44",
+      "Artículo 44. Protección ante el consumo."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title5",
+      "art-43",
+      "Artículo 43. Código de buena gobernanza."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title14",
+      "art-137",
+      "Artículo 137. Facultades."
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title3",
+      "art-33",
+      "Artículo 33. Adopción excepcional de medidas cautelares"
     ]
   ],
   "ilustrisima": [
@@ -7867,6 +7945,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-99",
       "Artículo 99. Responsabilidades."
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title2",
+      "art-6",
+      "Artículo 6. Causas de exención de la responsabilidad."
     ]
   ],
   "ilegitimos": [
@@ -7941,6 +8025,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title3",
+      "art-9",
+      "Artículo 9. Colaboración con la Administración de Justi"
     ]
   ],
   "ilustrado": [
@@ -8535,6 +8625,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title12",
+      "art-178",
+      "Artículo 178. Nombramiento de las personas que lo integ"
     ]
   ],
   "ilustrativa": [
@@ -9037,6 +9133,30 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-51",
       "Artículo 51. Funciones de gestión de los consejos regul"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho al honor, a la intimidad, a la pro"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title5",
+      "art-132",
+      "Artículo 132. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title12",
+      "art-160",
+      "Artículo 160. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title13",
+      "art-123",
+      "Artículo 123. Infracciones muy graves."
     ]
   ],
   "ilmo": [
@@ -9319,6 +9439,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-68",
       "Artículo 68. Contenidos sexistas difundidos a través de"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title6",
+      "art-93",
+      "Artículo 93. Papel del profesorado en la transformación"
     ]
   ],
   "ilegitimidad": [
@@ -10223,6 +10349,20 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-6",
       "Artículo 6. El apoyo para la activación del proyecto de"
+    ]
+  ],
+  "ilustradores": [
+    [
+      "BOE-A-2023-15469",
+      "title2",
+      "art-10",
+      "Artículo 10. Medios de comunicación social y otras acci"
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title3",
+      "art-16",
+      "Artículo 16. Apoyo a la creación y a la promoción de lo"
     ]
   ]
 };

@@ -147,6 +147,342 @@ window.BOE_SEARCH_SHARDS["ko"] = {
       "title5",
       "art-87",
       "Artículo 87. El Consejo Consultivo de la Autoridad Vasc"
+    ],
+    [
+      "BOE-A-2024-900",
+      "title2",
+      "art-9",
+      "Artículo 9. El Consejo Consultivo de la Autoridad Vasca"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title1",
+      "art-2",
+      "Artículo 2. Principio general de protección de las pers"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias de la Administración general d"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias de Kontsumobide-Instituto Vasc"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title2",
+      "art-7",
+      "Artículo 7. Concurrencia de actuaciones administrativas"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title2",
+      "art-8",
+      "Artículo 8. Cooperación administrativa."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title2",
+      "art-9",
+      "Artículo 9. Naturaleza del órgano."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title2",
+      "art-10",
+      "Artículo 10. Funciones."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title2",
+      "art-11",
+      "Artículo 11. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-12",
+      "Artículo 12. Derechos de las personas consumidoras y us"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-17",
+      "Artículo 17. Principio de consumo responsable."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-20",
+      "Artículo 20. Deber general de seguridad."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-23",
+      "Artículo 23. Obligación de comunicación de riesgos."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-27",
+      "Artículo 27. Prácticas comerciales."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-35",
+      "Artículo 35. Protección contra los abusos contractuales"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-40",
+      "Artículo 40. Impulso de buenas prácticas."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-41",
+      "Artículo 41. Ejercicio de acciones."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-42",
+      "Artículo 42. Reparación de daños causados por bienes y "
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-43",
+      "Artículo 43. Apoyo técnico."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-51",
+      "Artículo 51. Tipos de actuaciones."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-52",
+      "Artículo 52. Difusión de reclamaciones."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-53",
+      "Artículo 53. Campañas específicas de información."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-54",
+      "Artículo 54. Creación y coordinación de oficinas de inf"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-55",
+      "Artículo 55. Funciones de las oficinas de información."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-56",
+      "Artículo 56. Promoción de la educación y formación de l"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-57",
+      "Artículo 57. Colaboración con otras administraciones."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-59",
+      "Artículo 59. Programas de educación y formación."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-60",
+      "Artículo 60. Otras actuaciones en materia de educación "
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-61",
+      "Artículo 61. Reconocimiento y fomento del asociacionism"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-67",
+      "Artículo 67. Participación en sociedades mercantiles."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-68",
+      "Artículo 68. Definición del marco de colaboración con l"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-69",
+      "Artículo 69. Convenios o acuerdos de colaboración."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-70",
+      "Artículo 70. Depósito de las cuentas anuales."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-74",
+      "Artículo 74. Colaboración entre asociaciones de persona"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-75",
+      "Artículo 75. Registro de Asociaciones de Personas Consu"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-76",
+      "Artículo 76. Control de cumplimiento de requisitos."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-78",
+      "Artículo 78. Colaboración con otros registros."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title4",
+      "art-86",
+      "Artículo 86. Promoción y desarrollo de sistemas alterna"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title4",
+      "art-89",
+      "Artículo 89. Quejas, reclamaciones y denuncias."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title4",
+      "art-92",
+      "Artículo 92. Procedimiento de mediación."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title4",
+      "art-94",
+      "Artículo 94. Acreditación de entidades de resolución al"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title4",
+      "art-95",
+      "Artículo 95. Junta Arbitral de Consumo de Euskadi."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title5",
+      "art-98",
+      "Artículo 98. Principios de actuación."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title5",
+      "art-99",
+      "Artículo 99. Vigilancia y control de bienes y servicios"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title5",
+      "art-100",
+      "Artículo 100. Advertencias y requerimientos."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title5",
+      "art-101",
+      "Artículo 101. Plan anual de campañas."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title5",
+      "art-102",
+      "Artículo 102. Ámbito y supuestos."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title5",
+      "art-107",
+      "Artículo 107. Servicio de alerta e información de riesg"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title5",
+      "art-112",
+      "Artículo 112. Práctica de las pruebas analíticas."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title6",
+      "art-116",
+      "Artículo 116. Ámbito de actuación."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title6",
+      "art-117",
+      "Artículo 117. Criterios y principios de actuación."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title7",
+      "art-130",
+      "Artículo 130. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title7",
+      "art-131",
+      "Artículo 131. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title7",
+      "art-133",
+      "Artículo 133. Validez de documentos emitidos por otras "
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title7",
+      "art-134",
+      "Artículo 134. Órganos competentes para sancionar."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title7",
+      "art-154",
+      "Artículo 154. Publicación de infracciones cometidas."
     ]
   ],
   "komunitateko": [

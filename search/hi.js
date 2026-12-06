@@ -10795,6 +10795,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-51",
       "Artículo 51. Criterios de intervención en Áreas Patrimo"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title2",
+      "art-6",
+      "Artículo 6. Investigación para el esclarecimiento de la"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title2",
+      "art-7",
+      "Artículo 7. Informe de vulneraciones de derechos humano"
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title5",
+      "art-43",
+      "Artículo 43. Bienes integrantes del patrimonio bibliogr"
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title1",
+      "art-5",
+      "Artículo 5. Perspectiva de género transversal e interse"
     ]
   ],
   "hidraulicos": [
@@ -12071,6 +12095,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-75",
       "Artículo 75. Base y tipo de gravamen."
+    ],
+    [
+      "BOE-A-2023-11946",
+      "title3",
+      "art-16",
+      "Artículo 16. Declaración de zonas de protección agraria"
     ]
   ],
   "higiene": [
@@ -13329,6 +13359,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2023-23220",
+      "title1",
+      "articulo-unico-aprobacion-del-texto-refundido-de-la-ley-sobr",
+      "Artículo único. Aprobación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2023-23220",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "historia": [
@@ -25895,6 +25937,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-190",
       "Artículo 190. Derechos del concesionario."
+    ],
+    [
+      "BOE-A-2023-13671",
+      "title5",
+      "art-26",
+      "Artículo 26. Prohibición de actividades económicas."
     ]
   ],
   "hipotecables": [
@@ -27017,6 +27065,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title7",
       "art-49",
       "Artículo 49. Intervención en comunidades vecinales."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-37",
+      "Artículo 37. El consejo rector y los administradores. C"
     ]
   ],
   "hipotecarias": [
@@ -28113,6 +28167,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-56",
       "Artículo 56. Autorización de obras."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title7",
+      "art-29",
+      "Artículo 29. Lugares, espacios e itinerarios de memoria"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title3",
+      "art-23",
+      "Artículo 23. Cultura e historia de la actividad física "
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "hicieren": [
@@ -28963,6 +29035,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title9",
       "art-126",
       "Artículo 126. Responsables de la obligación de reintegr"
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-16",
+      "Artículo 16. Sociedad cooperativa en constitución."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title6",
+      "art-72",
+      "Artículo 72. Adscripción de personal funcionario por ra"
     ]
   ],
   "hitos": [
@@ -31977,6 +32061,42 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title7",
       "art-58",
       "Artículo 58. Infracciones."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title9",
+      "art-103",
+      "Artículo 103. Funciones de la autoridad sanitaria."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title9",
+      "art-109",
+      "Artículo 109. Medidas especiales y cautelares."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-71",
+      "Artículo 71. Actuaciones de prevención."
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title4",
+      "art-51",
+      "Artículo 51. Infracciones."
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos y condiciones higiénico-sanitari"
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title3",
+      "art-20",
+      "Artículo 20. Limitaciones y exclusiones del derecho de "
     ]
   ],
   "hidrologico": [
@@ -39081,6 +39201,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title4",
+      "art-32",
+      "Artículo 32. Miembros de pleno derecho."
     ]
   ],
   "higienica": [
@@ -39885,6 +40011,36 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-127-ter",
       "Artículo 127 ter. Normas específicas de la tasa por cop"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title2",
+      "art-6",
+      "Artículo 6. Investigación para el esclarecimiento de la"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-99",
+      "Artículo 99. Criterios de valoración de los solicitante"
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title4",
+      "art-34",
+      "Artículo 34. Sistema de Información de Servicios Social"
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title4",
+      "art-43",
+      "Artículo 43. Derecho de acceso de los usuarios a su His"
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title4",
+      "art-45",
+      "Artículo 45. Conservación de la Historia Social Única."
     ]
   ],
   "hincapie": [
@@ -40043,6 +40199,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-23",
       "Artículo 23. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-6",
+      "Artículo 6. Ser."
+    ],
+    [
+      "BOE-A-2024-900",
+      "title2",
+      "art-20",
+      "Artículo 20. Formación y sensibilización en protección "
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title5",
+      "art-22",
+      "Artículo 22. Atención a los trastornos relacionados con"
     ]
   ],
   "hito": [
@@ -40443,6 +40617,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-26",
       "Artículo 26. Cadena de valor del agua."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-10",
+      "Artículo 10. Profesionalización."
     ]
   ],
   "hidromorfologicas": [
@@ -42693,6 +42873,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-68",
       "Artículo 68. Infracciones leves."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title10",
+      "art-115",
+      "Artículo 115. Tipos de infracciones."
     ]
   ],
   "higienizarse": [
@@ -45939,6 +46125,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-4",
       "Artículo 4. Lugares y documentos de la concordia."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title5",
+      "art-18",
+      "Artículo 18. Divulgación de la memoria histórica."
     ]
   ],
   "hidrotratamiento": [
@@ -46801,6 +46993,22 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-17",
       "Artículo 17. Composición y constitución."
+    ]
+  ],
+  "historiadoras": [
+    [
+      "BOE-A-2023-23216",
+      "title5",
+      "art-18",
+      "Artículo 18. Divulgación de la memoria histórica."
+    ]
+  ],
+  "hiperactividad": [
+    [
+      "BOE-A-2023-9773",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos de los y las pacientes."
     ]
   ]
 };

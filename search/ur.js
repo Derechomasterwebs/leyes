@@ -13293,6 +13293,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title5",
       "art-69",
       "Artículo 69. Sistemas de certificación voluntarios gene"
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title3",
+      "art-19",
+      "Artículo 19. Derecho de acceso a lugares y espacios pri"
     ]
   ],
   "urbanas": [
@@ -15129,6 +15135,60 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title4",
       "art-94",
       "Artículo 94. Sujetos responsables por llamadas al númer"
+    ],
+    [
+      "BOE-A-2023-15467",
+      "title1",
+      "art-2",
+      "Artículo 2. Acción pública en materia de protección civ"
+    ],
+    [
+      "BOE-A-2023-15467",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de actuación."
+    ],
+    [
+      "BOE-A-2023-15467",
+      "title2",
+      "art-17",
+      "Artículo 17. Respuesta a emergencias ordinarias y extra"
+    ],
+    [
+      "BOE-A-2023-15467",
+      "title4",
+      "art-28",
+      "Artículo 28. Creación, naturaleza, adscripción y régime"
+    ],
+    [
+      "BOE-A-2023-15467",
+      "title5",
+      "art-47",
+      "Artículo 47. Infracciones."
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title3",
+      "art-26",
+      "Artículo 26. Servicios de guardia de las oficinas de fa"
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title3",
+      "art-20",
+      "Artículo 20. Limitaciones y exclusiones del derecho de "
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-59",
+      "Artículo 59. Atención sanitaria."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-63",
+      "Artículo 63. Atención policial."
     ]
   ],
   "urbanizado": [
@@ -17253,6 +17313,24 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-117",
       "Artículo 117. Objeto, operaciones y ámbito."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-128",
+      "Artículo 128. Objeto y finalidad social."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-117",
+      "Artículo 117. Régimen de las cooperativas de viviendas."
+    ],
+    [
+      "BOE-A-2023-10134",
+      "title3",
+      "art-14",
+      "Artículo 14. Deberes de la entidad titular de las vivie"
     ]
   ],
   "urbanizador": [
@@ -19201,6 +19279,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title6",
       "art-235",
       "Artículo 235. Infracciones en materia de urbanización y"
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title4",
+      "art-30",
+      "Artículo 30. Zonificación del litoral."
     ]
   ],
   "urgel": [
@@ -20133,6 +20217,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-24",
       "Artículo 24. Deberes y limitaciones en suelo rústico."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-124",
+      "Artículo 124. Cooperativas de edificios empresariales."
     ]
   ],
   "urha": [

@@ -905,6 +905,30 @@ window.BOE_SEARCH_SHARDS["ei"] = {
       "title5",
       "art-16",
       "Artículo 16. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2023-13801",
+      "title2",
+      "art-6",
+      "Artículo 6. Apoyo institucional."
+    ],
+    [
+      "BOE-A-2023-13801",
+      "title2",
+      "art-7",
+      "Artículo 7. Reconocimiento oficial de las comunidades b"
+    ],
+    [
+      "BOE-A-2023-13801",
+      "title4",
+      "art-12",
+      "Artículo 12. El Consejo de las Illes Balears en el Exte"
+    ],
+    [
+      "BOE-A-2023-13801",
+      "title5",
+      "art-16",
+      "Artículo 16. Institucionalización de fiestas."
     ]
   ],
   "einecs": [

@@ -691,6 +691,18 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del Decreto Legislativo 1/2004"
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-124",
+      "Artículo 124. Objeto y finalidad social."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-152",
+      "Artículo 152. Objeto de las cooperativas de segundo gra"
     ]
   ],
   "pymes": [
@@ -1491,6 +1503,36 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title4",
+      "art-44",
+      "Artículo 44. Internacionalización del Sistema Riojano d"
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title3",
+      "art-77",
+      "Artículo 77. Contratos menores."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title4",
+      "art-116",
+      "Artículo 116. Contenido y efectos del informe de superv"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title1",
+      "art-12",
+      "Artículo 12. Contratación."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-50",
+      "Artículo 50. Declaración de interés autonómico."
     ]
   ],
   "pygmaeus": [

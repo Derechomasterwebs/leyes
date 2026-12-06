@@ -1291,6 +1291,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title2",
       "art-7",
       "Artículo 7. Comité Científico en materia de Transición "
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title6",
+      "art-62",
+      "Artículo 62. Resiliencia costera."
     ]
   ],
   "ipso": [
@@ -1837,6 +1843,14 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title5",
       "art-60",
       "Artículo 60. Zona de navegación 5."
+    ]
+  ],
+  "iparralde": [
+    [
+      "BOE-A-2023-10639",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ]
 };

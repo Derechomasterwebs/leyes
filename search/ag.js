@@ -3097,6 +3097,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-22",
       "Artículo 22. Recursos contra actos de Aguas de Galicia."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title6",
+      "art-67",
+      "Artículo 67. Régimen de impugnación de actos."
     ]
   ],
   "agrupar": [
@@ -3675,6 +3681,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-45",
       "Artículo 45. Estructura de los estados de gastos de los"
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title3",
+      "art-76",
+      "Artículo 76. Presentación electrónica de ofertas."
     ]
   ],
   "agente": [
@@ -6659,6 +6671,36 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-26",
       "Artículo 26. Violencia en el ámbito familiar."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title10",
+      "art-117",
+      "Artículo 117. Criterios para la graduación de las sanci"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title7",
+      "art-149",
+      "Artículo 149. Criterios de graduación."
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title2",
+      "art-6",
+      "Artículo 6. Causas de exención de la responsabilidad."
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title2",
+      "art-7",
+      "Artículo 7. Circunstancias modificativas de la responsa"
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title2",
+      "art-14",
+      "Artículo 14. Régimen y aplicación de la sanción."
     ]
   ],
   "agencias": [
@@ -8999,6 +9041,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-47",
       "Artículo 47. Sector agroforestal, ganadero y pesquero."
+    ],
+    [
+      "BOE-A-2023-11946",
+      "title4",
+      "art-27",
+      "Artículo 27. Procedimiento para la declaración suelo ag"
+    ],
+    [
+      "BOE-A-2023-11946",
+      "title4",
+      "art-28",
+      "Artículo 28. Revocación de la declaración de suelo agra"
     ]
   ],
   "agricolas": [
@@ -10413,6 +10467,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-23",
       "Artículo 23. Características básicas de los centros de "
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-124",
+      "Artículo 124. Cooperativas de edificios empresariales."
     ]
   ],
   "agroalimentaria": [
@@ -17139,6 +17199,42 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Conceptos."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a la información."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho de participación efectiva en las a"
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title7",
+      "art-73",
+      "Artículo 73. Prevención de los problemas de salud."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-128",
+      "Artículo 128. Cooperativas de enseñanza."
+    ],
+    [
+      "BOE-A-2023-12668",
+      "title6",
+      "art-71",
+      "Artículo 71. Procedimiento de elaboración de los proyec"
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-24",
+      "Artículo 24. Catálogo de cláusulas de contratación públ"
     ]
   ],
   "agilidad": [
@@ -18829,6 +18925,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-101",
       "Artículo 101. Creación, modificación y supresión de ent"
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-130",
+      "Artículo 130. Cooperativas de cesión de uso de vivienda"
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title2",
+      "art-169",
+      "Artículo 169. Otras medidas."
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title2",
+      "art-19",
+      "Artículo 19. Medidas en el ámbito de la seguridad, la p"
     ]
   ],
   "agoten": [
@@ -22849,6 +22963,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-69",
       "Artículo 69. Resolución."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title3",
+      "art-143",
+      "Artículo 143. Descalificación cooperativa."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title14",
+      "art-192",
+      "Artículo 192. Procedimiento sancionador"
     ]
   ],
   "agrupadas": [
@@ -23649,6 +23775,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-129",
       "Artículo 129. Denominación de los centros públicos."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-152",
+      "Artículo 152. Objeto de las cooperativas de segundo gra"
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-156",
+      "Artículo 156. Grupos cooperativos."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-131",
+      "Artículo 131. Objeto y características."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title4",
+      "art-23",
+      "Artículo 23. Plantilla de personal."
     ]
   ],
   "agregada": [
@@ -24679,6 +24829,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-105-bis",
       "Artículo 105 bis. Movilidad temporal y estructural."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title4",
+      "art-146",
+      "Artículo 146. Uniones, federaciones y confederaciones d"
     ]
   ],
   "agregado": [
@@ -25553,6 +25709,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-9",
       "Artículo 9. Mantenimiento de relaciones familiares y si"
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title2",
+      "art-10",
+      "Artículo 10. Competencias de la Administración de la Co"
     ]
   ],
   "agrupados": [
@@ -26745,6 +26907,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-82",
       "Artículo 82. Mujeres en situación de prostitución."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title2",
+      "art-6",
+      "Artículo 6. Personal funcionario interino."
     ]
   ],
   "agregadas": [
@@ -27505,6 +27673,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-63",
       "Artículo 63. Simplificación de la tramitación administr"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-39",
+      "Artículo 39. El director o la directora de centros educ"
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title6",
+      "art-34",
+      "Artículo 34."
     ]
   ],
   "agrupa": [
@@ -27771,6 +27951,48 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-41",
       "Artículo 41. Cuerpos y escalas del personal funcionario"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-2",
+      "Artículo 2. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-9",
+      "Artículo 9. Ordenación de las enseñanzas."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-141",
+      "Artículo 141. Objeto."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-33",
+      "Artículo 33. Derecho de voto: atribución y ejercicio."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title4",
+      "art-32",
+      "Artículo 32. Ordenación del empleo público."
+    ],
+    [
+      "BOE-A-2023-10346",
+      "title2",
+      "art-4",
+      "Artículo 4. Estatus y reconocimiento del movimiento esc"
     ]
   ],
   "agenda": [
@@ -31077,6 +31299,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title9",
       "art-114",
       "Artículo 114. Estructura de los puestos de trabajo."
+    ],
+    [
+      "BOE-A-2023-10346",
+      "title4",
+      "art-8",
+      "Artículo 8. Terminología."
     ]
   ],
   "agrupan": [
@@ -31469,6 +31697,36 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-67",
       "Artículo 67. Composición."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-9",
+      "Artículo 9. Ordenación de las enseñanzas."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-105",
+      "Artículo 105. Cooperativas de comercio ambulante."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title4",
+      "art-32",
+      "Artículo 32. Ordenación del empleo público."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title5",
+      "art-38",
+      "Artículo 38. Reconocimiento oficial y exclusividad. Fed"
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "agricultores": [
@@ -33399,6 +33657,36 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-144",
       "Artículo 144. Contenido de los programas municipales de"
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title7",
+      "art-77",
+      "Artículo 77. Faltas disciplinarias."
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title3",
+      "art-22",
+      "Artículo 22. Exclusión para la obtención de recursos ec"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title14",
+      "art-196",
+      "Artículo 196. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title6",
+      "art-23",
+      "Artículo 23. Formación para los y las profesionales."
     ]
   ],
   "agotaren": [
@@ -34563,6 +34851,54 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-82",
       "Artículo 82. Reparación del daño."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title7",
+      "art-71",
+      "Artículo 71. La Red de Vigilancia de la Salud Pública."
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title9",
+      "art-101",
+      "Artículo 101. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title12",
+      "art-160",
+      "Artículo 160. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title2",
+      "art-9",
+      "Artículo 9. Pérdida de la condición de perro de asisten"
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title9",
+      "art-142",
+      "Artículo 142. Faltas disciplinarias."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title13",
+      "art-123",
+      "Artículo 123. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title14",
+      "art-142",
+      "Artículo 142. Infracciones muy graves."
     ]
   ],
   "agrupado": [
@@ -34703,6 +35039,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-52",
       "Artículo 52. Normas específicas de gestión del personal"
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title8",
+      "art-128",
+      "Artículo 128. Órganos de representación."
     ]
   ],
   "agotados": [
@@ -36059,6 +36401,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-9",
       "Artículo 9. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title4",
+      "art-30",
+      "Artículo 30. Zonificación del litoral."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title7",
+      "art-152",
+      "Artículo 152. Circunstancias mixtas."
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title2",
+      "art-7",
+      "Artículo 7. Circunstancias modificativas de la responsa"
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title3",
+      "art-44",
+      "Artículo 44. Resolución del procedimiento."
     ]
   ],
   "agilizar": [
@@ -36949,6 +37315,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-19",
       "Artículo 19. Implantación de la economía circular en la"
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title1",
+      "art-6",
+      "Artículo 6. Coordinación."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias del Gobierno de las Illes Bale"
     ]
   ],
   "agregaciones": [
@@ -37805,6 +38183,54 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2023-15467",
+      "title2",
+      "art-7",
+      "Artículo 7. Actuaciones del Sistema Integrado de Protec"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-54",
+      "Artículo 54. Creación y coordinación de oficinas de inf"
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title3",
+      "art-13",
+      "Artículo 13. Acto de dispensación."
+    ],
+    [
+      "BOE-A-2023-13671",
+      "title6",
+      "art-30",
+      "Artículo 30. Personal de la Agencia."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-56",
+      "Artículo 56. Organización y recursos humanos."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title5",
+      "art-46",
+      "Artículo 46. Cooperación interadministrativa."
+    ],
+    [
+      "BOE-A-2023-10057",
+      "title3",
+      "art-12",
+      "Artículo 12. Red Autonómica de Información sobre Protec"
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-56",
+      "Artículo 56. Sensibilización y prevención."
     ]
   ],
   "agotamiento": [
@@ -40211,6 +40637,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-21",
       "Artículo 21. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title12",
+      "art-176",
+      "Artículo 176. Concepto y naturaleza."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title15",
+      "art-156",
+      "Artículo 156. Tramitación y resoluciones."
     ]
   ],
   "agruparan": [
@@ -40465,6 +40903,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-39",
       "Artículo 39. Comarcas y municipios turísticos."
+    ],
+    [
+      "BOE-A-2023-23219",
+      "title4",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "agilizara": [
@@ -40595,6 +41039,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-139",
       "Artículo 139. Proporcionalidad."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title13",
+      "art-121",
+      "Artículo 121. Disposiciones disciplinarias en el ámbito"
     ]
   ],
   "agravado": [
@@ -40899,6 +41349,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-48",
       "Artículo 48. Extinción, remate, vigilancia, investigaci"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title12",
+      "art-48",
+      "Artículo 48. Agravación de la calificación."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-18",
+      "Artículo 18. Baja voluntaria de los socios."
     ]
   ],
   "agotar": [
@@ -41333,6 +41795,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-119",
       "Artículo 119. Fomento del emprendimiento femenino."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito temporal."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-120",
+      "Artículo 120. Cuestiones contenciosas."
     ]
   ],
   "agricultora": [
@@ -42461,6 +42935,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-49",
       "Artículo 49. Concepto."
+    ],
+    [
+      "BOE-A-2023-11946",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "agrupada": [
@@ -42793,6 +43273,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-25",
       "Artículo 25. Bien mueble inventariado."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-135",
+      "Artículo 135. Distribución del haber líquido."
     ]
   ],
   "agraviada": [
@@ -44325,6 +44811,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-79",
       "Artículo 79. Principios generales."
+    ],
+    [
+      "BOE-A-2023-11946",
+      "title4",
+      "art-26",
+      "Artículo 26. Infrautilización del suelo agrario."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title4",
+      "art-36",
+      "Artículo 36. Cuerpos especiales."
     ]
   ],
   "agrupadoras": [
@@ -44419,6 +44917,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-96",
       "Artículo 96. Materias instrumentales y adquisición de l"
+    ],
+    [
+      "BOE-A-2023-10346",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-10346",
+      "title2",
+      "art-4",
+      "Artículo 4. Estatus y reconocimiento del movimiento esc"
+    ],
+    [
+      "BOE-A-2023-10346",
+      "title4",
+      "art-8",
+      "Artículo 8. Terminología."
+    ],
+    [
+      "BOE-A-2023-10346",
+      "title4",
+      "art-9",
+      "Artículo 9. Uso de los símbolos."
     ]
   ],
   "agilice": [
@@ -45325,6 +45847,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-35",
       "Artículo 35. Logotipo ecológico europeo y marca de cali"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-43",
+      "Artículo 43. Economía verde y sostenible."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-46",
+      "Artículo 46. Agroindustria."
     ]
   ],
   "agrifish": [
@@ -46325,6 +46859,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-35",
       "Artículo 35. Actividades agrícolas, ganaderas, forestal"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-45",
+      "Artículo 45. Sector forestal."
     ]
   ],
   "agendas": [
@@ -46483,6 +47023,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-6",
       "Artículo 6. Oficina de integridad: asignación de funcio"
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title4",
+      "art-47",
+      "Artículo 47. Difusión y divulgación de los resultados d"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title1",
+      "art-14",
+      "Artículo 14. Conectividad."
+    ],
+    [
+      "BOE-A-2023-9097",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "agregando": [
@@ -47507,6 +48071,54 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-11",
       "Artículo 11. Graduación de medidas correctoras."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title12",
+      "art-48",
+      "Artículo 48. Agravación de la calificación."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title3",
+      "art-141",
+      "Artículo 141. Infracciones: responsabilidad, tipificaci"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title7",
+      "art-149",
+      "Artículo 149. Criterios de graduación."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title7",
+      "art-150",
+      "Artículo 150. Circunstancias agravantes."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title12",
+      "art-166",
+      "Artículo 166. Circunstancias modificativas."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title13",
+      "art-128",
+      "Artículo 128. Circunstancias modificativas de la respon"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title14",
+      "art-147",
+      "Artículo 147. Circunstancias modificativas de la respon"
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title2",
+      "art-14",
+      "Artículo 14. Régimen y aplicación de la sanción."
     ]
   ],
   "agonistas": [
@@ -48463,6 +49075,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-34",
       "Artículo 34. Obligaciones de SEPES y régimen de justifi"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title7",
+      "art-95",
+      "Artículo 95. Ayudas y subvenciones públicas."
     ]
   ],
   "agruparlos": [
@@ -48721,6 +49339,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-51",
       "Artículo 51. Libro de producción y gestión del estiérco"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title1",
+      "art-15",
+      "Artículo 15. Empleo público, descentralización y descon"
     ]
   ],
   "agroambientales": [
@@ -49359,6 +49983,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-122",
       "Artículo 122. Tarifas."
+    ],
+    [
+      "BOE-A-2023-11946",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos para el reconocimiento de explot"
     ]
   ],
   "aguantarse": [
@@ -49721,6 +50351,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-29",
       "Artículo 29. Régimen específico de los núcleos rurales."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "agravara": [
@@ -50855,6 +51491,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-81",
       "Artículo 81. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-29",
+      "Artículo 29. Prácticas comerciales ilícitas."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title14",
+      "art-197",
+      "Artículo 197. Infracciones leves."
     ]
   ],
   "aglutine": [
@@ -51167,6 +51815,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-86",
       "Artículo 86. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title9",
+      "art-98",
+      "Artículo 98. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title14",
+      "art-195",
+      "Artículo 195. Infracciones muy graves."
     ]
   ],
   "aglutinarse": [
@@ -51261,6 +51921,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-22",
       "Artículo 22. Deberes respecto a la aplicación de tratam"
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title3",
+      "art-11",
+      "Artículo 11. Titularidad y funciones de la oficina de f"
     ]
   ],
   "agotaron": [
@@ -51419,6 +52085,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title4",
+      "art-36",
+      "Artículo 36. Actuaciones en el ámbito de la cultura emp"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-46",
+      "Artículo 46. Agroindustria."
     ]
   ],
   "aglutinar": [
@@ -51927,6 +52605,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-37",
       "Artículo 37. Apoyo a la cadena de valor agroalimentaria"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-43",
+      "Artículo 43. Economía verde y sostenible."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-46",
+      "Artículo 46. Agroindustria."
     ]
   ],
   "agrofisicas": [
@@ -52041,6 +52731,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-9",
       "Artículo 9. Procesos de cambio en el ámbito laboral y e"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title4",
+      "art-36",
+      "Artículo 36. Actuaciones en el ámbito de la cultura emp"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-46",
+      "Artículo 46. Agroindustria."
     ]
   ],
   "agudo": [
@@ -52183,6 +52885,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title20",
       "art-366",
       "Artículo 366."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-97",
+      "Artículo 97. Balance final de liquidación."
     ]
   ],
   "aguadas": [
@@ -52261,6 +52969,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-143",
       "Artículo 143. Hecho imponible."
+    ],
+    [
+      "BOE-A-2023-10346",
+      "title4",
+      "art-9",
+      "Artículo 9. Uso de los símbolos."
     ]
   ],
   "agri": [
@@ -52671,6 +53385,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-64",
       "Artículo 64. Promoción de sistemas de valorización inte"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-44",
+      "Artículo 44. Agricultura y ganadería."
     ]
   ],
   "agroenergeticos": [
@@ -52701,6 +53421,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-100",
       "Artículo 100. Secuelas agravatorias de estado previo."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "agravatorias": [
@@ -54983,6 +55709,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-24",
       "Artículo 24. Enumeración."
+    ],
+    [
+      "BOE-A-2023-10057",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "agrosilvopastoriles": [
@@ -55327,6 +56059,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-22",
       "Artículo 22. Ayudas y subvenciones a entidades de mujer"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias de la Administración general d"
     ]
   ],
   "aglutinadas": [
@@ -55335,6 +56073,22 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-67",
       "Artículo 67. Clasificación de las infracciones."
+    ]
+  ],
+  "aglutinada": [
+    [
+      "BOE-A-2023-13801",
+      "title2",
+      "art-6",
+      "Artículo 6. Apoyo institucional."
+    ]
+  ],
+  "aglutinando": [
+    [
+      "BOE-A-2023-10878",
+      "title4",
+      "art-36",
+      "Artículo 36. Actuaciones en el ámbito de la cultura emp"
     ]
   ]
 };

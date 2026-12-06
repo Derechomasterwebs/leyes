@@ -849,6 +849,12 @@ window.BOE_SEARCH_SHARDS["sc"] = {
       "title1",
       "art-4",
       "Artículo 4. Denominación."
+    ],
+    [
+      "BOE-A-2023-13763",
+      "title4",
+      "art-32",
+      "Artículo 32. Cuantía de las cuotas obligatorias."
     ]
   ],
   "scu": [
@@ -887,6 +893,98 @@ window.BOE_SEARCH_SHARDS["sc"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ]
+  ],
+  "sc3": [
+    [
+      "BOE-A-2023-13763",
+      "title3",
+      "art-10",
+      "Artículo 10. Superficie construida ponderada."
+    ]
+  ],
+  "sc1": [
+    [
+      "BOE-A-2023-13763",
+      "title3",
+      "art-10",
+      "Artículo 10. Superficie construida ponderada."
+    ]
+  ],
+  "sc6": [
+    [
+      "BOE-A-2023-13763",
+      "title3",
+      "art-10",
+      "Artículo 10. Superficie construida ponderada."
+    ]
+  ],
+  "scpl": [
+    [
+      "BOE-A-2023-13763",
+      "title3",
+      "art-10",
+      "Artículo 10. Superficie construida ponderada."
+    ]
+  ],
+  "sc2": [
+    [
+      "BOE-A-2023-13763",
+      "title3",
+      "art-10",
+      "Artículo 10. Superficie construida ponderada."
+    ]
+  ],
+  "sc4": [
+    [
+      "BOE-A-2023-13763",
+      "title3",
+      "art-10",
+      "Artículo 10. Superficie construida ponderada."
+    ]
+  ],
+  "sc5": [
+    [
+      "BOE-A-2023-13763",
+      "title3",
+      "art-10",
+      "Artículo 10. Superficie construida ponderada."
+    ]
+  ],
+  "scpa": [
+    [
+      "BOE-A-2023-13763",
+      "title3",
+      "art-10",
+      "Artículo 10. Superficie construida ponderada."
+    ]
+  ],
+  "scout": [
+    [
+      "BOE-A-2023-10346",
+      "title3",
+      "art-5",
+      "Artículo 5. Reconocimiento de la Federación Catalana de"
+    ],
+    [
+      "BOE-A-2023-10346",
+      "title4",
+      "art-8",
+      "Artículo 8. Terminología."
+    ]
+  ],
+  "scouts": [
+    [
+      "BOE-A-2023-10346",
+      "title3",
+      "art-5",
+      "Artículo 5. Reconocimiento de la Federación Catalana de"
+    ],
+    [
+      "BOE-A-2023-10346",
+      "title4",
+      "art-8",
+      "Artículo 8. Terminología."
     ]
   ]
 };

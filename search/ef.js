@@ -12531,6 +12531,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-4",
       "Artículo 4. Hecho imponible."
+    ],
+    [
+      "BOE-A-2023-16401",
+      "title3",
+      "art-15",
+      "Artículo 15. Donaciones."
     ]
   ],
   "efectuara": [
@@ -23763,6 +23769,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-71",
       "Artículo 71. El procedimiento de desahucio."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title8",
+      "art-31",
+      "Artículo 31. Retirada de elementos contrarios a la memo"
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-53",
+      "Artículo 53. Convocatoria."
     ]
   ],
   "eficazmente": [
@@ -24509,6 +24527,24 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title6",
       "art-66",
       "Artículo 66. Incentivación de la explotación de los res"
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title7",
+      "art-78",
+      "Artículo 78. Medidas de respuesta y adaptación del Sist"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-103",
+      "Artículo 103. Medida de acogimiento residencial."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title3",
+      "art-11",
+      "Artículo 11. Medidas para grupos de atención especial."
     ]
   ],
   "eficientes": [
@@ -26913,6 +26949,24 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-26",
       "Artículo 26. Órgano competente."
+    ],
+    [
+      "BOE-A-2023-23219",
+      "title4",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title6",
+      "art-67",
+      "Artículo 67. Adscripción provisional del personal funci"
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title6",
+      "art-78",
+      "Artículo 78. Pérdida de la adscripción a los puestos de"
     ]
   ],
   "efluente": [
@@ -27703,6 +27757,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-19",
       "Artículo 19. Consumo sostenible y responsable."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores de la contratación públ"
     ]
   ],
   "efe": [
@@ -28411,6 +28471,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-28",
       "Artículo 28. Currículos."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-19",
+      "Artículo 19. Derecho a la educación y a la atención edu"
     ]
   ],
   "eft": [

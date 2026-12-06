@@ -2039,6 +2039,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title2",
       "art-13",
       "Artículo 13. Participación cultural en el rural."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-84",
+      "Artículo 84. Accesibilidad y planes de retorno."
     ]
   ],
   "italia": [

@@ -246,5 +246,13 @@ window.BOE_SEARCH_SHARDS["rg"] = {
       "art-9",
       "Artículo 9. Beneficiarios y requisitos."
     ]
+  ],
+  "rgi": [
+    [
+      "BOE-A-2023-9167",
+      "title2",
+      "art-21",
+      "Artículo 21. Régimen jurídico de la revocación de sanci"
+    ]
   ]
 };

@@ -541,6 +541,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title2",
       "art-12",
       "Artículo 12. Planes especiales de ordenación de los pue"
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title3",
+      "art-31",
+      "Artículo 31. Estrategia Riojana de Especialización Inte"
     ]
   ],
   "globales": [
@@ -2617,6 +2623,24 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title2",
       "art-12",
       "Artículo 12. Atención a la diversidad."
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title1",
+      "art-5",
+      "Artículo 5. Derechos de los usuarios."
+    ],
+    [
+      "BOE-A-2023-13671",
+      "title3",
+      "art-8",
+      "Artículo 8. Plan Individualizado de Intervención."
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title2",
+      "art-6",
+      "Artículo 6. Sistema Riojano de Ciencia, Tecnología e In"
     ]
   ],
   "glp": [
@@ -3863,6 +3887,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title3",
+      "art-23",
+      "Artículo 23. Salud en todas las políticas."
     ]
   ],
   "glonass": [
@@ -4101,6 +4131,26 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title2",
       "art-8",
       "Artículo 8."
+    ]
+  ],
+  "globalizado": [
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-8",
+      "Artículo 8. Convivir."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-54",
+      "Artículo 54. Ámbitos de la programación general de la e"
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ]
 };

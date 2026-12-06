@@ -10839,6 +10839,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-7",
       "Artículo 7. Medidas contra la transfobia."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-75",
+      "Artículo 75. La declaración del riesgo."
     ]
   ],
   "nitratos": [
@@ -11951,6 +11957,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto, tipología y manifestaciones de vi"
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-116",
+      "Artículo 116. Objeto y normas generales."
     ]
   ],
   "niepi": [
@@ -13909,6 +13921,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title1",
+      "art-15",
+      "Artículo 15. Empleo público, descentralización y descon"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title4",
+      "art-36",
+      "Artículo 36. Actuaciones en el ámbito de la cultura emp"
     ]
   ],
   "nicho": [
@@ -13929,6 +13953,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-225-2006-de-2",
       "Artículo segundo. Modificación del Real Decreto 225/200"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-52",
+      "Artículo 52. Garantía de accesibilidad a los servicios "
     ]
   ],
   "nimf": [
@@ -14537,6 +14567,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title5",
       "art-61",
       "Artículo 61. Planificación educativa y gestión democrát"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title7",
+      "art-101",
+      "Artículo 101. Autonomía de gestión de los centros públi"
     ]
   ],
   "niendo": [
@@ -15001,6 +15037,14 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-9",
       "Artículo 9. Colaboración de los profesionales farmacéut"
+    ]
+  ],
+  "ninez": [
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-149",
+      "Artículo 149. Objeto y normas aplicables."
     ]
   ]
 };

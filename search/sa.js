@@ -13199,6 +13199,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-102",
       "Artículo 102. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title9",
+      "art-142",
+      "Artículo 142. Faltas disciplinarias."
     ]
   ],
   "salido": [
@@ -24999,6 +25005,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-28",
       "Artículo 28. Condiciones sanitarias."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title5",
+      "art-34",
+      "Artículo 34. Competencias de los municipios y demás ent"
     ]
   ],
   "sanitaria": [
@@ -27153,6 +27165,36 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y fines."
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title1",
+      "art-10",
+      "Artículo 10. Apoyo científico y saberes tradicionales."
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title8",
+      "art-69",
+      "Artículo 69. Cultura litoral y oceánica y patrimonio cu"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title5",
+      "art-23",
+      "Artículo 23. Presencia del flamenco en el sistema educa"
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title6",
+      "art-30",
+      "Artículo 30. Patrimonio inmaterial."
     ]
   ],
   "salariales": [
@@ -30731,6 +30773,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-112",
       "Artículo 112. Reglas generales para las enajenaciones."
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title3",
+      "art-16",
+      "Artículo 16. Determinación de los lugares y espacios a "
     ]
   ],
   "salario": [
@@ -32307,6 +32355,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-86",
       "Artículo 86. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title5",
+      "art-128",
+      "Artículo 128. Principio de tipicidad y clasificación de"
     ]
   ],
   "satisfaga": [
@@ -36055,6 +36109,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-17",
       "Artículo 17. Actuaciones en el ámbito comunitario."
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title3",
+      "art-25",
+      "Artículo 25. Horarios de las oficinas de farmacia."
     ]
   ],
   "sancionadores": [
@@ -38521,6 +38581,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-28",
       "Artículo 28. Sanciones."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title10",
+      "art-114",
+      "Artículo 114. Infracciones."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title5",
+      "art-130",
+      "Artículo 130. Concurrencia de sanciones y relaciones co"
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title2",
+      "art-18",
+      "Artículo 18. Non bis in idem."
     ]
   ],
   "satisfactoria": [
@@ -39123,6 +39201,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-98",
       "Artículo 98. Programas de cualificación profesional ini"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-38",
+      "Artículo 38. Atención a quejas y reclamaciones."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-45",
+      "Artículo 45. Información del etiquetado y presentación "
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "sancionaran": [
@@ -42549,6 +42645,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-73",
       "Artículo 73. Imputación de pérdidas."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-59",
+      "Artículo 59. La imputación de pérdidas."
     ]
   ],
   "satisfactorio": [
@@ -43145,6 +43247,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-11",
       "Artículo 11. Apoyos para un envejecimiento activo."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title2",
+      "art-10",
+      "Artículo 10. Competencias de la Administración de la Co"
     ]
   ],
   "salvaguardando": [
@@ -43537,6 +43651,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-10",
       "Artículo 10. Confidencialidad de la documentación y pub"
+    ],
+    [
+      "BOE-A-2023-17646",
+      "title2",
+      "art-6",
+      "Artículo 6. Determinación de los usos religiosos por lo"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-40",
+      "Artículo 40. Acceso a publicaciones y contenidos audiov"
     ]
   ],
   "satisfacerla": [
@@ -44291,6 +44417,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-18",
+      "Artículo 18. Promoción de hábitos de vida y alimentació"
     ]
   ],
   "saldos": [
@@ -46687,6 +46819,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-98",
       "Artículo 98. Ofertas anormalmente bajas."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-38",
+      "Artículo 38. Atención a quejas y reclamaciones."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title7",
+      "art-153",
+      "Artículo 153. Reducción de sanciones pecuniarias."
     ]
   ],
   "satisface": [
@@ -47211,6 +47355,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-8",
       "Artículo 8. Actividades significativas de las personas "
+    ],
+    [
+      "BOE-A-2023-25012",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "satisfagan": [
@@ -49719,6 +49869,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-6",
       "Artículo 6. Vehículos de alquiler."
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title3",
+      "art-16",
+      "Artículo 16. Funciones de protección de las autoridades"
     ]
   ],
   "sake": [
@@ -50315,6 +50471,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-17",
       "Artículo 17. Actuaciones en el ámbito comunitario."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-43",
+      "Artículo 43. Espectáculos públicos y actividades recrea"
     ]
   ],
   "sabia": [
@@ -51765,6 +51927,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-41",
+      "Artículo 41. Medidas de igualdad."
     ]
   ],
   "santa": [
@@ -52403,6 +52571,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-10",
       "Artículo 10. Cooperación con la Iglesia católica y otra"
+    ],
+    [
+      "BOE-A-2023-12668",
+      "title2",
+      "art-10",
+      "Artículo 10. Sede de la Presidencia."
     ]
   ],
   "salvoconductos": [
@@ -54783,6 +54957,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title9",
       "art-197",
       "Artículo 197. Reparación e indemnizaciones."
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title4",
+      "art-25",
+      "Artículo 25. Clasificación de las infracciones."
     ]
   ],
   "saliente": [
@@ -55229,6 +55409,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-51",
       "Artículo 51. Definiciones."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-130",
+      "Artículo 130. Cooperativas de cesión de uso de vivienda"
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-40",
+      "Artículo 40. Condiciones de subrogación."
     ]
   ],
   "salientes": [
@@ -57729,6 +57921,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-8",
       "Artículo 8. Conductas que perturban la convivencia."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title7",
+      "art-132",
+      "Artículo 132. Principios generales."
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title2",
+      "art-9",
+      "Artículo 9. Pérdida de la condición de perro de asisten"
     ]
   ],
   "salvado": [
@@ -58085,6 +58289,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-170",
       "Artículo 170. Responsabilidad de los interventores y or"
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-39",
+      "Artículo 39. Baja voluntaria."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-84",
+      "Artículo 84. Capital social."
     ]
   ],
   "saneen": [
@@ -60869,6 +61085,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-45",
       "Artículo 45. Potestad sancionadora."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title4",
+      "art-23",
+      "Artículo 23. Igualdad."
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title2",
+      "art-16",
+      "Artículo 16. Concurso de normas."
     ]
   ],
   "sad": [
@@ -60983,6 +61211,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-53",
       "Artículo 53. Criterios específicos de intervención en b"
+    ],
+    [
+      "BOE-A-2023-11946",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title3",
+      "art-14",
+      "Artículo 14. Medidas en materia de urbanismo."
+    ],
+    [
+      "BOE-A-2023-10057",
+      "title1",
+      "art-5",
+      "Artículo 5. Deberes en materia de protección civil."
     ]
   ],
   "satisfactorios": [
@@ -62361,6 +62607,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-26",
       "Artículo 26. Calidad de la vivienda."
+    ],
+    [
+      "BOE-A-2023-25012",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2023-10134",
+      "title3",
+      "art-10",
+      "Artículo 10. Régimen de entidad titular de viviendas co"
     ]
   ],
   "salvamentos": [
@@ -62603,6 +62861,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-29",
       "Artículo 29. Informes de los órganos competentes en mat"
+    ],
+    [
+      "BOE-A-2023-15467",
+      "title4",
+      "art-30",
+      "Artículo 30. Funciones."
     ]
   ],
   "sacas": [
@@ -62635,6 +62899,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-100",
       "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title9",
+      "art-33",
+      "Artículo 33. Documentos de la memoria histórica de Eusk"
     ]
   ],
   "salidos": [
@@ -62873,6 +63143,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-81",
       "Artículo 81. Requisitos de la oferta en subasta pública"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-101",
+      "Artículo 101. Apoyos al acogimiento familiar."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-123",
+      "Artículo 123. Apoyo a los jóvenes que salen del sistema"
     ]
   ],
   "sabor": [
@@ -63177,6 +63459,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title11",
       "art-106-bis",
       "Artículo 106 bis. Infracciones y régimen sancionador po"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title5",
+      "art-136",
+      "Artículo 136. Graduación de las sanciones."
     ]
   ],
   "sabe": [
@@ -63433,6 +63721,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-43",
       "Artículo 43. Obligaciones."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-147",
+      "Artículo 147. Régimen económico."
     ]
   ],
   "satisficiera": [
@@ -63517,6 +63811,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-41",
       "Artículo 41. Concepto."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-113",
+      "Artículo 113. Adjudicación del haber social."
     ]
   ],
   "sacarse": [
@@ -65021,6 +65321,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title7",
+      "art-81",
+      "Artículo 81. La salud en el entorno educativo."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title7",
+      "art-86",
+      "Artículo 86. Promoción de la salud."
     ]
   ],
   "sanas": [
@@ -65169,6 +65481,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-9",
       "Artículo 9. Expulsión de gases residuales por chimenea."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-64",
+      "Artículo 64. Participación de la familia en la comunida"
     ]
   ],
   "satisfactorias": [
@@ -66901,6 +67219,36 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-40",
       "Artículo 40. Modificación de la Ley 6/1997, de 4 de jul"
+    ],
+    [
+      "BOE-A-2023-26637",
+      "title2",
+      "art-15",
+      "Artículo 15. Personal."
+    ],
+    [
+      "BOE-A-2023-26637",
+      "title3",
+      "art-23",
+      "Artículo 23. Grupos de clasificación."
+    ],
+    [
+      "BOE-A-2023-26637",
+      "title3",
+      "art-24",
+      "Artículo 24. Ingreso."
+    ],
+    [
+      "BOE-A-2023-26637",
+      "title3",
+      "art-25",
+      "Artículo 25. Promoción interna."
+    ],
+    [
+      "BOE-A-2023-26637",
+      "title3",
+      "art-27",
+      "Artículo 27. Medidas en favor de la igualdad."
     ]
   ],
   "sat": [
@@ -72863,6 +73211,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-81",
       "Artículo 81. Faltas leves."
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title7",
+      "art-77",
+      "Artículo 77. Faltas disciplinarias."
     ]
   ],
   "saqueo": [
@@ -72933,6 +73287,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-79",
       "Artículo 79. Derecho humano de acceso al agua potable y"
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title4",
+      "art-45",
+      "Artículo 45. Objetivos de ordenación del área de reorde"
     ]
   ],
   "sars": [
@@ -76535,6 +76895,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-61",
       "Artículo 61. Régimen de los Monumentos declarados Bien "
+    ],
+    [
+      "BOE-A-2024-901",
+      "title7",
+      "art-97",
+      "Artículo 97. Proyecto educativo."
     ]
   ],
   "sargentos": [
@@ -78353,6 +78719,14 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-40",
       "Artículo 40. Zonificación de las aguas a efectos pesque"
+    ]
+  ],
+  "sandia": [
+    [
+      "BOE-A-2023-11946",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos para el reconocimiento de explot"
     ]
   ]
 };

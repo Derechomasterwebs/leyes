@@ -8803,6 +8803,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title2",
       "art-4",
       "Artículo 4. Créditos extraordinarios en el Ministerio d"
+    ],
+    [
+      "BOE-A-2023-23220",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "europhyt": [
@@ -8857,6 +8863,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title3",
+      "art-5",
+      "Artículo 5. De la Administración de la Comunidad Autóno"
     ]
   ],
   "euskera": [
@@ -9333,6 +9345,282 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title2",
       "art-11",
       "Artículo 11. Consejo Vasco de Cooperación y Solidaridad"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title1",
+      "art-1",
+      "Artículo 1. Conceptos."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-2",
+      "Artículo 2. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-4",
+      "Artículo 4. Fines del Sistema Educativo Vasco."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-8",
+      "Artículo 8. Convivir."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title3",
+      "art-26",
+      "Artículo 26. Servicio Público Vasco de Educación."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title5",
+      "art-66",
+      "Artículo 66. Caracterización del marco plurilingüe."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title5",
+      "art-68",
+      "Artículo 68. Proyectos lingüísticos en el sistema educa"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title5",
+      "art-69",
+      "Artículo 69. Tratamiento integral e integrado de las le"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title5",
+      "art-71",
+      "Artículo 71. Formación para mejorar la capacitación lin"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title5",
+      "art-72",
+      "Artículo 72. Formación del personal docente en la enseñ"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title5",
+      "art-73",
+      "Artículo 73. Formación del personal no docente."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title5",
+      "art-74",
+      "Artículo 74. Uso ambiental del euskera y responsabilida"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title6",
+      "art-90",
+      "Artículo 90. Creación, naturaleza y fines del Instituto"
+    ],
+    [
+      "BOE-A-2023-26637",
+      "title2",
+      "art-9",
+      "Artículo 9. Comisión Interinstitucional para los Servic"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title1",
+      "art-4",
+      "Artículo 4. Personas destinatarias."
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title3",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title3",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title4",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title4",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title4",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title4",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title6",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-2023-23218",
+      "title2",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2023-23219",
+      "title6",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-2023-23219",
+      "title6",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-2023-23219",
+      "title6",
+      "art-53",
+      "Artículo 53."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title2",
+      "art-11",
+      "Artículo 11. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-79",
+      "Artículo 79. Derechos lingüísticos de las personas cons"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-80",
+      "Artículo 80. Información sobre bienes y servicios."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-81",
+      "Artículo 81. Presentación y etiquetado de bienes y serv"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-82",
+      "Artículo 82. Entidades públicas."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-83",
+      "Artículo 83. Servicios de carácter básico de interés ge"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-84",
+      "Artículo 84. Lengua de la atención al público en las re"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-85",
+      "Artículo 85. Actuación pública de fomento."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores, fines de la ley y crit"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title3",
+      "art-10",
+      "Artículo 10. Medidas generales y especiales."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title4",
+      "art-25",
+      "Artículo 25. Euskera."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title5",
+      "art-33",
+      "Artículo 33. Organización del deporte federado."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title5",
+      "art-44",
+      "Artículo 44. Lenguas oficiales."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title7",
+      "art-75",
+      "Artículo 75. Programas y actividades de actividad físic"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title7",
+      "art-78",
+      "Artículo 78. Programas."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title7",
+      "art-81",
+      "Artículo 81. Programas."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title8",
+      "art-83",
+      "Artículo 83. Escuela Vasca de la Actividad Física y del"
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-28",
+      "Artículo 28. Actividades culturales."
     ]
   ],
   "euskaltzaindia": [
@@ -9955,6 +10243,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title3",
       "art-76",
       "Artículo 76. Protección frente a sustancias perjudicial"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-44",
+      "Artículo 44. Protección ante el consumo."
     ]
   ],
   "euglobinas": [
@@ -10075,6 +10369,24 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title3",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title4",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title5",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-2023-23219",
+      "title6",
+      "art-54",
+      "Artículo 54."
     ]
   ],
   "euskaldun": [
@@ -10175,6 +10487,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title9",
       "art-152",
       "Artículo 152. Colaboración del Eustat-Instituto Vasco d"
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title4",
+      "art-17",
+      "Artículo 17. Estadísticas y estudios."
     ]
   ],
   "euros1": [
@@ -10183,6 +10501,14 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title4",
       "art-58",
       "Artículo 58. T7: Tasa por ocupación de superficie."
+    ]
+  ],
+  "euskara": [
+    [
+      "BOE-A-2024-901",
+      "title5",
+      "art-71",
+      "Artículo 71. Formación para mejorar la capacitación lin"
     ]
   ]
 };

@@ -3085,6 +3085,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-19",
       "Artículo 19. Fondo para Favorecer el Turismo Sostenible"
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-134",
+      "Artículo 134. Objeto y finalidad social."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-135",
+      "Artículo 135. Objeto y finalidad social."
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title7",
+      "art-81",
+      "Artículo 81. Transparencia."
     ]
   ],
   "velar": [
@@ -22393,6 +22411,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-10",
       "Artículo 10. Procedimiento de adquisición."
+    ],
+    [
+      "BOE-A-2024-900",
+      "title4",
+      "art-33",
+      "Artículo 33. Tramitación en caso de reclamación. Actuac"
+    ],
+    [
+      "BOE-A-2023-13763",
+      "title3",
+      "art-13",
+      "Artículo 13. Autorización y constitución."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-65",
+      "Artículo 65. Auditoría de cuentas."
     ]
   ],
   "velaran": [
@@ -23383,6 +23419,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-17",
       "Artículo 17. Funcionamiento del sistema público de cult"
+    ],
+    [
+      "BOE-A-2024-446",
+      "title4",
+      "art-30",
+      "Artículo 30. Fomento de las plataformas ciudadanas y lo"
     ]
   ],
   "vehiculan": [
@@ -24705,6 +24747,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-35",
       "Artículo 35. Contrato de concesión."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-72",
+      "Artículo 72. Resolución de mutuo acuerdo."
     ]
   ],
   "veinticinco": [
@@ -34107,6 +34155,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto, tipología y manifestaciones de vi"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-80",
+      "Artículo 80. Información sobre bienes y servicios."
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "veintiuno": [
@@ -37547,6 +37607,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-68",
       "Artículo 68. Responsabilidad en la comisión de las infr"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-47",
+      "Artículo 47. Información sobre precios."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title7",
+      "art-158",
+      "Artículo 158. Sujetos responsables."
     ]
   ],
   "veintisiete": [
@@ -40163,6 +40235,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-10",
       "Artículo 10. Dispositivos de asistencia sanitaria duran"
+    ],
+    [
+      "BOE-A-2023-10134",
+      "title2",
+      "art-8",
+      "Artículo 8. Exigencias básicas de habitabilidad."
+    ],
+    [
+      "BOE-A-2023-10134",
+      "title2",
+      "art-9",
+      "Artículo 9. Principios de las normas de diseño y calida"
     ]
   ],
   "vecinales": [
@@ -41255,6 +41339,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-20",
       "Artículo 20. Utilización de las lenguas cooficiales en "
+    ],
+    [
+      "BOE-A-2024-446",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "veraz": [
@@ -43035,6 +43125,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-13",
       "Artículo 13. Objeto, organización y funciones."
+    ],
+    [
+      "BOE-A-2023-13801",
+      "title3",
+      "art-10",
+      "Artículo 10. Integración de la especificidad en las pol"
+    ],
+    [
+      "BOE-A-2023-13801",
+      "title3",
+      "art-11",
+      "Artículo 11. Apoyo institucional."
     ]
   ],
   "version": [
@@ -48549,6 +48651,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-13",
       "Artículo 13. Derechos de las personas trans."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title7",
+      "art-136",
+      "Artículo 136. Infracciones por alteración, adulteración"
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title4",
+      "art-91",
+      "Artículo 91. Mesas de contratación. Concepto y funcione"
     ]
   ],
   "vencimientos": [
@@ -49519,6 +49633,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-41",
       "Artículo 41. Informes."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-54",
+      "Artículo 54. Reducción del capital social."
     ]
   ],
   "venido": [
@@ -50283,6 +50403,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title6",
+      "art-90",
+      "Artículo 90. Creación, naturaleza y fines del Instituto"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-86",
+      "Artículo 86. Procedimiento para la declaración de desam"
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-141",
+      "Artículo 141. Objeto."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title6",
+      "art-66",
+      "Artículo 66. Participación de clubes y agrupaciones en "
     ]
   ],
   "versen": [
@@ -51023,6 +51167,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-17",
       "Artículo 17. Consultas preceptivas."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title3",
+      "art-19",
+      "Artículo 19. La edición institucional."
     ]
   ],
   "vendedores": [
@@ -52029,6 +52179,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-51",
       "Artículo 51. Contratación pública de innovación."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title3",
+      "art-86",
+      "Artículo 86. Desarrollo de la subasta electrónica."
     ]
   ],
   "venga": [
@@ -55391,6 +55547,36 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-10",
       "Artículo 10. Derecho a la información clínica."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-36",
+      "Artículo 36. Derecho de información."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-22",
+      "Artículo 22. Derecho de información."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-32",
+      "Artículo 32. Constancia de las condiciones de las ofert"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title7",
+      "art-139",
+      "Artículo 139. Infracciones en materia de contratos con "
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title9",
+      "art-98",
+      "Artículo 98. Infracciones muy graves."
     ]
   ],
   "vencida": [
@@ -56897,6 +57083,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-18",
       "Artículo 18. Prohibición de la mutilación y modificació"
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-39",
+      "Artículo 39. Composición y elección del consejo rector "
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-61",
+      "Artículo 61. Prestaciones económicas."
     ]
   ],
   "verifiquen": [
@@ -58125,6 +58323,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-41",
       "Artículo 41. Procedimiento de adjudicación de nuevas of"
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-39",
+      "Artículo 39. Baja voluntaria."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-18",
+      "Artículo 18. Baja voluntaria de los socios."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title8",
+      "art-102",
+      "Artículo 102. Carrera horizontal del personal funcionar"
     ]
   ],
   "velarse": [
@@ -59373,6 +59589,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-24",
       "Artículo 24. Contratación pública."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-42",
+      "Artículo 42. Criterios sociales de desempate."
     ]
   ],
   "verbal": [
@@ -63569,6 +63791,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-36",
       "Artículo 36. Protocolo de atención a las realidades tra"
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title4",
+      "art-21",
+      "Artículo 21. Uniformidad."
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title5",
+      "art-42",
+      "Artículo 42. Jubilación."
     ]
   ],
   "venda": [
@@ -64749,6 +64983,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-19",
       "Artículo 19. Implantación de la economía circular en la"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-47",
+      "Artículo 47. Información sobre precios."
     ]
   ],
   "veterinario": [
@@ -67035,6 +67275,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-17",
       "Artículo 17. Actuaciones en el ámbito comunitario."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title5",
+      "art-98",
+      "Artículo 98. Procesos electorales."
+    ],
+    [
+      "BOE-A-2023-9097",
+      "title3",
+      "art-19",
+      "Artículo 19. La Universidad de Extremadura."
     ]
   ],
   "versan": [
@@ -67999,6 +68251,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-80",
       "Artículo 80. Consultas populares."
+    ],
+    [
+      "BOE-A-2023-13763",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones."
+    ],
+    [
+      "BOE-A-2023-13763",
+      "title3",
+      "art-20",
+      "Artículo 20. Asamblea general."
     ]
   ],
   "vertederos": [
@@ -70735,6 +70999,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-59",
       "Artículo 59. Restricciones a los aprovechamientos piscí"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title4",
+      "art-23",
+      "Artículo 23. Igualdad."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title6",
+      "art-64",
+      "Artículo 64. Alteración de resultados de las competicio"
     ]
   ],
   "verdad": [
@@ -71223,6 +71499,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-7",
       "Artículo 7. Derecho a la verdad."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title2",
+      "art-6",
+      "Artículo 6. Investigación para el esclarecimiento de la"
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title3",
+      "art-32",
+      "Artículo 32. Medidas específicas."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-65",
+      "Artículo 65. Derecho a la reparación."
     ]
   ],
   "versaran": [
@@ -72213,6 +72513,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-60",
       "Artículo 60. Valorización y transferencia del conocimie"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title12",
+      "art-160",
+      "Artículo 160. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title6",
+      "art-69",
+      "Artículo 69. Expedición de licencias."
     ]
   ],
   "veintiun": [
@@ -75815,6 +76127,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Cooperación."
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title4",
+      "art-21",
+      "Artículo 21. Fomento de la participación juvenil."
     ]
   ],
   "velando": [
@@ -77291,6 +77609,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-66",
       "Artículo 66. Comisión de Valoración."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title4",
+      "art-39",
+      "Artículo 39. Acceso a los cuerpos y escalas de personal"
     ]
   ],
   "veraces": [
@@ -77509,6 +77833,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-87",
       "Artículo 87. Infracciones."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-28",
+      "Artículo 28. Contenido de las ofertas comerciales."
     ]
   ],
   "vendida": [
@@ -82743,6 +83073,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-88",
       "Artículo 88. Venta multinivel. Concepto."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-30",
+      "Artículo 30. Venta a domicilio."
     ]
   ],
   "ventanillas": [
@@ -86299,6 +86635,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-6",
       "Artículo 6. Proyecto de vida, historia de vida y plan d"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title3",
+      "art-31",
+      "Artículo 31. La convivencia positiva como eje vertebrad"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title7",
+      "art-73",
+      "Artículo 73. Funciones y características."
+    ],
+    [
+      "BOE-A-2023-9097",
+      "title2",
+      "art-4",
+      "Artículo 4. Planificación de la política."
     ]
   ],
   "verificadas": [
@@ -86607,6 +86961,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-39",
       "Artículo 39. Actuaciones de las Entidades Locales."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title3",
+      "art-75",
+      "Artículo 75. Tramitación electrónica del procedimiento."
     ]
   ],
   "verla": [
@@ -86919,6 +87279,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-4",
       "Artículo 4. Glosario."
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title3",
+      "art-41",
+      "Artículo 41. Recursos materiales."
     ]
   ],
   "venideras": [
@@ -89029,6 +89395,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-25",
       "Artículo 25. Actividades investigadoras en los centros "
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title3",
+      "art-12",
+      "Artículo 12. Acciones de ordenación y fomento."
     ]
   ],
   "vertidas": [
@@ -92201,6 +92573,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title7",
       "art-41",
       "Artículo 41. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title13",
+      "art-124",
+      "Artículo 124. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title13",
+      "art-125",
+      "Artículo 125. Infracciones leves."
     ]
   ],
   "velocipedos": [
@@ -92901,6 +93285,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto, tipología y manifestaciones de vi"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title12",
+      "art-48",
+      "Artículo 48. Agravación de la calificación."
     ]
   ],
   "vector": [
@@ -94059,6 +94449,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-12",
       "Artículo 12. Áreas de acción."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title10",
+      "art-115",
+      "Artículo 115. Tipos de infracciones."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title7",
+      "art-136",
+      "Artículo 136. Infracciones por alteración, adulteración"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-62",
+      "Artículo 62. Fomento del deporte en el medio rural."
     ]
   ],
   "velan": [
@@ -94097,6 +94505,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-28",
       "Artículo 28. El Consejo Rector del Plan de Protección y"
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-13801",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title3",
+      "art-26",
+      "Artículo 26. Las organizaciones no gubernamentales para"
     ]
   ],
   "vestigio": [
@@ -94341,6 +94767,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-9",
       "Artículo 9. La infraestructura verde."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores, fines de la ley y crit"
     ]
   ],
   "vecina": [
@@ -95459,6 +95891,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-16",
       "Artículo 16. Deberes de las personas usuarias turística"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title10",
+      "art-146",
+      "Artículo 146. Regulación específica de los derechos y d"
     ]
   ],
   "velo": [
@@ -96181,6 +96619,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-9",
       "Artículo 9. Uniformidad."
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title4",
+      "art-21",
+      "Artículo 21. Uniformidad."
     ]
   ],
   "verificabilidad": [
@@ -96733,6 +97177,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title2",
+      "art-6",
+      "Artículo 6. Causas de exención de la responsabilidad."
     ]
   ],
   "vertio": [
@@ -96839,6 +97289,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-122",
       "Artículo 122."
+    ],
+    [
+      "BOE-A-2023-10346",
+      "title4",
+      "art-9",
+      "Artículo 9. Uso de los símbolos."
     ]
   ],
   "vesicular": [
@@ -97053,6 +97509,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-36",
       "Artículo 36. Infracciones."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title12",
+      "art-47",
+      "Artículo 47. Infracciones."
     ]
   ],
   "vehiculadas": [
@@ -97587,6 +98049,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-60",
       "Artículo 60. Procedimiento para la aprobación del plan "
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title1",
+      "art-5",
+      "Artículo 5. Finalidades."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-7",
+      "Artículo 7. Plan General de Contratación."
     ]
   ],
   "ventajosos": [
@@ -97973,6 +98447,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-51",
       "Artículo 51. Criterios de intervención en Áreas Patrimo"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-77",
+      "Artículo 77. Medidas en materia de patrimonio cultural."
     ]
   ],
   "vehicula": [
@@ -98767,6 +99247,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-41",
       "Artículo 41. Declaración de interés autonómico."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-43",
+      "Artículo 43. Economía verde y sostenible."
     ]
   ],
   "vehiculados": [
@@ -98905,6 +99391,14 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-39",
       "Artículo 39. Actuaciones de las Entidades Locales."
+    ]
+  ],
+  "verle": [
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-113",
+      "Artículo 113. Entregas voluntarias para la adopción."
     ]
   ]
 };

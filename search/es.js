@@ -51865,6 +51865,30 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-5",
+      "Artículo 5. Derecho a la vida y a la integridad física "
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-23",
+      "Artículo 23. Derecho a jugar, al ocio, al esparcimiento"
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title3",
+      "art-16",
+      "Artículo 16. Determinación de los lugares y espacios a "
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-37",
+      "Artículo 37. Trabajo doméstico y personas cuidadas y cu"
     ]
   ],
   "estibadora": [
@@ -71855,6 +71879,36 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-4",
       "Artículo 4. Finalidades."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title8",
+      "art-31",
+      "Artículo 31. Retirada de elementos contrarios a la memo"
+    ],
+    [
+      "BOE-A-2023-15467",
+      "title2",
+      "art-10",
+      "Artículo 10. Instrumentos de anticipación y prevención."
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title3",
+      "art-12",
+      "Artículo 12. Adquisición, custodia y conservación de me"
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title4",
+      "art-25",
+      "Artículo 25. Finalidad."
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title5",
+      "art-40",
+      "Artículo 40. Metodología de trabajo transversal y fases"
     ]
   ],
   "estima": [
@@ -73599,6 +73653,66 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title8",
       "art-175",
       "Artículo 175. Funciones de la unidad administrativa de "
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-7",
+      "Artículo 7. Saber."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title7",
+      "art-95",
+      "Artículo 95. Autonomía de centros educativos."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title2",
+      "art-10",
+      "Artículo 10. Medios de comunicación social y otras acci"
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title2",
+      "art-168",
+      "Artículo 168. Principio general."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title3",
+      "art-21",
+      "Artículo 21. Actividad física y deporte adaptado."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title3",
+      "art-44",
+      "Artículo 44. Tratamiento del deporte de alto nivel y de"
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title4",
+      "art-42",
+      "Artículo 42. Estímulo de la actividad científica e inno"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title3",
+      "art-17",
+      "Artículo 17. Medidas en materia laboral."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title10",
+      "art-93",
+      "Artículo 93. Interés público."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title12",
+      "art-113",
+      "Artículo 113. Objetivos y medidas en materia de prevenc"
     ]
   ],
   "estimada": [
@@ -82771,6 +82885,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-113",
       "Artículo 113. Enseñanzas de artes plásticas y diseño."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-14",
+      "Artículo 14. Educación secundaria obligatoria."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-19",
+      "Artículo 19. Regulación de las enseñanzas deportivas."
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title4",
+      "art-23",
+      "Artículo 23. Grupos, subgrupos, escalas y categorías."
     ]
   ],
   "estudiantado": [
@@ -87913,6 +88045,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-94",
       "Artículo 94. La vigilancia y el control."
+    ],
+    [
+      "BOE-A-2023-9097",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios y enfoques."
     ]
   ],
   "estudiantil": [
@@ -89313,6 +89451,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-53",
       "Artículo 53. Portal web institucional de la Xunta de Ga"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title2",
+      "art-13",
+      "Artículo 13. Composición, funciones y funcionamiento."
     ]
   ],
   "especialidad": [
@@ -92233,6 +92377,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title9",
       "art-124-quater",
       "Artículo 124 quáter. Devolución a iniciativa del percep"
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-20",
+      "Artículo 20. Expulsión."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-36",
+      "Artículo 36. Impugnación de los acuerdos de la Asamblea"
     ]
   ],
   "escuelas": [
@@ -106239,6 +106395,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones para la garantía y el restablec"
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title3",
+      "art-20",
+      "Artículo 20. Criterios generales de planificación."
     ]
   ],
   "especificadas": [
@@ -112329,6 +112491,30 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios rectores que informan esta ley f"
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title1",
+      "art-4",
+      "Artículo 4. Enfoques."
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2023-10346",
+      "title2",
+      "art-4",
+      "Artículo 4. Estatus y reconocimiento del movimiento esc"
+    ],
+    [
+      "BOE-A-2023-9097",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios y enfoques."
     ]
   ],
   "estricto": [
@@ -114019,6 +114205,30 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-36",
       "Artículo 36. Actuaciones específicas en materia de salu"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-14",
+      "Artículo 14. Educación secundaria obligatoria."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title6",
+      "art-52",
+      "Artículo 52. Finalidad y objeto."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title14",
+      "art-151",
+      "Artículo 151. Potestad sancionadora."
     ]
   ],
   "escrutinio": [
@@ -123659,6 +123869,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-36",
       "Artículo 36. Principios relativos a la estabilidad pres"
+    ],
+    [
+      "BOE-A-2023-13671",
+      "title5",
+      "art-24",
+      "Artículo 24. Régimen presupuestario."
     ]
   ],
   "estatutaria": [
@@ -126973,6 +127189,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-27",
       "Artículo 27. Promoción de la participación local en pro"
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-56",
+      "Artículo 56. Sensibilización y prevención."
     ]
   ],
   "estancados": [
@@ -129041,6 +129263,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-31",
       "Artículo 31. Movilidad sostenible."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title3",
+      "art-14",
+      "Artículo 14. Acuerdos y convenios."
     ]
   ],
   "esmeralda": [
@@ -129759,6 +129987,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title4",
+      "art-21",
+      "Artículo 21. Uniformidad."
+    ],
+    [
+      "BOE-A-2023-12668",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos."
     ]
   ],
   "estrellas": [
@@ -130659,6 +130899,30 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-22",
       "Artículo 22. Impulso del reconocimiento del Tercer Sect"
+    ],
+    [
+      "BOE-A-2023-23218",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias de los consejos insulares."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title2",
+      "art-6",
+      "Artículo 6. Consejo Vasco de la Actividad Física y del "
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title7",
+      "art-76",
+      "Artículo 76. Estructuración."
     ]
   ],
   "escolares": [
@@ -133317,6 +133581,54 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-52",
       "Artículo 52. Criterios de intervención en bienes mueble"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title6",
+      "art-92",
+      "Artículo 92. Formación continua del personal docente en"
+    ],
+    [
+      "BOE-A-2024-446",
+      "title2",
+      "art-6",
+      "Artículo 6. Planes de acción para el fomento de las aso"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores de la actuación adminis"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-91",
+      "Artículo 91. Determinación de la modalidad de acogimien"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-99",
+      "Artículo 99. Criterios de valoración de los solicitante"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-123",
+      "Artículo 123. Apoyo a los jóvenes que salen del sistema"
+    ],
+    [
+      "BOE-A-2023-13801",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades."
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title2",
+      "art-8",
+      "Artículo 8. Organismos públicos de investigación."
     ]
   ],
   "estimular": [
@@ -134159,6 +134471,66 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-18",
       "Artículo 18. Investigación, desarrollo e innovación."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-4",
+      "Artículo 4. Fines del Sistema Educativo Vasco."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title3",
+      "art-33",
+      "Artículo 33. Convivencia, coeducación e interculturalid"
+    ],
+    [
+      "BOE-A-2024-446",
+      "title2",
+      "art-9",
+      "Artículo 9. Reconocimiento de las competencias y los ap"
+    ],
+    [
+      "BOE-A-2024-446",
+      "title4",
+      "art-30",
+      "Artículo 30. Fomento de las plataformas ciudadanas y lo"
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title6",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title2",
+      "art-168",
+      "Artículo 168. Principio general."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-74",
+      "Artículo 74. Colaboración entre asociaciones de persona"
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title7",
+      "art-86",
+      "Artículo 86. Programas de investigación, desarrollo e i"
+    ],
+    [
+      "BOE-A-2023-11946",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos generales."
     ]
   ],
   "escogido": [
@@ -134353,6 +134725,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-3",
       "Artículo 3. Unidad Valenciana de la Concordia."
+    ],
+    [
+      "BOE-A-2023-12668",
+      "title6",
+      "art-71",
+      "Artículo 71. Procedimiento de elaboración de los proyec"
     ]
   ],
   "especificidad": [
@@ -135219,6 +135597,42 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title8",
       "art-179",
       "Artículo 179. Observatorio de las Mujeres Rurales y del"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-23",
+      "Artículo 23. Centros privados concertados."
+    ],
+    [
+      "BOE-A-2024-446",
+      "title2",
+      "art-20",
+      "Artículo 20. Acciones formativas y de apoyo a la formac"
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title5",
+      "art-31",
+      "Artículo 31. Retribuciones."
+    ],
+    [
+      "BOE-A-2023-13801",
+      "title3",
+      "art-10",
+      "Artículo 10. Integración de la especificidad en las pol"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-17",
+      "Artículo 17. Principio de consumo responsable."
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title2",
+      "art-19",
+      "Artículo 19. Funciones de la Atención Social Especializ"
     ]
   ],
   "escolarizacion": [
@@ -136977,6 +137391,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-16",
       "Artículo 16. Derechos de las personas menores de edad."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title5",
+      "art-86",
+      "Artículo 86. Personas espectadoras y usuarios."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title12",
+      "art-160",
+      "Artículo 160. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title14",
+      "art-144",
+      "Artículo 144. Infracciones leves."
     ]
   ],
   "especificados": [
@@ -138507,6 +138939,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title7",
       "art-48",
       "Artículo 48. Rehabilitación subvencionada de viviendas "
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title3",
+      "art-15",
+      "Artículo 15. Garantías."
     ]
   ],
   "estandarizadas": [
@@ -139233,6 +139671,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-67",
       "Artículo 67. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title1",
+      "art-5",
+      "Artículo 5. Responsabilidad."
     ]
   ],
   "estipulados": [
@@ -139715,6 +140159,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-101",
       "Artículo 101. Planes y programas de mejora de la calida"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title7",
+      "art-96",
+      "Artículo 96. Instrumentos de autonomía de gestión en lo"
     ]
   ],
   "estipulado": [
@@ -143499,6 +143949,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-8",
       "Artículo 8. Uso no sexista del lenguaje e imagen públic"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-80",
+      "Artículo 80. Información sobre bienes y servicios."
     ]
   ],
   "estructurara": [
@@ -143903,6 +144359,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-99",
       "Artículo 99. Objeto y organización."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title7",
+      "art-76",
+      "Artículo 76. Estructuración."
     ]
   ],
   "estimarse": [
@@ -144505,6 +144967,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title10",
       "art-187",
       "Artículo 187. Ejecución."
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title9",
+      "art-109",
+      "Artículo 109. Concurrencia de infracciones y delitos."
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title8",
+      "art-67",
+      "Artículo 67. Concurrencia de infracciones y delitos."
     ]
   ],
   "estipulada": [
@@ -144875,6 +145349,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-5",
       "Artículo 5. Características y reconocimiento previos y "
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-23",
+      "Artículo 23. Centros privados concertados."
     ]
   ],
   "estipule": [
@@ -145225,6 +145705,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title11",
       "art-79",
       "Artículo 79. Infracciones graves."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-37",
+      "Artículo 37. Planificación estratégica y contrato progr"
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-12",
+      "Artículo 12. Escritura de constitución."
     ]
   ],
   "especificada": [
@@ -153701,6 +154193,30 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-15",
       "Artículo 15. Otras disposiciones."
+    ],
+    [
+      "BOE-A-2023-25012",
+      "title3",
+      "art-14",
+      "Artículo 14. Plan de Movilidad Sostenible de Euskadi."
+    ],
+    [
+      "BOE-A-2023-25012",
+      "title3",
+      "art-15",
+      "Artículo 15. Planes de movilidad sostenible de los terr"
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-23",
+      "Artículo 23. Normas de disciplina social."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-66",
+      "Artículo 66. Requisitos generales, modalidades y consec"
     ]
   ],
   "esteticas": [
@@ -154239,6 +154755,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-57",
       "Artículo 57. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title4",
+      "art-32",
+      "Artículo 32. Miembros de pleno derecho."
     ]
   ],
   "esencialmente": [
@@ -155021,6 +155543,36 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-64",
       "Artículo 64. Tasa por aprovechamiento especial para la "
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-22",
+      "Artículo 22. Centros públicos."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title7",
+      "art-96",
+      "Artículo 96. Instrumentos de autonomía de gestión en lo"
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-16",
+      "Artículo 16. Concepto y clases."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title4",
+      "art-118",
+      "Artículo 118. Competencias."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title7",
+      "art-73",
+      "Artículo 73. Funciones y características."
     ]
   ],
   "estetica": [
@@ -155503,6 +156055,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-18",
       "Artículo 18. Prohibición de la mutilación y modificació"
+    ],
+    [
+      "BOE-A-2023-13763",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones."
     ]
   ],
   "estacionamientos": [
@@ -156523,6 +157081,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-74",
       "Artículo 74. Solicitud de inicio de la evaluación de im"
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title5",
+      "art-48",
+      "Artículo 48. Plan Director de Servicios Sociales de la "
     ]
   ],
   "estimulando": [
@@ -156687,6 +157251,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines y objetivos."
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title4",
+      "art-26",
+      "Artículo 26. Funciones."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-56",
+      "Artículo 56. Organización y recursos humanos."
     ]
   ],
   "escape": [
@@ -160565,6 +161141,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-85",
       "Artículo 85. Declaración individualizada."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title3",
+      "art-16",
+      "Artículo 16. Apoyo a la creación y a la promoción de lo"
     ]
   ],
   "estibadoras": [
@@ -161499,6 +162081,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-76",
       "Artículo 76. Acuerdos de deliberación participativa."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores de la actuación adminis"
     ]
   ],
   "escorias": [
@@ -161989,6 +162577,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-40",
       "Artículo 40. Principios generales de actuación y normat"
+    ],
+    [
+      "BOE-A-2023-25012",
+      "title2",
+      "art-9",
+      "Artículo 9. Fomento del transporte público."
     ]
   ],
   "esquejes": [
@@ -162775,6 +163369,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-23",
       "Artículo 23. Acompañamiento de los pacientes."
+    ],
+    [
+      "BOE-A-2023-10346",
+      "title2",
+      "art-3",
+      "Artículo 3. Objetivo del movimiento escultista."
     ]
   ],
   "estimuladores": [
@@ -165217,6 +165817,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-1",
       "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-62",
+      "Artículo 62. Vivienda, inserción sociolaboral y ámbito "
     ]
   ],
   "especificidades": [
@@ -166871,6 +167477,36 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidades."
+    ],
+    [
+      "BOE-A-2024-446",
+      "title2",
+      "art-18",
+      "Artículo 18. Fomento del trabajo en red."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-102",
+      "Artículo 102. Cooperativas de trabajo."
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos generales."
+    ],
+    [
+      "BOE-A-2023-9097",
+      "title3",
+      "art-16",
+      "Artículo 16. Los agentes."
+    ],
+    [
+      "BOE-A-2023-9097",
+      "title3",
+      "art-20",
+      "Artículo 20. Las organizaciones sindicales de la Comuni"
     ]
   ],
   "estampen": [
@@ -172099,6 +172735,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-45",
       "Artículo 45. Estructura de los estados de gastos de los"
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title4",
+      "art-24",
+      "Artículo 24. Criterios mínimos de proporcionalidad entr"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-106",
+      "Artículo 106. Tipología de los centros de acogimiento r"
     ]
   ],
   "estructuralmente": [
@@ -172505,6 +173153,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-10",
       "Artículo 10. Educación Infantil."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-19",
+      "Artículo 19. Derecho a la educación y a la atención edu"
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-53",
+      "Artículo 53. Provisión universal y pública de cuidados."
     ]
   ],
   "esperas": [
@@ -173259,6 +173919,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-38",
       "Artículo 38. Tipos de uso."
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title4",
+      "art-35",
+      "Artículo 35. Usos compatibles en el área de protección "
     ]
   ],
   "estimulen": [
@@ -173447,6 +174113,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-60",
       "Artículo 60. Valorización y transferencia del conocimie"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-4",
+      "Artículo 4. Fines del Sistema Educativo Vasco."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title12",
+      "art-113",
+      "Artículo 113. Objetivos y medidas en materia de prevenc"
     ]
   ],
   "estampillado": [
@@ -175453,6 +176131,30 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-16",
       "Artículo 16. Salud."
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title6",
+      "art-44",
+      "Artículo 44."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title3",
+      "art-11",
+      "Artículo 11. Sobre la cadena de valor del libro."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title5",
+      "art-97",
+      "Artículo 97. Estatutos de las federaciones deportivas d"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title5",
+      "art-34",
+      "Artículo 34. Estatutos."
     ]
   ],
   "estamental": [
@@ -175559,6 +176261,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-58",
       "Artículo 58. Órganos de gobierno, de representación y d"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title4",
+      "art-53",
+      "Artículo 53. Contenido de las licencias deportivas fede"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title12",
+      "art-161",
+      "Artículo 161. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title5",
+      "art-34",
+      "Artículo 34. Estatutos."
     ]
   ],
   "especificarse": [
@@ -176431,6 +177151,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-28",
       "Artículo 28. Transmisión y gravamen."
+    ],
+    [
+      "BOE-A-2023-13763",
+      "title3",
+      "art-9",
+      "Artículo 9. Formalización de la iniciativa de constituc"
     ]
   ],
   "esporadicos": [
@@ -176651,6 +177377,30 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-15",
       "Artículo 15. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title5",
+      "art-86",
+      "Artículo 86. Personas espectadoras y usuarios."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title10",
+      "art-145",
+      "Artículo 145. De los derechos y las obligaciones de las"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title13",
+      "art-124",
+      "Artículo 124. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title14",
+      "art-144",
+      "Artículo 144. Infracciones leves."
     ]
   ],
   "estadios": [
@@ -176853,6 +177603,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-144",
       "Artículo 144. Elaboración y aprobación."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title8",
+      "art-136",
+      "Artículo 136. Prestación económica complementaria."
     ]
   ],
   "estudien": [
@@ -177309,6 +178065,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title8",
       "art-178",
       "Artículo 178. Distritos Educativos"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title2",
+      "art-13",
+      "Artículo 13. Composición, funciones y funcionamiento."
     ]
   ],
   "esperarian": [
@@ -179791,6 +180553,30 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-11",
       "Artículo 11. Graduación de medidas correctoras."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title5",
+      "art-136",
+      "Artículo 136. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-28",
+      "Artículo 28. Clases de asambleas."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title3",
+      "art-18",
+      "Artículo 18. Actividad física y deporte recreativo."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title8",
+      "art-127",
+      "Artículo 127. Medicina deportiva e investigación cientí"
     ]
   ],
   "estribo": [
@@ -180339,6 +181125,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title7",
+      "art-143",
+      "Artículo 143. Calificación y graduación de las infracci"
     ]
   ],
   "estadio": [
@@ -180549,6 +181341,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-19",
       "Artículo 19. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title8",
+      "art-89",
+      "Artículo 89. Sistema de Información en Salud Pública de"
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-9170",
+      "title1",
+      "art-8",
+      "Artículo 8. Cooperación en compromisos internacionales."
     ]
   ],
   "estuvo": [
@@ -180671,6 +181481,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-38",
       "Artículo 38. Medidas preventivas en materia de salud pú"
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-59",
+      "Artículo 59. Impugnación de acuerdos."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-36",
+      "Artículo 36. Impugnación de los acuerdos de la Asamblea"
     ]
   ],
   "escena": [
@@ -183103,6 +183925,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-6",
       "Artículo 6. Empoderamiento."
+    ],
+    [
+      "BOE-A-2024-900",
+      "title2",
+      "art-20",
+      "Artículo 20. Formación y sensibilización en protección "
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title3",
+      "art-56",
+      "Artículo 56. Sistema unificado de información y gestión"
     ]
   ],
   "espontaneos": [
@@ -183431,6 +184271,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-11",
       "Artículo 11. Graduación de medidas correctoras."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title12",
+      "art-166",
+      "Artículo 166. Circunstancias modificativas."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title13",
+      "art-128",
+      "Artículo 128. Circunstancias modificativas de la respon"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title14",
+      "art-147",
+      "Artículo 147. Circunstancias modificativas de la respon"
     ]
   ],
   "estimarla": [
@@ -184323,6 +185181,36 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-23",
       "Artículo 23. Consentimiento."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-11",
+      "Artículo 11. Derecho a ser informado, oído y escuchado."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-84",
+      "Artículo 84. Guarda provisional para la protección temp"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title5",
+      "art-132",
+      "Artículo 132. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title5",
+      "art-83",
+      "Artículo 83. Derechos de las personas asociadas."
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title2",
+      "art-9",
+      "Artículo 9. Derechos de las personas mayores y de la po"
     ]
   ],
   "estimo": [
@@ -186211,6 +187099,30 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-36",
       "Artículo 36. Actuaciones específicas en materia de salu"
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title3",
+      "art-21",
+      "Artículo 21. Los determinantes de la salud."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title3",
+      "art-22",
+      "Artículo 22. La actuación sobre los determinantes de la"
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title8",
+      "art-89",
+      "Artículo 89. Sistema de Información en Salud Pública de"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos."
     ]
   ],
   "esfuercen": [
@@ -186659,6 +187571,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-28",
       "Artículo 28. Refinanciación de activos."
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title7",
+      "art-81",
+      "Artículo 81. Transparencia."
     ]
   ],
   "escogida": [
@@ -186829,6 +187747,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-6",
       "Artículo 6. Lengua oficial de las entidades locales de "
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title4",
+      "art-48",
+      "Artículo 48. Autorizaciones y concesiones del dominio p"
     ]
   ],
   "estimulantes": [
@@ -187367,6 +188291,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-13",
       "Artículo 13. Objeto, organización y funciones."
+    ],
+    [
+      "BOE-A-2023-16401",
+      "title3",
+      "art-41",
+      "Artículo 41. Concepto de actividad deportiva declarada "
+    ],
+    [
+      "BOE-A-2023-16401",
+      "title3",
+      "art-42",
+      "Artículo 42. Solicitud de declaración de interés social"
     ]
   ],
   "escapes": [
@@ -188903,6 +189839,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
       "Artículo único. Modificación de la Ley 8/2012, de 19 de"
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-54",
+      "Artículo 54. Promoción de la innovación."
     ]
   ],
   "esterilizadoras": [
@@ -189901,6 +190843,36 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-22",
       "Artículo 22. Formación de profesionales."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-11",
+      "Artículo 11. Educación infantil."
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title2",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-113",
+      "Artículo 113. Entregas voluntarias para la adopción."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title2",
+      "art-6",
+      "Artículo 6. Consejo Vasco de la Actividad Física y del "
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title11",
+      "art-102",
+      "Artículo 102. Planificación."
     ]
   ],
   "esporadicas": [
@@ -191087,6 +192059,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-16",
       "Artículo 16. Colaboración público-privada."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title7",
+      "art-74",
+      "Artículo 74. Actuaciones de prevención frente a problem"
     ]
   ],
   "estudiados": [
@@ -191489,6 +192467,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-27",
       "Artículo 27. Integración de la perspectiva de género en"
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title4",
+      "art-17",
+      "Artículo 17. Estadísticas y estudios."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-30",
+      "Artículo 30. Órgano de asesoramiento y control de la pu"
     ]
   ],
   "estereotipada": [
@@ -191665,6 +192655,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-65",
       "Artículo 65. Principios generales de la actuación públi"
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-28",
+      "Artículo 28. Actividades culturales."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-33",
+      "Artículo 33. Materiales didácticos."
     ]
   ],
   "estigmatizantes": [
@@ -192075,6 +193077,48 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-4-sexies",
       "Artículo 4 sexies. Actuaciones en salud mental."
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title2",
+      "art-16",
+      "Artículo 16. Medidas en el ámbito de la salud."
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos de los y las pacientes."
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title5",
+      "art-20",
+      "Artículo 20. Programas de prevención en salud mental y "
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title5",
+      "art-22",
+      "Artículo 22. Atención a los trastornos relacionados con"
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title6",
+      "art-23",
+      "Artículo 23. Formación para los y las profesionales."
     ]
   ],
   "escoja": [
@@ -192283,6 +193327,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-4",
       "Artículo 4. Principio de subordinación al interés públi"
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title5",
+      "art-51",
+      "Artículo 51. Medidas de fomento para la conservación y "
     ]
   ],
   "estaticos": [
@@ -192503,6 +193553,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Potestad de autoorganización."
+    ],
+    [
+      "BOE-A-2023-15467",
+      "title2",
+      "art-13",
+      "Artículo 13. Planes Territoriales de ámbito local."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title3",
+      "art-54",
+      "Artículo 54. Observatorio de la Infancia y la Adolescen"
+    ],
+    [
+      "BOE-A-2023-13801",
+      "title4",
+      "art-12",
+      "Artículo 12. El Consejo de las Illes Balears en el Exte"
     ]
   ],
   "estrategicamente": [
@@ -192681,6 +193749,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-16",
       "Artículo 16. Menores."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho a la protección de la salud y a la"
     ]
   ],
   "estimatorios": [
@@ -192933,6 +194007,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-87",
       "Artículo 87. Sanciones accesorias. Comiso del beneficio"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title7",
+      "art-145",
+      "Artículo 145. Sanción de multa."
     ]
   ],
   "escuchadas": [
@@ -193333,6 +194413,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-3",
       "Artículo 3. Personas trans e intersexuales."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title3",
+      "art-33",
+      "Artículo 33. Convivencia, coeducación e interculturalid"
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title1",
+      "art-5",
+      "Artículo 5. Perspectiva de género transversal e interse"
     ]
   ],
   "escuchar": [
@@ -193557,6 +194649,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-14",
       "Artículo 14. Instrucción."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title5",
+      "art-132",
+      "Artículo 132. Infracciones graves."
     ]
   ],
   "esencia": [
@@ -193643,6 +194741,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-5",
       "Artículo 5. Régimen jurídico de protección."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-7",
+      "Artículo 7. Saber."
     ]
   ],
   "espiritualistas": [
@@ -194913,6 +196017,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-6",
       "Artículo 6. Actividades de voluntariado."
+    ],
+    [
+      "BOE-A-2023-17646",
+      "title2",
+      "art-5",
+      "Artículo 5. Utilización esporádica de equipamientos o e"
     ]
   ],
   "escayola": [
@@ -194947,6 +196057,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-82",
       "Artículo 82. Criterios de ordenación."
+    ],
+    [
+      "BOE-A-2023-13763",
+      "title4",
+      "art-32",
+      "Artículo 32. Cuantía de las cuotas obligatorias."
     ]
   ],
   "estimulos": [
@@ -195195,6 +196311,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-37",
+      "Artículo 37. Planificación estratégica y contrato progr"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title6",
+      "art-75",
+      "Artículo 75. Innovación educativa."
     ]
   ],
   "escalona": [
@@ -195537,6 +196665,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title8",
       "art-116",
       "Artículo 116. Definiciones."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-106",
+      "Artículo 106. Escisión."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-77",
+      "Artículo 77. Procedimiento."
     ]
   ],
   "esperarse": [
@@ -196385,6 +197525,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-60",
       "Artículo 60. Capital social."
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title7",
+      "art-75",
+      "Artículo 75. Suspensión e inejecución de la sanción."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-48",
+      "Artículo 48. Aportaciones obligatorias al capital socia"
     ]
   ],
   "especulativo": [
@@ -198167,6 +199319,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-164",
       "Artículo 164. Remanente hereditario y caudal distribuib"
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title2",
+      "art-10",
+      "Artículo 10. Competencias de la Administración de la Co"
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title9",
+      "art-109",
+      "Artículo 109. Concurrencia de infracciones y delitos."
     ]
   ],
   "estornino": [
@@ -198771,6 +199935,42 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-38",
       "Artículo 38. Acciones de formación y divulgación."
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title2",
+      "art-20",
+      "Artículo 20. Medidas en el ámbito de la comunicación y "
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores, fines de la ley y crit"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title12",
+      "art-113",
+      "Artículo 113. Objetivos y medidas en materia de prevenc"
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title5",
+      "art-20",
+      "Artículo 20. Programas de prevención en salud mental y "
     ]
   ],
   "estudie": [
@@ -198973,6 +200173,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title8",
       "art-83",
       "Artículo 83. Concepto."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title8",
+      "art-30",
+      "Artículo 30. Elementos contrarios a la memoria históric"
     ]
   ],
   "esqueletos": [
@@ -201981,6 +203187,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title7",
       "art-127",
       "Artículo 127. Cuota."
+    ],
+    [
+      "BOE-A-2023-10346",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "estampe": [
@@ -203311,6 +204523,30 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-17",
       "Artículo 17. Emplazamiento y entorno de los centros."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-43",
+      "Artículo 43. Economía verde y sostenible."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-67",
+      "Artículo 67. Derechos culturales en el medio rural."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-71",
+      "Artículo 71. Movilidad y transporte."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title7",
+      "art-96",
+      "Artículo 96. Financiación y apoyo para el trabajo autón"
     ]
   ],
   "especulativos": [
@@ -204341,6 +205577,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-17",
       "Artículo 17. Publicidad y medios de comunicación."
+    ],
+    [
+      "BOE-A-2024-446",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos generales de las entidades desti"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-41",
+      "Artículo 41. Limitaciones a la publicidad dirigida a lo"
     ]
   ],
   "esoterismo": [
@@ -204923,6 +206171,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-15",
       "Artículo 15. Condiciones sanitarias específicas para lo"
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos y condiciones higiénico-sanitari"
     ]
   ],
   "esterilizaciones": [
@@ -205417,6 +206671,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title6",
+      "art-24",
+      "Artículo 24. Ámbito educativo y universitario."
     ]
   ],
   "estresantes": [
@@ -205539,6 +206799,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-37",
       "Artículo 37. Competencias de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title1",
+      "art-4",
+      "Artículo 4. Función social y valores de la actividad fí"
     ]
   ],
   "estimulan": [
@@ -205767,6 +207033,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-160",
       "Artículo 160. Estímulo de la formación."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title9",
+      "art-110",
+      "Artículo 110. Procedimiento para la adopción de medidas"
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-137",
+      "Artículo 137. Modalidades especiales de intercooperació"
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title2",
+      "art-18",
+      "Artículo 18. Personal de la investigación del Sistema R"
     ]
   ],
   "estimulados": [
@@ -206095,6 +207379,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-9",
       "Artículo 9. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-4",
+      "Artículo 4. Fines del Sistema Educativo Vasco."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-6",
+      "Artículo 6. Ser."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-5",
+      "Artículo 5. Definición de uso estratégico de la contrat"
     ]
   ],
   "espesantes": [
@@ -206465,6 +207767,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-11",
       "Artículo 11. Análisis de riesgos."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title3",
+      "art-21",
+      "Artículo 21. Los determinantes de la salud."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title7",
+      "art-86",
+      "Artículo 86. Promoción de la salud."
     ]
   ],
   "esponsorizacion": [
@@ -206587,6 +207901,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-2",
       "Artículo 2. Definiciones y denominación."
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title2",
+      "art-11",
+      "Artículo 11. Competencias de las entidades locales."
     ]
   ],
   "estanquidad": [
@@ -206921,6 +208241,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-19",
       "Artículo 19. Régimen general de la circulación."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-65",
+      "Artículo 65. Derecho a la reparación."
     ]
   ],
   "esclarecieron": [
@@ -208441,6 +209767,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-21-quater",
       "Artículo 21 quater. Sistema público de gestión de la bi"
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-47",
+      "Artículo 47. El capital social."
     ]
   ],
   "estiaje": [
@@ -208659,6 +209991,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-36",
       "Artículo 36. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-18",
+      "Artículo 18. Promoción de hábitos de vida y alimentació"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-23",
+      "Artículo 23. Derecho a jugar, al ocio, al esparcimiento"
     ]
   ],
   "estivella": [
@@ -209611,6 +210955,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-49",
       "Artículo 49. Movilidad sostenible en centros de educaci"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-37",
+      "Artículo 37. Planificación estratégica y contrato progr"
     ]
   ],
   "escrituracion": [
@@ -210391,6 +211741,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-19",
       "Artículo 19. Normas de circulación."
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title6",
+      "art-49",
+      "Artículo 49. Requisitos."
     ]
   ],
   "estabulacion": [
@@ -210953,6 +212309,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-88",
       "Artículo 88. Escisión de la cooperativa."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-76",
+      "Artículo 76. Clases de escisión."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-78",
+      "Artículo 78. Escisión de cooperativas en liquidación."
     ]
   ],
   "escindidas": [
@@ -210991,6 +212359,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-102",
       "Artículo 102. Escisión."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-106",
+      "Artículo 106. Escisión."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-76",
+      "Artículo 76. Clases de escisión."
     ]
   ],
   "estabilizarse": [
@@ -211355,6 +212735,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-48",
       "Artículo 48. Fomento de las vocaciones profesionales fe"
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title3",
+      "art-32",
+      "Artículo 32. Los medios de comunicación."
     ]
   ],
   "estableciesen": [
@@ -212789,6 +214175,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-28",
       "Artículo 28. Fianzas."
+    ],
+    [
+      "BOE-A-2023-17646",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "espe": [
@@ -213489,6 +214881,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-65",
       "Artículo 65."
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title2",
+      "art-10",
+      "Artículo 10. Competencias de la Administración de la Co"
     ]
   ],
   "estra": [
@@ -215567,6 +216965,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-13",
       "Artículo 13. Mesa de la Calidad Alimentaria Diferenciad"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-74",
+      "Artículo 74. Valoración de la situación de riesgo y pro"
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-65",
+      "Artículo 65. Derecho a la reparación."
     ]
   ],
   "espectrometro": [
@@ -215681,6 +217091,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-25-bis",
       "Artículo 25 bis. Reglas de utilización de los criterios"
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-15",
+      "Artículo 15. Asamblea constituyente."
     ]
   ],
   "esc": [
@@ -216061,6 +217477,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-5",
       "Artículo 5. Requisitos y documentación."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title3",
+      "art-76",
+      "Artículo 76. Presentación electrónica de ofertas."
     ]
   ],
   "estampillados": [
@@ -216425,6 +217847,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-99",
       "Artículo 99. Escisión."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-52",
+      "Artículo 52. Competencias."
     ]
   ],
   "esquelas": [
@@ -217557,6 +218985,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title8",
+      "art-30",
+      "Artículo 30. Elementos contrarios a la memoria históric"
     ]
   ],
   "escantillonado": [
@@ -217995,6 +219429,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-41",
       "Artículo 41. Declaración de interés autonómico."
+    ],
+    [
+      "BOE-A-2023-25012",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de actuación."
     ]
   ],
   "estratificado": [
@@ -218401,6 +219841,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-16",
       "Artículo 16. Derechos de las personas menores de edad."
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos de los y las pacientes."
     ]
   ],
   "escuche": [
@@ -218429,6 +219875,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivo y ámbito."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-56",
+      "Artículo 56. Sensibilización y prevención."
     ]
   ],
   "esparcir": [
@@ -218723,6 +220175,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title14",
       "art-226",
       "Artículo 226. Modificación del Decreto ley 1/2009 (Orde"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title12",
+      "art-174",
+      "Artículo 174. Normativa aplicable."
     ]
   ],
   "espigar": [
@@ -219063,6 +220521,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-15",
       "Artículo 15. Escolarización en caso de violencia contra"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-19",
+      "Artículo 19. Derecho a la educación y a la atención edu"
     ]
   ],
   "esteroles": [
@@ -220259,6 +221723,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-29",
       "Artículo 29. Información de los precios."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-47",
+      "Artículo 47. Información sobre precios."
     ]
   ],
   "escapado": [
@@ -220345,6 +221815,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-28-ter",
       "Artículo 28 ter. Memoria de Análisis de Impacto Normati"
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title4",
+      "art-27",
+      "Artículo 27. Instrumentos de ordenación de los puestos "
     ]
   ],
   "estuvie": [
@@ -220803,6 +222279,198 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-144",
       "Artículo 144. Contenido de los programas municipales de"
+    ]
+  ],
+  "estimulador": [
+    [
+      "BOE-A-2024-901",
+      "title6",
+      "art-93",
+      "Artículo 93. Papel del profesorado en la transformación"
+    ]
+  ],
+  "esgrimidos": [
+    [
+      "BOE-A-2023-16401",
+      "title3",
+      "art-28",
+      "Artículo 28. Declaración de interés social a instancia "
+    ]
+  ],
+  "escritora": [
+    [
+      "BOE-A-2023-15469",
+      "title2",
+      "art-5",
+      "Artículo 5. La lectura."
+    ]
+  ],
+  "estudiarlas": [
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-132",
+      "Artículo 132. Auditoría de cuentas."
+    ]
+  ],
+  "estuvieras": [
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-59",
+      "Artículo 59. La imputación de pérdidas."
+    ]
+  ],
+  "espectadora": [
+    [
+      "BOE-A-2023-13669",
+      "title5",
+      "art-86",
+      "Artículo 86. Personas espectadoras y usuarios."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title10",
+      "art-145",
+      "Artículo 145. De los derechos y las obligaciones de las"
+    ]
+  ],
+  "esclavizadas": [
+    [
+      "BOE-A-2023-10922",
+      "title3",
+      "art-32",
+      "Artículo 32. Medidas específicas."
+    ]
+  ],
+  "esqueleticos": [
+    [
+      "BOE-A-2023-10639",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ]
+  ],
+  "escultismo": [
+    [
+      "BOE-A-2023-10346",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidades."
+    ],
+    [
+      "BOE-A-2023-10346",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-10346",
+      "title2",
+      "art-4",
+      "Artículo 4. Estatus y reconocimiento del movimiento esc"
+    ],
+    [
+      "BOE-A-2023-10346",
+      "title3",
+      "art-5",
+      "Artículo 5. Reconocimiento de la Federación Catalana de"
+    ],
+    [
+      "BOE-A-2023-10346",
+      "title3",
+      "art-6",
+      "Artículo 6. Objetivo de las políticas públicas."
+    ],
+    [
+      "BOE-A-2023-10346",
+      "title3",
+      "art-7",
+      "Artículo 7. Medidas de fomento."
+    ],
+    [
+      "BOE-A-2023-10346",
+      "title4",
+      "art-8",
+      "Artículo 8. Terminología."
+    ],
+    [
+      "BOE-A-2023-10346",
+      "title4",
+      "art-9",
+      "Artículo 9. Uso de los símbolos."
+    ]
+  ],
+  "escultista": [
+    [
+      "BOE-A-2023-10346",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidades."
+    ],
+    [
+      "BOE-A-2023-10346",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-10346",
+      "title2",
+      "art-3",
+      "Artículo 3. Objetivo del movimiento escultista."
+    ],
+    [
+      "BOE-A-2023-10346",
+      "title2",
+      "art-4",
+      "Artículo 4. Estatus y reconocimiento del movimiento esc"
+    ],
+    [
+      "BOE-A-2023-10346",
+      "title3",
+      "art-5",
+      "Artículo 5. Reconocimiento de la Federación Catalana de"
+    ],
+    [
+      "BOE-A-2023-10346",
+      "title4",
+      "art-8",
+      "Artículo 8. Terminología."
+    ]
+  ],
+  "escoltes": [
+    [
+      "BOE-A-2023-10346",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "escultistas": [
+    [
+      "BOE-A-2023-10346",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-10346",
+      "title2",
+      "art-4",
+      "Artículo 4. Estatus y reconocimiento del movimiento esc"
+    ],
+    [
+      "BOE-A-2023-10346",
+      "title4",
+      "art-8",
+      "Artículo 8. Terminología."
+    ],
+    [
+      "BOE-A-2023-10346",
+      "title4",
+      "art-9",
+      "Artículo 9. Uso de los símbolos."
     ]
   ]
 };

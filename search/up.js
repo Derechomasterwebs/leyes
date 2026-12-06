@@ -117,6 +117,18 @@ window.BOE_SEARCH_SHARDS["up"] = {
       "title7",
       "art-224",
       "Artículo 224. Trato preferente en el ámbito de la educa"
+    ],
+    [
+      "BOE-A-2024-900",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-900",
+      "title2",
+      "art-20",
+      "Artículo 20. Formación y sensibilización en protección "
     ]
   ],
   "upa": [

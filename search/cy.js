@@ -112,5 +112,13 @@ window.BOE_SEARCH_SHARDS["cy"] = {
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
+  ],
+  "cyberzaintza": [
+    [
+      "BOE-A-2024-900",
+      "title2",
+      "art-9",
+      "Artículo 9. El Consejo Consultivo de la Autoridad Vasca"
+    ]
   ]
 };

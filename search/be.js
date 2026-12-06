@@ -5717,6 +5717,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-48",
       "Artículo 48. Aportaciones privadas al Fondo de Recupera"
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-113",
+      "Artículo 113. Cooperativas de consumidores y usuarios."
     ]
   ],
   "beneficioso": [
@@ -6507,6 +6513,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-2",
       "Artículo 2. Conceptos de mecenazgo cultural, científico"
+    ],
+    [
+      "BOE-A-2023-16401",
+      "title3",
+      "art-26",
+      "Artículo 26. Concepto de proyecto o actividad cultural."
     ]
   ],
   "beneficas": [
@@ -7025,6 +7037,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title11",
       "art-104",
       "Artículo 104. Destino del decomiso de los artes, aparej"
+    ],
+    [
+      "BOE-A-2023-13763",
+      "title4",
+      "art-34",
+      "Artículo 34. Bonificaciones."
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title4",
+      "art-18",
+      "Artículo 18. Entidades juveniles."
     ]
   ],
   "benefico": [
@@ -7363,6 +7387,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title11",
       "art-97",
       "Artículo 97. Medidas previas."
+    ],
+    [
+      "BOE-A-2023-12668",
+      "title2",
+      "art-8",
+      "Artículo 8. Incompatibilidades."
     ]
   ],
   "becas": [
@@ -10353,6 +10383,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-11",
       "Artículo 11. Deberes de las personas destinatarias de l"
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title4",
+      "art-132",
+      "Artículo 132. Temeridad o mala fe en la interposición d"
     ]
   ],
   "beneficiarse": [
@@ -11947,6 +11983,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title7",
       "art-86",
       "Artículo 86. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2023-10923",
+      "title1",
+      "art-9",
+      "Artículo 9. Contribuyentes."
     ]
   ],
   "beneficencia": [
@@ -12813,6 +12855,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-10",
       "Artículo 10. Derechos de las personas destinatarias de "
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-85",
+      "Artículo 85. De la declaración de desamparo."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-151",
+      "Artículo 151. Objeto y normas aplicables."
     ]
   ],
   "becada": [
@@ -13273,6 +13327,24 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-40",
       "Artículo 40. Apertura de datos."
+    ],
+    [
+      "BOE-A-2023-16401",
+      "title3",
+      "art-24",
+      "Artículo 24. Concepto y modalidades de mecenazgo cultur"
+    ],
+    [
+      "BOE-A-2023-13801",
+      "title3",
+      "art-11",
+      "Artículo 11. Apoyo institucional."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title10",
+      "art-95",
+      "Artículo 95. Programas de apoyo."
     ]
   ],
   "benefician": [
@@ -13637,6 +13709,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-101",
       "Artículo 101. Incumplimientos, revocación y reintegro d"
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-103",
+      "Artículo 103. Trabajo asalariado y trabajo societario."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-126",
+      "Artículo 126. Cooperativas integrales."
     ]
   ],
   "beber": [
@@ -14285,6 +14369,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-183",
       "Artículo 183. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2023-13763",
+      "title4",
+      "art-30",
+      "Artículo 30. Contribuyentes."
     ]
   ],
   "benefactores": [
@@ -16191,6 +16281,72 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-16",
       "Artículo 16. Especies silvestres en régimen de protecci"
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title10",
+      "art-116",
+      "Artículo 116. Sanciones."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-104",
+      "Artículo 104. Principios de actuación de los centros."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title5",
+      "art-136",
+      "Artículo 136. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-15",
+      "Artículo 15. Interpretación favorable a las personas co"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title7",
+      "art-145",
+      "Artículo 145. Sanción de multa."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title7",
+      "art-149",
+      "Artículo 149. Criterios de graduación."
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title9",
+      "art-102",
+      "Artículo 102. Sanciones en el ejercicio de la actividad"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title12",
+      "art-169",
+      "Artículo 169. Normas básicas de los procedimientos sanc"
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title4",
+      "art-47",
+      "Artículo 47. Difusión y divulgación de los resultados d"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title2",
+      "art-11",
+      "Artículo 11. Determinación de las sanciones y decomiso."
     ]
   ],
   "beneficiosas": [
@@ -16475,6 +16631,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-36",
       "Artículo 36. Gestión del patrimonio natural."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-46",
+      "Artículo 46. Publicidad de las ofertas promocionales."
     ]
   ],
   "belleza": [
@@ -16711,6 +16873,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-9",
       "Artículo 9. Valoración de los servicios ecosistémicos."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-29",
+      "Artículo 29. Medios de comunicación social, publicidad "
     ]
   ],
   "becario": [
@@ -18431,6 +18599,30 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title9",
       "art-155",
       "Artículo 155. Control y gestión de accesos y de venta d"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title14",
+      "art-195",
+      "Artículo 195. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title14",
+      "art-196",
+      "Artículo 196. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title13",
+      "art-123",
+      "Artículo 123. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title14",
+      "art-142",
+      "Artículo 142. Infracciones muy graves."
     ]
   ],
   "benissanet": [

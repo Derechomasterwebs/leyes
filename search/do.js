@@ -1289,6 +1289,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-104",
       "Artículo 104. Medidas para promover la participación de"
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-53",
+      "Artículo 53. Convocatoria."
     ]
   ],
   "dominio": [
@@ -15501,6 +15507,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-23",
       "Artículo 23. Características básicas de los centros de "
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title4",
+      "art-26",
+      "Artículo 26. Obligaciones de las administraciones públi"
+    ],
+    [
+      "BOE-A-2023-25012",
+      "title2",
+      "art-8",
+      "Artículo 8. Fomento de la movilidad activa."
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title4",
+      "art-22",
+      "Artículo 22. Medios técnicos."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title3",
+      "art-15",
+      "Artículo 15. Medidas en materia de acceso a equipamient"
     ]
   ],
   "doctorado": [
@@ -24795,6 +24825,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title9",
+      "art-111",
+      "Artículo 111. Medidas de intervención sobre las persona"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho a la protección de la salud y a la"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-19",
+      "Artículo 19. Derecho a la educación y a la atención edu"
     ]
   ],
   "dotados": [
@@ -28363,6 +28411,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-19",
       "Artículo 19. Deberes con respecto a la adecuación del e"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho a la protección de la salud y a la"
     ]
   ],
   "domestico": [
@@ -29891,6 +29945,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-24",
       "Artículo 24. Comisión de Estudios y Análisis Normativo."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios de interpretación."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title4",
+      "art-118",
+      "Artículo 118. Competencias."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title4",
+      "art-133",
+      "Artículo 133. Publicidad y memoria anual."
     ]
   ],
   "documentales": [
@@ -31577,6 +31649,36 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-50",
       "Artículo 50. Universidades públicas de Galicia."
+    ],
+    [
+      "BOE-A-2024-446",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos generales de las entidades desti"
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title6",
+      "art-54",
+      "Artículo 54. Órganos de gobierno, de participación y de"
+    ],
+    [
+      "BOE-A-2023-25012",
+      "title2",
+      "art-8",
+      "Artículo 8. Fomento de la movilidad activa."
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title6",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title3",
+      "art-18",
+      "Artículo 18. Órgano Coordinador de Políticas en Materia"
     ]
   ],
   "documentar": [
@@ -33755,6 +33857,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-4",
       "Artículo 4. Cuantía de la Prestación Aragonesa Compleme"
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-22",
+      "Artículo 22. Derecho de información."
     ]
   ],
   "dolencia": [
@@ -34383,6 +34491,42 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-31",
       "Artículo 31. Dotación de puntos limpios y otros puntos "
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title3",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title3",
+      "art-13",
+      "Artículo 13. Acto de dispensación."
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title4",
+      "art-51",
+      "Artículo 51. Infracciones."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-52",
+      "Artículo 52. Garantía de accesibilidad a los servicios "
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-54",
+      "Artículo 54. Modelo asistencial en el medio rural."
+    ],
+    [
+      "BOE-A-2023-10134",
+      "title3",
+      "art-10",
+      "Artículo 10. Régimen de entidad titular de viviendas co"
     ]
   ],
   "domiciliada": [
@@ -35911,6 +36055,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-95-bis",
       "Artículo 95 bis. Informes de control financiero de subv"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title6",
+      "art-125",
+      "Artículo 125. Modalidades de actuación y su documentaci"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title6",
+      "art-126",
+      "Artículo 126. Actas de inspección."
     ]
   ],
   "doloso": [
@@ -40563,6 +40719,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-49",
       "Artículo 49. Criterios de intervención en los Bienes de"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title5",
+      "art-111",
+      "Artículo 111. Práctica de la toma de muestras."
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title2",
+      "art-22",
+      "Artículo 22. Prescripción de infracciones y sanciones."
     ]
   ],
   "dolosa": [
@@ -41243,6 +41411,36 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-11",
       "Artículo 11. Graduación de medidas correctoras."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title12",
+      "art-46",
+      "Artículo 46. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title14",
+      "art-196",
+      "Artículo 196. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title8",
+      "art-69",
+      "Artículo 69. Personas responsables."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title14",
+      "art-143",
+      "Artículo 143. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title2",
+      "art-7",
+      "Artículo 7. Circunstancias modificativas de la responsa"
     ]
   ],
   "dotandola": [
@@ -41281,6 +41479,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title2",
+      "art-168",
+      "Artículo 168. Principio general."
     ]
   ],
   "documentarios": [
@@ -41663,6 +41867,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-94",
       "Artículo 94. Consultas tributarias."
+    ],
+    [
+      "BOE-A-2023-12668",
+      "title6",
+      "art-71",
+      "Artículo 71. Procedimiento de elaboración de los proyec"
     ]
   ],
   "donativos": [
@@ -42205,6 +42415,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-96",
       "Artículo 96. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-23218",
+      "title4",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-2023-16401",
+      "title3",
+      "art-48",
+      "Artículo 48. Requisitos comunes para la aplicación de l"
     ]
   ],
   "documenten": [
@@ -42669,6 +42891,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-64",
       "Artículo 64. Simplificación de obligaciones formales."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title4",
+      "art-133",
+      "Artículo 133. Publicidad y memoria anual."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title4",
+      "art-138",
+      "Artículo 138. Funcionamiento."
     ]
   ],
   "dominante": [
@@ -45195,6 +45429,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-124",
       "Artículo 124. Contenidos obligatorios en las actividade"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho a la inclusión social, a una vivien"
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-55",
+      "Artículo 55. Investigación y recogida, comunicación y d"
     ]
   ],
   "domicilios": [
@@ -46055,6 +46301,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-124",
       "Artículo 124. Cuotas."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-24",
+      "Artículo 24. Derecho a un medio ambiente saludable y a "
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title7",
+      "art-84",
+      "Artículo 84. Actuaciones inspectoras."
+    ],
+    [
+      "BOE-A-2023-10057",
+      "title3",
+      "art-31",
+      "Artículo 31. Medidas de emergencia."
     ]
   ],
   "doctrinal": [
@@ -46149,6 +46413,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title11",
       "art-369",
       "Artículo 369. Subcomarcas."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title3",
+      "art-29",
+      "Artículo 29. Proceso y criterios de acceso a las plazas"
     ]
   ],
   "dotado": [
@@ -49335,6 +49605,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-10",
       "Artículo 10. Pérdida de la condición de miembro del Con"
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title6",
+      "art-49",
+      "Artículo 49. Requisitos."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title5",
+      "art-77",
+      "Artículo 77. Responsabilidad de las entidades deportiva"
     ]
   ],
   "domesticos": [
@@ -51137,6 +51419,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "articulo-51-concepto-y-ambito-de-aplicacion",
       "Artículo. 51. Concepto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-16401",
+      "title3",
+      "art-48",
+      "Artículo 48. Requisitos comunes para la aplicación de l"
     ]
   ],
   "donado": [
@@ -51361,6 +51649,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-34",
       "Artículo 34. Reducción propia por donación de dinero a "
+    ],
+    [
+      "BOE-A-2023-16401",
+      "title3",
+      "art-16",
+      "Artículo 16. Deducciones por donaciones."
+    ],
+    [
+      "BOE-A-2023-16401",
+      "title3",
+      "art-48",
+      "Artículo 48. Requisitos comunes para la aplicación de l"
     ]
   ],
   "donataria": [
@@ -51489,6 +51789,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-9",
       "Artículo 9. Justificación de las donaciones."
+    ],
+    [
+      "BOE-A-2023-16401",
+      "title3",
+      "art-15",
+      "Artículo 15. Donaciones."
+    ],
+    [
+      "BOE-A-2023-16401",
+      "title3",
+      "art-46",
+      "Artículo 46. Adquisición de obras de arte."
     ]
   ],
   "doblemente": [
@@ -52861,6 +53173,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-91",
       "Artículo 91. Ámbito del ejercicio de la potestad sancio"
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-41",
+      "Artículo 41. Responsabilidad, régimen económico y separ"
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title8",
+      "art-65",
+      "Artículo 65. Infracciones."
     ]
   ],
   "documentandose": [
@@ -54441,6 +54765,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-41",
       "Artículo 41. Servicios de farmacia hospitalaria y depós"
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title3",
+      "art-11",
+      "Artículo 11. Titularidad y funciones de la oficina de f"
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title3",
+      "art-14",
+      "Artículo 14. Sistemas personalizados de dosificación."
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title4",
+      "art-51",
+      "Artículo 51. Infracciones."
     ]
   ],
   "domesticas": [
@@ -54965,6 +55307,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-145",
       "Artículo 145. Finalidad y organización de los bancos mu"
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-52",
+      "Artículo 52. Adecuación de las estructuras del empleo y"
     ]
   ],
   "donantes": [
@@ -55699,6 +56047,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-53",
       "Artículo 53. Acuerdos voluntarios de carácter social en"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title6",
+      "art-25",
+      "Artículo 25. Identificación genética y banco de ADN de "
+    ],
+    [
+      "BOE-A-2023-16401",
+      "title2",
+      "art-4",
+      "Artículo 4. Pérdida del régimen tributario especial."
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title2",
+      "art-10",
+      "Artículo 10. Instrumentos de la cooperación para la tra"
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title2",
+      "art-11",
+      "Artículo 11. Modalidades de la cooperación al desarroll"
     ]
   ],
   "dote": [
@@ -56379,6 +56751,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-24",
       "Artículo 24. Funcionamiento de los centros."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios del Sistema Educativo Vasco."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-4",
+      "Artículo 4. Fines del Sistema Educativo Vasco."
     ]
   ],
   "dor": [
@@ -57523,6 +57907,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-35",
       "Artículo 35. Realización de obras de adecuación."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-64",
+      "Artículo 64. Participación de la familia en la comunida"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias de los ayuntamientos."
     ]
   ],
   "dotacional": [
@@ -58233,6 +58629,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-17",
       "Artículo 17. Emplazamiento y entorno de los centros."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-116",
+      "Artículo 116. Cooperativas de viviendas."
     ]
   ],
   "dorado": [
@@ -59681,6 +60083,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-22",
       "Artículo 22. Deducción autonómica por donativos con fin"
+    ],
+    [
+      "BOE-A-2023-16401",
+      "title3",
+      "art-15",
+      "Artículo 15. Donaciones."
+    ],
+    [
+      "BOE-A-2023-16401",
+      "title3",
+      "art-16",
+      "Artículo 16. Deducciones por donaciones."
     ]
   ],
   "domain": [
@@ -61185,6 +61599,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-52",
       "Artículo 52. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title9",
+      "art-142",
+      "Artículo 142. Faltas disciplinarias."
     ]
   ],
   "dominacion": [
@@ -61229,6 +61649,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-43",
       "Artículo 43. Erradicación de prejuicios en los centros "
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "dozava": [
@@ -61629,6 +62055,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-49",
       "Artículo 49. Impulso de la innovación, tecnología e inv"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title5",
+      "art-67",
+      "Artículo 67. Constitución de las entidades deportivas."
     ]
   ],
   "donasen": [
@@ -62361,6 +62793,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-40",
       "Artículo 40. Consejo Gallego de Bienestar Social."
+    ],
+    [
+      "BOE-A-2023-10057",
+      "title4",
+      "art-40",
+      "Artículo 40. Naturaleza y funciones."
     ]
   ],
   "dotarlas": [
@@ -62555,6 +62993,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-85",
       "Artículo 85. Deberes legales de uso, conservación y reh"
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title8",
+      "art-96",
+      "Artículo 96. Formación en salud pública."
     ]
   ],
   "domesticadas": [
@@ -62927,6 +63371,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-25",
       "Artículo 25. Instrumentos de financiación."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-54",
+      "Artículo 54. Ámbitos de la programación general de la e"
     ]
   ],
   "dorada": [
@@ -64159,6 +64609,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title9",
       "art-42",
       "Artículo 42. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title6",
+      "art-25",
+      "Artículo 25. Identificación genética y banco de ADN de "
     ]
   ],
   "donador": [
@@ -64599,6 +65055,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-7",
       "Artículo 7. Modificación del Reglamento de Juego del Bi"
+    ],
+    [
+      "BOE-A-2023-10057",
+      "title4",
+      "art-42",
+      "Artículo 42. Municipios."
     ]
   ],
   "dorados": [
@@ -64893,6 +65355,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
       "Artículo único. Modificación de la Ley 8/2012, de 19 de"
+    ],
+    [
+      "BOE-A-2023-10134",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos básicos de la edificación."
+    ],
+    [
+      "BOE-A-2023-10134",
+      "title2",
+      "art-8",
+      "Artículo 8. Exigencias básicas de habitabilidad."
     ]
   ],
   "dosificadores": [
@@ -65215,6 +65689,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title9",
       "art-95",
       "Artículo 95. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title6",
+      "art-25",
+      "Artículo 25. Identificación genética y banco de ADN de "
     ]
   ],
   "dosimetro": [

@@ -24259,6 +24259,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-28",
       "Artículo 28. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title12",
+      "art-161",
+      "Artículo 161. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title12",
+      "art-162",
+      "Artículo 162. Infracciones leves."
     ]
   ],
   "jugada": [
@@ -27613,6 +27625,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-165",
       "Artículo 165. Medidas de apoyo y protección de la funci"
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title5",
+      "art-42",
+      "Artículo 42. Jubilación."
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title2",
+      "art-12",
+      "Artículo 12. Creación del Registro de perros de asisten"
     ]
   ],
   "justifique": [
@@ -31949,6 +31979,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-144",
       "Artículo 144. Fiscalización previa e intervención de pa"
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title4",
+      "art-30",
+      "Artículo 30. Planes de ordenación de recursos humanos."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title4",
+      "art-23",
+      "Artículo 23. Subvenciones."
     ]
   ],
   "juntas": [
@@ -34591,6 +34633,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title9",
       "art-130",
       "Artículo 130. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-111",
+      "Artículo 111. Liquidación, nombramiento y atribuciones "
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-112",
+      "Artículo 112. Intervención de la liquidación."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-114",
+      "Artículo 114. Operaciones finales."
     ]
   ],
   "justa": [
@@ -35777,6 +35837,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-38",
       "Artículo 38. Ordenación del territorio, planeamiento ur"
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title3",
+      "art-32",
+      "Artículo 32. Los medios de comunicación."
+    ],
+    [
+      "BOE-A-2023-9097",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios y enfoques."
     ]
   ],
   "justificando": [
@@ -38291,6 +38363,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-12",
       "Artículo 12. Guía sanitaria."
+    ],
+    [
+      "BOE-A-2024-900",
+      "title2",
+      "art-16",
+      "Artículo 16. Mecanismos de coordinación y cooperación e"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-35",
+      "Artículo 35. Medidas específicas en el ámbito educativo"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title7",
+      "art-161",
+      "Artículo 161. Prescripción de las infracciones."
     ]
   ],
   "jueces": [
@@ -40991,6 +41081,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-217",
       "Artículo 217. Función inspectora. El deber de colaborac"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title5",
+      "art-142",
+      "Artículo 142. Medidas provisionales."
     ]
   ],
   "juvenil": [
@@ -51893,6 +51989,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-70",
       "Artículo 70. Jurados para la concesión de distinciones,"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title6",
+      "art-115",
+      "Artículo 115. Premios deportivos."
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title4",
+      "art-23",
+      "Artículo 23. Modalidades de los premios."
     ]
   ],
   "justifica": [
@@ -54321,6 +54429,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title12",
       "art-47",
       "Artículo 47. Obligación de información."
+    ],
+    [
+      "BOE-A-2023-12668",
+      "title7",
+      "art-86",
+      "Artículo 86. Control de la actuación del Gobierno."
     ]
   ],
   "juveniles": [
@@ -55865,6 +55979,132 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-44",
       "Artículo 44. Incapacidad y prohibiciones."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title5",
+      "art-93",
+      "Artículo 93. Definición, concepto y naturaleza."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title5",
+      "art-99",
+      "Artículo 99. Régimen electoral."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title12",
+      "art-155",
+      "Artículo 155. Ámbito disciplinario."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title12",
+      "art-160",
+      "Artículo 160. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title12",
+      "art-161",
+      "Artículo 161. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title12",
+      "art-162",
+      "Artículo 162. Infracciones leves."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title2",
+      "art-8",
+      "Artículo 8. Fundación Basque Team Fundazioa."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title5",
+      "art-32",
+      "Artículo 32. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title6",
+      "art-63",
+      "Artículo 63. Errores arbitrales y rectificaciones en co"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title6",
+      "art-65",
+      "Artículo 65. Integridad de las competiciones deportivas"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title8",
+      "art-83",
+      "Artículo 83. Escuela Vasca de la Actividad Física y del"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title10",
+      "art-94",
+      "Artículo 94. Ordenación y promoción del deporte de alto"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title10",
+      "art-95",
+      "Artículo 95. Programas de apoyo."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title13",
+      "art-116",
+      "Artículo 116. Potestad disciplinaria."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title13",
+      "art-123",
+      "Artículo 123. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title13",
+      "art-124",
+      "Artículo 124. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title13",
+      "art-125",
+      "Artículo 125. Infracciones leves."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title14",
+      "art-142",
+      "Artículo 142. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title14",
+      "art-143",
+      "Artículo 143. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title14",
+      "art-144",
+      "Artículo 144. Infracciones leves."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title15",
+      "art-160",
+      "Artículo 160. Sumisión voluntaria."
     ]
   ],
   "juzgando": [
@@ -56337,6 +56577,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-19",
       "Artículo 19. Evolución de los conceptos."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title2",
+      "art-17",
+      "Artículo 17. Limitación de los derechos al objeto de pr"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios de interpretación."
     ]
   ],
   "juicios": [
@@ -57751,6 +58009,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-104",
       "Artículo 104. Exenciones."
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title2",
+      "art-6",
+      "Artículo 6. Identificaciones y acreditaciones."
     ]
   ],
   "jurista": [
@@ -59583,6 +59853,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-6",
       "Artículo 6. De las bases reguladoras."
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title2",
+      "art-12",
+      "Artículo 12. Colaboración, cooperación y coordinación."
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title4",
+      "art-46",
+      "Artículo 46. Otros instrumentos."
     ]
   ],
   "jurados": [
@@ -60065,6 +60347,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-70",
       "Artículo 70. Jurados para la concesión de distinciones,"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title3",
+      "art-9",
+      "Artículo 9. Colaboración con la Administración de Justi"
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title4",
+      "art-21",
+      "Artículo 21. Procesos selectivos y jurados."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-28",
+      "Artículo 28. Actividades culturales."
     ]
   ],
   "juan": [
@@ -60387,6 +60693,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-13-bis",
       "Artículo 13 bis."
+    ],
+    [
+      "BOE-A-2023-23219",
+      "title2",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "juzgada": [
@@ -61455,6 +61767,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-5",
       "Artículo 5. Atribuciones de la consejería competente en"
+    ],
+    [
+      "BOE-A-2024-446",
+      "title2",
+      "art-17",
+      "Artículo 17. Apoyo económico y financiación pública."
     ]
   ],
   "justificarlos": [
@@ -61921,6 +62239,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title8",
       "art-67",
       "Artículo 67. Colaboración en la formación de la fiscalí"
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-57",
+      "Artículo 57. Formación."
     ]
   ],
   "justificable": [
@@ -62857,6 +63181,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-7",
       "Artículo 7. Publicidad y promoción."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho a la protección de la salud y a la"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-23",
+      "Artículo 23. Derecho a jugar, al ocio, al esparcimiento"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-24",
+      "Artículo 24. Derecho a un medio ambiente saludable y a "
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title3",
+      "art-14",
+      "Artículo 14. Medidas en materia de urbanismo."
     ]
   ],
   "jugados": [
@@ -63127,6 +63475,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-30",
       "Artículo 30. Infracciones leves."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title12",
+      "art-162",
+      "Artículo 162. Infracciones leves."
     ]
   ],
   "judo": [
@@ -64181,6 +64535,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-7",
       "Artículo 7. Ayuda para favorecer el relevo generacional"
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title5",
+      "art-47",
+      "Artículo 47. El Consejo Vasco de Salud Pública."
     ]
   ],
   "jubilen": [
@@ -64665,6 +65025,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-31",
       "Artículo 31. Elementos contrarios a la memoria democrát"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title1",
+      "art-4",
+      "Artículo 4. Personas destinatarias."
     ]
   ],
   "juncales": [
@@ -65011,6 +65377,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-7",
       "Artículo 7. Duración del mandato y convocatoria de Elec"
+    ],
+    [
+      "BOE-A-2024-900",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "juntero": [
@@ -65027,6 +65399,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-134",
       "Artículo 134. Suspensión o baja obligatoria de los soci"
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-122",
+      "Artículo 122. Baja obligatoria de las personas socias p"
     ]
   ],
   "justi": [

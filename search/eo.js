@@ -391,6 +391,12 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title4",
       "art-27",
       "Artículo 27. Promoción de la participación local en pro"
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title5",
+      "art-59",
+      "Artículo 59. Sostenibilidad económica y social del sect"
     ]
   ],
   "eolicidad": [

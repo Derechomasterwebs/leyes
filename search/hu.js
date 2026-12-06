@@ -10191,6 +10191,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-7",
       "Artículo 7. Obligaciones y derechos del farmacéutico re"
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title3",
+      "art-12",
+      "Artículo 12. Adquisición, custodia y conservación de me"
     ]
   ],
   "huida": [
@@ -10441,6 +10447,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-95",
       "Artículo 95. Objeto y organización de la etapa."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-14",
+      "Artículo 14. Educación secundaria obligatoria."
     ]
   ],
   "huelga": [
@@ -11169,6 +11181,42 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-84",
       "Artículo 84. Deberes."
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title5",
+      "art-30",
+      "Artículo 30. Interdicción del derecho de huelga."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title3",
+      "art-14",
+      "Artículo 14. Competencias del Consejero competente en m"
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title3",
+      "art-16",
+      "Artículo 16. Competencias de los Consejeros."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title8",
+      "art-98",
+      "Artículo 98. Derechos individuales y derechos individua"
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title8",
+      "art-120",
+      "Artículo 120. Deducción de retribuciones."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title9",
+      "art-142",
+      "Artículo 142. Faltas disciplinarias."
     ]
   ],
   "huespedes": [
@@ -11485,6 +11533,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-69",
       "Artículo 69. Otros instrumentos, medios y procedimiento"
+    ],
+    [
+      "BOE-A-2023-10134",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos básicos de la edificación."
     ]
   ],
   "humos": [
@@ -12581,6 +12635,84 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-9",
       "Artículo 9. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title3",
+      "art-23",
+      "Artículo 23. Salud en todas las políticas."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-84",
+      "Artículo 84. Guarda provisional para la protección temp"
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title2",
+      "art-10",
+      "Artículo 10. Instrumentos de la cooperación para la tra"
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title2",
+      "art-11",
+      "Artículo 11. Modalidades de la cooperación al desarroll"
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title3",
+      "art-20",
+      "Artículo 20. Financiación y control."
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title3",
+      "art-34",
+      "Artículo 34. Personal voluntario."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-87",
+      "Artículo 87. Medidas de apoyo a la inclusión social en "
+    ],
+    [
+      "BOE-A-2023-9097",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definición."
+    ],
+    [
+      "BOE-A-2023-9097",
+      "title2",
+      "art-6",
+      "Artículo 6. Sistema de cooperación de la Comunidad Autó"
+    ],
+    [
+      "BOE-A-2023-9097",
+      "title3",
+      "art-16",
+      "Artículo 16. Los agentes."
+    ],
+    [
+      "BOE-A-2023-9097",
+      "title3",
+      "art-18",
+      "Artículo 18. Las organizaciones no gubernamentales de d"
+    ],
+    [
+      "BOE-A-2023-9097",
+      "title3",
+      "art-21",
+      "Artículo 21. Personal cooperante."
     ]
   ],
   "huelgas": [
@@ -13293,6 +13425,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-64",
       "Artículo 64. Políticas de acción exterior y de cooperac"
+    ],
+    [
+      "BOE-A-2023-15467",
+      "title3",
+      "art-25",
+      "Artículo 25. Equipos de protección civil de la Comunida"
+    ],
+    [
+      "BOE-A-2023-10057",
+      "title5",
+      "art-53",
+      "Artículo 53. Colaboración de otras entidades."
+    ],
+    [
+      "BOE-A-2023-9170",
+      "title1",
+      "art-8",
+      "Artículo 8. Cooperación en compromisos internacionales."
     ]
   ],
   "huevos": [
@@ -14245,6 +14395,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-64",
       "Artículo 64. Procedimiento de comunicación de los resul"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-4",
+      "Artículo 4. Fines del Sistema Educativo Vasco."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-32",
+      "Artículo 32. Currículo."
     ]
   ],
   "humanitarios": [
@@ -14801,6 +14963,36 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title11",
       "art-104",
       "Artículo 104. Destino del decomiso de los artes, aparej"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title1",
+      "art-4",
+      "Artículo 4. Personas destinatarias."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-83",
+      "Artículo 83. Guarda temporal en casos de estancias temp"
+    ],
+    [
+      "BOE-A-2023-9097",
+      "title2",
+      "art-6",
+      "Artículo 6. Sistema de cooperación de la Comunidad Autó"
+    ],
+    [
+      "BOE-A-2023-9170",
+      "title1",
+      "art-4",
+      "Artículo 4. Actuaciones de educación y formación para l"
     ]
   ],
   "humanidad": [
@@ -15199,6 +15391,48 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-35",
       "Artículo 35. Actuaciones en relación con los bienes del"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-4",
+      "Artículo 4. Fines del Sistema Educativo Vasco."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title9",
+      "art-33",
+      "Artículo 33. Documentos de la memoria histórica de Eusk"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title12",
+      "art-47",
+      "Artículo 47. Infracciones."
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title8",
+      "art-70",
+      "Artículo 70. Concienciación social y educación para el "
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title1",
+      "art-4",
+      "Artículo 4. Finalidad."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-32",
+      "Artículo 32. Currículo."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-36",
+      "Artículo 36. Sistema Universitario Vasco."
     ]
   ],
   "humillen": [
@@ -15389,6 +15623,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title2",
+      "art-22",
+      "Artículo 22. Asentamientos de carácter rural."
     ]
   ],
   "humedales": [
@@ -16697,6 +16937,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-71",
       "Artículo 71. Promoción de la rehabilitación de vivienda"
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title4",
+      "art-31",
+      "Artículo 31. Deberes de los profesionales."
     ]
   ],
   "humanisticos": [
@@ -17979,6 +18225,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-26",
       "Artículo 26. Medidas en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title4",
+      "art-29",
+      "Artículo 29. El Plan de Salud de Euskadi."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-61",
+      "Artículo 61. Prestaciones económicas."
     ]
   ],
   "huertos": [
@@ -18155,6 +18413,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-88",
       "Artículo 88. Cuotas."
+    ],
+    [
+      "BOE-A-2023-11946",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2023-11946",
+      "title3",
+      "art-19",
+      "Artículo 19. Iniciativas ligadas al territorio."
     ]
   ],
   "hulla": [
@@ -19867,6 +20137,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-57",
       "Artículo 57. Huella de carbono de productos, servicios "
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-10",
+      "Artículo 10. Profesionalización."
     ]
   ],
   "hurtados": [
@@ -20181,6 +20457,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-6",
       "Artículo 6. Acoso por razón de sexo y acoso sexual."
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de discriminación."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-47",
+      "Artículo 47. Seguridad y salud laboral."
     ]
   ],
   "huertas": [
@@ -20989,6 +21277,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-3",
       "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title1",
+      "art-4",
+      "Artículo 4. Personas destinatarias."
     ]
   ],
   "huerfana": [
@@ -22167,6 +22461,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-156",
       "Artículo 156."
+    ],
+    [
+      "BOE-A-2023-11946",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "huercanos": [
@@ -22247,6 +22547,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title4",
+      "art-19",
+      "Artículo 19. Modelo de atención de salud mental y adicc"
     ]
   ],
   "humectadores": [
@@ -22453,6 +22759,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-23",
       "Artículo 23. Zonificación del litoral."
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title4",
+      "art-30",
+      "Artículo 30. Zonificación del litoral."
     ]
   ],
   "humillaciones": [

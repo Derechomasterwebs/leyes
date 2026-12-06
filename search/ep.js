@@ -433,6 +433,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-99",
+      "Artículo 99. Criterios de valoración de los solicitante"
     ]
   ],
   "epoca": [
@@ -1149,6 +1155,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title5",
       "art-67",
       "Artículo 67. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title6",
+      "art-24",
+      "Artículo 24. Hallazgo casual de restos humanos."
     ]
   ],
   "epidemiologica": [
@@ -1967,6 +1979,30 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title4",
+      "art-28",
+      "Artículo 28. Competencias profesionales."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title7",
+      "art-79",
+      "Artículo 79. Medidas para la protección de la salud de "
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title9",
+      "art-111",
+      "Artículo 111. Medidas de intervención sobre las persona"
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos y condiciones higiénico-sanitari"
     ]
   ],
   "epigrafes": [
@@ -4451,6 +4487,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title4",
       "art-61",
       "Artículo 61. Disposiciones generales de vedas de pesca."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-87",
+      "Artículo 87. Medidas de apoyo a la inclusión social en "
     ]
   ],
   "epidemiologicas": [
@@ -4663,6 +4705,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-17",
       "Artículo 17. Protocolos en la atención farmacéutica."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title8",
+      "art-92",
+      "Artículo 92. Tratamiento, comunicación, seguridad y con"
     ]
   ],
   "epidemiologicos": [
@@ -5025,6 +5079,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title3",
+      "art-11",
+      "Artículo 11. Titularidad y funciones de la oficina de f"
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title3",
+      "art-12",
+      "Artículo 12. Atención a la salud mental."
     ]
   ],
   "epizootias": [
@@ -6027,6 +6093,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title7",
+      "art-71",
+      "Artículo 71. La Red de Vigilancia de la Salud Pública."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title7",
+      "art-82",
+      "Artículo 82. La salud laboral."
     ]
   ],
   "epresa": [
@@ -6619,6 +6697,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-35",
       "Artículo 35. Formación de los profesionales."
+    ],
+    [
+      "BOE-A-2023-26637",
+      "title2",
+      "art-17",
+      "Artículo 17. Uniformidad, equipamiento e identificación"
     ]
   ],
   "epidemias": [
@@ -6765,6 +6849,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title10",
       "art-70",
       "Artículo 70. Autoridad sanitaria."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title3",
+      "art-23",
+      "Artículo 23. Salud en todas las políticas."
     ]
   ],
   "epitome": [
@@ -7325,6 +7415,24 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-48",
       "Artículo 48. Actuaciones en salud laboral."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title4",
+      "art-28",
+      "Artículo 28. Competencias profesionales."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title7",
+      "art-74",
+      "Artículo 74. Actuaciones de prevención frente a problem"
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title9",
+      "art-112",
+      "Artículo 112. Medidas de aislamiento o cuarentena en ca"
     ]
   ],
   "epidemica": [
@@ -7529,6 +7637,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación."
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title2",
+      "art-4",
+      "Artículo 4. Clasificación de los perros de asistencia."
     ]
   ],
   "epsar": [
@@ -7707,6 +7821,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-50",
       "Artículo 50. Creación de la Red de Vigilancia de la Sal"
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title7",
+      "art-71",
+      "Artículo 71. La Red de Vigilancia de la Salud Pública."
     ]
   ],
   "epgasa": [
@@ -7761,6 +7881,22 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title5",
       "art-10",
       "Artículo 10. Contenido de la historia clínica."
+    ]
+  ],
+  "epistemologico": [
+    [
+      "BOE-A-2024-901",
+      "title6",
+      "art-76",
+      "Artículo 76. Estructuras para la innovación y mejora co"
+    ]
+  ],
+  "epts": [
+    [
+      "BOE-A-2023-13802",
+      "title3",
+      "art-20",
+      "Artículo 20. Financiación y control."
     ]
   ]
 };

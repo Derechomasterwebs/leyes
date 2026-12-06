@@ -3247,6 +3247,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-4",
       "Artículo 4. Suscripción y modificación de los concierto"
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-81",
+      "Artículo 81. Comité de igualdad."
     ]
   ],
   "flexibilidad": [
@@ -6285,6 +6291,24 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-5",
       "Artículo 5. Responsabilidad penal."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title3",
+      "art-141",
+      "Artículo 141. Infracciones: responsabilidad, tipificaci"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-36",
+      "Artículo 36. Servicios de carácter básico de interés ge"
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "fluvial": [
@@ -9815,6 +9839,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title1",
+      "art-4",
+      "Artículo 4. Transversalidad de género."
     ]
   ],
   "flexibilizacion": [
@@ -10429,6 +10459,24 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title7",
       "art-164",
       "Artículo 164. Derechos de conciliación de las personas "
+    ],
+    [
+      "BOE-A-2024-446",
+      "title2",
+      "art-17",
+      "Artículo 17. Apoyo económico y financiación pública."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-52",
+      "Artículo 52. Adecuación de las estructuras del empleo y"
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-64",
+      "Artículo 64. Acceso a la justicia."
     ]
   ],
   "flexibles": [
@@ -10917,6 +10965,30 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-5",
       "Artículo 5. Sensibilización, divulgación y participació"
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title3",
+      "art-14",
+      "Artículo 14. Acuerdos y convenios."
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos estratégicos de la cooperación de l"
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-53",
+      "Artículo 53. Provisión universal y pública de cuidados."
     ]
   ],
   "fluye": [
@@ -12941,6 +13013,216 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-20",
       "Artículo 20. Personalidad, adscripción, régimen jurídic"
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title1",
+      "art-4",
+      "Artículo 4. Finalidad."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title2",
+      "art-5",
+      "Artículo 5. Órganos de la Administración de la Junta de"
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias del Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias de la Consejería competente en"
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title2",
+      "art-8",
+      "Artículo 8. Agencia Andaluza de Instituciones Culturale"
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title2",
+      "art-9",
+      "Artículo 9. Museo del Flamenco de Andalucía."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title2",
+      "art-10",
+      "Artículo 10. Comisión Asesora del Flamenco."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title2",
+      "art-11",
+      "Artículo 11. Competencias de las entidades locales anda"
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title3",
+      "art-12",
+      "Artículo 12. Acciones de ordenación y fomento."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title3",
+      "art-13",
+      "Artículo 13. Plan General Estratégico del Flamenco."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title3",
+      "art-14",
+      "Artículo 14. Contenido mínimo."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title4",
+      "art-15",
+      "Artículo 15. Actividades con incidencia en materia de f"
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title4",
+      "art-16",
+      "Artículo 16. Peñas flamencas."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title4",
+      "art-17",
+      "Artículo 17. Comunidades andaluzas en el exterior."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title4",
+      "art-18",
+      "Artículo 18. Colaboración con entidades sin ánimo de lu"
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title4",
+      "art-19",
+      "Artículo 19. Creación, naturaleza y finalidad."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title4",
+      "art-20",
+      "Artículo 20. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title4",
+      "art-21",
+      "Artículo 21. Régimen de funcionamiento y publicidad."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title4",
+      "art-22",
+      "Artículo 22. Colaboración con el Sistema Estadístico y "
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title5",
+      "art-23",
+      "Artículo 23. Presencia del flamenco en el sistema educa"
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title5",
+      "art-24",
+      "Artículo 24. Formación del profesorado."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title5",
+      "art-25",
+      "Artículo 25. El flamenco en el ámbito universitario y e"
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title5",
+      "art-26",
+      "Artículo 26. Reconocimiento de centros."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title6",
+      "art-27",
+      "Artículo 27. Protección."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title6",
+      "art-28",
+      "Artículo 28. Patrimonio inmueble."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title6",
+      "art-29",
+      "Artículo 29. Patrimonio mueble."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title6",
+      "art-30",
+      "Artículo 30. Patrimonio inmaterial."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title6",
+      "art-31",
+      "Artículo 31. Instrumentos de documentación y conocimien"
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title6",
+      "art-32",
+      "Artículo 32. Medidas para el conocimiento y difusión."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title7",
+      "art-33",
+      "Artículo 33. Promoción y colaboración."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title7",
+      "art-34",
+      "Artículo 34. El flamenco en los medios de comunicación "
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title7",
+      "art-35",
+      "Artículo 35. Difusión del flamenco mediante las tecnolo"
     ]
   ],
   "flegt": [
@@ -13109,6 +13391,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title6",
       "art-23",
       "Artículo 23. Competencias de la Generalitat."
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title3",
+      "art-13",
+      "Artículo 13. Acto de dispensación."
+    ],
+    [
+      "BOE-A-2023-13671",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "flexibilizada": [
@@ -13421,6 +13715,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-25",
       "Artículo 25. Cadena de valor del transporte y la movili"
+    ],
+    [
+      "BOE-A-2023-25012",
+      "title2",
+      "art-9",
+      "Artículo 9. Fomento del transporte público."
     ]
   ],
   "flojamente": [
@@ -14309,6 +14609,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-123",
       "Artículo 123. Tarifas."
+    ],
+    [
+      "BOE-A-2023-10346",
+      "title4",
+      "art-9",
+      "Artículo 9. Uso de los símbolos."
     ]
   ],
   "flecha": [
@@ -14515,6 +14821,30 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-6",
       "Artículo 6. Asignaturas que constituyen el currículo."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title1",
+      "art-4",
+      "Artículo 4. Finalidad."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title3",
+      "art-12",
+      "Artículo 12. Acciones de ordenación y fomento."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title3",
+      "art-14",
+      "Artículo 14. Contenido mínimo."
     ]
   ],
   "flauta": [
@@ -15103,6 +15433,24 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-3",
       "Artículo 3. Competencias específicas del título de Grad"
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title3",
+      "art-14",
+      "Artículo 14. Contenido mínimo."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title4",
+      "art-16",
+      "Artículo 16. Peñas flamencas."
     ]
   ],
   "flamencos": [
@@ -15117,6 +15465,42 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-34",
       "Artículo 34. Horario de los establecimientos."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title3",
+      "art-12",
+      "Artículo 12. Acciones de ordenación y fomento."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title3",
+      "art-14",
+      "Artículo 14. Contenido mínimo."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title4",
+      "art-15",
+      "Artículo 15. Actividades con incidencia en materia de f"
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title4",
+      "art-16",
+      "Artículo 16. Peñas flamencas."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title4",
+      "art-17",
+      "Artículo 17. Comunidades andaluzas en el exterior."
     ]
   ],
   "flamencologia": [
@@ -15125,6 +15509,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-3",
       "Artículo 3. Competencias específicas del título de Grad"
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title5",
+      "art-23",
+      "Artículo 23. Presencia del flamenco en el sistema educa"
     ]
   ],
   "fluoranteno": [
@@ -15327,6 +15723,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-92",
       "Artículo 92. De la conciliación de la vida personal, fa"
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-52",
+      "Artículo 52. Adecuación de las estructuras del empleo y"
     ]
   ],
   "flix": [

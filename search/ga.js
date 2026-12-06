@@ -22367,6 +22367,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-10",
       "Artículo 10. Protección del derecho a la salud física y"
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title4",
+      "art-21",
+      "Artículo 21. Fomento de la participación juvenil."
     ]
   ],
   "gases": [
@@ -27047,6 +27053,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-40",
       "Artículo 40. Redes de apoyo a la mujer embarazada."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title3",
+      "art-21",
+      "Artículo 21. Distinciones de calidad."
+    ],
+    [
+      "BOE-A-2023-10134",
+      "title3",
+      "art-16",
+      "Artículo 16. Concepto de viviendas colaborativas de int"
     ]
   ],
   "gaciones": [
@@ -33939,6 +33957,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title8",
       "art-179",
       "Artículo 179. Observatorio de las Mujeres Rurales y del"
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title5",
+      "art-59",
+      "Artículo 59. Sostenibilidad económica y social del sect"
     ]
   ],
   "galleguidad": [
@@ -34201,6 +34225,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-62",
       "Artículo 62."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias de los consejos insulares."
     ]
   ],
   "garantista": [
@@ -34227,6 +34257,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-33",
       "Artículo 33. Garantía de acceso al Sistema Público de S"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-68",
+      "Artículo 68. Principios generales de la actividad admin"
     ]
   ],
   "ganancia": [
@@ -37777,6 +37813,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-5",
       "Artículo 5. Tutela y apoyo institucional."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title4",
+      "art-23",
+      "Artículo 23. Igualdad."
     ]
   ],
   "garantizaba": [
@@ -40933,6 +40975,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-23-quinquies",
       "Artículo 23 quinquies. Normativa aplicable y exacción d"
+    ],
+    [
+      "BOE-A-2023-13763",
+      "title4",
+      "art-35",
+      "Artículo 35. Gestión del cobro de cuotas."
     ]
   ],
   "gatos": [
@@ -41285,6 +41333,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-9",
       "Artículo 9. Uniformidad."
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title4",
+      "art-21",
+      "Artículo 21. Uniformidad."
     ]
   ],
   "garros": [
@@ -42819,6 +42873,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-90",
       "Artículo 90. Naturaleza, sede y régimen jurídico."
+    ],
+    [
+      "BOE-A-2023-23221",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title5",
+      "art-18",
+      "Artículo 18. Divulgación de la memoria histórica."
+    ],
+    [
+      "BOE-A-2023-23218",
+      "title2",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "gamiento": [
@@ -43927,6 +43999,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-24",
       "Artículo 24. Premios a la calidad e innovación en la ge"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title6",
+      "art-115",
+      "Artículo 115. Premios deportivos."
     ]
   ],
   "gays": [

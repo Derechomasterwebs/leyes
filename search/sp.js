@@ -460,5 +460,13 @@ window.BOE_SEARCH_SHARDS["sp"] = {
       "art-99",
       "Artículo 99. Tarifas."
     ]
+  ],
+  "sports": [
+    [
+      "BOE-A-2023-10639",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ]
   ]
 };

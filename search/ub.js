@@ -7551,6 +7551,24 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-20",
       "Artículo 20. Áreas Patrimoniales de interés cultural."
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-85",
+      "Artículo 85. Universidad."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title4",
+      "art-17",
+      "Artículo 17. Comunidades andaluzas en el exterior."
     ]
   ],
   "ubicado": [
@@ -8665,6 +8683,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-41",
       "Artículo 41. Procedimiento de adjudicación de nuevas of"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title11",
+      "art-102",
+      "Artículo 102. Planificación."
+    ],
+    [
+      "BOE-A-2023-10057",
+      "title3",
+      "art-29",
+      "Artículo 29. Centro de Coordinación Operativa."
     ]
   ],
   "ubicar": [
@@ -9123,6 +9153,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-17",
       "Artículo 17. Emplazamiento y entorno de los centros."
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title5",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "ubicara": [
@@ -9335,6 +9371,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-3",
       "Artículo 3. Tipología de centros de carácter residencia"
+    ],
+    [
+      "BOE-A-2023-12668",
+      "title4",
+      "art-51",
+      "Artículo 51. Sede de la Vicepresidencia."
+    ],
+    [
+      "BOE-A-2023-10057",
+      "title2",
+      "art-6",
+      "Artículo 6. Centro de Coordinación de Emergencias 112 d"
     ]
   ],
   "ubicuidad": [

@@ -7159,6 +7159,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-17",
       "Artículo 17. Elementos cuantitativos de la tasa."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-34",
+      "Artículo 34. Adquisición de productos textiles."
     ]
   ],
   "dato": [
@@ -11561,6 +11567,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-9",
       "Artículo 9. Control de la situación patrimonial de los "
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title2",
+      "art-18",
+      "Artículo 18. Non bis in idem."
     ]
   ],
   "dada": [
@@ -12951,6 +12963,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-17",
       "Artículo 17. Consulta pública del Registro insular de c"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-36",
+      "Artículo 36. Servicios de carácter básico de interés ge"
     ]
   ],
   "danoso": [
@@ -14417,6 +14435,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho a la información."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-41",
+      "Artículo 41. Limitaciones a la publicidad dirigida a lo"
     ]
   ],
   "dados": [
@@ -15717,6 +15747,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2024-446",
+      "title2",
+      "art-20",
+      "Artículo 20. Acciones formativas y de apoyo a la formac"
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title6",
+      "art-57",
+      "Artículo 57. Funciones del consejo de administración."
     ]
   ],
   "dacion": [
@@ -17047,6 +17089,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-67",
       "Artículo 67. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title10",
+      "art-145",
+      "Artículo 145. De los derechos y las obligaciones de las"
     ]
   ],
   "danando": [
@@ -19265,6 +19313,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-15",
       "Artículo 15. Proyectos excluidos y exceptuables de la e"
+    ],
+    [
+      "BOE-A-2023-9170",
+      "title1",
+      "art-9",
+      "Artículo 9. Actuaciones de protección social."
     ]
   ],
   "data": [
@@ -19567,6 +19621,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title4",
+      "art-112",
+      "Artículo 112. Acceso abierto a bases de datos."
     ]
   ],
   "daten": [
@@ -19739,6 +19799,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-7",
       "Artículo 7. Excepciones a la exigencia del consentimien"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-38",
+      "Artículo 38. Medidas específicas para el ámbito deporti"
     ]
   ],
   "davis": [
@@ -20281,6 +20347,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-23",
       "Artículo 23. Funciones de la estructura sanitaria públi"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho a la información."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-25",
+      "Artículo 25. Derecho al desarrollo de la competencia di"
     ]
   ],
   "dativos": [
@@ -20409,6 +20487,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-150",
       "Artículo 150. Denuncia."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-35",
+      "Artículo 35. Asamblea de delegados."
     ]
   ],
   "dadiva": [
@@ -20833,6 +20917,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-73",
       "Artículo 73."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-34",
+      "Artículo 34. Acta de la asamblea."
     ]
   ],
   "danarse": [
@@ -21785,6 +21875,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-20",
       "Artículo 20. Líneas de intervención de la Estrategia Va"
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-56",
+      "Artículo 56. Sensibilización y prevención."
     ]
   ],
   "dasometricas": [
@@ -21855,6 +21951,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-110",
       "Artículo 110. Los bienes del patrimonio cultural inmate"
+    ],
+    [
+      "BOE-A-2023-16401",
+      "title3",
+      "art-26",
+      "Artículo 26. Concepto de proyecto o actividad cultural."
     ]
   ],
   "darlas": [

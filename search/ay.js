@@ -3813,6 +3813,30 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-7",
       "Artículo 7. Medidas contra la transfobia."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title7",
+      "art-87",
+      "Artículo 87. Actuaciones de promoción de la salud."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-88",
+      "Artículo 88. Plan individual de protección."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title4",
+      "art-91",
+      "Artículo 91. Principios de actuación."
     ]
   ],
   "ayuntamiento": [
@@ -5275,6 +5299,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-7",
       "Artículo 7. Condiciones generales."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title4",
+      "art-36",
+      "Artículo 36. Cuerpos especiales."
     ]
   ],
   "ayudarse": [
@@ -5359,6 +5389,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title1",
       "art-12",
       "Artículo 12. El profesional de referencia."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-4",
+      "Artículo 4. Fines del Sistema Educativo Vasco."
     ]
   ],
   "ayuden": [
@@ -5805,6 +5841,18 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-14",
       "Artículo 14. Apoyo a familias y personas cuidadoras en "
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-35",
+      "Artículo 35. Medidas específicas en el ámbito educativo"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-43",
+      "Artículo 43. Economía verde y sostenible."
     ]
   ],
   "ayude": [
@@ -6061,6 +6109,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios de actuación de las entidades de"
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title5",
+      "art-50",
+      "Artículo 50. Mapa de Servicios Sociales de la Comunidad"
     ]
   ],
   "ayudarles": [
@@ -6179,6 +6233,18 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title4",
       "art-56",
       "Artículo 56. Turismo marinero."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title1",
+      "art-4",
+      "Artículo 4. Función social y valores de la actividad fí"
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title2",
+      "art-11",
+      "Artículo 11. Derechos de las personas en riesgo de excl"
     ]
   ],
   "ayamonte": [
@@ -6357,6 +6423,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title5",
       "art-46",
       "Artículo 46. Del Tesorero."
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title4",
+      "art-34",
+      "Artículo 34. Usos permitidos en el área de protección a"
     ]
   ],
   "ayudados": [
@@ -6411,6 +6483,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores, fines de la ley y crit"
     ]
   ],
   "ayegui": [

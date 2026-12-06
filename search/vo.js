@@ -12671,6 +12671,42 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-75",
       "Artículo 75. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2024-900",
+      "title3",
+      "art-30",
+      "Artículo 30. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title10",
+      "art-120",
+      "Artículo 120. Prescripción y caducidad."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title5",
+      "art-140",
+      "Artículo 140. Prescripción."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title7",
+      "art-163",
+      "Artículo 163. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title4",
+      "art-54",
+      "Artículo 54. Prescripción y caducidad."
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title4",
+      "art-29",
+      "Artículo 29. Prescripción de las sanciones."
     ]
   ],
   "votado": [
@@ -16513,6 +16549,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-50",
       "Artículo 50. Universidades públicas de Galicia."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de cooperativa."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title1",
+      "art-7",
+      "Artículo 7. Valor ambiental del medio rural."
+    ],
+    [
+      "BOE-A-2023-9097",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios y enfoques."
     ]
   ],
   "volcanicas": [
@@ -17255,6 +17309,36 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-96",
       "Artículo 96. Medidas de bienestar laboral."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title3",
+      "art-30",
+      "Artículo 30. Garantía de gratuidad."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title4",
+      "art-91",
+      "Artículo 91. Principios de actuación."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title6",
+      "art-69",
+      "Artículo 69. Traslado forzoso."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title6",
+      "art-75",
+      "Artículo 75. Atribución temporal de funciones."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title13",
+      "art-124",
+      "Artículo 124. Infracciones graves."
     ]
   ],
   "volado": [
@@ -18053,6 +18137,30 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-20",
       "Artículo 20. Comisión de Impulso del Turismo Sostenible"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title14",
+      "art-202",
+      "Artículo 202. Prescripción."
+    ],
+    [
+      "BOE-A-2023-13671",
+      "title4",
+      "art-16",
+      "Artículo 16. Funcionamiento del consejo de administraci"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title13",
+      "art-130",
+      "Artículo 130. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title14",
+      "art-149",
+      "Artículo 149. Prescripción."
     ]
   ],
   "voluntarios": [
@@ -19871,6 +19979,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title10",
       "art-197",
       "Artículo 197. Constitución y adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-34",
+      "Artículo 34. Derechos de las personas socias."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-117",
+      "Artículo 117. Periodo de prueba para nuevas personas so"
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-33",
+      "Artículo 33. Derecho de voto: atribución y ejercicio."
     ]
   ],
   "votarse": [
@@ -20803,6 +20929,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-56",
       "Artículo 56. Tasas por servicios de los Consejos Regula"
+    ],
+    [
+      "BOE-A-2023-16401",
+      "title3",
+      "art-26",
+      "Artículo 26. Concepto de proyecto o actividad cultural."
     ]
   ],
   "volcanologia": [
@@ -22293,6 +22425,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-95",
       "Artículo 95. Objetivos."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title6",
+      "art-78",
+      "Artículo 78. La evaluación en el Sistema Educativo Vasc"
     ]
   ],
   "vocaciones": [
@@ -23387,6 +23525,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title7",
       "art-28",
       "Artículo 28. Composición."
+    ],
+    [
+      "BOE-A-2023-15467",
+      "title4",
+      "art-32",
+      "Artículo 32. Consejo de Administración."
     ]
   ],
   "voluminosos": [
@@ -24241,6 +24385,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-26",
       "Artículo 26. Obligaciones de la entidad titular del cen"
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "volviesen": [
@@ -25347,6 +25497,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-50",
       "Artículo 50. Criterios de intervención en bienes inmueb"
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title4",
+      "art-49",
+      "Artículo 49. Autorización autonómica para usos en la zo"
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-61",
+      "Artículo 61. Evaluación de la calidad."
     ]
   ],
   "voladizos": [
@@ -25417,6 +25579,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-12",
       "Artículo 12. Condiciones de las zonas de recuperación d"
+    ],
+    [
+      "BOE-A-2023-10057",
+      "title3",
+      "art-21",
+      "Artículo 21. Planes Especiales Autonómicos."
     ]
   ],
   "voluminoso": [
@@ -25837,6 +26005,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-14",
       "Artículo 14. Servidumbre de limitación de actividades."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title14",
+      "art-197",
+      "Artículo 197. Infracciones leves."
     ]
   ],
   "votase": [

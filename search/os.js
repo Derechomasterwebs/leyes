@@ -4563,6 +4563,24 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-18",
       "Artículo 18. Comisión de la Industria y los Espacios Pr"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-40",
+      "Artículo 40. Equipo directivo."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-25",
+      "Artículo 25. Los asociados."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title2",
+      "art-7",
+      "Artículo 7. Personal laboral."
     ]
   ],
   "ostentada": [
@@ -4733,6 +4751,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-15",
       "Artículo 15. Composición."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title6",
+      "art-56",
+      "Artículo 56. Composición del consejo de administración."
+    ],
+    [
+      "BOE-A-2023-13671",
+      "title4",
+      "art-14",
+      "Artículo 14. Composición del consejo de administración."
     ]
   ],
   "ostenta": [
@@ -7199,6 +7229,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-21",
       "Artículo 21. Efectos de la autorización."
+    ],
+    [
+      "BOE-A-2023-10923",
+      "title1",
+      "art-14",
+      "Artículo 14. Devoluciones."
     ]
   ],
   "ostentaria": [
@@ -7301,6 +7337,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title5",
       "art-89",
       "Artículo 89."
+    ],
+    [
+      "BOE-A-2024-900",
+      "title4",
+      "art-36",
+      "Artículo 36. Otros supuestos de iniciación del procedim"
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title5",
+      "art-42",
+      "Artículo 42. Jubilación."
     ]
   ],
   "ostentadas": [
@@ -8071,6 +8119,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title5",
       "art-44",
       "Artículo 44. Órgano de selección."
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title6",
+      "art-47",
+      "Artículo 47. Tribunales calificadores."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title5",
+      "art-50",
+      "Artículo 50. Composición."
     ]
   ],
   "ostentaban": [
@@ -8809,6 +8869,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-16",
       "Artículo 16. Depósito de ADN y pruebas de identificació"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title6",
+      "art-25",
+      "Artículo 25. Identificación genética y banco de ADN de "
     ]
   ],
   "oscuras": [
@@ -9167,6 +9233,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-80",
       "Artículo 80. Otros responsables."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title7",
+      "art-159",
+      "Artículo 159. Responsabilidad por representación."
     ]
   ],
   "osce": [
@@ -10041,6 +10113,66 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-21",
       "Artículo 21. Estadísticas y tratamiento de datos."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title5",
+      "art-44",
+      "Artículo 44. Coordinación, cooperación e interacción en"
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title5",
+      "art-47",
+      "Artículo 47. El Consejo Vasco de Salud Pública."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title6",
+      "art-53",
+      "Artículo 53. Funciones del Instituto Vasco de Salud Púb"
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title7",
+      "art-71",
+      "Artículo 71. La Red de Vigilancia de la Salud Pública."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title7",
+      "art-73",
+      "Artículo 73. Prevención de los problemas de salud."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title7",
+      "art-81",
+      "Artículo 81. La salud en el entorno educativo."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title7",
+      "art-85",
+      "Artículo 85. Actuaciones de otros laboratorios en mater"
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title7",
+      "art-87",
+      "Artículo 87. Actuaciones de promoción de la salud."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title8",
+      "art-93",
+      "Artículo 93. Planificación, gestión y coordinación del "
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-23",
+      "Artículo 23. Obligación de comunicación de riesgos."
     ]
   ],
   "osteomielitis": [

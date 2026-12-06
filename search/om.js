@@ -3045,6 +3045,24 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title10",
       "art-85",
       "Artículo 85. Infracciones leves."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-66",
+      "Artículo 66. Requisitos de independencia."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title7",
+      "art-137",
+      "Artículo 137. Infracciones en materia de información, c"
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title9",
+      "art-97",
+      "Artículo 97. Infracciones graves."
     ]
   ],
   "omitido": [
@@ -4523,6 +4541,18 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title2",
       "art-30",
       "Artículo 30. Procedimiento para el acceso a la informac"
+    ],
+    [
+      "BOE-A-2023-12668",
+      "title6",
+      "art-71",
+      "Artículo 71. Procedimiento de elaboración de los proyec"
+    ],
+    [
+      "BOE-A-2023-12668",
+      "title6",
+      "art-80",
+      "Artículo 80. Procedimiento de elaboración y aprobación."
     ]
   ],
   "omfn": [
@@ -5443,6 +5473,38 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ]
+  ],
+  "omudes": [
+    [
+      "BOE-A-2023-13802",
+      "title2",
+      "art-17",
+      "Artículo 17. Otros espacios de coordinación."
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title3",
+      "art-20",
+      "Artículo 20. Financiación y control."
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title3",
+      "art-24",
+      "Artículo 24. Agentes baleares de cooperación para la tr"
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title3",
+      "art-35",
+      "Artículo 35. Agentes internacionales de cooperación par"
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title3",
+      "art-38",
+      "Artículo 38. Los Organismos multilaterales de desarroll"
     ]
   ]
 };

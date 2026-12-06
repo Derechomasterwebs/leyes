@@ -4389,6 +4389,12 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title4",
       "art-97",
       "Artículo 97. Infracciones leves."
+    ],
+    [
+      "BOE-A-2023-15467",
+      "title5",
+      "art-47",
+      "Artículo 47. Infracciones."
     ]
   ],
   "jove": [
@@ -4451,6 +4457,14 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title2",
       "art-138",
       "Artículo 138. Límites a la contratación de personas tra"
+    ]
+  ],
+  "jota": [
+    [
+      "BOE-A-2023-16401",
+      "title3",
+      "art-26",
+      "Artículo 26. Concepto de proyecto o actividad cultural."
     ]
   ]
 };

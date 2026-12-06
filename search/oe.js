@@ -632,5 +632,13 @@ window.BOE_SEARCH_SHARDS["oe"] = {
       "art-20",
       "Artículo 20. Planificación."
     ]
+  ],
+  "oeko": [
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-34",
+      "Artículo 34. Adquisición de productos textiles."
+    ]
   ]
 };

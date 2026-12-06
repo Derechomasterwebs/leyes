@@ -1659,6 +1659,30 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-24",
       "Artículo 24. Cadena de valor textil."
+    ],
+    [
+      "BOE-A-2023-25012",
+      "title3",
+      "art-14",
+      "Artículo 14. Plan de Movilidad Sostenible de Euskadi."
+    ],
+    [
+      "BOE-A-2023-15467",
+      "title3",
+      "art-25",
+      "Artículo 25. Equipos de protección civil de la Comunida"
+    ],
+    [
+      "BOE-A-2023-13763",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-65",
+      "Artículo 65. Comercio, servicios de proximidad y multis"
     ]
   ],
   "lograr": [
@@ -2953,6 +2977,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-18",
       "Artículo 18. Potestad de inspección."
+    ],
+    [
+      "BOE-A-2023-25012",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "localizada": [
@@ -8155,6 +8191,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-111",
       "Artículo 111. La Certificación Gallega de Excelencia en"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title5",
+      "art-69",
+      "Artículo 69. Estatutos."
     ]
   ],
   "localizara": [
@@ -8423,6 +8465,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-20",
       "Artículo 20. Deberes respecto a las personas que puedan"
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-29",
+      "Artículo 29. Eficiencia energética de las edificaciones"
     ]
   ],
   "logicos": [
@@ -8623,6 +8677,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-900",
+      "title2",
+      "art-12",
+      "Artículo 12. Alcance de la actividad de investigación."
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title3",
+      "art-37",
+      "Artículo 37. Acuerdo de iniciación."
     ]
   ],
   "logico": [
@@ -9929,6 +9995,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-10",
       "Artículo 10. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title3",
+      "art-58",
+      "Artículo 58. Planificación de actuaciones, recursos y e"
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-92",
+      "Artículo 92. Acuerdo de disolución."
     ]
   ],
   "lograrlos": [
@@ -10027,6 +10105,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title7",
       "art-168-bis",
       "Artículo 168 bis. Supervisión continua."
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title3",
+      "art-27",
+      "Artículo 27. Los planes especiales de las playas."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-88",
+      "Artículo 88. Plan individual de protección."
     ]
   ],
   "logro": [
@@ -11417,6 +11507,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-54",
       "Artículo 54. T3: Tasa a las mercancías."
+    ],
+    [
+      "BOE-A-2023-15467",
+      "title3",
+      "art-27",
+      "Artículo 27. Centro de Coordinación Municipal."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title4",
+      "art-35",
+      "Artículo 35. Cuerpos generales."
     ]
   ],
   "localizarse": [
@@ -11569,6 +11671,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-18",
       "Artículo 18. Características básicas de las residencias"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title6",
+      "art-22",
+      "Artículo 22. Mapa de localización de restos."
     ]
   ],
   "lonjas": [
@@ -12515,6 +12623,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-62",
       "Artículo 62. Programa específico de apoyo."
+    ],
+    [
+      "BOE-A-2023-26637",
+      "title3",
+      "art-32",
+      "Artículo 32. Faltas graves."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-45",
+      "Artículo 45. Sector forestal."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-46",
+      "Artículo 46. Agroindustria."
     ]
   ],
   "localizadas": [
@@ -12907,6 +13033,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-53",
       "Artículo 53. Autorizaciones en los bienes inmuebles de "
+    ],
+    [
+      "BOE-A-2023-26637",
+      "title3",
+      "art-32",
+      "Artículo 32. Faltas graves."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title6",
+      "art-20",
+      "Artículo 20. Recuperación de personas desaparecidas dur"
+    ],
+    [
+      "BOE-A-2023-11946",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "logra": [
@@ -15645,6 +15789,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-59",
       "Artículo 59. Planeamiento urbanístico y patrimonio cult"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title6",
+      "art-22",
+      "Artículo 22. Mapa de localización de restos."
     ]
   ],
   "lograre": [
@@ -15943,6 +16093,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-37",
       "Artículo 37. Sistemas de responsabilidad ampliada del p"
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title6",
+      "art-70",
+      "Artículo 70. Redistribución forzosa."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title6",
+      "art-71",
+      "Artículo 71. Movilidad forzosa."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-28",
+      "Artículo 28. Actividades culturales."
     ]
   ],
   "longitudinal": [
@@ -16511,6 +16679,36 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-4",
+      "Artículo 4. Fines del Sistema Educativo Vasco."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-58",
+      "Artículo 58. El Consejo de la Escuela Pública Vasca."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-19",
+      "Artículo 19. Derecho a la educación y a la atención edu"
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-81",
+      "Artículo 81. Comité de igualdad."
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title2",
+      "art-29",
+      "Artículo 29. Programas de mentoría en las asociaciones."
     ]
   ],
   "locomocion": [
@@ -17977,6 +18175,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title10",
       "art-137",
       "Artículo 137. Solución extrajudicial de conflictos cole"
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title3",
+      "art-23",
+      "Artículo 23. Transparencia, rendición de cuentas y eval"
     ]
   ],
   "lograse": [
@@ -19133,6 +19337,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-17",
       "Artículo 17. Emplazamiento y entorno de los centros."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title3",
+      "art-10",
+      "Artículo 10. Puesta en conocimiento por indicios de la "
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title6",
+      "art-22",
+      "Artículo 22. Mapa de localización de restos."
     ]
   ],
   "lo3": [
@@ -19911,6 +20127,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-81",
       "Artículo 81. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-122",
+      "Artículo 122. Derecho de las personas adoptadas a conoc"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title7",
+      "art-139",
+      "Artículo 139. Infracciones en materia de contratos con "
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-79",
+      "Artículo 79. Medidas de apoyo para el acceso de las muj"
     ]
   ],
   "logo": [
@@ -21303,6 +21537,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-43",
+      "Artículo 43. Economía verde y sostenible."
     ]
   ],
   "locomotores": [
@@ -22191,6 +22431,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-11",
       "Artículo 11. Criterios generales de publicación."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-113",
+      "Artículo 113. Entregas voluntarias para la adopción."
     ]
   ],
   "lonas": [
@@ -22249,6 +22495,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title7",
       "art-93",
       "Artículo 93. Reestructuración de la propiedad de polígo"
+    ],
+    [
+      "BOE-A-2023-15467",
+      "title2",
+      "art-10",
+      "Artículo 10. Instrumentos de anticipación y prevención."
     ]
   ],
   "logias": [
@@ -22287,6 +22539,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición de víctimas canarias."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title1",
+      "art-4",
+      "Artículo 4. Personas destinatarias."
     ]
   ],
   "localizase": [
@@ -22415,6 +22673,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title3",
+      "art-32",
+      "Artículo 32. Medidas provisionales o cautelares."
     ]
   ],
   "localizables": [
@@ -22779,6 +23043,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-10057",
+      "title3",
+      "art-13",
+      "Artículo 13. Mapa de Riesgos de Protección Civil de la "
     ]
   ],
   "localizaron": [
@@ -24275,6 +24545,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-33",
       "Artículo 33. Tramitación."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-122",
+      "Artículo 122. Derecho de las personas adoptadas a conoc"
     ]
   ],
   "losconsignatarios": [

@@ -5347,6 +5347,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-182",
       "Artículo 182. Hecho imponible."
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title6",
+      "art-43",
+      "Artículo 43. Principios y competencias en la selección."
     ]
   ],
   "bolsa": [
@@ -9999,6 +10005,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-47",
       "Artículo 47. Sector agroforestal, ganadero y pesquero."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-31",
+      "Artículo 31. Compra pública responsable de productos fo"
     ]
   ],
   "botanica": [
@@ -11759,6 +11771,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-58",
       "Artículo 58. Planes Generales Municipales."
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title6",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "bonificara": [
@@ -12949,6 +12967,42 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-54",
       "Artículo 54. Dispensación de medicamentos veterinarios."
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title2",
+      "art-7",
+      "Artículo 7. Incompatibilidades profesionales."
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title3",
+      "art-12",
+      "Artículo 12. Adquisición, custodia y conservación de me"
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title3",
+      "art-13",
+      "Artículo 13. Acto de dispensación."
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title3",
+      "art-32",
+      "Artículo 32. Requisitos básicos de los botiquines farma"
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title3",
+      "art-33",
+      "Artículo 33. Cierre de botiquines farmacéuticos."
     ]
   ],
   "bocas": [
@@ -13577,6 +13631,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-56",
       "Artículo 56. T5: Tasa a embarcaciones deportivas y de r"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title7",
+      "art-97",
+      "Artículo 97. Bonificaciones para el acceso a determinad"
     ]
   ],
   "bomberos": [
@@ -15075,6 +15135,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-63",
       "Artículo 63. Tasa por ocupación privativa."
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title5",
+      "art-56",
+      "Artículo 56. Red de sendas litorales."
     ]
   ],
   "bombas": [
@@ -20903,6 +20969,30 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-31",
       "Artículo 31. Botiquín farmacéutico excepcional de carác"
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title3",
+      "art-18",
+      "Artículo 18. Farmacéuticos de las oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title3",
+      "art-32",
+      "Artículo 32. Requisitos básicos de los botiquines farma"
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title3",
+      "art-33",
+      "Artículo 33. Cierre de botiquines farmacéuticos."
     ]
   ],
   "borrado": [
@@ -22349,6 +22439,36 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-156-7",
       "Artículo 156 noveno. Tarifas."
+    ],
+    [
+      "BOE-A-2023-26637",
+      "title2",
+      "art-15",
+      "Artículo 15. Personal."
+    ],
+    [
+      "BOE-A-2023-26637",
+      "title3",
+      "art-23",
+      "Artículo 23. Grupos de clasificación."
+    ],
+    [
+      "BOE-A-2023-26637",
+      "title3",
+      "art-24",
+      "Artículo 24. Ingreso."
+    ],
+    [
+      "BOE-A-2023-26637",
+      "title3",
+      "art-27",
+      "Artículo 27. Medidas en favor de la igualdad."
+    ],
+    [
+      "BOE-A-2023-26637",
+      "title4",
+      "art-34",
+      "Artículo 34. Personal de empresa."
     ]
   ],
   "bompus": [
@@ -23097,6 +23217,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-4",
       "Artículo 4. Determinación de las víctimas."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title1",
+      "art-4",
+      "Artículo 4. Personas destinatarias."
     ]
   ],
   "bonifican": [
@@ -23179,6 +23305,36 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2023-26637",
+      "title2",
+      "art-15",
+      "Artículo 15. Personal."
+    ],
+    [
+      "BOE-A-2023-26637",
+      "title3",
+      "art-23",
+      "Artículo 23. Grupos de clasificación."
+    ],
+    [
+      "BOE-A-2023-26637",
+      "title3",
+      "art-24",
+      "Artículo 24. Ingreso."
+    ],
+    [
+      "BOE-A-2023-26637",
+      "title3",
+      "art-27",
+      "Artículo 27. Medidas en favor de la igualdad."
+    ],
+    [
+      "BOE-A-2023-26637",
+      "title4",
+      "art-34",
+      "Artículo 34. Personal de empresa."
     ]
   ],
   "bomberas": [
@@ -23187,6 +23343,36 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-52",
       "Artículo 52."
+    ],
+    [
+      "BOE-A-2023-26637",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-26637",
+      "title2",
+      "art-9",
+      "Artículo 9. Comisión Interinstitucional para los Servic"
+    ],
+    [
+      "BOE-A-2023-26637",
+      "title2",
+      "art-13",
+      "Artículo 13. Mecanismos de cooperación."
+    ],
+    [
+      "BOE-A-2023-26637",
+      "title2",
+      "art-14",
+      "Artículo 14. Organización."
+    ],
+    [
+      "BOE-A-2023-26637",
+      "title4",
+      "art-35",
+      "Artículo 35. Actuación del personal de empresa."
     ]
   ],
   "botica": [
@@ -23403,6 +23589,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-16",
       "Artículo 16. Plazos."
+    ],
+    [
+      "BOE-A-2023-13763",
+      "title3",
+      "art-12",
+      "Artículo 12. Información pública y ratificación."
+    ],
+    [
+      "BOE-A-2023-13763",
+      "title3",
+      "art-13",
+      "Artículo 13. Autorización y constitución."
     ]
   ],
   "bob": [
@@ -23621,6 +23819,14 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-9",
       "Artículo 9. Artes prohibidas."
+    ]
+  ],
+  "boy": [
+    [
+      "BOE-A-2023-10346",
+      "title4",
+      "art-8",
+      "Artículo 8. Terminología."
     ]
   ]
 };

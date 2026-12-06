@@ -8099,6 +8099,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-49",
       "Artículo 49. Criterios de intervención en los Bienes de"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-127",
+      "Artículo 127. Niños víctimas de delitos."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-41",
+      "Artículo 41. Medidas de igualdad."
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title2",
+      "art-4",
+      "Artículo 4. Tipicidad."
     ]
   ],
   "evaluara": [
@@ -13937,6 +13955,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-36",
       "Artículo 36. Beneficios de los deportistas de alto nive"
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title3",
+      "art-14",
+      "Artículo 14. Derecho de acceso al entorno de las person"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title10",
+      "art-99",
+      "Artículo 99. Beneficios de las deportistas y los deport"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title10",
+      "art-101",
+      "Artículo 101. Condiciones de empleo."
     ]
   ],
   "evidencia": [
@@ -15639,6 +15675,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-7",
       "Artículo 7. Medidas contra la transfobia."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title6",
+      "art-80",
+      "Artículo 80. Ámbitos de los procesos de evaluación educ"
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title3",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "evaluaciones": [
@@ -18295,6 +18343,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-9",
       "Artículo 9. Limitaciones del derecho de acceso al entor"
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title3",
+      "art-20",
+      "Artículo 20. Limitaciones y exclusiones del derecho de "
     ]
   ],
   "evaluen": [
@@ -18591,6 +18645,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-32",
       "Artículo 32. Principios del sistema de selección."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-78",
+      "Artículo 78. Medidas para favorecer la calidad de vida "
     ]
   ],
   "evaluarse": [
@@ -19573,6 +19633,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-28",
       "Artículo 28. Plazo."
+    ],
+    [
+      "BOE-A-2023-13801",
+      "title4",
+      "art-12",
+      "Artículo 12. El Consejo de las Illes Balears en el Exte"
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title3",
+      "art-41",
+      "Artículo 41. Reducción y prórroga de plazos."
     ]
   ],
   "evaluadas": [
@@ -20127,6 +20199,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-54",
       "Artículo 54. Corporación Radio y Televisión de Galicia."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title6",
+      "art-75",
+      "Artículo 75. Innovación educativa."
     ]
   ],
   "evaluables": [
@@ -20489,6 +20567,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación de la ley."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-47",
+      "Artículo 47. El capital social."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-61",
+      "Artículo 61. Prestaciones económicas."
     ]
   ],
   "evacuados": [
@@ -20863,6 +20953,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-15",
       "Artículo 15. Otras disposiciones."
+    ],
+    [
+      "BOE-A-2024-900",
+      "title2",
+      "art-7",
+      "Artículo 7. Transparencia."
     ]
   ],
   "evacuara": [
@@ -21033,6 +21129,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-14",
       "Artículo 14. Procedimiento de modificación."
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title5",
+      "art-42",
+      "Artículo 42. Criterios para la aprobación del plan."
     ]
   ],
   "evidente": [
@@ -21743,6 +21845,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-16",
       "Artículo 16. Unidad Especializada de Atención a la Tran"
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones esenciales del Sistema de Salud P"
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title1",
+      "art-5",
+      "Artículo 5. Derechos de los usuarios."
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title3",
+      "art-13",
+      "Artículo 13. Acto de dispensación."
+    ],
+    [
+      "BOE-A-2023-10057",
+      "title1",
+      "art-5",
+      "Artículo 5. Deberes en materia de protección civil."
     ]
   ],
   "evaporada": [
@@ -25023,6 +25149,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-94",
       "Artículo 94. Premios Espacios Productivos de Andalucía."
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title1",
+      "art-4",
+      "Artículo 4. Transversalidad de género."
     ]
   ],
   "evitable": [
@@ -26061,6 +26193,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-70",
       "Artículo 70. La prevención de los problemas de salud."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title7",
+      "art-74",
+      "Artículo 74. Actuaciones de prevención frente a problem"
     ]
   ],
   "evidencien": [
@@ -26189,6 +26327,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-94-bis",
       "Artículo 94 bis. Procedimiento abreviado para los proye"
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-71",
+      "Artículo 71. Modificación de medios adscritos al contra"
     ]
   ],
   "evasivas": [
@@ -26975,6 +27119,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-47",
       "Artículo 47. Multas coercitivas y ejecución subsidiaria"
+    ],
+    [
+      "BOE-A-2023-15467",
+      "title1",
+      "art-2",
+      "Artículo 2. Acción pública en materia de protección civ"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title3",
+      "art-61",
+      "Artículo 61. Promoción de los derechos de la infancia y"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-18",
+      "Artículo 18. Evitación del despilfarro alimentario."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title7",
+      "art-148",
+      "Artículo 148. Sanción accesoria de publicidad."
     ]
   ],
   "evacuen": [
@@ -27433,6 +27601,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-102",
       "Artículo 102. La evaluación de las actividades de salud"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title6",
+      "art-85",
+      "Artículo 85. Colaboración en la actividad evaluadora y "
+    ],
+    [
+      "BOE-A-2024-901",
+      "title6",
+      "art-86",
+      "Artículo 86. Código de conducta profesional."
     ]
   ],
   "evaluadores": [
@@ -28525,6 +28705,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-7",
       "Artículo 7. Técnicas de fiscalización."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title4",
+      "art-28",
+      "Artículo 28. Competencias profesionales."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title3",
+      "art-58",
+      "Artículo 58. Planificación de actuaciones, recursos y e"
     ]
   ],
   "evacue": [
@@ -29227,6 +29419,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-68",
       "Artículo 68. El Plan de convivencia."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-48",
+      "Artículo 48. Espacios rurales de actividad económica y "
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title4",
+      "art-20",
+      "Artículo 20. Evaluación previa del impacto en función d"
     ]
   ],
   "evaluadoras": [
@@ -29343,6 +29547,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación y contenido de las bases regulad"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title6",
+      "art-85",
+      "Artículo 85. Colaboración en la actividad evaluadora y "
     ]
   ],
   "evocaciones": [
@@ -30003,6 +30213,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-3",
       "Artículo 3. Cooperación interadministrativa."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-104",
+      "Artículo 104. Principios de actuación de los centros."
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title3",
+      "art-32",
+      "Artículo 32. Los medios de comunicación."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title7",
+      "art-75",
+      "Artículo 75. Programas y actividades de actividad físic"
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-48",
+      "Artículo 48. Salud."
     ]
   ],
   "eventualidad": [
@@ -30975,6 +31209,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title9",
       "art-123",
       "Artículo 123. Faltas graves."
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title7",
+      "art-77",
+      "Artículo 77. Faltas disciplinarias."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title9",
+      "art-142",
+      "Artículo 142. Faltas disciplinarias."
     ]
   ],
   "evalua": [
@@ -31265,6 +31511,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-58",
       "Artículo 58. Control por parte de la autoridad audiovis"
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "evisceracion": [
@@ -31611,6 +31863,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-121",
       "Artículo 121. Infracciones leves."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title7",
+      "art-74",
+      "Artículo 74. Actuaciones de prevención frente a problem"
     ]
   ],
   "evacuo": [
@@ -31651,6 +31915,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-40",
       "Artículo 40. Calidad en los centros de carácter residen"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-31",
+      "Artículo 31. Prevención."
     ]
   ],
   "evitarle": [
@@ -32067,6 +32337,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-8",
       "Artículo 8. Plan integral de sensibilización y prevenci"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-11",
+      "Artículo 11. Derecho a ser informado, oído y escuchado."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-21",
+      "Artículo 21. Derecho a la participación."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-67",
+      "Artículo 67. Respeto a la vida familiar como ámbito ade"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-88",
+      "Artículo 88. Plan individual de protección."
     ]
   ],
   "evolucionen": [
@@ -32379,6 +32673,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho a la información."
     ]
   ],
   "evitandose": [
@@ -32775,6 +33075,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-43",
       "Artículo 43. Derecho de acceso a la cultura."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title6",
+      "art-77",
+      "Artículo 77. Prospectiva."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-22",
+      "Artículo 22. Derecho a la cultura."
     ]
   ],
   "evacua": [
@@ -32961,6 +33273,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-70",
       "Artículo 70. Capital social."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-84",
+      "Artículo 84. Capital social."
     ]
   ],
   "evidenciando": [
@@ -33145,6 +33463,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-16",
       "Artículo 16. Suspensión de la condición de perro de asi"
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title2",
+      "art-4",
+      "Artículo 4. Clasificación de los perros de asistencia."
     ]
   ],
   "evaluandose": [

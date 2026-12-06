@@ -7324,5 +7324,13 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "art-31",
       "Artículo 31."
     ]
+  ],
+  "airada": [
+    [
+      "BOE-A-2023-13669",
+      "title12",
+      "art-160",
+      "Artículo 160. Infracciones muy graves."
+    ]
   ]
 };

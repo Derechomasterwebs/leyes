@@ -17805,6 +17805,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-23",
       "Artículo 23. Infracciones en relación con la actividad "
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title8",
+      "art-68",
+      "Artículo 68. Tipos de infracciones."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title9",
+      "art-142",
+      "Artículo 142. Faltas disciplinarias."
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title3",
+      "art-32",
+      "Artículo 32. Medidas provisionales o cautelares."
     ]
   ],
   "obstaculizar": [
@@ -28817,6 +28835,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-6",
       "Artículo 6. Reconocimiento oficial de la condición de t"
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title6",
+      "art-33-sexies",
+      "Artículo 33 sexies. Reconocimiento de la función del di"
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title6",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "obran": [
@@ -30143,6 +30173,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-73",
       "Artículo 73. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title14",
+      "art-201",
+      "Artículo 201. Criterios para la graduación de las sanci"
     ]
   ],
   "obtenga": [
@@ -32711,6 +32753,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-65",
       "Artículo 65. Actas de inspección."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title4",
+      "art-147",
+      "Artículo 147. Constitución, inscripción y régimen juríd"
     ]
   ],
   "obrantes": [
@@ -36711,6 +36759,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-72",
       "Artículo 72. Escrituras de cancelación hipotecaria."
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title5",
+      "art-48",
+      "Artículo 48. Plan Director de Servicios Sociales de la "
     ]
   ],
   "objetividad": [
@@ -42953,6 +43007,42 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-5",
       "Artículo 5. Participación."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title7",
+      "art-74",
+      "Artículo 74. Actuaciones de prevención frente a problem"
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-52",
+      "Artículo 52. Transmisión de las aportaciones."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title6",
+      "art-125",
+      "Artículo 125. Modalidades de actuación y su documentaci"
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title4",
+      "art-31",
+      "Artículo 31. Deberes de los profesionales."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title13",
+      "art-188",
+      "Artículo 188. Facultades."
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title2",
+      "art-16",
+      "Artículo 16. Concurso de normas."
     ]
   ],
   "obsta": [
@@ -43195,6 +43285,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-10",
       "Artículo 10. Derechos de las personas en situaciones de"
+    ],
+    [
+      "BOE-A-2023-11946",
+      "title2",
+      "art-5",
+      "Artículo 5. Tipos de explotación familiar agraria."
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title3",
+      "art-48",
+      "Artículo 48. Renuncia y desistimiento por las personas "
     ]
   ],
   "objetiva": [
@@ -45631,6 +45733,36 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-28",
       "Artículo 28. Decisiones del Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-7",
+      "Artículo 7. Secciones."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-50",
+      "Artículo 50. Asamblea general."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-27",
+      "Artículo 27. Composición y competencias."
+    ],
+    [
+      "BOE-A-2023-12668",
+      "title3",
+      "art-37",
+      "Artículo 37. Decisiones del Consejo de Gobierno."
     ]
   ],
   "observado": [
@@ -46239,6 +46371,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-162",
       "Artículo 162. Solución extrajudicial de conflictos cole"
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-61",
+      "Artículo 61. Prestaciones económicas."
     ]
   ],
   "obren": [
@@ -47743,6 +47881,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-23",
       "Artículo 23. Infracciones en relación con la actividad "
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title4",
+      "art-30",
+      "Artículo 30. Derechos de los profesionales."
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos y obligaciones de los farmacéutico"
     ]
   ],
   "obligarse": [
@@ -48135,6 +48285,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-9",
       "Artículo 9. Naturaleza y adscripción."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-78",
+      "Artículo 78. Conflicto de intereses."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-27",
+      "Artículo 27. Composición y competencias."
     ]
   ],
   "objeciones": [
@@ -51029,6 +51191,30 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-12",
       "Artículo 12. Circunstancias impeditivas para la obtenci"
+    ],
+    [
+      "BOE-A-2024-446",
+      "title2",
+      "art-8",
+      "Artículo 8. Reconocimiento institucional."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-16",
+      "Artículo 16. Sociedad cooperativa en constitución."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title12",
+      "art-164",
+      "Artículo 164. Sanciones por infracciones graves."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-29",
+      "Artículo 29. Eficiencia energética de las edificaciones"
     ]
   ],
   "obtuviese": [
@@ -54041,6 +54227,30 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-59",
       "Artículo 59. Facultades del personal inspector."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-26",
+      "Artículo 26. Actos de inscripción obligatoria."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title12",
+      "art-160",
+      "Artículo 160. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title13",
+      "art-123",
+      "Artículo 123. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title14",
+      "art-142",
+      "Artículo 142. Infracciones muy graves."
     ]
   ],
   "observen": [
@@ -54733,6 +54943,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-9",
       "Artículo 9. Cooperación y acción ciudadana."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-32",
+      "Artículo 32. Adopción de acuerdos."
     ]
   ],
   "obre": [
@@ -55805,6 +56021,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-102",
       "Artículo 102. Clasificación y normativa aplicable."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-101",
+      "Artículo 101. Clasificación: carácter y régimen jurídic"
     ]
   ],
   "observadas": [
@@ -58153,6 +58375,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-21",
       "Artículo 21. Autorización de nuevas oficinas de farmaci"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho a la protección de la salud y a la"
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title3",
+      "art-84",
+      "Artículo 84. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-28",
+      "Artículo 28. Actividades culturales."
     ]
   ],
   "obrase": [
@@ -58501,6 +58741,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-154",
       "Artículo 154. Provisión de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2023-16401",
+      "title2",
+      "art-4",
+      "Artículo 4. Pérdida del régimen tributario especial."
     ]
   ],
   "obligara": [
@@ -59923,6 +60169,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-47",
       "Artículo 47. Multas coercitivas y ejecución subsidiaria"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-37",
+      "Artículo 37. Planificación estratégica y contrato progr"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho a la protección de la salud y a la"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title15",
+      "art-160",
+      "Artículo 160. Sumisión voluntaria."
     ]
   ],
   "observaren": [
@@ -60883,6 +61147,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-15",
       "Artículo 15. Aplicación de los principios de sostenibil"
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title5",
+      "art-47",
+      "Artículo 47. Especiales medidas de preservación del pat"
     ]
   ],
   "obliterados": [
@@ -61585,6 +61855,30 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-73",
       "Artículo 73. Tipos de medidas cautelares."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-30",
+      "Artículo 30. Personas asociadas."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-53",
+      "Artículo 53. Convocatoria."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-27",
+      "Artículo 27. Reducción y medición de la huella de carbo"
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title4",
+      "art-25",
+      "Artículo 25. Clasificación de las infracciones."
     ]
   ],
   "obstaculicen": [
@@ -62207,6 +62501,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "articulo-sexto-vigencia-del-reconocimiento",
       "Artículo sexto. Vigencia del reconocimiento."
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title6",
+      "art-49",
+      "Artículo 49. Requisitos."
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title6",
+      "art-53",
+      "Artículo 53. Requisitos."
     ]
   ],
   "obteniendo": [
@@ -63011,6 +63317,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-65",
       "Artículo 65. Definición."
+    ],
+    [
+      "BOE-A-2023-26637",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios de actuación."
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title7",
+      "art-77",
+      "Artículo 77. Faltas disciplinarias."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title9",
+      "art-142",
+      "Artículo 142. Faltas disciplinarias."
     ]
   ],
   "obtuviere": [
@@ -63249,6 +63573,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-54",
       "Artículo 54."
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title6",
+      "art-33-sexies",
+      "Artículo 33 sexies. Reconocimiento de la función del di"
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title6",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "obtuvieran": [
@@ -63757,6 +64093,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-48",
       "Artículo 48. Extinción, remate, vigilancia, investigaci"
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title6",
+      "art-50",
+      "Artículo 50. Personal funcionario en prácticas."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-13",
+      "Artículo 13. Inscripción."
     ]
   ],
   "obstaculizado": [
@@ -63849,6 +64197,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title9",
       "art-164",
       "Artículo 164. Personas responsables."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "obsoletas": [
@@ -63989,6 +64343,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-10",
       "Artículo 10. Planes generales de inversión."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-54",
+      "Artículo 54. Promoción de la innovación."
     ]
   ],
   "obesidad": [
@@ -64141,6 +64501,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-70",
       "Artículo 70. La prevención de los problemas de salud."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-18",
+      "Artículo 18. Promoción de hábitos de vida y alimentació"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-71",
+      "Artículo 71. Actuaciones de prevención."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores, fines de la ley y crit"
     ]
   ],
   "obrado": [
@@ -64855,6 +65233,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-103",
       "Artículo 103. Cesión global de activos y pasivos."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-55",
+      "Artículo 55. Otros medios de financiación."
     ]
   ],
   "obraran": [
@@ -64997,6 +65381,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-30",
       "Artículo 30. Suspensión o baja obligatoria de la person"
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title9",
+      "art-104",
+      "Artículo 104. Criterios de graduación de las sanciones."
     ]
   ],
   "obtenciones": [
@@ -65565,6 +65955,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-52",
       "Artículo 52. Reducción del desperdicio alimentario."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title1",
+      "art-6",
+      "Artículo 6. Secciones."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-103",
+      "Artículo 103. Trabajo asalariado y trabajo societario."
+    ],
+    [
+      "BOE-A-2023-11946",
+      "title3",
+      "art-17",
+      "Artículo 17. Procedimiento para la Declaración de Zona "
     ]
   ],
   "obtienen": [
@@ -66449,6 +66857,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-13763",
+      "title4",
+      "art-37",
+      "Artículo 37. Presupuesto/generalidades."
     ]
   ],
   "obrante": [
@@ -67097,6 +67511,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title11",
       "art-80",
       "Artículo 80. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title4",
+      "art-33",
+      "Artículo 33. Miembros observadores."
     ]
   ],
   "obste": [
@@ -67147,6 +67567,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-23",
       "Artículo 23. Consentimiento."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title6",
+      "art-23",
+      "Artículo 23. Localización, exhumación e identificación "
     ]
   ],
   "observe": [
@@ -67917,6 +68343,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-16",
       "Artículo 16. Obligaciones de las organizaciones del Ter"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-109",
+      "Artículo 109. Vigilancia."
     ]
   ],
   "obtendria": [
@@ -68419,6 +68851,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-36",
       "Artículo 36. Efectos de la condición de espacio industr"
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title5",
+      "art-40",
+      "Artículo 40. Metodología de trabajo transversal y fases"
     ]
   ],
   "obice": [
@@ -68629,6 +69067,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-9",
       "Artículo 9. Ámbito de aplicación de la evaluación ambie"
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title4",
+      "art-26",
+      "Artículo 26. Análisis de los puestos de trabajo."
     ]
   ],
   "obligarle": [
@@ -68785,6 +69229,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-73",
       "Artículo 73. Abandono de barcos, vehículos y otros ense"
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores de la contratación públ"
     ]
   ],
   "obstruir": [
@@ -69249,6 +69699,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-59",
       "Artículo 59. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title9",
+      "art-97",
+      "Artículo 97. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title6",
+      "art-77",
+      "Artículo 77. Infracciones."
     ]
   ],
   "observadora": [
@@ -69373,6 +69835,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-70",
       "Artículo 70. La prevención de los problemas de salud."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title7",
+      "art-74",
+      "Artículo 74. Actuaciones de prevención frente a problem"
     ]
   ],
   "obstetricia": [
@@ -69497,6 +69965,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-59-bis",
       "Artículo 59 bis. Derechos generales y ámbito de aplicac"
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-54",
+      "Artículo 54. Definición, tipología y principios."
     ]
   ],
   "obtentor": [
@@ -70395,6 +70869,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho a la protección de la salud y a la"
     ]
   ],
   "objetores": [
@@ -71407,6 +71887,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-13",
       "Artículo 13. Reconocimiento."
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title2",
+      "art-7",
+      "Artículo 7. Reconocimiento de la condición de perro de "
     ]
   ],
   "obligacionista": [
@@ -71971,6 +72457,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-102",
       "Artículo 102. Omisiones."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title4",
+      "art-116",
+      "Artículo 116. Contenido y efectos del informe de superv"
     ]
   ],
   "obsequie": [
@@ -72435,6 +72927,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title4",
+      "art-33",
+      "Artículo 33. Miembros observadores."
     ]
   ],
   "obligatario": [
@@ -72983,6 +73481,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-84",
       "Artículo 84. Deberes."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-45",
+      "Artículo 45. Deberes de los niños."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title10",
+      "art-145",
+      "Artículo 145. De los derechos y las obligaciones de las"
     ]
   ],
   "obstruyan": [
@@ -73921,6 +74431,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-49",
       "Artículo 49. Deberes de las personas administradoras."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-75",
+      "Artículo 75. Deberes de los miembros del consejo rector"
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-76",
+      "Artículo 76. Responsabilidad."
     ]
   ],
   "observable": [
@@ -74523,6 +75045,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-78",
       "Artículo 78. Reconversión y cambio de uso a residencial"
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title6",
+      "art-57",
+      "Artículo 57."
     ]
   ],
   "obstaculizarlas": [
@@ -74895,6 +75423,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-94-bis",
       "Artículo 94 bis. Procedimiento abreviado para los proye"
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "obstruirlas": [
@@ -74919,6 +75453,44 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-68",
       "Artículo 68. Contenidos sexistas difundidos a través de"
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ]
+  ],
+  "obedecido": [
+    [
+      "BOE-A-2023-23219",
+      "title5",
+      "art-44",
+      "Artículo 44."
+    ]
+  ],
+  "obstruccionistas": [
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-32",
+      "Artículo 32. Adopción de acuerdos."
+    ]
+  ],
+  "obscenas": [
+    [
+      "BOE-A-2023-13669",
+      "title14",
+      "art-197",
+      "Artículo 197. Infracciones leves."
+    ]
+  ],
+  "oberaxe": [
+    [
+      "BOE-A-2023-10922",
+      "title2",
+      "art-20",
+      "Artículo 20. Medidas en el ámbito de la comunicación y "
     ]
   ]
 };

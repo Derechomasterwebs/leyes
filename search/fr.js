@@ -4779,6 +4779,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-12",
       "Artículo 12. Contratación pública de productos clave."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-18",
+      "Artículo 18. Promoción de hábitos de vida y alimentació"
+    ],
+    [
+      "BOE-A-2023-11946",
+      "title5",
+      "art-31",
+      "Artículo 31. Priorización en contratos de suministros."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-33",
+      "Artículo 33. Fomento de la alimentación sostenible."
     ]
   ],
   "frontera": [
@@ -7799,6 +7817,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title3",
+      "art-39",
+      "Artículo 39. Propuesta de instrucción, resolución direc"
     ]
   ],
   "fraccionaria": [
@@ -8585,6 +8609,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-88",
       "Artículo 88. Sanciones."
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title9",
+      "art-94",
+      "Artículo 94. Sujetos responsables."
     ]
   ],
   "francas": [
@@ -9419,6 +9449,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios generales de ordenación."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title7",
+      "art-147",
+      "Artículo 147. Sanción accesoria de decomiso de mercancí"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title13",
+      "art-123",
+      "Artículo 123. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title14",
+      "art-142",
+      "Artículo 142. Infracciones muy graves."
     ]
   ],
   "fraudes": [
@@ -9709,6 +9757,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores de la actividad de jueg"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-53",
+      "Artículo 53. Campañas específicas de información."
     ]
   ],
   "frecuencia": [
@@ -11873,6 +11927,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-11",
       "Artículo 11. Protocolos de fomento de la integridad."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title4",
+      "art-115",
+      "Artículo 115. Informe de supervisión."
     ]
   ],
   "francesa": [
@@ -12709,6 +12769,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title7",
+      "art-158",
+      "Artículo 158. Sujetos responsables."
     ]
   ],
   "frio": [
@@ -13323,6 +13389,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-14",
       "Artículo 14. Dispensación de medicamentos."
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title3",
+      "art-12",
+      "Artículo 12. Adquisición, custodia y conservación de me"
     ]
   ],
   "fronteriza": [
@@ -15173,6 +15245,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-44",
       "Artículo 44. Contenido de los proyectos de interés auto"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-44",
+      "Artículo 44. Agricultura y ganadería."
     ]
   ],
   "frutas": [
@@ -16583,6 +16661,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-19-bis",
       "Artículo 19 bis. Solicitudes de reclasificación de dere"
+    ],
+    [
+      "BOE-A-2023-26637",
+      "title3",
+      "art-32",
+      "Artículo 32. Faltas graves."
     ]
   ],
   "frances": [
@@ -17583,6 +17667,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-6",
       "Artículo 6. Censo."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title3",
+      "art-19",
+      "Artículo 19. La edición institucional."
     ]
   ],
   "fronterizo": [
@@ -19145,6 +19235,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-58",
       "Artículo 58. Infracciones."
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title4",
+      "art-25",
+      "Artículo 25. Clasificación de las infracciones."
     ]
   ],
   "fraccionados": [
@@ -21511,6 +21607,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-13",
       "Artículo 13. Horario de atención al público."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title2",
+      "art-5",
+      "Artículo 5. La lectura."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-41",
+      "Artículo 41. Limitaciones a la publicidad dirigida a lo"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title7",
+      "art-75",
+      "Artículo 75. Programas y actividades de actividad físic"
     ]
   ],
   "frustrar": [
@@ -22611,6 +22725,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-22",
       "Artículo 22. Distribución de la muestra."
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title2",
+      "art-15",
+      "Artículo 15. Fraccionamiento, suspensión, reducción o s"
     ]
   ],
   "fraccionables": [
@@ -22873,6 +22993,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-38",
       "Artículo 38. Circulación interna de medicamentos."
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title7",
+      "art-74",
+      "Artículo 74. Ejecución económica de la sanción de suspe"
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-59",
+      "Artículo 59. La imputación de pérdidas."
     ]
   ],
   "fraccionamientos": [
@@ -23459,6 +23591,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-42",
       "Artículo 42. Infracciones."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title7",
+      "art-139",
+      "Artículo 139. Infracciones en materia de contratos con "
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title8",
+      "art-68",
+      "Artículo 68. Tipos de infracciones."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title13",
+      "art-123",
+      "Artículo 123. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title14",
+      "art-142",
+      "Artículo 142. Infracciones muy graves."
     ]
   ],
   "fracaso": [
@@ -23587,6 +23743,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-13",
       "Artículo 13. Atención libre de restricciones."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-19",
+      "Artículo 19. Derecho a la educación y a la atención edu"
     ]
   ],
   "framework": [
@@ -24581,6 +24743,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-72",
       "Artículo 72. Contribución para la educación y promoción"
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title4",
+      "art-39",
+      "Artículo 39. Objetivos de ordenación del área de mejora"
+    ],
+    [
+      "BOE-A-2023-11946",
+      "title4",
+      "art-21",
+      "Artículo 21. Finalidades del Banco de Tierras."
     ]
   ],
   "frutales": [
@@ -25437,6 +25611,42 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title6",
+      "art-93",
+      "Artículo 93. Papel del profesorado en la transformación"
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title5",
+      "art-44",
+      "Artículo 44. Patrimonio digital madrileño."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-107",
+      "Artículo 107. Transformación de una sociedad cooperativ"
+    ],
+    [
+      "BOE-A-2023-11946",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-45",
+      "Artículo 45. Sector forestal."
     ]
   ],
   "fracturacion": [
@@ -26941,6 +27151,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-621-15",
       "Artículo 621-16. Entrega frustrada."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-33",
+      "Artículo 33. Protección y reparación del daño."
     ]
   ],
   "fracasado": [
@@ -26979,6 +27195,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-78",
       "Artículo 78. Intervención administrativa en protección "
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-111",
+      "Artículo 111. Promoción de la adopción."
     ]
   ],
   "fragilidad": [
@@ -27233,6 +27455,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-4",
       "Artículo 4. Otorgamiento de autorizaciones administrati"
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title7",
+      "art-74",
+      "Artículo 74. Actuaciones de prevención frente a problem"
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title2",
+      "art-11",
+      "Artículo 11. Competencias de la Administración general "
     ]
   ],
   "franquicias": [
@@ -28039,6 +28273,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-30",
       "Artículo 30. Alumnado con dificultades de asistencia re"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-44",
+      "Artículo 44. Protección ante el consumo."
     ]
   ],
   "fraccionandose": [
@@ -29007,6 +29247,90 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-10",
       "Artículo 10. Crímenes contra la humanidad y comparecenc"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title1",
+      "art-4",
+      "Artículo 4. Personas destinatarias."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title2",
+      "art-6",
+      "Artículo 6. Investigación para el esclarecimiento de la"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title2",
+      "art-7",
+      "Artículo 7. Informe de vulneraciones de derechos humano"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title3",
+      "art-9",
+      "Artículo 9. Colaboración con la Administración de Justi"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title3",
+      "art-13",
+      "Artículo 13. Colaboración con la justicia internacional"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title4",
+      "art-15",
+      "Artículo 15. Reconocimiento colectivo."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title6",
+      "art-20",
+      "Artículo 20. Recuperación de personas desaparecidas dur"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title8",
+      "art-30",
+      "Artículo 30. Elementos contrarios a la memoria históric"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title8",
+      "art-32",
+      "Artículo 32. Retirada de distinciones, nombramientos, t"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title9",
+      "art-33",
+      "Artículo 33. Documentos de la memoria histórica de Eusk"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title9",
+      "art-35",
+      "Artículo 35. Recuperación de fondos documentales."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title12",
+      "art-47",
+      "Artículo 47. Infracciones."
     ]
   ],
   "franquistas": [
@@ -29051,6 +29375,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-12",
       "Artículo 12. Catálogo de símbolos, calles, monumentos y"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title12",
+      "art-47",
+      "Artículo 47. Infracciones."
     ]
   ],
   "franquismo": [
@@ -29185,6 +29515,48 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-33",
       "Artículo 33. Incumplimiento de la obligación de elimina"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title2",
+      "art-7",
+      "Artículo 7. Informe de vulneraciones de derechos humano"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title5",
+      "art-18",
+      "Artículo 18. Divulgación de la memoria histórica."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title6",
+      "art-20",
+      "Artículo 20. Recuperación de personas desaparecidas dur"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title6",
+      "art-21",
+      "Artículo 21. Asesoramiento y apoyo en la recuperación d"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title6",
+      "art-23",
+      "Artículo 23. Localización, exhumación e identificación "
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title11",
+      "art-45",
+      "Artículo 45. Oficinas municipales y territoriales."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title12",
+      "art-47",
+      "Artículo 47. Infracciones."
     ]
   ],
   "fragiles": [
@@ -29577,6 +29949,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-14",
       "Artículo 14. Planificación del uso del suelo."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-18",
+      "Artículo 18. Promoción de hábitos de vida y alimentació"
     ]
   ],
   "franqueabilidad": [
@@ -31953,6 +32331,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title8",
       "art-100",
       "Artículo 100. Personal de la Inspección de Comercio."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title6",
+      "art-118",
+      "Artículo 118. Identificación de la persona inspectora."
     ]
   ],
   "fracasadas": [
@@ -32167,6 +32551,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "fracciona": [
@@ -32295,6 +32685,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-23",
       "Artículo 23. Características básicas de los centros de "
+    ]
+  ],
+  "fracasados": [
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-108",
+      "Artículo 108. Reunificación familiar."
+    ]
+  ],
+  "fruticola": [
+    [
+      "BOE-A-2023-11946",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ]
+  ],
+  "fraternidad": [
+    [
+      "BOE-A-2023-10346",
+      "title4",
+      "art-9",
+      "Artículo 9. Uso de los símbolos."
     ]
   ]
 };

@@ -2579,6 +2579,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title11",
       "art-79",
       "Artículo 79. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title3",
+      "art-22",
+      "Artículo 22. La estrategia de economía azul de Galicia."
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title4",
+      "art-34",
+      "Artículo 34. Usos permitidos en el área de protección a"
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title4",
+      "art-48",
+      "Artículo 48. Autorizaciones y concesiones del dominio p"
     ]
   ],
   "nacional": [
@@ -11151,6 +11169,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-9",
       "Artículo 9. Sanciones."
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title3",
+      "art-25",
+      "Artículo 25. El plan de ordenación marina."
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title4",
+      "art-45",
+      "Artículo 45. Objetivos de ordenación del área de reorde"
     ]
   ],
   "naval": [
@@ -13321,6 +13351,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title6",
       "art-50",
       "Artículo 50. Publicidad activa. Principios generales."
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title4",
+      "art-34",
+      "Artículo 34. Usos permitidos en el área de protección a"
     ]
   ],
   "navegabilidad": [
@@ -17159,6 +17195,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-18",
       "Artículo 18. Prohibición de la mutilación y modificació"
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-92",
+      "Artículo 92. Acuerdo de disolución."
     ]
   ],
   "nacido": [
@@ -20155,6 +20197,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-58",
       "Artículo 58. T7: Tasa por ocupación de superficie."
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title4",
+      "art-48",
+      "Artículo 48. Autorizaciones y concesiones del dominio p"
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title4",
+      "art-49",
+      "Artículo 49. Autorización autonómica para usos en la zo"
     ]
   ],
   "naciones": [
@@ -24425,6 +24479,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-98",
       "Artículo 98. Devengo."
+    ],
+    [
+      "BOE-A-2023-13763",
+      "title4",
+      "art-29",
+      "Artículo 29. Cuotas (general)."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-53",
+      "Artículo 53. Reembolso de las aportaciones y responsabi"
     ]
   ],
   "navegado": [
@@ -25951,6 +26017,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-28",
       "Artículo 28. Medidas en materia de salud."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho a la identidad."
     ]
   ],
   "nacionalizado": [
@@ -26287,6 +26359,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-55",
       "Artículo 55. Planes técnicos de gestión de los recursos"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho a la identidad."
     ]
   ],
   "naturalmente": [
@@ -26925,6 +27003,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-159",
       "Artículo 159. Aparición de herederos y herederas prefer"
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title9",
+      "art-101",
+      "Artículo 101. Deber de tutelar la salud pública y de co"
     ]
   ],
   "narraran": [
@@ -27879,6 +27963,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-45",
       "Artículo 45. Igualdad laboral en el sector privado."
+    ],
+    [
+      "BOE-A-2023-16401",
+      "title3",
+      "art-40",
+      "Artículo 40. Personas y entidades beneficiarias del mec"
     ]
   ],
   "nafo": [
@@ -28797,6 +28887,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-74",
       "Artículo 74. Estatutos."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-124",
+      "Artículo 124. Cooperativas de edificios empresariales."
     ]
   ],
   "nazantini": [
@@ -29819,6 +29915,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-7",
       "Artículo 7. Lista de ingredientes."
+    ],
+    [
+      "BOE-A-2023-15467",
+      "title4",
+      "art-32",
+      "Artículo 32. Consejo de Administración."
     ]
   ],
   "naturally": [
@@ -30461,6 +30563,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title9",
       "art-88",
       "Artículo 88. Movilidad por razones de salud o de rehabi"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-5",
+      "Artículo 5. Derecho a la vida y a la integridad física "
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-73",
+      "Artículo 73. Riesgo prenatal."
     ]
   ],
   "navtablonanuncios": [
@@ -30687,6 +30801,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title3",
+      "art-46",
+      "Artículo 46. Competencias y atribuciones."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-81",
+      "Artículo 81. Medidas de apoyo a las familias."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title8",
+      "art-98",
+      "Artículo 98. Incentivos fiscales."
     ]
   ],
   "naoh": [
@@ -30827,6 +30959,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title6",
       "art-65",
       "Artículo 65. Definición."
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title2",
+      "art-8",
+      "Artículo 8. Reconocimiento y apoyo institucional."
     ]
   ],
   "nanotecnologia": [

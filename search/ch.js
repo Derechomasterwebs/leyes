@@ -1411,6 +1411,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title3",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "chinchillonas": [
@@ -2223,6 +2229,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title4",
       "art-39",
       "Artículo 39. Medidas para la eliminación de la infraviv"
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title2",
+      "art-17",
+      "Artículo 17. Medidas en el ámbito de la vivienda."
     ]
   ],
   "chabolas": [
@@ -4547,6 +4559,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title5",
       "art-30",
       "Artículo 30. Finalidad."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-56",
+      "Artículo 56. Sensibilización y prevención."
     ]
   ],
   "chicos": [
@@ -4567,6 +4585,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title5",
       "art-30",
       "Artículo 30. Finalidad."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-56",
+      "Artículo 56. Sensibilización y prevención."
     ]
   ],
   "chica": [
@@ -4587,6 +4611,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2023-10346",
+      "title4",
+      "art-8",
+      "Artículo 8. Terminología."
     ]
   ],
   "charter": [
@@ -4911,6 +4941,14 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title5",
       "art-53",
       "Artículo 53. Las viviendas para uso turístico: concepto"
+    ]
+  ],
+  "chico": [
+    [
+      "BOE-A-2023-10346",
+      "title4",
+      "art-8",
+      "Artículo 8. Terminología."
     ]
   ]
 };

@@ -523,6 +523,24 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-11",
       "Artículo 11. Entidades colaboradoras con la protección "
+    ],
+    [
+      "BOE-A-2023-10057",
+      "title2",
+      "art-9",
+      "Artículo 9. Colaboración con el Centro de Coordinación "
+    ],
+    [
+      "BOE-A-2023-10057",
+      "title3",
+      "art-33",
+      "Artículo 33. Servicios de intervención y asistencia en "
+    ],
+    [
+      "BOE-A-2023-10057",
+      "title5",
+      "art-53",
+      "Artículo 53. Colaboración de otras entidades."
     ]
   ],
   "rol": [
@@ -921,6 +939,30 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-11",
       "Artículo 11. Apoyos para un envejecimiento activo."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios del Sistema Educativo Vasco."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-4",
+      "Artículo 4. Fines del Sistema Educativo Vasco."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title6",
+      "art-93",
+      "Artículo 93. Papel del profesorado en la transformación"
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "rojo": [
@@ -2077,6 +2119,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-32",
       "Artículo 32. Profesionales de atención directa en los c"
+    ],
+    [
+      "BOE-A-2024-446",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos generales de las entidades desti"
+    ],
+    [
+      "BOE-A-2023-11946",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos para el reconocimiento de explot"
     ]
   ],
   "roles": [
@@ -2571,6 +2625,90 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-43",
       "Artículo 43. Erradicación de prejuicios en los centros "
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-4",
+      "Artículo 4. Fines del Sistema Educativo Vasco."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-88",
+      "Artículo 88. Plan individual de protección."
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title5",
+      "art-44",
+      "Artículo 44. Líneas de intervención."
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title2",
+      "art-18",
+      "Artículo 18. Personal de la investigación del Sistema R"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title4",
+      "art-23",
+      "Artículo 23. Igualdad."
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title1",
+      "art-5",
+      "Artículo 5. Perspectiva de género transversal e interse"
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title4",
+      "art-17",
+      "Artículo 17. Estadísticas y estudios."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-31",
+      "Artículo 31. Coeducación."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-32",
+      "Artículo 32. Currículo."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-49",
+      "Artículo 49. Inclusión social."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-50",
+      "Artículo 50. Medio ambiente, ordenación del territorio,"
     ]
   ],
   "rodeado": [
@@ -2931,6 +3069,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title8",
       "art-180",
       "Artículo 180. Organización del Observatorio de las Muje"
+    ],
+    [
+      "BOE-A-2024-900",
+      "title2",
+      "art-9",
+      "Artículo 9. El Consejo Consultivo de la Autoridad Vasca"
     ]
   ],
   "robos": [
@@ -5439,6 +5583,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title3",
+      "art-12",
+      "Artículo 12. Adquisición, custodia y conservación de me"
     ]
   ],
   "rodaje": [
@@ -5757,6 +5907,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-4",
       "Artículo 4. Conceptos y definiciones de labores del tab"
+    ],
+    [
+      "BOE-A-2023-10923",
+      "title1",
+      "art-8",
+      "Artículo 8. Exenciones."
     ]
   ],
   "rollo": [
@@ -6029,6 +6185,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title14",
       "art-226",
       "Artículo 226. Modificación del Decreto ley 1/2009 (Orde"
+    ],
+    [
+      "BOE-A-2023-10346",
+      "title4",
+      "art-9",
+      "Artículo 9. Uso de los símbolos."
     ]
   ],
   "rotulos": [
@@ -6511,6 +6673,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-60",
       "Artículo 60. Instrumentos de protección de Áreas Patrim"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-80",
+      "Artículo 80. Información sobre bienes y servicios."
     ]
   ],
   "rodadura": [
@@ -8121,6 +8289,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-53",
       "Artículo 53. Publicidad."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-4",
+      "Artículo 4. Denominación."
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title3",
+      "art-32",
+      "Artículo 32. Requisitos básicos de los botiquines farma"
     ]
   ],
   "rotaciones": [
@@ -8291,6 +8471,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-24",
       "Artículo 24. Funcionamiento de los centros."
+    ],
+    [
+      "BOE-A-2023-10923",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito objetivo."
     ]
   ],
   "romper": [
@@ -11375,6 +11561,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-64",
       "Artículo 64. Tasa por aprovechamiento especial para la "
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-68",
+      "Artículo 68. Promoción y dinamización cultural."
     ]
   ],
   "roce": [
@@ -12261,6 +12453,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-52",
       "Artículo 52. Contenido y documentación."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title3",
+      "art-10",
+      "Artículo 10. Medidas generales y especiales."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas en materia de transporte, carreter"
     ]
   ],
   "rosas": [
@@ -12383,6 +12587,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-8",
       "Artículo 8. Uniformidad, acreditación y vehículos."
+    ],
+    [
+      "BOE-A-2023-10057",
+      "title6",
+      "art-58",
+      "Artículo 58. Infracciones leves."
     ]
   ],
   "rotaran": [
@@ -13561,6 +13771,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-7",
       "Artículo 7. Corresponsabilidad de las administraciones "
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "rompido": [

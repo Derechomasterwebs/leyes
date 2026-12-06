@@ -2699,6 +2699,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title10",
       "art-89",
       "Artículo 89. Interrupción de los plazos de prescripción"
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title7",
+      "art-73",
+      "Artículo 73. Comunicaciones a la persona expedientada q"
     ]
   ],
   "edicto": [
@@ -10829,6 +10835,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2023-13763",
+      "title3",
+      "art-8",
+      "Artículo 8. Iniciativa para constituir una AMIC."
     ]
   ],
   "edificar": [
@@ -13495,6 +13507,36 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-11",
       "Artículo 11. Excepciones al precio fijo."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title2",
+      "art-9",
+      "Artículo 9. Planes de actuación."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title2",
+      "art-10",
+      "Artículo 10. Medios de comunicación social y otras acci"
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title3",
+      "art-14",
+      "Artículo 14. Acuerdos y convenios."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title3",
+      "art-17",
+      "Artículo 17. Apoyo a la edición y promoción de la indus"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-25",
+      "Artículo 25. Derecho al desarrollo de la competencia di"
     ]
   ],
   "editorial": [
@@ -14151,6 +14193,42 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-13",
       "Artículo 13. Objeto, organización y funciones."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios y valores."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title3",
+      "art-13",
+      "Artículo 13. Renovación tecnológica y modernización del"
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title3",
+      "art-17",
+      "Artículo 17. Apoyo a la edición y promoción de la indus"
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title3",
+      "art-19",
+      "Artículo 19. La edición institucional."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title4",
+      "art-41",
+      "Artículo 41. La Biblioteca Regional de Madrid."
     ]
   ],
   "editor": [
@@ -15767,6 +15845,24 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-9",
       "Artículo 9. Principio de información pública."
+    ],
+    [
+      "BOE-A-2023-16401",
+      "title3",
+      "art-26",
+      "Artículo 26. Concepto de proyecto o actividad cultural."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title3",
+      "art-19",
+      "Artículo 19. La edición institucional."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title6",
+      "art-55",
+      "Artículo 55. Composición."
     ]
   ],
   "edictal": [
@@ -17251,6 +17347,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-37",
       "Artículo 37. Estatuto personal."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title3",
+      "art-17",
+      "Artículo 17. Apoyo a la edición y promoción de la indus"
     ]
   ],
   "editara": [
@@ -18743,6 +18851,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-38",
       "Artículo 38. Ordenación del territorio, planeamiento ur"
+    ],
+    [
+      "BOE-A-2023-10134",
+      "title2",
+      "art-9",
+      "Artículo 9. Principios de las normas de diseño y calida"
+    ],
+    [
+      "BOE-A-2023-10134",
+      "title3",
+      "art-16",
+      "Artículo 16. Concepto de viviendas colaborativas de int"
     ]
   ],
   "edificatorio": [
@@ -19225,6 +19345,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-9",
       "Artículo 9. Promoción del uso adecuado y seguro de los "
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title3",
+      "art-19",
+      "Artículo 19. La edición institucional."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title5",
+      "art-43",
+      "Artículo 43. Bienes integrantes del patrimonio bibliogr"
     ]
   ],
   "educador": [
@@ -19395,6 +19527,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-59",
       "Artículo 59. Educadores sociales."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-38",
+      "Artículo 38. Medidas específicas para el ámbito deporti"
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title4",
+      "art-25",
+      "Artículo 25. Clasificación de las infracciones."
     ]
   ],
   "educadores": [
@@ -20427,6 +20571,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-26",
       "Artículo 26. Procedimiento abreviado de aprobación conv"
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title4",
+      "art-45",
+      "Artículo 45. Objetivos de ordenación del área de reorde"
     ]
   ],
   "editen": [
@@ -21941,6 +22091,30 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines del sistema educativo extremeño."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-4",
+      "Artículo 4. Fines del Sistema Educativo Vasco."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-8",
+      "Artículo 8. Convivir."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title3",
+      "art-33",
+      "Artículo 33. Convivencia, coeducación e interculturalid"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-60",
+      "Artículo 60. Los consejos educativos municipales."
     ]
   ],
   "edu": [
@@ -22911,6 +23085,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-14-ter",
       "Artículo 14 ter. Deducción por adquisición de libros de"
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title5",
+      "art-47",
+      "Artículo 47. El Consejo Vasco de Salud Pública."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title5",
+      "art-44",
+      "Artículo 44. Patrimonio digital madrileño."
     ]
   ],
   "edifact": [
@@ -23027,6 +23213,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-160",
       "Artículo 160. Dinámica del acogimiento familiar."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-92",
+      "Artículo 92. Concepto de acogimiento familiar."
     ]
   ],
   "edificando": [
@@ -23411,6 +23603,36 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-446",
+      "title2",
+      "art-18",
+      "Artículo 18. Fomento del trabajo en red."
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title2",
+      "art-6",
+      "Artículo 6. Identificaciones y acreditaciones."
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title3",
+      "art-15",
+      "Artículo 15. Derecho de acceso al entorno de las person"
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title3",
+      "art-21",
+      "Artículo 21. Obligaciones."
     ]
   ],
   "edic": [
@@ -23453,6 +23675,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-7",
       "Artículo 7. Valores y principios de la acción voluntari"
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "edi": [
@@ -23539,6 +23767,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-68",
       "Artículo 68. Derecho al ocio educativo."
+    ],
+    [
+      "BOE-A-2024-446",
+      "title2",
+      "art-8",
+      "Artículo 8. Reconocimiento institucional."
     ]
   ],
   "edipsa": [
@@ -23749,6 +23983,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-11",
       "Artículo 11. Prevención en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "edulcorado": [
@@ -23947,6 +24187,30 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-9",
       "Artículo 9. Sensibilización."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title3",
+      "art-31",
+      "Artículo 31. La convivencia positiva como eje vertebrad"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title7",
+      "art-97",
+      "Artículo 97. Proyecto educativo."
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title6",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
     ]
   ],
   "educacionales": [
@@ -24179,6 +24443,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "art-142",
       "Artículo 142. Garantías especiales."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-121",
+      "Artículo 121. Normas básicas de la promoción."
     ]
   ],
   "edificara": [
@@ -24213,6 +24483,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-137",
       "Artículo 137. Medida de acogimiento residencial."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-104",
+      "Artículo 104. Principios de actuación de los centros."
     ]
   ],
   "editables": [

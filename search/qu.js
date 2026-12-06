@@ -8935,6 +8935,36 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title4",
+      "art-29",
+      "Artículo 29. Mapa de la Red de Servicios Públicos de Le"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-113",
+      "Artículo 113. Entregas voluntarias para la adopción."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-30",
+      "Artículo 30. Venta a domicilio."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title10",
+      "art-146",
+      "Artículo 146. Regulación específica de los derechos y d"
     ]
   ],
   "quality": [
@@ -9275,6 +9305,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-10",
       "Artículo 10. Dispositivos de asistencia sanitaria duran"
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title9",
+      "art-98",
+      "Artículo 98. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-48",
+      "Artículo 48. Salud."
     ]
   ],
   "quinientos": [
@@ -9799,6 +9841,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-125",
       "Artículo 125. Medidas de conciliación en las actividade"
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-35",
+      "Artículo 35. Asamblea de delegados."
     ]
   ],
   "quorum": [
@@ -14865,6 +14913,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-24",
       "Art. 24."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-45",
+      "Artículo 45. El consejo escolar del centro."
     ]
   ],
   "queja": [
@@ -16707,6 +16761,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-10",
       "Artículo 10. Planes generales de inversión."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title4",
+      "art-29",
+      "Artículo 29. Mapa de la Red de Servicios Públicos de Le"
     ]
   ],
   "quinquenal": [
@@ -17009,6 +17069,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-61",
       "Artículo 61. Perspectiva energética y climática en los "
+    ],
+    [
+      "BOE-A-2023-9097",
+      "title2",
+      "art-4",
+      "Artículo 4. Planificación de la política."
     ]
   ],
   "quintos": [
@@ -18879,6 +18945,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-85",
       "Artículo 85. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-39",
+      "Artículo 39. Composición y elección del consejo rector "
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-54",
+      "Artículo 54. Reducción del capital social."
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title2",
+      "art-8",
+      "Artículo 8. Suspensión de la condición de perro de asis"
     ]
   ],
   "quedado": [
@@ -20431,6 +20515,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-10923",
+      "title1",
+      "art-10",
+      "Artículo 10. Base imponible."
     ]
   ],
   "quimicos": [
@@ -21675,6 +21765,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-157",
       "Artículo 157. Niveles de conocimiento."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-53",
+      "Artículo 53. Convocatoria."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-112",
+      "Artículo 112. Intervención de la liquidación."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title10",
+      "art-142",
+      "Artículo 142. Obligaciones de los titulares de las inst"
     ]
   ],
   "quepa": [
@@ -24415,6 +24523,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-170",
       "Artículo 170. El procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title6",
+      "art-21",
+      "Artículo 21. Asesoramiento y apoyo en la recuperación d"
     ]
   ],
   "quebrantamiento": [
@@ -25059,6 +25173,36 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-34",
       "Artículo 34. Efectos de la extinción."
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title7",
+      "art-78",
+      "Artículo 78. Sanciones y criterios de graduación."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title13",
+      "art-123",
+      "Artículo 123. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title13",
+      "art-124",
+      "Artículo 124. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title14",
+      "art-142",
+      "Artículo 142. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title14",
+      "art-143",
+      "Artículo 143. Infracciones graves."
     ]
   ],
   "quebrantado": [
@@ -28335,6 +28479,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-32",
       "Artículo 32. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title10",
+      "art-116",
+      "Artículo 116. Sanciones."
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title4",
+      "art-52",
+      "Artículo 52. Sanciones."
     ]
   ],
   "quincena": [
@@ -29265,6 +29421,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-14",
       "Artículo 14. Prestaciones sanitarias en materia trans."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho a la protección de la salud y a la"
     ]
   ],
   "queriendo": [
@@ -30175,6 +30337,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-38",
       "Artículo 38. Circulación interna de medicamentos."
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title3",
+      "art-20",
+      "Artículo 20. Limitaciones y exclusiones del derecho de "
     ]
   ],
   "qualifications": [
@@ -30699,6 +30867,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-14",
       "Artículo 14. Derechos."
+    ],
+    [
+      "BOE-A-2024-446",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title2",
+      "art-9",
+      "Artículo 9. Planes de actuación."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title1",
+      "art-5",
+      "Artículo 5. Finalidades."
     ]
   ],
   "quemador": [
@@ -31117,6 +31303,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-76",
       "Artículo 76. Procedimiento para el ejercicio del derech"
+    ],
+    [
+      "BOE-A-2023-10134",
+      "title3",
+      "art-10",
+      "Artículo 10. Régimen de entidad titular de viviendas co"
     ]
   ],
   "quemar": [
@@ -31271,6 +31463,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-215",
       "Artículo 215. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title13",
+      "art-130",
+      "Artículo 130. Prescripción de infracciones y sanciones."
     ]
   ],
   "quisieren": [
@@ -32439,6 +32637,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-73",
       "Artículo 73. Imputación de pérdidas."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-39",
+      "Artículo 39. Composición y elección del consejo rector "
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-59",
+      "Artículo 59. La imputación de pérdidas."
     ]
   ],
   "queso": [
@@ -33175,6 +33385,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "quart": [
@@ -34605,6 +34821,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-21",
       "Artículo 21. Atribuciones."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title3",
+      "art-11",
+      "Artículo 11. Ejercicio de acciones legales."
     ]
   ],
   "quem": [

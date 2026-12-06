@@ -1197,6 +1197,12 @@ window.BOE_SEARCH_SHARDS["sg"] = {
       "title1",
       "art-4",
       "Artículo 4. Reducción excepcional y temporal del tipo d"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title7",
+      "art-96",
+      "Artículo 96. Financiación y apoyo para el trabajo autón"
     ]
   ],
   "sgipyme": [

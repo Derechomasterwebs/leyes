@@ -2983,6 +2983,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-33",
       "Artículo 33. Planes de salud."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title2",
+      "art-3",
+      "Artículo 3. Instituciones comunes."
+    ],
+    [
+      "BOE-A-2023-10346",
+      "title4",
+      "art-9",
+      "Artículo 9. Uso de los símbolos."
+    ],
+    [
+      "BOE-A-2023-10057",
+      "title6",
+      "art-58",
+      "Artículo 58. Infracciones leves."
     ]
   ],
   "unicamente": [
@@ -16237,6 +16255,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-74",
       "Artículo 74. Estatutos."
+    ],
+    [
+      "BOE-A-2023-13763",
+      "title3",
+      "art-17",
+      "Artículo 17. Prórroga del convenio."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-32",
+      "Artículo 32. Adopción de acuerdos."
     ]
   ],
   "uniendose": [
@@ -18581,6 +18611,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-4",
       "Artículo 4. La política turística."
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title4",
+      "art-45",
+      "Artículo 45. Objetivos de ordenación del área de reorde"
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title1",
+      "art-5",
+      "Artículo 5. Derechos de los usuarios."
     ]
   ],
   "unanimidad": [
@@ -19309,6 +19351,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-83",
       "Artículo 83. Asamblea general."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-51",
+      "Artículo 51. Clases de asambleas generales."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-65",
+      "Artículo 65. Organización y funcionamiento del consejo "
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-8",
+      "Artículo 8. Número mínimo de socios."
     ]
   ],
   "unidas": [
@@ -21679,6 +21739,54 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-14",
       "Artículo 14. Principio de universalidad en el acceso al"
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios y valores."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title4",
+      "art-35",
+      "Artículo 35. De las colecciones en las bibliotecas inte"
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title2",
+      "art-8",
+      "Artículo 8. Principios rectores del Sistema Público de "
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title8",
+      "art-91",
+      "Artículo 91. Aportaciones de los usuarios y régimen de "
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2023-9097",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios y enfoques."
     ]
   ],
   "unificacion": [
@@ -22419,6 +22527,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-58",
       "Artículo 58. Cuotas."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title4",
+      "art-118",
+      "Artículo 118. Competencias."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title6",
+      "art-65",
+      "Artículo 65. Integridad de las competiciones deportivas"
     ]
   ],
   "unitario": [
@@ -23635,6 +23755,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-35",
       "Artículo 35. Actuaciones en relación con los bienes del"
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title1",
+      "art-4",
+      "Artículo 4. Finalidad."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias de la Consejería competente en"
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title6",
+      "art-31",
+      "Artículo 31. Instrumentos de documentación y conocimien"
     ]
   ],
   "univocamente": [
@@ -26034,6 +26172,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
     ],
     [
       "BOE-A-2024-25455",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-13537",
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
@@ -29365,6 +29509,48 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-144",
       "Artículo 144. Contenido de los programas municipales de"
+    ],
+    [
+      "BOE-A-2023-26637",
+      "title2",
+      "art-17",
+      "Artículo 17. Uniformidad, equipamiento e identificación"
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias de la Consejería."
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title3",
+      "art-16",
+      "Artículo 16. Funciones de protección de las autoridades"
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title4",
+      "art-21",
+      "Artículo 21. Uniformidad."
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title7",
+      "art-77",
+      "Artículo 77. Faltas disciplinarias."
+    ],
+    [
+      "BOE-A-2023-10057",
+      "title5",
+      "art-49",
+      "Artículo 49. Régimen jurídico del voluntariado de prote"
+    ],
+    [
+      "BOE-A-2023-10057",
+      "title6",
+      "art-58",
+      "Artículo 58. Infracciones leves."
     ]
   ],
   "univoca": [
@@ -31523,6 +31709,60 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-9",
       "Artículo 9. Funciones del Gabinete Técnico de Espacios "
+    ],
+    [
+      "BOE-A-2023-26637",
+      "title2",
+      "art-8",
+      "Artículo 8. Instituciones comunes."
+    ],
+    [
+      "BOE-A-2023-25012",
+      "title5",
+      "art-26",
+      "Artículo 26. Fomento del sistema tarifario único."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title3",
+      "art-54",
+      "Artículo 54. Observatorio de la Infancia y la Adolescen"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title3",
+      "art-56",
+      "Artículo 56. Sistema unificado de información y gestión"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-81",
+      "Artículo 81. Guarda provisional."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-86",
+      "Artículo 86. Procedimiento para la declaración de desam"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-108",
+      "Artículo 108. Reunificación familiar."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-118",
+      "Artículo 118. Propuesta de asignación de un potencial a"
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos y obligaciones de los farmacéutico"
     ]
   ],
   "unit": [
@@ -32843,6 +33083,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title2",
+      "art-9",
+      "Artículo 9. Planes de actuación."
     ]
   ],
   "uniran": [
@@ -35403,6 +35649,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-49",
       "Artículo 49. Impulso de la innovación, tecnología e inv"
+    ],
+    [
+      "BOE-A-2024-446",
+      "title2",
+      "art-17",
+      "Artículo 17. Apoyo económico y financiación pública."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-18",
+      "Artículo 18. Centrales sectoriales de compra."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title4",
+      "art-26",
+      "Artículo 26. Análisis de los puestos de trabajo."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title6",
+      "art-67",
+      "Artículo 67. Ventanilla única de eventos deportivos."
     ]
   ],
   "unira": [
@@ -36679,6 +36949,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-98",
+      "Artículo 98. Selección de las familias que se ofrecen p"
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "unificadas": [
@@ -39143,6 +39425,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-31",
       "Artículo 31. Los cooperantes."
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title3",
+      "art-33",
+      "Artículo 33. Personal cooperante."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, concepto y principios de actuación."
     ]
   ],
   "unicliente": [
@@ -39665,6 +39959,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-10",
       "Artículo 10. Éxito educativo."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios y valores."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-86",
+      "Artículo 86. Transversalidad."
     ]
   ],
   "uns": [
@@ -40473,6 +40779,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-9",
       "Artículo 9. Uniformidad."
+    ],
+    [
+      "BOE-A-2023-26637",
+      "title3",
+      "art-33",
+      "Artículo 33. Faltas leves."
     ]
   ],
   "unado": [

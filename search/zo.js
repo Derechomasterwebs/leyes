@@ -2429,6 +2429,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title2",
       "art-7",
       "Artículo 7. Determinación de los lugares públicos o de "
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title3",
+      "art-16",
+      "Artículo 16. Determinación de los lugares y espacios a "
     ]
   ],
   "zoologia": [
@@ -2661,6 +2667,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title5",
       "art-100",
       "Artículo 100. Cálculo del aprovechamiento tipo."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title3",
+      "art-30",
+      "Artículo 30. Otros instrumentos de planificación y prog"
     ]
   ],
   "zonificacion": [
@@ -3909,6 +3921,36 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title4",
       "art-58",
       "Artículo 58. Cuotas."
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title5",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title3",
+      "art-30",
+      "Artículo 30. Otros instrumentos de planificación y prog"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title3",
+      "art-32",
+      "Artículo 32. Directrices zonales y programas de gestión"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title3",
+      "art-33",
+      "Artículo 33. Adaptación de la planificación y programac"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-52",
+      "Artículo 52. Garantía de accesibilidad a los servicios "
     ]
   ],
   "zoonosis": [
@@ -4253,6 +4295,18 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title4",
       "art-80",
       "Artículo 80. Exención y bonificación."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title6",
+      "art-53",
+      "Artículo 53. Funciones del Instituto Vasco de Salud Púb"
     ]
   ],
   "zootecnica": [
@@ -5729,6 +5783,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title4",
       "art-71",
       "Artículo 71. Cuotas."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title10",
+      "art-115",
+      "Artículo 115. Tipos de infracciones."
     ]
   ],
   "zoosanitario": [
@@ -6911,6 +6971,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title5",
       "art-24",
       "Artículo 24. Tipología de usos."
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title4",
+      "art-31",
+      "Artículo 31. Tipología de usos."
     ]
   ],
   "zonificar": [
@@ -7009,6 +7075,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title3",
       "art-53",
       "Artículo 53. Tasa por la expedición de documentos sanit"
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title7",
+      "art-71",
+      "Artículo 71. La Red de Vigilancia de la Salud Pública."
     ]
   ],
   "zorros": [

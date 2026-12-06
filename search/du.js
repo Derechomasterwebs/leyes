@@ -1661,6 +1661,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-6",
       "Artículo 6. Enfoques prioritarios."
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title1",
+      "art-4",
+      "Artículo 4. Transversalidad de género."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-58",
+      "Artículo 58. Oferta educativa y formativa."
     ]
   ],
   "duelo": [
@@ -2927,6 +2939,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-46",
       "Artículo 46. Principios básicos."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-63",
+      "Artículo 63. Atención policial."
     ]
   ],
   "duplicidad": [
@@ -3517,6 +3535,42 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-65",
       "Artículo 65. Estudio de impacto ambiental."
+    ],
+    [
+      "BOE-A-2024-446",
+      "title2",
+      "art-18",
+      "Artículo 18. Fomento del trabajo en red."
+    ],
+    [
+      "BOE-A-2023-25012",
+      "title5",
+      "art-29",
+      "Artículo 29. Planes de servicios."
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title4",
+      "art-134",
+      "Artículo 134. Creación."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title6",
+      "art-92",
+      "Artículo 92. Agentes dinamizadores rurales."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title13",
+      "art-124",
+      "Artículo 124. Infracciones graves."
     ]
   ],
   "duplicidades": [
@@ -4197,6 +4251,30 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-38",
       "Artículo 38. Circulación interna de medicamentos."
+    ],
+    [
+      "BOE-A-2023-25012",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-54",
+      "Artículo 54. Creación y coordinación de oficinas de inf"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-84",
+      "Artículo 84. Accesibilidad y planes de retorno."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title2",
+      "art-6",
+      "Artículo 6. Consejo Vasco de la Actividad Física y del "
     ]
   ],
   "duplo": [
@@ -5661,6 +5739,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-37",
       "Artículo 37. Mandato y constitución."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-121",
+      "Artículo 121. Suspensión y excedencias."
     ]
   ],
   "duradero": [
@@ -8295,6 +8379,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-13",
       "Artículo 13. Derechos de las personas trans."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-64",
+      "Artículo 64. Participación de la familia en la comunida"
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-131",
+      "Artículo 131. Objeto y características."
     ]
   ],
   "duren": [
@@ -8507,6 +8603,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title7",
       "art-163",
       "Artículo 163. Derechos preferentes para acceder al tele"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title14",
+      "art-196",
+      "Artículo 196. Infracciones graves."
     ]
   ],
   "dueno": [
@@ -12263,6 +12365,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-11",
       "Artículo 11. Derechos básicos de los consumidores."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-24",
+      "Artículo 24. Conformidad de los bienes y servicios."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title7",
+      "art-140",
+      "Artículo 140. Infracciones en materia de garantía y ser"
+    ],
+    [
+      "BOE-A-2023-9170",
+      "title1",
+      "art-5",
+      "Artículo 5. Investigación para la paz."
     ]
   ],
   "dudar": [
@@ -13971,6 +14091,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-13",
       "Artículo 13. Obligaciones formales."
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title3",
+      "art-12",
+      "Artículo 12. Adquisición, custodia y conservación de me"
     ]
   ],
   "durar": [
@@ -14715,6 +14841,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-21",
       "Artículo 21. Cadena de valor de la construcción y edifi"
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-34",
+      "Artículo 34. Adquisición de productos textiles."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title11",
+      "art-104",
+      "Artículo 104. Políticas públicas en materia de equipami"
+    ],
+    [
+      "BOE-A-2023-10134",
+      "title2",
+      "art-9",
+      "Artículo 9. Principios de las normas de diseño y calida"
     ]
   ],
   "duraderos": [
@@ -15859,6 +16003,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-105",
       "Artículo 105. Bonificaciones y recargos."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title10",
+      "art-120",
+      "Artículo 120. Prescripción y caducidad."
     ]
   ],
   "duque": [
@@ -16481,6 +16631,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-232-4",
       "Artículo 232-4. Titularidades dudosas."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-31",
+      "Artículo 31. Constitución de la asamblea."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title12",
+      "art-182",
+      "Artículo 182. Funciones."
     ]
   ],
   "dualidad": [

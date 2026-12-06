@@ -7345,6 +7345,60 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-119",
       "Artículo 119. Fomento del emprendimiento femenino."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-44",
+      "Artículo 44. Órganos de coordinación didáctica y tutorí"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-46",
+      "Artículo 46. Órganos de gobierno y de coordinación doce"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-48",
+      "Artículo 48. El claustro del profesorado en los centros"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-50",
+      "Artículo 50. Órganos de gobierno y de coordinación doce"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-52",
+      "Artículo 52. El claustro del profesorado."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho a la autonomía personal."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title10",
+      "art-118",
+      "Artículo 118. Responsabilidad."
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title6",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-73",
+      "Artículo 73. Incompatibilidades, incapacidades y prohib"
     ]
   ],
   "tutora": [
@@ -7911,6 +7965,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-7",
       "Artículo 7. Familias monoparentales."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-117",
+      "Artículo 117. Periodo de prueba para nuevas personas so"
     ]
   ],
   "tutor": [
@@ -16523,6 +16583,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-14",
       "Artículo 14. Requisitos relativos a la edad y a otras c"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-54",
+      "Artículo 54. Ámbitos de la programación general de la e"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-123",
+      "Artículo 123. Apoyo a los jóvenes que salen del sistema"
     ]
   ],
   "tudela": [
@@ -17073,6 +17145,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-7",
       "Artículo 7. Medidas contra la transfobia."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-114",
+      "Artículo 114. Recepción y tramitación de ofrecimientos "
     ]
   ],
   "turistico": [
@@ -20127,6 +20205,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-64",
       "Artículo 64. Personas con discapacidad o diversidad fun"
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title5",
+      "art-47",
+      "Artículo 47. Acceso al empleo público de las personas c"
     ]
   ],
   "turnado": [
@@ -20985,6 +21069,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-50",
       "Artículo 50. Escenarios de Pesca."
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title6",
+      "art-55",
+      "Artículo 55. Promoción de servicios juveniles."
+    ],
+    [
+      "BOE-A-2023-10134",
+      "title3",
+      "art-16",
+      "Artículo 16. Concepto de viviendas colaborativas de int"
     ]
   ],
   "tutelando": [
@@ -22691,6 +22787,30 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title6",
       "art-36",
       "Artículo 36. Protocolo de atención a las realidades tra"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-43",
+      "Artículo 43. El claustro del profesorado."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-64",
+      "Artículo 64. Participación de la familia en la comunida"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title7",
+      "art-99",
+      "Artículo 99. Autonomía pedagógica."
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title2",
+      "art-14",
+      "Artículo 14. Medidas en el ámbito de la educación."
     ]
   ],
   "turbinado": [
@@ -23519,6 +23639,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-48",
       "Artículo 48. Procedimientos."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-42",
+      "Artículo 42. Impugnación de los acuerdos del órgano de "
+    ],
+    [
+      "BOE-A-2023-9170",
+      "title1",
+      "art-7",
+      "Artículo 7. Actuaciones en el ámbito local."
     ]
   ],
   "tutelante": [
@@ -24903,6 +25041,42 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title8",
       "art-33",
       "Artículo 33. Promoción del voluntariado desde los Centr"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title1",
+      "art-1",
+      "Artículo 1. Conceptos."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-45",
+      "Artículo 45. El consejo escolar del centro."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-49",
+      "Artículo 49. El consejo escolar del centro educativo co"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-61",
+      "Artículo 61. La comunidad educativa."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-64",
+      "Artículo 64. Participación de la familia en la comunida"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title7",
+      "art-99",
+      "Artículo 99. Autonomía pedagógica."
     ]
   ],
   "turbinacion": [
@@ -26631,6 +26805,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title1",
+      "art-5",
+      "Artículo 5. Finalidades."
     ]
   ],
   "tupinambo": [
@@ -27375,6 +27555,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title7",
       "art-143",
       "Artículo 143. Formación inicial del profesorado."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title6",
+      "art-91",
+      "Artículo 91. Formación inicial del profesorado."
     ]
   ],
   "tutorizados": [
@@ -28149,6 +28335,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-6",
       "Artículo 6. Daños excluidos."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title14",
+      "art-196",
+      "Artículo 196. Infracciones graves."
     ]
   ],
   "turisticamente": [
@@ -28525,6 +28717,22 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-3",
       "Artículo 3. Obligaciones generales."
+    ]
+  ],
+  "tumultuaria": [
+    [
+      "BOE-A-2023-13669",
+      "title12",
+      "art-161",
+      "Artículo 161. Infracciones graves."
+    ]
+  ],
+  "tumultuosas": [
+    [
+      "BOE-A-2023-13669",
+      "title14",
+      "art-195",
+      "Artículo 195. Infracciones muy graves."
     ]
   ]
 };

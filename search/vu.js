@@ -1629,6 +1629,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-137",
       "Artículo 137. Fomento de la composición equilibrada de "
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title2",
+      "art-171",
+      "Artículo 171. Infracciones."
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title9",
+      "art-98",
+      "Artículo 98. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title4",
+      "art-25",
+      "Artículo 25. Clasificación de las infracciones."
     ]
   ],
   "vulnerado": [
@@ -2021,6 +2039,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-16",
       "Artículo 16. Libre acceso a los establecimientos turíst"
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title3",
+      "art-22",
+      "Artículo 22. Exclusión para la obtención de recursos ec"
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title8",
+      "art-64",
+      "Artículo 64. Actas de inspección."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title13",
+      "art-131",
+      "Artículo 131. Publicidad de las sanciones."
     ]
   ],
   "vuelva": [
@@ -2443,6 +2479,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen excepcional de revocación de la ren"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias del Gobierno de las Illes Bale"
     ]
   ],
   "vulnera": [
@@ -3721,6 +3763,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title6",
       "art-50",
       "Artículo 50. Infracciones."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito temporal."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title2",
+      "art-7",
+      "Artículo 7. Informe de vulneraciones de derechos humano"
     ]
   ],
   "vulnerables": [
@@ -7271,6 +7325,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-13",
       "Artículo 13. Apoyo a transiciones vitales profundas y d"
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-61",
+      "Artículo 61. Prestaciones económicas."
     ]
   ],
   "vulnerabilidad": [
@@ -8909,6 +8969,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-97",
       "Artículo 97. Infracciones leves."
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title2",
+      "art-25",
+      "Artículo 25. Deberes de las entidades definidas como ag"
     ]
   ],
   "vuelvan": [
@@ -9971,6 +10037,42 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title6",
       "art-9",
       "Artículo 9. Tipificación de las conductas que perturban"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title3",
+      "art-26",
+      "Artículo 26. Servicio Público Vasco de Educación."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title3",
+      "art-28",
+      "Artículo 28. Garantías para una escolarización inclusiv"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-71",
+      "Artículo 71. Actuaciones de prevención."
+    ],
+    [
+      "BOE-A-2023-10134",
+      "title3",
+      "art-16",
+      "Artículo 16. Concepto de viviendas colaborativas de int"
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title2",
+      "art-14",
+      "Artículo 14. Régimen y aplicación de la sanción."
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title2",
+      "art-21",
+      "Artículo 21. Régimen jurídico de la revocación de sanci"
     ]
   ],
   "vui": [
@@ -10127,6 +10229,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-14",
       "Artículo 14. Participación de la consejería competente "
+    ],
+    [
+      "BOE-A-2023-9097",
+      "title2",
+      "art-6",
+      "Artículo 6. Sistema de cooperación de la Comunidad Autó"
     ]
   ],
   "vulnerabilidades": [
@@ -11153,6 +11261,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title6",
       "art-382",
       "Artículo 382. Publicidad formal."
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title2",
+      "art-24",
+      "Artículo 24. Derechos de las entidades definidas como a"
     ]
   ],
   "vulnerador": [
@@ -11489,6 +11603,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-24",
       "Artículo 24. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title4",
+      "art-25",
+      "Artículo 25. Clasificación de las infracciones."
     ]
   ],
   "vulnerabilizadas": [

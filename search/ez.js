@@ -16,5 +16,13 @@ window.BOE_SEARCH_SHARDS["ez"] = {
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
     ]
+  ],
+  "ezpatadantza": [
+    [
+      "BOE-A-2023-16401",
+      "title3",
+      "art-26",
+      "Artículo 26. Concepto de proyecto o actividad cultural."
+    ]
   ]
 };

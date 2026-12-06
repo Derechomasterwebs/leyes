@@ -2567,6 +2567,18 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title4",
       "art-176",
       "Artículo 176. Cuotas."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-120",
+      "Artículo 120. Auditoría de cuentas."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title4",
+      "art-34",
+      "Artículo 34. Elaboración y contenido."
     ]
   ],
   "bloqueada": [
@@ -3641,6 +3653,18 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title3",
       "art-14",
       "Artículo 14. Prestaciones sanitarias en materia trans."
+    ],
+    [
+      "BOE-A-2024-900",
+      "title4",
+      "art-40",
+      "Artículo 40. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title3",
+      "art-13",
+      "Artículo 13. Acto de dispensación."
     ]
   ],
   "bloque": [
@@ -5093,6 +5117,18 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-54",
+      "Artículo 54. Ámbitos de la programación general de la e"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title7",
+      "art-99",
+      "Artículo 99. Autonomía pedagógica."
     ]
   ],
   "blancos": [
@@ -5179,6 +5215,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-32",
+      "Artículo 32. Adopción de acuerdos."
     ]
   ],
   "bloquearan": [
@@ -5673,6 +5715,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title3",
       "art-13",
       "Artículo 13. Procedimiento para el traslado de cuentas "
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title3",
+      "art-13",
+      "Artículo 13. Acto de dispensación."
     ]
   ],
   "bla": [

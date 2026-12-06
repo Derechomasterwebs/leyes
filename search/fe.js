@@ -181,6 +181,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-63",
       "Artículo 63. Tasa por ocupación privativa."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title3",
+      "art-20",
+      "Artículo 20. Comercio del libro y apoyo a las librerías"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title4",
+      "art-36",
+      "Artículo 36. Actuaciones en el ámbito de la cultura emp"
     ]
   ],
   "ferroviarias": [
@@ -4187,6 +4199,30 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2024-446",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title3",
+      "art-23",
+      "Artículo 23. Salud en todas las políticas."
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-50",
+      "Artículo 50. Medio ambiente, ordenación del territorio,"
     ]
   ],
   "fermentacion": [
@@ -8353,6 +8389,126 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-26",
       "Artículo 26. Medidas específicas para las competiciones"
+    ],
+    [
+      "BOE-A-2024-446",
+      "title2",
+      "art-6",
+      "Artículo 6. Planes de acción para el fomento de las aso"
+    ],
+    [
+      "BOE-A-2023-16401",
+      "title3",
+      "art-41",
+      "Artículo 41. Concepto de actividad deportiva declarada "
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias del Gobierno de las Illes Bale"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title4",
+      "art-48",
+      "Artículo 48. Concepto de licencia deportiva."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title4",
+      "art-51",
+      "Artículo 51. Cobertura de riesgos para las personas fís"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title5",
+      "art-64",
+      "Artículo 64. Tipología."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title5",
+      "art-66",
+      "Artículo 66. Efectos de la inscripción."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title5",
+      "art-72",
+      "Artículo 72. Funcionamiento de las entidades deportivas"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title5",
+      "art-92",
+      "Artículo 92. Entidades organizadoras de competiciones d"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title5",
+      "art-100",
+      "Artículo 100. Funciones."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title5",
+      "art-109",
+      "Artículo 109. Tipos de asientos."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title12",
+      "art-155",
+      "Artículo 155. Ámbito disciplinario."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title5",
+      "art-40",
+      "Artículo 40. Adscripción federativa."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title5",
+      "art-41",
+      "Artículo 41. Integración de las federaciones vascas en "
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title5",
+      "art-48",
+      "Artículo 48. Explotación económica de las competiciones"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title6",
+      "art-61",
+      "Artículo 61. Clasificación de competiciones."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title6",
+      "art-62",
+      "Artículo 62. Ordenación, organización, calificación y a"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title7",
+      "art-75",
+      "Artículo 75. Programas y actividades de actividad físic"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title13",
+      "art-116",
+      "Artículo 116. Potestad disciplinaria."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title13",
+      "art-124",
+      "Artículo 124. Infracciones graves."
     ]
   ],
   "federacion": [
@@ -16671,6 +16827,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-119",
       "Artículo 119. Fomento del emprendimiento femenino."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-34",
+      "Artículo 34. Medidas específicas en el ámbito familiar."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-48",
+      "Artículo 48. Salud."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-54",
+      "Artículo 54. Definición, tipología y principios."
     ]
   ],
   "fedatario": [
@@ -19899,6 +20073,126 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-111",
       "Artículo 111. Recursos contra las resoluciones adoptada"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title3",
+      "art-43",
+      "Artículo 43. Derechos de formación y de retención."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title4",
+      "art-50",
+      "Artículo 50. Acreditación de licencias."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title4",
+      "art-52",
+      "Artículo 52. Duración."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title4",
+      "art-53",
+      "Artículo 53. Contenido de las licencias deportivas fede"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title4",
+      "art-55",
+      "Artículo 55. Formato de las licencias deportivas federa"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title4",
+      "art-56",
+      "Artículo 56. Carácter reglado."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title4",
+      "art-57",
+      "Artículo 57. Naturaleza y efectos de las licencias fede"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title4",
+      "art-58",
+      "Artículo 58. Derechos de las personas con licencia fede"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title4",
+      "art-62",
+      "Artículo 62. Cuantía de las licencias deportivas federa"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title5",
+      "art-34",
+      "Artículo 34. Estatutos."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title5",
+      "art-39",
+      "Artículo 39. Funciones públicas de carácter administrat"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title5",
+      "art-43",
+      "Artículo 43. Código de buena gobernanza."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title5",
+      "art-44",
+      "Artículo 44. Lenguas oficiales."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title5",
+      "art-45",
+      "Artículo 45. Publicidad de las normas federativas."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title6",
+      "art-69",
+      "Artículo 69. Expedición de licencias."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title6",
+      "art-70",
+      "Artículo 70. Aseguramiento de las personas titulares de"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title6",
+      "art-71",
+      "Artículo 71. Licencias federativas y escolares."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title9",
+      "art-85",
+      "Artículo 85. Protección de deportistas menores de edad."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title15",
+      "art-155",
+      "Artículo 155. Competencias."
     ]
   ],
   "fes": [
@@ -20173,6 +20467,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-119",
       "Artículo 119. Fomento del emprendimiento femenino."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title3",
+      "art-16",
+      "Artículo 16. Promoción de la igualdad efectiva en el de"
     ]
   ],
   "federativa": [
@@ -20595,6 +20895,108 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-93",
       "Artículo 93. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title4",
+      "art-49",
+      "Artículo 49. Clases de licencias deportivas."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title4",
+      "art-54",
+      "Artículo 54. Reconocimiento médico previo."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title4",
+      "art-57",
+      "Artículo 57. Naturaleza y efectos de las licencias fede"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title4",
+      "art-58",
+      "Artículo 58. Derechos de las personas con licencia fede"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title4",
+      "art-62",
+      "Artículo 62. Cuantía de las licencias deportivas federa"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title5",
+      "art-95",
+      "Artículo 95. Comités federativos."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title5",
+      "art-97",
+      "Artículo 97. Estatutos de las federaciones deportivas d"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title11",
+      "art-150",
+      "Artículo 150. Actividades profesionales y ámbito funcio"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title12",
+      "art-156",
+      "Artículo 156. Ámbito organizativo y de competición."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title12",
+      "art-163",
+      "Artículo 163. Sanciones por infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title12",
+      "art-164",
+      "Artículo 164. Sanciones por infracciones graves."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title12",
+      "art-165",
+      "Artículo 165. Sanciones por infracciones leves."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title5",
+      "art-31",
+      "Artículo 31. Régimen jurídico e inscripción en el Regis"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title5",
+      "art-39",
+      "Artículo 39. Funciones públicas de carácter administrat"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title5",
+      "art-40",
+      "Artículo 40. Adscripción federativa."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title5",
+      "art-43",
+      "Artículo 43. Código de buena gobernanza."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title5",
+      "art-45",
+      "Artículo 45. Publicidad de las normas federativas."
     ]
   ],
   "federativos": [
@@ -20861,6 +21263,90 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-92",
       "Artículo 92. Cuotas."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias del Gobierno de las Illes Bale"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title4",
+      "art-58",
+      "Artículo 58. Derechos de las personas con licencia fede"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title5",
+      "art-95",
+      "Artículo 95. Comités federativos."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title5",
+      "art-101",
+      "Artículo 101. Tutela de las competencias públicas."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title5",
+      "art-34",
+      "Artículo 34. Estatutos."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title5",
+      "art-39",
+      "Artículo 39. Funciones públicas de carácter administrat"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title5",
+      "art-42",
+      "Artículo 42. Facultades de intervención."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title5",
+      "art-43",
+      "Artículo 43. Código de buena gobernanza."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title5",
+      "art-44",
+      "Artículo 44. Lenguas oficiales."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title5",
+      "art-58",
+      "Artículo 58. Actos objeto de inscripción."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title9",
+      "art-85",
+      "Artículo 85. Protección de deportistas menores de edad."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title13",
+      "art-118",
+      "Artículo 118. Procedimiento ordinario."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title13",
+      "art-126",
+      "Artículo 126. Sanciones."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title15",
+      "art-155",
+      "Artículo 155. Competencias."
     ]
   ],
   "federada": [
@@ -20929,6 +21415,72 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title9",
       "art-64",
       "Artículo 64. Federaciones de cofradías."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title3",
+      "art-26",
+      "Artículo 26. Competiciones oficiales."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title4",
+      "art-57",
+      "Artículo 57. Naturaleza y efectos de las licencias fede"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title4",
+      "art-60",
+      "Artículo 60. Naturaleza y efectos de la licencia de act"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title4",
+      "art-61",
+      "Artículo 61. Naturaleza y efectos de la licencia multid"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title5",
+      "art-96",
+      "Artículo 96. Órganos disciplinarios deportivos."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title12",
+      "art-156",
+      "Artículo 156. Ámbito organizativo y de competición."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title12",
+      "art-161",
+      "Artículo 161. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title6",
+      "art-61",
+      "Artículo 61. Clasificación de competiciones."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title7",
+      "art-73",
+      "Artículo 73. Funciones y características."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title13",
+      "art-129",
+      "Artículo 129. Causas de extinción de la responsabilidad"
     ]
   ],
   "federativo": [
@@ -21039,6 +21591,42 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Conceptos de mecenazgo deportivo y de empre"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title3",
+      "art-33",
+      "Artículo 33. Competiciones aficionadas."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title5",
+      "art-95",
+      "Artículo 95. Comités federativos."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title5",
+      "art-100",
+      "Artículo 100. Funciones."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title5",
+      "art-104",
+      "Artículo 104. Transparencia y buen gobierno."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title5",
+      "art-43",
+      "Artículo 43. Código de buena gobernanza."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title13",
+      "art-124",
+      "Artículo 124. Infracciones graves."
     ]
   ],
   "federado": [
@@ -21233,6 +21821,78 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-37",
       "Artículo 37. Igualdad en el deporte."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title1",
+      "art-5",
+      "Artículo 5. Finalidades."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title5",
+      "art-88",
+      "Artículo 88. Clubes deportivos de régimen general."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title5",
+      "art-92",
+      "Artículo 92. Entidades organizadoras de competiciones d"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title12",
+      "art-155",
+      "Artículo 155. Ámbito disciplinario."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title12",
+      "art-161",
+      "Artículo 161. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title12",
+      "art-174",
+      "Artículo 174. Normativa aplicable."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title5",
+      "art-33",
+      "Artículo 33. Organización del deporte federado."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title5",
+      "art-53",
+      "Artículo 53. Unión de Federaciones Deportivas Vascas."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title6",
+      "art-61",
+      "Artículo 61. Clasificación de competiciones."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title7",
+      "art-73",
+      "Artículo 73. Funciones y características."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title8",
+      "art-83",
+      "Artículo 83. Escuela Vasca de la Actividad Física y del"
     ]
   ],
   "federados": [
@@ -21385,6 +22045,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-95",
       "Artículo 95. Solución extrajudicial de conflictos no sa"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title6",
+      "art-71",
+      "Artículo 71. Licencias federativas y escolares."
     ]
   ],
   "federatario": [
@@ -22079,6 +22745,48 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-153",
       "Artículo 153. Actuaciones especiales en casos de infrar"
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title2",
+      "art-17",
+      "Artículo 17. Redes y asociaciones."
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title6",
+      "art-48",
+      "Artículo 48. Medidas de fomento de la igualdad de géner"
+    ],
+    [
+      "BOE-A-2023-16401",
+      "title3",
+      "art-42",
+      "Artículo 42. Solicitud de declaración de interés social"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title3",
+      "art-16",
+      "Artículo 16. Promoción de la igualdad efectiva en el de"
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title5",
+      "art-44",
+      "Artículo 44. Líneas de intervención."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-80",
+      "Artículo 80. Empoderamiento de las mujeres rurales."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores, fines de la ley y crit"
     ]
   ],
   "fehacientes": [
@@ -24451,6 +25159,60 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-5",
       "Artículo 5. Fomento de las investigaciones."
+    ],
+    [
+      "BOE-A-2024-446",
+      "title2",
+      "art-24",
+      "Artículo 24. Medidas de promoción del asociacionismo y "
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title1",
+      "art-4",
+      "Artículo 4. Enfoques."
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title2",
+      "art-20",
+      "Artículo 20. Medidas en el ámbito de la comunicación y "
+    ],
+    [
+      "BOE-A-2023-9097",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios y enfoques."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-27",
+      "Artículo 27. Asociaciones y organizaciones."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-54",
+      "Artículo 54. Definición, tipología y principios."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-56",
+      "Artículo 56. Sensibilización y prevención."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-57",
+      "Artículo 57. Formación."
     ]
   ],
   "fetales": [
@@ -27915,6 +28677,30 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title8",
       "art-52",
       "Artículo 52. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title2",
+      "art-10",
+      "Artículo 10. Medios de comunicación social y otras acci"
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title3",
+      "art-12",
+      "Artículo 12. Acciones de ordenación y fomento."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title3",
+      "art-14",
+      "Artículo 14. Contenido mínimo."
     ]
   ],
   "fechando": [
@@ -28327,6 +29113,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-36",
       "Artículo 36. Igualdad en la cultura."
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title4",
+      "art-18",
+      "Artículo 18. Entidades juveniles."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-28",
+      "Artículo 28. Actividades culturales."
     ]
   ],
   "festividad": [
@@ -28705,6 +29503,48 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-64",
       "Artículo 64. Políticas de acción exterior y de cooperac"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title1",
+      "art-4",
+      "Artículo 4. Personas destinatarias."
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title1",
+      "art-4",
+      "Artículo 4. Enfoques."
+    ],
+    [
+      "BOE-A-2023-9097",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios y enfoques."
+    ],
+    [
+      "BOE-A-2023-9097",
+      "title3",
+      "art-20",
+      "Artículo 20. Las organizaciones sindicales de la Comuni"
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title4",
+      "art-16",
+      "Artículo 16. Planes para la igualdad de mujeres y hombr"
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-58",
+      "Artículo 58. Medidas generales para la detección, atenc"
     ]
   ],
   "fenosa": [
@@ -29623,6 +30463,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-8",
       "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "feve": [
@@ -29887,6 +30733,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-128",
       "Artículo 128. Sector turístico, hostelería y restauraci"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title7",
+      "art-75",
+      "Artículo 75. Programas y actividades de actividad físic"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title7",
+      "art-78",
+      "Artículo 78. Programas."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title7",
+      "art-81",
+      "Artículo 81. Programas."
     ]
   ],
   "fenecido": [
@@ -29941,6 +30805,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-65",
       "Artículo 65. Definición."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-54",
+      "Artículo 54. Definición, tipología y principios."
     ]
   ],
   "federico": [
@@ -30757,6 +31627,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title8",
       "art-175",
       "Artículo 175. Funciones de la unidad administrativa de "
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title3",
+      "art-16",
+      "Artículo 16. Promoción de la igualdad efectiva en el de"
     ]
   ],
   "ferrico": [
@@ -31045,6 +31921,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-2",
       "Artículo 2. Definiciones generales."
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "feculera": [
@@ -31093,6 +31975,36 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-54",
       "Artículo 54. Jóvenes y educación."
+    ],
+    [
+      "BOE-A-2024-446",
+      "title2",
+      "art-8",
+      "Artículo 8. Reconocimiento institucional."
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title1",
+      "art-4",
+      "Artículo 4. Enfoques."
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title3",
+      "art-29",
+      "Artículo 29. Agentes vinculados con la transformación g"
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title4",
+      "art-16",
+      "Artículo 16. Planes para la igualdad de mujeres y hombr"
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-32",
+      "Artículo 32. Currículo."
     ]
   ],
   "felib": [
@@ -31187,6 +32099,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-108",
       "Artículo 108. La Comisión para la Integración de la Igu"
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-41",
+      "Artículo 41. Acceso y condiciones de empleo."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-46",
+      "Artículo 46. Negociación colectiva."
     ]
   ],
   "feminicidios": [
@@ -31265,6 +32189,30 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-7",
       "Artículo 7. Organización administrativa."
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title1",
+      "art-4",
+      "Artículo 4. Enfoques."
+    ],
+    [
+      "BOE-A-2023-9097",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definición."
+    ],
+    [
+      "BOE-A-2023-9097",
+      "title2",
+      "art-4",
+      "Artículo 4. Planificación de la política."
+    ],
+    [
+      "BOE-A-2023-9097",
+      "title2",
+      "art-6",
+      "Artículo 6. Sistema de cooperación de la Comunidad Autó"
     ]
   ],
   "ferrovi": [
@@ -31681,6 +32629,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-12",
       "Artículo 12. Limitaciones del derecho de acceso al ento"
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title3",
+      "art-20",
+      "Artículo 20. Limitaciones y exclusiones del derecho de "
     ]
   ],
   "fepc": [
@@ -31689,6 +32643,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "fegamp": [

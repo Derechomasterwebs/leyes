@@ -5797,6 +5797,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-65",
       "Artículo 65. Definición."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-33",
+      "Artículo 33. Fomento de la alimentación sostenible."
     ]
   ],
   "libremente": [
@@ -17687,6 +17693,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-37",
       "Artículo 37. Incremento de retribuciones del personal a"
+    ],
+    [
+      "BOE-A-2023-23219",
+      "title4",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title3",
+      "art-24",
+      "Artículo 24. Autorización de nuevas oficinas de farmaci"
     ]
   ],
   "libertades": [
@@ -21501,6 +21519,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-22",
       "Artículo 22. Distancias."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-73",
+      "Artículo 73. Inclusión de infraestructuras de soporte p"
     ]
   ],
   "liderazgo": [
@@ -22067,6 +22091,102 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-119",
       "Artículo 119. Fomento del emprendimiento femenino."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios del Sistema Educativo Vasco."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-4",
+      "Artículo 4. Fines del Sistema Educativo Vasco."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title3",
+      "art-26",
+      "Artículo 26. Servicio Público Vasco de Educación."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-39",
+      "Artículo 39. El director o la directora de centros educ"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-40",
+      "Artículo 40. Equipo directivo."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title6",
+      "art-77",
+      "Artículo 77. Prospectiva."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title6",
+      "art-88",
+      "Artículo 88. Los servicios de apoyo a la educación. Car"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title6",
+      "art-93",
+      "Artículo 93. Papel del profesorado en la transformación"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title7",
+      "art-97",
+      "Artículo 97. Proyecto educativo."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title7",
+      "art-99",
+      "Artículo 99. Autonomía pedagógica."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones esenciales del Sistema de Salud P"
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title1",
+      "art-4",
+      "Artículo 4. Transversalidad de género."
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title2",
+      "art-29",
+      "Artículo 29. Programas de mentoría en las asociaciones."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title4",
+      "art-36",
+      "Artículo 36. Actuaciones en el ámbito de la cultura emp"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-80",
+      "Artículo 80. Empoderamiento de las mujeres rurales."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-54",
+      "Artículo 54. Definición, tipología y principios."
     ]
   ],
   "ligados": [
@@ -23379,6 +23499,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-80",
       "Artículo 80. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title7",
+      "art-147",
+      "Artículo 147. Sanción accesoria de decomiso de mercancí"
     ]
   ],
   "limitada": [
@@ -30843,6 +30969,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-30",
       "Artículo 30. Cuotas."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title12",
+      "art-177",
+      "Artículo 177. Composición."
     ]
   ],
   "limiten": [
@@ -32191,6 +32323,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-31",
       "Artículo 31. Incorporación por extinción de agencias."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-95",
+      "Artículo 95. Nombramiento de los liquidadores."
     ]
   ],
   "liquidables": [
@@ -35375,6 +35513,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-118",
       "Artículo 118. Pago en especie en los contratos de obras"
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-56",
+      "Artículo 56. Voto por representante."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, concepto y principios de actuación."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-16",
+      "Artículo 16. Concepto y clases."
     ]
   ],
   "liquidar": [
@@ -37753,6 +37909,102 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-12",
       "Artículo 12. Patrimonio Cultural de Castilla y León."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title5",
+      "art-68",
+      "Artículo 68. Proyectos lingüísticos en el sistema educa"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title5",
+      "art-69",
+      "Artículo 69. Tratamiento integral e integrado de las le"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title5",
+      "art-73",
+      "Artículo 73. Formación del personal no docente."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title5",
+      "art-74",
+      "Artículo 74. Uso ambiental del euskera y responsabilida"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title6",
+      "art-90",
+      "Artículo 90. Creación, naturaleza y fines del Instituto"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title7",
+      "art-96",
+      "Artículo 96. Instrumentos de autonomía de gestión en lo"
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title3",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title4",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-2023-23219",
+      "title3",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2023-23219",
+      "title6",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-2023-23219",
+      "title6",
+      "art-50",
+      "Artículo 50."
+    ],
+    [
+      "BOE-A-2023-23219",
+      "title6",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-2023-23219",
+      "title6",
+      "art-52",
+      "Artículo 52."
+    ],
+    [
+      "BOE-A-2023-13801",
+      "title3",
+      "art-11",
+      "Artículo 11. Apoyo institucional."
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos generales."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-77",
+      "Artículo 77. Medidas en materia de patrimonio cultural."
     ]
   ],
   "linguistica": [
@@ -39251,6 +39503,126 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-21",
       "Artículo 21. Plan de uso de las lenguas en el ámbito no"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title3",
+      "art-26",
+      "Artículo 26. Servicio Público Vasco de Educación."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title5",
+      "art-68",
+      "Artículo 68. Proyectos lingüísticos en el sistema educa"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title5",
+      "art-72",
+      "Artículo 72. Formación del personal docente en la enseñ"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title5",
+      "art-74",
+      "Artículo 74. Uso ambiental del euskera y responsabilida"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title6",
+      "art-75",
+      "Artículo 75. Innovación educativa."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title6",
+      "art-77",
+      "Artículo 77. Prospectiva."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title7",
+      "art-98",
+      "Artículo 98. Autonomía y calidad de los centros educati"
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title2",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title2",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title4",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title4",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title6",
+      "art-52",
+      "Artículo 52."
+    ],
+    [
+      "BOE-A-2023-23219",
+      "title6",
+      "art-50",
+      "Artículo 50."
+    ],
+    [
+      "BOE-A-2023-23219",
+      "title6",
+      "art-52",
+      "Artículo 52."
+    ],
+    [
+      "BOE-A-2023-23219",
+      "title6",
+      "art-53",
+      "Artículo 53."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-79",
+      "Artículo 79. Derechos lingüísticos de las personas cons"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title7",
+      "art-142",
+      "Artículo 142. Otras infracciones."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title6",
+      "art-67",
+      "Artículo 67. Ventanilla única de eventos deportivos."
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title3",
+      "art-37",
+      "Artículo 37. Acuerdo de iniciación."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "libres": [
@@ -40683,6 +41055,48 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-22",
       "Artículo 22. Bienes inmateriales de interés cultural."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title1",
+      "art-1",
+      "Artículo 1. Conceptos."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title3",
+      "art-34",
+      "Artículo 34. Corresponsabilidad de las familias y agent"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title5",
+      "art-69",
+      "Artículo 69. Tratamiento integral e integrado de las le"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title6",
+      "art-80",
+      "Artículo 80. Ámbitos de los procesos de evaluación educ"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title6",
+      "art-90",
+      "Artículo 90. Creación, naturaleza y fines del Instituto"
+    ],
+    [
+      "BOE-A-2023-23219",
+      "title6",
+      "art-53",
+      "Artículo 53."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-83",
+      "Artículo 83. Medidas de apoyo a la juventud."
     ]
   ],
   "litoral": [
@@ -41917,6 +42331,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-20",
       "Artículo 20. Áreas Patrimoniales de interés cultural."
+    ],
+    [
+      "BOE-A-2023-16401",
+      "title3",
+      "art-26",
+      "Artículo 26. Concepto de proyecto o actividad cultural."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title5",
+      "art-43",
+      "Artículo 43. Bienes integrantes del patrimonio bibliogr"
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title2",
+      "art-9",
+      "Artículo 9. Museo del Flamenco de Andalucía."
     ]
   ],
   "licuados": [
@@ -45661,6 +46093,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-35",
       "Artículo 35. De las zonas protegidas de interés pesquer"
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title1",
+      "art-6",
+      "Artículo 6. Secciones."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas en materia de educación."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-41",
+      "Artículo 41. Acceso y condiciones de empleo."
     ]
   ],
   "licitacion": [
@@ -49781,6 +50231,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-38",
       "Artículo 38. Compromisos para la adhesión."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title4",
+      "art-14",
+      "Artículo 14. Reconocimiento individual."
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title2",
+      "art-5",
+      "Artículo 5. La Comisión de Coordinación de las Policías"
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title3",
+      "art-19",
+      "Artículo 19. La edición institucional."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "licitaciones": [
@@ -50389,6 +50863,66 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-10",
       "Artículo 10. Confidencialidad de la documentación y pub"
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores de la contratación públ"
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-11",
+      "Artículo 11. Racionalización de la contratación pública"
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-19",
+      "Artículo 19. Adhesiones a la Central General de Compras"
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-27",
+      "Artículo 27. Reducción y medición de la huella de carbo"
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-33",
+      "Artículo 33. Fomento de la alimentación sostenible."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-57",
+      "Artículo 57. Control de calidad en la ejecución."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title3",
+      "art-79",
+      "Artículo 79. Plataforma de Contratación del Sector Públ"
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title3",
+      "art-80",
+      "Artículo 80. Perfil de contratante."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title3",
+      "art-83",
+      "Artículo 83. Catálogo de Contratación Centralizada."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title3",
+      "art-84",
+      "Artículo 84. Ámbito de aplicación."
     ]
   ],
   "licitadores": [
@@ -51659,6 +52193,36 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-56",
       "Artículo 56. Compatibilidad con actividades privadas."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title2",
+      "art-5",
+      "Artículo 5. La lectura."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title2",
+      "art-10",
+      "Artículo 10. Medios de comunicación social y otras acci"
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title3",
+      "art-16",
+      "Artículo 16. Apoyo a la creación y a la promoción de lo"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho a la libertad de expresión."
+    ],
+    [
+      "BOE-A-2023-12668",
+      "title2",
+      "art-8",
+      "Artículo 8. Incompatibilidades."
     ]
   ],
   "litigiosas": [
@@ -51913,6 +52477,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-23",
       "Artículo 23. Atribuciones."
+    ],
+    [
+      "BOE-A-2023-13763",
+      "title3",
+      "art-16",
+      "Artículo 16. Convenio."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title12",
+      "art-182",
+      "Artículo 182. Funciones."
     ]
   ],
   "licitadoras": [
@@ -52131,6 +52707,132 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-57",
       "Artículo 57. Huella de carbono de productos, servicios "
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores de la contratación públ"
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-14",
+      "Artículo 14. Sistemas dinámicos de adquisición."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-27",
+      "Artículo 27. Reducción y medición de la huella de carbo"
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-37",
+      "Artículo 37. Indemnidad de las condiciones laborales."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-39",
+      "Artículo 39. Responsabilidad social y reserva legal de "
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-41",
+      "Artículo 41. Medidas de igualdad."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-70",
+      "Artículo 70. Cesión del contrato."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title3",
+      "art-75",
+      "Artículo 75. Tramitación electrónica del procedimiento."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title3",
+      "art-76",
+      "Artículo 76. Presentación electrónica de ofertas."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title3",
+      "art-79",
+      "Artículo 79. Plataforma de Contratación del Sector Públ"
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title3",
+      "art-82",
+      "Artículo 82. Registro de Licitadores de la Comunidad Au"
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title3",
+      "art-85",
+      "Artículo 85. Condiciones de la subasta electrónica."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title3",
+      "art-86",
+      "Artículo 86. Desarrollo de la subasta electrónica."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title3",
+      "art-87",
+      "Artículo 87. Admisibilidad y validez de las pujas."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title4",
+      "art-90",
+      "Artículo 90. Apoyo administrativo al órgano de contrata"
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title4",
+      "art-91",
+      "Artículo 91. Mesas de contratación. Concepto y funcione"
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title4",
+      "art-104",
+      "Artículo 104. Fomento y defensa de la competencia."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title4",
+      "art-106",
+      "Artículo 106. Protocolos de legalidad para las empresas"
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title4",
+      "art-108",
+      "Artículo 108. Medidas de cumplimiento voluntario."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title4",
+      "art-113",
+      "Artículo 113. Información sobre contratación pública en"
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title4",
+      "art-22",
+      "Artículo 22. Contratación pública."
     ]
   ],
   "licite": [
@@ -53197,6 +53899,78 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-131",
       "Artículo 131. Subasta pública a la baja."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title3",
+      "art-75",
+      "Artículo 75. Tramitación electrónica del procedimiento."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title3",
+      "art-76",
+      "Artículo 76. Presentación electrónica de ofertas."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title3",
+      "art-77",
+      "Artículo 77. Contratos menores."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title3",
+      "art-86",
+      "Artículo 86. Desarrollo de la subasta electrónica."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title3",
+      "art-87",
+      "Artículo 87. Admisibilidad y validez de las pujas."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title3",
+      "art-88",
+      "Artículo 88. Cierre de la subasta y adjudicación del co"
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title4",
+      "art-90",
+      "Artículo 90. Apoyo administrativo al órgano de contrata"
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title4",
+      "art-91",
+      "Artículo 91. Mesas de contratación. Concepto y funcione"
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title4",
+      "art-103",
+      "Artículo 103. Conflictos de intereses."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title4",
+      "art-105",
+      "Artículo 105. Participación previa de empresas."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title4",
+      "art-108",
+      "Artículo 108. Medidas de cumplimiento voluntario."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title4",
+      "art-132",
+      "Artículo 132. Temeridad o mala fe en la interposición d"
     ]
   ],
   "liberatorios": [
@@ -53609,6 +54383,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-26",
       "Artículo 26. Reserva de contratos a centros especiales "
+    ],
+    [
+      "BOE-A-2023-11946",
+      "title5",
+      "art-31",
+      "Artículo 31. Priorización en contratos de suministros."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-17",
+      "Artículo 17. Central General de Compras de Aragón."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-45",
+      "Artículo 45. Inadecuación o ausencia de ofertas."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-52",
+      "Artículo 52. Contratos mixtos de investigación sanitari"
     ]
   ],
   "liberada": [
@@ -54325,6 +55123,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-5",
       "Artículo 5. Baja y cancelación de asientos en el Regist"
+    ],
+    [
+      "BOE-A-2023-13763",
+      "title5",
+      "art-41",
+      "Artículo 41. Liquidación."
     ]
   ],
   "liberales": [
@@ -54495,6 +55299,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-10",
       "Artículo 10. Adscripción a las cámaras."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-111",
+      "Artículo 111. Cooperativas de servicios empresariales y"
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title3",
+      "art-16",
+      "Artículo 16. Determinación de los lugares y espacios a "
     ]
   ],
   "libranzas": [
@@ -54637,6 +55453,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title2",
+      "art-10",
+      "Artículo 10. Medios de comunicación social y otras acci"
     ]
   ],
   "litro": [
@@ -59761,6 +60583,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-185",
       "Artículo 185. Cuotas."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title7",
+      "art-101",
+      "Artículo 101. Autonomía de gestión de los centros públi"
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-107",
+      "Artículo 107. Transformación de una sociedad cooperativ"
     ]
   ],
   "liquidadas": [
@@ -60477,6 +61311,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title9",
       "art-126",
       "Artículo 126. Responsables de la obligación de reintegr"
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-49",
+      "Artículo 49. Aportaciones voluntarias al capital social"
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-53",
+      "Artículo 53. Reembolso de las aportaciones y responsabi"
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-98",
+      "Artículo 98. Adjudicación del haber social."
     ]
   ],
   "literatura": [
@@ -60803,6 +61655,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-12",
       "Artículo 12. Educación Secundaria Obligatoria y Bachill"
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "licitos": [
@@ -61027,6 +61885,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-27",
       "Artículo 27. Obligaciones."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-35",
+      "Artículo 35. Obligaciones y responsabilidad de las pers"
     ]
   ],
   "liquidadoras": [
@@ -61383,6 +62247,42 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-21",
       "Artículo 21. Intereses."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-110",
+      "Artículo 110. Eficacia de las causas de disolución."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-111",
+      "Artículo 111. Liquidación, nombramiento y atribuciones "
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-112",
+      "Artículo 112. Intervención de la liquidación."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-114",
+      "Artículo 114. Operaciones finales."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-163",
+      "Artículo 163. Régimen social."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title5",
+      "art-80",
+      "Artículo 80. Liquidación de la entidad deportiva."
     ]
   ],
   "limitrofe": [
@@ -61637,6 +62537,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-145",
       "Artículo 145. Finalidad y organización de los bancos mu"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title6",
+      "art-66",
+      "Artículo 66. Participación de clubes y agrupaciones en "
     ]
   ],
   "limitados": [
@@ -63493,6 +64399,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-65-bis",
       "Artículo 65 bis. Procedimiento de determinación de las "
+    ],
+    [
+      "BOE-A-2023-12668",
+      "title3",
+      "art-35",
+      "Artículo 35. Asistencia a las reuniones."
     ]
   ],
   "litigar": [
@@ -65427,6 +66339,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-175",
       "Artículo 175. Liberación de expropiaciones."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-35",
+      "Artículo 35. Obligaciones y responsabilidad de las pers"
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-21",
+      "Artículo 21. Obligaciones y derechos de los socios."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-117",
+      "Artículo 117. Régimen de las cooperativas de viviendas."
     ]
   ],
   "librara": [
@@ -69057,6 +69987,36 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-38",
       "Artículo 38. Tipos de uso."
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title4",
+      "art-35",
+      "Artículo 35. Usos compatibles en el área de protección "
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title5",
+      "art-110",
+      "Artículo 110. Efectos de los análisis practicados."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title9",
+      "art-131",
+      "Artículo 131. Violencia derivada de los acontecimientos"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title11",
+      "art-150",
+      "Artículo 150. Actividades profesionales y ámbito funcio"
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-54",
+      "Artículo 54. Definición, tipología y principios."
     ]
   ],
   "limpias": [
@@ -69919,6 +70879,54 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title1",
+      "art-5",
+      "Artículo 5. Finalidades."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title3",
+      "art-36",
+      "Artículo 36. Programas de actividad física y deporte en"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title5",
+      "art-88",
+      "Artículo 88. Clubes deportivos de régimen general."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title9",
+      "art-132",
+      "Artículo 132. Concepto."
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos y condiciones higiénico-sanitari"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores, fines de la ley y crit"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title8",
+      "art-83",
+      "Artículo 83. Escuela Vasca de la Actividad Física y del"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title12",
+      "art-113",
+      "Artículo 113. Objetivos y medidas en materia de prevenc"
     ]
   ],
   "ligas": [
@@ -70341,6 +71349,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-127",
       "Artículo 127. Cuota."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title6",
+      "art-65",
+      "Artículo 65. Integridad de las competiciones deportivas"
     ]
   ],
   "liga": [
@@ -71155,6 +72169,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-50",
       "Artículo 50. Personal farmacéutico."
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title3",
+      "art-17",
+      "Artículo 17. Los recursos humanos en la oficina de farm"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title12",
+      "art-179",
+      "Artículo 179. Elección de la presidencia y de la vicepr"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title15",
+      "art-157",
+      "Artículo 157. Composición."
     ]
   ],
   "liquidan": [
@@ -73391,6 +74423,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-106",
       "Artículo 106. Bienes y derechos litigiosos."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-102",
+      "Artículo 102. Cooperativas de trabajo."
     ]
   ],
   "librador": [
@@ -74427,6 +75465,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-237",
       "Artículo 237. Infracciones en materia de edificación."
+    ],
+    [
+      "BOE-A-2023-11946",
+      "title4",
+      "art-23",
+      "Artículo 23. Alcance de la inscripción en el Banco de T"
     ]
   ],
   "limitativos": [
@@ -75329,6 +76373,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-14",
       "Artículo 14. Gestión."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-114",
+      "Artículo 114. Operaciones finales."
     ]
   ],
   "liquidatorias": [
@@ -78037,6 +79087,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-58",
       "Artículo 58. Cuotas."
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title3",
+      "art-16",
+      "Artículo 16. Determinación de los lugares y espacios a "
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title3",
+      "art-17",
+      "Artículo 17. Ejercicio del derecho de acceso en los med"
     ]
   ],
   "licuado": [
@@ -79873,6 +80935,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-19",
       "Artículo 19. Autorización y modificación de instalacion"
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title3",
+      "art-22",
+      "Artículo 22. Publicidad de las oficinas de farmacia, de"
     ]
   ],
   "liberalizadas": [
@@ -79967,6 +81035,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-18",
       "Artículo 18. Especificidades de la contratación de proy"
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-27",
+      "Artículo 27. Reducción y medición de la huella de carbo"
     ]
   ],
   "licencien": [
@@ -80145,6 +81219,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-20",
       "Artículo 20. Funciones del personal directivo público p"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title7",
+      "art-97",
+      "Artículo 97. Proyecto educativo."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title7",
+      "art-99",
+      "Artículo 99. Autonomía pedagógica."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title7",
+      "art-100",
+      "Artículo 100. Ámbito de la autonomía organizativa de ce"
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title4",
+      "art-100",
+      "Artículo 100. Comité para el fomento de la innovación e"
     ]
   ],
   "listo": [
@@ -82205,6 +83303,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-17",
       "Artículo 17. Composición y constitución."
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "licenciaturas": [
@@ -82319,6 +83423,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-29",
       "Artículo 29. Régimen de contratación."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios y valores."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title3",
+      "art-20",
+      "Artículo 20. Comercio del libro y apoyo a las librerías"
     ]
   ],
   "librerias": [
@@ -82369,6 +83491,48 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-25",
       "Artículo 25. Servicios complementarios y otros usos de "
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title2",
+      "art-7",
+      "Artículo 7. Las librerías."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title2",
+      "art-10",
+      "Artículo 10. Medios de comunicación social y otras acci"
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title3",
+      "art-14",
+      "Artículo 14. Acuerdos y convenios."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title3",
+      "art-16",
+      "Artículo 16. Apoyo a la creación y a la promoción de lo"
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title3",
+      "art-19",
+      "Artículo 19. La edición institucional."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title3",
+      "art-20",
+      "Artículo 20. Comercio del libro y apoyo a las librerías"
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title3",
+      "art-21",
+      "Artículo 21. Distinciones de calidad."
     ]
   ],
   "licitas": [
@@ -82521,6 +83685,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-11",
       "Artículo 11. Asistencia a través de Osakidetza-Servicio"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title5",
+      "art-69",
+      "Artículo 69. Estatutos."
     ]
   ],
   "libranza": [
@@ -83117,6 +84287,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-206",
       "Artículo 206. Pliegos y anteproyecto de obra y explotac"
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-16",
+      "Artículo 16. Concepto y clases."
     ]
   ],
   "liderados": [
@@ -83215,6 +84391,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-50",
       "Artículo 50. Universidades públicas de Galicia."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-36",
+      "Artículo 36. Sistema Universitario Vasco."
     ]
   ],
   "libera": [
@@ -84035,6 +85217,48 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-9",
       "Artículo 9. Determinación de los Ingresos Tributarios d"
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines de la ley."
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title1",
+      "art-8",
+      "Artículo 8. Gestión integrada del litoral."
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title3",
+      "art-23",
+      "Artículo 23. Las directrices de ordenación del litoral."
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title3",
+      "art-24",
+      "Artículo 24. El Plan de ordenación costera."
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title5",
+      "art-54",
+      "Artículo 54. Actuaciones estratégicas."
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title5",
+      "art-56",
+      "Artículo 56. Red de sendas litorales."
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title5",
+      "art-59",
+      "Artículo 59. Sostenibilidad económica y social del sect"
     ]
   ],
   "life": [
@@ -84739,6 +85963,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-95",
       "Artículo 95. Órganos competentes."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title2",
+      "art-171",
+      "Artículo 171. Infracciones."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-47",
+      "Artículo 47. El capital social."
     ]
   ],
   "listadas": [
@@ -86693,6 +87929,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-127",
       "Artículo 127. Igualdad de género en el desarrollo rural"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-80",
+      "Artículo 80. Empoderamiento de las mujeres rurales."
     ]
   ],
   "limitase": [
@@ -89155,6 +90397,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title2",
+      "art-11",
+      "Artículo 11. Modalidades de la cooperación al desarroll"
     ]
   ],
   "link": [
@@ -89955,6 +91203,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-10",
       "Artículo 10. Exclusiones al precio fijo."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "licor": [
@@ -90059,6 +91313,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-11",
       "Artículo 11. Excepciones al precio fijo."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title2",
+      "art-7",
+      "Artículo 7. Las librerías."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title2",
+      "art-9",
+      "Artículo 9. Planes de actuación."
     ]
   ],
   "lidiados": [
@@ -91117,6 +92383,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2023-10346",
+      "title4",
+      "art-9",
+      "Artículo 9. Uso de los símbolos."
     ]
   ],
   "limitarles": [
@@ -91175,6 +92447,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-8",
       "Artículo 8. Ejercicio del derecho."
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title3",
+      "art-17",
+      "Artículo 17. Ejercicio del derecho de acceso en los med"
     ]
   ],
   "lig": [
@@ -91941,6 +93219,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-59",
       "Artículo 59. Fomento y apoyo al liderazgo educativo."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-36",
+      "Artículo 36. Gobernanza del Sistema Educativo Vasco."
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title2",
+      "art-9",
+      "Artículo 9. Centros e institutos de investigación."
     ]
   ],
   "limpiezas": [
@@ -92261,6 +93551,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-27",
       "Artículo 27. Participación de las organizaciones sindic"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-64",
+      "Artículo 64. Participación de la familia en la comunida"
+    ],
+    [
+      "BOE-A-2023-9097",
+      "title3",
+      "art-20",
+      "Artículo 20. Las organizaciones sindicales de la Comuni"
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-54",
+      "Artículo 54. Definición, tipología y principios."
     ]
   ],
   "limitandolos": [
@@ -92597,6 +93905,44 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-108",
       "Artículo 108. Cuotas."
+    ]
+  ],
+  "lidera": [
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-39",
+      "Artículo 39. El director o la directora de centros educ"
+    ],
+    [
+      "BOE-A-2023-9097",
+      "title3",
+      "art-19",
+      "Artículo 19. La Universidad de Extremadura."
+    ]
+  ],
+  "licitara": [
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-16",
+      "Artículo 16. Concepto y clases."
+    ]
+  ],
+  "ligandose": [
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-58",
+      "Artículo 58. Responsable del contrato."
+    ]
+  ],
+  "ligar": [
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-61",
+      "Artículo 61. Evaluación de la calidad."
     ]
   ]
 };

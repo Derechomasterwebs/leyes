@@ -7543,6 +7543,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-14",
       "Artículo 14. Útiles de pesca."
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title5",
+      "art-55",
+      "Artículo 55. Usos de la cadena mar-industria alimentari"
     ]
   ],
   "bursatil": [
@@ -7985,6 +7991,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-26",
       "Artículo 26. Otorgamiento de concesiones o derechos de "
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-28",
+      "Artículo 28. Actividades culturales."
     ]
   ],
   "buscador": [
@@ -9227,6 +9239,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-8",
       "Artículo 8. Plan integral de sensibilización y prevenci"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-25",
+      "Artículo 25. Derecho al desarrollo de la competencia di"
     ]
   ],
   "butlleti": [
@@ -9973,6 +9991,66 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-8",
       "Artículo 8. Organización y funciones."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-26",
+      "Artículo 26. Actos de inscripción obligatoria."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-105",
+      "Artículo 105. Procedimiento de fusión."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-107",
+      "Artículo 107. Transformación de una sociedad cooperativ"
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-110",
+      "Artículo 110. Eficacia de las causas de disolución."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-114",
+      "Artículo 114. Operaciones finales."
+    ],
+    [
+      "BOE-A-2023-13763",
+      "title3",
+      "art-12",
+      "Artículo 12. Información pública y ratificación."
+    ],
+    [
+      "BOE-A-2023-13763",
+      "title3",
+      "art-13",
+      "Artículo 13. Autorización y constitución."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title5",
+      "art-97",
+      "Artículo 97. Estatutos de las federaciones deportivas d"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title12",
+      "art-178",
+      "Artículo 178. Nombramiento de las personas que lo integ"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title12",
+      "art-180",
+      "Artículo 180. Duración del mandato y causas de suspensi"
     ]
   ],
   "busquedas": [
@@ -10621,6 +10699,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines del sistema educativo extremeño."
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "bucodental": [
@@ -10827,6 +10911,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-6",
       "Artículo 6. Las prestaciones en materia de salud públic"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho a la protección de la salud y a la"
     ]
   ],
   "buscando": [
@@ -11297,6 +11387,30 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-39",
       "Artículo 39. Edificación y rehabilitación de edificios."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-33",
+      "Artículo 33. Protección y reparación del daño."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title3",
+      "art-53",
+      "Artículo 53. El Consejo Autonómico de Participación de "
+    ],
+    [
+      "BOE-A-2023-9097",
+      "title2",
+      "art-8",
+      "Artículo 8. Transparencia, rendición de cuentas y evalu"
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title2",
+      "art-14",
+      "Artículo 14. Régimen y aplicación de la sanción."
     ]
   ],
   "buscaran": [
@@ -11443,6 +11557,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title7",
       "art-148",
       "Artículo 148. Criterios de actuación en la Administraci"
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-28",
+      "Artículo 28. Elementos de consumo energético."
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title6",
+      "art-23",
+      "Artículo 23. Formación para los y las profesionales."
     ]
   ],
   "burunduky": [
@@ -11807,6 +11933,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "burgos": [
@@ -12549,6 +12681,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-11",
       "Artículo 11. Políticas prioritarias para el impulso dem"
+    ],
+    [
+      "BOE-A-2024-446",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios del fomento del asociacionismo."
     ]
   ],
   "bujias": [
@@ -12815,6 +12953,24 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title5",
       "art-146",
       "Artículo 146. Funcionamiento de los bancos municipales "
+    ],
+    [
+      "BOE-A-2023-25012",
+      "title2",
+      "art-9",
+      "Artículo 9. Fomento del transporte público."
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title4",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-2023-23219",
+      "title6",
+      "art-54",
+      "Artículo 54."
     ]
   ],
   "buzon": [
@@ -13311,6 +13467,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title5",
       "art-81",
       "Artículo 81. Infracciones."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-33",
+      "Artículo 33. Protección y reparación del daño."
     ]
   ],
   "buscarse": [
@@ -14473,6 +14635,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-95",
       "Artículo 95. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-15467",
+      "title5",
+      "art-47",
+      "Artículo 47. Infracciones."
     ]
   ],
   "burocracia": [
@@ -14689,6 +14857,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title5",
       "art-46",
       "Artículo 46. Concepto."
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title3",
+      "art-16",
+      "Artículo 16. Determinación de los lugares y espacios a "
     ]
   ],
   "bufes": [

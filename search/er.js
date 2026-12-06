@@ -4359,6 +4359,108 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-52",
       "Artículo 52. Aguas de Control de Especies Exóticas."
+    ],
+    [
+      "BOE-A-2023-26637",
+      "title2",
+      "art-21",
+      "Artículo 21. Protocolos de actuación."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-34",
+      "Artículo 34. Medidas específicas en el ámbito familiar."
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title2",
+      "art-6",
+      "Artículo 6. Incorporación del principio de no discrimin"
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title2",
+      "art-16",
+      "Artículo 16. Medidas en el ámbito de la salud."
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title2",
+      "art-20",
+      "Artículo 20. Medidas en el ámbito de la comunicación y "
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores, fines de la ley y crit"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title4",
+      "art-21",
+      "Artículo 21. Integridad en las competiciones deportivas"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title12",
+      "art-113",
+      "Artículo 113. Objetivos y medidas en materia de prevenc"
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title5",
+      "art-20",
+      "Artículo 20. Programas de prevención en salud mental y "
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title6",
+      "art-25",
+      "Artículo 25. Investigación en salud mental."
+    ],
+    [
+      "BOE-A-2023-9097",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definición."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-30",
+      "Artículo 30. Órgano de asesoramiento y control de la pu"
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-47",
+      "Artículo 47. Seguridad y salud laboral."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-54",
+      "Artículo 54. Definición, tipología y principios."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-56",
+      "Artículo 56. Sensibilización y prevención."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-73",
+      "Artículo 73. Finalización."
     ]
   ],
   "eran": [
@@ -5389,6 +5491,24 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-77",
+      "Artículo 77. Baja de la inscripción en el registro."
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de discriminación."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title13",
+      "art-124",
+      "Artículo 124. Infracciones graves."
     ]
   ],
   "eruptivos": [
@@ -6005,6 +6125,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-37",
       "Artículo 37. Derechos de las personas denunciantes."
+    ],
+    [
+      "BOE-A-2023-16401",
+      "title3",
+      "art-26",
+      "Artículo 26. Concepto de proyecto o actividad cultural."
     ]
   ],
   "erasmus": [
@@ -6147,6 +6273,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title6",
       "art-204",
       "Artículo 204. Acuerdos impugnables."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-36",
+      "Artículo 36. Impugnación de los acuerdos de la Asamblea"
     ]
   ],
   "ertms": [
@@ -6297,6 +6429,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title7",
       "art-41",
       "Artículo 41. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-23",
+      "Artículo 23. Derecho a jugar, al ocio, al esparcimiento"
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title2",
+      "art-21",
+      "Artículo 21. Medidas en el ámbito del deporte, ocio y t"
     ]
   ],
   "erige": [
@@ -7107,6 +7251,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-90",
       "Artículo 90. Edificios fuera de ordenación."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title7",
+      "art-29",
+      "Artículo 29. Lugares, espacios e itinerarios de memoria"
     ]
   ],
   "erizos": [
@@ -7423,6 +7573,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title9",
+      "art-88",
+      "Artículo 88. Asistencia sanitaria."
     ]
   ],
   "erratica": [
@@ -7725,6 +7881,24 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title8",
       "art-42",
       "Artículo 42. Justicia y orden público."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title9",
+      "art-103",
+      "Artículo 103. Funciones de la autoridad sanitaria."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title3",
+      "art-10",
+      "Artículo 10. Puesta en conocimiento por indicios de la "
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title6",
+      "art-24",
+      "Artículo 24. Hallazgo casual de restos humanos."
     ]
   ],
   "eresma": [
@@ -8513,6 +8687,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title8",
+      "art-30",
+      "Artículo 30. Elementos contrarios a la memoria históric"
     ]
   ],
   "ernest": [
@@ -8573,6 +8753,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-59",
       "Artículo 59. Publicidad dirigida a los niños y a los ad"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-41",
+      "Artículo 41. Limitaciones a la publicidad dirigida a lo"
     ]
   ],
   "erosionables": [
@@ -8603,6 +8789,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidades."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
     ]
   ],
   "erradiquen": [
@@ -9007,6 +9199,30 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-32",
       "Artículo 32. Erradicación del sexismo en el lenguaje in"
+    ]
+  ],
+  "ereserkia": [
+    [
+      "BOE-A-2023-23220",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ]
+  ],
+  "ericam": [
+    [
+      "BOE-A-2023-15467",
+      "title3",
+      "art-25",
+      "Artículo 25. Equipos de protección civil de la Comunida"
+    ]
+  ],
+  "eryica": [
+    [
+      "BOE-A-2023-12206",
+      "title6",
+      "art-52",
+      "Artículo 52. Acceso a la información de las personas jó"
     ]
   ]
 };

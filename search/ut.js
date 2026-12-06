@@ -15953,6 +15953,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-7",
       "Artículo 7. Tipos de voluntariado."
+    ],
+    [
+      "BOE-A-2023-25012",
+      "title2",
+      "art-12",
+      "Artículo 12. Fomento de la accesibilidad a medios de tr"
     ]
   ],
   "utensilios": [
@@ -16497,6 +16503,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-43",
       "Artículo 43. El arbitraje."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title12",
+      "art-181",
+      "Artículo 181. Vacantes."
     ]
   ],
   "utilizarlos": [
@@ -16961,6 +16973,60 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-26",
       "Artículo 26. Condiciones básicas de accesibilidad y no "
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-17",
+      "Artículo 17. Enseñanzas de idiomas."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title8",
+      "art-90",
+      "Artículo 90. Funciones del Sistema de Información en Sa"
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title10",
+      "art-115",
+      "Artículo 115. Tipos de infracciones."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-21",
+      "Artículo 21. Derecho a la participación."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-41",
+      "Artículo 41. Limitaciones a la publicidad dirigida a lo"
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-98",
+      "Artículo 98. Documentación social."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-45",
+      "Artículo 45. Información del etiquetado y presentación "
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title10",
+      "art-136",
+      "Artículo 136. Accesibilidad a las instalaciones y a los"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title5",
+      "art-43",
+      "Artículo 43. Código de buena gobernanza."
     ]
   ],
   "utiliza": [
@@ -18173,6 +18239,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title7",
       "art-80",
       "Artículo 80. Faltas graves."
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title6",
+      "art-49",
+      "Artículo 49. Requisitos."
     ]
   ],
   "utilidades": [
@@ -20183,6 +20255,14 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-20",
       "Artículo 20. Utilización del dominio público portuario."
+    ]
+  ],
+  "utz": [
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-33",
+      "Artículo 33. Fomento de la alimentación sostenible."
     ]
   ]
 };

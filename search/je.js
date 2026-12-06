@@ -6849,6 +6849,30 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title6",
       "art-52",
       "Artículo 52. Visitas de inspección."
+    ],
+    [
+      "BOE-A-2023-26637",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios de actuación."
+    ],
+    [
+      "BOE-A-2023-26637",
+      "title2",
+      "art-11",
+      "Artículo 11. Ámbito de actuación."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title2",
+      "art-10",
+      "Artículo 10. Personal directivo profesional."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title9",
+      "art-142",
+      "Artículo 142. Faltas disciplinarias."
     ]
   ],
   "jefa": [
@@ -7085,6 +7109,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title4",
       "art-27",
       "Artículo 27. Delegaciones del alcalde o alcaldesa."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-40",
+      "Artículo 40. Equipo directivo."
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title6",
+      "art-33-quinquies",
+      "Artículo 33 quinquies. Vicedirector."
     ]
   ],
   "jergas": [
@@ -7185,6 +7221,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title2",
       "art-5",
       "Artículo 5. Naturaleza jurídica y denominación."
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title3",
+      "art-9",
+      "Artículo 9. Naturaleza jurídica."
     ]
   ],
   "jeep": [
@@ -7963,6 +8005,30 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title5",
       "art-145",
       "Artículo 145. El equipo directivo de los centros públic"
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title2",
+      "art-5",
+      "Artículo 5. La Comisión de Coordinación de las Policías"
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title6",
+      "art-54",
+      "Artículo 54. Permutas."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title6",
+      "art-64",
+      "Artículo 64. Concurso de provisión de los puestos de tr"
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title6",
+      "art-65",
+      "Artículo 65. Libre designación con convocatoria pública"
     ]
   ],
   "jerez": [
@@ -8493,6 +8559,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title11",
       "art-220",
       "Artículo 220. Hecho imponible."
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title6",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "jerarquizacion": [
@@ -8525,6 +8597,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title4",
       "art-52",
       "Artículo 52. Principios generales de la presencia del s"
+    ],
+    [
+      "BOE-A-2023-26637",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios de actuación."
     ]
   ],
   "jerarquizaran": [
@@ -8583,6 +8661,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title6",
       "art-104",
       "Artículo 104. La formación en el empleo público."
+    ],
+    [
+      "BOE-A-2023-26637",
+      "title2",
+      "art-15",
+      "Artículo 15. Personal."
     ]
   ],
   "jeria": [
@@ -8619,6 +8703,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title2",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-55",
+      "Artículo 55. Atención comunitaria."
     ]
   ],
   "jeremie": [

@@ -385,6 +385,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-14",
       "Artículo 14. Cultura, ocio y deporte."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title2",
+      "art-10",
+      "Artículo 10. Medios de comunicación social y otras acci"
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ceuta": [
@@ -15713,6 +15725,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-71",
       "Artículo 71. Cuotas."
+    ],
+    [
+      "BOE-A-2023-10923",
+      "title1",
+      "art-8",
+      "Artículo 8. Exenciones."
     ]
   ],
   "cebo": [
@@ -19255,6 +19273,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-13",
       "Artículo 13. Horario de atención al público."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-43",
+      "Artículo 43. Economía verde y sostenible."
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title3",
+      "art-31",
+      "Artículo 31. Víctima de la infracción."
     ]
   ],
   "certificara": [
@@ -21373,6 +21403,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-90",
       "Artículo 90. Funcionamiento de la Comisión de Gobiernos"
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-35",
+      "Artículo 35. Asamblea de delegados."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title5",
+      "art-74",
+      "Artículo 74. Convocatorias y sesiones de los órganos de"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title12",
+      "art-112",
+      "Artículo 112. Subcomité contra la violencia, la intoler"
     ]
   ],
   "cedidas": [
@@ -22227,6 +22275,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-44",
       "Artículo 44. Requisitos y tipología de los centros de a"
+    ],
+    [
+      "BOE-A-2023-10134",
+      "title3",
+      "art-10",
+      "Artículo 10. Régimen de entidad titular de viviendas co"
     ]
   ],
   "celebrar": [
@@ -28795,6 +28849,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-91",
       "Artículo 91. Medidas de carácter no sancionador."
+    ],
+    [
+      "BOE-A-2023-11946",
+      "title4",
+      "art-28",
+      "Artículo 28. Revocación de la declaración de suelo agra"
     ]
   ],
   "cedente": [
@@ -29855,6 +29915,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-115",
       "Artículo 115. Régimen de las personas socias."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-137",
+      "Artículo 137. Cesión del uso y del aprovechamiento de b"
     ]
   ],
   "cesionario": [
@@ -33019,6 +33085,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-11",
       "Artículo 11. Funciones."
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title2",
+      "art-5",
+      "Artículo 5. La Comisión de Coordinación de las Policías"
+    ],
+    [
+      "BOE-A-2023-13763",
+      "title3",
+      "art-18",
+      "Artículo 18. Comunicación y notificación."
+    ],
+    [
+      "BOE-A-2023-12668",
+      "title3",
+      "art-31",
+      "Artículo 31. Atribuciones del Gobierno en materia ejecu"
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title3",
+      "art-17",
+      "Artículo 17. Competencias del Director General competen"
+    ],
+    [
+      "BOE-A-2023-9097",
+      "title3",
+      "art-13",
+      "Artículo 13. El Consejo Extremeño de Cooperación."
     ]
   ],
   "cerradas": [
@@ -33621,6 +33717,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-73",
       "Artículo 73. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-63",
+      "Artículo 63. Elección de las personas miembros del cons"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title5",
+      "art-34",
+      "Artículo 34. Estatutos."
     ]
   ],
   "cerrado": [
@@ -37363,6 +37471,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-84",
       "Artículo 84. Avales para garantizar valores emitidos po"
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-107",
+      "Artículo 107. Cooperativas de explotación comunitaria."
     ]
   ],
   "cesionarias": [
@@ -38423,6 +38537,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-16",
       "Artículo 16. Vacaciones."
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title3",
+      "art-31",
+      "Artículo 31. Transmisión de oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title13",
+      "art-126",
+      "Artículo 126. Sanciones."
     ]
   ],
   "celebra": [
@@ -38725,6 +38851,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-39",
       "Artículo 39. Acta de asamblea general."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-58",
+      "Artículo 58. Acta de la asamblea."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title5",
+      "art-74",
+      "Artículo 74. Convocatorias y sesiones de los órganos de"
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-16",
+      "Artículo 16. Concepto y clases."
     ]
   ],
   "celebrarlo": [
@@ -41237,6 +41381,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-8",
       "Artículo 8. Efectos del cese."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-137",
+      "Artículo 137. Cesión del uso y del aprovechamiento de b"
     ]
   ],
   "cesa": [
@@ -42007,6 +42157,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-36",
       "Artículo 36. Cese."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-123",
+      "Artículo 123. Continuidad de las personas socias trabaj"
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-138",
+      "Artículo 138. Régimen económico."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title5",
+      "art-99",
+      "Artículo 99. Régimen electoral."
+    ],
+    [
+      "BOE-A-2023-12668",
+      "title2",
+      "art-15",
+      "Artículo 15. Cese del presidente o presidenta."
+    ],
+    [
+      "BOE-A-2023-12668",
+      "title3",
+      "art-47",
+      "Artículo 47. Cese del Gobierno."
     ]
   ],
   "cedido": [
@@ -43649,6 +43829,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-62",
       "Artículo 62. Responsables de las infracciones."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-137",
+      "Artículo 137. Cesión del uso y del aprovechamiento de b"
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-138",
+      "Artículo 138. Régimen económico."
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "certificaran": [
@@ -46095,6 +46293,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-44",
       "Artículo 44. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-32",
+      "Artículo 32. Adopción de acuerdos."
     ]
   ],
   "certificarse": [
@@ -46513,6 +46717,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-21",
       "Artículo 21. Zona de servicios generales."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-16",
+      "Artículo 16. Concepto y clases."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title3",
+      "art-83",
+      "Artículo 83. Catálogo de Contratación Centralizada."
     ]
   ],
   "cederan": [
@@ -49217,6 +49433,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-73",
       "Artículo 73. Funciones de la Tesorería General."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-16",
+      "Artículo 16. Concepto y clases."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-17",
+      "Artículo 17. Central General de Compras de Aragón."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-19",
+      "Artículo 19. Adhesiones a la Central General de Compras"
     ]
   ],
   "celebro": [
@@ -49857,6 +50091,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-56",
       "Artículo 56. T5: Tasa a embarcaciones deportivas y de r"
+    ],
+    [
+      "BOE-A-2023-10134",
+      "title3",
+      "art-10",
+      "Artículo 10. Régimen de entidad titular de viviendas co"
     ]
   ],
   "cedulas": [
@@ -52155,6 +52395,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-17",
       "Artículo 17. Inicio, modificación y cese de la activida"
+    ],
+    [
+      "BOE-A-2023-23219",
+      "title4",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "cerramientos": [
@@ -54185,6 +54431,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-8",
       "Artículo 8. Comisión técnica de desaparecidos y fosas."
+    ],
+    [
+      "BOE-A-2023-17646",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "centralicen": [
@@ -54214,6 +54466,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
     ],
     [
       "BOE-A-2022-19625",
+      "title1",
+      "art-4",
+      "Artículo 4. Domicilio social."
+    ],
+    [
+      "BOE-A-2023-13672",
       "title1",
       "art-4",
       "Artículo 4. Domicilio social."
@@ -55741,6 +55999,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-39",
       "Artículo 39. Cesión del contrato de concesión de obra p"
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-80",
+      "Artículo 80. Régimen jurídico."
     ]
   ],
   "cedan": [
@@ -56103,6 +56367,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-95",
       "Artículo 95. Colaboración con los propietarios."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-132",
+      "Artículo 132. Auditoría de cuentas."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-136",
+      "Artículo 136. Régimen de las personas socias."
+    ],
+    [
+      "BOE-A-2023-10134",
+      "title4",
+      "art-21",
+      "Artículo 21. Colaboración de la entidad pública adscrit"
     ]
   ],
   "cero": [
@@ -57217,6 +57499,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-138",
       "Artículo 138. Cuotas."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-18",
+      "Artículo 18. Regulación de las enseñanzas artísticas."
     ]
   ],
   "certifiquen": [
@@ -60077,6 +60365,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-74",
       "Artículo 74. Gestión censal de la tasa."
+    ],
+    [
+      "BOE-A-2024-446",
+      "title5",
+      "art-34",
+      "Artículo 34. Interconexión registral y censal."
     ]
   ],
   "centrara": [
@@ -60211,6 +60505,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-49-ter",
       "Artículo 49 ter. Contenido de los planes de inspección."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-68",
+      "Artículo 68. Principios generales de la actividad admin"
     ]
   ],
   "cesaran": [
@@ -62015,6 +62315,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-24",
       "Art. 24."
+    ],
+    [
+      "BOE-A-2023-10134",
+      "title3",
+      "art-10",
+      "Artículo 10. Régimen de entidad titular de viviendas co"
     ]
   ],
   "cesaren": [
@@ -64011,6 +64317,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-108",
       "Artículo 108. Cuotas."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title6",
+      "art-23",
+      "Artículo 23. Localización, exhumación e identificación "
     ]
   ],
   "cesan": [
@@ -64253,6 +64565,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-28",
       "Artículo 28. Cese."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title12",
+      "art-180",
+      "Artículo 180. Duración del mandato y causas de suspensi"
+    ],
+    [
+      "BOE-A-2023-12668",
+      "title4",
+      "art-56",
+      "Artículo 56. Nombramiento y cese."
     ]
   ],
   "centralizara": [
@@ -64735,6 +65059,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-100",
       "Artículo 100. Implantación y renovación del plan de cir"
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title2",
+      "art-10",
+      "Artículo 10. Instrumentos de la cooperación para la tra"
     ]
   ],
   "cedex": [
@@ -65355,6 +65685,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-94",
       "Artículo 94. Composición."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title4",
+      "art-121",
+      "Artículo 121. Pérdida de la condición de miembro del Tr"
     ]
   ],
   "centraran": [
@@ -65951,6 +66287,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-144",
       "Artículo 144. Contenido de los programas municipales de"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title11",
+      "art-45",
+      "Artículo 45. Oficinas municipales y territoriales."
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title1",
+      "art-8",
+      "Artículo 8. Gestión integrada del litoral."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-17",
+      "Artículo 17. Principio de consumo responsable."
     ]
   ],
   "cederse": [
@@ -66487,6 +66841,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-36",
       "Artículo 36. Normas generales de protección."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title5",
+      "art-46",
+      "Artículo 46. Conservación del patrimonio bibliográfico "
+    ],
+    [
+      "BOE-A-2023-10134",
+      "title4",
+      "art-19",
+      "Artículo 19. Medidas de fomento de las viviendas colabo"
     ]
   ],
   "cercanas": [
@@ -66807,6 +67173,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-20",
       "Artículo 20. Significado de la transversalidad y criter"
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title3",
+      "art-25",
+      "Artículo 25. Las entidades locales y las organizaciones"
     ]
   ],
   "centenario": [
@@ -67473,6 +67845,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-22",
       "Artículo 22. Atracción, retorno y retención del talento"
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-70",
+      "Artículo 70. Duración, cese y vacantes."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-71",
+      "Artículo 71. Iniciación."
     ]
   ],
   "cercas": [
@@ -70025,6 +70409,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title3",
+      "art-23",
+      "Artículo 23. Salud en todas las políticas."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-70",
+      "Artículo 70. Sistema público de cuidados."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-49",
+      "Artículo 49. Inclusión social."
     ]
   ],
   "cerrarse": [
@@ -70377,6 +70779,42 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-20",
       "Artículo 20. Investigación, innovación y formación."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho a la protección de la salud y a la"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-126",
+      "Artículo 126. Principios de actuación."
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title2",
+      "art-8",
+      "Artículo 8. Principios rectores del Sistema Público de "
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title7",
+      "art-96",
+      "Artículo 96. Financiación y apoyo para el trabajo autón"
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title2",
+      "art-7",
+      "Artículo 7. Políticas públicas de promoción."
     ]
   ],
   "cercanos": [
@@ -70715,6 +71153,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-9",
       "Artículo 9. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title3",
+      "art-32",
+      "Artículo 32. Requisitos básicos de los botiquines farma"
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-57",
+      "Artículo 57. Formación."
     ]
   ],
   "cerramiento": [
@@ -71379,6 +71829,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-27",
       "Artículo 27. Sistema de certificación de la sostenibili"
+    ],
+    [
+      "BOE-A-2023-10923",
+      "title1",
+      "art-10",
+      "Artículo 10. Base imponible."
     ]
   ],
   "certifica": [
@@ -72147,6 +72603,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-23",
       "Artículo 23. Características básicas de los centros de "
+    ],
+    [
+      "BOE-A-2024-446",
+      "title2",
+      "art-17",
+      "Artículo 17. Apoyo económico y financiación pública."
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title3",
+      "art-44",
+      "Artículo 44. Instituciones penitenciarias."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-63",
+      "Artículo 63. Proximidad de los servicios sociales."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title7",
+      "art-75",
+      "Artículo 75. Programas y actividades de actividad físic"
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-54",
+      "Artículo 54. Definición, tipología y principios."
     ]
   ],
   "certificable": [
@@ -72917,6 +73403,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-8",
       "Artículo 8. Organización y funciones."
+    ],
+    [
+      "BOE-A-2023-15467",
+      "title4",
+      "art-32",
+      "Artículo 32. Consejo de Administración."
     ]
   ],
   "celebrase": [
@@ -73535,6 +74027,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-19",
       "Artículo 19. Planificación farmacéutica."
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title2",
+      "art-14",
+      "Artículo 14. Atención Social Primaria."
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title3",
+      "art-29",
+      "Artículo 29. Traslados de oficinas de farmacia."
     ]
   ],
   "cederlas": [
@@ -73633,6 +74137,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-122",
       "Artículo 122. Objeto."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-128",
+      "Artículo 128. Objeto y finalidad social."
     ]
   ],
   "cederlo": [
@@ -75025,6 +75535,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-49-ter",
       "Artículo 49 ter. Contenido de los planes de inspección."
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title2",
+      "art-19",
+      "Artículo 19. Medidas en el ámbito de la seguridad, la p"
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title2",
+      "art-7",
+      "Artículo 7. Políticas públicas de promoción."
+    ],
+    [
+      "BOE-A-2023-9097",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios y enfoques."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-49",
+      "Artículo 49. Inclusión social."
     ]
   ],
   "centesimas": [
@@ -75407,6 +75941,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-30",
       "Artículo 30. Suspensión o baja obligatoria de la person"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title12",
+      "art-180",
+      "Artículo 180. Duración del mandato y causas de suspensi"
     ]
   ],
   "censados": [
@@ -75589,6 +76129,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-19",
       "Artículo 19. Planificación farmacéutica."
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title6",
+      "art-53",
+      "Artículo 53. De los servicios de información juvenil."
     ]
   ],
   "cerqueros": [
@@ -77925,6 +78471,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-79",
       "Artículo 79. Balance de fusión."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-114",
+      "Artículo 114. Operaciones finales."
     ]
   ],
   "cenelec": [
@@ -78957,6 +79509,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title12",
+      "art-47",
+      "Artículo 47. Infracciones."
     ]
   ],
   "certificante": [
@@ -79013,6 +79571,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-32",
       "Artículo 32. Presupuestos y liquidaciones."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-39",
+      "Artículo 39. Composición y elección del consejo rector "
     ]
   ],
   "cevhc": [
@@ -80143,6 +80707,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-51",
       "Artículo 51. Ámbito del informe preceptivo."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title13",
+      "art-131",
+      "Artículo 131. Publicidad de las sanciones."
     ]
   ],
   "ceee": [
@@ -81379,6 +81949,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-16",
       "Artículo 16. Defectos específicos importantes de los co"
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title7",
+      "art-77",
+      "Artículo 77. Faltas disciplinarias."
     ]
   ],
   "ceim": [
@@ -82297,6 +82873,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-39",
       "Artículo 39. Imposición de las condecoraciones de la Me"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title5",
+      "art-86",
+      "Artículo 86. Personas espectadoras y usuarios."
     ]
   ],
   "ceseden": [
@@ -82363,6 +82945,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-7",
       "Artículo 7. Estatutos."
+    ],
+    [
+      "BOE-A-2024-446",
+      "title2",
+      "art-10",
+      "Artículo 10. Reconocimiento para mejorar la empleabilid"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title5",
+      "art-69",
+      "Artículo 69. Estatutos."
     ]
   ],
   "ceden": [
@@ -82521,6 +83115,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-33",
       "Artículo 33. Adjudicación de vivienda o alojamiento ada"
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-135",
+      "Artículo 135. Objeto y finalidad social."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-136",
+      "Artículo 136. Régimen de las personas socias."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-137",
+      "Artículo 137. Cesión del uso y del aprovechamiento de b"
     ]
   ],
   "centrar": [
@@ -83273,6 +83885,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-6",
       "Artículo 6. Formas de presentación."
+    ],
+    [
+      "BOE-A-2023-11946",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos para el reconocimiento de explot"
     ]
   ],
   "cebollas": [
@@ -84013,6 +84631,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-94",
       "Artículo 94. Balance final de la liquidación."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-114",
+      "Artículo 114. Operaciones finales."
     ]
   ],
   "cetareas": [
@@ -86229,6 +86853,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title4",
+      "art-42",
+      "Artículo 42. Estímulo de la actividad científica e inno"
     ]
   ],
   "cehopu": [
@@ -86569,6 +87199,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-19",
       "Artículo 19. Los municipios de Aragón."
+    ],
+    [
+      "BOE-A-2023-10057",
+      "title3",
+      "art-29",
+      "Artículo 29. Centro de Coordinación Operativa."
     ]
   ],
   "censatarios": [
@@ -86953,6 +87589,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-80",
       "Artículo 80. La actuación ante emergencias."
+    ],
+    [
+      "BOE-A-2023-10057",
+      "title3",
+      "art-29",
+      "Artículo 29. Centro de Coordinación Operativa."
+    ],
+    [
+      "BOE-A-2023-10057",
+      "title4",
+      "art-38",
+      "Artículo 38. Titular de la Consejería competente en mat"
     ]
   ],
   "cecir": [
@@ -86975,6 +87623,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-32",
       "Artículo 32. Nombramiento del Secretario General."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-43",
+      "Artículo 43. El director."
     ]
   ],
   "censar": [
@@ -86983,6 +87637,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-20",
       "Artículo 20. Censo de Profesionales del Deporte y la ac"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title10",
+      "art-140",
+      "Artículo 140. Características generales."
     ]
   ],
   "cevex": [
@@ -87025,6 +87685,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-96",
       "Artículo 96. Contenido."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title2",
+      "art-23",
+      "Artículo 23. Clasificación de los asentamientos de cará"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-52",
+      "Artículo 52. Garantía de accesibilidad a los servicios "
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-58",
+      "Artículo 58. Oferta educativa y formativa."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-69",
+      "Artículo 69. Seguridad ciudadana."
     ]
   ],
   "cepillo": [
@@ -87341,6 +88025,34 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-80",
       "Artículo 80. La actuación ante emergencias."
+    ],
+    [
+      "BOE-A-2023-10057",
+      "title3",
+      "art-29",
+      "Artículo 29. Centro de Coordinación Operativa."
+    ],
+    [
+      "BOE-A-2023-10057",
+      "title3",
+      "art-30",
+      "Artículo 30. Activación de Planes de Autoprotección."
+    ]
+  ],
+  "cecom": [
+    [
+      "BOE-A-2023-15467",
+      "title3",
+      "art-27",
+      "Artículo 27. Centro de Coordinación Municipal."
+    ]
+  ],
+  "centralizarse": [
+    [
+      "BOE-A-2023-15469",
+      "title3",
+      "art-19",
+      "Artículo 19. La edición institucional."
     ]
   ]
 };

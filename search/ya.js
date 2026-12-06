@@ -1233,6 +1233,18 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title4",
       "art-113",
       "Artículo 113. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-27",
+      "Artículo 27. Personas que pueden ser socias."
+    ],
+    [
+      "BOE-A-2023-13763",
+      "title4",
+      "art-30",
+      "Artículo 30. Contribuyentes."
     ]
   ],
   "yacente": [

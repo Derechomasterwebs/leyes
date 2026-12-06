@@ -417,6 +417,24 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title3",
       "art-15",
       "Artículo 15. Distribución competencial y deber de coope"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title1",
+      "art-6",
+      "Artículo 6. Sensibilización y atracción del medio rural"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title2",
+      "art-22",
+      "Artículo 22. Asentamientos de carácter rural."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-85",
+      "Artículo 85. Universidad."
     ]
   ],
   "zanjas": [

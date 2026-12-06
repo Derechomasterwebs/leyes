@@ -4619,6 +4619,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-21",
       "Artículo 21. Plataforma audiovisual valenciana."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title3",
+      "art-19",
+      "Artículo 19. La edición institucional."
     ]
   ],
   "numeracion": [
@@ -7273,6 +7279,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-118",
       "Artículo 118. Escuelas Oficiales de Idiomas."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title8",
+      "art-124",
+      "Artículo 124. Funcionamiento."
     ]
   ],
   "nulo": [
@@ -15927,6 +15939,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-36",
       "Artículo 36. Las rifas, tómbolas y combinaciones aleato"
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-47",
+      "Artículo 47. El capital social."
     ]
   ],
   "numismatico": [
@@ -18727,6 +18745,54 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title6",
+      "art-78",
+      "Artículo 78. La evaluación en el Sistema Educativo Vasc"
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title2",
+      "art-10",
+      "Artículo 10. Medios de comunicación social y otras acci"
+    ],
+    [
+      "BOE-A-2023-13763",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad de la ley."
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title3",
+      "art-34",
+      "Artículo 34. Personal voluntario."
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-9097",
+      "title3",
+      "art-22",
+      "Artículo 22. Personal voluntario internacional de coope"
+    ],
+    [
+      "BOE-A-2023-9170",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "nucleares": [
@@ -19913,6 +19979,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-22-quater",
       "Artículo 22 quater. Deducción para familias con enferme"
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-37",
+      "Artículo 37. El consejo rector y los administradores. C"
     ]
   ],
   "num": [
@@ -20653,6 +20725,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-58",
       "Artículo 58. Funciones de los servicios de farmacia hos"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-18",
+      "Artículo 18. Promoción de hábitos de vida y alimentació"
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title3",
+      "art-35",
+      "Artículo 35. Funciones."
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title3",
+      "art-40",
+      "Artículo 40. Funciones."
     ]
   ],
   "number": [
@@ -22439,6 +22529,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-5",
       "Artículo 5. Sistema de calificaciones."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title2",
+      "art-21",
+      "Artículo 21. Instrumentos de valoración y clasificación"
     ]
   ],
   "nuestra": [
@@ -23041,6 +23137,54 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-2",
       "Artículo 2. Derechos de las víctimas y sus familiares."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-8",
+      "Artículo 8. Convivir."
+    ],
+    [
+      "BOE-A-2023-17646",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-13763",
+      "title2",
+      "art-6",
+      "Artículo 6. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title2",
+      "art-7",
+      "Artículo 7. El plan estratégico."
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title4",
+      "art-37",
+      "Artículo 37. Registro de Entidades, Centros, Servicios "
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title8",
+      "art-90",
+      "Artículo 90. Financiación por la Comunidad de Madrid."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title6",
+      "art-116",
+      "Artículo 116. Objeto."
+    ],
+    [
+      "BOE-A-2023-9170",
+      "title1",
+      "art-3",
+      "Artículo 3. Actuaciones para el fomento de la cultura d"
     ]
   ],
   "nube": [
@@ -25173,6 +25317,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-85",
+      "Artículo 85. Universidad."
     ]
   ],
   "numeraciones": [
@@ -25611,6 +25761,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title9",
       "art-67",
       "Artículo 67. Objetivos y obligaciones."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title7",
+      "art-76",
+      "Artículo 76. La seguridad alimentaria."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-18",
+      "Artículo 18. Promoción de hábitos de vida y alimentació"
     ]
   ],
   "nutritivas": [
@@ -25805,6 +25967,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title8",
       "art-108",
       "Artículo 108. Determinación de la falta de interés cult"
+    ],
+    [
+      "BOE-A-2023-16401",
+      "title3",
+      "art-26",
+      "Artículo 26. Concepto de proyecto o actividad cultural."
     ]
   ],
   "nubesara": [
@@ -26513,6 +26681,22 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-22",
       "Artículo 22. Creación de categorías estatutarias del Se"
+    ]
+  ],
+  "nutriendose": [
+    [
+      "BOE-A-2023-13802",
+      "title1",
+      "art-4",
+      "Artículo 4. Enfoques."
+    ]
+  ],
+  "nutran": [
+    [
+      "BOE-A-2023-11338",
+      "title3",
+      "art-28",
+      "Artículo 28. Consejería competente en materia de cienci"
     ]
   ]
 };

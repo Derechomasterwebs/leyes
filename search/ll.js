@@ -9001,6 +9001,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title6",
       "art-10",
       "Artículo 10. Correcciones y medidas educativas."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title1",
+      "art-1",
+      "Artículo 1. Conceptos."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-39",
+      "Artículo 39. El director o la directora de centros educ"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-60",
+      "Artículo 60. Los consejos educativos municipales."
     ]
   ],
   "llevan": [
@@ -10763,6 +10781,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-68",
       "Artículo 68. Régimen jurídico de los títulos-valores de"
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title4",
+      "art-21",
+      "Artículo 21. Procesos selectivos y jurados."
     ]
   ],
   "llegue": [
@@ -14131,6 +14155,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-11",
       "Artículo 11. Duración del cargo de consejera o consejer"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-37",
+      "Artículo 37. Planificación estratégica y contrato progr"
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-60",
+      "Artículo 60. Inspecciones."
     ]
   ],
   "llegasen": [
@@ -15577,6 +15613,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-73",
+      "Artículo 73. Incompatibilidades, incapacidades y prohib"
     ]
   ],
   "llegado": [
@@ -18249,6 +18291,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-19",
       "Artículo 19. El Plan de voluntariado."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title7",
+      "art-95",
+      "Artículo 95. Autonomía de centros educativos."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title2",
+      "art-13",
+      "Artículo 13. Composición, funciones y funcionamiento."
+    ],
+    [
+      "BOE-A-2023-10057",
+      "title3",
+      "art-20",
+      "Artículo 20. Planes Territoriales de Protección Civil d"
     ]
   ],
   "llamada": [
@@ -19139,6 +19199,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-94",
       "Artículo 94. Sujetos responsables por llamadas al númer"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-37",
+      "Artículo 37. Servicios de atención a la clientela."
     ]
   ],
   "llamamientos": [
@@ -21023,6 +21089,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-51",
       "Artículo 51. Planes de protección civil."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title4",
+      "art-16",
+      "Artículo 16. Medidas y actos institucionales de recuerd"
+    ],
+    [
+      "BOE-A-2023-15467",
+      "title1",
+      "art-2",
+      "Artículo 2. Acción pública en materia de protección civ"
+    ],
+    [
+      "BOE-A-2023-13671",
+      "title2",
+      "art-5",
+      "Artículo 5. Fines y funciones de la Agencia."
     ]
   ],
   "llamando": [
@@ -21911,6 +21995,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title6",
       "art-72",
       "Artículo 72. Régimen de protección de «Los Caminos a Sa"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title8",
+      "art-30",
+      "Artículo 30. Elementos contrarios a la memoria históric"
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-54",
+      "Artículo 54. Definición, tipología y principios."
     ]
   ],
   "llamaran": [
@@ -22421,6 +22517,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-1",
       "Artículo 1. Principios generales y Ley 9/2007, de 22 de"
+    ],
+    [
+      "BOE-A-2024-446",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "llevare": [
@@ -22919,6 +23021,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-51",
       "Artículo 51. Programas complementarios para la mejora d"
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title9",
+      "art-97",
+      "Artículo 97. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title2",
+      "art-14",
+      "Artículo 14. Relaciones entre administraciones."
     ]
   ],
   "llenado": [
@@ -25051,6 +25165,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-71",
       "Artículo 71. Cuotas."
+    ],
+    [
+      "BOE-A-2023-10346",
+      "title4",
+      "art-9",
+      "Artículo 9. Uso de los símbolos."
     ]
   ],
   "llegase": [
@@ -25567,6 +25687,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-15",
       "Artículo 15. La prevención en el ámbito comunitario."
+    ],
+    [
+      "BOE-A-2023-13801",
+      "title2",
+      "art-6",
+      "Artículo 6. Apoyo institucional."
     ]
   ],
   "llubi": [
@@ -27797,6 +27923,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-150",
+      "Artículo 150. Objeto y normas aplicables."
     ]
   ],
   "llamare": [
@@ -28401,6 +28533,14 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-5",
       "Artículo 5. Finalidad."
+    ]
+  ],
+  "llamarla": [
+    [
+      "BOE-A-2024-446",
+      "title2",
+      "art-24",
+      "Artículo 24. Medidas de promoción del asociacionismo y "
     ]
   ]
 };

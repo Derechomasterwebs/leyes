@@ -5823,6 +5823,24 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-19",
       "Artículo 19. Deberes con respecto a la adecuación del e"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-7",
+      "Artículo 7. Saber."
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title4",
+      "art-31",
+      "Artículo 31. Deberes de los profesionales."
+    ],
+    [
+      "BOE-A-2023-13671",
+      "title7",
+      "art-35",
+      "Artículo 35. Comité de ética."
     ]
   ],
   "etnologico": [
@@ -6473,6 +6491,30 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-20",
       "Artículo 20. Áreas Patrimoniales de interés cultural."
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title5",
+      "art-58",
+      "Artículo 58. Intervenciones sobre el patrimonio cultura"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-77",
+      "Artículo 77. Medidas en materia de patrimonio cultural."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title6",
+      "art-28",
+      "Artículo 28. Patrimonio inmueble."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title6",
+      "art-30",
+      "Artículo 30. Patrimonio inmaterial."
     ]
   ],
   "eticos": [
@@ -9481,6 +9523,42 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-27",
       "Artículo 27. Derecho a la atención especializada."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-149",
+      "Artículo 149. Objeto y normas aplicables."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-104",
+      "Artículo 104. Cooperativas de iniciativa social."
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title2",
+      "art-9",
+      "Artículo 9. Planes de lucha contra el racismo y la xeno"
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title2",
+      "art-13",
+      "Artículo 13. Consejo Navarro para la Lucha contra el Ra"
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title2",
+      "art-19",
+      "Artículo 19. Medidas en el ámbito de la seguridad, la p"
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title2",
+      "art-30",
+      "Artículo 30. Reconocimiento y participación de las asoc"
     ]
   ],
   "etilico": [
@@ -10127,6 +10205,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-9",
       "Artículo 9. Deber de preservación y respeto medioambien"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title7",
+      "art-29",
+      "Artículo 29. Lugares, espacios e itinerarios de memoria"
     ]
   ],
   "etias": [
@@ -11375,6 +11459,24 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-50",
       "Artículo 50. Autorregulación y corregulación."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title5",
+      "art-111",
+      "Artículo 111. Práctica de la toma de muestras."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title7",
+      "art-158",
+      "Artículo 158. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-30",
+      "Artículo 30. Prevención de generación de residuos."
     ]
   ],
   "etnica": [
@@ -11533,6 +11635,42 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title1",
+      "art-4",
+      "Artículo 4. Personas destinatarias."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-68",
+      "Artículo 68. Principios generales de la actividad admin"
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title2",
+      "art-13",
+      "Artículo 13. Consejo Navarro para la Lucha contra el Ra"
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title2",
+      "art-14",
+      "Artículo 14. Medidas en el ámbito de la educación."
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title2",
+      "art-16",
+      "Artículo 16. Medidas en el ámbito de la salud."
+    ],
+    [
+      "BOE-A-2023-9097",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios y enfoques."
     ]
   ],
   "etnicidad": [
@@ -11825,6 +11963,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title6",
       "art-35",
       "Artículo 35. Actuaciones en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-104",
+      "Artículo 104. Principios de actuación de los centros."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title6",
+      "art-118",
+      "Artículo 118. Identificación de la persona inspectora."
     ]
   ],
   "etanol": [
@@ -12463,6 +12613,78 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-20",
       "Artículo 20. Significado de la transversalidad y criter"
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title2",
+      "art-8",
+      "Artículo 8. Derecho a la igualdad y a la equidad."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-22",
+      "Artículo 22. Derecho a la cultura."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-23",
+      "Artículo 23. Derecho a jugar, al ocio, al esparcimiento"
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de actuación."
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title5",
+      "art-44",
+      "Artículo 44. Líneas de intervención."
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title2",
+      "art-15",
+      "Artículo 15. Medidas en el ámbito del trabajo y del emp"
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title2",
+      "art-16",
+      "Artículo 16. Medidas en el ámbito de la salud."
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title2",
+      "art-19",
+      "Artículo 19. Medidas en el ámbito de la seguridad, la p"
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title1",
+      "art-5",
+      "Artículo 5. Perspectiva de género transversal e interse"
+    ],
+    [
+      "BOE-A-2023-9097",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios y enfoques."
     ]
   ],
   "etnicos": [
@@ -12573,6 +12795,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-116",
       "Artículo 116. Fomento de la contratación de mujeres en "
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-112",
+      "Artículo 112. Principios de actuación en materia de ado"
     ]
   ],
   "etarias": [
@@ -14545,6 +14773,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-80",
+      "Artículo 80. Información sobre bienes y servicios."
     ]
   ],
   "eta": [
@@ -14729,6 +14963,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-51",
       "Artículo 51. Criterios de intervención en Áreas Patrimo"
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title6",
+      "art-28",
+      "Artículo 28. Patrimonio inmueble."
     ]
   ],
   "etaria": [
@@ -14811,6 +15051,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-15",
       "Artículo 15. Categorías de Bienes inmuebles de Interés "
+    ],
+    [
+      "BOE-A-2023-11946",
+      "title3",
+      "art-19",
+      "Artículo 19. Iniciativas ligadas al territorio."
     ]
   ],
   "etereo": [
@@ -14925,6 +15171,14 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-78",
       "Artículo 78. Mujeres de etnias minoritarias."
+    ]
+  ],
+  "etiquetamiento": [
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-104",
+      "Artículo 104. Principios de actuación de los centros."
     ]
   ]
 };

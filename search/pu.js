@@ -22377,6 +22377,48 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-6",
       "Artículo 6. Elección, nombramiento y mandato."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title10",
+      "art-118",
+      "Artículo 118. Responsabilidad."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title3",
+      "art-19",
+      "Artículo 19. La edición institucional."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-41",
+      "Artículo 41. Limitaciones a la publicidad dirigida a lo"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-42",
+      "Artículo 42. Publicidad protagonizada por niños."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-73",
+      "Artículo 73. Derechos de las asociaciones de personas c"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title7",
+      "art-137",
+      "Artículo 137. Infracciones en materia de información, c"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title12",
+      "art-113",
+      "Artículo 113. Objetivos y medidas en materia de prevenc"
     ]
   ],
   "publicara": [
@@ -24437,6 +24479,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-11",
       "Artículo 11. Criterios generales de publicación."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-9",
+      "Artículo 9. Publicaciones en la web corporativa."
     ]
   ],
   "publicacion": [
@@ -29453,6 +29501,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-50",
       "Artículo 50. Autorregulación y corregulación."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-40",
+      "Artículo 40. Impulso de buenas prácticas."
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title3",
+      "art-22",
+      "Artículo 22. Publicidad de las oficinas de farmacia, de"
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title7",
+      "art-34",
+      "Artículo 34. El flamenco en los medios de comunicación "
     ]
   ],
   "pura": [
@@ -32059,6 +32125,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-9",
       "Artículo 9. Tipificación de las conductas que perturban"
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title7",
+      "art-77",
+      "Artículo 77. Faltas disciplinarias."
     ]
   ],
   "publicandose": [
@@ -32511,6 +32583,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-38",
       "Artículo 38. Arrecifes artificiales."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title4",
+      "art-27",
+      "Artículo 27. Instrumentos de ordenación de los puestos "
     ]
   ],
   "publicaciones": [
@@ -35565,6 +35643,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-44",
       "Artículo 44."
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title2",
+      "art-5",
+      "Artículo 5. Punibilidad."
     ]
   ],
   "pueblos": [
@@ -36239,6 +36323,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title8",
       "art-192",
       "Artículo 192. Portugal e Iberoamérica."
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title4",
+      "art-26",
+      "Artículo 26. Funciones."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title3",
+      "art-14",
+      "Artículo 14. Medidas en materia de urbanismo."
+    ],
+    [
+      "BOE-A-2023-9097",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios y enfoques."
     ]
   ],
   "pueblo": [
@@ -38555,6 +38663,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-84",
       "Artículo 84. Finalización del procedimiento de control."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title9",
+      "art-145",
+      "Artículo 145. Procedimiento disciplinario."
     ]
   ],
   "publicarlo": [
@@ -38891,6 +39005,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-84",
       "Artículo 84. Procedimientos de adjudicación."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title3",
+      "art-85",
+      "Artículo 85. Condiciones de la subasta electrónica."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title3",
+      "art-86",
+      "Artículo 86. Desarrollo de la subasta electrónica."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title3",
+      "art-87",
+      "Artículo 87. Admisibilidad y validez de las pujas."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title3",
+      "art-88",
+      "Artículo 88. Cierre de la subasta y adjudicación del co"
     ]
   ],
   "pujar": [
@@ -38959,6 +39097,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-86",
       "Artículo 86. Puja electrónica."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title3",
+      "art-86",
+      "Artículo 86. Desarrollo de la subasta electrónica."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title3",
+      "art-87",
+      "Artículo 87. Admisibilidad y validez de las pujas."
     ]
   ],
   "puntuacion": [
@@ -40409,6 +40559,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-80",
       "Artículo 80. Mujeres refugiadas o solicitantes de prote"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title5",
+      "art-142",
+      "Artículo 142. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title9",
+      "art-110",
+      "Artículo 110. Medidas provisionales en el procedimiento"
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title8",
+      "art-67",
+      "Artículo 67. Concurrencia de infracciones y delitos."
     ]
   ],
   "publicandolos": [
@@ -40761,6 +40929,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-43",
       "Artículo 43. Fase final."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title13",
+      "art-131",
+      "Artículo 131. Publicidad de las sanciones."
     ]
   ],
   "puentes": [
@@ -42813,6 +42987,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-104",
       "Artículo 104. Medidas para promover la participación de"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title7",
+      "art-136",
+      "Artículo 136. Infracciones por alteración, adulteración"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title5",
+      "art-54",
+      "Artículo 54. Selecciones vascas."
     ]
   ],
   "puros": [
@@ -46883,6 +47069,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-76",
       "Artículo 76. Deberes de los interesados."
+    ],
+    [
+      "BOE-A-2023-23218",
+      "title2",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "publiquen": [
@@ -47563,6 +47755,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-60",
       "Artículo 60. Valorización y transferencia del conocimie"
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title4",
+      "art-47",
+      "Artículo 47. Difusión y divulgación de los resultados d"
     ]
   ],
   "pudo": [
@@ -47979,6 +48177,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-90",
       "Artículo 90. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-116",
+      "Artículo 116. Objeto y normas generales."
     ]
   ],
   "puso": [
@@ -48729,6 +48933,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-98",
       "Artículo 98."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title13",
+      "art-126",
+      "Artículo 126. Sanciones."
     ]
   ],
   "publicitadas": [
@@ -48919,6 +49129,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-154",
       "Artículo 154. Coincidencia de la fecha del examen con e"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho a la protección de la salud y a la"
     ]
   ],
   "puntales": [
@@ -49415,6 +49631,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-81",
       "Artículo 81. Requisitos de la oferta en subasta pública"
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title3",
+      "art-87",
+      "Artículo 87. Admisibilidad y validez de las pujas."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title4",
+      "art-91",
+      "Artículo 91. Mesas de contratación. Concepto y funcione"
     ]
   ],
   "punta": [
@@ -50135,6 +50363,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-79",
       "Artículo 79. Servicio de atención de llamadas de urgenc"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title7",
+      "art-136",
+      "Artículo 136. Infracciones por alteración, adulteración"
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title3",
+      "art-22",
+      "Artículo 22. Publicidad de las oficinas de farmacia, de"
     ]
   ],
   "publicandolas": [
@@ -50465,6 +50705,36 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-46",
       "Artículo 46. Reservas Genéticas."
+    ],
+    [
+      "BOE-A-2023-16401",
+      "title3",
+      "art-15",
+      "Artículo 15. Donaciones."
+    ],
+    [
+      "BOE-A-2023-16401",
+      "title3",
+      "art-24",
+      "Artículo 24. Concepto y modalidades de mecenazgo cultur"
+    ],
+    [
+      "BOE-A-2023-16401",
+      "title3",
+      "art-33",
+      "Artículo 33. Concepto y modalidades de mecenazgo social"
+    ],
+    [
+      "BOE-A-2023-16401",
+      "title3",
+      "art-36",
+      "Artículo 36. Concepto y modalidades de mecenazgo medioa"
+    ],
+    [
+      "BOE-A-2023-16401",
+      "title3",
+      "art-39",
+      "Artículo 39. Concepto y modalidades de mecenazgo deport"
     ]
   ],
   "puntualmente": [
@@ -51519,6 +51789,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title3",
+      "art-87",
+      "Artículo 87. Admisibilidad y validez de las pujas."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title5",
+      "art-53",
+      "Artículo 53. Sistemas selectivos."
     ]
   ],
   "pulverulentos": [
@@ -51663,6 +51945,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title6",
+      "art-64",
+      "Artículo 64. Concurso de provisión de los puestos de tr"
     ]
   ],
   "pusiese": [
@@ -52805,6 +53093,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-23",
       "Artículo 23. Ámbitos objetivo y subjetivo."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title7",
+      "art-140",
+      "Artículo 140. Infracciones en materia de garantía y ser"
     ]
   ],
   "pulica": [
@@ -55687,6 +55981,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-23",
       "Artículo 23. Ámbitos objetivo y subjetivo."
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title2",
+      "art-11",
+      "Artículo 11. Digitalización e Inteligencia Artificial ("
     ]
   ],
   "pulseras": [
@@ -56337,6 +56637,58 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-80",
       "Artículo 80. Infracciones muy graves."
+    ]
+  ],
+  "publicadores": [
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-25",
+      "Artículo 25. Derecho al desarrollo de la competencia di"
+    ]
+  ],
+  "pudiendolo": [
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-59",
+      "Artículo 59. La imputación de pérdidas."
+    ]
+  ],
+  "punibilidad": [
+    [
+      "BOE-A-2023-9167",
+      "title2",
+      "art-5",
+      "Artículo 5. Punibilidad."
+    ]
+  ],
+  "punitiva": [
+    [
+      "BOE-A-2023-9167",
+      "title2",
+      "art-11",
+      "Artículo 11. Determinación de las sanciones y decomiso."
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title2",
+      "art-15",
+      "Artículo 15. Fraccionamiento, suspensión, reducción o s"
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title2",
+      "art-20",
+      "Artículo 20. Supuestos susceptibles de revocación y de "
+    ]
+  ],
+  "punicion": [
+    [
+      "BOE-A-2023-9167",
+      "title2",
+      "art-18",
+      "Artículo 18. Non bis in idem."
     ]
   ]
 };

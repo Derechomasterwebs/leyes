@@ -14329,6 +14329,54 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-67",
       "Artículo 67. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title10",
+      "art-115",
+      "Artículo 115. Tipos de infracciones."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title5",
+      "art-131",
+      "Artículo 131. Infracciones leves."
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title9",
+      "art-99",
+      "Artículo 99. Infracciones leves."
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title8",
+      "art-68",
+      "Artículo 68. Tipos de infracciones."
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title4",
+      "art-25",
+      "Artículo 25. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title13",
+      "art-127",
+      "Artículo 127. Responsables."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title14",
+      "art-144",
+      "Artículo 144. Infracciones leves."
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title2",
+      "art-9",
+      "Artículo 9. Responsabilidad conjunta, por omisión o por"
     ]
   ],
   "titulados": [
@@ -15539,6 +15587,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-83",
       "Artículo 83. Requisitos de las instalaciones."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title11",
+      "art-152",
+      "Artículo 152. Seguro de responsabilidad profesional."
     ]
   ],
   "tipificacion": [
@@ -16707,6 +16761,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-35",
       "Artículo 35. Procedimiento."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title5",
+      "art-128",
+      "Artículo 128. Principio de tipicidad y clasificación de"
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-43",
+      "Artículo 43. Principio de tipicidad."
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title2",
+      "art-4",
+      "Artículo 4. Tipicidad."
     ]
   ],
   "tipificar": [
@@ -16985,6 +17057,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title11",
       "art-74",
       "Artículo 74. Ámbito del régimen sancionador."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title13",
+      "art-122",
+      "Artículo 122. Clases de infracciones y tipificación."
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title2",
+      "art-4",
+      "Artículo 4. Tipicidad."
     ]
   ],
   "tir": [
@@ -18727,6 +18811,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-58",
       "Artículo 58. Planes Directores de Ordenación Pesquera."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title3",
+      "art-33",
+      "Artículo 33. Convivencia, coeducación e interculturalid"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-56",
+      "Artículo 56. Promoción de la educación y formación de l"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title12",
+      "art-170",
+      "Artículo 170. Normas específicas del procedimiento de u"
     ]
   ],
   "ticu": [
@@ -21563,6 +21665,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-9",
       "Artículo 9. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2023-16401",
+      "title3",
+      "art-28",
+      "Artículo 28. Declaración de interés social a instancia "
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-25",
+      "Artículo 25. Derecho al desarrollo de la competencia di"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "tipifique": [
@@ -21607,6 +21727,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-84",
       "Artículo 84. Promoción de la igualdad en el mercado de "
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title12",
+      "art-162",
+      "Artículo 162. Infracciones leves."
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title2",
+      "art-2",
+      "Artículo 2. Principios y reglas de integración."
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title2",
+      "art-16",
+      "Artículo 16. Concurso de normas."
     ]
   ],
   "titulizar": [
@@ -25991,6 +26129,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-23",
       "Artículo 23. Condiciones especiales de la solicitud de "
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos y condiciones higiénico-sanitari"
     ]
   ],
   "tintas": [
@@ -26053,6 +26197,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-41",
       "Artículo 41. Preparación para la reutilización, recicla"
+    ],
+    [
+      "BOE-A-2023-10923",
+      "title1",
+      "art-6",
+      "Artículo 6. Supuestos de no sujeción."
     ]
   ],
   "tipografico": [
@@ -27079,6 +27229,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-157",
       "Artículo 157. Hecho imponible."
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title8",
+      "art-71",
+      "Artículo 71. Sanciones por infracciones graves."
     ]
   ],
   "ticket": [
@@ -27583,6 +27739,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title2",
+      "art-169",
+      "Artículo 169. Otras medidas."
     ]
   ],
   "tipologicas": [
@@ -28175,6 +28337,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-32",
       "Artículo 32. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title8",
+      "art-69",
+      "Artículo 69. Personas responsables."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title9",
+      "art-142",
+      "Artículo 142. Faltas disciplinarias."
     ]
   ],
   "titularidades": [
@@ -28771,6 +28945,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-20",
       "Artículo 20. Información sobre contratación pública."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title10",
+      "art-140",
+      "Artículo 140. Características generales."
     ]
   ],
   "tireostatico": [
@@ -29683,6 +29863,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title4",
+      "art-20",
+      "Artículo 20. Armamento."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title3",
+      "art-40",
+      "Artículo 40. Deportes autóctonos."
     ]
   ],
   "titeres": [
@@ -30079,6 +30271,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-18",
       "Artículo 18. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title2",
+      "art-16",
+      "Artículo 16. Concurso de normas."
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title3",
+      "art-39",
+      "Artículo 39. Propuesta de instrucción, resolución direc"
     ]
   ],
   "ticos": [
@@ -30271,6 +30475,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-84",
       "Artículo 84."
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title2",
+      "art-4",
+      "Artículo 4. Tipicidad."
     ]
   ],
   "tipograficamente": [
@@ -31027,6 +31237,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-16",
       "Artículo 16. Conductas leves contrarias a la convivenci"
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title2",
+      "art-16",
+      "Artículo 16. Concurso de normas."
     ]
   ],
   "tiflotecnico": [
@@ -32205,6 +32421,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-41",
       "Artículo 41."
+    ],
+    [
+      "BOE-A-2023-26637",
+      "title3",
+      "art-30",
+      "Artículo 30. Régimen disciplinario."
     ]
   ],
   "tire": [

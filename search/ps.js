@@ -1335,6 +1335,60 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-67",
+      "Artículo 67. Respeto a la vida familiar como ámbito ade"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-75",
+      "Artículo 75. La declaración del riesgo."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-86",
+      "Artículo 86. Procedimiento para la declaración de desam"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-88",
+      "Artículo 88. Plan individual de protección."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-123",
+      "Artículo 123. Apoyo a los jóvenes que salen del sistema"
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title2",
+      "art-9",
+      "Artículo 9. Derechos de las personas mayores y de la po"
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-54",
+      "Artículo 54. Definición, tipología y principios."
     ]
   ],
   "psicologica": [
@@ -3437,6 +3491,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-41",
       "Artículo 41. Del grupo de trabajo o comisión independie"
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title3",
+      "art-14",
+      "Artículo 14. Ratios mínimas de profesionales de la salu"
     ]
   ],
   "psicologico": [
@@ -4887,6 +4947,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-26",
       "Artículo 26. Violencia en el ámbito familiar."
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias de la Consejería."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-104",
+      "Artículo 104. Principios de actuación de los centros."
     ]
   ],
   "psiquicamente": [
@@ -5335,6 +5407,30 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-107",
       "Artículo 107. Integración del principio de igualdad en "
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title1",
+      "art-5",
+      "Artículo 5. Perspectiva de género transversal e interse"
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-47",
+      "Artículo 47. Seguridad y salud laboral."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-64",
+      "Artículo 64. Acceso a la justicia."
     ]
   ],
   "psiquicas": [
@@ -5955,6 +6051,78 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-66",
       "Artículo 66. El derecho y el deber de convivencia."
+    ],
+    [
+      "BOE-A-2023-26637",
+      "title3",
+      "art-25",
+      "Artículo 25. Promoción interna."
+    ],
+    [
+      "BOE-A-2023-26637",
+      "title3",
+      "art-26",
+      "Artículo 26. Proceso de selección."
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title3",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title5",
+      "art-38",
+      "Artículo 38. Segunda actividad por disminución de aptit"
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-150",
+      "Artículo 150. Objeto y normas aplicables."
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title2",
+      "art-19",
+      "Artículo 19. Funciones de la Atención Social Especializ"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title3",
+      "art-21",
+      "Artículo 21. Actividad física y deporte adaptado."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title3",
+      "art-36",
+      "Artículo 36. Programas de actividad física y deporte en"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title3",
+      "art-45",
+      "Artículo 45. Deportistas de alto rendimiento de las Ill"
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title5",
+      "art-61",
+      "Artículo 61. Prolongación de la permanencia en el servi"
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title1",
+      "art-5",
+      "Artículo 5. Perspectiva de género transversal e interse"
     ]
   ],
   "psiquicos": [
@@ -6497,6 +6665,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-22",
       "Artículo 22. Atención profesional a la persona con enfe"
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-116",
+      "Artículo 116. Objeto y normas generales."
     ]
   ],
   "psicotecnicas": [
@@ -6673,6 +6847,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-32",
       "Artículo 32. Principios del sistema de selección."
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title6",
+      "art-49",
+      "Artículo 49. Requisitos."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title5",
+      "art-52",
+      "Artículo 52. Principios."
     ]
   ],
   "ps40": [
@@ -7615,6 +7801,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title7",
       "art-79",
       "Artículo 79. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title5",
+      "art-34",
+      "Artículo 34. Finalidad y naturaleza."
     ]
   ],
   "psicofisicas": [
@@ -9319,6 +9511,90 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-114",
+      "Artículo 114. Recepción y tramitación de ofrecimientos "
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-115",
+      "Artículo 115. Valoración de los ofrecimientos y declara"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-120",
+      "Artículo 120. Recepción y tramitación de ofrecimientos "
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title3",
+      "art-26",
+      "Artículo 26. Prestaciones de servicio garantizadas y co"
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title2",
+      "art-23",
+      "Artículo 23. Atención frente al racismo y la xenofobia."
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title1",
+      "art-5",
+      "Artículo 5. Perspectiva de género transversal e interse"
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title5",
+      "art-21",
+      "Artículo 21. Programas de prevención del suicidio."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-37",
+      "Artículo 37. Trabajo doméstico y personas cuidadas y cu"
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-60",
+      "Artículo 60. Atención social."
+    ],
+    [
+      "BOE-A-2023-9170",
+      "title1",
+      "art-8",
+      "Artículo 8. Cooperación en compromisos internacionales."
+    ],
+    [
+      "BOE-A-2023-9170",
+      "title1",
+      "art-9",
+      "Artículo 9. Actuaciones de protección social."
     ]
   ],
   "psicofisico": [
@@ -9689,6 +9965,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-50",
       "Artículo 50. Autorregulación y corregulación."
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title3",
+      "art-40",
+      "Artículo 40. Funciones."
     ]
   ],
   "psicotropicos": [
@@ -10221,6 +10503,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-11",
       "Artículo 11. Asistencia a través de Osakidetza-Servicio"
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-41",
+      "Artículo 41. Medidas de igualdad."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-64",
+      "Artículo 64. Acceso a la justicia."
     ]
   ],
   "psicopedagogia": [
@@ -10337,6 +10631,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-11",
       "Artículo 11. Adscripción a ramas de conocimiento de las"
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title2",
+      "art-7",
+      "Artículo 7. Reconocimiento de la condición de perro de "
     ]
   ],
   "psicomotriz": [
@@ -10779,6 +11079,42 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-35",
       "Artículo 35. Formación de los profesionales."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title8",
+      "art-127",
+      "Artículo 127. Medicina deportiva e investigación cientí"
+    ],
+    [
+      "BOE-A-2023-13671",
+      "title7",
+      "art-35",
+      "Artículo 35. Comité de ética."
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title2",
+      "art-7",
+      "Artículo 7. Reconocimiento de la condición de perro de "
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title4",
+      "art-36",
+      "Artículo 36. Cuerpos especiales."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title9",
+      "art-90",
+      "Artículo 90. Investigación y especialización en el ámbi"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title9",
+      "art-91",
+      "Artículo 91. Funciones en materia de medicina del depor"
     ]
   ],
   "psicofarmacos": [
@@ -11031,6 +11367,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-3",
       "Artículo 3. De los niveles de atención farmacéutica."
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos de los y las pacientes."
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos de las familias."
     ]
   ],
   "psiquiatria": [
@@ -11611,6 +11959,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-35",
       "Artículo 35. Funciones."
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos y obligaciones de los farmacéutico"
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title3",
+      "art-13",
+      "Artículo 13. Acto de dispensación."
     ]
   ],
   "psitacidas": [
@@ -12039,6 +12399,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-78",
       "Artículo 78. Colaboración interadministrativa."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title6",
+      "art-91",
+      "Artículo 91. Formación inicial del profesorado."
     ]
   ],
   "psico": [
@@ -12233,6 +12599,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-38",
       "Artículo 38. Concurso específico."
+    ],
+    [
+      "BOE-A-2023-26637",
+      "title3",
+      "art-26",
+      "Artículo 26. Proceso de selección."
     ]
   ],
   "psap": [
@@ -12613,6 +12985,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-106",
       "Artículo 106. Atención temprana."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title7",
+      "art-75",
+      "Artículo 75. Programas y actividades de actividad físic"
     ]
   ],
   "pss": [
@@ -12661,6 +13039,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-4-septies",
       "Artículo 4 septies. Implementación de profesionales de "
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title3",
+      "art-14",
+      "Artículo 14. Ratios mínimas de profesionales de la salu"
     ]
   ],
   "psicologas": [
@@ -12669,6 +13053,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-4-septies",
       "Artículo 4 septies. Implementación de profesionales de "
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title3",
+      "art-14",
+      "Artículo 14. Ratios mínimas de profesionales de la salu"
     ]
   ],
   "psicomedica": [
@@ -12705,6 +13095,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-20",
       "Artículo 20. Servicios del sistema público de servicios"
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title3",
+      "art-26",
+      "Artículo 26. Prestaciones de servicio garantizadas y co"
     ]
   ],
   "psicopedagogicas": [
@@ -12791,6 +13187,28 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title9",
       "art-179",
       "Artículo 179. Cuota."
+    ]
+  ],
+  "psicoafectiva": [
+    [
+      "BOE-A-2023-10639",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos."
+    ]
+  ],
+  "psicoterapeuticos": [
+    [
+      "BOE-A-2023-9773",
+      "title3",
+      "art-13",
+      "Artículo 13. Garantías de tiempo para la atención a la "
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title4",
+      "art-19",
+      "Artículo 19. Modelo de atención de salud mental y adicc"
     ]
   ]
 };

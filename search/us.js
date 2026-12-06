@@ -11339,6 +11339,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2023-16401",
+      "title3",
+      "art-30",
+      "Artículo 30. Impuesto sobre la Renta de las Personas Fí"
     ]
   ],
   "usufructos": [
@@ -12451,6 +12457,24 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-26",
       "Artículo 26. Contenido mínimo de la información al cons"
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-138",
+      "Artículo 138. Régimen económico."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-107",
+      "Artículo 107. Cooperativas de explotación comunitaria."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-45",
+      "Artículo 45. Información del etiquetado y presentación "
     ]
   ],
   "usura": [
@@ -13191,6 +13215,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title3",
+      "art-73",
+      "Artículo 73. Sistemas de licitación electrónica."
     ]
   ],
   "usada": [
@@ -13427,6 +13457,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-10134",
+      "title3",
+      "art-11",
+      "Artículo 11. Derechos de las personas usuarias."
     ]
   ],
   "usb": [
@@ -14463,6 +14499,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-9",
       "Artículo 9. Investigación, recuperación posesoria, deli"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title13",
+      "art-123",
+      "Artículo 123. Infracciones muy graves."
     ]
   ],
   "usurpados": [
@@ -15253,6 +15295,14 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title7",
       "art-148",
       "Artículo 148. Desahucio administrativo."
+    ]
+  ],
+  "usurpar": [
+    [
+      "BOE-A-2023-13669",
+      "title12",
+      "art-160",
+      "Artículo 160. Infracciones muy graves."
     ]
   ]
 };

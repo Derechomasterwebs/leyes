@@ -17379,6 +17379,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-88",
       "Artículo 88. Foro de información y participación del po"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title6",
+      "art-25",
+      "Artículo 25. Identificación genética y banco de ADN de "
     ]
   ],
   "alimenticias": [
@@ -17675,6 +17681,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-64",
       "Artículo 64. Situaciones excepcionales en el régimen de"
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-49",
+      "Artículo 49. Inclusión social."
     ]
   ],
   "alejado": [
@@ -17851,6 +17863,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-139",
       "Artículo 139. Personas socias."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-117",
+      "Artículo 117. Régimen de las cooperativas de viviendas."
     ]
   ],
   "almacen": [
@@ -20131,6 +20149,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-22",
       "Artículo 22. Juego del bingo."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-43",
+      "Artículo 43. Espectáculos públicos y actividades recrea"
     ]
   ],
   "algoritmos": [
@@ -20355,6 +20379,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-50",
       "Artículo 50. Autorregulación y corregulación."
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title2",
+      "art-11",
+      "Artículo 11. Digitalización e Inteligencia Artificial ("
     ]
   ],
   "alcanzado": [
@@ -21271,6 +21301,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-5",
       "Artículo 5. Capitalidad y sede de la Presidencia."
+    ],
+    [
+      "BOE-A-2023-12668",
+      "title2",
+      "art-10",
+      "Artículo 10. Sede de la Presidencia."
     ]
   ],
   "alegaciones": [
@@ -22895,6 +22931,36 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-170",
       "Artículo 170. El procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title3",
+      "art-58",
+      "Artículo 58. Planificación de actuaciones, recursos y e"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-122",
+      "Artículo 122. Derecho de las personas adoptadas a conoc"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-123",
+      "Artículo 123. Apoyo a los jóvenes que salen del sistema"
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title8",
+      "art-98",
+      "Artículo 98. Derechos individuales y derechos individua"
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title8",
+      "art-114",
+      "Artículo 114. Retribuciones complementarias."
     ]
   ],
   "altas": [
@@ -24183,6 +24249,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-14",
       "Artículo 14. Instrucción."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title4",
+      "art-103",
+      "Artículo 103. Conflictos de intereses."
     ]
   ],
   "alegado": [
@@ -24647,6 +24719,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-88",
       "Artículo 88. Competencia y procedimiento."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-62",
+      "Artículo 62. El fondo de educación y promoción del coop"
+    ],
+    [
+      "BOE-A-2023-11946",
+      "title4",
+      "art-27",
+      "Artículo 27. Procedimiento para la declaración suelo ag"
     ]
   ],
   "alternativa": [
@@ -28875,6 +28959,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-47",
       "Artículo 47. Composición y renovación del consejo recto"
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title4",
+      "art-132",
+      "Artículo 132. Temeridad o mala fe en la interposición d"
     ]
   ],
   "altere": [
@@ -31439,6 +31529,36 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-20",
       "Artículo 20. Las comarcas de Aragón."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title7",
+      "art-72",
+      "Artículo 72. Sistema de Alertas y Emergencias en Salud "
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title7",
+      "art-78",
+      "Artículo 78. Medidas de respuesta y adaptación del Sist"
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title7",
+      "art-79",
+      "Artículo 79. Medidas para la protección de la salud de "
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title7",
+      "art-84",
+      "Artículo 84. Actuaciones a desarrollar por el Laborator"
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title8",
+      "art-89",
+      "Artículo 89. Sistema de Información en Salud Pública de"
     ]
   ],
   "alteren": [
@@ -34085,6 +34205,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-38",
       "Artículo 38. Compromisos para la adhesión."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title3",
+      "art-29",
+      "Artículo 29. Proceso y criterios de acceso a las plazas"
     ]
   ],
   "alterara": [
@@ -38205,6 +38331,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title11",
       "art-75",
       "Artículo 75. Personas responsables."
+    ],
+    [
+      "BOE-A-2023-10057",
+      "title3",
+      "art-21",
+      "Artículo 21. Planes Especiales Autonómicos."
     ]
   ],
   "almacenaran": [
@@ -42369,6 +42501,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-17",
       "Artículo 17. Estrategias de transición energética y cam"
+    ],
+    [
+      "BOE-A-2023-25012",
+      "title3",
+      "art-13",
+      "Artículo 13. Instrumentos de planificación de la movili"
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title5",
+      "art-49",
+      "Artículo 49. Planes operativos."
     ]
   ],
   "alijen": [
@@ -46227,6 +46371,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-58",
       "Artículo 58. Control por parte de la autoridad audiovis"
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title7",
+      "art-80",
+      "Artículo 80. Servicio activo."
     ]
   ],
   "alcaldesa": [
@@ -46973,6 +47123,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-19",
       "Artículo 19. Los municipios de Aragón."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title12",
+      "art-51",
+      "Artículo 51. Competencia sancionadora."
     ]
   ],
   "alcalde": [
@@ -49223,6 +49379,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-10057",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "alterado": [
@@ -50043,6 +50211,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-9",
       "Artículo 9. Acciones y medidas para la reparación y el "
+    ],
+    [
+      "BOE-A-2023-9170",
+      "title1",
+      "art-5",
+      "Artículo 5. Investigación para la paz."
     ]
   ],
   "alcanzadas": [
@@ -50503,6 +50677,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-5",
       "Artículo 5. De los apoyos y su tipología."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title4",
+      "art-30",
+      "Artículo 30. Las estrategias o planes de salud forales,"
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title4",
+      "art-31",
+      "Artículo 31. Otros planes y estrategias en materia de s"
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title2",
+      "art-10",
+      "Artículo 10. Instrumentos de la cooperación para la tra"
     ]
   ],
   "alicuota": [
@@ -50865,6 +51057,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Texto Refundido de la Ley "
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title5",
+      "art-81",
+      "Artículo 81. Derecho a asociarse."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title5",
+      "art-103",
+      "Artículo 103. Presupuesto y gestión económica."
     ]
   ],
   "alternativamente": [
@@ -52425,6 +52629,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-14",
       "Artículo 14. Instrucción."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title4",
+      "art-132",
+      "Artículo 132. Temeridad o mala fe en la interposición d"
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title3",
+      "art-38",
+      "Artículo 38. Prueba."
     ]
   ],
   "alusiones": [
@@ -52523,6 +52739,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-31",
       "Artículo 31. Elementos contrarios a la memoria democrát"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title8",
+      "art-30",
+      "Artículo 30. Elementos contrarios a la memoria históric"
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title4",
+      "art-92",
+      "Artículo 92. Composición de las mesas de contratación."
     ]
   ],
   "alcanzara": [
@@ -56107,6 +56335,30 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-25",
       "Artículo 25. Modificaciones de local."
+    ],
+    [
+      "BOE-A-2023-25012",
+      "title3",
+      "art-14",
+      "Artículo 14. Plan de Movilidad Sostenible de Euskadi."
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title3",
+      "art-30",
+      "Artículo 30. Personas interesadas."
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title3",
+      "art-36",
+      "Artículo 36. Iniciación a instancia de parte."
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title3",
+      "art-44",
+      "Artículo 44. Resolución del procedimiento."
     ]
   ],
   "alzara": [
@@ -56373,6 +56625,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-primero-ley-foral-general-tributaria",
       "Artículo primero. Ley Foral General Tributaria."
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title2",
+      "art-15",
+      "Artículo 15. Fraccionamiento, suspensión, reducción o s"
     ]
   ],
   "alcanzan": [
@@ -58059,6 +58317,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-28",
       "Artículo 28. Imputación de obligaciones."
+    ],
+    [
+      "BOE-A-2023-16401",
+      "title2",
+      "art-6",
+      "Artículo 6. Rentas exentas."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title3",
+      "art-31",
+      "Artículo 31. Disposiciones normativas y planificación s"
     ]
   ],
   "alcanzasen": [
@@ -58787,6 +59057,48 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-40",
       "Artículo 40. Bonificaciones y exenciones."
+    ],
+    [
+      "BOE-A-2023-13763",
+      "title2",
+      "art-4",
+      "Artículo 4. Definición de las AMIC."
+    ],
+    [
+      "BOE-A-2023-13763",
+      "title3",
+      "art-9",
+      "Artículo 9. Formalización de la iniciativa de constituc"
+    ],
+    [
+      "BOE-A-2023-13763",
+      "title3",
+      "art-11",
+      "Artículo 11. Procedimiento de constitución de una AMIC."
+    ],
+    [
+      "BOE-A-2023-13763",
+      "title4",
+      "art-30",
+      "Artículo 30. Contribuyentes."
+    ],
+    [
+      "BOE-A-2023-13763",
+      "title4",
+      "art-33",
+      "Artículo 33. Pago de las cuotas."
+    ],
+    [
+      "BOE-A-2023-13763",
+      "title4",
+      "art-34",
+      "Artículo 34. Bonificaciones."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title3",
+      "art-80",
+      "Artículo 80. Perfil de contratante."
     ]
   ],
   "alojarse": [
@@ -59051,6 +59363,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
       "Artículo único. Modificación de la Ley 8/2012, de 19 de"
+    ],
+    [
+      "BOE-A-2023-13763",
+      "title4",
+      "art-30",
+      "Artículo 30. Contribuyentes."
     ]
   ],
   "alojados": [
@@ -61761,6 +62079,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-149",
+      "Artículo 149. Objeto y normas aplicables."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-104",
+      "Artículo 104. Cooperativas de iniciativa social."
     ]
   ],
   "aleatorias": [
@@ -62363,6 +62693,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-5",
       "Artículo 5. Catálogo de Juegos y Apuestas."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-60",
+      "Artículo 60. Inspecciones."
     ]
   ],
   "alcohol": [
@@ -66503,6 +66839,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-48",
+      "Artículo 48. Salud."
     ]
   ],
   "alcantarillados": [
@@ -74161,6 +74503,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title8",
       "art-146",
       "Artículo 146. Consulta urbanística."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-81",
+      "Artículo 81. Comité de igualdad."
     ]
   ],
   "alarde": [
@@ -74447,6 +74795,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-14",
       "Artículo 14. Prestaciones sanitarias en materia trans."
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title5",
+      "art-21",
+      "Artículo 21. Programas de prevención del suicidio."
     ]
   ],
   "alcaldes": [
@@ -75235,6 +75589,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-101",
       "Artículo 101. Competencia sancionadora."
+    ],
+    [
+      "BOE-A-2023-10057",
+      "title3",
+      "art-28",
+      "Artículo 28. Dirección de los planes de protección civi"
     ]
   ],
   "alterados": [
@@ -75591,6 +75951,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-117",
       "Artículo 117. Obligación de reparar los daños."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title5",
+      "art-47",
+      "Artículo 47. Acceso al empleo público de las personas c"
     ]
   ],
   "alcaldias": [
@@ -75755,6 +76121,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title8",
       "art-113",
       "Artículo 113. Órganos competentes para la imposición de"
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title3",
+      "art-14",
+      "Artículo 14. Actuaciones en situaciones de emergencia."
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title6",
+      "art-54",
+      "Artículo 54. Permutas."
     ]
   ],
   "aldeas": [
@@ -76731,6 +77109,72 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-8",
       "Artículo 8. Personal eventual."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title10",
+      "art-119",
+      "Artículo 119. Órganos competentes para imponer sancione"
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title3",
+      "art-9",
+      "Artículo 9. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title3",
+      "art-13",
+      "Artículo 13. Ámbito territorial de actuación."
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title3",
+      "art-15",
+      "Artículo 15. Convenios."
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title3",
+      "art-17",
+      "Artículo 17. Asociaciones de municipios para la prestac"
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title4",
+      "art-19",
+      "Artículo 19. Documento de acreditación profesional."
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title4",
+      "art-20",
+      "Artículo 20. Armamento."
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title4",
+      "art-26",
+      "Artículo 26. Jefatura del cuerpo."
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title5",
+      "art-41",
+      "Artículo 41. Requerimiento para el ejercicio de funcion"
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title6",
+      "art-43",
+      "Artículo 43. Principios y competencias en la selección."
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title6",
+      "art-47",
+      "Artículo 47. Tribunales calificadores."
     ]
   ],
   "aldea": [
@@ -78633,6 +79077,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-51",
       "Artículo 51. Definición."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-73",
+      "Artículo 73. Inclusión de infraestructuras de soporte p"
     ]
   ],
   "alzar": [
@@ -79011,6 +79461,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-73",
       "Artículo 73. El allanamiento."
+    ],
+    [
+      "BOE-A-2023-15467",
+      "title4",
+      "art-32",
+      "Artículo 32. Consejo de Administración."
+    ],
+    [
+      "BOE-A-2023-13671",
+      "title4",
+      "art-19",
+      "Artículo 19. Presidencia."
     ]
   ],
   "altamente": [
@@ -79445,6 +79907,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-10",
       "Artículo 10. Procedimiento de designación del personal "
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-98",
+      "Artículo 98. Selección de las familias que se ofrecen p"
     ]
   ],
   "alquilen": [
@@ -82401,6 +82869,72 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-30",
       "Artículo 30. Alianzas estratégicas y fomento de la cola"
+    ],
+    [
+      "BOE-A-2024-446",
+      "title2",
+      "art-18",
+      "Artículo 18. Fomento del trabajo en red."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title5",
+      "art-39",
+      "Artículo 39. La salud pública en el ámbito local y comu"
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title8",
+      "art-71",
+      "Artículo 71. Investigación, capacitación y ciencia ciud"
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title1",
+      "art-4",
+      "Artículo 4. Enfoques."
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title2",
+      "art-17",
+      "Artículo 17. Otros espacios de coordinación."
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title3",
+      "art-36",
+      "Artículo 36. Las administraciones de los países y terri"
+    ],
+    [
+      "BOE-A-2023-13671",
+      "title2",
+      "art-6",
+      "Artículo 6. Actividades."
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title2",
+      "art-14",
+      "Artículo 14. Agrupaciones empresariales innovadoras y o"
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title4",
+      "art-43",
+      "Artículo 43. Relación del Sistema Riojano de Ciencia Te"
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title4",
+      "art-46",
+      "Artículo 46. Puesta en valor y transferencia del conoci"
+    ],
+    [
+      "BOE-A-2023-9097",
+      "title2",
+      "art-7",
+      "Artículo 7. Modalidades e instrumentos de la política d"
     ]
   ],
   "alveo": [
@@ -83383,6 +83917,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-125",
       "Artículo 125. Medidas de conciliación en las actividade"
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title3",
+      "art-17",
+      "Artículo 17. Ejercicio del derecho de acceso en los med"
     ]
   ],
   "almagro": [
@@ -84467,6 +85007,30 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-85",
       "Artículo 85. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title5",
+      "art-142",
+      "Artículo 142. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title9",
+      "art-110",
+      "Artículo 110. Medidas provisionales en el procedimiento"
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title8",
+      "art-67",
+      "Artículo 67. Concurrencia de infracciones y delitos."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title9",
+      "art-146",
+      "Artículo 146. Medidas provisionales."
     ]
   ],
   "alzo": [
@@ -84603,6 +85167,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-82",
       "Artículo 82. Consultas ciudadanas abiertas de carácter "
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-9",
+      "Artículo 9. Publicaciones en la web corporativa."
     ]
   ],
   "algas": [
@@ -84779,6 +85349,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-23",
       "Artículo 23. Régimen de la actividad relacionada con la"
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title3",
+      "art-22",
+      "Artículo 22. La estrategia de economía azul de Galicia."
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title3",
+      "art-25",
+      "Artículo 25. El plan de ordenación marina."
     ]
   ],
   "albergues": [
@@ -85153,6 +85735,42 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
       "Artículo único. Modificación de la Ley 8/2012, de 19 de"
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias de la administración pública d"
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias de los cabildos insulares."
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title6",
+      "art-55",
+      "Artículo 55. Promoción de servicios juveniles."
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title6",
+      "art-56",
+      "Artículo 56. Recursos y equipamientos juveniles."
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title3",
+      "art-16",
+      "Artículo 16. Determinación de los lugares y espacios a "
+    ],
+    [
+      "BOE-A-2023-10057",
+      "title3",
+      "art-33",
+      "Artículo 33. Servicios de intervención y asistencia en "
     ]
   ],
   "aljibes": [
@@ -87067,6 +87685,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-82",
       "Artículo 82. Retirada y devolución de armas."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-67",
+      "Artículo 67. Procedimiento de resolución contractual."
     ]
   ],
   "alegaren": [
@@ -87453,6 +88077,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title2",
+      "art-15",
+      "Artículo 15. Fraccionamiento, suspensión, reducción o s"
     ]
   ],
   "alteradas": [
@@ -88025,6 +88655,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title5",
+      "art-132",
+      "Artículo 132. Infracciones graves."
     ]
   ],
   "alimentaciones": [
@@ -88071,6 +88707,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-135",
       "Artículo 135. Actuaciones de promoción."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title3",
+      "art-79",
+      "Artículo 79. Plataforma de Contratación del Sector Públ"
     ]
   ],
   "almacenara": [
@@ -89297,6 +89939,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-46",
       "Artículo 46. Ordenación del territorio y urbanismo."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title4",
+      "art-103",
+      "Artículo 103. Conflictos de intereses."
     ]
   ],
   "alimentarias": [
@@ -90435,6 +91083,36 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-23",
       "Artículo 23. Coordinación con el planeamiento urbanísti"
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title5",
+      "art-41",
+      "Artículo 41. La Comisión Interinstitucional de Salud Pú"
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title3",
+      "art-32",
+      "Artículo 32. Plan Riojano de Ciencia, Tecnología e Inno"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title6",
+      "art-64",
+      "Artículo 64. Alteración de resultados de las competicio"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title13",
+      "art-123",
+      "Artículo 123. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title13",
+      "art-124",
+      "Artículo 124. Infracciones graves."
     ]
   ],
   "aledanos": [
@@ -91431,6 +92109,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-29",
       "Artículo 29. El consejo de centro."
+    ],
+    [
+      "BOE-A-2023-10134",
+      "title3",
+      "art-10",
+      "Artículo 10. Régimen de entidad titular de viviendas co"
     ]
   ],
   "alzarse": [
@@ -91985,6 +92669,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-65",
       "Artículo 65. Coordinación de la Administración de la Co"
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
     ]
   ],
   "alternandola": [
@@ -92649,6 +93339,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-12",
       "Artículo 12. Asunción de responsabilidades y reparación"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-4",
+      "Artículo 4. Fines del Sistema Educativo Vasco."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-45",
+      "Artículo 45. El consejo escolar del centro."
     ]
   ],
   "alumnas": [
@@ -93677,6 +94379,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-4",
       "Artículo 4. Declaración de PIER."
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "alternadores": [
@@ -93819,6 +94527,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "alfabetizacion": [
@@ -94091,6 +94805,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-42",
       "Artículo 42. Funciones."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho a la información."
     ]
   ],
   "alternando": [
@@ -96209,6 +96929,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-51",
       "Artículo 51. Procedimiento de elaboración."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
     ]
   ],
   "alojara": [
@@ -96291,6 +97017,42 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-37",
       "Artículo 37. La Estrategia de Protección Civil y Gestió"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title6",
+      "art-81",
+      "Artículo 81. Finalidades de la evaluación."
+    ],
+    [
+      "BOE-A-2023-15467",
+      "title1",
+      "art-4",
+      "Artículo 4. Estrategia de Protección Civil de la Comuni"
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title2",
+      "art-13",
+      "Artículo 13. La consejería competente en materia de coo"
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title2",
+      "art-14",
+      "Artículo 14. Otras consejerías y entes del sector públi"
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title3",
+      "art-36",
+      "Artículo 36. Las administraciones de los países y terri"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title1",
+      "art-11",
+      "Artículo 11. Participación social, cooperación y gobern"
     ]
   ],
   "almacenamientos": [
@@ -97937,6 +98699,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-50",
       "Artículo 50. Efectos de los planes especiales y de los "
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title5",
+      "art-73",
+      "Artículo 73. Régimen interno."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title5",
+      "art-103",
+      "Artículo 103. Presupuesto y gestión económica."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-54",
+      "Artículo 54. Definición, tipología y principios."
     ]
   ],
   "allegado": [
@@ -98447,6 +99227,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-9",
       "Artículo 9. Funciones del Gabinete Técnico de Espacios "
+    ],
+    [
+      "BOE-A-2023-25012",
+      "title4",
+      "art-21",
+      "Artículo 21. Difusión de la información pública."
     ]
   ],
   "algodon": [
@@ -99309,6 +100095,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-71",
       "Artículo 71. Las actuaciones en materia de protección d"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-45",
+      "Artículo 45. Información del etiquetado y presentación "
     ]
   ],
   "albaran": [
@@ -99727,6 +100519,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de cooperativa."
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title1",
+      "art-4",
+      "Artículo 4. Enfoques."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, concepto y principios de actuación."
     ]
   ],
   "alzadamente": [
@@ -100019,6 +100829,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-26",
       "Artículo 26. Procedimiento para la asunción por parte d"
+    ],
+    [
+      "BOE-A-2023-26637",
+      "title3",
+      "art-27",
+      "Artículo 27. Medidas en favor de la igualdad."
     ]
   ],
   "alfabeticamente": [
@@ -100889,6 +101705,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-51",
       "Artículo 51. Centros sanitarios de atención primaria y "
+    ],
+    [
+      "BOE-A-2024-901",
+      "title7",
+      "art-96",
+      "Artículo 96. Instrumentos de autonomía de gestión en lo"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title7",
+      "art-97",
+      "Artículo 97. Proyecto educativo."
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title7",
+      "art-78",
+      "Artículo 78. Objetivos de la calidad en los servicios s"
     ]
   ],
   "alrededores": [
@@ -103111,6 +103945,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-92",
       "Artículo 92. Formulación, tramitación y aprobación del "
+    ],
+    [
+      "BOE-A-2023-10346",
+      "title3",
+      "art-6",
+      "Artículo 6. Objetivo de las políticas públicas."
     ]
   ],
   "alboran": [
@@ -105489,6 +106329,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-86",
       "Artículo 86. Utilización de sistemas de inteligencia ar"
+    ],
+    [
+      "BOE-A-2024-900",
+      "title2",
+      "art-12",
+      "Artículo 12. Alcance de la actividad de investigación."
     ]
   ],
   "alentaran": [
@@ -106005,6 +106851,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-53",
+      "Artículo 53. Disposiciones generales en materia de sani"
     ]
   ],
   "aloctono": [
@@ -106325,6 +107177,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-13",
       "Artículo 13. Apoyo a transiciones vitales profundas y d"
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title5",
+      "art-46",
+      "Artículo 46. Obligaciones del Sistema Sanitario de Eusk"
     ]
   ],
   "alentar": [
@@ -106441,6 +107299,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-4",
       "Artículo 4. Representación."
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title2",
+      "art-12",
+      "Artículo 12. Parques científico-tecnológicos."
     ]
   ],
   "alternan": [
@@ -106597,6 +107461,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-20",
       "Artículo 20. Overbooking o sobreventa."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title3",
+      "art-79",
+      "Artículo 79. Plataforma de Contratación del Sector Públ"
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title3",
+      "art-80",
+      "Artículo 80. Perfil de contratante."
     ]
   ],
   "alterase": [
@@ -109673,6 +110549,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-108",
       "Artículo 108. Actuaciones para la inclusión digital."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title2",
+      "art-9",
+      "Artículo 9. Planes de actuación."
     ]
   ],
   "altercados": [
@@ -109735,6 +110617,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-75",
       "Artículo 75. Faltas graves."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title9",
+      "art-142",
+      "Artículo 142. Faltas disciplinarias."
     ]
   ],
   "alcanzaba": [
@@ -110319,6 +111207,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-11",
       "Artículo 11. Entidades colaboradoras con la protección "
+    ],
+    [
+      "BOE-A-2023-15467",
+      "title3",
+      "art-24",
+      "Artículo 24. Colaboración y cooperación."
     ]
   ],
   "altruistas": [
@@ -111399,6 +112293,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-160",
       "Artículo 160. Dinámica del acogimiento familiar."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-92",
+      "Artículo 92. Concepto de acogimiento familiar."
     ]
   ],
   "alma": [
@@ -113605,6 +114505,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-79",
       "Artículo 79. Turismo y derechos de las personas LGTBI."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title4",
+      "art-39",
+      "Artículo 39. Bibliotecas escolares."
     ]
   ],
   "almirantes": [
@@ -114029,6 +114935,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-4",
       "Artículo 4. El Jefe de Estado Mayor de la Defensa."
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title3",
+      "art-32",
+      "Artículo 32. Los medios de comunicación."
     ]
   ],
   "alara": [
@@ -115861,6 +116773,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-21",
       "Artículo 21. Modificación de la Ley 4/1980, de 16 de di"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title5",
+      "art-103",
+      "Artículo 103. Presupuesto y gestión económica."
     ]
   ],
   "alimentarla": [
@@ -116095,6 +117013,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-27",
       "Artículo 27. Convocatorias públicas de ayuda a la I+D+i"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title3",
+      "art-31",
+      "Artículo 31. Disposiciones normativas y planificación s"
     ]
   ],
   "alegable": [
@@ -116193,6 +117117,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title11",
       "art-88",
       "Artículo 88. Decomisos."
+    ],
+    [
+      "BOE-A-2023-13763",
+      "title3",
+      "art-14",
+      "Artículo 14. Plan de actuación."
     ]
   ],
   "alveograma": [
@@ -116301,6 +117231,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-18",
+      "Artículo 18. Promoción de hábitos de vida y alimentació"
     ]
   ],
   "alicuotado": [
@@ -116367,6 +117303,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-76",
       "Artículo 76. Protección frente a sustancias perjudicial"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-44",
+      "Artículo 44. Protección ante el consumo."
     ]
   ],
   "alzheimer": [
@@ -116695,6 +117637,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-12",
       "Artículo 12. Limitaciones del derecho de acceso al ento"
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title3",
+      "art-20",
+      "Artículo 20. Limitaciones y exclusiones del derecho de "
     ]
   ],
   "alberguismo": [
@@ -117071,6 +118019,22 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-18",
       "Artículo 18. Planes de clima y energía de los territori"
+    ]
+  ],
+  "alejando": [
+    [
+      "BOE-A-2024-901",
+      "title3",
+      "art-33",
+      "Artículo 33. Convivencia, coeducación e interculturalid"
+    ]
+  ],
+  "alinearlos": [
+    [
+      "BOE-A-2023-9097",
+      "title2",
+      "art-4",
+      "Artículo 4. Planificación de la política."
     ]
   ]
 };

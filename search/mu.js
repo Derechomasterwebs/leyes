@@ -5997,6 +5997,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "muscular": [
@@ -6065,6 +6071,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title3",
+      "art-14",
+      "Artículo 14. Medidas en materia de urbanismo."
     ]
   ],
   "municipio": [
@@ -11507,6 +11519,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-232",
       "Artículo 232. Exención de responsabilidad y reducción d"
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-36",
+      "Artículo 36. Derecho de información."
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title3",
+      "art-20",
+      "Artículo 20. Limitaciones y exclusiones del derecho de "
     ]
   ],
   "multidisciplinar": [
@@ -12403,6 +12427,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-107",
       "Artículo 107. Integración del principio de igualdad en "
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title4",
+      "art-27",
+      "Artículo 27. Profesionales de la salud pública."
     ]
   ],
   "multilingues": [
@@ -12857,6 +12887,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-19",
       "Artículo 19. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-37",
+      "Artículo 37. Planificación estratégica y contrato progr"
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title5",
+      "art-45",
+      "Artículo 45. Obligaciones del Sistema de Salud Pública "
     ]
   ],
   "multidisciplinares": [
@@ -13225,6 +13267,42 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-22",
       "Artículo 22. Metodología de trabajo profesional en los "
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-68",
+      "Artículo 68. Principios generales de la actividad admin"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-104",
+      "Artículo 104. Principios de actuación de los centros."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-118",
+      "Artículo 118. Propuesta de asignación de un potencial a"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-126",
+      "Artículo 126. Principios de actuación."
+    ],
+    [
+      "BOE-A-2023-13671",
+      "title2",
+      "art-6",
+      "Artículo 6. Actividades."
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title2",
+      "art-16",
+      "Artículo 16. Grupos de investigación reconocidos por el"
     ]
   ],
   "mundial": [
@@ -14837,6 +14915,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-8",
       "Artículo 8. Condiciones específicas en el acceso."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title2",
+      "art-9",
+      "Artículo 9. Museo del Flamenco de Andalucía."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title3",
+      "art-14",
+      "Artículo 14. Contenido mínimo."
     ]
   ],
   "mutuo": [
@@ -32945,6 +33041,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-19",
       "Artículo 19. Pluralidad."
+    ],
+    [
+      "BOE-A-2023-16401",
+      "title3",
+      "art-26",
+      "Artículo 26. Concepto de proyecto o actividad cultural."
     ]
   ],
   "murales": [
@@ -34613,6 +34715,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-18",
       "Artículo 18. Prohibición de la mutilación y modificació"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-34",
+      "Artículo 34. Medidas específicas en el ámbito familiar."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-48",
+      "Artículo 48. Salud."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-54",
+      "Artículo 54. Definición, tipología y principios."
     ]
   ],
   "mutualismo": [
@@ -35245,6 +35365,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-16",
       "Artículo 16. Funciones."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title8",
+      "art-136",
+      "Artículo 136. Prestación económica complementaria."
     ]
   ],
   "multisectoriales": [
@@ -37603,6 +37729,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-38",
       "Artículo 38. Ordenación del territorio, planeamiento ur"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title5",
+      "art-66",
+      "Artículo 66. Caracterización del marco plurilingüe."
     ]
   ],
   "mundiales": [
@@ -37635,6 +37767,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-79",
       "Artículo 79. Reservas de la biosfera en Galicia."
+    ],
+    [
+      "BOE-A-2023-9170",
+      "title1",
+      "art-8",
+      "Artículo 8. Cooperación en compromisos internacionales."
     ]
   ],
   "multidisciplinariedad": [
@@ -38107,6 +38245,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-50",
       "Artículo 50. Competencia sancionadora."
+    ],
+    [
+      "BOE-A-2023-16401",
+      "title3",
+      "art-15",
+      "Artículo 15. Donaciones."
     ]
   ],
   "mueble": [
@@ -38793,6 +38937,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-55",
       "Artículo 55. Autorizaciones en bienes muebles de interé"
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title6",
+      "art-29",
+      "Artículo 29. Patrimonio mueble."
     ]
   ],
   "mutualista": [
@@ -42247,6 +42397,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-21",
       "Artículo 21. Información pública e informe de las admin"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-47",
+      "Artículo 47. Información sobre precios."
     ]
   ],
   "mutualizacion": [
@@ -45663,6 +45819,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-49",
       "Artículo 49. Adopción de medidas provisionales durante "
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title2",
+      "art-9",
+      "Artículo 9. Museo del Flamenco de Andalucía."
     ]
   ],
   "museisticos": [
@@ -45935,6 +46097,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-41",
       "Artículo 41. Expropiación forzosa."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-67",
+      "Artículo 67. Derechos culturales en el medio rural."
     ]
   ],
   "museistico": [
@@ -46101,6 +46269,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-44",
       "Artículo 44. Infracciones."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title2",
+      "art-9",
+      "Artículo 9. Museo del Flamenco de Andalucía."
     ]
   ],
   "muchos": [
@@ -46343,6 +46517,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-5",
       "Artículo 5. Directrices para los instrumentos de protec"
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title1",
+      "art-8",
+      "Artículo 8. Gestión integrada del litoral."
     ]
   ],
   "multidimensional": [
@@ -46393,6 +46573,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-8",
       "Artículo 8. Plan integral de sensibilización y prevenci"
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-54",
+      "Artículo 54. Definición, tipología y principios."
     ]
   ],
   "multiplicaran": [
@@ -48151,6 +48337,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-24",
       "Artículo 24. Transporte de piezas de pesca."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title6",
+      "art-20",
+      "Artículo 20. Recuperación de personas desaparecidas dur"
     ]
   ],
   "multidivisa": [
@@ -48227,6 +48419,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-15",
       "Artículo 15. Relaciones con las empresas privadas."
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title2",
+      "art-10",
+      "Artículo 10. Instrumentos de la cooperación para la tra"
     ]
   ],
   "multidonantes": [
@@ -49763,6 +49961,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-431-20",
       "Artículo 431-20. Heredamiento mutual."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-111",
+      "Artículo 111. Cooperativas de servicios empresariales y"
     ]
   ],
   "mucho": [
@@ -49997,6 +50201,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-5",
       "Artículo 5. Concepto y ámbito."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title3",
+      "art-22",
+      "Artículo 22. La actuación sobre los determinantes de la"
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-54",
+      "Artículo 54. Definición, tipología y principios."
     ]
   ],
   "musculatura": [
@@ -52211,6 +52439,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-10",
       "Artículo 10. Instrumentos y modalidades."
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title2",
+      "art-11",
+      "Artículo 11. Modalidades de la cooperación al desarroll"
     ]
   ],
   "multiactor": [
@@ -52237,6 +52471,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title3",
+      "art-38",
+      "Artículo 38. Los Organismos multilaterales de desarroll"
+    ],
+    [
+      "BOE-A-2023-9097",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios y enfoques."
     ]
   ],
   "mutagenesis": [
@@ -53595,6 +53841,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-6",
       "Artículo 6. Enfoques prioritarios."
+    ],
+    [
+      "BOE-A-2023-9097",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios y enfoques."
     ]
   ],
   "multiprofesional": [
@@ -53663,6 +53915,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-24",
       "Artículo 24. Zona Básica de Servicios Sociales."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-104",
+      "Artículo 104. Principios de actuación de los centros."
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title3",
+      "art-14",
+      "Artículo 14. Ratios mínimas de profesionales de la salu"
     ]
   ],
   "muestreado": [
@@ -54339,6 +54603,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title3",
+      "art-23",
+      "Artículo 23. Cultura e historia de la actividad física "
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title2",
+      "art-9",
+      "Artículo 9. Museo del Flamenco de Andalucía."
     ]
   ],
   "muera": [
@@ -55463,6 +55739,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title4",
+      "art-36",
+      "Artículo 36. Actuaciones en el ámbito de la cultura emp"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-45",
+      "Artículo 45. Sector forestal."
     ]
   ],
   "multirriesgo": [
@@ -55795,6 +56083,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Tipología de centros de carácter residencia"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-65",
+      "Artículo 65. Comercio, servicios de proximidad y multis"
     ]
   ],
   "munidades": [
@@ -56093,6 +56387,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios rectores que informan esta ley f"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title6",
+      "art-80",
+      "Artículo 80. Ámbitos de los procesos de evaluación educ"
     ]
   ],
   "multirrepresentacion": [
@@ -56441,6 +56741,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-116",
       "Artículo 116. Actuaciones de ejecución."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "multilingue": [
@@ -57221,6 +57527,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios rectores."
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title3",
+      "art-25",
+      "Artículo 25. Las entidades locales y las organizaciones"
     ]
   ],
   "multideportiva": [
@@ -57229,6 +57541,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-32",
       "Artículo 32. Las campañas de promoción deportiva."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title4",
+      "art-49",
+      "Artículo 49. Clases de licencias deportivas."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title4",
+      "art-61",
+      "Artículo 61. Naturaleza y efectos de la licencia multid"
     ]
   ],
   "mustelidos": [
@@ -57391,6 +57715,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-12",
       "Artículo 12. Campañas de sensibilización."
+    ],
+    [
+      "BOE-A-2023-11946",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "municipalizaciones": [
@@ -57633,6 +57963,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-73",
       "Artículo 73. Actividades de ocio."
+    ]
+  ],
+  "mutildantza": [
+    [
+      "BOE-A-2023-16401",
+      "title3",
+      "art-26",
+      "Artículo 26. Concepto de proyecto o actividad cultural."
+    ]
+  ],
+  "municipalismo": [
+    [
+      "BOE-A-2023-13802",
+      "title3",
+      "art-25",
+      "Artículo 25. Las entidades locales y las organizaciones"
+    ]
+  ],
+  "musulman": [
+    [
+      "BOE-A-2023-10922",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ]
 };

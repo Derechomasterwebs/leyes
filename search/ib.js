@@ -1283,6 +1283,18 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title2",
       "art-17",
       "Artículo 17. Composición."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-23",
+      "Artículo 23. El Registro de Cooperativas."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title3",
+      "art-30",
+      "Artículo 30. Competiciones de ámbito de las Illes Balea"
     ]
   ],
   "ibc": [
@@ -2823,6 +2835,22 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title2",
       "art-17",
       "Artículo 17. Composición."
+    ]
+  ],
+  "ibicenca": [
+    [
+      "BOE-A-2023-13801",
+      "title2",
+      "art-6",
+      "Artículo 6. Apoyo institucional."
+    ]
+  ],
+  "ibicencas": [
+    [
+      "BOE-A-2023-13801",
+      "title5",
+      "art-16",
+      "Artículo 16. Institucionalización de fiestas."
     ]
   ]
 };

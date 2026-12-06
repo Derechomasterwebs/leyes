@@ -7257,6 +7257,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-25",
       "Artículo 25. Falta de emisión de las declaraciones y lo"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title7",
+      "art-138",
+      "Artículo 138. Infracciones en materia de información pr"
     ]
   ],
   "eqar": [
@@ -8823,6 +8829,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-111",
       "Artículo 111. La Certificación Gallega de Excelencia en"
+    ],
+    [
+      "BOE-A-2023-23219",
+      "title6",
+      "art-53",
+      "Artículo 53."
     ]
   ],
   "equivalentes": [
@@ -15099,6 +15111,48 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-36",
       "Artículo 36. Protocolo de atención a las realidades tra"
+    ],
+    [
+      "BOE-A-2023-23219",
+      "title6",
+      "art-52",
+      "Artículo 52."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-19",
+      "Artículo 19. Derecho a la educación y a la atención edu"
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title2",
+      "art-12",
+      "Artículo 12. El Consejo de Gobierno de las Illes Balear"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-43",
+      "Artículo 43. Economía verde y sostenible."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title3",
+      "art-14",
+      "Artículo 14. Medidas en materia de urbanismo."
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-58",
+      "Artículo 58. Medidas generales para la detección, atenc"
     ]
   ],
   "equiparada": [
@@ -16467,6 +16521,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-42",
       "Artículo 42. Personal directivo de los municipios de gr"
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title4",
+      "art-33",
+      "Artículo 33. Grupos de clasificación profesional."
     ]
   ],
   "equiparable": [
@@ -17889,6 +17949,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-26637",
+      "title3",
+      "art-27",
+      "Artículo 27. Medidas en favor de la igualdad."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title3",
+      "art-16",
+      "Artículo 16. Promoción de la igualdad efectiva en el de"
     ]
   ],
   "equitativos": [
@@ -18047,6 +18119,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-63",
       "Artículo 63. Régimen especial de autoprestación de serv"
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
     ]
   ],
   "equiparara": [
@@ -19713,6 +19791,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-111",
       "Artículo 111. Socias o socios de naturaleza o de utilid"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title10",
+      "art-136",
+      "Artículo 136. Accesibilidad a las instalaciones y a los"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title11",
+      "art-105",
+      "Artículo 105. Equipamientos deportivos y de actividad f"
     ]
   ],
   "equipar": [
@@ -19769,6 +19859,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-126",
       "Artículo 126. Cooperativas de instalaciones sanitarias."
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title2",
+      "art-19",
+      "Artículo 19. Funciones de la Atención Social Especializ"
     ]
   ],
   "equivaler": [
@@ -19899,6 +19995,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-144",
       "Artículo 144. Compensación en determinadas actuaciones."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title6",
+      "art-64",
+      "Artículo 64. Concurso de provisión de los puestos de tr"
     ]
   ],
   "eqf": [
@@ -20299,6 +20401,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-19",
       "Artículo 19. Comunicación."
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title3",
+      "art-32",
+      "Artículo 32. Los medios de comunicación."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-15",
+      "Artículo 15. Socios de trabajo."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-73",
+      "Artículo 73. Inclusión de infraestructuras de soporte p"
     ]
   ],
   "equivaldria": [
@@ -20357,6 +20477,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-3",
       "Artículo 3. Denominación."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-4",
+      "Artículo 4. Denominación."
     ]
   ],
   "equivoco": [
@@ -21271,6 +21397,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-83",
       "Artículo 83. Créditos extraordinarios y suplementos de "
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-18",
+      "Artículo 18. Promoción de hábitos de vida y alimentació"
     ]
   ],
   "equivalen": [
@@ -23595,6 +23727,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-112",
       "Artículo 112. Proyecto de distribución de cargas de urb"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-45",
+      "Artículo 45. Deberes de los niños."
     ]
   ],
   "equitacion": [
@@ -23845,6 +23983,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-80",
       "Artículo 80. Definición y fines."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title5",
+      "art-54",
+      "Artículo 54. Selecciones vascas."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title13",
+      "art-125",
+      "Artículo 125. Infracciones leves."
     ]
   ],
   "equinos": [
@@ -24375,6 +24525,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-80",
       "Artículo 80. Competencias de la Administración local."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title13",
+      "art-124",
+      "Artículo 124. Infracciones graves."
     ]
   ],
   "equinococus": [
@@ -24635,6 +24791,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-6",
       "Artículo 6. Objetivos."
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title3",
+      "art-32",
+      "Artículo 32. Medidas provisionales o cautelares."
     ]
   ],
   "equipamien": [
@@ -24711,6 +24873,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title7",
       "art-76",
       "Artículo 76. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title1",
+      "art-3",
+      "Artículo 3. Denominación."
     ]
   ],
   "equilibrarse": [

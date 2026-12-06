@@ -1466,5 +1466,13 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "art-76",
       "Artículo 76. Calidad, investigación y formación."
     ]
+  ],
+  "ivei": [
+    [
+      "BOE-A-2024-901",
+      "title6",
+      "art-84",
+      "Artículo 84. Funciones del Instituto Vasco de Evaluació"
+    ]
   ]
 };

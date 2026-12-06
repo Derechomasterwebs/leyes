@@ -145,6 +145,12 @@ window.BOE_SEARCH_SHARDS["ct"] = {
       "title5",
       "art-44",
       "Artículo 44. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2023-10134",
+      "title2",
+      "art-6",
+      "Artículo 6. Exigencias básicas de funcionalidad."
     ]
   ],
   "cts": [

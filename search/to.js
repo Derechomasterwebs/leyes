@@ -565,6 +565,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-87",
       "Artículo 87. La secretaría."
+    ],
+    [
+      "BOE-A-2023-13763",
+      "title3",
+      "art-21",
+      "Artículo 21. Junta directiva."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-34",
+      "Artículo 34. Acta de la asamblea."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-54",
+      "Artículo 54. Definición, tipología y principios."
     ]
   ],
   "totalidad": [
@@ -9099,6 +9117,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-58",
       "Artículo 58. Sanciones."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-86",
+      "Artículo 86. Procedimiento para la declaración de desam"
+    ],
+    [
+      "BOE-A-2023-13801",
+      "title2",
+      "art-8",
+      "Artículo 8. Revocación del reconocimiento oficial."
     ]
   ],
   "tomo": [
@@ -9347,6 +9377,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-66",
       "Artículo 66. Régimen general."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title7",
+      "art-94",
+      "Artículo 94. Ley de presupuestos."
     ]
   ],
   "toxicomania": [
@@ -14023,6 +14059,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-71",
       "Artículo 71. Cuotas."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title10",
+      "art-115",
+      "Artículo 115. Tipos de infracciones."
     ]
   ],
   "toxinicas": [
@@ -14183,6 +14225,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-18",
       "Artículo 18."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title1",
+      "art-4",
+      "Artículo 4. Personas destinatarias."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-54",
+      "Artículo 54. Definición, tipología y principios."
     ]
   ],
   "totalitarismos": [
@@ -14969,6 +15023,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-7",
       "Artículo 7. Competencias de las entidades locales y de "
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title8",
+      "art-30",
+      "Artículo 30. Elementos contrarios a la memoria históric"
     ]
   ],
   "tomarse": [
@@ -16065,6 +16125,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-31",
       "Artículo 31. Zonas farmacéuticas."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title8",
+      "art-124",
+      "Artículo 124. Controles antidopaje."
     ]
   ],
   "tomadora": [
@@ -19533,6 +19599,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-149",
+      "Artículo 149. Objeto y normas aplicables."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-104",
+      "Artículo 104. Cooperativas de iniciativa social."
     ]
   ],
   "tocador": [
@@ -23603,6 +23681,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-78",
       "Artículo 78. Base imponible."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title5",
+      "art-97",
+      "Artículo 97. Estatutos de las federaciones deportivas d"
     ]
   ],
   "toxicos": [
@@ -24217,6 +24301,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-37",
       "Artículo 37. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title7",
+      "art-71",
+      "Artículo 71. La Red de Vigilancia de la Salud Pública."
     ]
   ],
   "totalizacion": [
@@ -26421,6 +26511,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title5",
+      "art-55",
+      "Artículo 55. Usos de la cadena mar-industria alimentari"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title6",
+      "art-122",
+      "Artículo 122. Facultades de la inspección de consumo."
     ]
   ],
   "tolerancias": [
@@ -26591,6 +26693,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-75",
       "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title10",
+      "art-115",
+      "Artículo 115. Tipos de infracciones."
     ]
   ],
   "totalizador": [
@@ -27231,6 +27339,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-50",
       "Artículo 50. Criterios de intervención en bienes inmueb"
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title4",
+      "art-36",
+      "Artículo 36. Cuerpos especiales."
     ]
   ],
   "topograficamente": [
@@ -27845,6 +27959,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-11",
       "Artículo 11. Ayudas públicas."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title5",
+      "art-104",
+      "Artículo 104. Transparencia y buen gobierno."
     ]
   ],
   "tornilleria": [
@@ -28653,6 +28773,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-71",
       "Artículo 71. Legalidad y responsabilidad."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title12",
+      "art-160",
+      "Artículo 160. Infracciones muy graves."
     ]
   ],
   "tomate": [
@@ -29831,6 +29957,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-9",
       "Artículo 9. Voto por correo del personal embarcado."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "totalizado": [
@@ -34051,6 +34183,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-15",
       "Artículo 15. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-32",
+      "Artículo 32. Detección precoz y deber de comunicación d"
     ]
   ],
   "tomelloso": [
@@ -35241,6 +35379,30 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-13",
       "Artículo 13. Diseño de la red y capacidad de las instal"
+    ]
+  ],
+  "topicos": [
+    [
+      "BOE-A-2023-10878",
+      "title1",
+      "art-6",
+      "Artículo 6. Sensibilización y atracción del medio rural"
+    ]
+  ],
+  "tonificacion": [
+    [
+      "BOE-A-2023-10639",
+      "title3",
+      "art-14",
+      "Artículo 14. Medidas en materia de urbanismo."
+    ]
+  ],
+  "totalitarias": [
+    [
+      "BOE-A-2023-10639",
+      "title13",
+      "art-123",
+      "Artículo 123. Infracciones muy graves."
     ]
   ]
 };

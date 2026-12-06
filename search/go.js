@@ -3013,6 +3013,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-139",
       "Artículo 139. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title6",
+      "art-28",
+      "Artículo 28. Patrimonio inmueble."
     ]
   ],
   "gozar": [
@@ -3861,6 +3867,54 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title5",
       "art-28",
       "Artículo 28. Las Organizaciones No Gubernamentales de D"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho a la protección de la salud y a la"
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-121",
+      "Artículo 121. Suspensión y excedencias."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title2",
+      "art-169",
+      "Artículo 169. Otras medidas."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-73",
+      "Artículo 73. Derechos de las asociaciones de personas c"
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title4",
+      "art-30",
+      "Artículo 30. Derechos de los profesionales."
+    ],
+    [
+      "BOE-A-2023-10923",
+      "title1",
+      "art-8",
+      "Artículo 8. Exenciones."
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos de los y las pacientes."
+    ],
+    [
+      "BOE-A-2023-9097",
+      "title3",
+      "art-18",
+      "Artículo 18. Las organizaciones no gubernamentales de d"
     ]
   ],
   "gobiernos": [
@@ -8179,6 +8233,30 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-63",
+      "Artículo 63. Personal docente."
+    ],
+    [
+      "BOE-A-2023-12668",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos."
+    ],
+    [
+      "BOE-A-2023-12668",
+      "title4",
+      "art-52",
+      "Artículo 52. Derechos y deberes."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title4",
+      "art-117",
+      "Artículo 117. Naturaleza jurídica y adscripción."
     ]
   ],
   "gocen": [
@@ -11023,6 +11101,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-5-bis",
       "Artículo 5 bis."
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title4",
+      "art-32",
+      "Artículo 32. Miembros de pleno derecho."
     ]
   ],
   "gondola": [
@@ -12333,6 +12417,66 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-33",
       "Artículo 33. Incumplimiento de la obligación de elimina"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title1",
+      "art-4",
+      "Artículo 4. Personas destinatarias."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title2",
+      "art-6",
+      "Artículo 6. Investigación para el esclarecimiento de la"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title2",
+      "art-8",
+      "Artículo 8. Archivo de testimonios de la Guerra Civil y"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title4",
+      "art-15",
+      "Artículo 15. Reconocimiento colectivo."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title4",
+      "art-16",
+      "Artículo 16. Medidas y actos institucionales de recuerd"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title8",
+      "art-30",
+      "Artículo 30. Elementos contrarios a la memoria históric"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title8",
+      "art-32",
+      "Artículo 32. Retirada de distinciones, nombramientos, t"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title11",
+      "art-45",
+      "Artículo 45. Oficinas municipales y territoriales."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title12",
+      "art-47",
+      "Artículo 47. Infracciones."
     ]
   ],
   "gomero": [
@@ -13157,6 +13301,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-7",
       "Artículo 7. Empresas de alquiler de motos náuticas por "
+    ],
+    [
+      "BOE-A-2023-9097",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios y enfoques."
     ]
   ],
   "gobernara": [
@@ -13581,6 +13731,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-5",
       "Artículo 5. Personal."
+    ],
+    [
+      "BOE-A-2023-15467",
+      "title4",
+      "art-38",
+      "Artículo 38. Patrimonio."
     ]
   ],
   "golpear": [
@@ -13817,6 +13973,200 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-6",
       "Artículo 6. Enfoques prioritarios."
+    ]
+  ],
+  "gogora": [
+    [
+      "BOE-A-2023-23216",
+      "title2",
+      "art-7",
+      "Artículo 7. Informe de vulneraciones de derechos humano"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title2",
+      "art-8",
+      "Artículo 8. Archivo de testimonios de la Guerra Civil y"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title3",
+      "art-9",
+      "Artículo 9. Colaboración con la Administración de Justi"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title3",
+      "art-10",
+      "Artículo 10. Puesta en conocimiento por indicios de la "
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title3",
+      "art-11",
+      "Artículo 11. Ejercicio de acciones legales."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title3",
+      "art-12",
+      "Artículo 12. Impulso y seguimiento de las recomendacion"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title4",
+      "art-16",
+      "Artículo 16. Medidas y actos institucionales de recuerd"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title4",
+      "art-17",
+      "Artículo 17. Medidas de reparación."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title5",
+      "art-18",
+      "Artículo 18. Divulgación de la memoria histórica."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title5",
+      "art-19",
+      "Artículo 19. Aportaciones educativas de la memoria hist"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title6",
+      "art-20",
+      "Artículo 20. Recuperación de personas desaparecidas dur"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title6",
+      "art-22",
+      "Artículo 22. Mapa de localización de restos."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title6",
+      "art-23",
+      "Artículo 23. Localización, exhumación e identificación "
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title6",
+      "art-24",
+      "Artículo 24. Hallazgo casual de restos humanos."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title6",
+      "art-25",
+      "Artículo 25. Identificación genética y banco de ADN de "
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title6",
+      "art-27",
+      "Artículo 27. Valle de Cuelgamuros."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title6",
+      "art-28",
+      "Artículo 28. Inhumaciones y columbarios de la dignidad."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title7",
+      "art-29",
+      "Artículo 29. Lugares, espacios e itinerarios de memoria"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title8",
+      "art-31",
+      "Artículo 31. Retirada de elementos contrarios a la memo"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title8",
+      "art-32",
+      "Artículo 32. Retirada de distinciones, nombramientos, t"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title9",
+      "art-33",
+      "Artículo 33. Documentos de la memoria histórica de Eusk"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title9",
+      "art-35",
+      "Artículo 35. Recuperación de fondos documentales."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title9",
+      "art-37",
+      "Artículo 37. Centro Documental de la Memoria Histórica "
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title10",
+      "art-39",
+      "Artículo 39. Fomento de la actividad de las entidades m"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title10",
+      "art-40",
+      "Artículo 40. Directorio de Entidades de Memoria Históri"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title10",
+      "art-41",
+      "Artículo 41. Participación de las entidades de memoria "
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title11",
+      "art-42",
+      "Artículo 42. Instituto de la Memoria, la Convivencia y "
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title11",
+      "art-43",
+      "Artículo 43. Planes de actuación."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title11",
+      "art-44",
+      "Artículo 44. Colaboración con otras administraciones pú"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title11",
+      "art-45",
+      "Artículo 45. Oficinas municipales y territoriales."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title12",
+      "art-50",
+      "Artículo 50. Procedimiento."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title12",
+      "art-51",
+      "Artículo 51. Competencia sancionadora."
     ]
   ]
 };

@@ -5719,6 +5719,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-87",
       "Artículo 87. Medios de pago e ingreso."
+    ],
+    [
+      "BOE-A-2023-13671",
+      "title4",
+      "art-21",
+      "Artículo 21. Funciones de la dirección de la Agencia Ma"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-66",
+      "Artículo 66. Accesibilidad a servicios bancarios y otro"
     ]
   ],
   "baja": [
@@ -8223,6 +8235,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-10",
       "Artículo 10. Pesca desde embarcación u otros sistemas d"
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title3",
+      "art-16",
+      "Artículo 16. Determinación de los lugares y espacios a "
+    ],
+    [
+      "BOE-A-2023-10134",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos básicos de la edificación."
+    ],
+    [
+      "BOE-A-2023-10134",
+      "title2",
+      "art-8",
+      "Artículo 8. Exigencias básicas de habitabilidad."
     ]
   ],
   "balizadas": [
@@ -19559,6 +19589,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-38",
       "Artículo 38. Marco presupuestario a medio plazo."
+    ],
+    [
+      "BOE-A-2023-26637",
+      "title2",
+      "art-15",
+      "Artículo 15. Personal."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de cooperativa."
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "bajas": [
@@ -22853,6 +22901,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-15",
       "Artículo 15. Actividades reglamentadas."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-43",
+      "Artículo 43. Espectáculos públicos y actividades recrea"
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title3",
+      "art-20",
+      "Artículo 20. Limitaciones y exclusiones del derecho de "
     ]
   ],
   "bancaria": [
@@ -28949,6 +29009,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-21",
       "Artículo 21. Hecho imponible."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-83",
+      "Artículo 83. Acuerdo de transformación."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias del Gobierno de las Illes Bale"
     ]
   ],
   "bancarias": [
@@ -31541,6 +31613,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-33",
       "Artículo 33. Seguimiento y control de la fauna piscícol"
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title7",
+      "art-75",
+      "Artículo 75. Actuaciones en el ámbito de la protección "
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "bastantes": [
@@ -36865,6 +36955,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-138",
       "Artículo 138. Cuotas."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title4",
+      "art-33",
+      "Artículo 33. Grupos de clasificación profesional."
     ]
   ],
   "bachillerato": [
@@ -39285,6 +39381,36 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-144",
       "Artículo 144. Contenido de los programas municipales de"
+    ],
+    [
+      "BOE-A-2024-446",
+      "title2",
+      "art-6",
+      "Artículo 6. Planes de acción para el fomento de las aso"
+    ],
+    [
+      "BOE-A-2024-446",
+      "title2",
+      "art-18",
+      "Artículo 18. Fomento del trabajo en red."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-24",
+      "Artículo 24. Derecho a un medio ambiente saludable y a "
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-124",
+      "Artículo 124. Principios de actuación."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title3",
+      "art-14",
+      "Artículo 14. Medidas en materia de urbanismo."
     ]
   ],
   "barrio": [
@@ -39491,6 +39617,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-3",
       "Artículo 3. Delimitación del perímetro del Parque."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title4",
+      "art-30",
+      "Artículo 30. Estructura de las bibliotecas integrantes "
     ]
   ],
   "balear": [
@@ -40807,6 +40939,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-36",
       "Artículo 36. Funcionamiento."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-9",
+      "Artículo 9. Publicaciones en la web corporativa."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title2",
+      "art-172",
+      "Artículo 172. Sanciones."
     ]
   ],
   "baste": [
@@ -40899,6 +41043,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-59",
       "Artículo 59. Declaración de utilidad pública e interés "
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title2",
+      "art-16",
+      "Artículo 16. Concurso de normas."
     ]
   ],
   "basal": [
@@ -40993,6 +41143,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-72",
       "Artículo 72. Infracciones leves."
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title4",
+      "art-34",
+      "Artículo 34. Usos permitidos en el área de protección a"
     ]
   ],
   "barcas": [
@@ -41225,6 +41381,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-23",
       "Artículo 23. Características básicas de los centros de "
+    ],
+    [
+      "BOE-A-2023-10134",
+      "title2",
+      "art-8",
+      "Artículo 8. Exigencias básicas de habitabilidad."
     ]
   ],
   "basicamente": [
@@ -41581,6 +41743,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-15",
       "Artículo 15. Actividades reglamentadas."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-125",
+      "Artículo 125. Cooperativas de integración social."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title7",
+      "art-76",
+      "Artículo 76. Estructuración."
     ]
   ],
   "baile": [
@@ -41745,6 +41919,30 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-8",
       "Artículo 8. Establecimientos."
+    ],
+    [
+      "BOE-A-2023-16401",
+      "title3",
+      "art-26",
+      "Artículo 26. Concepto de proyecto o actividad cultural."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-43",
+      "Artículo 43. Espectáculos públicos y actividades recrea"
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title5",
+      "art-23",
+      "Artículo 23. Presencia del flamenco en el sistema educa"
     ]
   ],
   "bajos": [
@@ -42567,6 +42765,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-7",
       "Artículo 7. Determinación de los lugares públicos o de "
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title3",
+      "art-16",
+      "Artículo 16. Determinación de los lugares y espacios a "
     ]
   ],
   "barracas": [
@@ -44667,6 +44871,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-86",
       "Artículo 86. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-10923",
+      "title1",
+      "art-8",
+      "Artículo 8. Exenciones."
     ]
   ],
   "barata": [
@@ -44859,6 +45069,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-9",
       "Artículo 9. Instrumentación de la política monetaria."
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title3",
+      "art-22",
+      "Artículo 22. La estrategia de economía azul de Galicia."
     ]
   ],
   "baremacion": [
@@ -45023,6 +45239,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-21",
       "Artículo 21. Fiscalidad ambiental."
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title6",
+      "art-61",
+      "Artículo 61. Programas y duración."
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title3",
+      "art-24",
+      "Artículo 24. Autorización de nuevas oficinas de farmaci"
     ]
   ],
   "barrera": [
@@ -45325,6 +45553,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-7",
       "Artículo 7. Tipos de voluntariado."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title3",
+      "art-53",
+      "Artículo 53. El Consejo Autonómico de Participación de "
     ]
   ],
   "basar": [
@@ -49985,6 +50219,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-11",
       "Artículo 11. Dirección General de Salud Pública, Calida"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title3",
+      "art-54",
+      "Artículo 54. Observatorio de la Infancia y la Adolescen"
     ]
   ],
   "barandillas": [
@@ -52519,6 +52759,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-39",
       "Artículo 39."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title2",
+      "art-8",
+      "Artículo 8. Agencia Andaluza de Instituciones Culturale"
     ]
   ],
   "banqueros": [
@@ -54457,6 +54703,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-43",
       "Artículo 43. Funcionamiento de la Asamblea Vecinal."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title3",
+      "art-9",
+      "Artículo 9. Colaboración con la Administración de Justi"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title8",
+      "art-30",
+      "Artículo 30. Elementos contrarios a la memoria históric"
     ]
   ],
   "banada": [
@@ -54601,6 +54859,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-62",
       "Artículo 62. Publicidad."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-29",
+      "Artículo 29. Medios de comunicación social, publicidad "
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-33",
+      "Artículo 33. Materiales didácticos."
     ]
   ],
   "baserca": [
@@ -54665,6 +54935,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-3",
       "Artículo 3. Medidas para establecimientos de alojamient"
+    ],
+    [
+      "BOE-A-2023-10134",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos básicos de la edificación."
     ]
   ],
   "batidos": [
@@ -55151,6 +55427,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-4",
       "Artículo 4. Manifestaciones de la violencia de género."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-29",
+      "Artículo 29. Medios de comunicación social, publicidad "
     ]
   ],
   "batzarres": [
@@ -55323,6 +55605,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-4",
       "Artículo 4. La política turística."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title2",
+      "art-8",
+      "Artículo 8. Fundación Basque Team Fundazioa."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title10",
+      "art-94",
+      "Artículo 94. Ordenación y promoción del deporte de alto"
     ]
   ],
   "bacara": [
@@ -55357,6 +55651,30 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-11",
       "Artículo 11. Planes específicos de actuación."
+    ]
+  ],
+  "bachilleratos": [
+    [
+      "BOE-A-2023-23217",
+      "title6",
+      "art-32",
+      "Artículo 32."
+    ]
+  ],
+  "bassetja": [
+    [
+      "BOE-A-2023-13669",
+      "title3",
+      "art-40",
+      "Artículo 40. Deportes autóctonos."
+    ]
+  ],
+  "banquillos": [
+    [
+      "BOE-A-2023-10639",
+      "title13",
+      "art-124",
+      "Artículo 124. Infracciones graves."
     ]
   ]
 };

@@ -3969,6 +3969,24 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title7",
       "art-85",
       "Artículo 85. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title5",
+      "art-142",
+      "Artículo 142. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title5",
+      "art-102",
+      "Artículo 102. Ámbito y supuestos."
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title9",
+      "art-110",
+      "Artículo 110. Medidas provisionales en el procedimiento"
     ]
   ],
   "onda": [
@@ -5303,6 +5321,30 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title5",
       "art-29",
       "Artículo 29. Registro de las Organizaciones No Gubernam"
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title3",
+      "art-21",
+      "Artículo 21. Régimen fiscal de las aportaciones efectua"
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title3",
+      "art-24",
+      "Artículo 24. Agentes baleares de cooperación para la tr"
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title3",
+      "art-26",
+      "Artículo 26. Las organizaciones no gubernamentales para"
+    ],
+    [
+      "BOE-A-2023-9097",
+      "title3",
+      "art-16",
+      "Artículo 16. Los agentes."
     ]
   ],
   "ona2": [
@@ -5979,6 +6021,18 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title3",
+      "art-23",
+      "Artículo 23. Salud en todas las políticas."
     ]
   ],
   "onceava": [

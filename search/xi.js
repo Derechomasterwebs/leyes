@@ -1461,6 +1461,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title5",
       "art-47",
       "Artículo 47. Órganos competentes para el ejercicio de l"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title13",
+      "art-133",
+      "Artículo 133. Concurrencia de responsabilidades discipl"
     ]
   ],
   "xiii": [

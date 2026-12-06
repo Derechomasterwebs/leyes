@@ -2449,6 +2449,30 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title4",
       "art-138",
       "Artículo 138. Cuotas."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-9",
+      "Artículo 9. Ordenación de las enseñanzas."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-18",
+      "Artículo 18. Regulación de las enseñanzas artísticas."
+    ],
+    [
+      "BOE-A-2023-23219",
+      "title4",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title5",
+      "art-25",
+      "Artículo 25. El flamenco en el ámbito universitario y e"
     ]
   ],
   "drenajes": [
@@ -3311,6 +3335,60 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title4",
       "art-116",
       "Artículo 116. Fomento de la contratación de mujeres en "
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title4",
+      "art-30",
+      "Artículo 30. Las estrategias o planes de salud forales,"
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title4",
+      "art-31",
+      "Artículo 31. Otros planes y estrategias en materia de s"
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title7",
+      "art-84",
+      "Artículo 84. Actuaciones a desarrollar por el Laborator"
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title7",
+      "art-88",
+      "Artículo 88. Actuaciones en materia de adicciones."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title10",
+      "art-113",
+      "Artículo 113. Potestad sancionadora."
+    ],
+    [
+      "BOE-A-2023-16401",
+      "title3",
+      "art-34",
+      "Artículo 34. Entidades beneficiarias del mecenazgo soci"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-43",
+      "Artículo 43. Espectáculos públicos y actividades recrea"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-44",
+      "Artículo 44. Protección ante el consumo."
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title5",
+      "art-44",
+      "Artículo 44. Líneas de intervención."
     ]
   ],
   "drogodependientes": [
@@ -3765,6 +3843,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title4",
       "art-34",
       "Artículo 34. Dispositivos auxiliares."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title14",
+      "art-197",
+      "Artículo 197. Infracciones leves."
     ]
   ],
   "drenados": [

@@ -2573,6 +2573,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-17",
       "Artículo 17. Estrategias de transición energética y cam"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title6",
+      "art-77",
+      "Artículo 77. Prospectiva."
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title2",
+      "art-12",
+      "Artículo 12. El Consejo de Gobierno de las Illes Balear"
     ]
   ],
   "ruct": [
@@ -7123,6 +7135,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-9",
       "Artículo 9. Procesos de cambio en el ámbito laboral y e"
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title5",
+      "art-56",
+      "Artículo 56. Red de sendas litorales."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-19",
+      "Artículo 19. Derecho a la educación y a la atención edu"
     ]
   ],
   "ruinosas": [
@@ -8977,6 +9001,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-34",
       "Artículo 34. Bienes no solicitados por sus ocupantes no"
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-47",
+      "Artículo 47. El capital social."
     ]
   ],
   "ruedas": [
@@ -12765,6 +12795,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-59",
       "Artículo 59. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-32",
+      "Artículo 32. Protección contra ruidos y vibraciones."
     ]
   ],
   "rumania": [
@@ -12995,6 +13031,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-6",
       "Artículo 6. Integración de las escuelas municipales."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title1",
+      "art-6",
+      "Artículo 6. Sensibilización y atracción del medio rural"
     ]
   ],
   "russvi": [

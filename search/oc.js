@@ -10345,6 +10345,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-5",
       "Artículo 5. Buena fe ocupacional."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-36",
+      "Artículo 36. Asistencia social."
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title3",
+      "art-14",
+      "Artículo 14. Ratios mínimas de profesionales de la salu"
     ]
   ],
   "ocupaciones": [
@@ -15145,6 +15157,36 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-5",
       "Artículo 5. Tipología y régimen jurídico del personal d"
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-70",
+      "Artículo 70. Duración, cese y vacantes."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title6",
+      "art-69",
+      "Artículo 69. Traslado forzoso."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title6",
+      "art-72",
+      "Artículo 72. Adscripción de personal funcionario por ra"
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title6",
+      "art-73",
+      "Artículo 73. Adscripción de la funcionaria víctima de v"
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title6",
+      "art-74",
+      "Artículo 74. Adscripción por razón de violencia terrori"
     ]
   ],
   "ocupe": [
@@ -16625,6 +16667,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-28",
       "Artículo 28. Venta ocasional."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-102",
+      "Artículo 102. Cooperativas de trabajo."
     ]
   ],
   "ochenta": [
@@ -18533,6 +18581,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-95",
       "Artículo 95. Distribución de competencias."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-31",
+      "Artículo 31. Prevención."
     ]
   ],
   "octavo": [
@@ -24145,6 +24199,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-101",
       "Artículo 101. Adscripción provisional."
+    ],
+    [
+      "BOE-A-2024-900",
+      "title2",
+      "art-8",
+      "Artículo 8. Presidencia de la Autoridad Vasca de Protec"
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title5",
+      "art-57",
+      "Artículo 57. Red de establecimientos turísticos del lit"
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title6",
+      "art-67",
+      "Artículo 67. Adscripción provisional del personal funci"
     ]
   ],
   "oculten": [
@@ -26297,6 +26369,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-32",
       "Artículo 32. Módulos de población."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-84",
+      "Artículo 84. Capital social."
     ]
   ],
   "occitana": [
@@ -26655,6 +26733,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-5",
       "Artículo 5. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-54",
+      "Artículo 54. Modelo asistencial en el medio rural."
     ]
   ],
   "occitano": [
@@ -27199,6 +27283,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title9",
       "art-177",
       "Artículo 177. Ejercicio de la potestad de recuperación."
+    ],
+    [
+      "BOE-A-2023-26637",
+      "title2",
+      "art-5",
+      "Artículo 5. Facultades."
     ]
   ],
   "ocde": [
@@ -27959,6 +28049,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-74",
       "Artículo 74. Solicitud de inicio de la evaluación de im"
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "ocultas": [
@@ -28293,6 +28389,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-51",
       "Artículo 51. Criterios de intervención en Áreas Patrimo"
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-129",
+      "Artículo 129. Régimen de adjudicación o cesión de uso."
     ]
   ],
   "ocasionalmente": [
@@ -28703,6 +28805,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-74",
       "Artículo 74. Situación de los caudales de la Tesorería "
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title13",
+      "art-120",
+      "Artículo 120. Incoación de expediente en el procedimien"
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title3",
+      "art-35",
+      "Artículo 35. Necesidad del procedimiento e iniciación."
     ]
   ],
   "octiesdecies": [
@@ -29531,6 +29645,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-91",
       "Artículo 91. La iniciativa emblemática «Espacios produc"
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title4",
+      "art-21",
+      "Artículo 21. Uniformidad."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-68",
+      "Artículo 68. Principios generales de la actividad admin"
     ]
   ],
   "ocasionan": [
@@ -29611,6 +29737,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-17646",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios y derechos."
     ]
   ],
   "ocupare": [
@@ -30229,6 +30361,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-6",
       "Artículo 6. Memoria."
+    ],
+    [
+      "BOE-A-2023-23219",
+      "title4",
+      "art-37",
+      "Artículo 37."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title4",
+      "art-120",
+      "Artículo 120. Dedicación exclusiva, incompatibilidades "
     ]
   ],
   "ocuparen": [
@@ -31435,6 +31579,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-44",
       "Artículo 44. El Registro de emergencias de protección c"
+    ],
+    [
+      "BOE-A-2023-15467",
+      "title3",
+      "art-25",
+      "Artículo 25. Equipos de protección civil de la Comunida"
+    ],
+    [
+      "BOE-A-2023-10057",
+      "title3",
+      "art-12",
+      "Artículo 12. Red Autonómica de Información sobre Protec"
     ]
   ],
   "ocasionada": [
@@ -32259,6 +32415,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-37",
       "Artículo 37. Sanciones."
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title7",
+      "art-78",
+      "Artículo 78. Sanciones y criterios de graduación."
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title3",
+      "art-39",
+      "Artículo 39. Propuesta de instrucción, resolución direc"
     ]
   ],
   "ocultando": [
@@ -33359,6 +33527,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-16",
       "Artículo 16. Declaración de emergencia integral."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-64",
+      "Artículo 64. Ejercicio social y cuentas anuales."
     ]
   ],
   "ocean": [
@@ -33609,6 +33783,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-14",
       "Artículo 14. Régimen de seguros."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title9",
+      "art-87",
+      "Artículo 87. Seguro de responsabilidad civil."
     ]
   ],
   "ocupaba": [
@@ -33815,6 +33995,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-34",
       "Artículo 34. Derecho de realojo en supuestos de desaloj"
+    ],
+    [
+      "BOE-A-2023-23219",
+      "title5",
+      "art-44",
+      "Artículo 44."
     ]
   ],
   "ocurrido": [
@@ -34387,6 +34573,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-23",
       "Artículo 23. Identificación, interpretación, señalizaci"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title5",
+      "art-18",
+      "Artículo 18. Divulgación de la memoria histórica."
     ]
   ],
   "octanaje": [
@@ -35653,6 +35845,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-21",
       "Artículo 21. Condiciones especiales para la declaración"
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title5",
+      "art-55",
+      "Artículo 55. Usos de la cadena mar-industria alimentari"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title11",
+      "art-104",
+      "Artículo 104. Políticas públicas en materia de equipami"
     ]
   ],
   "ocvv": [
@@ -36191,6 +36395,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-64",
       "Artículo 64. Deducciones por inversiones en instalacion"
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title3",
+      "art-22",
+      "Artículo 22. La estrategia de economía azul de Galicia."
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title8",
+      "art-69",
+      "Artículo 69. Cultura litoral y oceánica y patrimonio cu"
     ]
   ],
   "ocaso": [
@@ -36503,6 +36719,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title3",
+      "art-22",
+      "Artículo 22. La estrategia de economía azul de Galicia."
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title8",
+      "art-70",
+      "Artículo 70. Concienciación social y educación para el "
     ]
   ],
   "ocurran": [
@@ -38499,6 +38727,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-19",
       "Artículo 19. Zona de unidades de convivencia."
+    ],
+    [
+      "BOE-A-2023-17647",
+      "title7",
+      "art-77",
+      "Artículo 77. Faltas disciplinarias."
     ]
   ],
   "ocultasen": [
@@ -39365,6 +39599,14 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-17",
       "Artículo 17. Régimen de acceso a los puertos."
+    ]
+  ],
+  "ociosos": [
+    [
+      "BOE-A-2023-10878",
+      "title4",
+      "art-40",
+      "Artículo 40. Actuaciones en el ámbito de la actividad e"
     ]
   ]
 };

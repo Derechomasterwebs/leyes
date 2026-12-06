@@ -15983,6 +15983,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title7",
       "art-106",
       "Artículo 106. Reasignación de efectivos."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title4",
+      "art-103",
+      "Artículo 103. Conflictos de intereses."
     ]
   ],
   "afiliado": [
@@ -16703,6 +16709,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-25",
       "Artículo 25. Legitimación para la defensa del derecho a"
+    ],
+    [
+      "BOE-A-2023-16401",
+      "title3",
+      "art-40",
+      "Artículo 40. Personas y entidades beneficiarias del mec"
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title4",
+      "art-146",
+      "Artículo 146. Uniones, federaciones y confederaciones d"
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title4",
+      "art-32",
+      "Artículo 32. Miembros de pleno derecho."
     ]
   ],
   "afirmativo": [
@@ -20639,6 +20663,42 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-35",
       "Artículo 35. Actuaciones en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title3",
+      "art-33",
+      "Artículo 33. Convivencia, coeducación e interculturalid"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-95",
+      "Artículo 95. Ofrecimientos para el acogimiento familiar"
+    ],
+    [
+      "BOE-A-2023-13801",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-13801",
+      "title2",
+      "art-7",
+      "Artículo 7. Reconocimiento oficial de las comunidades b"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-83",
+      "Artículo 83. Medidas de apoyo a la juventud."
     ]
   ],
   "afloren": [
@@ -20955,6 +21015,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-6",
       "Artículo 6. Competencias ejercidas por los ayuntamiento"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title3",
+      "art-29",
+      "Artículo 29. Proceso y criterios de acceso a las plazas"
     ]
   ],
   "afectarlo": [
@@ -21471,6 +21537,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title8",
       "art-142",
       "Artículo 142. Reglas para la información pública."
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title3",
+      "art-20",
+      "Artículo 20. Criterios generales de planificación."
     ]
   ],
   "afectividad": [
@@ -22945,6 +23017,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-8",
       "Artículo 8. Acceso restringido a determinados espacios."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-84",
+      "Artículo 84. Guarda provisional para la protección temp"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-49",
+      "Artículo 49. Información sobre las condiciones de desar"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title7",
+      "art-137",
+      "Artículo 137. Infracciones en materia de información, c"
     ]
   ],
   "afirmada": [
@@ -24057,6 +24147,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title7",
       "art-137",
       "Artículo 137. Quórum de adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title5",
+      "art-73",
+      "Artículo 73. Régimen interno."
     ]
   ],
   "aforo": [
@@ -25075,6 +25171,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title7",
       "art-127",
       "Artículo 127. Cuota."
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title12",
+      "art-113",
+      "Artículo 113. Objetivos y medidas en materia de prevenc"
     ]
   ],
   "aficionadas": [
@@ -25119,6 +25221,36 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title9",
       "art-157",
       "Artículo 157. Infracciones de las personas organizadora"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title3",
+      "art-25",
+      "Artículo 25. Clasificación de las competiciones."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title3",
+      "art-33",
+      "Artículo 33. Competiciones aficionadas."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title3",
+      "art-14",
+      "Artículo 14. Contenido mínimo."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title4",
+      "art-16",
+      "Artículo 16. Peñas flamencas."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title4",
+      "art-17",
+      "Artículo 17. Comunidades andaluzas en el exterior."
     ]
   ],
   "aficionados": [
@@ -25527,6 +25659,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-48",
       "Artículo 48. Afiliación a las federaciones deportivas g"
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-118",
+      "Artículo 118. Régimen de trabajo."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title4",
+      "art-146",
+      "Artículo 146. Uniones, federaciones y confederaciones d"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title5",
+      "art-106",
+      "Artículo 106. Fundaciones."
     ]
   ],
   "afrontarse": [
@@ -25583,6 +25733,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-12",
       "Artículo 12. El derecho a la promoción de la salud."
+    ],
+    [
+      "BOE-A-2023-12668",
+      "title6",
+      "art-74",
+      "Artículo 74. Decretos leyes."
     ]
   ],
   "aforos": [
@@ -26999,6 +27155,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-43",
       "Artículo 43. Moción de censura."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-103",
+      "Artículo 103. Trabajo asalariado y trabajo societario."
     ]
   ],
   "afirme": [
@@ -28289,6 +28451,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-18",
       "Artículo 18. Bienes inmuebles."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title6",
+      "art-71",
+      "Artículo 71. Movilidad forzosa."
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title3",
+      "art-49",
+      "Artículo 49. Caducidad."
     ]
   ],
   "afianzar": [
@@ -28585,6 +28759,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-117",
+      "Artículo 117. Régimen de las cooperativas de viviendas."
+    ],
+    [
+      "BOE-A-2023-13671",
+      "title2",
+      "art-6",
+      "Artículo 6. Actividades."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-58",
+      "Artículo 58. Oferta educativa y formativa."
     ]
   ],
   "afinidades": [
@@ -29291,6 +29483,54 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-14",
       "Artículo 14. Ordenación de la vida en los centros."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-11",
+      "Artículo 11. Educación infantil."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title3",
+      "art-33",
+      "Artículo 33. Convivencia, coeducación e interculturalid"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title7",
+      "art-97",
+      "Artículo 97. Proyecto educativo."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title1",
+      "art-4",
+      "Artículo 4. Personas destinatarias."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-92",
+      "Artículo 92. Concepto de acogimiento familiar."
+    ],
+    [
+      "BOE-A-2023-12206",
+      "title5",
+      "art-44",
+      "Artículo 44. Líneas de intervención."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-32",
+      "Artículo 32. Currículo."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-54",
+      "Artículo 54. Definición, tipología y principios."
     ]
   ],
   "afectivas": [
@@ -29563,6 +29803,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-21",
       "Artículo 21. Las familias LGTBI."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-68",
+      "Artículo 68. Principios generales de la actividad admin"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-107",
+      "Artículo 107. Familias colaboradoras."
     ]
   ],
   "afianzando": [
@@ -29639,6 +29891,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-139",
       "Artículo 139. Reglamento de circulación."
+    ],
+    [
+      "BOE-A-2023-15467",
+      "title2",
+      "art-7",
+      "Artículo 7. Actuaciones del Sistema Integrado de Protec"
     ]
   ],
   "africa": [
@@ -30015,6 +30273,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "articulo-septimo-mayoria-necesaria-para-la-aprobacion-de-med",
       "Artículo séptimo. Mayoría necesaria para la aprobación "
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-51",
+      "Artículo 51. Urbanismo y vivienda."
     ]
   ],
   "afirmacion": [
@@ -30131,6 +30395,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-48",
       "Artículo 48. Medidas de protección de la salud infantil"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "afectaria": [
@@ -30795,6 +31065,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-400",
       "Artículo 400."
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title3",
+      "art-32",
+      "Artículo 32. Medidas específicas."
     ]
   ],
   "africanos": [
@@ -31023,6 +31299,30 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-58",
       "Artículo 58. Igualdad en las políticas de inclusión soc"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-111",
+      "Artículo 111. Promoción de la adopción."
+    ],
+    [
+      "BOE-A-2023-13801",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-13801",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades."
+    ],
+    [
+      "BOE-A-2023-13801",
+      "title3",
+      "art-11",
+      "Artículo 11. Apoyo institucional."
     ]
   ],
   "afrontando": [
@@ -31465,6 +31765,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title7",
       "art-81",
       "Artículo 81. Objetivo y desarrollo."
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title2",
+      "art-7",
+      "Artículo 7. El plan estratégico."
     ]
   ],
   "afrontados": [
@@ -31553,6 +31859,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-30",
       "Artículo 30. Investigación y análisis."
+    ],
+    [
+      "BOE-A-2024-446",
+      "title2",
+      "art-13",
+      "Artículo 13. Participación en los procesos normativos."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-12",
+      "Artículo 12. Derechos de las personas consumidoras y us"
     ]
   ],
   "afd612": [
@@ -31963,6 +32281,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-3",
       "Artículo 3. Obligaciones de los particulares y entes pú"
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "afirmaran": [
@@ -32025,6 +32349,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-120",
+      "Artículo 120. Cuestiones contenciosas."
     ]
   ],
   "africano": [
@@ -32181,6 +32511,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-48",
       "Artículo 48. Autoprotección."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-16",
+      "Artículo 16. Sociedad cooperativa en constitución."
     ]
   ],
   "afd160": [
@@ -32203,6 +32539,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-4",
       "Artículo 4. Personas y entidades obligadas."
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title3",
+      "art-20",
+      "Artículo 20. Criterios generales de planificación."
     ]
   ],
   "aflojado": [
@@ -32283,6 +32625,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-35",
       "Artículo 35. Formación de los profesionales."
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title2",
+      "art-20",
+      "Artículo 20. Medidas en el ámbito de la comunicación y "
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title6",
+      "art-24",
+      "Artículo 24. Ámbito educativo y universitario."
     ]
   ],
   "afectandolas": [
@@ -32619,6 +32979,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-32",
       "Artículo 32. Educación infantil, obligatoria y postobli"
+    ],
+    [
+      "BOE-A-2023-10057",
+      "title3",
+      "art-27",
+      "Artículo 27. Activación de los planes de protección civ"
+    ],
+    [
+      "BOE-A-2023-10057",
+      "title4",
+      "art-42",
+      "Artículo 42. Municipios."
     ]
   ],
   "afirmandolo": [
@@ -32643,6 +33015,14 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-15",
       "Artículo 15. Derechos de las personas usuarias."
+    ]
+  ],
+  "afligir": [
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-54",
+      "Artículo 54. Definición, tipología y principios."
     ]
   ]
 };

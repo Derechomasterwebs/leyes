@@ -9569,6 +9569,54 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-44",
       "Artículo 44. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2024-900",
+      "title3",
+      "art-30",
+      "Artículo 30. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title10",
+      "art-120",
+      "Artículo 120. Prescripción y caducidad."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title5",
+      "art-140",
+      "Artículo 140. Prescripción."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title3",
+      "art-142",
+      "Artículo 142. Sanciones y procedimiento aplicable."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title7",
+      "art-163",
+      "Artículo 163. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title4",
+      "art-54",
+      "Artículo 54. Prescripción y caducidad."
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title4",
+      "art-29",
+      "Artículo 29. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title2",
+      "art-11",
+      "Artículo 11. Determinación de las sanciones y decomiso."
     ]
   ],
   "ejercitar": [
@@ -14081,6 +14129,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-106",
       "Artículo 106. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title2",
+      "art-21",
+      "Artículo 21. Régimen jurídico de la revocación de sanci"
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title2",
+      "art-22",
+      "Artículo 22. Prescripción de infracciones y sanciones."
     ]
   ],
   "ejes": [
@@ -14833,6 +14893,90 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-35",
       "Artículo 35. Actuaciones en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-2",
+      "Artículo 2. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-4",
+      "Artículo 4. Fines del Sistema Educativo Vasco."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-5",
+      "Artículo 5. Valores del Sistema Educativo Vasco."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title1",
+      "art-5",
+      "Artículo 5. Finalidades."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title2",
+      "art-13",
+      "Artículo 13. Composición, funciones y funcionamiento."
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title3",
+      "art-32",
+      "Artículo 32. Plan Riojano de Ciencia, Tecnología e Inno"
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title3",
+      "art-34",
+      "Artículo 34. Contenido básico del Plan Riojano de Cienc"
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-7",
+      "Artículo 7. Plan General de Contratación."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title1",
+      "art-5",
+      "Artículo 5. Mecanismo rural de garantía."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title4",
+      "art-34",
+      "Artículo 34. Elaboración y contenido."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title5",
+      "art-41",
+      "Artículo 41. Complementariedad."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title6",
+      "art-89",
+      "Artículo 89. La Comisión delegada del Gobierno para la "
+    ],
+    [
+      "BOE-A-2023-9097",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios y enfoques."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "eje": [
@@ -15663,6 +15807,78 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios del Sistema Educativo Vasco."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-7",
+      "Artículo 7. Saber."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title2",
+      "art-8",
+      "Artículo 8. Convivir."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title3",
+      "art-31",
+      "Artículo 31. La convivencia positiva como eje vertebrad"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title3",
+      "art-33",
+      "Artículo 33. Convivencia, coeducación e interculturalid"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title5",
+      "art-68",
+      "Artículo 68. Proyectos lingüísticos en el sistema educa"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title5",
+      "art-72",
+      "Artículo 72. Formación del personal docente en la enseñ"
+    ],
+    [
+      "BOE-A-2023-25012",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de actuación."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title8",
+      "art-30",
+      "Artículo 30. Elementos contrarios a la memoria históric"
+    ],
+    [
+      "BOE-A-2023-10922",
+      "title2",
+      "art-9",
+      "Artículo 9. Planes de lucha contra el racismo y la xeno"
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title4",
+      "art-34",
+      "Artículo 34. Elaboración y contenido."
+    ],
+    [
+      "BOE-A-2023-10878",
+      "title4",
+      "art-36",
+      "Artículo 36. Actuaciones en el ámbito de la cultura emp"
     ]
   ],
   "ejecutiva": [
@@ -25131,6 +25347,36 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-32",
       "Artículo 32. Medidas en materia de consumo."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a la información."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-18",
+      "Artículo 18. Escritura de constitución."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-51",
+      "Artículo 51. Tipos de actuaciones."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-56",
+      "Artículo 56. Promoción de la educación y formación de l"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-58",
+      "Artículo 58. Objetivos de las actuaciones de educación "
     ]
   ],
   "ejercerla": [
@@ -25499,6 +25745,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-101",
       "Artículo 101. Competencia sancionadora."
+    ],
+    [
+      "BOE-A-2023-9168",
+      "title5",
+      "art-54",
+      "Artículo 54. Definición, tipología y principios."
     ]
   ],
   "ejecutarse": [
@@ -31925,6 +32177,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-23217",
+      "title6",
+      "art-62",
+      "Artículo 62."
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title2",
+      "art-11",
+      "Artículo 11. Modalidades de la cooperación al desarroll"
+    ],
+    [
+      "BOE-A-2023-10057",
+      "title4",
+      "art-42",
+      "Artículo 42. Municipios."
     ]
   ],
   "ejercerse": [
@@ -40373,6 +40643,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-12",
       "Artículo 12. De la Asamblea constituyente."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-15",
+      "Artículo 15. Asamblea constituyente."
     ]
   ],
   "ejercitada": [
@@ -40939,6 +41215,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-11",
       "Artículo 11. Definición."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-36",
+      "Artículo 36. Impugnación de los acuerdos de la Asamblea"
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-41",
+      "Artículo 41. Responsabilidad, régimen económico y separ"
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-47",
+      "Artículo 47. El capital social."
     ]
   ],
   "ejerciten": [
@@ -41685,6 +41979,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-28",
       "Artículo 28. Comités de Ética Asistencial."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title8",
+      "art-120",
+      "Artículo 120. Deducción de retribuciones."
     ]
   ],
   "ejercerlo": [
@@ -41995,6 +42295,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-52",
+      "Artículo 52. Transmisión de las aportaciones."
     ]
   ],
   "ejecutoria": [
@@ -42675,6 +42981,30 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-65",
       "Artículo 65. Definición."
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-134",
+      "Artículo 134. Objeto y finalidad social."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-33",
+      "Artículo 33. Derecho de voto: atribución y ejercicio."
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title2",
+      "art-7",
+      "Artículo 7. Sistema Público de Servicios Sociales."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title8",
+      "art-98",
+      "Artículo 98. Derechos individuales y derechos individua"
     ]
   ],
   "ejemplaridad": [
@@ -42923,6 +43253,30 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-86",
       "Artículo 86. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title10",
+      "art-116",
+      "Artículo 116. Sanciones."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title7",
+      "art-148",
+      "Artículo 148. Sanción accesoria de publicidad."
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title9",
+      "art-106",
+      "Artículo 106. Publicidad de la sanción."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title8",
+      "art-137",
+      "Artículo 137. Deberes. Código de conducta."
     ]
   ],
   "ejercientes": [
@@ -43711,6 +44065,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title8",
       "art-73",
       "Artículo 73. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title11",
+      "art-152",
+      "Artículo 152. Seguro de responsabilidad profesional."
     ]
   ],
   "ejerciente": [
@@ -44175,6 +44535,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-213",
       "Artículo 213. Personas responsables."
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title3",
+      "art-16",
+      "Artículo 16. Secciones en oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2023-13539",
+      "title3",
+      "art-17",
+      "Artículo 17. Los recursos humanos en la oficina de farm"
     ]
   ],
   "ejercitando": [
@@ -44995,6 +45367,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-41",
       "Artículo 41. Promoción y comercialización del turismo."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title9",
+      "art-141",
+      "Artículo 141. Ejercicio de la potestad disciplinaria."
     ]
   ],
   "ejecutoriados": [
@@ -47595,6 +47973,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-14",
       "Artículo 14. Centros tecnológicos."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title8",
+      "art-30",
+      "Artículo 30. Elementos contrarios a la memoria históric"
     ]
   ],
   "ejerciere": [
@@ -48043,6 +48427,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-222-17",
       "Artículo 222-17. Exclusión por conflicto de intereses."
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title3",
+      "art-37",
+      "Artículo 37. Las personas y entidades del Sur."
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title2",
+      "art-26",
+      "Artículo 26. Registro de Agentes del Sistema Riojano de"
     ]
   ],
   "ejecutaron": [
@@ -50331,6 +50727,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-5",
       "Artículo 5. Identificación de las víctimas."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title12",
+      "art-47",
+      "Artículo 47. Infracciones."
     ]
   ],
   "ejecutandose": [

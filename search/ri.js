@@ -643,6 +643,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-37",
       "Artículo 37. Conservación y mejora de la vegetación de "
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title4",
+      "art-32",
+      "Artículo 32. Espacios del área de protección ambiental."
     ]
   ],
   "rias": [
@@ -879,6 +891,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title8",
       "art-148",
       "Artículo 148. Hecho imponible."
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title4",
+      "art-32",
+      "Artículo 32. Espacios del área de protección ambiental."
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title5",
+      "art-54",
+      "Artículo 54. Actuaciones estratégicas."
     ]
   ],
   "ria": [
@@ -1319,6 +1343,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-83",
       "Artículo 83. Normas sobre vertidos de aguas residuales "
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title2",
+      "art-11",
+      "Artículo 11. Competencias de la Administración general "
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title3",
+      "art-21",
+      "Artículo 21. Sistema integrado."
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title3",
+      "art-26",
+      "Artículo 26. Los planes especiales de ría."
     ]
   ],
   "rios": [
@@ -3185,6 +3227,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title8",
       "art-91",
       "Artículo 91. Infracciones leves."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title14",
+      "art-195",
+      "Artículo 195. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title14",
+      "art-196",
+      "Artículo 196. Infracciones graves."
     ]
   ],
   "rigiendose": [
@@ -3925,6 +3979,30 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-32",
       "Artículo 32. Adaptación del espacio a la capacidad prod"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title3",
+      "art-26",
+      "Artículo 26. Servicio Público Vasco de Educación."
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title5",
+      "art-58",
+      "Artículo 58. Intervenciones sobre el patrimonio cultura"
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title2",
+      "art-7",
+      "Artículo 7. Personal laboral."
+    ],
+    [
+      "BOE-A-2023-10348",
+      "title8",
+      "art-121",
+      "Artículo 121. Normativa aplicable."
     ]
   ],
   "rinones": [
@@ -5353,6 +5431,36 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-29",
       "Artículo 29. Rigor presupuestario."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title6",
+      "art-79",
+      "Artículo 79. Principios de la evaluación."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title7",
+      "art-73",
+      "Artículo 73. Prevención de los problemas de salud."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title5",
+      "art-19",
+      "Artículo 19. Aportaciones educativas de la memoria hist"
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title5",
+      "art-26",
+      "Artículo 26. Reconocimiento de centros."
     ]
   ],
   "ritmo": [
@@ -5859,6 +5967,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-16",
       "Artículo 16. Hoja de Ruta de Largo Plazo de Transición "
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title9",
+      "art-108",
+      "Artículo 108. Control sanitario de actividades."
     ]
   ],
   "rigen": [
@@ -9511,6 +9625,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-40",
+      "Artículo 40. Equipo directivo."
     ]
   ],
   "rija": [
@@ -10155,6 +10275,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-33",
       "Artículo 33. Régimen del personal."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title2",
+      "art-22",
+      "Artículo 22. Objetivos."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title3",
+      "art-86",
+      "Artículo 86. Desarrollo de la subasta electrónica."
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title4",
+      "art-91",
+      "Artículo 91. Mesas de contratación. Concepto y funcione"
     ]
   ],
   "rite": [
@@ -11231,6 +11369,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-7",
       "Artículo 7. Valores y principios de la acción voluntari"
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title2",
+      "art-9",
+      "Artículo 9. Derechos de las personas mayores y de la po"
     ]
   ],
   "riqueza": [
@@ -12239,6 +12383,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title9",
       "art-154",
       "Artículo 154. Declaraciones de alto riesgo de los acont"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title12",
+      "art-113",
+      "Artículo 113. Objetivos y medidas en materia de prevenc"
+    ],
+    [
+      "BOE-A-2023-10639",
+      "title13",
+      "art-124",
+      "Artículo 124. Infracciones graves."
     ]
   ],
   "rigurosas": [
@@ -13899,6 +14055,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-166",
       "Artículo 166. Criterios del concurso público para la ad"
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
     ]
   ],
   "rieles": [
@@ -14701,6 +14863,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-7",
       "Artículo 7. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title3",
+      "art-45",
+      "Artículo 45. Información del etiquetado y presentación "
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title5",
+      "art-47",
+      "Artículo 47. Disposiciones generales."
     ]
   ],
   "ritmos": [
@@ -14993,6 +15167,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-31",
       "Artículo 31. Elementos contrarios a la memoria democrát"
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title8",
+      "art-30",
+      "Artículo 30. Elementos contrarios a la memoria históric"
     ]
   ],
   "rinv": [
@@ -17117,6 +17297,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-92",
       "Artículo 92. Inventario Arqueológico Regional."
+    ],
+    [
+      "BOE-A-2023-10346",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "riquezas": [
@@ -17319,6 +17505,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos de venta o consumo de biocarburan"
+    ],
+    [
+      "BOE-A-2023-13802",
+      "title1",
+      "art-4",
+      "Artículo 4. Enfoques."
     ]
   ],
   "rigurosidad": [
@@ -17889,6 +18081,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-22",
       "Artículo 22. Bienes inmateriales de interés cultural."
+    ],
+    [
+      "BOE-A-2023-10786",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "riola": [
@@ -18541,6 +18739,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-30",
       "Artículo 30. Materiales curriculares y libros de texto."
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "riojanas": [
@@ -18771,6 +18975,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-73",
       "Artículo 73. Sanciones."
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title4",
+      "art-41",
+      "Artículo 41. Apoyo público a las actividades riojanas d"
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title4",
+      "art-44",
+      "Artículo 44. Internacionalización del Sistema Riojano d"
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title4",
+      "art-46",
+      "Artículo 46. Puesta en valor y transferencia del conoci"
     ]
   ],
   "riojana": [
@@ -19055,6 +19277,42 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-65",
       "Artículo 65. Transporte."
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos generales."
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title1",
+      "art-4",
+      "Artículo 4. Transversalidad de género."
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title3",
+      "art-30",
+      "Artículo 30. Consejo Riojano de Ciencia, Tecnología e I"
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title3",
+      "art-31",
+      "Artículo 31. Estrategia Riojana de Especialización Inte"
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title3",
+      "art-37",
+      "Artículo 37. Financiación pública."
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title2",
+      "art-7",
+      "Artículo 7. Políticas públicas de promoción."
     ]
   ],
   "riojano": [
@@ -19273,6 +19531,246 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-32",
       "Artículo 32. Servicios de farmacia de atención primaria"
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos generales."
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title1",
+      "art-4",
+      "Artículo 4. Transversalidad de género."
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas para la igualdad efectiva."
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title2",
+      "art-6",
+      "Artículo 6. Sistema Riojano de Ciencia, Tecnología e In"
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title2",
+      "art-7",
+      "Artículo 7. Universidad de La Rioja y otras institucion"
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title2",
+      "art-8",
+      "Artículo 8. Organismos públicos de investigación."
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title2",
+      "art-10",
+      "Artículo 10. Red de centros sanitarios y hospitales."
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title2",
+      "art-13",
+      "Artículo 13. Empresas."
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title2",
+      "art-15",
+      "Artículo 15. Fundaciones y otras organizaciones de apoy"
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title2",
+      "art-16",
+      "Artículo 16. Grupos de investigación reconocidos por el"
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title2",
+      "art-17",
+      "Artículo 17. Sector público de La Rioja."
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title2",
+      "art-18",
+      "Artículo 18. Personal de la investigación del Sistema R"
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title2",
+      "art-22",
+      "Artículo 22. Otras disposiciones aplicables a los emple"
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title2",
+      "art-23",
+      "Artículo 23. Captación, retorno y retención del talento"
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title2",
+      "art-24",
+      "Artículo 24. Derechos de las entidades definidas como a"
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title2",
+      "art-25",
+      "Artículo 25. Deberes de las entidades definidas como ag"
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title2",
+      "art-26",
+      "Artículo 26. Registro de Agentes del Sistema Riojano de"
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title3",
+      "art-27",
+      "Artículo 27. Órganos competentes del Sistema Riojano de"
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title3",
+      "art-28",
+      "Artículo 28. Consejería competente en materia de cienci"
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title3",
+      "art-29",
+      "Artículo 29. Comisión Interdepartamental de Ciencia, Te"
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title3",
+      "art-30",
+      "Artículo 30. Consejo Riojano de Ciencia, Tecnología e I"
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title3",
+      "art-31",
+      "Artículo 31. Estrategia Riojana de Especialización Inte"
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title3",
+      "art-32",
+      "Artículo 32. Plan Riojano de Ciencia, Tecnología e Inno"
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title3",
+      "art-33",
+      "Artículo 33. Procedimiento de elaboración y aprobación "
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title3",
+      "art-34",
+      "Artículo 34. Contenido básico del Plan Riojano de Cienc"
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title3",
+      "art-35",
+      "Artículo 35. Implantación, seguimiento y evaluación del"
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title3",
+      "art-36",
+      "Artículo 36. Financiación pública y privada de la I+D+I"
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title3",
+      "art-37",
+      "Artículo 37. Financiación pública."
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title3",
+      "art-39",
+      "Artículo 39. Financiación privada, mecenazgo y platafor"
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title3",
+      "art-40",
+      "Artículo 40. Convenios de colaboración con entidades pú"
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title4",
+      "art-41",
+      "Artículo 41. Apoyo público a las actividades riojanas d"
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title4",
+      "art-42",
+      "Artículo 42. Estímulo de la actividad científica e inno"
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title4",
+      "art-43",
+      "Artículo 43. Relación del Sistema Riojano de Ciencia Te"
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title4",
+      "art-44",
+      "Artículo 44. Internacionalización del Sistema Riojano d"
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title4",
+      "art-45",
+      "Artículo 45. Relación con el Espacio Europeo de Investi"
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title4",
+      "art-46",
+      "Artículo 46. Puesta en valor y transferencia del conoci"
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title4",
+      "art-47",
+      "Artículo 47. Difusión y divulgación de los resultados d"
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title3",
+      "art-12",
+      "Artículo 12. Atención a la salud mental."
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title3",
+      "art-13",
+      "Artículo 13. Garantías de tiempo para la atención a la "
     ]
   ],
   "rivadedeva": [
@@ -19575,6 +20073,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-11",
       "Artículo 11. Sistema de Concejo."
+    ],
+    [
+      "BOE-A-2024-901",
+      "title4",
+      "art-39",
+      "Artículo 39. El director o la directora de centros educ"
     ]
   ],
   "rigidizadas": [
@@ -20125,6 +20629,14 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ]
+  ],
+  "rival": [
+    [
+      "BOE-A-2023-10639",
+      "title13",
+      "art-124",
+      "Artículo 124. Infracciones graves."
     ]
   ]
 };

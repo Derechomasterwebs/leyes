@@ -1593,6 +1593,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title9",
       "art-156",
       "Artículo 156. Medidas especiales en competiciones o enc"
+    ],
+    [
+      "BOE-A-2023-12668",
+      "title2",
+      "art-13",
+      "Artículo 13. Atribuciones como titular de la jefatura d"
     ]
   ],
   "guias": [
@@ -4561,6 +4567,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-23",
       "Artículo 23. Características básicas de los centros de "
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title10",
+      "art-117",
+      "Artículo 117. Criterios para la graduación de las sanci"
+    ],
+    [
+      "BOE-A-2023-13762",
+      "title1",
+      "art-76",
+      "Artículo 76. Responsabilidad."
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title4",
+      "art-31",
+      "Artículo 31. Deberes de los profesionales."
     ]
   ],
   "guardadoras": [
@@ -5091,6 +5115,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title8",
       "art-33",
       "Artículo 33. Promoción del voluntariado desde los Centr"
+    ],
+    [
+      "BOE-A-2023-26638",
+      "title10",
+      "art-118",
+      "Artículo 118. Responsabilidad."
     ]
   ],
   "guardadores": [
@@ -5627,6 +5657,162 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-94",
       "Artículo 94. Sujetos responsables por llamadas al númer"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores de la actuación adminis"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-8",
+      "Artículo 8. Derecho al desarrollo y al crecimiento en e"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a la libertad de ideología, concien"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-11",
+      "Artículo 11. Derecho a ser informado, oído y escuchado."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho a la protección de la salud y a la"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-17",
+      "Artículo 17. Protección y derecho de acceso a los datos"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-19",
+      "Artículo 19. Derecho a la educación y a la atención edu"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-21",
+      "Artículo 21. Derecho a la participación."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-25",
+      "Artículo 25. Derecho al desarrollo de la competencia di"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-32",
+      "Artículo 32. Detección precoz y deber de comunicación d"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-39",
+      "Artículo 39. Alcance general."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title2",
+      "art-41",
+      "Artículo 41. Limitaciones a la publicidad dirigida a lo"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-69",
+      "Artículo 69. Principio de confidencialidad y deber de r"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-72",
+      "Artículo 72. Objetivo de la actuación administrativa en"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-74",
+      "Artículo 74. Valoración de la situación de riesgo y pro"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-75",
+      "Artículo 75. La declaración del riesgo."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-78",
+      "Artículo 78. Medidas incluidas en el proyecto de interv"
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-81",
+      "Artículo 81. Guarda provisional."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-85",
+      "Artículo 85. De la declaración de desamparo."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title4",
+      "art-126",
+      "Artículo 126. Principios de actuación."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title5",
+      "art-131",
+      "Artículo 131. Infracciones leves."
+    ],
+    [
+      "BOE-A-2023-14347",
+      "title5",
+      "art-132",
+      "Artículo 132. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-125",
+      "Artículo 125. Cooperativas de integración social."
+    ],
+    [
+      "BOE-A-2023-13538",
+      "title9",
+      "art-97",
+      "Artículo 97. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-13671",
+      "title2",
+      "art-5",
+      "Artículo 5. Fines y funciones de la Agencia."
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title2",
+      "art-9",
+      "Artículo 9. Responsabilidad conjunta, por omisión o por"
     ]
   ],
   "guardador": [
@@ -5857,6 +6043,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title6",
       "art-112",
       "Artículo 112. Permiso por lactancia."
+    ],
+    [
+      "BOE-A-2023-13671",
+      "title2",
+      "art-5",
+      "Artículo 5. Fines y funciones de la Agencia."
     ]
   ],
   "guardadora": [
@@ -6509,6 +6701,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-7",
       "Artículo 7. Obligaciones y derechos del farmacéutico re"
+    ],
+    [
+      "BOE-A-2023-10876",
+      "title4",
+      "art-111",
+      "Artículo 111. Solicitud de información pública."
     ]
   ],
   "guardar": [
@@ -8573,6 +8771,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title9",
       "art-157",
       "Artículo 157. Infracciones de las personas organizadora"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title10",
+      "art-145",
+      "Artículo 145. De los derechos y las obligaciones de las"
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title14",
+      "art-196",
+      "Artículo 196. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-13669",
+      "title14",
+      "art-197",
+      "Artículo 197. Infracciones leves."
     ]
   ],
   "guarde": [
@@ -9385,6 +9601,30 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-12",
       "Artículo 12. Medidas ambientales de las prescripciones "
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-101",
+      "Artículo 101. Clasificación: carácter y régimen jurídic"
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-104",
+      "Artículo 104. Cooperativas de iniciativa social."
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title7",
+      "art-147",
+      "Artículo 147. Sanción accesoria de decomiso de mercancí"
+    ],
+    [
+      "BOE-A-2023-9167",
+      "title2",
+      "art-7",
+      "Artículo 7. Circunstancias modificativas de la responsa"
     ]
   ],
   "guie": [
@@ -11939,6 +12179,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-3",
       "Artículo 3. Derechos inherentes al cargo."
+    ],
+    [
+      "BOE-A-2023-12668",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos."
     ]
   ],
   "guarderia": [
@@ -12435,6 +12681,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-8",
       "Artículo 8. Competencia y procedimiento."
+    ],
+    [
+      "BOE-A-2023-16401",
+      "title2",
+      "art-3",
+      "Artículo 3. Opción por el régimen tributario especial."
+    ],
+    [
+      "BOE-A-2023-9097",
+      "title5",
+      "art-25",
+      "Artículo 25. Medios humanos y materiales."
     ]
   ],
   "guipuzcoa": [
@@ -14559,6 +14817,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title6",
       "art-47",
       "Artículo 47. Fomento, impulso y apoyo público de la cie"
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title4",
+      "art-42",
+      "Artículo 42. Estímulo de la actividad científica e inno"
     ]
   ],
   "guiada": [
@@ -14651,6 +14915,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title6",
       "art-89",
       "Artículo 89. Situación de los fondos de la Comunidad Au"
+    ],
+    [
+      "BOE-A-2024-901",
+      "title7",
+      "art-101",
+      "Artículo 101. Autonomía de gestión de los centros públi"
     ]
   ],
   "guiar": [
@@ -15841,6 +16111,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-26",
       "Artículo 26. Medidas específicas para las competiciones"
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-22",
+      "Artículo 22. Derecho de información."
+    ],
+    [
+      "BOE-A-2023-13672",
+      "title2",
+      "art-122",
+      "Artículo 122. Garantías informativas y de participación"
     ]
   ],
   "guardadas": [
@@ -16845,6 +17127,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-30",
       "Artículo 30. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title9",
+      "art-36",
+      "Artículo 36. Derecho de acceso a los documentos."
+    ],
+    [
+      "BOE-A-2023-12668",
+      "title6",
+      "art-74",
+      "Artículo 74. Decretos leyes."
     ]
   ],
   "guiarse": [
@@ -17671,6 +17965,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-12",
       "Artículo 12. Igualdad y no discriminación."
+    ],
+    [
+      "BOE-A-2023-9773",
+      "title3",
+      "art-17",
+      "Artículo 17. Promoción de ingresos voluntarios."
     ]
   ],
   "guiaran": [
@@ -17739,6 +18039,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-20",
       "Artículo 20. Principios de actuación."
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title4",
+      "art-31",
+      "Artículo 31. Red Urbana Integrada de Bibliotecas Públic"
+    ],
+    [
+      "BOE-A-2023-13537",
+      "title1",
+      "art-2",
+      "Artículo 2. Principio general de protección de las pers"
     ]
   ],
   "guardados": [
@@ -17943,6 +18255,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-5",
       "Artículo 5. Identificación de las víctimas."
+    ],
+    [
+      "BOE-A-2023-23216",
+      "title1",
+      "art-4",
+      "Artículo 4. Personas destinatarias."
     ]
   ],
   "guerrillera": [
@@ -18405,6 +18723,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-32",
       "Artículo 32. Accesibilidad en la comunicación en activi"
+    ],
+    [
+      "BOE-A-2023-15469",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios y valores."
     ]
   ],
   "guardada": [
@@ -19427,6 +19751,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-15",
       "Artículo 15. Ayuda humanitaria y ayuda de emergencia."
+    ],
+    [
+      "BOE-A-2023-9097",
+      "title2",
+      "art-6",
+      "Artículo 6. Sistema de cooperación de la Comunidad Autó"
+    ],
+    [
+      "BOE-A-2023-9170",
+      "title1",
+      "art-8",
+      "Artículo 8. Cooperación en compromisos internacionales."
+    ],
+    [
+      "BOE-A-2023-9170",
+      "title1",
+      "art-9",
+      "Artículo 9. Actuaciones de protección social."
     ]
   ],
   "guaguas": [
@@ -19493,6 +19835,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
     [
       "BOE-A-2026-992",
       "title1",
+      "art-4",
+      "Artículo 4. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2023-10879",
+      "title2",
       "art-4",
       "Artículo 4. Clasificación de los perros de asistencia."
     ]
@@ -19611,6 +19959,66 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-67",
       "Artículo 67. Clasificación de las infracciones."
+    ]
+  ],
+  "gudaris": [
+    [
+      "BOE-A-2023-23216",
+      "title6",
+      "art-20",
+      "Artículo 20. Recuperación de personas desaparecidas dur"
+    ]
+  ],
+  "guidismo": [
+    [
+      "BOE-A-2023-10346",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidades."
+    ],
+    [
+      "BOE-A-2023-10346",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-10346",
+      "title2",
+      "art-4",
+      "Artículo 4. Estatus y reconocimiento del movimiento esc"
+    ],
+    [
+      "BOE-A-2023-10346",
+      "title3",
+      "art-5",
+      "Artículo 5. Reconocimiento de la Federación Catalana de"
+    ],
+    [
+      "BOE-A-2023-10346",
+      "title3",
+      "art-6",
+      "Artículo 6. Objetivo de las políticas públicas."
+    ],
+    [
+      "BOE-A-2023-10346",
+      "title4",
+      "art-8",
+      "Artículo 8. Terminología."
+    ],
+    [
+      "BOE-A-2023-10346",
+      "title4",
+      "art-9",
+      "Artículo 9. Uso de los símbolos."
+    ]
+  ],
+  "guies": [
+    [
+      "BOE-A-2023-10346",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

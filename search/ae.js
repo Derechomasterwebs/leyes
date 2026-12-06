@@ -14699,6 +14699,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title6",
       "art-72",
       "Artículo 72. Cuota íntegra."
+    ],
+    [
+      "BOE-A-2023-19356",
+      "title5",
+      "art-59",
+      "Artículo 59. Sostenibilidad económica y social del sect"
     ]
   ],
   "aeroespacial": [
@@ -19139,6 +19145,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-17",
       "Artículo 17. Divulgación de resultados."
+    ],
+    [
+      "BOE-A-2023-11338",
+      "title2",
+      "art-14",
+      "Artículo 14. Agrupaciones empresariales innovadoras y o"
     ]
   ],
   "aerotransportado": [
@@ -21341,6 +21353,14 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-20",
       "Artículo 20. La Unidad de Enfermedades Profesionales."
+    ]
+  ],
+  "aexcid": [
+    [
+      "BOE-A-2023-9097",
+      "title3",
+      "art-11",
+      "Artículo 11. La Agencia Extremeña de Cooperación Intern"
     ]
   ]
 };
