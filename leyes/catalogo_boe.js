@@ -1,7 +1,7 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-06T21:06:46.221269+00:00",
-  "totalNormas": 4980,
+  "actualizado": "2026-12-06T22:05:12.186337+00:00",
+  "totalNormas": 5030,
   "meta": {},
   "normas": {
     "BOE-A-2014-318": {
@@ -660210,6 +660210,6220 @@ window.BOE_CATALOGO = {
       "relevancia": 2,
       "alias": [
         "12/2008"
+      ]
+    },
+    "BOE-A-2009-813": {
+      "idBoe": "BOE-A-2009-813",
+      "titulo": "Ley 14/2008, de 18 de diciembre, por la que se crea y regula una red de apoyo a la mujer embarazada.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20081218",
+      "fechaPublicacion": "20090117",
+      "fechaActualizacionBoe": "20251219T120300Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090126",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cl/l/2008/12/18/14",
+      "indiceScript": "leyes/BOE-A-2009-813/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 10,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 10,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la ley.",
+          "nota": "Ref. BOE-A-2009-813 (vigencia 2009-01-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Destinatarios.",
+          "nota": "Ref. BOE-A-2009-813 (vigencia 2009-01-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Información.",
+          "nota": "Ref. BOE-A-2009-813 (vigencia 2009-01-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Recursos de la red.",
+          "nota": "Ref. BOE-A-2009-813 (vigencia 2009-01-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Atención a colectivos especialmente vulnerables.",
+          "nota": "Ref. BOE-A-2009-813 (vigencia 2009-01-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Sistema Sanitario.",
+          "nota": "Ref. BOE-A-2009-813 (vigencia 2009-01-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Sistema Educativo.",
+          "nota": "Ref. BOE-A-2009-813 (vigencia 2009-01-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Colaboración con la iniciativa social.",
+          "nota": "Ref. BOE-A-2009-813 (vigencia 2009-01-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Confidencialidad de las actuaciones.",
+          "nota": "Ref. BOE-A-2009-813 (vigencia 2009-01-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Plan integral de Apoyo a la Mujer embarazada.",
+          "nota": "Ref. BOE-A-2009-813 (vigencia 2009-01-26)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "14/2008"
+      ]
+    },
+    "BOE-A-2009-701": {
+      "idBoe": "BOE-A-2009-701",
+      "titulo": "Ley 2/2008, de 10 de diciembre, que regula el acceso de los municipios andaluces al régimen de organización de los municipios de gran población.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20081210",
+      "fechaPublicacion": "20090115",
+      "fechaActualizacionBoe": "20251219T120259Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090124",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-an/l/2008/12/10/2",
+      "indiceScript": "leyes/BOE-A-2009-701/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2009-701 (vigencia 2009-01-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Tramitación municipal.",
+          "nota": "Ref. BOE-A-2009-701 (vigencia 2009-01-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Solicitud.",
+          "nota": "Ref. BOE-A-2009-701 (vigencia 2009-01-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Tramitación parlamentaria.",
+          "nota": "Ref. BOE-A-2009-701 (vigencia 2009-01-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Publicación y efectos.",
+          "nota": "Ref. BOE-A-2009-701 (vigencia 2009-01-24)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2008"
+      ]
+    },
+    "BOE-A-2008-20584": {
+      "idBoe": "BOE-A-2008-20584",
+      "titulo": "Ley 4/2008, de 24 de noviembre, por la que se crea la Agencia Cántabra de Administración Tributaria.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20081124",
+      "fechaPublicacion": "20081220",
+      "fechaActualizacionBoe": "20251219T114646Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20081203",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cb/l/2008/11/24/4",
+      "indiceScript": "leyes/BOE-A-2008-20584/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 30,
+      "totalBloques": 4,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 30,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación y naturaleza jurídica de la Agencia Cántabra de Administración Tributaria.",
+          "nota": "Ref. BOE-A-2008-20584 (vigencia 2008-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Adscripción y control.",
+          "nota": "Ref. BOE-A-2008-20584 (vigencia 2008-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2008-20584 (vigencia 2008-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Convenios de colaboración.",
+          "nota": "Ref. BOE-A-2008-20584 (vigencia 2008-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Contrato de gestión y plan de acción anual.",
+          "nota": "Ref. BOE-A-2008-20584 (vigencia 2008-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Organización y competencias de la Administración tributaria de la Comunidad Autónoma de Cantabria.",
+          "nota": "Ref. BOE-A-2008-20584 (vigencia 2008-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Funciones y competencias de la Agencia.",
+          "nota": "Se modifica la letra k) por la disposición adicional 12 de la Ley 2/2012, de 30 de mayo. Ref. BOE-A-2012-7709",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Principios generales de organización y actuación de la Agencia.",
+          "nota": "Ref. BOE-A-2008-20584 (vigencia 2008-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Ingreso de la recaudación de la Agencia en la Tesorería de la Comunidad Autónoma.",
+          "nota": "Ref. BOE-A-2008-20584 (vigencia 2008-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Órganos de la Agencia.",
+          "nota": "Ref. BOE-A-2008-20584 (vigencia 2008-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. La Presidencia.",
+          "nota": "Ref. BOE-A-2008-20584 (vigencia 2008-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Del Consejo Rector.",
+          "nota": "Ref. BOE-A-2008-20584 (vigencia 2008-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. La Dirección.",
+          "nota": "Se modifica la letra o) por la disposición adicional 12 de la Ley 2/2012, de 30 de mayo. Ref. BOE-A-2012-7709",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. El Comité Ejecutivo.",
+          "nota": "Ref. BOE-A-2008-20584 (vigencia 2008-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Oficina para la Defensa del Contribuyente.",
+          "nota": "Ref. BOE-A-2008-20584 (vigencia 2008-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Personal de la Agencia.",
+          "nota": "Ref. BOE-A-2008-20584 (vigencia 2008-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. La oferta pública de empleo.",
+          "nota": "Ref. BOE-A-2008-20584 (vigencia 2008-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Procedimientos de selección.",
+          "nota": "Ref. BOE-A-2008-20584 (vigencia 2008-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Personal funcionario de carácter directivo.",
+          "nota": "Ref. BOE-A-2008-20584 (vigencia 2008-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Formación del personal.",
+          "nota": "Ref. BOE-A-2008-20584 (vigencia 2008-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Estructura y puestos de trabajo.",
+          "nota": "Ref. BOE-A-2008-20584 (vigencia 2008-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Procedimientos de provisión de puestos de trabajo y movilidad del personal.",
+          "nota": "Ref. BOE-A-2008-20584 (vigencia 2008-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Contratación.",
+          "nota": "Ref. BOE-A-2008-20584 (vigencia 2008-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Patrimonio.",
+          "nota": "Ref. BOE-A-2008-20584 (vigencia 2008-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Recursos económicos.",
+          "nota": "Se modifica por el art. 19 de la Ley 11/2021, de 23 de diciembre. Ref. BOE-A-2022-2180",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2008"
+      ]
+    },
+    "BOE-A-2008-19735": {
+      "idBoe": "BOE-A-2008-19735",
+      "titulo": "Ley 14/2008, de 18 de noviembre, de Asociaciones de la Comunitat Valenciana.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20081118",
+      "fechaPublicacion": "20081206",
+      "fechaActualizacionBoe": "20251219T114640Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090325",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-vc/l/2008/11/18/14",
+      "indiceScript": "leyes/BOE-A-2008-19735/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 66,
+      "totalBloques": 3,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 66,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2008-19735 (vigencia 2009-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Fines.",
+          "nota": "Ref. BOE-A-2008-19735 (vigencia 2009-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Directrices de actuación.",
+          "nota": "Ref. BOE-A-2008-19735 (vigencia 2009-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Competencia.",
+          "nota": "Ref. BOE-A-2008-19735 (vigencia 2009-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Cooperación y auxilio interadministrativo.",
+          "nota": "Ref. BOE-A-2008-19735 (vigencia 2009-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Coordinación interadministrativa.",
+          "nota": "Ref. BOE-A-2008-19735 (vigencia 2009-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Utilización de las nuevas tecnologías de la información en convocatorias y reuniones.",
+          "nota": "Ref. BOE-A-2008-19735 (vigencia 2009-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Informatización y presencia en Internet de las asociaciones valencianas.",
+          "nota": "Ref. BOE-A-2008-19735 (vigencia 2009-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Protección de datos de carácter personal.",
+          "nota": "Ref. BOE-A-2008-19735 (vigencia 2009-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Actividades económicas.",
+          "nota": "Ref. BOE-A-2008-19735 (vigencia 2009-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2008-19735 (vigencia 2009-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Constitución de la asociación.",
+          "nota": "Ref. BOE-A-2008-19735 (vigencia 2009-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Estatutos de la asociación.",
+          "nota": "Ref. BOE-A-2008-19735 (vigencia 2009-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Denominación de la asociación.",
+          "nota": "Ref. BOE-A-2008-19735 (vigencia 2009-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Utilización de símbolos y signos de identificación de las asociaciones.",
+          "nota": "Ref. BOE-A-2008-19735 (vigencia 2009-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Obligaciones documentales.",
+          "nota": "Ref. BOE-A-2008-19735 (vigencia 2009-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Obligaciones contables, fiscales y patrimoniales.",
+          "nota": "Ref. BOE-A-2008-19735 (vigencia 2009-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Domicilio y ámbito territorial.",
+          "nota": "Ref. BOE-A-2008-19735 (vigencia 2009-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Uniones de asociaciones.",
+          "nota": "Ref. BOE-A-2008-19735 (vigencia 2009-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Responsabilidad de las asociaciones no inscritas.",
+          "nota": "Ref. BOE-A-2008-19735 (vigencia 2009-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Responsabilidad de las asociaciones inscritas.",
+          "nota": "Ref. BOE-A-2008-19735 (vigencia 2009-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Derechos de las personas asociadas.",
+          "nota": "Ref. BOE-A-2008-19735 (vigencia 2009-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. El derecho de voto.",
+          "nota": "Ref. BOE-A-2008-19735 (vigencia 2009-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Infracciones.",
+          "nota": "Ref. BOE-A-2008-19735 (vigencia 2009-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Sanciones.",
+          "nota": "Ref. BOE-A-2008-19735 (vigencia 2009-03-25)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "14/2008"
+      ]
+    },
+    "BOE-A-2008-19738": {
+      "idBoe": "BOE-A-2008-19738",
+      "titulo": "Ley 4/2008, de 25 de noviembre, de endeudamiento extraordinario de la Comunidad Autónoma de Extremadura.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20081125",
+      "fechaPublicacion": "20081206",
+      "fechaActualizacionBoe": "20251219T114640Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20081126",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ex/l/2008/11/25/4",
+      "indiceScript": "leyes/BOE-A-2008-19738/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico",
+          "titulo": "Artículo único.",
+          "nota": "Ref. BOE-A-2008-19738 (vigencia 2008-11-26)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2008"
+      ]
+    },
+    "BOE-A-2008-17894": {
+      "idBoe": "BOE-A-2008-17894",
+      "titulo": "Ley 8/2008, de 16 de octubre, para la creación del Consejo del Diálogo Social y regulación de la participación institucional.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20081016",
+      "fechaPublicacion": "20081107",
+      "fechaActualizacionBoe": "20251219T114626Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20081024",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cl/l/2008/10/16/8",
+      "indiceScript": "leyes/BOE-A-2008-17894/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 16,
+      "totalBloques": 2,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 16,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación y denominación.",
+          "nota": "Ref. BOE-A-2008-17894 (vigencia 2008-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Naturaleza.",
+          "nota": "Ref. BOE-A-2008-17894 (vigencia 2008-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Competencias.",
+          "nota": "Ref. BOE-A-2008-17894 (vigencia 2008-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Composición.",
+          "nota": "Ref. BOE-A-2008-17894 (vigencia 2008-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Órganos del Consejo del Diálogo Social.",
+          "nota": "Ref. BOE-A-2008-17894 (vigencia 2008-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. El Consejo.",
+          "nota": "Ref. BOE-A-2008-17894 (vigencia 2008-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. El Presidente.",
+          "nota": "Ref. BOE-A-2008-17894 (vigencia 2008-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Comisión Permanente.",
+          "nota": "Ref. BOE-A-2008-17894 (vigencia 2008-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Comisiones Especializadas y Comisiones Negociadoras.",
+          "nota": "Ref. BOE-A-2008-17894 (vigencia 2008-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Oficina Técnica.",
+          "nota": "Ref. BOE-A-2008-17894 (vigencia 2008-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Objeto.",
+          "nota": "Ref. BOE-A-2008-17894 (vigencia 2008-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2008-17894 (vigencia 2008-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Criterios de participación.",
+          "nota": "Ref. BOE-A-2008-17894 (vigencia 2008-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Contenido de la participación institucional.",
+          "nota": "Ref. BOE-A-2008-17894 (vigencia 2008-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Derechos y deberes en el ejercicio de la participación institucional.",
+          "nota": "Ref. BOE-A-2008-17894 (vigencia 2008-10-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Fomento y financiación.",
+          "nota": "Ref. BOE-A-2008-17894 (vigencia 2008-10-24)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "8/2008"
+      ]
+    },
+    "BOE-A-2008-16664": {
+      "idBoe": "BOE-A-2008-16664",
+      "titulo": "Ley 5/2008, de 25 de septiembre, de subvenciones de la Comunidad de Castilla y León.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20080925",
+      "fechaPublicacion": "20081016",
+      "fechaActualizacionBoe": "20251219T114621Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20090101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cl/l/2008/09/25/5",
+      "indiceScript": "leyes/BOE-A-2008-16664/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 55,
+      "totalBloques": 5,
+      "articulosConHistorial": 11,
+      "modificadosUltimaPasada": 55,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la ley.",
+          "nota": "Ref. BOE-A-2008-16664 (vigencia 2009-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Entidades del sector público autonómico que pueden establecer y conceder subvenciones.",
+          "nota": "Ref. BOE-A-2008-16664 (vigencia 2009-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2008-16664 (vigencia 2009-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Planes estratégicos de subvenciones.",
+          "nota": "Ref. BOE-A-2008-16664 (vigencia 2009-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Convenios de colaboración con entidades colaboradoras.",
+          "nota": "Ref. BOE-A-2008-16664 (vigencia 2009-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Bases reguladoras de la concesión de subvenciones.",
+          "nota": "Se añade el apartado 5 por el art. 15 de la Ley 10/2009, de 17 de diciembre. Ref. BOE-A-2010-564.",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Competencia para la aprobación de las bases reguladoras.",
+          "nota": "Ref. BOE-A-2008-16664 (vigencia 2009-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Información sobre la gestión de subvenciones.",
+          "nota": "Ref. BOE-A-2008-16664 (vigencia 2009-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Competencia para resolver los procedimientos de concesión de subvenciones.",
+          "nota": "Se modifica el apartado 4 por el art. 16 de la Ley 10/2009, de 17 de diciembre. Ref. BOE-A-2010-564.",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Contenido de las resoluciones.",
+          "nota": "Ref. BOE-A-2008-16664 (vigencia 2009-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Convenios.",
+          "nota": "Ref. BOE-A-2008-16664 (vigencia 2009-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Plazo para resolver.",
+          "nota": "Ref. BOE-A-2008-16664 (vigencia 2009-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Incidencias posteriores a la concesión.",
+          "nota": "Ref. BOE-A-2008-16664 (vigencia 2009-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Fin de la vía administrativa.",
+          "nota": "Ref. BOE-A-2008-16664 (vigencia 2009-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Iniciación.",
+          "nota": "Se modifica el apartado 2 por la disposición final 17.1 de la Ley 2/2017, de 4 de julio. Ref. BOE-A-2017-9778",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Convocatoria de subvenciones.",
+          "nota": "Se añade la letra p) al apartado 1 por el art. 17 de la Ley 4/2012, de 16 de julio. Ref. BOE-A-2012-10158.",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Competencia para aprobar las convocatorias de subvenciones.",
+          "nota": "Ref. BOE-A-2008-16664 (vigencia 2009-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Solicitudes.",
+          "nota": "Ref. BOE-A-2008-16664 (vigencia 2009-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Subsanación.",
+          "nota": "Ref. BOE-A-2008-16664 (vigencia 2009-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Selección de los beneficiarios.",
+          "nota": "Ref. BOE-A-2008-16664 (vigencia 2009-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Comisión de valoración.",
+          "nota": "Ref. BOE-A-2008-16664 (vigencia 2009-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Órgano instructor.",
+          "nota": "Ref. BOE-A-2008-16664 (vigencia 2009-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Audiencia de los interesados.",
+          "nota": "Ref. BOE-A-2008-16664 (vigencia 2009-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Reformulación de solicitudes.",
+          "nota": "Ref. BOE-A-2008-16664 (vigencia 2009-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Propuesta de resolución.",
+          "nota": "Ref. BOE-A-2008-16664 (vigencia 2009-01-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2008"
+      ]
+    },
+    "BOE-A-2008-15147": {
+      "idBoe": "BOE-A-2008-15147",
+      "titulo": "Ley 1/2008, de 26 de junio, de Modernización del Comercio de la Comunidad de Madrid.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20080626",
+      "fechaPublicacion": "20080918",
+      "fechaActualizacionBoe": "20251219T114611Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080712",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-md/l/2008/06/26/1",
+      "indiceScript": "leyes/BOE-A-2008-15147/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 3,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 3,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-primero-modificacion-parcial-de-la-ley-15-1997-de-2",
+          "titulo": "Artículo primero. Modificación parcial de la Ley 15/1997, de 25 de junio, de Ordenación de Actividades Feriales de la Comunidad de Madrid.",
+          "nota": "Ref. BOE-A-2008-15147 (vigencia 2008-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-segundo-modificacion-parcial-de-la-ley-16-1999-de-2",
+          "titulo": "Artículo segundo. Modificación parcial de la Ley 16/1999, de 29 de abril, de Comercio Interior de la Comunidad de Madrid.",
+          "nota": "Ref. BOE-A-2008-15147 (vigencia 2008-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-tercero-modificacion-parcial-de-la-ley-5-2002-de-27",
+          "titulo": "Artículo tercero. Modificación parcial de la Ley 5/2002, de 27 de junio, sobre Drogodependencias y Otros Trastornos Adictivos.",
+          "nota": "Ref. BOE-A-2008-15147 (vigencia 2008-07-12)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2008"
+      ]
+    },
+    "BOE-A-2008-14194": {
+      "idBoe": "BOE-A-2008-14194",
+      "titulo": "Ley 12/2008, de 31 de julio, de seguridad industrial.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20080731",
+      "fechaPublicacion": "20080823",
+      "fechaActualizacionBoe": "20251219T114605Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080809",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/l/2008/07/31/12",
+      "indiceScript": "leyes/BOE-A-2008-14194/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 50,
+      "totalBloques": 5,
+      "articulosConHistorial": 11,
+      "modificadosUltimaPasada": 50,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Se deroga el apartado 4.c) por el art. 59 de la Ley 10/2011, de 29 de diciembre. Ref. BOE-A-2012-547.",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2008-14194 (vigencia 2008-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Ref. BOE-A-2008-14194 (vigencia 2008-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Condiciones generales de la seguridad industrial.",
+          "nota": "Ref. BOE-A-2008-14194 (vigencia 2008-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Responsabilidad de los agentes.",
+          "nota": "Ref. BOE-A-2008-14194 (vigencia 2008-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Régimen jurídico de las actividades industriales que pueden producir accidentes graves.",
+          "nota": "Ref. BOE-A-2008-14194 (vigencia 2008-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Planeamiento urbanístico y prevención de riesgos industriales.",
+          "nota": "Ref. BOE-A-2008-14194 (vigencia 2008-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Riesgo industrial aceptable y condiciones de seguridad industrial.",
+          "nota": "Ref. BOE-A-2008-14194 (vigencia 2008-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9.",
+          "nota": "Se derogan por el art. 60 de la Ley 10/2011, de 29 de diciembre. Ref. BOE-A-2012-547.",
+          "derogado": true
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10.",
+          "nota": "Se derogan por el art. 60 de la Ley 10/2011, de 29 de diciembre. Ref. BOE-A-2012-547.",
+          "derogado": true
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11.",
+          "nota": "Se derogan por el art. 60 de la Ley 10/2011, de 29 de diciembre. Ref. BOE-A-2012-547.",
+          "derogado": true
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12.",
+          "nota": "Se derogan por el art. 60 de la Ley 10/2011, de 29 de diciembre. Ref. BOE-A-2012-547.",
+          "derogado": true
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13.",
+          "nota": "Se derogan por el art. 60 de la Ley 10/2011, de 29 de diciembre. Ref. BOE-A-2012-547.",
+          "derogado": true
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14.",
+          "nota": "Se derogan por el art. 60 de la Ley 10/2011, de 29 de diciembre. Ref. BOE-A-2012-547.",
+          "derogado": true
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15.",
+          "nota": "Se derogan por el art. 60 de la Ley 10/2011, de 29 de diciembre. Ref. BOE-A-2012-547.",
+          "derogado": true
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16.",
+          "nota": "Se derogan por el art. 60 de la Ley 10/2011, de 29 de diciembre. Ref. BOE-A-2012-547.",
+          "derogado": true
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17.",
+          "nota": "Se derogan por el art. 60 de la Ley 10/2011, de 29 de diciembre. Ref. BOE-A-2012-547.",
+          "derogado": true
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18.",
+          "nota": "Se derogan por el art. 60 de la Ley 10/2011, de 29 de diciembre. Ref. BOE-A-2012-547.",
+          "derogado": true
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19.",
+          "nota": "Se derogan por el art. 60 de la Ley 10/2011, de 29 de diciembre. Ref. BOE-A-2012-547.",
+          "derogado": true
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20.",
+          "nota": "Se derogan por el art. 60 de la Ley 10/2011, de 29 de diciembre. Ref. BOE-A-2012-547.",
+          "derogado": true
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21.",
+          "nota": "Se derogan por el art. 60 de la Ley 10/2011, de 29 de diciembre. Ref. BOE-A-2012-547.",
+          "derogado": true
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22.",
+          "nota": "Se derogan por el art. 60 de la Ley 10/2011, de 29 de diciembre. Ref. BOE-A-2012-547.",
+          "derogado": true
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23.",
+          "nota": "Se derogan por el art. 60 de la Ley 10/2011, de 29 de diciembre. Ref. BOE-A-2012-547.",
+          "derogado": true
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24.",
+          "nota": "Se derogan por el art. 60 de la Ley 10/2011, de 29 de diciembre. Ref. BOE-A-2012-547.",
+          "derogado": true
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Operadores de la inspección en materia de seguridad industrial.",
+          "nota": "Ref. BOE-A-2008-14194 (vigencia 2008-08-09)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "12/2008"
+      ]
+    },
+    "BOE-A-2008-13954": {
+      "idBoe": "BOE-A-2008-13954",
+      "titulo": "Ley Foral 14/2008, de 2 de julio, de Garantías de Espera en Atención Especializada.",
+      "rango": "Ley Foral",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20080702",
+      "fechaPublicacion": "20080818",
+      "fechaActualizacionBoe": "20251219T114602Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080717",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-nc/lf/2008/07/02/14",
+      "indiceScript": "leyes/BOE-A-2008-13954/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 9,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 9,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la Ley Foral.",
+          "nota": "Ref. BOE-A-2008-13954 (vigencia 2008-07-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Beneficiarios.",
+          "nota": "Ref. BOE-A-2008-13954 (vigencia 2008-07-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Plazos máximos de espera.",
+          "nota": "Ref. BOE-A-2008-13954 (vigencia 2008-07-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Elección del centro.",
+          "nota": "Ref. BOE-A-2008-13954 (vigencia 2008-07-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Sistema de garantías.",
+          "nota": "Ref. BOE-A-2008-13954 (vigencia 2008-07-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Causas de pérdida o de suspensión de la garantía.",
+          "nota": "Ref. BOE-A-2008-13954 (vigencia 2008-07-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Sistema de información.",
+          "nota": "Ref. BOE-A-2008-13954 (vigencia 2008-07-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Registro.",
+          "nota": "Ref. BOE-A-2008-13954 (vigencia 2008-07-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Informe.",
+          "nota": "Ref. BOE-A-2008-13954 (vigencia 2008-07-17)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "14/2008"
+      ]
+    },
+    "BOE-A-2008-13683": {
+      "idBoe": "BOE-A-2008-13683",
+      "titulo": "Ley 1/2008, de 17 de abril, de creación de la Empresa Pública de Gestión de Suelo de Castilla-La Mancha.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20080417",
+      "fechaPublicacion": "20080811",
+      "fechaActualizacionBoe": "20251219T114600Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080429",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cm/l/2008/04/17/1",
+      "indiceScript": "leyes/BOE-A-2008-13683/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 10,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 10,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Finalidad de la Ley.",
+          "nota": "Ref. BOE-A-2008-13683 (vigencia 2008-04-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Forma jurídica.",
+          "nota": "Ref. BOE-A-2008-13683 (vigencia 2008-04-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Objeto y funciones de la empresa pública.",
+          "nota": "Ref. BOE-A-2008-13683 (vigencia 2008-04-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Capital social.",
+          "nota": "Ref. BOE-A-2008-13683 (vigencia 2008-04-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Patrimonio.",
+          "nota": "Ref. BOE-A-2008-13683 (vigencia 2008-04-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Recursos económicos.",
+          "nota": "Ref. BOE-A-2008-13683 (vigencia 2008-04-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Avales y garantías.",
+          "nota": "Ref. BOE-A-2008-13683 (vigencia 2008-04-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Control financiero.",
+          "nota": "Ref. BOE-A-2008-13683 (vigencia 2008-04-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Recursos humanos.",
+          "nota": "Se modifica el apartado 4, con efectos de 22 de septiembre de 2011, por la disposición final 9 de la Ley 4/2011, de 10 de marzo. Ref. BOE-A-2011-7752#df-9",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Memoria de actividades.",
+          "nota": "Ref. BOE-A-2008-13683 (vigencia 2008-04-29)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2008"
+      ]
+    },
+    "BOE-A-2008-13685": {
+      "idBoe": "BOE-A-2008-13685",
+      "titulo": "Ley 3/2008, de 12 de junio, de Montes y Gestión Forestal Sostenible de Castilla-La Mancha.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20080612",
+      "fechaPublicacion": "20080811",
+      "fechaActualizacionBoe": "20251219T114600Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080713",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cm/l/2008/06/12/3",
+      "indiceScript": "leyes/BOE-A-2008-13685/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 101,
+      "totalBloques": 8,
+      "articulosConHistorial": 28,
+      "modificadosUltimaPasada": 101,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2008-13685 (vigencia 2008-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2008-13685 (vigencia 2008-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Concepto de monte.",
+          "nota": "Se modifica la letra c) del apartado 1 por el art. único.1 de la Ley 8/2023, de 10 de marzo. Ref. BOE-A-2023-8711",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Clases de montes.",
+          "nota": "Ref. BOE-A-2008-13685 (vigencia 2008-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Competencias de las Administraciones.",
+          "nota": "Ref. BOE-A-2008-13685 (vigencia 2008-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Órganos consultivos y de participación.",
+          "nota": "Ref. BOE-A-2008-13685 (vigencia 2008-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Régimen jurídico de los montes demaniales.",
+          "nota": "Ref. BOE-A-2008-13685 (vigencia 2008-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Régimen de usos en el dominio público forestal.",
+          "nota": "Se modifica por el art. 2 de la Ley 7/2009, de 17 de diciembre. Ref. BOE-A-2010-16093.",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Catálogo de Montes de Utilidad Pública.",
+          "nota": "Se modifican los apartados 3 a 7 por el art. único.2 de la Ley 8/2023, de 10 de marzo. Ref. BOE-A-2023-8711",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Desafectación de montes demaniales.",
+          "nota": "Ref. BOE-A-2008-13685 (vigencia 2008-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Demanialidad prevalente.",
+          "nota": "Ref. BOE-A-2008-13685 (vigencia 2008-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Gestión de los montes patrimoniales.",
+          "nota": "Ref. BOE-A-2008-13685 (vigencia 2008-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Investigación y recuperación posesoria de los montes demaniales.",
+          "nota": "Ref. BOE-A-2008-13685 (vigencia 2008-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Deslinde de montes de titularidad pública.",
+          "nota": "Ref. BOE-A-2008-13685 (vigencia 2008-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Amojonamiento de montes de titularidad pública.",
+          "nota": "Ref. BOE-A-2008-13685 (vigencia 2008-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Gestión de los montes privados.",
+          "nota": "Ref. BOE-A-2008-13685 (vigencia 2008-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Registro de montes de titularidad privada.",
+          "nota": "Ref. BOE-A-2008-13685 (vigencia 2008-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Declaración de montes protectores.",
+          "nota": "Ref. BOE-A-2008-13685 (vigencia 2008-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Montes singulares.",
+          "nota": "Ref. BOE-A-2008-13685 (vigencia 2008-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Registros de montes protectores y de montes singulares.",
+          "nota": "Ref. BOE-A-2008-13685 (vigencia 2008-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Montes protectores y montes singulares de titularidad privada.",
+          "nota": "Ref. BOE-A-2008-13685 (vigencia 2008-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Adquisiciones.",
+          "nota": "Ref. BOE-A-2008-13685 (vigencia 2008-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Derecho de adquisición preferente. Tanteo y retracto.",
+          "nota": "Ref. BOE-A-2008-13685 (vigencia 2008-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Límite a la segregación de montes.",
+          "nota": "Se modifica por el art. único.3 de la Ley 8/2023, de 10 de marzo. Ref. BOE-A-2023-8711",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Agrupación de montes.",
+          "nota": "Ref. BOE-A-2008-13685 (vigencia 2008-07-13)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2008"
+      ]
+    },
+    "BOE-A-2008-13686": {
+      "idBoe": "BOE-A-2008-13686",
+      "titulo": "Ley 4/2008, de 12 de junio, de creación del Colegio Oficial de Dietistas-Nutricionistas de Castilla-La Mancha.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20080612",
+      "fechaPublicacion": "20080811",
+      "fechaActualizacionBoe": "20251219T114600Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080713",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cm/l/2008/06/12/4",
+      "indiceScript": "leyes/BOE-A-2008-13686/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 6,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 6,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la Ley.",
+          "nota": "Ref. BOE-A-2008-13686 (vigencia 2008-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Naturaleza y régimen jurídico.",
+          "nota": "Ref. BOE-A-2008-13686 (vigencia 2008-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Articulo 3. Fines y funciones.",
+          "nota": "Ref. BOE-A-2008-13686 (vigencia 2008-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2008-13686 (vigencia 2008-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Ámbito Personal.",
+          "nota": "Ref. BOE-A-2008-13686 (vigencia 2008-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Relaciones con la Administración.",
+          "nota": "Ref. BOE-A-2008-13686 (vigencia 2008-07-13)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2008"
+      ]
+    },
+    "BOE-A-2008-13419": {
+      "idBoe": "BOE-A-2008-13419",
+      "titulo": "Ley 4/2008, de 17 de junio, de medidas a favor de las Víctimas del Terrorismo.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20080617",
+      "fechaPublicacion": "20080806",
+      "fechaActualizacionBoe": "20251219T114559Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080703",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ar/l/2008/06/17/4",
+      "indiceScript": "leyes/BOE-A-2008-13419/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 29,
+      "totalBloques": 6,
+      "articulosConHistorial": 7,
+      "modificadosUltimaPasada": 29,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2008-13419 (vigencia 2008-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación y beneficiarios.",
+          "nota": "Se modifica el apartado 1 por el art. único.1 de la Ley 5/2023, de 23 de febrero. Ref. BOE-A-2023-7734",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Caracteres de las indemnizaciones, ayudas y subvenciones.",
+          "nota": "Ref. BOE-A-2008-13419 (vigencia 2008-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Tipos de asistencia.",
+          "nota": "Se modifica el apartado 2 por el art. único.2 de la Ley 5/2023, de 23 de febrero. Ref. BOE-A-2023-7734",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Requisitos para su concesión.",
+          "nota": "Ref. BOE-A-2008-13419 (vigencia 2008-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Solicitudes.",
+          "nota": "Se modifica el apartado 5 por el art. 25.1 de la Ley 10/2012, de 27 de diciembre. Ref. BOE-A-2013-1424.",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Aprobación.",
+          "nota": "Ref. BOE-A-2008-13419 (vigencia 2008-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Contenido de las indemnizaciones y reparaciones.",
+          "nota": "Ref. BOE-A-2008-13419 (vigencia 2008-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Daños físicos o psíquicos.",
+          "nota": "Se modifica por el art. único.3 de la Ley 5/2023, de 23 de febrero. Ref. BOE-A-2023-7734",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Reparación por daños materiales.",
+          "nota": "Se modifica el apartado 3 por el art. 25.2 de la Ley 10/2012, de 27 de diciembre. Ref. BOE-A-2013-1424.",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Daños en las viviendas de las personas físicas.",
+          "nota": "Ref. BOE-A-2008-13419 (vigencia 2008-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Ámbito.",
+          "nota": "Ref. BOE-A-2008-13419 (vigencia 2008-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Asistencia sanitaria.",
+          "nota": "Ref. BOE-A-2008-13419 (vigencia 2008-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Asistencia psicológica inmediata.",
+          "nota": "Ref. BOE-A-2008-13419 (vigencia 2008-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Asistencia psicosocial por secuelas.",
+          "nota": "Ref. BOE-A-2008-13419 (vigencia 2008-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Asistencia psicopedagógica.",
+          "nota": "Ref. BOE-A-2008-13419 (vigencia 2008-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Asistencia social.",
+          "nota": "Ref. BOE-A-2008-13419 (vigencia 2008-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Asistencia en el ámbito de la enseñanza.",
+          "nota": "Ref. BOE-A-2008-13419 (vigencia 2008-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Asistencia en el ámbito de la formación.",
+          "nota": "Ref. BOE-A-2008-13419 (vigencia 2008-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Ayudas en el ámbito del empleo.",
+          "nota": "Se modifica el apartado 1 por el art. único.4 de la Ley 5/2023, de 23 de febrero. Ref. BOE-A-2023-7734",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Concesión.",
+          "nota": "Ref. BOE-A-2008-13419 (vigencia 2008-07-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Reconocimiento institucional de las víctimas.",
+          "nota": "Se modifica por el art. único.5 de la Ley 5/2023, de 23 de febrero. Ref. BOE-A-2023-7734",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Memoria de las víctimas.",
+          "nota": "Se añade por el art. único.5 de la Ley 5/2023, de 23 de febrero. Ref. BOE-A-2023-7734",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Día de recuerdo a las víctimas.",
+          "nota": "Se añade por el art. único.5 de la Ley 5/2023, de 23 de febrero. Ref. BOE-A-2023-7734",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Distinciones honoríficas.",
+          "nota": "Se añade por el art. único.5 de la Ley 5/2023, de 23 de febrero. Ref. BOE-A-2023-7734",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2008"
+      ]
+    },
+    "BOE-A-2008-12849": {
+      "idBoe": "BOE-A-2008-12849",
+      "titulo": "Ley 3/2008, de 17 de junio, de aprobación de las directrices esenciales de ordenación del territorio de Castilla y León.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20080617",
+      "fechaPublicacion": "20080728",
+      "fechaActualizacionBoe": "20251219T114557Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080625",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cl/l/2008/06/17/3",
+      "indiceScript": "leyes/BOE-A-2008-12849/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico",
+          "titulo": "Artículo único.",
+          "nota": "Ref. BOE-A-2008-12849 (vigencia 2008-06-25)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2008"
+      ]
+    },
+    "BOE-A-2008-12588": {
+      "idBoe": "BOE-A-2008-12588",
+      "titulo": "Ley 12/2007, de 27 de diciembre, de Cooperación Internacional para el Desarrollo de la Comunidad Autónoma de la Región de Murcia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20071227",
+      "fechaPublicacion": "20080723",
+      "fechaActualizacionBoe": "20251219T114556Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080223",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-mc/l/2007/12/27/12",
+      "indiceScript": "leyes/BOE-A-2008-12588/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 49,
+      "totalBloques": 6,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 49,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la Ley.",
+          "nota": "Ref. BOE-A-2008-12588 (vigencia 2008-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación de la Ley.",
+          "nota": "Ref. BOE-A-2008-12588 (vigencia 2008-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principios rectores.",
+          "nota": "Ref. BOE-A-2008-12588 (vigencia 2008-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios ordenadores.",
+          "nota": "Ref. BOE-A-2008-12588 (vigencia 2008-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Objetivos.",
+          "nota": "Ref. BOE-A-2008-12588 (vigencia 2008-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Prioridades.",
+          "nota": "Ref. BOE-A-2008-12588 (vigencia 2008-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Prioridades geográficas.",
+          "nota": "Ref. BOE-A-2008-12588 (vigencia 2008-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Prioridades sectoriales.",
+          "nota": "Ref. BOE-A-2008-12588 (vigencia 2008-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Planificación.",
+          "nota": "Ref. BOE-A-2008-12588 (vigencia 2008-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Instrumentos.",
+          "nota": "Ref. BOE-A-2008-12588 (vigencia 2008-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Cooperación técnica.",
+          "nota": "Ref. BOE-A-2008-12588 (vigencia 2008-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Cooperación económica y financiera.",
+          "nota": "Ref. BOE-A-2008-12588 (vigencia 2008-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Acción humanitaria y ayuda de emergencia.",
+          "nota": "Ref. BOE-A-2008-12588 (vigencia 2008-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Educación y sensibilización para el desarrollo.",
+          "nota": "Ref. BOE-A-2008-12588 (vigencia 2008-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. La formación especializada, la investigación e innovación en materia de cooperación internacional para el desarrollo.",
+          "nota": "Ref. BOE-A-2008-12588 (vigencia 2008-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Codesarrollo.",
+          "nota": "Ref. BOE-A-2008-12588 (vigencia 2008-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Modalidades.",
+          "nota": "Ref. BOE-A-2008-12588 (vigencia 2008-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Articulación de la cooperación internacional para el desarrollo.",
+          "nota": "Ref. BOE-A-2008-12588 (vigencia 2008-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Coordinación de la política de cooperación internacional para el desarrollo.",
+          "nota": "Ref. BOE-A-2008-12588 (vigencia 2008-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Seguimiento, control y evaluación de la cooperación.",
+          "nota": "Ref. BOE-A-2008-12588 (vigencia 2008-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. La Asamblea Regional.",
+          "nota": "Ref. BOE-A-2008-12588 (vigencia 2008-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. El Consejo de Gobierno.",
+          "nota": "Ref. BOE-A-2008-12588 (vigencia 2008-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Consejería competente en materia de cooperación internacional para el desarrollo.",
+          "nota": "Ref. BOE-A-2008-12588 (vigencia 2008-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Otros departamentos de la Administración pública de la Comunidad Autónoma de la Región de Murcia.",
+          "nota": "Ref. BOE-A-2008-12588 (vigencia 2008-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Actuaciones de las entidades locales de la Región de Murcia en cooperación internacional para el desarrollo.",
+          "nota": "Ref. BOE-A-2008-12588 (vigencia 2008-02-23)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "12/2007"
+      ]
+    },
+    "BOE-A-2008-12526": {
+      "idBoe": "BOE-A-2008-12526",
+      "titulo": "Ley 4/2007, de 16 de marzo, de Patrimonio Cultural de la Comunidad Autónoma de la Región de Murcia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20070316",
+      "fechaPublicacion": "20080722",
+      "fechaActualizacionBoe": "20251219T114555Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20070413",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-mc/l/2007/03/16/4",
+      "indiceScript": "leyes/BOE-A-2008-12526/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 82,
+      "totalBloques": 7,
+      "articulosConHistorial": 14,
+      "modificadosUltimaPasada": 82,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2008-12526 (vigencia 2007-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Clasificación de los bienes integrantes del patrimonio cultural de la Región de Murcia.",
+          "nota": "Ref. BOE-A-2008-12526 (vigencia 2007-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Bienes de interés cultural.",
+          "nota": "Ref. BOE-A-2008-12526 (vigencia 2007-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Bienes catalogados por su relevancia cultural.",
+          "nota": "Ref. BOE-A-2008-12526 (vigencia 2007-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Bienes inventariados.",
+          "nota": "Ref. BOE-A-2008-12526 (vigencia 2007-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Deberes de cooperación y colaboración.",
+          "nota": "Se modifica el apartado 4 por el art. 65.1 del Decreto-ley 1/2025, de 5 de junio. Ref. BORM-s-2025-90130",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Órganos asesores e instituciones consultivas.",
+          "nota": "Ref. BOE-A-2008-12526 (vigencia 2007-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Deberes de los titulares de derechos reales sobre bienes integrantes del patrimonio cultural de la Región de Murcia.",
+          "nota": "Se modifica el apartado 1.c) por el art. único de la Ley 9/2018, de 11 de octubre. Ref. BOE-A-2018-15458",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Suspensión y ejecución de intervenciones.",
+          "nota": "Ref. BOE-A-2008-12526 (vigencia 2007-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Expropiación.",
+          "nota": "Ref. BOE-A-2008-12526 (vigencia 2007-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Derechos de tanteo y retracto.",
+          "nota": "Ref. BOE-A-2008-12526 (vigencia 2007-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Coordinación con otras políticas públicas.",
+          "nota": "Ref. BOE-A-2008-12526 (vigencia 2007-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Incoación del procedimiento de declaración de un bien de interés cultural.",
+          "nota": "Se modifica por el art. 65.2 del Decreto-ley 1/2025, de 5 de junio. Ref. BORM-s-2025-90130",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Efectos del acuerdo de incoación del procedimiento de declaración de un bien inmueble de interés cultural respecto de las licencias ya otorgadas.",
+          "nota": "Ref. BOE-A-2008-12526 (vigencia 2007-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Efectos del acuerdo de incoación del procedimiento de declaración de un bien inmueble de interés cultural respecto de nuevas licencias.",
+          "nota": "Ref. BOE-A-2008-12526 (vigencia 2007-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Trámites preceptivos del procedimiento de declaración de un bien de interés cultural.",
+          "nota": "Ref. BOE-A-2008-12526 (vigencia 2007-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Contenido de la declaración de un bien de interés cultural.",
+          "nota": "Ref. BOE-A-2008-12526 (vigencia 2007-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Plazo de resolución del procedimiento de declaración de un bien de interés cultural.",
+          "nota": "Ref. BOE-A-2008-12526 (vigencia 2007-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Notificación y publicación de la resolución finalizadora del procedimiento de declaración de un bien de interés cultural.",
+          "nota": "Ref. BOE-A-2008-12526 (vigencia 2007-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Inscripción de la declaración de un bien de interés cultural en el Registro de Bienes de Interés Cultural de la Región de Murcia y en el Registro de la Propiedad.",
+          "nota": "Ref. BOE-A-2008-12526 (vigencia 2007-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Procedimiento para dejar sin efecto o modificar la declaración de un bien de interés cultural.",
+          "nota": "Ref. BOE-A-2008-12526 (vigencia 2007-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Incoación del procedimiento de declaración de un bien catalogado.",
+          "nota": "Se modifica por el art. 65.3 del Decreto-ley 1/2025, de 5 de junio. Ref. BORM-s-2025-90130",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Trámites preceptivos del procedimiento de declaración de un bien catalogado por su relevancia cultural.",
+          "nota": "Ref. BOE-A-2008-12526 (vigencia 2007-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Contenido de la declaración de un bien catalogado por su relevancia cultural.",
+          "nota": "Ref. BOE-A-2008-12526 (vigencia 2007-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Plazo de resolución del procedimiento de declaración de un bien catalogado por su relevancia cultural.",
+          "nota": "Ref. BOE-A-2008-12526 (vigencia 2007-04-13)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2007"
+      ]
+    },
+    "BOE-A-2008-12528": {
+      "idBoe": "BOE-A-2008-12528",
+      "titulo": "Ley 6/2007, de 4 de abril, de Juventud de la Región de Murcia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20070404",
+      "fechaPublicacion": "20080722",
+      "fechaActualizacionBoe": "20251219T114555Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20070622",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-mc/l/2007/04/04/6",
+      "indiceScript": "leyes/BOE-A-2008-12528/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 70,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 70,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2008-12528 (vigencia 2007-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Población joven.",
+          "nota": "Ref. BOE-A-2008-12528 (vigencia 2007-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2008-12528 (vigencia 2007-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios rectores de las políticas de juventud.",
+          "nota": "Ref. BOE-A-2008-12528 (vigencia 2007-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Principios de actuación pública.",
+          "nota": "Ref. BOE-A-2008-12528 (vigencia 2007-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Competencias de la Administración pública de la Comunidad Autónoma de la Región de Murcia.",
+          "nota": "Ref. BOE-A-2008-12528 (vigencia 2007-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Instituto de la Juventud de la Región de Murcia.",
+          "nota": "Ref. BOE-A-2008-12528 (vigencia 2007-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Comisión de Coordinación de la Política de Juventud.",
+          "nota": "Ref. BOE-A-2008-12528 (vigencia 2007-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Observatorio Regional de la Juventud.",
+          "nota": "Ref. BOE-A-2008-12528 (vigencia 2007-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Competencias de las corporaciones locales.",
+          "nota": "Ref. BOE-A-2008-12528 (vigencia 2007-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Organización administrativa municipal.",
+          "nota": "Ref. BOE-A-2008-12528 (vigencia 2007-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Cooperación con el Estado y otras instituciones.",
+          "nota": "Ref. BOE-A-2008-12528 (vigencia 2007-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Colaboración con los municipios y entidades locales.",
+          "nota": "Ref. BOE-A-2008-12528 (vigencia 2007-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. La Comisión de Coordinación con los Ayuntamientos.",
+          "nota": "Ref. BOE-A-2008-12528 (vigencia 2007-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Cooperación Internacional.",
+          "nota": "Ref. BOE-A-2008-12528 (vigencia 2007-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Empleo.",
+          "nota": "Ref. BOE-A-2008-12528 (vigencia 2007-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Vivienda.",
+          "nota": "Ref. BOE-A-2008-12528 (vigencia 2007-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Educación.",
+          "nota": "Ref. BOE-A-2008-12528 (vigencia 2007-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Salud.",
+          "nota": "Ref. BOE-A-2008-12528 (vigencia 2007-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Consumo.",
+          "nota": "Ref. BOE-A-2008-12528 (vigencia 2007-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Cultura.",
+          "nota": "Ref. BOE-A-2008-12528 (vigencia 2007-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Medio ambiente.",
+          "nota": "Ref. BOE-A-2008-12528 (vigencia 2007-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Políticas sociales.",
+          "nota": "Ref. BOE-A-2008-12528 (vigencia 2007-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Sociedad de la información.",
+          "nota": "Ref. BOE-A-2008-12528 (vigencia 2007-06-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Medio rural.",
+          "nota": "Ref. BOE-A-2008-12528 (vigencia 2007-06-22)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/2007"
+      ]
+    },
+    "BOE-A-2008-12529": {
+      "idBoe": "BOE-A-2008-12529",
+      "titulo": "Ley 7/2007, de 4 de abril, para la Igualdad entre Mujeres y Hombres, y de Protección contra la Violencia de Género en la Región de Murcia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20070404",
+      "fechaPublicacion": "20080722",
+      "fechaActualizacionBoe": "20251219T114555Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20070511",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-mc/l/2007/04/04/7",
+      "indiceScript": "leyes/BOE-A-2008-12529/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 64,
+      "totalBloques": 5,
+      "articulosConHistorial": 6,
+      "modificadosUltimaPasada": 64,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2008-12529 (vigencia 2007-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Se modifica por el art. único.1 de la Ley 11/2016, de 15 de junio. Ref. BOE-A-2016-6648",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principios generales.",
+          "nota": "Ref. BOE-A-2008-12529 (vigencia 2007-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Competencias.",
+          "nota": "Ref. BOE-A-2008-12529 (vigencia 2007-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Instituto de la Mujer.",
+          "nota": "Ref. BOE-A-2008-12529 (vigencia 2007-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Consejo Asesor Regional de la Mujer.",
+          "nota": "Ref. BOE-A-2008-12529 (vigencia 2007-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Consejo Asesor Regional contra la Violencia sobre la Mujer.",
+          "nota": "Ref. BOE-A-2008-12529 (vigencia 2007-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Observatorio de Igualdad.",
+          "nota": "Ref. BOE-A-2008-12529 (vigencia 2007-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Unidades para la igualdad de hombres y mujeres.",
+          "nota": "Se modifica por el art. único.1 de la Ley 3/2019, de 20 de marzo. Ref. BOE-A-2019-7280",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Informes de impacto de género.",
+          "nota": "Ref. BOE-A-2008-12529 (vigencia 2007-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Planes de Igualdad de Oportunidades entre Mujeres y Hombres.",
+          "nota": "Se modifica por el art. único.2 de la Ley 3/2019, de 20 de marzo. Ref. BOE-A-2019-7280",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Competencias.",
+          "nota": "Ref. BOE-A-2008-12529 (vigencia 2007-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Órganos administrativos municipales.",
+          "nota": "Ref. BOE-A-2008-12529 (vigencia 2007-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Consejo Municipal de la Mujer.",
+          "nota": "Ref. BOE-A-2008-12529 (vigencia 2007-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Planes municipales de igualdad de oportunidades entre mujeres y hombres.",
+          "nota": "Ref. BOE-A-2008-12529 (vigencia 2007-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Disposiciones generales.",
+          "nota": "Ref. BOE-A-2008-12529 (vigencia 2007-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Servicios de empleo.",
+          "nota": "Ref. BOE-A-2008-12529 (vigencia 2007-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Acceso al empleo.",
+          "nota": "Ref. BOE-A-2008-12529 (vigencia 2007-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Planes de formación.",
+          "nota": "Ref. BOE-A-2008-12529 (vigencia 2007-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Planes de empleo y planes de igualdad.",
+          "nota": "Ref. BOE-A-2008-12529 (vigencia 2007-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Negociación colectiva.",
+          "nota": "Ref. BOE-A-2008-12529 (vigencia 2007-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Acoso por razón de sexo o acoso sexual en el trabajo.",
+          "nota": "Se modifica por el art. único.2 de la Ley 11/2016, de 15 de junio. Ref. BOE-A-2016-6648",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Conciliación de la vida laboral, familiar y personal.",
+          "nota": "Ref. BOE-A-2008-12529 (vigencia 2007-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Objetivos generales.",
+          "nota": "Ref. BOE-A-2008-12529 (vigencia 2007-05-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Salud.",
+          "nota": "Ref. BOE-A-2008-12529 (vigencia 2007-05-11)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "7/2007"
+      ]
+    },
+    "BOE-A-2008-12584": {
+      "idBoe": "BOE-A-2008-12584",
+      "titulo": "Ley 8/2007, de 23 de abril, de Fomento y Coordinación de la Investigación, el Desarrollo Tecnológico y la Innovación de la Comunidad Autónoma de la Región de Murcia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20070423",
+      "fechaPublicacion": "20080723",
+      "fechaActualizacionBoe": "20251219T114555Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20070523",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-mc/l/2007/04/23/8",
+      "indiceScript": "leyes/BOE-A-2008-12584/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 35,
+      "totalBloques": 4,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 35,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2008-12584 (vigencia 2007-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Fines.",
+          "nota": "Ref. BOE-A-2008-12584 (vigencia 2007-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principios informadores.",
+          "nota": "Ref. BOE-A-2008-12584 (vigencia 2007-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Órganos competentes.",
+          "nota": "Ref. BOE-A-2008-12584 (vigencia 2007-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Comisión Interdepartamental de Ciencia, Tecnología e Innovación.",
+          "nota": "Ref. BOE-A-2008-12584 (vigencia 2007-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Funciones de la Comisión Interdepartamental de Ciencia, Tecnología e Innovación.",
+          "nota": "Ref. BOE-A-2008-12584 (vigencia 2007-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Composición de la Comisión Interdepartamental de Ciencia, Tecnología e Innovación.",
+          "nota": "Ref. BOE-A-2008-12584 (vigencia 2007-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Consejo Asesor Regional de Ciencia, Tecnología e Innovación.",
+          "nota": "Ref. BOE-A-2008-12584 (vigencia 2007-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Composición del Consejo Asesor Regional de Ciencia, Tecnología e Innovación.",
+          "nota": "Ref. BOE-A-2008-12584 (vigencia 2007-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Funcionamiento.",
+          "nota": "Ref. BOE-A-2008-12584 (vigencia 2007-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Funciones del Consejo Asesor Regional de Ciencia, Tecnología e Innovación.",
+          "nota": "Ref. BOE-A-2008-12584 (vigencia 2007-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Unidad de gestión del plan regional de ciencia, tecnología e innovación.",
+          "nota": "Se modifica por el art. 29.1 de la Ley 10/2018, de 9 de noviembre. Ref. BOE-A-2019-363#a2-5",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Funciones de la unidad de gestión del plan regional de ciencia, tecnología e innovación.",
+          "nota": "Se modifica por el art. 29.2 de la Ley 10/2018, de 9 de noviembre. Ref. BOE-A-2019-363#a2-5",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. El Sistema Regional de Ciencia, Tecnología y Empresa.",
+          "nota": "Ref. BOE-A-2008-12584 (vigencia 2007-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Acreditación.",
+          "nota": "Ref. BOE-A-2008-12584 (vigencia 2007-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Plan Regional de Ciencia, Tecnología e Innovación.",
+          "nota": "Ref. BOE-A-2008-12584 (vigencia 2007-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Contenido necesario del Plan.",
+          "nota": "Ref. BOE-A-2008-12584 (vigencia 2007-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Procedimiento de elaboración y aprobación.",
+          "nota": "Ref. BOE-A-2008-12584 (vigencia 2007-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Gestión, seguimiento y evaluación.",
+          "nota": "Ref. BOE-A-2008-12584 (vigencia 2007-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Registro de Centros e Instituciones de investigación y de investigadores.",
+          "nota": "Ref. BOE-A-2008-12584 (vigencia 2007-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Institutos de investigación.",
+          "nota": "Ref. BOE-A-2008-12584 (vigencia 2007-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Promoción de la cultura científico-tecnológica en el ámbito educativo.",
+          "nota": "Ref. BOE-A-2008-12584 (vigencia 2007-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Inversión de I+D+I.",
+          "nota": "Ref. BOE-A-2008-12584 (vigencia 2007-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Formación.",
+          "nota": "Ref. BOE-A-2008-12584 (vigencia 2007-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. La actividad investigadora.",
+          "nota": "Ref. BOE-A-2008-12584 (vigencia 2007-05-23)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "8/2007"
+      ]
+    },
+    "BOE-A-2008-12585": {
+      "idBoe": "BOE-A-2008-12585",
+      "titulo": "Ley 9/2007, de 14 de diciembre, por la que se aplica a la ciudad de Lorca el régimen de organización de los municipios de gran población.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20071214",
+      "fechaPublicacion": "20080723",
+      "fechaActualizacionBoe": "20251219T114555Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080111",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-mc/l/2007/12/14/9",
+      "indiceScript": "leyes/BOE-A-2008-12585/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 2,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 2,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Ref. BOE-A-2008-12585 (vigencia 2008-01-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Ref. BOE-A-2008-12585 (vigencia 2008-01-11)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "9/2007"
+      ]
+    },
+    "BOE-A-2008-12490": {
+      "idBoe": "BOE-A-2008-12490",
+      "titulo": "Ley 1/2008, de 2 de julio, reguladora de los conflictos de intereses de los Miembros del Gobierno y de los Altos Cargos de la Administración de Cantabria.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20080702",
+      "fechaPublicacion": "20080721",
+      "fechaActualizacionBoe": "20251219T114554Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080710",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cb/l/2008/07/02/1",
+      "indiceScript": "leyes/BOE-A-2008-12490/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 25,
+      "totalBloques": 5,
+      "articulosConHistorial": 10,
+      "modificadosUltimaPasada": 25,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Se modifica la letra g) por el art. 15.1 de la Ley 11/2018, de 21 de diciembre. Ref. BOE-A-2019-1632",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Noción de conflicto de intereses.",
+          "nota": "Ref. BOE-A-2008-12490 (vigencia 2008-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Fiscalización a través de la Inspección General de Servicios.",
+          "nota": "Ref. BOE-A-2008-12490 (vigencia 2008-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Fiscalización parlamentaria y denuncias de incumplimientos.",
+          "nota": "Se modifica el apartado 1 por el art. 15.2 de la Ley 11/2018, de 21 de diciembre. Ref. BOE-A-2019-1632",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Principios de actuación.",
+          "nota": "Ref. BOE-A-2008-12490 (vigencia 2008-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Código de buen gobierno.",
+          "nota": "Ref. BOE-A-2008-12490 (vigencia 2008-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Acciones formativas.",
+          "nota": "Ref. BOE-A-2008-12490 (vigencia 2008-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Informe previo de la Inspección General de Servicios.",
+          "nota": "Ref. BOE-A-2008-12490 (vigencia 2008-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Dedicación exclusiva.",
+          "nota": "Se modifica por el art. 15.3 de la Ley 11/2018, de 21 de diciembre. Ref. BOE-A-2019-1632",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Compatibilidad con el ejercicio de actividades públicas.",
+          "nota": "Se modifican las letras b) y d) del apartado 1 por el art. 19.3 de la Ley 10/2013, de 27 de diciembre. Ref. BOE-A-2014-510",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Compatibilidad del cargo público con actividades privadas.",
+          "nota": "Se modifica la letra a) por el art. 19.4 de la Ley 10/2013, de 27 de diciembre. Ref. BOE-A-2014-510",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Limitaciones al ejercicio de actividades con posterioridad al cese.",
+          "nota": "Se modifica el apartado 2 por el art. 19.5 de la Ley 10/2013, de 27 de diciembre. Ref. BOE-A-2014-510",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Declaración de actividades e intereses relacionados con el ejercicio del cargo.",
+          "nota": "Ref. BOE-A-2008-12490 (vigencia 2008-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Registro de actividades e intereses de altos cargos.",
+          "nota": "Se modifica el apartado 3 por el art. 15.4 de la Ley 11/2018, de 21 de diciembre. Ref. BOE-A-2019-1632",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Declaración de bienes y derechos patrimoniales.",
+          "nota": "Ref. BOE-A-2008-12490 (vigencia 2008-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Registro de Bienes y Derechos Patrimoniales.",
+          "nota": "Se modifica por el art. 15.5 de la Ley 11/2018, de 21 de diciembre. Ref. BOE-A-2019-1632",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Participaciones en sociedades contratistas del sector público autonómico.",
+          "nota": "Ref. BOE-A-2008-12490 (vigencia 2008-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Obsequios y donaciones a altos cargos.",
+          "nota": "Ref. BOE-A-2008-12490 (vigencia 2008-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Deberes de inhibición y abstención.",
+          "nota": "Ref. BOE-A-2008-12490 (vigencia 2008-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Infracciones.",
+          "nota": "Ref. BOE-A-2008-12490 (vigencia 2008-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Sanciones.",
+          "nota": "Ref. BOE-A-2008-12490 (vigencia 2008-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Actuaciones previas a la iniciación del procedimiento sancionador.",
+          "nota": "Ref. BOE-A-2008-12490 (vigencia 2008-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Procedimiento sancionador.",
+          "nota": "Se modifica por el art. 15.6 de la Ley 11/2018, de 21 de diciembre. Ref. BOE-A-2019-1632",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Órganos competentes del procedimiento sancionador.",
+          "nota": "Ref. BOE-A-2008-12490 (vigencia 2008-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Prescripción de infracciones y sanciones.",
+          "nota": "Se modifica por el art. 15.7 de la Ley 11/2018, de 21 de diciembre. Ref. BOE-A-2019-1632",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2008"
+      ]
+    },
+    "BOE-A-2008-12492": {
+      "idBoe": "BOE-A-2008-12492",
+      "titulo": "Ley 2/2007, de 12 de marzo, de Pesca Marítima y Acuicultura de la Región de Murcia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20070312",
+      "fechaPublicacion": "20080721",
+      "fechaActualizacionBoe": "20251219T114554Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20070612",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-mc/l/2007/03/12/2",
+      "indiceScript": "leyes/BOE-A-2008-12492/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 123,
+      "totalBloques": 8,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 123,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2008-12492 (vigencia 2007-06-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2008-12492 (vigencia 2007-06-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Fines.",
+          "nota": "Ref. BOE-A-2008-12492 (vigencia 2007-06-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios generales.",
+          "nota": "Ref. BOE-A-2008-12492 (vigencia 2007-06-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Medidas de conservación.",
+          "nota": "Ref. BOE-A-2008-12492 (vigencia 2007-06-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Zonas de protección pesquera.",
+          "nota": "Se modifica el apartado 3 y se añade el 4 por el art. 64.1 a 2 del Decreto-ley 1/2025, de 5 de junio. Ref. BORM-s-2025-90130",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Las reservas marinas.",
+          "nota": "Ref. BOE-A-2008-12492 (vigencia 2007-06-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Zonas de acondicionamiento marino.",
+          "nota": "Ref. BOE-A-2008-12492 (vigencia 2007-06-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Zonas de repoblación marina.",
+          "nota": "Ref. BOE-A-2008-12492 (vigencia 2007-06-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Régimen aplicable a los espacios dotados de un régimen especial de protección ambiental.",
+          "nota": "Ref. BOE-A-2008-12492 (vigencia 2007-06-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Extracción de flora y fauna.",
+          "nota": "Ref. BOE-A-2008-12492 (vigencia 2007-06-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Obras, instalaciones y demás actividades en el mar.",
+          "nota": "Ref. BOE-A-2008-12492 (vigencia 2007-06-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Vertidos.",
+          "nota": "Ref. BOE-A-2008-12492 (vigencia 2007-06-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Resolución de discrepancias.",
+          "nota": "Ref. BOE-A-2008-12492 (vigencia 2007-06-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Autorización de la actividad.",
+          "nota": "Ref. BOE-A-2008-12492 (vigencia 2007-06-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Cambio temporal de actividad de pesca.",
+          "nota": "Ref. BOE-A-2008-12492 (vigencia 2007-06-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Registro de actividades, medios y personas.",
+          "nota": "Ref. BOE-A-2008-12492 (vigencia 2007-06-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Artes de pesca.",
+          "nota": "Ref. BOE-A-2008-12492 (vigencia 2007-06-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. De las capturas.",
+          "nota": "Ref. BOE-A-2008-12492 (vigencia 2007-06-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Comunicaciones desde los buques.",
+          "nota": "Ref. BOE-A-2008-12492 (vigencia 2007-06-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Definición.",
+          "nota": "Ref. BOE-A-2008-12492 (vigencia 2007-06-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Licencias.",
+          "nota": "Ref. BOE-A-2008-12492 (vigencia 2007-06-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Desarrollo reglamentario.",
+          "nota": "Ref. BOE-A-2008-12492 (vigencia 2007-06-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Concepto.",
+          "nota": "Ref. BOE-A-2008-12492 (vigencia 2007-06-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Modalidades.",
+          "nota": "Ref. BOE-A-2008-12492 (vigencia 2007-06-12)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2007"
+      ]
+    },
+    "BOE-A-2008-12493": {
+      "idBoe": "BOE-A-2008-12493",
+      "titulo": "Ley 3/2007, de 16 de marzo, de Renta Básica de Inserción de la Comunidad Autónoma de la Región de Murcia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20070316",
+      "fechaPublicacion": "20080721",
+      "fechaActualizacionBoe": "20251219T114554Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20070712",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-mc/l/2007/03/16/3",
+      "indiceScript": "leyes/BOE-A-2008-12493/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 50,
+      "totalBloques": 4,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 50,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la Ley.",
+          "nota": "Ref. BOE-A-2008-12493 (vigencia 2007-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Destinatarios.",
+          "nota": "Ref. BOE-A-2008-12493 (vigencia 2007-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Finalidad y naturaleza jurídica.",
+          "nota": "Ref. BOE-A-2008-12493 (vigencia 2007-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Carácter subsidiario y complementario.",
+          "nota": "Ref. BOE-A-2008-12493 (vigencia 2007-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Titulares y beneficiarios.",
+          "nota": "Ref. BOE-A-2008-12493 (vigencia 2007-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Perceptores.",
+          "nota": "Ref. BOE-A-2008-12493 (vigencia 2007-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Requisitos de los titulares.",
+          "nota": "Ref. BOE-A-2008-12493 (vigencia 2007-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Unidad de convivencia.",
+          "nota": "Ref. BOE-A-2008-12493 (vigencia 2007-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Carencia de recursos económicos.",
+          "nota": "Se añade el segundo párrafo del apartado 4 por la disposición final 3 de la Ley 14/2013, de 26 de diciembre. Ref. BOE-A-2014-752.",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Importe.",
+          "nota": "Ref. BOE-A-2008-12493 (vigencia 2007-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Duración.",
+          "nota": "Ref. BOE-A-2008-12493 (vigencia 2007-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Obligaciones de los titulares.",
+          "nota": "Ref. BOE-A-2008-12493 (vigencia 2007-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Modificación.",
+          "nota": "Ref. BOE-A-2008-12493 (vigencia 2007-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Suspensión.",
+          "nota": "Ref. BOE-A-2008-12493 (vigencia 2007-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Suspensión cautelar.",
+          "nota": "Ref. BOE-A-2008-12493 (vigencia 2007-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Extinción.",
+          "nota": "Ref. BOE-A-2008-12493 (vigencia 2007-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Efectos de la suspensión y extinción.",
+          "nota": "Ref. BOE-A-2008-12493 (vigencia 2007-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Conservación de otras medidas.",
+          "nota": "Ref. BOE-A-2008-12493 (vigencia 2007-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Reintegro de prestaciones indebidas.",
+          "nota": "Ref. BOE-A-2008-12493 (vigencia 2007-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Iniciación.",
+          "nota": "Ref. BOE-A-2008-12493 (vigencia 2007-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Instrucción.",
+          "nota": "Ref. BOE-A-2008-12493 (vigencia 2007-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Valoración y resolución.",
+          "nota": "Ref. BOE-A-2008-12493 (vigencia 2007-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Recursos.",
+          "nota": "Ref. BOE-A-2008-12493 (vigencia 2007-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Confidencialidad.",
+          "nota": "Ref. BOE-A-2008-12493 (vigencia 2007-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Personas responsables.",
+          "nota": "Ref. BOE-A-2008-12493 (vigencia 2007-07-12)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2007"
+      ]
+    },
+    "BOE-A-2008-12527": {
+      "idBoe": "BOE-A-2008-12527",
+      "titulo": "Ley 5/2007, de 16 de marzo, de Creación del Colegio Oficial de Periodistas de la Región de Murcia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20070316",
+      "fechaPublicacion": "20080722",
+      "fechaActualizacionBoe": "20251219T114554Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20070413",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-mc/l/2007/03/16/5",
+      "indiceScript": "leyes/BOE-A-2008-12527/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2008-12527 (vigencia 2007-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2008-12527 (vigencia 2007-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito personal.",
+          "nota": "Se modifica por el art. único de la Ley 8/2013, de 15 de julio. Ref. BOE-A-2013-8992",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Relaciones con la Administración regional.",
+          "nota": "Ref. BOE-A-2008-12527 (vigencia 2007-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2008-12527 (vigencia 2007-04-13)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2007"
+      ]
+    },
+    "BOE-A-2008-12318": {
+      "idBoe": "BOE-A-2008-12318",
+      "titulo": "Ley Foral 8/2008, de 30 de mayo, por la que se establece el sistema de carrera profesional del personal diplomado sanitario del Servicio Navarro de Salud-Osasunbidea y se aprueba un suplemento de crédito para su financiación.",
+      "rango": "Ley Foral",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20080530",
+      "fechaPublicacion": "20080718",
+      "fechaActualizacionBoe": "20251219T114553Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080607",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-nc/lf/2008/05/30/8",
+      "indiceScript": "leyes/BOE-A-2008-12318/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 9,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 9,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2008-12318 (vigencia 2008-06-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2008-12318 (vigencia 2008-06-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definición.",
+          "nota": "Ref. BOE-A-2008-12318 (vigencia 2008-06-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Niveles de carrera profesional.",
+          "nota": "Ref. BOE-A-2008-12318 (vigencia 2008-06-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Retribución de la carrera profesional.",
+          "nota": "Ref. BOE-A-2008-12318 (vigencia 2008-06-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Sistema de evaluación.",
+          "nota": "Ref. BOE-A-2008-12318 (vigencia 2008-06-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Comisiones de Evaluación.",
+          "nota": "Ref. BOE-A-2008-12318 (vigencia 2008-06-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Acreditación.",
+          "nota": "Ref. BOE-A-2008-12318 (vigencia 2008-06-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Financiación.",
+          "nota": "Ref. BOE-A-2008-12318 (vigencia 2008-06-07)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "8/2008"
+      ]
+    },
+    "BOE-A-2008-11792": {
+      "idBoe": "BOE-A-2008-11792",
+      "titulo": "Ley 2/2008, de 16 de junio, de Patrimonio de la Comunidad Autónoma de Extremadura.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20080616",
+      "fechaPublicacion": "20080711",
+      "fechaActualizacionBoe": "20251219T114552Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080817",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ex/l/2008/06/16/2",
+      "indiceScript": "leyes/BOE-A-2008-11792/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 181,
+      "totalBloques": 8,
+      "articulosConHistorial": 32,
+      "modificadosUltimaPasada": 181,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la Ley.",
+          "nota": "Ref. BOE-A-2008-11792 (vigencia 2008-08-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Régimen jurídico del Patrimonio.",
+          "nota": "Ref. BOE-A-2008-11792 (vigencia 2008-08-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Concepto de Patrimonio.",
+          "nota": "Ref. BOE-A-2008-11792 (vigencia 2008-08-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Clasificación.",
+          "nota": "Ref. BOE-A-2008-11792 (vigencia 2008-08-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Bienes o derechos de dominio público o demaniales.",
+          "nota": "Se modifica el apartado 2 por la disposición final 1.1 de la Ley 2/2012, de 28 de junio. Ref. BOE-A-2012-9283.",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Bienes o derechos de dominio privado o patrimoniales.",
+          "nota": "Ref. BOE-A-2008-11792 (vigencia 2008-08-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Principios relativos a los bienes y derechos.",
+          "nota": "Ref. BOE-A-2008-11792 (vigencia 2008-08-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Competencias.",
+          "nota": "Ref. BOE-A-2008-11792 (vigencia 2008-08-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Representación en las actuaciones de ordenación y administración.",
+          "nota": "Ref. BOE-A-2008-11792 (vigencia 2008-08-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Representación y defensa en juicio.",
+          "nota": "Ref. BOE-A-2008-11792 (vigencia 2008-08-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Autonomía patrimonial de la Asamblea y otros Órganos Institucionales.",
+          "nota": "Ref. BOE-A-2008-11792 (vigencia 2008-08-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Obligaciones.",
+          "nota": "Ref. BOE-A-2008-11792 (vigencia 2008-08-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Tráfico jurídico de los bienes y derechos.",
+          "nota": "Ref. BOE-A-2008-11792 (vigencia 2008-08-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Requisitos para gravar bienes o derechos patrimoniales.",
+          "nota": "Ref. BOE-A-2008-11792 (vigencia 2008-08-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Transacción y arbitraje.",
+          "nota": "Ref. BOE-A-2008-11792 (vigencia 2008-08-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Obligación de formar Inventario.",
+          "nota": "Ref. BOE-A-2008-11792 (vigencia 2008-08-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Contenido del Inventario del Patrimonio.",
+          "nota": "Ref. BOE-A-2008-11792 (vigencia 2008-08-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Carácter del Inventario del Patrimonio.",
+          "nota": "Ref. BOE-A-2008-11792 (vigencia 2008-08-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Formación y actualización del Inventario del Patrimonio.",
+          "nota": "Ref. BOE-A-2008-11792 (vigencia 2008-08-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Control de las inscripciones.",
+          "nota": "Ref. BOE-A-2008-11792 (vigencia 2008-08-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Obligatoriedad de la inscripción.",
+          "nota": "Ref. BOE-A-2008-11792 (vigencia 2008-08-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Título inscribible.",
+          "nota": "Ref. BOE-A-2008-11792 (vigencia 2008-08-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Potestades para la defensa del Patrimonio.",
+          "nota": "Ref. BOE-A-2008-11792 (vigencia 2008-08-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Adopción de medidas cautelares.",
+          "nota": "Ref. BOE-A-2008-11792 (vigencia 2008-08-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Control judicial.",
+          "nota": "Ref. BOE-A-2008-11792 (vigencia 2008-08-17)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2008"
+      ]
+    },
+    "BOE-A-2008-11793": {
+      "idBoe": "BOE-A-2008-11793",
+      "titulo": "Ley 3/2008, de 16 de junio, reguladora de la Empresa Pública «Corporación Extremeña de Medios Audiovisuales».",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20080616",
+      "fechaPublicacion": "20080711",
+      "fechaActualizacionBoe": "20251219T114552Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080617",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ex/l/2008/06/16/3",
+      "indiceScript": "leyes/BOE-A-2008-11793/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 31,
+      "totalBloques": 7,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 31,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Ref. BOE-A-2008-11793 (vigencia 2008-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Ref. BOE-A-2008-11793 (vigencia 2008-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Ref. BOE-A-2008-11793 (vigencia 2008-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4.",
+          "nota": "Ref. BOE-A-2008-11793 (vigencia 2008-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5.",
+          "nota": "Ref. BOE-A-2008-11793 (vigencia 2008-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6.",
+          "nota": "Ref. BOE-A-2008-11793 (vigencia 2008-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7.",
+          "nota": "Ref. BOE-A-2008-11793 (vigencia 2008-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8.",
+          "nota": "Ref. BOE-A-2008-11793 (vigencia 2008-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9.",
+          "nota": "Ref. BOE-A-2008-11793 (vigencia 2008-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10.",
+          "nota": "Ref. BOE-A-2008-11793 (vigencia 2008-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11.",
+          "nota": "Ref. BOE-A-2008-11793 (vigencia 2008-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12.",
+          "nota": "Ref. BOE-A-2008-11793 (vigencia 2008-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13.",
+          "nota": "Ref. BOE-A-2008-11793 (vigencia 2008-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14.",
+          "nota": "Ref. BOE-A-2008-11793 (vigencia 2008-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15.",
+          "nota": "Ref. BOE-A-2008-11793 (vigencia 2008-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16.",
+          "nota": "Se modifica por la disposición adicional 11.1 de la Ley 18/2010, de 28 de diciembre. Ref. BOE-A-2011-1143",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17.",
+          "nota": "Ref. BOE-A-2008-11793 (vigencia 2008-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18.",
+          "nota": "Ref. BOE-A-2008-11793 (vigencia 2008-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19.",
+          "nota": "Ref. BOE-A-2008-11793 (vigencia 2008-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20.",
+          "nota": "Ref. BOE-A-2008-11793 (vigencia 2008-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21.",
+          "nota": "Ref. BOE-A-2008-11793 (vigencia 2008-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22.",
+          "nota": "Ref. BOE-A-2008-11793 (vigencia 2008-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23.",
+          "nota": "Ref. BOE-A-2008-11793 (vigencia 2008-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24.",
+          "nota": "Ref. BOE-A-2008-11793 (vigencia 2008-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25.",
+          "nota": "Ref. BOE-A-2008-11793 (vigencia 2008-06-17)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2008"
+      ]
+    },
+    "BOE-A-2008-11588": {
+      "idBoe": "BOE-A-2008-11588",
+      "titulo": "Ley 4/2008, de 23 de mayo, de creación de la Agencia Gallega de las Industrias Culturales.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20080523",
+      "fechaPublicacion": "20080709",
+      "fechaActualizacionBoe": "20251219T114550Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080611",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ga/l/2008/05/23/4",
+      "indiceScript": "leyes/BOE-A-2008-11588/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 18,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 18,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza y adscripción.",
+          "nota": "Ref. BOE-A-2008-11588 (vigencia 2008-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2008-11588 (vigencia 2008-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Objeto y ámbito.",
+          "nota": "Ref. BOE-A-2008-11588 (vigencia 2008-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Fines.",
+          "nota": "Ref. BOE-A-2008-11588 (vigencia 2008-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Funciones.",
+          "nota": "Ref. BOE-A-2008-11588 (vigencia 2008-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Estructura.",
+          "nota": "Ref. BOE-A-2008-11588 (vigencia 2008-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Órganos de gobierno.",
+          "nota": "Ref. BOE-A-2008-11588 (vigencia 2008-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Consejo de dirección.",
+          "nota": "Ref. BOE-A-2008-11588 (vigencia 2008-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Dirección.",
+          "nota": "Ref. BOE-A-2008-11588 (vigencia 2008-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Consejo asesor.",
+          "nota": "Ref. BOE-A-2008-11588 (vigencia 2008-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Departamentos.",
+          "nota": "Ref. BOE-A-2008-11588 (vigencia 2008-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Coordinadores/as.",
+          "nota": "Ref. BOE-A-2008-11588 (vigencia 2008-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Personal de la Agadic.",
+          "nota": "Ref. BOE-A-2008-11588 (vigencia 2008-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Procedimientos de selección.",
+          "nota": "Ref. BOE-A-2008-11588 (vigencia 2008-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Ordenación de puestos de trabajo.",
+          "nota": "Ref. BOE-A-2008-11588 (vigencia 2008-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Personal directivo.",
+          "nota": "Ref. BOE-A-2008-11588 (vigencia 2008-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Régimen económico y financiero.",
+          "nota": "Ref. BOE-A-2008-11588 (vigencia 2008-06-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Patrimonio.",
+          "nota": "Ref. BOE-A-2008-11588 (vigencia 2008-06-11)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2008"
+      ]
+    },
+    "BOE-A-2008-11589": {
+      "idBoe": "BOE-A-2008-11589",
+      "titulo": "Ley 5/2008, de 23 de mayo, por la que se regula el Consejo Gallego de Relaciones Laborales.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20080523",
+      "fechaPublicacion": "20080709",
+      "fechaActualizacionBoe": "20251219T114550Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080701",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ga/l/2008/05/23/5",
+      "indiceScript": "leyes/BOE-A-2008-11589/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 17,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 17,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza jurídica.",
+          "nota": "Ref. BOE-A-2008-11589 (vigencia 2008-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Sede.",
+          "nota": "Ref. BOE-A-2008-11589 (vigencia 2008-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Funciones.",
+          "nota": "Ref. BOE-A-2008-11589 (vigencia 2008-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Composición y designación.",
+          "nota": "Ref. BOE-A-2008-11589 (vigencia 2008-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Duración del mandato.",
+          "nota": "Ref. BOE-A-2008-11589 (vigencia 2008-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Órganos del Consejo Gallego de Relaciones Laborales.",
+          "nota": "Ref. BOE-A-2008-11589 (vigencia 2008-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. El Pleno.",
+          "nota": "Ref. BOE-A-2008-11589 (vigencia 2008-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. La Comisión Permanente.",
+          "nota": "Ref. BOE-A-2008-11589 (vigencia 2008-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. La presidenta o presidente.",
+          "nota": "Ref. BOE-A-2008-11589 (vigencia 2008-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. La secretaria o secretario.",
+          "nota": "Ref. BOE-A-2008-11589 (vigencia 2008-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Comisiones de trabajo.",
+          "nota": "Ref. BOE-A-2008-11589 (vigencia 2008-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Observatorio Gallego para la Negociación Colectiva.",
+          "nota": "Ref. BOE-A-2008-11589 (vigencia 2008-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Asesoramiento técnico.",
+          "nota": "Ref. BOE-A-2008-11589 (vigencia 2008-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Personal del Consejo Gallego de Relaciones Laborales.",
+          "nota": "Ref. BOE-A-2008-11589 (vigencia 2008-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Financiación, control y contabilidad.",
+          "nota": "Ref. BOE-A-2008-11589 (vigencia 2008-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Contratación.",
+          "nota": "Ref. BOE-A-2008-11589 (vigencia 2008-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Patrimonio.",
+          "nota": "Ref. BOE-A-2008-11589 (vigencia 2008-07-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2008"
+      ]
+    },
+    "BOE-A-2008-11590": {
+      "idBoe": "BOE-A-2008-11590",
+      "titulo": "Ley 7/2008, de 13 de junio, de reconocimiento de la Universitat Internacional Valenciana.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20080613",
+      "fechaPublicacion": "20080709",
+      "fechaActualizacionBoe": "20251219T114550Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080620",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-vc/l/2008/06/13/7",
+      "indiceScript": "leyes/BOE-A-2008-11590/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 6,
+      "totalBloques": 1,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 6,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Reconocimiento de la Universitat Internacional Valenciana.",
+          "nota": "Se modifican los apartados 2 y 4 por el art. 98 de la Ley 7/2023, de 26 de diciembre. Ref. BOE-A-2024-2666",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Enseñanzas y organización.",
+          "nota": "Se modifica el apartado 2 por el art. 98 de la Ley 7/2023, de 26 de diciembre. Ref. BOE-A-2024-2666",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Implantación e impartición de enseñanzas.",
+          "nota": "Ref. BOE-A-2008-11590 (vigencia 2008-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Evaluación y control de la Universitat Internacional Valenciana.",
+          "nota": "Ref. BOE-A-2008-11590 (vigencia 2008-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Normas de organización y funcionamiento de la Universitat Internacional Valenciana.",
+          "nota": "Ref. BOE-A-2008-11590 (vigencia 2008-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Financiación de la Universitat Internacional Valenciana.",
+          "nota": "Se modifica por el art. 98 de la Ley 7/2023, de 26 de diciembre. Ref. BOE-A-2024-2666",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "7/2008"
+      ]
+    },
+    "BOE-A-2008-10330": {
+      "idBoe": "BOE-A-2008-10330",
+      "titulo": "Ley 4/2008, de 15 de mayo, de creación del Colegio Profesional de Técnicos Superiores Sanitarios de la Comunitat Valenciana.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20080515",
+      "fechaPublicacion": "20080617",
+      "fechaActualizacionBoe": "20251219T114545Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080523",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-vc/l/2008/05/15/4",
+      "indiceScript": "leyes/BOE-A-2008-10330/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación.",
+          "nota": "Ref. BOE-A-2008-10330 (vigencia 2008-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2008-10330 (vigencia 2008-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito personal.",
+          "nota": "Ref. BOE-A-2008-10330 (vigencia 2008-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Normativa reguladora.",
+          "nota": "Ref. BOE-A-2008-10330 (vigencia 2008-05-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Relaciones con la Administración.",
+          "nota": "Ref. BOE-A-2008-10330 (vigencia 2008-05-23)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2008"
+      ]
+    },
+    "BOE-A-2008-10055": {
+      "idBoe": "BOE-A-2008-10055",
+      "titulo": "Ley 6/2008, de 13 de mayo, del Consejo Nacional de la Cultura y de las Artes.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20080513",
+      "fechaPublicacion": "20080612",
+      "fechaActualizacionBoe": "20251219T114544Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080522",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/l/2008/05/13/6",
+      "indiceScript": "leyes/BOE-A-2008-10055/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 18,
+      "totalBloques": 1,
+      "articulosConHistorial": 11,
+      "modificadosUltimaPasada": 18,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación y naturaleza jurídica.",
+          "nota": "Ref. BOE-A-2008-10055 (vigencia 2008-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Sede social.",
+          "nota": "Ref. BOE-A-2008-10055 (vigencia 2008-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Objeto.",
+          "nota": "Se modifica por el art. 62 de la Ley 11/2011, de 29 de diciembre. Ref. BOE-A-2012-548.",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Funciones.",
+          "nota": "Se modifica por el art. 63 de la Ley 11/2011, de 29 de diciembre. Ref. BOE-A-2012-548.",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Órganos de gobierno.",
+          "nota": "Se modifica el apartado c) por el art. 181.1 de la Ley 5/2017, de 28 de marzo. Ref. BOE-A-2017-7353#a1-92",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Plenario.",
+          "nota": "Se modifican los apartados 2 y 3 por el art. 1 de la Ley 2/2019, de 20 de mayo. Ref. DOGC-f-2019-90491",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Presidencia y vicepresidencia.",
+          "nota": "Se modifica el epígrafe y el apartado 3 por el art. 181.2 y 3 de la Ley 5/2017, de 28 de marzo. Ref. BOE-A-2017-7353#a1-92",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Funcionamiento del Plenario.",
+          "nota": "Se modifican los apartados a) y c) por el art. 146.1 de la Ley 2/2014, de 27 de enero. Ref. BOE-A-2014-2999.",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Estatuto personal de los miembros del Plenario.",
+          "nota": "Se modifica por el art. 181.4 de la Ley 5/2017, de 28 de marzo. Ref. BOE-A-2017-7353#a1-92",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Inelegibilidad.",
+          "nota": "Ref. BOE-A-2008-10055 (vigencia 2008-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Cese.",
+          "nota": "Se añade el apartado 3 por el art. 2 de la Ley 2/2019, de 20 de mayo. Ref. DOGC-f-2019-90491",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Dirección.",
+          "nota": "Se modifica el apartado 2 por el art. 146.2 de la Ley 2/2014, de 27 de enero. Ref. BOE-A-2014-2999.",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Participación en los órganos de la Oficina de Apoyo a la Iniciativa Cultural.",
+          "nota": "Se modifica por el art. 66 de la Ley 11/2011, de 29 de diciembre. Ref. BOE-A-2012-548.",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Contrato programa.",
+          "nota": "Ref. BOE-A-2008-10055 (vigencia 2008-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Fondo de promoción y fomento de la creación artística y cultural.",
+          "nota": "Se deroga por el art. 67 de la Ley 11/2011, de 29 de diciembre. Ref. BOE-A-2012-548.",
+          "derogado": true
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Régimen económico-financiero.",
+          "nota": "Ref. BOE-A-2008-10055 (vigencia 2008-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Régimen de personal.",
+          "nota": "Ref. BOE-A-2008-10055 (vigencia 2008-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Régimen de control.",
+          "nota": "Ref. BOE-A-2008-10055 (vigencia 2008-05-22)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/2008"
+      ]
+    },
+    "BOE-A-2008-10057": {
+      "idBoe": "BOE-A-2008-10057",
+      "titulo": "Ley 2/2008, de 14 de mayo, de Reestructuración del Sector Público Empresarial de la Comunidad Autónoma de Aragón.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20080514",
+      "fechaPublicacion": "20080612",
+      "fechaActualizacionBoe": "20251219T114544Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080524",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ar/l/2008/05/14/2",
+      "indiceScript": "leyes/BOE-A-2008-10057/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 6,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 6,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la ley.",
+          "nota": "Ref. BOE-A-2008-10057 (vigencia 2008-05-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Títulos societarios autonómicos.",
+          "nota": "Ref. BOE-A-2008-10057 (vigencia 2008-05-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Corporación Empresarial Pública de Aragón.",
+          "nota": "Ref. BOE-A-2008-10057 (vigencia 2008-05-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Adquisición.",
+          "nota": "Ref. BOE-A-2008-10057 (vigencia 2008-05-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Sustitución.",
+          "nota": "Ref. BOE-A-2008-10057 (vigencia 2008-05-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Efectos de la reestructuración interna del sector empresarial de la Comunidad Autónoma de Aragón.",
+          "nota": "Ref. BOE-A-2008-10057 (vigencia 2008-05-24)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2008"
+      ]
+    },
+    "BOE-A-2008-10058": {
+      "idBoe": "BOE-A-2008-10058",
+      "titulo": "Ley 1/2008, de 22 de mayo, de creación de Entidades Públicas de la Junta de Extremadura.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20080522",
+      "fechaPublicacion": "20080612",
+      "fechaActualizacionBoe": "20251219T114544Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080527",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ex/l/2008/05/22/1",
+      "indiceScript": "leyes/BOE-A-2008-10058/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 29,
+      "totalBloques": 6,
+      "articulosConHistorial": 7,
+      "modificadosUltimaPasada": 29,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación, naturaleza, adscripción y sede.",
+          "nota": "Ref. BOE-A-2008-10058 (vigencia 2008-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Fines y funciones.",
+          "nota": "Ref. BOE-A-2008-10058 (vigencia 2008-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Órganos.",
+          "nota": "Ref. BOE-A-2008-10058 (vigencia 2008-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Otras normas específicas del régimen jurídico y organizativo del SEPAD.",
+          "nota": "Ref. BOE-A-2008-10058 (vigencia 2008-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Creación, naturaleza, adscripción y sede.",
+          "nota": "Ref. BOE-A-2008-10058 (vigencia 2008-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Fines.",
+          "nota": "Se modifica por el art. 19 de la Ley 7/2016, de 21 de julio. Ref. BOE-A-2016-7692#a1-11",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Organización.",
+          "nota": "Ref. BOE-A-2008-10058 (vigencia 2008-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Creación, naturaleza, adscripción y sede.",
+          "nota": "Ref. BOE-A-2008-10058 (vigencia 2008-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Fines.",
+          "nota": "Ref. BOE-A-2008-10058 (vigencia 2008-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Organización.",
+          "nota": "Ref. BOE-A-2008-10058 (vigencia 2008-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Creación, naturaleza, adscripción y sede.",
+          "nota": "Ref. BOE-A-2008-10058 (vigencia 2008-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Fines.",
+          "nota": "Se modifica por el art. 16.1 de la Ley 5/2022, de 25 de noviembre. Ref. BOE-A-2022-21019#a1-8",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Organización.",
+          "nota": "Se modifica por el art. 16.2 de la Ley 5/2022, de 25 de noviembre. Ref. BOE-A-2022-21019#a1-8",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Otras normas específicas del régimen jurídico y organizativo del Ente Público Extremeño de Servicios Educativos Complementarios.",
+          "nota": "Ref. BOE-A-2008-10058 (vigencia 2008-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Creación, naturaleza, adscripción y sede.",
+          "nota": "Se modifica el apartado 1 por la disposición final 1.1 de la Ley 3/2023, de 29 de marzo. Ref. BOE-A-2023-9097#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Fines.",
+          "nota": "Se modifica por la disposición final 1.2 de la Ley 3/2023, de 29 de marzo. Ref. BOE-A-2023-9097#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Organización.",
+          "nota": "Se modifica el apartado 2 por la disposición final 1.3 de la Ley 3/2023, de 29 de marzo. Ref. BOE-A-2023-9097#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Normas específicas.",
+          "nota": "Se modifican los apartados 3 y 4 por la disposición final 1.4 de la Ley 3/2023, de 29 de marzo. Ref. BOE-A-2023-9097#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2008-10058 (vigencia 2008-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Personal.",
+          "nota": "Ref. BOE-A-2008-10058 (vigencia 2008-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Régimen presupuestario.",
+          "nota": "Ref. BOE-A-2008-10058 (vigencia 2008-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Régimen económico-financiero.",
+          "nota": "Ref. BOE-A-2008-10058 (vigencia 2008-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Régimen jurídico-administrativo.",
+          "nota": "Ref. BOE-A-2008-10058 (vigencia 2008-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Contratación.",
+          "nota": "Ref. BOE-A-2008-10058 (vigencia 2008-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Régimen de responsabilidad patrimonial.",
+          "nota": "Ref. BOE-A-2008-10058 (vigencia 2008-05-27)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2008"
+      ]
+    },
+    "BOE-A-2008-10207": {
+      "idBoe": "BOE-A-2008-10207",
+      "titulo": "Ley 6/2008, de 22 de mayo, del Estatuto de los expresidentes del Parlamento de las Illes Balears.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20080522",
+      "fechaPublicacion": "20080614",
+      "fechaActualizacionBoe": "20251219T114543Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080525",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ib/l/2008/05/22/6",
+      "indiceScript": "leyes/BOE-A-2008-10207/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico",
+          "titulo": "Artículo único.",
+          "nota": "Se modifica el apartado 1 por la disposición adicional 7 de la Ley 1/2019, de 31 de enero. Ref. BOE-A-2019-2862#da-7",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/2008"
+      ]
+    },
+    "BOE-A-2008-9608": {
+      "idBoe": "BOE-A-2008-9608",
+      "titulo": "Ley 2/2008, de 6 de mayo, por la que se desarrolla la libre prestación de servicios de transporte marítimo de personas en aguas interiores de Galicia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20080506",
+      "fechaPublicacion": "20080604",
+      "fechaActualizacionBoe": "20251219T114540Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080812",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ga/l/2008/05/06/2",
+      "indiceScript": "leyes/BOE-A-2008-9608/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 9,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 9,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2008-9608 (vigencia 2008-08-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Creación del registro y obligatoriedad de la inscripción.",
+          "nota": "Ref. BOE-A-2008-9608 (vigencia 2008-08-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Concepto y clasificación de las infracciones.",
+          "nota": "Ref. BOE-A-2008-9608 (vigencia 2008-08-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Infracciones muy graves.",
+          "nota": "Ref. BOE-A-2008-9608 (vigencia 2008-08-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Infracciones graves.",
+          "nota": "Ref. BOE-A-2008-9608 (vigencia 2008-08-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Infracciones leves.",
+          "nota": "Ref. BOE-A-2008-9608 (vigencia 2008-08-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Sanciones.",
+          "nota": "Ref. BOE-A-2008-9608 (vigencia 2008-08-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Procedimiento sancionador.",
+          "nota": "Ref. BOE-A-2008-9608 (vigencia 2008-08-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Órganos competentes para sancionar.",
+          "nota": "Ref. BOE-A-2008-9608 (vigencia 2008-08-12)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2008"
+      ]
+    },
+    "BOE-A-2008-9686": {
+      "idBoe": "BOE-A-2008-9686",
+      "titulo": "Ley 4/2008, de 14 de mayo, de medidas urgentes para un desarrollo territorial sostenible en las Illes Balears.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20080514",
+      "fechaPublicacion": "20080605",
+      "fechaActualizacionBoe": "20251219T114540Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080518",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ib/l/2008/05/14/4",
+      "indiceScript": "leyes/BOE-A-2008-9686/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 13,
+      "totalBloques": 5,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 13,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Se derogan por la disposición derogatoria de la Ley autonómica 7/2012, de 13 de junio. Ref. BOE-A-2012-9374.",
+          "derogado": true
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Se derogan por la disposición derogatoria de la Ley autonómica 7/2012, de 13 de junio. Ref. BOE-A-2012-9374.",
+          "derogado": true
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Se derogan por la disposición derogatoria de la Ley autonómica 7/2012, de 13 de junio. Ref. BOE-A-2012-9374.",
+          "derogado": true
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4.",
+          "nota": "Se derogan por la disposición derogatoria de la Ley autonómica 7/2012, de 13 de junio. Ref. BOE-A-2012-9374.",
+          "derogado": true
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5.",
+          "nota": "Se derogan por la disposición derogatoria de la Ley autonómica 7/2012, de 13 de junio. Ref. BOE-A-2012-9374.",
+          "derogado": true
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6.",
+          "nota": "Se derogan por la disposición derogatoria de la Ley autonómica 7/2012, de 13 de junio. Ref. BOE-A-2012-9374.",
+          "derogado": true
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7.",
+          "nota": "Se derogan por la disposición derogatoria de la Ley autonómica 7/2012, de 13 de junio. Ref. BOE-A-2012-9374.",
+          "derogado": true
+        },
+        {
+          "slug": "art-7-bis",
+          "titulo": "Artículo 7 bis. Suspensión de tramitaciones y licencias derivadas del planeamiento",
+          "nota": "Se deroga por la disposición derogatoria única.1.e) de la Ley 2/2014, de 25 de marzo. Ref. BOE-A-2014-6438.",
+          "derogado": true
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Regulación de las declaraciones de interés general para las instalaciones de campos de golf.",
+          "nota": "Se deroga por la disposición derogatoria de la Ley autonómica 7/2012, de 13 de junio. Ref. BOE-A-2012-9374.",
+          "derogado": true
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Modificaciones del ámbito de algunas áreas de especial protección.",
+          "nota": "Ref. BOE-A-2008-9686 (vigencia 2008-05-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Modificación de la disposición adicional quinta.",
+          "nota": "Ref. BOE-A-2008-9686 (vigencia 2008-05-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Equipamiento sanitario supramunicipal para la construcción del hospital de referencia de las Illes Balears.",
+          "nota": "Se deroga por la disposición derogatoria del Decreto-ley 3/2014, de 5 de diciembre. Ref. BOE-A-2015-1062.",
+          "derogado": true
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Modificación de la Ley 2/2006, de 10 de marzo.",
+          "nota": "Ref. BOE-A-2008-9686 (vigencia 2008-05-18)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2008"
+      ]
+    },
+    "BOE-A-2008-9292": {
+      "idBoe": "BOE-A-2008-9292",
+      "titulo": "Ley 3/2008, de 23 de abril, del ejercicio de las profesiones del deporte.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20080423",
+      "fechaPublicacion": "20080530",
+      "fechaActualizacionBoe": "20251219T114539Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080509",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/l/2008/04/23/3",
+      "indiceScript": "leyes/BOE-A-2008-9292/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 17,
+      "totalBloques": 1,
+      "articulosConHistorial": 6,
+      "modificadosUltimaPasada": 17,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Se modifica el apartado 5 por el art. 1 de la Ley 7/2015, de 14 de mayo. Ref. BOE-A-2015-6015.",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Profesiones propias del deporte y ámbito funcional general.",
+          "nota": "Se modifican los apartados 1, 2, 6 y se añade el apartado 1. bis por el art. 2 de la Ley 7/2015, de 14 de mayo. Ref. BOE-A-2015-6015.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Los profesores de educación física.",
+          "nota": "Ref. BOE-A-2008-9292 (vigencia 2008-05-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Los animadores o monitores deportivos profesionales.",
+          "nota": "Ref. BOE-A-2008-9292 (vigencia 2008-05-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Los entrenadores profesionales.",
+          "nota": "Ref. BOE-A-2008-9292 (vigencia 2008-05-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Los directores deportivos.",
+          "nota": "Ref. BOE-A-2008-9292 (vigencia 2008-05-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6-bis",
+          "titulo": "Artículo 6 bis. Acreditación de la formación para el ejercicio profesional.",
+          "nota": "Se añade por el art. 3 de la Ley 7/2015, de 14 de mayo. Ref. BOE-A-2015-6015.",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Reserva de denominaciones.",
+          "nota": "Ref. BOE-A-2008-9292 (vigencia 2008-05-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Inscripción en el Registro Oficial de Profesionales del Deporte de Cataluña y colegiación profesional.",
+          "nota": "Se declara la inconsitucionalidad y nulidad del apartado 6, en la redacción dada por el art. 4 de la Ley 7/2015, de 14 de mayo, por Sentencia 102/2017, de 20 de julio. Ref. BOE-A-2017-9661",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Principios y deberes en el ejercicio profesional.",
+          "nota": "Se modifica el apartado 1 por el art. 5 de la Ley 7/2015, de 14 de mayo. Ref. BOE-A-2015-6015.",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Ejercicio de las profesiones por medio de sociedades profesionales.",
+          "nota": "Ref. BOE-A-2008-9292 (vigencia 2008-05-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Seguro de responsabilidad civil.",
+          "nota": "Se modifica el apartado 1 por el art. 41 de la Ley 10/2011, de 29 de diciembre. Ref. BOE-A-2012-547.",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Otros requisitos.",
+          "nota": "Ref. BOE-A-2008-9292 (vigencia 2008-05-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Ejercicio de las profesiones sin el amparo de la ley.",
+          "nota": "Téngase en cuenta que se suspenden hasta el 1 de enero de 2017, los apartados 1, excepto las letras c) y d), y el apartado 3 en la redacción dada por la Ley 10/2011, de 29 de diciembre, por el art. único.1 del Decreto-ley 5/2014, de 9 de diciembre. Ref. BOE-A-2015-473.",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Marco normativo común.",
+          "nota": "Ref. BOE-A-2008-9292 (vigencia 2008-05-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Reconocimiento de titulaciones obtenidas en otros estados.",
+          "nota": "Ref. BOE-A-2008-9292 (vigencia 2008-05-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Comisión asesora de las profesiones del deporte.",
+          "nota": "Se deroga por el art. 222.1 de la Ley 5/2017, de 28 de marzo. Ref. BOE-A-2017-7353#a2-34",
+          "derogado": true
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2008"
+      ]
+    },
+    "BOE-A-2008-9294": {
+      "idBoe": "BOE-A-2008-9294",
+      "titulo": "Ley 5/2008, de 24 de abril, del derecho de las mujeres a erradicar la violencia machista.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20080424",
+      "fechaPublicacion": "20080530",
+      "fechaActualizacionBoe": "20251219T114539Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080509",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/l/2008/04/24/5",
+      "indiceScript": "leyes/BOE-A-2008-9294/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 93,
+      "totalBloques": 4,
+      "articulosConHistorial": 26,
+      "modificadosUltimaPasada": 93,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la Ley.",
+          "nota": "Ref. BOE-A-2008-9294 (vigencia 2008-05-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Garantía de los derechos de las mujeres.",
+          "nota": "Se modifica el apartado 2 por el art. 1 de la Ley 17/2020, de 22 de diciembre. Ref. BOE-A-2021-464#a1",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Se modifica por el art. 2 de la Ley 17/2020, de 22 de diciembre. Ref. BOE-A-2021-464#a2",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Formas de violencia machista.",
+          "nota": "Se modifica por el art. 3 de la Ley 17/2020, de 22 de diciembre. Ref. BOE-A-2021-464#a3",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Ámbitos de la violencia machista.",
+          "nota": "Se modifica por el art. 4 de la Ley 17/2020, de 22 de diciembre. Ref. BOE-A-2021-464#a4",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Finalidades.",
+          "nota": "Se modifica por el art. 5 de la Ley 17/2020, de 22 de diciembre. Ref. BOE-A-2021-464#a5",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Principios orientadores en las intervenciones de los poderes públicos.",
+          "nota": "Se modifica por el art. 6 de la Ley 17/2020, de 22 de diciembre. Ref. BOE-A-2021-464#a6",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Fomento, alcance y difusión de la investigación.",
+          "nota": "Se añade el apartado 5 por el art. 7 de la Ley 17/2020, de 22 de diciembre. Ref. BOE-A-2021-464#a7",
+          "derogado": false
+        },
+        {
+          "slug": "art-8-bis",
+          "titulo": "Artículo 8 bis. Investigación en violencia machista digital.",
+          "nota": "Se añade por el art. 8 de la Ley 17/2020, de 22 de diciembre. Ref. BOE-A-2021-464#a8",
+          "derogado": false
+        },
+        {
+          "slug": "art-8-ter",
+          "titulo": "Artículo 8 ter. Investigación y debate público sobre la violencia machista en la vida política.",
+          "nota": "Se añade por el art. 9 de la Ley 17/2020, de 22 de diciembre. Ref. BOE-A-2021-464#a9",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Actuaciones de información y sensibilización social.",
+          "nota": "Se añade el apartado 6 por el art. 10 de la Ley 17/2020, de 22 de diciembre. Ref. BOE-A-2021-464#a1-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Actuaciones de las administraciones públicas.",
+          "nota": "Ref. BOE-A-2008-9294 (vigencia 2008-05-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Obligación de intervención y comunicación.",
+          "nota": "Ref. BOE-A-2008-9294 (vigencia 2008-05-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Coeducación.",
+          "nota": "Se añade el apartado 3 por el art. 11 de la Ley 17/2020, de 22 de diciembre. Ref. BOE-A-2021-464#a1-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Currículos educativos.",
+          "nota": "Ref. BOE-A-2008-9294 (vigencia 2008-05-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Supervisión de los libros de texto y otro material educativo.",
+          "nota": "Ref. BOE-A-2008-9294 (vigencia 2008-05-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Formación y capacitación del profesorado.",
+          "nota": "Se añade el apartado 3 por el art. 12 de la Ley 17/2020, de 22 de diciembre. Ref. BOE-A-2021-464#a1-4",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Análisis e interpretación de la cultura de la violencia.",
+          "nota": "Ref. BOE-A-2008-9294 (vigencia 2008-05-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Ámbito de la enseñanza universitaria.",
+          "nota": "Se modifica por el art. 13 de la Ley 17/2020, de 22 de diciembre. Ref. BOE-A-2021-464#a1-5",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Programas de formación específica sobre la violencia machista.",
+          "nota": "Ref. BOE-A-2008-9294 (vigencia 2008-05-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Formación de profesionales.",
+          "nota": "Se modifica por el art. 14 de la Ley 17/2020, de 22 de diciembre. Ref. BOE-A-2021-464#a1-6",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Atribuciones del Consejo del Audiovisual de Cataluña.",
+          "nota": "Ref. BOE-A-2008-9294 (vigencia 2008-05-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Protocolos de los medios de comunicación.",
+          "nota": "Ref. BOE-A-2008-9294 (vigencia 2008-05-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Contenidos y publicidad con relación a la violencia machista.",
+          "nota": "Ref. BOE-A-2008-9294 (vigencia 2008-05-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Tratamiento de la información.",
+          "nota": "Ref. BOE-A-2008-9294 (vigencia 2008-05-09)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2008"
+      ]
+    },
+    "BOE-A-2008-8907": {
+      "idBoe": "BOE-A-2008-8907",
+      "titulo": "Ley 1/2008, de 17 de abril, de creación del Colegio Profesional de Detectives Privados y Privadas de Galicia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20080417",
+      "fechaPublicacion": "20080523",
+      "fechaActualizacionBoe": "20251219T114537Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080518",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ga/l/2008/04/17/1",
+      "indiceScript": "leyes/BOE-A-2008-8907/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2008-8907 (vigencia 2008-05-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2008-8907 (vigencia 2008-05-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito personal.",
+          "nota": "Ref. BOE-A-2008-8907 (vigencia 2008-05-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Obligatoriedad de la colegiación.",
+          "nota": "Se declara inconstitucional y nulo el segundo párrafo por Sentencia del TC 62/2017, de 25 de mayo. Ref. BOE-A-2017-7638",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Del uso del gallego en las comunicaciones.",
+          "nota": "Ref. BOE-A-2008-8907 (vigencia 2008-05-18)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2008"
+      ]
+    },
+    "BOE-A-2008-8846": {
+      "idBoe": "BOE-A-2008-8846",
+      "titulo": "Ley 1/2008, de 17 de abril, de Garantías de Suministro de Medicamentos.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20080417",
+      "fechaPublicacion": "20080522",
+      "fechaActualizacionBoe": "20251219T114536Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080514",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-vc/l/2008/04/17/1",
+      "indiceScript": "leyes/BOE-A-2008-8846/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 10,
+      "totalBloques": 4,
+      "articulosConHistorial": 9,
+      "modificadosUltimaPasada": 10,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito.",
+          "nota": "Se modifica el apartado 1 por el art. 131 de la Ley 7/2021, de 29 de diciembre. Ref. BOE-A-2022-1018",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Continuidad en el servicio.",
+          "nota": "Se suprime por el art. 131 de la Ley 7/2021, de 29 de diciembre. Ref. BOE-A-2022-1018",
+          "derogado": true
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Declaración de situación de «suministro insuficiente».",
+          "nota": "Se modifica el apartado 1 por el art. 131 de la Ley 7/2021, de 29 de diciembre. Ref. BOE-A-2022-1018",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Sistema operativo de alerta de suministro de medicamentos.",
+          "nota": "Se suprime por el art. 131 de la Ley 7/2021, de 29 de diciembre. Ref. BOE-A-2022-1018",
+          "derogado": true
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Comunicación de incidencias.",
+          "nota": "Se modifica por el art. 131 de la Ley 7/2021, de 29 de diciembre. Ref. BOE-A-2022-1018",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Oficinas de farmacia.",
+          "nota": "Se modifica por el art. 131 de la Ley 7/2021, de 29 de diciembre. Ref. BOE-A-2022-1018",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Almacenes mayoristas de distribución.",
+          "nota": "Se modifica por el art. 131 de la Ley 7/2021, de 29 de diciembre. Ref. BOE-A-2022-1018",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Infracciones.",
+          "nota": "Se modifica por el art. 131 de la Ley 7/2021, de 29 de diciembre. Ref. BOE-A-2022-1018",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Sanciones.",
+          "nota": "Se modifica por el art. 131 de la Ley 7/2021, de 29 de diciembre. Ref. BOE-A-2022-1018",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10.",
+          "nota": "Ref. BOE-A-2008-8846 (vigencia 2008-05-14)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2008"
+      ]
+    },
+    "BOE-A-2008-8847": {
+      "idBoe": "BOE-A-2008-8847",
+      "titulo": "Ley 2/2008, de 17 de abril, del Sistema Valenciano de Títulos y Acreditaciones de Educación Superior.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20080417",
+      "fechaPublicacion": "20080522",
+      "fechaActualizacionBoe": "20251219T114536Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080425",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-vc/l/2008/04/17/2",
+      "indiceScript": "leyes/BOE-A-2008-8847/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 6,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 6,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la ley.",
+          "nota": "Ref. BOE-A-2008-8847 (vigencia 2008-04-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. El Sistema Valenciano de Títulos y Acreditaciones de Educación Superior.",
+          "nota": "Ref. BOE-A-2008-8847 (vigencia 2008-04-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Validez de los títulos y diplomas propios de las universidades, reconocidos por la Generalitat.",
+          "nota": "Ref. BOE-A-2008-8847 (vigencia 2008-04-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Homologación de títulos con contenido equivalente a otros títulos oficiales expedidos por universidades extranjeras.",
+          "nota": "Ref. BOE-A-2008-8847 (vigencia 2008-04-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Acreditaciones de formación académico-profesional de diseño personal.",
+          "nota": "Ref. BOE-A-2008-8847 (vigencia 2008-04-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Certificaciones emitidas por Institutos de Investigación e Institutos Tecnológicos.",
+          "nota": "Ref. BOE-A-2008-8847 (vigencia 2008-04-25)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2008"
+      ]
+    },
+    "BOE-A-2008-5723": {
+      "idBoe": "BOE-A-2008-5723",
+      "titulo": "Ley 1/2008, de 22 de febrero, de creación del Colegio Profesional de Licenciados y Doctores en Ciencias Ambientales de las Illes Balears.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20080222",
+      "fechaPublicacion": "20080328",
+      "fechaActualizacionBoe": "20251219T114524Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080302",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ib/l/2008/02/22/1",
+      "indiceScript": "leyes/BOE-A-2008-5723/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2008-5723 (vigencia 2008-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Profesionales colegiados.",
+          "nota": "Ref. BOE-A-2008-5723 (vigencia 2008-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de actuación del Colegio Profesional.",
+          "nota": "Ref. BOE-A-2008-5723 (vigencia 2008-03-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Requisitos para el ejercicio de la profesión.",
+          "nota": "Ref. BOE-A-2008-5723 (vigencia 2008-03-02)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2008"
+      ]
+    },
+    "BOE-A-2008-3309": {
+      "idBoe": "BOE-A-2008-3309",
+      "titulo": "Ley 8/2007, de 29 de diciembre, de Medidas Tributarias de la Comunidad Autónoma de Aragón.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20071229",
+      "fechaPublicacion": "20080222",
+      "fechaActualizacionBoe": "20251219T114504Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ar/l/2007/12/29/8",
+      "indiceScript": "leyes/BOE-A-2008-3309/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 16,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 16,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Modificaciones relativas a las deducciones de la cuota íntegra autonómica del Impuesto sobre la Renta de las Personas Físicas.",
+          "nota": "Ref. BOE-A-2008-3309 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Modificaciones relativas al tipo impositivo del Impuesto sobre Transmisiones Patrimoniales y Actos Jurídicos Documentados.",
+          "nota": "Ref. BOE-A-2008-3309 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Modificaciones relativas a las reducciones por la adquisición mortis causa o ínter vivos de determinados bienes y derechos.",
+          "nota": "Ref. BOE-A-2008-3309 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Modificación relativa a la reducción en la base imponible del Impuesto sobre Sucesiones y Donaciones a favor del cónyuge y de los descendientes.",
+          "nota": "Ref. BOE-A-2008-3309 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Modificaciones relativas a los plazos de presentación de las autoliquidaciones en determinados tributos cedidos.",
+          "nota": "Ref. BOE-A-2008-3309 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Modificación relativa al procedimiento de tasación pericial contradictoria.",
+          "nota": "Ref. BOE-A-2008-3309 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Modificación relativa a los requisitos de acreditación de la presentación y el pago de determinados tributos cedidos.",
+          "nota": "Ref. BOE-A-2008-3309 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Modificación relativa a las obligaciones formales de los registradores de la propiedad y mercantiles.",
+          "nota": "Ref. BOE-A-2008-3309 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Modificación de la Tasa 05 por servicios en materia de ordenación de los transportes terrestres por carretera y sus actividades auxiliares y complementarias.",
+          "nota": "Ref. BOE-A-2008-3309 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Modificación de la Tasa 09 por servicios facultativos en materia de ordenación y defensa de las industrias forestales, agrarias y alimentarias.",
+          "nota": "Ref. BOE-A-2008-3309 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Modificación de la Tasa 15 por servicios de expedición de títulos académicos y profesionales.",
+          "nota": "Ref. BOE-A-2008-3309 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Modificación de la Tasa 26 por servicios de gestión de los cotos.",
+          "nota": "Ref. BOE-A-2008-3309 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Modificación de la Tasa 27 por acreditación de laboratorios de ensayo para el control de calidad de la edificación.",
+          "nota": "Ref. BOE-A-2008-3309 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Modificación de la Tasa 28 por prestación de servicios en materia de medio ambiente.",
+          "nota": "Ref. BOE-A-2008-3309 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Modificación relativa al método de estimación directa de la base imponible en el Impuesto sobre el daño medioambiental causado por la emisión de contaminantes a la atmósfera.",
+          "nota": "Ref. BOE-A-2008-3309 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Modificación relativa al método de estimación objetiva de la base imponible en el Impuesto sobre el daño medioambiental causado por la emisión de contaminantes a la atmósfera.",
+          "nota": "Ref. BOE-A-2008-3309 (vigencia 2008-01-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "8/2007"
+      ]
+    },
+    "BOE-A-2008-3180": {
+      "idBoe": "BOE-A-2008-3180",
+      "titulo": "Ley 23/2007, de 18 de diciembre, por la que se crea la Agencia Tributaria de Andalucía y se aprueban medidas fiscales.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20071218",
+      "fechaPublicacion": "20080221",
+      "fechaActualizacionBoe": "20251219T114503Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-an/l/2007/12/18/23",
+      "indiceScript": "leyes/BOE-A-2008-3180/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 32,
+      "totalBloques": 6,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 32,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación y naturaleza.",
+          "nota": "Ref. BOE-A-2008-3180 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Adscripción y control.",
+          "nota": "Ref. BOE-A-2008-3180 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Régimen jurídico.",
+          "nota": "Se modifica el apartado 2 por la disposición final 7.1 de la Ley 18/2011, de 23 de diciembre. Ref. BOE-A-2012-881",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Contrato de gestión y plan de acción anual.",
+          "nota": "Ref. BOE-A-2008-3180 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Organización y competencias de la Administración tributaria de la Junta de Andalucía.",
+          "nota": "Ref. BOE-A-2008-3180 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Funciones y competencias de la Agencia.",
+          "nota": "Ref. BOE-A-2008-3180 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Principios generales de organización y actuación de la Agencia.",
+          "nota": "Ref. BOE-A-2008-3180 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Oficina para la Defensa del Contribuyente.",
+          "nota": "Ref. BOE-A-2008-3180 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Ingreso de la recaudación de la Agencia en la Tesorería de la Comunidad Autónoma.",
+          "nota": "Ref. BOE-A-2008-3180 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Estructura.",
+          "nota": "Ref. BOE-A-2008-3180 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. La Presidencia.",
+          "nota": "Ref. BOE-A-2008-3180 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. La Vicepresidencia.",
+          "nota": "Ref. BOE-A-2008-3180 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. El Consejo Rector.",
+          "nota": "Ref. BOE-A-2008-3180 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. La Dirección.",
+          "nota": "Ref. BOE-A-2008-3180 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Comisión de Control.",
+          "nota": "Ref. BOE-A-2008-3180 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Personal de la Agencia.",
+          "nota": "Ref. BOE-A-2008-3180 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Procedimientos de selección.",
+          "nota": "Ref. BOE-A-2008-3180 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Personal directivo.",
+          "nota": "Ref. BOE-A-2008-3180 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Formación del personal.",
+          "nota": "Ref. BOE-A-2008-3180 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Procedimientos de provisión de puestos de trabajo.",
+          "nota": "Ref. BOE-A-2008-3180 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Ordenación de puestos de trabajo.",
+          "nota": "Ref. BOE-A-2008-3180 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Contratación.",
+          "nota": "Ref. BOE-A-2008-3180 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Patrimonio.",
+          "nota": "Ref. BOE-A-2008-3180 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Recursos económicos.",
+          "nota": "Ref. BOE-A-2008-3180 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Régimen presupuestario.",
+          "nota": "Se modifica por la disposición final 7.2 de la Ley 18/2011, de 23 de diciembre. Ref. BOE-A-2012-881",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "23/2007"
+      ]
+    },
+    "BOE-A-2008-2989": {
+      "idBoe": "BOE-A-2008-2989",
+      "titulo": "Ley 5/2007, de 17 de diciembre, de creación del Colegio Profesional de Dietistas-Nutricionistas de Aragón.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20071217",
+      "fechaPublicacion": "20080219",
+      "fechaActualizacionBoe": "20251219T114501Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ar/l/2007/12/17/5",
+      "indiceScript": "leyes/BOE-A-2008-2989/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 6,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 6,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Constitución y naturaleza jurídica.",
+          "nota": "Ref. BOE-A-2008-2989 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2008-2989 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito personal.",
+          "nota": "Ref. BOE-A-2008-2989 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Obligatoriedad de la colegiación.",
+          "nota": "Ref. BOE-A-2008-2989 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Normativa reguladora.",
+          "nota": "Ref. BOE-A-2008-2989 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Relaciones con la Administración.",
+          "nota": "Ref. BOE-A-2008-2989 (vigencia 2008-01-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2007"
+      ]
+    },
+    "BOE-A-2008-2990": {
+      "idBoe": "BOE-A-2008-2990",
+      "titulo": "Ley 6/2007, de 17 de diciembre, de creación del Colegio Profesional de Ortopédicos de Aragón.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20071217",
+      "fechaPublicacion": "20080219",
+      "fechaActualizacionBoe": "20251219T114501Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ar/l/2007/12/17/6",
+      "indiceScript": "leyes/BOE-A-2008-2990/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 6,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 6,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Constitución y naturaleza jurídica.",
+          "nota": "Ref. BOE-A-2008-2990 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2008-2990 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito personal.",
+          "nota": "Ref. BOE-A-2008-2990 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Obligatoriedad de la colegiación.",
+          "nota": "Ref. BOE-A-2008-2990 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Normativa reguladora.",
+          "nota": "Ref. BOE-A-2008-2990 (vigencia 2008-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Relaciones con la Administración.",
+          "nota": "Ref. BOE-A-2008-2990 (vigencia 2008-01-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/2007"
+      ]
+    },
+    "BOE-A-2008-2679": {
+      "idBoe": "BOE-A-2008-2679",
+      "titulo": "Ley 15/2007, de 13 de diciembre, de creación del Colegio Oficial de Ingenieras e Ingenieros Químicos de Galicia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20071213",
+      "fechaPublicacion": "20080215",
+      "fechaActualizacionBoe": "20251219T114500Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080113",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ga/l/2007/12/13/15",
+      "indiceScript": "leyes/BOE-A-2008-2679/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2008-2679 (vigencia 2008-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2008-2679 (vigencia 2008-01-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito personal.",
+          "nota": "Se declara inconstitucional y nulo el apartado 3 en la redacción dada por el art. 8 de la Ley 1/2010, de 11 de febrero, por Sentencia del TC 62/2017, de 25 de mayo. Ref. BOE-A-2017-7638",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Del uso del gallego en las comunicaciones.",
+          "nota": "Ref. BOE-A-2008-2679 (vigencia 2008-01-13)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "15/2007"
+      ]
+    },
+    "BOE-A-2008-2490": {
+      "idBoe": "BOE-A-2008-2490",
+      "titulo": "Ley 10/2007, de 26 de noviembre, de Protección del Origen y la Calidad de los Vinos de Andalucía.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20071126",
+      "fechaPublicacion": "20080213",
+      "fechaActualizacionBoe": "20251219T114457Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080317",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-an/l/2007/11/26/10",
+      "indiceScript": "leyes/BOE-A-2008-2490/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 53,
+      "totalBloques": 3,
+      "articulosConHistorial": 6,
+      "modificadosUltimaPasada": 53,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2008-2490 (vigencia 2008-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2008-2490 (vigencia 2008-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Información y promoción.",
+          "nota": "Ref. BOE-A-2008-2490 (vigencia 2008-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Aumento artificial de la graduación alcohólica.",
+          "nota": "Ref. BOE-A-2008-2490 (vigencia 2008-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Principios generales.",
+          "nota": "Ref. BOE-A-2008-2490 (vigencia 2008-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Niveles del sistema.",
+          "nota": "Ref. BOE-A-2008-2490 (vigencia 2008-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Normativa específica para cada nivel.",
+          "nota": "Ref. BOE-A-2008-2490 (vigencia 2008-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Caracterización de cada nivel de protección.",
+          "nota": "Ref. BOE-A-2008-2490 (vigencia 2008-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Superposición de niveles.",
+          "nota": "Ref. BOE-A-2008-2490 (vigencia 2008-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Titularidad, uso y gestión de los bienes protegidos.",
+          "nota": "Ref. BOE-A-2008-2490 (vigencia 2008-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Protección.",
+          "nota": "Se modifica el apartado 5 por la disposición final.1.1 de la Ley 2/2011, de 25 de marzo. Ref. BOE-A-2011-7405",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Vinos de mesa con derecho a la mención «vino de la tierra».",
+          "nota": "Ref. BOE-A-2008-2490 (vigencia 2008-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Vinos de calidad producidos en regiones determinadas.",
+          "nota": "Ref. BOE-A-2008-2490 (vigencia 2008-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Vinos de calidad con indicación geográfica.",
+          "nota": "Ref. BOE-A-2008-2490 (vigencia 2008-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Vinos con denominación de origen.",
+          "nota": "Ref. BOE-A-2008-2490 (vigencia 2008-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Vinos con denominación de origen calificada.",
+          "nota": "Ref. BOE-A-2008-2490 (vigencia 2008-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Vinos de pagos.",
+          "nota": "Ref. BOE-A-2008-2490 (vigencia 2008-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Órganos de gestión.",
+          "nota": "Ref. BOE-A-2008-2490 (vigencia 2008-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Gestión de dos o más vinos.",
+          "nota": "Ref. BOE-A-2008-2490 (vigencia 2008-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Estructura y funcionamiento.",
+          "nota": "Ref. BOE-A-2008-2490 (vigencia 2008-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Fines y funciones de los órganos de gestión.",
+          "nota": "Ref. BOE-A-2008-2490 (vigencia 2008-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Autorización.",
+          "nota": "Ref. BOE-A-2008-2490 (vigencia 2008-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Órganos de gestión de los vinos de calidad con indicación geográfica y de los vinos de pago.",
+          "nota": "Ref. BOE-A-2008-2490 (vigencia 2008-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Órganos de gestión de los vinos con denominación de origen y vinos con denominación de origen calificada.",
+          "nota": "Ref. BOE-A-2008-2490 (vigencia 2008-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Configuración de los Consejos Reguladores.",
+          "nota": "Ref. BOE-A-2008-2490 (vigencia 2008-03-17)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "10/2007"
       ]
     }
   }

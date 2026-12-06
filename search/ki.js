@@ -2529,6 +2529,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title5",
+      "art-78",
+      "Artículo 78. Comunicación de la información y control a"
     ]
   ],
   "kioto": [

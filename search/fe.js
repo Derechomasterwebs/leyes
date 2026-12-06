@@ -445,6 +445,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-22",
       "Artículo 22. Órganos competentes."
+    ],
+    [
+      "BOE-A-2008-15147",
+      "title1",
+      "articulo-primero-modificacion-parcial-de-la-ley-15-1997-de-2",
+      "Artículo primero. Modificación parcial de la Ley 15/199"
     ]
   ],
   "ferroviarias": [
@@ -4763,6 +4769,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-15",
       "Artículo 15. Principio de igualdad en la educación."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones de información y sensibilizació"
     ]
   ],
   "fermentacion": [
@@ -5137,6 +5149,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title1",
+      "art-4",
+      "Artículo 4. Aumento artificial de la graduación alcohól"
     ]
   ],
   "febrero": [
@@ -9409,6 +9433,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-38",
       "Artículo 38. Consejo Asesor de la Pesca en Aguas Contin"
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title3",
+      "art-45",
+      "Artículo 45. Federación de Cofradías."
     ]
   ],
   "federacion": [
@@ -15323,6 +15353,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-18",
       "Artículo 18. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2008-15147",
+      "title1",
+      "articulo-primero-modificacion-parcial-de-la-ley-15-1997-de-2",
+      "Artículo primero. Modificación parcial de la Ley 15/199"
     ]
   ],
   "feria": [
@@ -18105,6 +18141,54 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-65",
       "Artículo 65. Cultura."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title3",
+      "art-18",
+      "Artículo 18. Acceso al empleo."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title3",
+      "art-29",
+      "Artículo 29. Asociaciones y organizaciones."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title4",
+      "art-40",
+      "Artículo 40. Formas y manifestaciones de violencia mach"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de la violencia machista."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-32",
+      "Artículo 32. Contenido del derecho a la atención y la a"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-57",
+      "Artículo 57. Servicios de atención y acogimiento de urg"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-58",
+      "Artículo 58. Servicios de acogida y recuperación."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-59",
+      "Artículo 59. Servicios de acogida sustitutoria del hoga"
     ]
   ],
   "fedatario": [
@@ -22477,6 +22561,30 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-50",
       "Artículo 50. Fomento de la autorregulación de los medio"
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title6",
+      "art-46",
+      "Artículo 46. Participación de los sindicatos en la coop"
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title4",
+      "art-40",
+      "Artículo 40. Formas y manifestaciones de violencia mach"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de la violencia machista."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones de información y sensibilizació"
     ]
   ],
   "federativa": [
@@ -24397,6 +24505,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-28",
       "Artículo 28. Extinción de la responsabilidad."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title3",
+      "art-45",
+      "Artículo 45. Federación de Cofradías."
     ]
   ],
   "federativo": [
@@ -25265,6 +25379,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-49",
       "Artículo 49. Requisitos para el ejercicio de la caza."
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-7",
+      "Artículo 7. Reserva de denominaciones."
     ]
   ],
   "federados": [
@@ -26687,6 +26813,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto y formas de violencia de género."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title3",
+      "art-25",
+      "Artículo 25. Salud."
     ]
   ],
   "fehacientes": [
@@ -27447,6 +27579,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-4",
       "Artículo 4. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-15147",
+      "title1",
+      "articulo-segundo-modificacion-parcial-de-la-ley-16-1999-de-2",
+      "Artículo segundo. Modificación parcial de la Ley 16/199"
+    ],
+    [
+      "BOE-A-2008-3309",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificaciones relativas a los plazos de pr"
     ]
   ],
   "ferreas": [
@@ -33117,6 +33261,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-72",
       "Artículo 72. Actividades de montaña (B)."
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title2",
+      "art-20",
+      "Artículo 20. Responsabilidad de las asociaciones no ins"
     ]
   ],
   "fechando": [
@@ -33257,6 +33407,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios orientadores en las intervencion"
     ]
   ],
   "felina": [
@@ -34177,6 +34339,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-7",
       "Artículo 7. Funciones de los entes locales de Aragón."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios orientadores en las intervencion"
     ]
   ],
   "fenosa": [
@@ -35497,6 +35665,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-5",
       "Artículo 5. Formas y manifestaciones de la violencia de"
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title4",
+      "art-40",
+      "Artículo 40. Formas y manifestaciones de violencia mach"
     ]
   ],
   "federico": [
@@ -36463,6 +36637,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title9",
       "art-38",
       "Artículo 38. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-75",
+      "Artículo 75. Mutilaciones genitales femeninas."
     ]
   ],
   "ferrico": [
@@ -36985,6 +37165,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de la violencia machista."
     ]
   ],
   "fecam": [
@@ -37127,6 +37313,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2008-10058",
+      "title5",
+      "art-16",
+      "Artículo 16. Fines."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-52-bis",
+      "Artículo 52 bis. Gastos de sepelio, traslado o repatria"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title4",
+      "art-84",
+      "Artículo 84. Los programas de intervención integral con"
     ]
   ],
   "ferrovi": [
@@ -37855,6 +38059,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-8",
       "Artículo 8. Localización e identificación de víctimas."
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-9",
+      "Artículo 9. Principios y deberes en el ejercicio profes"
     ]
   ],
   "fenilcetonuria": [
@@ -37909,6 +38119,14 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-46",
       "Artículo 46. Salud y Género."
+    ]
+  ],
+  "fesion": [
+    [
+      "BOE-A-2008-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ]
 };

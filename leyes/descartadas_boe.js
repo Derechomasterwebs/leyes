@@ -3831,5 +3831,21 @@ window.BOE_DESCARTADAS = {
   "BOE-A-2009-9390": {
     "fechaAct": "20251219T120349Z",
     "motivo": "sin fecha informada"
+  },
+  "BOE-A-2008-19734": {
+    "fechaAct": "20251219T114640Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2008-14050": {
+    "fechaAct": "20251219T114603Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2008-6152": {
+    "fechaAct": "20251219T114526Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2008-4061": {
+    "fechaAct": "20251219T114509Z",
+    "motivo": "sin fecha informada"
   }
 };

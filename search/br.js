@@ -7311,6 +7311,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title2",
       "art-16",
       "Artículo 16. Servicios ocupacionales."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-61",
+      "Artículo 61. Trabajos de extinción."
     ]
   ],
   "brinden": [

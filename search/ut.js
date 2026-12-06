@@ -16229,6 +16229,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title5",
       "art-16",
       "Artículo 16. Fines y funciones de los órganos de gestió"
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-37",
+      "Artículo 37. Tramitación."
     ]
   ],
   "utensilios": [
@@ -16825,6 +16831,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-7",
       "Artículo 7. Medidas de conservación y gestión."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-18",
+      "Artículo 18. Artes de pesca."
     ]
   ],
   "utilizo": [
@@ -17561,6 +17573,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-9",
       "Artículo 9. Competencias básicas."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-59",
+      "Artículo 59. Necesidad de título habilitante."
     ]
   ],
   "utiliza": [
@@ -19171,6 +19189,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-36",
       "Artículo 36. Finalidad de la ordenación forestal."
+    ],
+    [
+      "BOE-A-2008-11793",
+      "title7",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "utilizable": [
@@ -19431,6 +19455,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-21",
       "Artículo 21. Centro de Coordinación Operativa de La Rio"
+    ],
+    [
+      "BOE-A-2008-15147",
+      "title1",
+      "articulo-segundo-modificacion-parcial-de-la-ley-16-1999-de-2",
+      "Artículo segundo. Modificación parcial de la Ley 16/199"
     ]
   ],
   "utilizaciones": [

@@ -37357,6 +37357,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-14",
       "Artículo 14. Valores mínimos de aislamiento y acondicio"
+    ],
+    [
+      "BOE-A-2008-10058",
+      "title4",
+      "art-12",
+      "Artículo 12. Fines."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-17",
+      "Artículo 17. Ámbito de la enseñanza universitaria."
     ]
   ],
   "audiovisuales": [
@@ -41045,6 +41057,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-31",
       "Artículo 31. Derechos de las empleadas públicas de las "
+    ],
+    [
+      "BOE-A-2008-10055",
+      "title1",
+      "art-11",
+      "Artículo 11. Cese."
     ]
   ],
   "ausentarse": [
@@ -43555,6 +43573,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-48",
       "Artículo 48. Personalidad jurídica y potestades."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-120",
+      "Artículo 120. Enajenación de títulos valores."
     ]
   ],
   "audioconferencias": [
@@ -64057,6 +64081,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Función docente."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-20",
+      "Artículo 20. Consumo."
     ]
   ],
   "autorizarla": [
@@ -69131,6 +69161,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-74",
       "Artículo 74. El capital social."
+    ],
+    [
+      "BOE-A-2008-12493",
+      "title2",
+      "art-13",
+      "Artículo 13. Modificación."
     ]
   ],
   "autorizare": [
@@ -70397,6 +70433,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-35",
+      "Artículo 35. Inventario de Árboles y Ejemplares Singula"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-69",
+      "Artículo 69. Recursos genéticos forestales."
     ]
   ],
   "autorizan": [
@@ -72417,6 +72465,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-69",
       "Artículo 69. Limitaciones generales."
+    ],
+    [
+      "BOE-A-2008-12584",
+      "title4",
+      "art-23",
+      "Artículo 23. Inversión de I+D+I."
     ]
   ],
   "autoevaluacion": [
@@ -72941,6 +72995,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title9",
       "art-149",
       "Artículo 149. Evaluación de los centros y de los servic"
+    ],
+    [
+      "BOE-A-2008-10058",
+      "title3",
+      "art-9",
+      "Artículo 9. Fines."
     ]
   ],
   "autosuficiencia": [
@@ -73327,6 +73387,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-49",
       "Artículo 49. Supuestos de concesión."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-44",
+      "Artículo 44. Emancipación juvenil."
     ]
   ],
   "automatizacion": [
@@ -76917,6 +76983,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-70",
       "Artículo 70. Créditos y programas de nueva creación."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title4",
+      "art-32",
+      "Artículo 32. Otros recursos materiales."
     ]
   ],
   "automaticidad": [
@@ -78915,6 +78987,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-65",
       "Artículo 65. Cultura."
+    ],
+    [
+      "BOE-A-2008-14194",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "autoliquidada": [
@@ -80991,6 +81069,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-7",
       "Artículo 7. Garantía de autenticidad."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios de actuación pública."
     ]
   ],
   "austria": [
@@ -82095,6 +82179,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-26",
       "Artículo 26. Pisos tutelados."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title4",
+      "art-48",
+      "Artículo 48. Dispositivos de atención urgente, de acogi"
     ]
   ],
   "autoproteccion": [
@@ -84935,6 +85025,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-66",
       "Artículo 66. Medios de comunicación social."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-21",
+      "Artículo 21. Protocolos de los medios de comunicación."
     ]
   ],
   "autoctonos": [
@@ -85417,6 +85513,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title10",
       "art-57",
       "Artículo 57. Infracciones menos graves."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title1",
+      "art-8",
+      "Artículo 8. Prioridades sectoriales."
     ]
   ],
   "automocion": [
@@ -94397,6 +94499,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Aplicación ex lege del plazo de resolución "
+    ],
+    [
+      "BOE-A-2008-10330",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "autocertificacion": [
@@ -95991,6 +96099,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-49",
       "Artículo 49. Prevención de la discriminación por razón "
+    ],
+    [
+      "BOE-A-2008-11588",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "autosostenida": [
@@ -101153,6 +101267,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-11",
       "Artículo 11. Derivación y seguimiento en las unidades d"
+    ],
+    [
+      "BOE-A-2008-10330",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "automaticen": [
@@ -101401,6 +101521,14 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-28",
       "Artículo 28. Zona de pesca controlada."
+    ]
+  ],
+  "autosostenido": [
+    [
+      "BOE-A-2008-12588",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ]
 };

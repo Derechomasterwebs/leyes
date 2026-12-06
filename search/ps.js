@@ -1581,6 +1581,30 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-19",
       "Artículo 19. Asistencia psicosocial de secuelas."
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title3",
+      "art-15",
+      "Artículo 15. Asistencia psicosocial por secuelas."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-4",
+      "Artículo 4. Formas de violencia machista."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-31",
+      "Artículo 31. Fuerzas y cuerpos de seguridad."
     ]
   ],
   "psicologica": [
@@ -3773,6 +3797,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-20",
       "Artículo 20. Requisitos para la autorización de centros"
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title3",
+      "art-16",
+      "Artículo 16. Asistencia psicopedagógica."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title4",
+      "art-46",
+      "Artículo 46. Protocolos de actuación."
     ]
   ],
   "psicologico": [
@@ -5505,6 +5541,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-34",
       "Artículo 34. Graduación."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title5",
+      "art-64",
+      "Artículo 64. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title5",
+      "art-65",
+      "Artículo 65. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de la violencia machista."
     ]
   ],
   "psiquicamente": [
@@ -7733,6 +7787,36 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2009-813",
+      "title1",
+      "art-6",
+      "Artículo 6. Sistema Sanitario."
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title1",
+      "art-4",
+      "Artículo 4. Tipos de asistencia."
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title1",
+      "art-6",
+      "Artículo 6. Solicitudes."
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title2",
+      "art-8",
+      "Artículo 8. Contenido de las indemnizaciones y reparaci"
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title2",
+      "art-9",
+      "Artículo 9. Daños físicos o psíquicos."
     ]
   ],
   "psicotecnicas": [
@@ -8459,6 +8543,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-81",
       "Artículo 81. Concepto."
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title3",
+      "art-16",
+      "Artículo 16. Asistencia psicopedagógica."
     ]
   ],
   "psicofisica": [
@@ -12567,6 +12657,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-6",
       "Artículo 6. De los recursos."
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title3",
+      "art-20",
+      "Artículo 20. Ayudas en el ámbito del empleo."
     ]
   ],
   "psicopedagogia": [
@@ -13915,6 +14011,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-99",
       "Artículo 99. Coordinación de las estructuras generales "
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title3",
+      "art-18",
+      "Artículo 18. Asistencia en el ámbito de la enseñanza."
     ]
   ],
   "psicoterapia": [
@@ -14365,6 +14467,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2008-8846",
+      "title4",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "psitacidas": [
@@ -15937,6 +16045,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-22",
       "Artículo 22. Prestación psicopedagógica."
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title3",
+      "art-16",
+      "Artículo 16. Asistencia psicopedagógica."
     ]
   ],
   "psicofisiologico": [

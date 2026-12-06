@@ -18543,6 +18543,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-34",
       "Artículo 34. Equipos y maquinaria."
+    ],
+    [
+      "BOE-A-2008-9686",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificaciones del ámbito de algunas áreas "
     ]
   ],
   "evita": [
@@ -19245,6 +19251,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-49",
       "Artículo 49. Selección."
+    ],
+    [
+      "BOE-A-2008-10055",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "evaluarse": [
@@ -21629,6 +21641,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-46",
+      "Artículo 46. Renta garantizada de ciudadanía, ayudas ec"
     ]
   ],
   "evacuados": [
@@ -22081,6 +22099,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-8",
       "Artículo 8. Funciones del director general o directora "
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title5",
+      "art-85",
+      "Artículo 85. Tramitación de concesiones y autorizacione"
     ]
   ],
   "evacuara": [
@@ -30565,6 +30589,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-24",
       "Artículo 24. Adaptación de los itinerarios peatonales."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title5",
+      "art-142",
+      "Artículo 142. Gestión de edificios administrativos."
     ]
   ],
   "evacue": [
@@ -33899,6 +33929,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "evisceracion": [
@@ -35251,6 +35287,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-19",
       "Artículo 19. Asistencia psicosocial de secuelas."
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title3",
+      "art-15",
+      "Artículo 15. Asistencia psicosocial por secuelas."
     ]
   ],
   "evolutiva": [
@@ -35415,6 +35457,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-34",
       "Artículo 34. Acciones y medidas principales."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title4",
+      "art-54",
+      "Artículo 54. Patrimonio arqueológico y paleontológico."
     ]
   ],
   "evitandose": [

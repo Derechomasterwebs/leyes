@@ -13313,6 +13313,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title4",
+      "art-58",
+      "Artículo 58. Obligación de comunicación y entrega de ha"
     ]
   ],
   "halle": [
@@ -15557,6 +15563,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-11",
       "Artículo 11. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title1",
+      "art-9",
+      "Artículo 9. Suspensión y ejecución de intervenciones."
     ]
   ],
   "hacerlo": [
@@ -31293,6 +31305,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-28",
       "Artículo 28. Actas de la Inspección del Juego."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title2",
+      "art-34",
+      "Artículo 34. Inscripción."
     ]
   ],
   "habilidades": [
@@ -42893,6 +42911,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-46",
       "Artículo 46. Infracciones y sus clases."
+    ],
+    [
+      "BOE-A-2008-11590",
+      "title1",
+      "art-2",
+      "Artículo 2. Enseñanzas y organización."
     ]
   ],
   "hallados": [
@@ -43261,6 +43285,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title4",
+      "art-58",
+      "Artículo 58. Obligación de comunicación y entrega de ha"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title7",
+      "art-74",
+      "Artículo 74. Infracciones graves."
     ]
   ],
   "habilitada": [
@@ -51791,6 +51827,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-13",
       "Artículo 13. Banco de datos de evaluación ambiental."
+    ],
+    [
+      "BOE-A-2008-11793",
+      "title4",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "habersela": [
@@ -55229,6 +55271,84 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-7",
       "Artículo 7. Solicitudes de financiación."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-88",
+      "Artículo 88. Contratos de obras en inmuebles de la Comu"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-2",
+      "Artículo 2. Garantía de los derechos de las mujeres."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-6",
+      "Artículo 6. Finalidades."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones de información y sensibilizació"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-30",
+      "Artículo 30. Contenido del derecho a la protección efec"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-35",
+      "Artículo 35. Acceso prioritario a las viviendas de prom"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-36",
+      "Artículo 36. Residencias públicas."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-38",
+      "Artículo 38. Derecho al empleo y la formación ocupacion"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-41",
+      "Artículo 41. Derecho a la atención jurídica."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-58",
+      "Artículo 58. Servicios de acogida y recuperación."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-59",
+      "Artículo 59. Servicios de acogida sustitutoria del hoga"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title4",
+      "art-85",
+      "Artículo 85. Protocolos para una intervención coordinad"
     ]
   ],
   "hayanse": [
@@ -64929,6 +65049,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-15",
       "Artículo 15. Limitaciones del derecho de acceso al ento"
+    ],
+    [
+      "BOE-A-2008-10055",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "hablantes": [
@@ -65297,6 +65423,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-3",
       "Artículo 3. Criterios para la valoración de la situació"
+    ],
+    [
+      "BOE-A-2008-3309",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificaciones relativas al tipo impositivo"
     ]
   ],
   "hacerles": [
@@ -68501,6 +68633,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-126",
       "Artículo 126. Bibliotecas escolares en los centros públ"
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-9",
+      "Artículo 9. Principios y deberes en el ejercicio profes"
     ]
   ],
   "hacerle": [
@@ -69321,6 +69459,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-41",
       "Artículo 41. Anillamiento y marcado de especies cinegét"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title4",
+      "art-55",
+      "Artículo 55. Clasificación de actuaciones arqueológicas"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title4",
+      "art-58",
+      "Artículo 58. Obligación de comunicación y entrega de ha"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title7",
+      "art-74",
+      "Artículo 74. Infracciones graves."
     ]
   ],
   "hablen": [
@@ -74261,6 +74417,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-48",
+      "Artículo 48. Desafectación."
     ]
   ],
   "hacemos": [

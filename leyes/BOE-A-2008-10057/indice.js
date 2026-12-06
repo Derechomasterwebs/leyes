@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2008-10057 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2008-10057"] = {
+  "idBoe": "BOE-A-2008-10057",
+  "titulo": "Ley 2/2008, de 14 de mayo, de Reestructuración del Sector Público Empresarial de la Comunidad Autónoma de Aragón.",
+  "rango": "Ley",
+  "ambito": "Autonómico",
+  "fechaDisposicion": "20080514",
+  "fechaPublicacion": "20080612",
+  "fechaVigencia": "20080524",
+  "fechaActualizacionBoe": "20251219T114544Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es-ar/l/2008/05/14/2",
+  "actualizadoLocal": "2026-12-06",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Objeto de la ley.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-10057/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Títulos societarios autonómicos.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-10057/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Corporación Empresarial Pública de Aragón.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-10057/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Adquisición.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-10057/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Sustitución.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-10057/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Efectos de la reestructuración interna del sector empresarial de la Comunidad Autónoma de Aragón.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-10057/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

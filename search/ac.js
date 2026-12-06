@@ -57161,6 +57161,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-3",
       "Artículo 3. Denominación."
+    ],
+    [
+      "BOE-A-2008-11590",
+      "title1",
+      "art-1",
+      "Artículo 1. Reconocimiento de la Universitat Internacio"
     ]
   ],
   "acreditadas": [
@@ -66695,6 +66701,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-33",
+      "Artículo 33. Identificación de las situaciones de viole"
     ]
   ],
   "acotado": [
@@ -67123,6 +67135,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-27",
       "Artículo 27. Información para la venta en primera trans"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-63",
+      "Artículo 63. Mantenimiento y restauración del carácter "
     ]
   ],
   "acondicionado": [
@@ -77983,6 +78001,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-7",
       "Artículo 7. Prevención."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones de información y sensibilizació"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-57",
+      "Artículo 57. Servicios de atención y acogimiento de urg"
     ]
   ],
   "activados": [
@@ -80895,6 +80925,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-18",
       "Artículo 18. Modificaciones de la Ley 10/2006, de 17 de"
+    ],
+    [
+      "BOE-A-2008-16664",
+      "title2",
+      "art-31",
+      "Artículo 31. Subvenciones concedidas directamente por l"
     ]
   ],
   "academicos": [
@@ -106637,6 +106673,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title6",
       "art-29",
       "Artículo 29. Facultades de inspección."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title5",
+      "art-60",
+      "Artículo 60. Facultades de inspección."
     ]
   ],
   "acusar": [
@@ -109527,6 +109569,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-11",
       "Artículo 11. Sesión informativa y designación del media"
+    ],
+    [
+      "BOE-A-2008-16664",
+      "title1",
+      "art-10",
+      "Artículo 10. Contenido de las resoluciones."
+    ],
+    [
+      "BOE-A-2008-16664",
+      "title2",
+      "art-26",
+      "Artículo 26. Aceptación por el beneficiario."
     ]
   ],
   "accederse": [
@@ -112511,6 +112565,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-24",
       "Artículo 24. Empresas de juegos de azar en los Centros "
+    ],
+    [
+      "BOE-A-2008-10057",
+      "title1",
+      "art-3",
+      "Artículo 3. Corporación Empresarial Pública de Aragón."
     ]
   ],
   "actualicen": [
@@ -118723,6 +118783,24 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title14",
       "art-129",
       "Artículo 129. Responsabilidad."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title1",
+      "art-7",
+      "Artículo 7. Órganos asesores e instituciones consultiva"
+    ],
+    [
+      "BOE-A-2008-12584",
+      "title2",
+      "art-9",
+      "Artículo 9. Composición del Consejo Asesor Regional de "
+    ],
+    [
+      "BOE-A-2008-12584",
+      "title2",
+      "art-14",
+      "Artículo 14. El Sistema Regional de Ciencia, Tecnología"
     ]
   ],
   "acuatico": [
@@ -142423,6 +142501,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-16",
       "Artículo 16. Sanidad, identificación y bienestar animal"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-31",
+      "Artículo 31. Fuerzas y cuerpos de seguridad."
     ]
   ],
   "aclaracion": [
@@ -149155,6 +149239,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-9",
       "Artículo 9. Mandato."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-44",
+      "Artículo 44. Infracciones leves."
     ]
   ],
   "accesorios": [
@@ -150467,6 +150557,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-9",
       "Artículo 9. Derechos de los profesionales de los servic"
+    ],
+    [
+      "BOE-A-2008-17894",
+      "title1",
+      "art-8",
+      "Artículo 8. Comisión Permanente."
     ]
   ],
   "acondicionamiento": [
@@ -154275,6 +154371,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title9",
       "art-149",
       "Artículo 149. Evaluación de los centros y de los servic"
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-6",
+      "Artículo 6. Niveles del sistema."
     ]
   ],
   "acabe": [
@@ -158557,6 +158659,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title10",
       "art-60",
       "Artículo 60. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-69",
+      "Artículo 69. Pérdida de la condición demanial."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-71",
+      "Artículo 71. Reservas demaniales."
     ]
   ],
   "acompanen": [
@@ -162669,6 +162783,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-3",
       "Artículo 3. Criterios por los que se determinará el car"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-47",
+      "Artículo 47. Prestación económica única por daños y sec"
     ]
   ],
   "accediere": [
@@ -163333,6 +163453,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-7",
       "Artículo 7. Absorciones y fusiones."
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title3",
+      "art-53",
+      "Artículo 53. Operaciones de liquidación."
     ]
   ],
   "acusacion": [
@@ -163917,6 +164043,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-30",
       "Artículo 30. Competencia para el ejercicio de la potest"
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title2",
+      "art-26",
+      "Artículo 26. Procedimiento disciplinario."
     ]
   ],
   "acusador": [
@@ -167553,6 +167685,36 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-29",
       "Artículo 29. Gabinete de Crisis de Salud Pública."
+    ],
+    [
+      "BOE-A-2008-14194",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-14194",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-14194",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones generales de la seguridad indus"
+    ],
+    [
+      "BOE-A-2008-14194",
+      "title2",
+      "art-7",
+      "Artículo 7. Planeamiento urbanístico y prevención de ri"
+    ],
+    [
+      "BOE-A-2008-14194",
+      "title2",
+      "art-8",
+      "Artículo 8. Riesgo industrial aceptable y condiciones d"
     ]
   ],
   "academia": [
@@ -173239,6 +173401,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-38",
       "Artículo 38. Acceso a los Cuerpos de policía local."
+    ],
+    [
+      "BOE-A-2008-16664",
+      "title2",
+      "art-16",
+      "Artículo 16. Convocatoria de subvenciones."
     ]
   ],
   "acumulen": [
@@ -174895,6 +175063,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-3",
       "Artículo 3. Competencias y funciones del Consejo Social"
+    ],
+    [
+      "BOE-A-2008-11793",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "accionarial": [
@@ -178925,6 +179099,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-46",
       "Artículo 46. Directrices de planificación de la acuicul"
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-4",
+      "Artículo 4. Los animadores o monitores deportivos profe"
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-6",
+      "Artículo 6. Los directores deportivos."
     ]
   ],
   "acondicionar": [
@@ -179535,6 +179721,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen del suelo rústico."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-116",
+      "Artículo 116. Enajenaciones a colindantes."
     ]
   ],
   "acaecidos": [
@@ -181873,6 +182065,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-19",
+      "Artículo 19. De las capturas."
     ]
   ],
   "acoplados": [
@@ -182087,6 +182285,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-63",
       "Artículo 63. Tipos de actividades."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-45",
+      "Artículo 45. Uso social y recreativo."
     ]
   ],
   "acondicionen": [
@@ -185367,6 +185571,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-54",
       "Artículo 54. Del aprovechamiento de pastos."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-112",
+      "Artículo 112. Infracciones leves."
     ]
   ],
   "acaecido": [
@@ -190751,6 +190961,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title7",
       "art-95-bis",
       "Artículo 95 bis. Comité Científico Gallego de la Pesca."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title5",
+      "art-143",
+      "Artículo 143. Gestión conjunta de los edificios."
     ]
   ],
   "acer": [
@@ -193157,6 +193373,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-89",
       "Artículo 89. Reestructuración del patrimonio empresaria"
+    ],
+    [
+      "BOE-A-2008-12490",
+      "title5",
+      "art-20",
+      "Artículo 20. Infracciones."
     ]
   ],
   "acoplarse": [
@@ -193501,6 +193723,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-8",
       "Artículo 8. Validez de la inscripción."
+    ],
+    [
+      "BOE-A-2008-14194",
+      "title4",
+      "art-25",
+      "Artículo 25. Operadores de la inspección en materia de "
     ]
   ],
   "actualice": [
@@ -194115,6 +194343,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-16",
       "Artículo 16. Modificación de la Ley de Cantabria 7/2001"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "acercamiento": [
@@ -194621,6 +194855,30 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-16",
       "Artículo 16. Educación para el desarrollo y sensibiliza"
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-21",
+      "Artículo 21. Cultura."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-27",
+      "Artículo 27. Ocio, tiempo libre y turismo."
+    ],
+    [
+      "BOE-A-2008-12584",
+      "title4",
+      "art-35",
+      "Artículo 35. Iniciativas de desarrollo local e innovaci"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title5",
+      "art-143",
+      "Artículo 143. Gestión conjunta de los edificios."
     ]
   ],
   "acepto": [
@@ -196391,6 +196649,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-5",
       "Artículo 5. El Consejo Regional del Patrimonio Cultural"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "acentos": [
@@ -198229,6 +198493,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-11",
       "Artículo 11. Variación de caudales circulantes."
+    ],
+    [
+      "BOE-A-2008-11793",
+      "title7",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "activara": [
@@ -203895,6 +204165,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-12",
       "Artículo 12. Funciones del Observatorio."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-24",
+      "Artículo 24. Sociedad de la información."
     ]
   ],
   "acondiciona": [
@@ -204125,6 +204401,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-103",
       "Artículo 103. Formas de venta."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-90",
+      "Artículo 90. Modos de adquirir."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-98",
+      "Artículo 98. Adquisición por usucapión, accesión u ocup"
     ]
   ],
   "acudiesen": [
@@ -205333,6 +205621,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title8",
       "art-91",
       "Artículo 91. Decomiso."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-105",
+      "Artículo 105. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title2",
+      "art-29",
+      "Artículo 29. Procedimiento de investigación."
     ]
   ],
   "acudiere": [
@@ -208637,6 +208937,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-11",
       "Artículo 11. Zonas habitadas."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title7",
+      "art-80",
+      "Artículo 80. Tipificación de las infracciones."
     ]
   ],
   "achique": [
@@ -208937,6 +209243,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-12",
       "Artículo 12. Actuaciones en el dominio público hidráuli"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-55",
+      "Artículo 55. Proyectos de restauración hidrológico-fore"
     ]
   ],
   "aconsejase": [
@@ -212415,6 +212727,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-19",
       "Artículo 19. Planificación farmacéutica."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-63",
+      "Artículo 63. Mantenimiento y restauración del carácter "
     ]
   ],
   "acaecen": [
@@ -213751,6 +214069,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-106",
       "Artículo 106. Prestación por gran invalidez."
+    ],
+    [
+      "BOE-A-2008-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "acceptable": [
@@ -216013,6 +216337,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-30",
       "Artículo 30."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title5",
+      "art-37",
+      "Artículo 37. Personal de la Administración pública de l"
     ]
   ],
   "acentejo": [
@@ -216815,6 +217145,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-6",
       "Artículo 6. Formas de violencia LGBTI-fóbica."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de la violencia machista."
     ]
   ],
   "activistas": [
@@ -217523,6 +217859,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title11",
       "art-124",
       "Artículo 124. Fondo de mejoras."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-42",
+      "Artículo 42. Fondo de mejoras."
     ]
   ],
   "aceitosas": [
@@ -218505,6 +218847,14 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ]
+  ],
+  "acuiturismo": [
+    [
+      "BOE-A-2008-12492",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ]
 };

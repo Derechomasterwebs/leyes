@@ -7059,6 +7059,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación de las Tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2008-9608",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "canarias": [
@@ -8563,6 +8569,36 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-38",
+      "Artículo 38. Instalaciones en bienes inmuebles de inter"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-42",
+      "Artículo 42. Entorno de los monumentos."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-43",
+      "Artículo 43. Instalaciones en los conjuntos históricos,"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title7",
+      "art-73",
+      "Artículo 73. Infracciones leves."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title7",
+      "art-74",
+      "Artículo 74. Infracciones graves."
     ]
   ],
   "canon": [
@@ -89855,6 +89891,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-4",
       "Artículo 4. Principios de simultaneidad y preferencia."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-58",
+      "Artículo 58. Prevención."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title5",
+      "art-74",
+      "Artículo 74. Extensión, policía y custodia forestal."
     ]
   ],
   "capitulos": [
@@ -91149,6 +91197,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-69",
+      "Artículo 69. Recursos genéticos forestales."
     ]
   ],
   "carentes": [
@@ -97873,6 +97927,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-36",
       "Artículo 36. Ocupación de espacios en edificios adminis"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-64",
+      "Artículo 64. Uso privativo."
     ]
   ],
   "canje": [
@@ -113575,6 +113635,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-12",
       "Artículo 12. El Consejo Asesor."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios orientadores en las intervencion"
     ]
   ],
   "catalunya": [
@@ -132647,6 +132713,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title8",
       "art-119",
       "Artículo 119. Créditos provisionales."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de monte."
     ]
   ],
   "calificaran": [
@@ -139149,6 +139221,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-64",
       "Artículo 64. Infracciones leves."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title7",
+      "art-81",
+      "Artículo 81. Calificación de las infracciones."
     ]
   ],
   "caracterizacion": [
@@ -144573,6 +144651,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-46",
       "Artículo 46. Integración de las actividades extractivas"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de monte."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-51",
+      "Artículo 51. Minas y canteras."
     ]
   ],
   "calles": [
@@ -145409,6 +145499,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-33",
       "Artículo 33. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cargaderos": [
@@ -151367,6 +151463,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-9",
       "Artículo 9. Funciones en materia de Juventud."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-45",
+      "Artículo 45. Uso social y recreativo."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-37",
+      "Artículo 37. Ocio y tiempo libre."
     ]
   ],
   "carpinteria": [
@@ -154253,6 +154361,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title14",
       "art-137",
       "Artículo 137. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title4",
+      "art-65",
+      "Artículo 65. Normalización."
     ]
   ],
   "carburantes": [
@@ -158855,6 +158969,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-38",
       "Artículo 38. Imputación de gastos de ejercicios anterio"
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-113",
+      "Artículo 113. Infracciones graves."
     ]
   ],
   "caduca": [
@@ -160603,6 +160723,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-14",
       "Artículo 14. Base imponible."
+    ],
+    [
+      "BOE-A-2008-14194",
+      "title4",
+      "art-37",
+      "Artículo 37. Autorización de los titulares de las estac"
     ]
   ],
   "cargada": [
@@ -162427,6 +162553,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-15",
       "Artículo 15. Limitaciones del derecho de acceso al ento"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-64",
+      "Artículo 64. Uso privativo."
     ]
   ],
   "cadiz": [
@@ -175101,6 +175233,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-14",
       "Artículo 14. Complemento por incapacidad temporal, emba"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title7",
+      "art-76",
+      "Artículo 76. Sanciones."
     ]
   ],
   "calificarian": [
@@ -181289,6 +181427,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Criterios por los que se determinará el car"
+    ],
+    [
+      "BOE-A-2008-11793",
+      "title2",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "caudal": [
@@ -185159,6 +185303,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-35",
       "Artículo 35. Igualdad de trato y de oportunidades en la"
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title3",
+      "art-31",
+      "Artículo 31. Dimensión educativa."
     ]
   ],
   "carbono": [
@@ -188785,6 +188935,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title8",
       "art-70",
       "Artículo 70. Procedimiento y efectos."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-39",
+      "Artículo 39. Supervisión administrativa de los aprovech"
     ]
   ],
   "campeonato": [
@@ -190951,6 +191107,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title8",
       "art-70",
       "Artículo 70. Procedimiento y efectos."
+    ],
+    [
+      "BOE-A-2008-15147",
+      "title1",
+      "articulo-segundo-modificacion-parcial-de-la-ley-16-1999-de-2",
+      "Artículo segundo. Modificación parcial de la Ley 16/199"
     ]
   ],
   "caducado": [
@@ -192439,6 +192601,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-62",
       "Artículo 62. Facultades del departamento competente en "
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title1",
+      "art-6",
+      "Artículo 6. Deberes de cooperación y colaboración."
     ]
   ],
   "catedraticas": [
@@ -192875,6 +193043,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
     ]
   ],
   "captaciones": [
@@ -194663,6 +194837,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-23",
       "Artículo 23. Causas de la descalificación de la mancomu"
+    ],
+    [
+      "BOE-A-2008-15147",
+      "title1",
+      "articulo-segundo-modificacion-parcial-de-la-ley-16-1999-de-2",
+      "Artículo segundo. Modificación parcial de la Ley 16/199"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-28",
+      "Artículo 28. Plan Forestal de Castilla-La Mancha."
     ]
   ],
   "causantes": [
@@ -197129,6 +197315,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-22",
       "Artículo 22. Tipificación y prescripción de infraccione"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title7",
+      "art-81",
+      "Artículo 81. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-4",
+      "Artículo 4. Formas de violencia machista."
     ]
   ],
   "calculadas": [
@@ -207773,6 +207971,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-65",
       "Artículo 65. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-15147",
+      "title1",
+      "articulo-segundo-modificacion-parcial-de-la-ley-16-1999-de-2",
+      "Artículo segundo. Modificación parcial de la Ley 16/199"
     ]
   ],
   "categoricamente": [
@@ -210179,6 +210383,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-104-bis",
       "Artículo 104 bis. Promoción de los servicios ecosistémi"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-38",
+      "Artículo 38. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-46",
+      "Artículo 46. Infracciones muy graves."
     ]
   ],
   "cajetilla": [
@@ -213215,6 +213431,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-59",
       "Artículo 59. Intervención de los ejemplares capturados "
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title3",
+      "art-62",
+      "Artículo 62. Medidas reglamentarias."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title5",
+      "art-90",
+      "Artículo 90. Limitaciones y prohibiciones."
     ]
   ],
   "caramelos": [
@@ -216177,6 +216405,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-7-bis",
       "Artículo 7 bis. Formación especializada."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title5",
+      "art-74",
+      "Artículo 74. Extensión, policía y custodia forestal."
     ]
   ],
   "catalogacion": [
@@ -218375,6 +218609,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title14",
       "art-140",
       "Artículo 140. Criterios de graduación."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-19",
+      "Artículo 19. De las capturas."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-109",
+      "Artículo 109. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-117",
+      "Artículo 117. Infracciones graves."
     ]
   ],
   "canalizados": [
@@ -218597,6 +218849,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-36",
       "Artículo 36. Concepto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-30",
+      "Artículo 30. Concursos de pesca."
     ]
   ],
   "calibrar": [
@@ -220035,6 +220293,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title4",
+      "art-55",
+      "Artículo 55. Clasificación de actuaciones arqueológicas"
     ]
   ],
   "calificadoras": [
@@ -224457,6 +224721,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-89",
       "Artículo 89. La señalización como medida de difusión de"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de monte."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title2",
+      "art-30",
+      "Artículo 30. Otras normas de la investigación."
     ]
   ],
   "castigo": [
@@ -226187,6 +226463,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-12",
       "Artículo 12. Clasificación y categorización de suelos c"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title1",
+      "art-3",
+      "Artículo 3. Bienes de interés cultural."
     ]
   ],
   "canamo": [
@@ -227089,6 +227371,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-68",
       "Artículo 68. Responsabilidad patrimonial por daños prod"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-4",
+      "Artículo 4. Formas de violencia machista."
     ]
   ],
   "cabria": [
@@ -230327,6 +230615,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title14",
       "art-137",
       "Artículo 137. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title3",
+      "art-52",
+      "Artículo 52. Concepto de puerto base."
     ]
   ],
   "caladeros": [
@@ -230581,6 +230881,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-74-bis",
       "Artículo 74 bis. Flota pesquera gallega en otras aguas."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-18",
+      "Artículo 18. Artes de pesca."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-117",
+      "Artículo 117. Infracciones graves."
     ]
   ],
   "caneros": [
@@ -231741,6 +232053,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-59",
       "Artículo 59."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-28",
+      "Artículo 28. Prohibiciones."
     ]
   ],
   "cautivos": [
@@ -234503,6 +234821,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-23",
       "Artículo 23. Salud en el trabajo."
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-9",
+      "Artículo 9. Principios y deberes en el ejercicio profes"
     ]
   ],
   "canjeados": [
@@ -236731,6 +237055,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-7",
       "Artículo 7. Medidas de conservación y gestión."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-117",
+      "Artículo 117. Infracciones graves."
     ]
   ],
   "cacea": [
@@ -237175,6 +237505,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-121",
+      "Artículo 121. Infracciones graves."
     ]
   ],
   "carro": [
@@ -237449,6 +237785,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-14",
       "Artículo 14. Establecimiento de líneas de interés estra"
+    ],
+    [
+      "BOE-A-2008-9686",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificaciones del ámbito de algunas áreas "
     ]
   ],
   "caladas": [
@@ -237797,6 +238139,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-14",
       "Artículo 14. Contrato-programa."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-30",
+      "Artículo 30. El Centro Regional de Información y Docume"
+    ],
+    [
+      "BOE-A-2008-12584",
+      "title2",
+      "art-8",
+      "Artículo 8. Consejo Asesor Regional de Ciencia, Tecnolo"
     ]
   ],
   "carretes": [
@@ -240303,6 +240657,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-41",
       "Artículo 41. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title1",
+      "art-6",
+      "Artículo 6. Deberes de cooperación y colaboración."
     ]
   ],
   "caudillo": [
@@ -242167,6 +242527,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title8",
       "art-93",
       "Artículo 93. Masas forestales sometidas a peligro de in"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title2",
+      "art-18",
+      "Artículo 18. Declaración de montes protectores."
     ]
   ],
   "careciesen": [
@@ -242267,6 +242633,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title14",
       "art-346",
       "Artículo 346."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title7",
+      "art-80",
+      "Artículo 80. Tipificación de las infracciones."
     ]
   ],
   "canoas": [
@@ -243809,6 +244181,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-24",
       "Artículo 24. Sanciones."
+    ],
+    [
+      "BOE-A-2008-8846",
+      "title3",
+      "art-9",
+      "Artículo 9. Sanciones."
     ]
   ],
   "castigadas": [
@@ -243997,6 +244375,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-55",
       "Artículo 55. Sanciones."
+    ],
+    [
+      "BOE-A-2008-12490",
+      "title5",
+      "art-21",
+      "Artículo 21. Sanciones."
     ]
   ],
   "cambiados": [
@@ -246499,6 +246883,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-24",
       "Artículo 24. Licencias y autorizaciones de pesca de rec"
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-30",
+      "Artículo 30. Concursos de pesca."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-112",
+      "Artículo 112. Infracciones leves."
     ]
   ],
   "causo": [
@@ -247375,6 +247771,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-34",
       "Artículo 34. Espacios Protegidos (P)."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-33",
+      "Artículo 33. Gestión de los montes catalogados, montes "
     ]
   ],
   "cabalgatas": [
@@ -248819,6 +249221,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title9",
       "art-102-bis",
       "Artículo 102 bis. Infracciones muy graves en materia de"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de la violencia machista."
     ]
   ],
   "caracterizarse": [
@@ -249009,6 +249417,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title8",
       "art-177",
       "Artículo 177. Adición de un anexo a la Ley 4/1998."
+    ],
+    [
+      "BOE-A-2008-9686",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificaciones del ámbito de algunas áreas "
     ]
   ],
   "calders": [
@@ -253103,6 +253517,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-17",
       "Artículo 17. Directrices Sectoriales de Equipamiento Co"
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cabana": [
@@ -254435,6 +254855,78 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-124",
       "Artículo 124. Obligación de restauración del monte daña"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title2",
+      "art-9",
+      "Artículo 9. Catálogo de Montes de Utilidad Pública."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title2",
+      "art-11",
+      "Artículo 11. Demanialidad prevalente."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title1",
+      "art-9",
+      "Artículo 9. Suspensión y ejecución de intervenciones."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title2",
+      "art-22",
+      "Artículo 22. Incoación del procedimiento de declaración"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title2",
+      "art-23",
+      "Artículo 23. Trámites preceptivos del procedimiento de "
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title2",
+      "art-24",
+      "Artículo 24. Contenido de la declaración de un bien cat"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title2",
+      "art-25",
+      "Artículo 25. Plazo de resolución del procedimiento de d"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title2",
+      "art-26",
+      "Artículo 26. Notificación y publicación de la resolució"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title2",
+      "art-27",
+      "Artículo 27. Inscripciones de los bienes catalogados po"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title2",
+      "art-28",
+      "Artículo 28. Procedimiento para dejar sin efecto o modi"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-50",
+      "Artículo 50. Autorización de intervenciones en bienes c"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title7",
+      "art-74",
+      "Artículo 74. Infracciones graves."
     ]
   ],
   "capte": [
@@ -259113,6 +259605,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title8",
       "art-177",
       "Artículo 177. Adición de un anexo a la Ley 4/1998."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-16",
+      "Artículo 16. Vinos con denominación de origen calificad"
     ]
   ],
   "cancelarlas": [
@@ -259683,6 +260181,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-66",
       "Artículo 66. Campamentos de turismo."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-40",
+      "Artículo 40. Definición."
     ]
   ],
   "catolico": [
@@ -259867,6 +260371,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines y medios."
+    ],
+    [
+      "BOE-A-2009-813",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
     ]
   ],
   "castanas": [
@@ -260813,6 +261323,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-60",
       "Artículo 60."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "calificarlo": [
@@ -262465,6 +262981,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-6",
       "Artículo 6. Prioridades geográficas."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title1",
+      "art-7",
+      "Artículo 7. Prioridades geográficas."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title2",
+      "art-13",
+      "Artículo 13. Acción humanitaria y ayuda de emergencia."
     ]
   ],
   "calatrava": [
@@ -264565,6 +265099,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-26",
       "Artículo 26. Deslinde y amojonamiento."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title2",
+      "art-14",
+      "Artículo 14. Deslinde de montes de titularidad pública."
     ]
   ],
   "castana": [
@@ -267215,6 +267755,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2008-9686",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificaciones del ámbito de algunas áreas "
     ]
   ],
   "calc": [
@@ -268485,6 +269031,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 2/2002, de 29 de abr"
+    ],
+    [
+      "BOE-A-2008-20584",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y naturaleza jurídica de la Agenci"
+    ],
+    [
+      "BOE-A-2008-20584",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2008-20584",
+      "title3",
+      "art-25",
+      "Artículo 25. Recursos económicos."
     ]
   ],
   "causaban": [
@@ -269183,6 +269747,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title2",
+      "art-14",
+      "Artículo 14. Deslinde de montes de titularidad pública."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-37",
+      "Artículo 37. Certificación forestal y compra responsabl"
     ]
   ],
   "casquillos": [
@@ -269407,6 +269983,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2008-13954",
+      "title2",
+      "art-3",
+      "Artículo 3. Plazos máximos de espera."
     ]
   ],
   "calificandolas": [
@@ -270155,6 +270737,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-41",
       "Artículo 41. Reconocimiento del papel y la relevancia d"
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title4",
+      "art-45",
+      "Artículo 45. Participación juvenil."
     ]
   ],
   "catalogue": [
@@ -272697,6 +273285,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-5",
       "Artículo 5. El Catálogo de Carreteras de la Comunidad A"
+    ],
+    [
+      "BOE-A-2008-12584",
+      "title2",
+      "art-13",
+      "Artículo 13. Funciones de la unidad de gestión del plan"
     ]
   ],
   "caminales": [
@@ -273023,6 +273617,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-10",
       "Artículo 10. Derecho al rechazo y a la retirada de una "
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "camente": [
@@ -273583,6 +274183,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "canalizadores": [
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-40",
+      "Artículo 40. Definición."
+    ]
+  ],
+  "canonge": [
+    [
+      "BOE-A-2008-9686",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificaciones del ámbito de algunas áreas "
+    ]
+  ],
+  "capacitadora": [
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-18",
+      "Artículo 18. Programas de formación específica sobre la"
     ]
   ]
 };

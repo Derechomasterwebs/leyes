@@ -721,6 +721,78 @@ window.BOE_SEARCH_SHARDS["rc"] = {
       "title3",
       "art-152",
       "Artículo 152. Pago del precio de los contratos."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title2",
+      "art-18",
+      "Artículo 18. Articulación de la cooperación internacion"
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title2",
+      "art-19",
+      "Artículo 19. Coordinación de la política de cooperación"
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title6",
+      "art-43",
+      "Artículo 43. Registro de Organizaciones No Gubernamenta"
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title6",
+      "art-48",
+      "Artículo 48. Los cooperantes."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title2",
+      "art-8",
+      "Artículo 8. Comisión de Coordinación de la Política de "
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title5",
+      "art-64",
+      "Artículo 64. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2008-12584",
+      "title2",
+      "art-10",
+      "Artículo 10. Funcionamiento."
+    ],
+    [
+      "BOE-A-2008-12584",
+      "title4",
+      "art-21",
+      "Artículo 21. Institutos de investigación."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title5",
+      "art-85",
+      "Artículo 85. Tramitación de concesiones y autorizacione"
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title5",
+      "art-86",
+      "Artículo 86. Resolución."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-108",
+      "Artículo 108. Sanciones principales."
     ]
   ],
   "rcxg": [

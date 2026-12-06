@@ -241,6 +241,12 @@ window.BOE_SEARCH_SHARDS["zu"] = {
       "title1",
       "art-3",
       "Artículo 3. Determinación de la cuota."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title1",
+      "art-3",
+      "Artículo 3. Información y promoción."
     ]
   ],
   "zumo": [

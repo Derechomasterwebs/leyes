@@ -12337,6 +12337,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-21",
       "Artículo 21. Concurrencia de declaraciones demaniales."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title2",
+      "art-11",
+      "Artículo 11. Demanialidad prevalente."
     ]
   ],
   "burunduky": [
@@ -13225,6 +13231,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-25",
+      "Artículo 25. Modalidades."
     ]
   ],
   "buceador": [
@@ -16343,6 +16355,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-45",
       "Artículo 45. Perspectiva de género en el Sistema Sanita"
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-19",
+      "Artículo 19. Salud."
     ]
   ],
   "built": [

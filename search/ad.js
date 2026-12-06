@@ -8167,6 +8167,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-12",
       "Artículo 12. Adscripciones compartidas."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-56",
+      "Artículo 56. Adscripciones simultáneas."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title5",
+      "art-150",
+      "Artículo 150. Facultades del órgano directivo que tenga"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title6",
+      "art-154",
+      "Artículo 154. Iniciativa de las administraciones para l"
     ]
   ],
   "administrativas": [
@@ -29595,6 +29613,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de monte."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de monte."
     ]
   ],
   "adscritos": [
@@ -44985,6 +45009,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-8-bis",
       "Artículo 8 bis. Inmersión, traslado y suelta de especie"
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title6",
+      "art-29",
+      "Artículo 29. Difusión del conocimiento sobre el terrori"
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title4",
+      "art-48",
+      "Artículo 48. Composición."
+    ],
+    [
+      "BOE-A-2008-12493",
+      "title2",
+      "art-6",
+      "Artículo 6. Perceptores."
     ]
   ],
   "admisible": [
@@ -53955,6 +53997,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-5",
       "Artículo 5. Requerimientos previos a la creación de los"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-4",
+      "Artículo 4. Clases de montes."
     ]
   ],
   "adquiridos": [
@@ -62103,6 +62151,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-72",
       "Artículo 72. Cambio de uso en los procedimientos de con"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-56",
+      "Artículo 56. Forestación de tierras agrarias."
+    ],
+    [
+      "BOE-A-2008-12527",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "adoptado": [
@@ -72199,6 +72259,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-26",
       "Artículo 26. Actuaciones de la administración."
+    ],
+    [
+      "BOE-A-2008-14194",
+      "title1",
+      "art-5",
+      "Artículo 5. Responsabilidad de los agentes."
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title3",
+      "art-20",
+      "Artículo 20. Ayudas en el ámbito del empleo."
     ]
   ],
   "adjudicara": [
@@ -80085,6 +80157,60 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title9",
       "art-17",
       "Artículo 17. Patrimonio."
+    ],
+    [
+      "BOE-A-2008-20584",
+      "title3",
+      "art-17",
+      "Artículo 17. La oferta pública de empleo."
+    ],
+    [
+      "BOE-A-2008-20584",
+      "title3",
+      "art-24",
+      "Artículo 24. Patrimonio."
+    ],
+    [
+      "BOE-A-2008-13683",
+      "title1",
+      "art-5",
+      "Artículo 5. Patrimonio."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title1",
+      "art-11",
+      "Artículo 11. Autonomía patrimonial de la Asamblea y otr"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-54",
+      "Artículo 54. Adscripción."
+    ],
+    [
+      "BOE-A-2008-11588",
+      "title4",
+      "art-18",
+      "Artículo 18. Patrimonio."
+    ],
+    [
+      "BOE-A-2008-10058",
+      "title1",
+      "art-3",
+      "Artículo 3. Órganos."
+    ],
+    [
+      "BOE-A-2008-10058",
+      "title6",
+      "art-19",
+      "Artículo 19. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2008-3180",
+      "title3",
+      "art-23",
+      "Artículo 23. Patrimonio."
     ]
   ],
   "adjudicador": [
@@ -83345,6 +83471,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-57",
       "Artículo 57. Adquisición de derechos relacionados con l"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-88",
+      "Artículo 88. Contratos de obras en inmuebles de la Comu"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-95",
+      "Artículo 95. Adquisición de edificios en construcción."
     ]
   ],
   "adscribe": [
@@ -88737,6 +88875,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-53",
       "Artículo 53. Aprovechamientos para uso propio de los ve"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-140",
+      "Artículo 140. Explotación por particulares."
     ]
   ],
   "aduanero": [
@@ -90891,6 +91035,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-11",
       "Artículo 11. Modificación de la Ley 5/2002, de 27 de ju"
+    ],
+    [
+      "BOE-A-2008-15147",
+      "title1",
+      "articulo-tercero-modificacion-parcial-de-la-ley-5-2002-de-27",
+      "Artículo tercero. Modificación parcial de la Ley 5/2002"
     ]
   ],
   "adquieren": [
@@ -103337,6 +103487,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-6",
       "Artículo 6. Zonas educativas."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-54",
+      "Artículo 54. Adscripción."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title7",
+      "art-168",
+      "Artículo 168. Tutela funcional de las sociedades mercan"
+    ],
+    [
+      "BOE-A-2008-11590",
+      "title1",
+      "art-2",
+      "Artículo 2. Enseñanzas y organización."
     ]
   ],
   "admitirse": [
@@ -110431,6 +110599,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-6",
       "Artículo 6. Prestaciones en materia de salud pública."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title4",
+      "art-63",
+      "Artículo 63. Instrumentos de la política de comercializ"
     ]
   ],
   "adoptare": [
@@ -121875,6 +122049,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-7",
       "Artículo 7. Información para la selección consciente de"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title2",
+      "art-20",
+      "Artículo 20. Control de las inscripciones."
     ]
   ],
   "admisibilidad": [
@@ -128603,6 +128783,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-11",
       "Artículo 11. Variación de caudales circulantes."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title1",
+      "art-6",
+      "Artículo 6. Deberes de cooperación y colaboración."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title5",
+      "art-147",
+      "Artículo 147. Objeto y contenido de los Programas y Pro"
     ]
   ],
   "administracionespublicas": [
@@ -132439,6 +132631,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-30",
       "Artículo 30. Limitaciones a la circulación."
+    ],
+    [
+      "BOE-A-2008-14194",
+      "title4",
+      "art-30",
+      "Artículo 30. Requisitos de los organismos de control."
+    ],
+    [
+      "BOE-A-2008-14194",
+      "title4",
+      "art-36",
+      "Artículo 36. Requisitos de los titulares de las estacio"
     ]
   ],
   "adultas": [
@@ -135097,6 +135301,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-57",
       "Artículo 57. Investigación de la conducta de personal d"
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title4",
+      "art-53",
+      "Artículo 53. Constitución y reconocimiento de Consejos "
     ]
   ],
   "adjuntado": [
@@ -138561,6 +138771,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-61",
       "Artículo 61. Duración, cese y vacantes."
+    ],
+    [
+      "BOE-A-2008-10330",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-45",
+      "Artículo 45. Infracciones graves."
     ]
   ],
   "advertidas": [
@@ -139979,6 +140201,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-18",
       "Artículo 18. Clasificación de las especies de peces y d"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-40",
+      "Artículo 40. Autorización de intervenciones sobre biene"
     ]
   ],
   "adolezcan": [
@@ -142603,6 +142831,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-15",
       "Artículo 15. La cooperativa en constitución."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-87",
+      "Artículo 87. Rendimientos del patrimonio y custodia de "
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-134",
+      "Artículo 134. Criterio de rentabilidad."
     ]
   ],
   "adjuntas": [
@@ -143517,6 +143757,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-9",
       "Artículo 9. Condiciones de la oferta."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-59",
+      "Artículo 59. Detección y obligación de aviso."
     ]
   ],
   "aducidas": [
@@ -147407,6 +147653,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-4",
       "Artículo 4. Fijación de usos religiosos en los planes d"
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title2",
+      "art-33",
+      "Artículo 33. Declaración."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-72",
+      "Artículo 72. Autorizaciones demaniales."
     ]
   ],
   "administradas": [
@@ -154899,6 +155157,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-85",
       "Artículo 85. Modificación de la Ley 5/1999, de 13 de ab"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios orientadores en las intervencion"
     ]
   ],
   "adictivo": [
@@ -156727,6 +156991,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-63",
       "Artículo 63. Responsabilidad de los miembros del órgano"
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title2",
+      "art-10",
+      "Artículo 10. Actividades económicas."
     ]
   ],
   "adjudicada": [
@@ -157939,6 +158209,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-12",
       "Artículo 12. Flexibilidad."
+    ],
+    [
+      "BOE-A-2008-12493",
+      "title3",
+      "art-37",
+      "Artículo 37. Contenido."
     ]
   ],
   "aditividad": [
@@ -159229,6 +159505,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-24",
       "Artículo 24. Actualización de la Cartera de Prestacione"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-137",
+      "Artículo 137. Contraprestación económica."
     ]
   ],
   "adaptandolas": [
@@ -161547,6 +161829,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-23",
       "Artículo 23. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-45",
+      "Artículo 45. Infracciones graves."
     ]
   ],
   "adelantado": [
@@ -163859,6 +164147,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-11",
       "Artículo 11. Determinación de las sanciones y decomiso."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-47",
+      "Artículo 47. Prestación económica única por daños y sec"
     ]
   ],
   "adeudara": [
@@ -164139,6 +164433,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-45",
       "Artículo 45. Responsabilidad por las infracciones."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-47",
+      "Artículo 47. Responsabilidad por las infracciones."
     ]
   ],
   "adelantos": [
@@ -166723,6 +167023,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-43",
       "Artículo 43. Criterios generales de intervención sobre "
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title7",
+      "art-69",
+      "Artículo 69. Reparación de los daños causados."
     ]
   ],
   "adicionadas": [
@@ -169825,6 +170131,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-7",
       "Artículo 7. La afectación y sus formas."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-46",
+      "Artículo 46. De la afectación presunta."
     ]
   ],
   "adscribieron": [

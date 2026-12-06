@@ -17325,6 +17325,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación de la Ley de Cantabria 2/2001,"
+    ],
+    [
+      "BOE-A-2008-15147",
+      "title1",
+      "articulo-segundo-modificacion-parcial-de-la-ley-16-1999-de-2",
+      "Artículo segundo. Modificación parcial de la Ley 16/199"
     ]
   ],
   "significar": [
@@ -17495,6 +17501,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-28",
       "Artículo 28. Modalidades de premios."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-7",
+      "Artículo 7. Normativa específica para cada nivel."
     ]
   ],
   "simulacion": [
@@ -36761,6 +36773,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-7",
       "Artículo 7. Licencia federativa."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias de las Administraciones."
     ]
   ],
   "sindicato": [
@@ -45395,6 +45413,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios de actuación de la Administració"
+    ],
+    [
+      "BOE-A-2008-20584",
+      "title1",
+      "art-8",
+      "Artículo 8. Principios generales de organización y actu"
+    ],
+    [
+      "BOE-A-2008-3180",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios generales de organización y actu"
     ]
   ],
   "siendole": [
@@ -48571,6 +48601,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-31",
       "Artículo 31. Aplicación de los principios generales de "
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title2",
+      "art-19",
+      "Artículo 19. Montes singulares."
+    ],
+    [
+      "BOE-A-2008-11793",
+      "title5",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "situa": [
@@ -54071,6 +54113,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-81",
       "Artículo 81. Símbolo distintivo."
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title5",
+      "art-23",
+      "Artículo 23. Memoria de las víctimas."
     ]
   ],
   "simple": [
@@ -56051,6 +56099,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-5",
       "Artículo 5. Reparación."
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title5",
+      "art-23",
+      "Artículo 23. Memoria de las víctimas."
     ]
   ],
   "siglos": [
@@ -60495,6 +60549,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-1",
       "Artículo 1. Texto Refundido de las disposiciones dictad"
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-11",
+      "Artículo 11. Protección."
     ]
   ],
   "simplificados": [
@@ -71603,6 +71663,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-13",
       "Artículo 13. Sistema de Información al Ciudadano."
+    ],
+    [
+      "BOE-A-2008-20584",
+      "title2",
+      "art-15",
+      "Artículo 15. Oficina para la Defensa del Contribuyente."
     ]
   ],
   "sintetizarse": [
@@ -72045,6 +72111,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-43",
       "Artículo 43. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-7",
+      "Artículo 7. Reserva de denominaciones."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-46",
+      "Artículo 46. Infracciones muy graves."
     ]
   ],
   "siembra": [
@@ -72755,6 +72833,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title8",
       "art-102",
       "Artículo 102. Prohibiciones."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de monte."
     ]
   ],
   "sillas": [
@@ -77123,6 +77207,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-22",
       "Artículo 22. Limitación de venta de bebidas alcohólicas"
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title3",
+      "art-52",
+      "Artículo 52. Liquidación."
     ]
   ],
   "sistematicamente": [
@@ -79471,6 +79561,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-23",
       "Artículo 23. La Red de Vigilancia Epidemiológica de Cas"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de la violencia machista."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios orientadores en las intervencion"
     ]
   ],
   "sientan": [
@@ -80937,6 +81039,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-30",
       "Artículo 30. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title2",
+      "art-13",
+      "Artículo 13. Acción humanitaria y ayuda de emergencia."
     ]
   ],
   "sintomas": [
@@ -84893,6 +85001,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-30",
       "Artículo 30. Modificación de la Ley 24/2003, de 26 de d"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-118",
+      "Artículo 118. Enajenación de bienes muebles."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title8",
+      "art-179",
+      "Artículo 179. Vía de apremio."
     ]
   ],
   "siguiere": [
@@ -85505,6 +85625,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-54",
       "Artículo 54. Supuesto de aplicación."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-56",
+      "Artículo 56. Adscripciones simultáneas."
     ]
   ],
   "sintesis": [
@@ -88813,6 +88939,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-10",
       "Artículo 10. Autoridad normativa."
+    ],
+    [
+      "BOE-A-2008-12584",
+      "title3",
+      "art-16",
+      "Artículo 16. Plan Regional de Ciencia, Tecnología e Inn"
     ]
   ],
   "sistematicas": [
@@ -89821,6 +89953,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-23",
       "Artículo 23. La Red de Vigilancia Epidemiológica de Cas"
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-19",
+      "Artículo 19. Salud."
     ]
   ],
   "sincronizacion": [
@@ -90811,6 +90949,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-11",
       "Artículo 11. Daños en las sedes de los partidos polític"
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title2",
+      "art-10",
+      "Artículo 10. Reparación por daños materiales."
     ]
   ],
   "simientes": [
@@ -92007,6 +92151,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-85",
       "Artículo 85. Órgano ambiental y órgano sustantivo."
+    ],
+    [
+      "BOE-A-2008-20584",
+      "title2",
+      "art-12",
+      "Artículo 12. Del Consejo Rector."
     ]
   ],
   "siguiera": [
@@ -92351,6 +92501,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-12",
       "Artículo 12. Daños en vehículos."
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title2",
+      "art-10",
+      "Artículo 10. Reparación por daños materiales."
     ]
   ],
   "sialp": [
@@ -94185,6 +94341,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title6",
+      "art-75",
+      "Artículo 75. Cooperativas, empresas e industrias forest"
     ]
   ],
   "silicatos": [
@@ -99113,6 +99275,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-117",
       "Artículo 117. Balance final."
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
     ]
   ],
   "silenciadores": [
@@ -99243,6 +99411,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-4",
       "Artículo 4. Principios de actuación."
+    ],
+    [
+      "BOE-A-2008-10058",
+      "title5",
+      "art-18",
+      "Artículo 18. Normas específicas."
     ]
   ],
   "sirviendoles": [
@@ -101411,6 +101585,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-79",
       "Artículo 79. De los instrumentos de ordenación o gestió"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-31",
+      "Artículo 31. Instrumentos de gestión forestal sostenibl"
     ]
   ],
   "sinergista": [
@@ -103823,6 +104003,14 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-34",
       "Artículo 34. Equipos y maquinaria."
+    ]
+  ],
+  "singularizador": [
+    [
+      "BOE-A-2008-11588",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ]
 };

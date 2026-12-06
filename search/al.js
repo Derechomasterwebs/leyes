@@ -17909,6 +17909,30 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-63",
       "Artículo 63. Igualdad en las políticas de inclusión soc"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-4",
+      "Artículo 4. Formas de violencia machista."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-49",
+      "Artículo 49. Fondo de garantía de pensiones y prestacio"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-50",
+      "Artículo 50. Derecho a obtener las prestaciones del Fon"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-51",
+      "Artículo 51. Compatibilidad de las prestaciones."
     ]
   ],
   "alejado": [
@@ -24741,6 +24765,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-57",
       "Artículo 57."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title1",
+      "art-8",
+      "Artículo 8. Deberes de los titulares de derechos reales"
+    ],
+    [
+      "BOE-A-2008-12490",
+      "title4",
+      "art-18",
+      "Artículo 18. Obsequios y donaciones a altos cargos."
     ]
   ],
   "alegado": [
@@ -35611,6 +35647,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-41",
       "Artículo 41. Movimiento de fondos."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-52",
+      "Artículo 52. Mutación demanial externa."
     ]
   ],
   "alegar": [
@@ -57471,6 +57513,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title14",
       "art-137",
       "Artículo 137. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-117",
+      "Artículo 117. Infracciones graves."
     ]
   ],
   "alzando": [
@@ -58991,6 +59039,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-126",
+      "Artículo 126. Cesiones gratuitas de bienes muebles."
     ]
   ],
   "alimentario": [
@@ -60625,6 +60679,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-21",
       "Artículo 21. Colección estable."
+    ],
+    [
+      "BOE-A-2008-16664",
+      "title1",
+      "art-13",
+      "Artículo 13. Incidencias posteriores a la concesión."
     ]
   ],
   "alojada": [
@@ -61097,6 +61157,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title8",
       "art-16",
       "Artículo 16. Recogida y atención de animales extraviado"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title2",
+      "art-17",
+      "Artículo 17. Contenido del Inventario del Patrimonio."
     ]
   ],
   "alojarse": [
@@ -61415,6 +61481,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de patrimonio de la Comunidad Autó"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title1",
+      "art-5",
+      "Artículo 5. Bienes o derechos de dominio público o dema"
     ]
   ],
   "alojados": [
@@ -61777,6 +61849,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-42",
       "Artículo 42. Servicio turístico de restauración."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-64",
+      "Artículo 64. Uso privativo."
     ]
   ],
   "aland": [
@@ -66719,6 +66797,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title1",
+      "art-4",
+      "Artículo 4. Aumento artificial de la graduación alcohól"
     ]
   ],
   "alcoholicas": [
@@ -69273,6 +69363,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-13",
       "Artículo 13. Asamblea de aprobación provisional de los "
+    ],
+    [
+      "BOE-A-2008-13683",
+      "title1",
+      "art-10",
+      "Artículo 10. Memoria de actividades."
+    ],
+    [
+      "BOE-A-2008-3180",
+      "title1",
+      "art-4",
+      "Artículo 4. Contrato de gestión y plan de acción anual."
     ]
   ],
   "aliviar": [
@@ -71195,6 +71297,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title1",
+      "art-3",
+      "Artículo 3. Información y promoción."
     ]
   ],
   "alhajas": [
@@ -75583,6 +75697,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-21",
       "Artículo 21. Precio."
+    ],
+    [
+      "BOE-A-2008-13954",
+      "title2",
+      "art-6",
+      "Artículo 6. Causas de pérdida o de suspensión de la gar"
     ]
   ],
   "alcanzando": [
@@ -83837,6 +83957,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title8",
       "art-97",
       "Artículo 97. Objetivos."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title5",
+      "art-37",
+      "Artículo 37. Personal de la Administración pública de l"
     ]
   ],
   "alquilen": [
@@ -85853,6 +85979,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title2",
+      "art-13",
+      "Artículo 13. Acción humanitaria y ayuda de emergencia."
     ]
   ],
   "almacenada": [
@@ -89615,6 +89747,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title14",
       "art-156",
       "Artículo 156. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-41",
+      "Artículo 41. Medidas cautelares."
     ]
   ],
   "alzo": [
@@ -91197,6 +91335,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-29",
       "Artículo 29. Comprobaciones acústicas."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-23",
+      "Artículo 23. Tratamiento de la información."
     ]
   ],
   "almacenarse": [
@@ -91613,6 +91757,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-16",
       "Artículo 16. Controles de dopaje y controles de salud."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-17",
+      "Artículo 17. Vinos de pagos."
     ]
   ],
   "alambiques": [
@@ -92049,6 +92199,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-12",
+      "Artículo 12. Vinos de mesa con derecho a la mención «vi"
     ]
   ],
   "alquitranes": [
@@ -93553,6 +93709,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-30",
       "Artículo 30. Modificación de la Ley de Patrimonio"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title1",
+      "art-5",
+      "Artículo 5. Bienes o derechos de dominio público o dema"
     ]
   ],
   "alimenticia": [
@@ -93681,6 +93843,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-22",
       "Artículo 22. Características y requisitos mínimos."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-41",
+      "Artículo 41. Características y requisitos."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title5",
+      "art-66",
+      "Artículo 66. Infracciones leves."
     ]
   ],
   "allanase": [
@@ -94773,6 +94947,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-43",
       "Artículo 43. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-12493",
+      "title2",
+      "art-3",
+      "Artículo 3. Finalidad y naturaleza jurídica."
     ]
   ],
   "albergar": [
@@ -101961,6 +102141,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-30",
       "Artículo 30. Infraestructuras viarias en los Espacios N"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title2",
+      "art-15",
+      "Artículo 15. Efectos del acuerdo de incoación del proce"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-46",
+      "Artículo 46. Autorización de obras en los conjuntos his"
     ]
   ],
   "alfabeto": [
@@ -102421,6 +102613,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-17",
       "Artículo 17. Servicios de taxi."
+    ],
+    [
+      "BOE-A-2008-3309",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación relativa al procedimiento de t"
     ]
   ],
   "albacea": [
@@ -105173,6 +105371,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-47",
       "Artículo 47. Servicio de admisión."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de la violencia machista."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios orientadores en las intervencion"
     ]
   ],
   "allegado": [
@@ -106871,6 +107081,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-85",
       "Artículo 85. Control de la comercialización."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title3",
+      "art-61",
+      "Artículo 61. Transporte posterior a la primera venta."
     ]
   ],
   "alianza": [
@@ -108075,6 +108291,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-55",
       "Artículo 55. T4: Tasa a la pesca fresca."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-18",
+      "Artículo 18. Artes de pesca."
     ]
   ],
   "aludan": [
@@ -108833,6 +109055,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-2008-11793",
+      "title2",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "alterare": [
@@ -109499,6 +109727,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-33",
       "Artículo 33. Locales en los que se produzcan ruidos de "
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-40",
+      "Artículo 40. Definición."
     ]
   ],
   "alcoholemia": [
@@ -113815,6 +114049,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "alejados": [
@@ -115803,6 +116049,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-35",
+      "Artículo 35. Inventario de Árboles y Ejemplares Singula"
     ]
   ],
   "alevosia": [
@@ -115975,6 +116227,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-30",
       "Artículo 30. Modificación de la Ley de Patrimonio"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-109",
+      "Artículo 109. Normas generales."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-121",
+      "Artículo 121. Permuta de bienes y derechos."
     ]
   ],
   "alertar": [
@@ -116803,6 +117067,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title3",
+      "art-60",
+      "Artículo 60. El transporte anterior a la primera venta."
     ]
   ],
   "alfalfa": [
@@ -119007,6 +119277,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-61",
       "Artículo 61. Voluntariado social."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title6",
+      "art-47",
+      "Artículo 47. Los voluntarios."
     ]
   ],
   "altruistas": [
@@ -121123,6 +121399,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-75",
       "Artículo 75. Medidas para garantizar el cobro de los in"
+    ],
+    [
+      "BOE-A-2008-10055",
+      "title1",
+      "art-11",
+      "Artículo 11. Cese."
     ]
   ],
   "alholva": [
@@ -121309,6 +121591,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title8",
       "art-71",
       "Artículo 71. Respeto a las prescripciones y medidas san"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones de información y sensibilizació"
     ]
   ],
   "alcubierre": [
@@ -123297,6 +123585,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title8",
       "art-95",
       "Artículo 95. Prevención de riesgos geológicos, meteorol"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title2",
+      "art-18",
+      "Artículo 18. Declaración de montes protectores."
     ]
   ],
   "albergados": [
@@ -126961,6 +127255,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-57",
       "Artículo 57. Tipos de instalaciones juveniles."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-40",
+      "Artículo 40. Definición."
     ]
   ],
   "alterativo": [
@@ -127191,6 +127491,14 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-18-bis",
       "Artículo 18 bis. Expedición del permiso de explotación."
+    ]
+  ],
+  "alienantes": [
+    [
+      "BOE-A-2008-11793",
+      "title4",
+      "art-18",
+      "Artículo 18."
     ]
   ]
 };

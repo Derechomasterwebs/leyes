@@ -17029,6 +17029,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-39",
       "Artículo 39. Requisitos."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-29",
+      "Artículo 29. Planes de ordenación de los recursos fores"
     ]
   ],
   "volcanicas": [
@@ -23799,6 +23805,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-21",
       "Artículo 21. Designación, denominación y presentación."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-12",
+      "Artículo 12. Vinos de mesa con derecho a la mención «vi"
     ]
   ],
   "vocalia": [
@@ -24593,6 +24605,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-61",
       "Artículo 61. Duración, cese y vacantes."
+    ],
+    [
+      "BOE-A-2008-12584",
+      "title2",
+      "art-9",
+      "Artículo 9. Composición del Consejo Asesor Regional de "
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-25",
+      "Artículo 25. Configuración de los Consejos Reguladores."
     ]
   ],
   "voluminosos": [
@@ -28219,6 +28243,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-28",
       "Artículo 28. Criterios de intervención en bienes inmueb"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-40",
+      "Artículo 40. Autorización de intervenciones sobre biene"
     ]
   ],
   "volumetrias": [

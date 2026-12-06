@@ -27375,6 +27375,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-138",
       "Artículo 138. Disposiciones especificas sobre el órgano"
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y beneficiarios."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title5",
+      "art-142",
+      "Artículo 142. Gestión de edificios administrativos."
     ]
   ],
   "unido": [
@@ -34691,6 +34703,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-20584",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "uniran": [
@@ -40491,6 +40515,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title13",
       "art-47",
       "Artículo 47. Uniones de asociaciones."
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title2",
+      "art-19",
+      "Artículo 19. Uniones de asociaciones."
     ]
   ],
   "unificadora": [
@@ -41633,6 +41663,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title6",
+      "art-48",
+      "Artículo 48. Los cooperantes."
     ]
   ],
   "unicliente": [
@@ -43503,6 +43539,42 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-13",
       "Artículo 13. Universidades."
+    ],
+    [
+      "BOE-A-2008-11590",
+      "title1",
+      "art-1",
+      "Artículo 1. Reconocimiento de la Universitat Internacio"
+    ],
+    [
+      "BOE-A-2008-11590",
+      "title1",
+      "art-2",
+      "Artículo 2. Enseñanzas y organización."
+    ],
+    [
+      "BOE-A-2008-11590",
+      "title1",
+      "art-3",
+      "Artículo 3. Implantación e impartición de enseñanzas."
+    ],
+    [
+      "BOE-A-2008-11590",
+      "title1",
+      "art-4",
+      "Artículo 4. Evaluación y control de la Universitat Inte"
+    ],
+    [
+      "BOE-A-2008-11590",
+      "title1",
+      "art-5",
+      "Artículo 5. Normas de organización y funcionamiento de "
+    ],
+    [
+      "BOE-A-2008-11590",
+      "title1",
+      "art-6",
+      "Artículo 6. Financiación de la Universitat Internaciona"
     ]
   ],
   "univocas": [
@@ -43905,6 +43977,14 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-33",
       "Artículo 33. Prestaciones tecnológicas."
+    ]
+  ],
+  "university": [
+    [
+      "BOE-A-2008-11590",
+      "title1",
+      "art-1",
+      "Artículo 1. Reconocimiento de la Universitat Internacio"
     ]
   ]
 };

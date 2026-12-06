@@ -32543,6 +32543,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-3",
       "Artículo 3. Competencias y funciones del Consejo Social"
+    ],
+    [
+      "BOE-A-2008-16664",
+      "title2",
+      "art-27",
+      "Artículo 27. Resolución."
     ]
   ],
   "suspension": [
@@ -46509,6 +46515,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-39",
       "Artículo 39. Infracciones constitutivas de delito o fal"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title7",
+      "art-85",
+      "Artículo 85. Responsabilidad penal."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-103",
+      "Artículo 103. Concurrencia de responsabilidades."
     ]
   ],
   "superficies": [
@@ -75429,6 +75447,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-4",
       "Artículo 4. Misión del servicio público."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title2",
+      "art-16",
+      "Artículo 16. Gestión de los montes privados."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-31",
+      "Artículo 31. Instrumentos de gestión forestal sostenibl"
     ]
   ],
   "suscriben": [
@@ -77761,6 +77791,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-104",
       "Artículo 104. Inicio del procedimiento. Solicitud de in"
+    ],
+    [
+      "BOE-A-2008-11793",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-41",
+      "Artículo 41. Medidas cautelares."
     ]
   ],
   "sustanciara": [
@@ -101489,6 +101531,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-59",
       "Artículo 59. Acciones cinegéticas que requieren comunic"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-47",
+      "Artículo 47. De la afectación tácita."
     ]
   ],
   "subsistira": [
@@ -135773,6 +135821,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-13",
       "Artículo 13. Modificación de la Ley de Cantabria 2/2007"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-136",
+      "Artículo 136. Duración de los contratos de explotación "
     ]
   ],
   "suprimido": [
@@ -145635,6 +145689,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-12",
       "Artículo 12. Subsidiariedad de la actuación administrat"
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title2",
+      "art-13",
+      "Artículo 13. Colaboración con los municipios y entidade"
+    ],
+    [
+      "BOE-A-2008-11588",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines."
     ]
   ],
   "subsiguientes": [
@@ -147799,6 +147865,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-54",
       "Artículo 54. Medidas de actuación."
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title3",
+      "art-55",
+      "Artículo 55. Asociaciones infantiles y juveniles."
     ]
   ],
   "supramunicipales": [
@@ -149359,6 +149431,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-10",
       "Artículo 10. Funciones del Tribunal Catalán de Defensa "
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title4",
+      "art-40",
+      "Artículo 40. Formas y manifestaciones de violencia mach"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-4",
+      "Artículo 4. Formas de violencia machista."
     ]
   ],
   "supervisa": [
@@ -153561,6 +153651,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title8",
       "art-72",
       "Artículo 72. Requisitos mínimos para la acreditación ad"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-35",
+      "Artículo 35. Acceso prioritario a las viviendas de prom"
     ]
   ],
   "sustitutos": [
@@ -155813,6 +155909,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-34",
       "Artículo 34. Las Comisiones Técnicas Provinciales de la"
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title2",
+      "art-14",
+      "Artículo 14. La Comisión de Coordinación con los Ayunta"
     ]
   ],
   "sustantiva": [
@@ -156547,6 +156649,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-32",
       "Artículo 32. Información pública."
+    ],
+    [
+      "BOE-A-2008-10058",
+      "title5",
+      "art-18",
+      "Artículo 18. Normas específicas."
     ]
   ],
   "suplementarios": [
@@ -166831,6 +166939,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-5",
       "Artículo 5. Expedición de anillas y títulos de propieda"
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-29",
+      "Artículo 29. Pesca recreativa colectiva."
     ]
   ],
   "subyacentes": [
@@ -168723,6 +168837,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores del sistema de servicio"
+    ],
+    [
+      "BOE-A-2009-813",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
     ]
   ],
   "superavit": [
@@ -169211,6 +169331,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-89",
       "Artículo 89. La señalización como medida de difusión de"
+    ],
+    [
+      "BOE-A-2008-12318",
+      "title1",
+      "art-9",
+      "Artículo 9. Financiación."
+    ],
+    [
+      "BOE-A-2008-11793",
+      "title5",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "suplementarias": [
@@ -173909,6 +174041,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de patrimonio de la Comunidad Autó"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title1",
+      "art-6",
+      "Artículo 6. Bienes o derechos de dominio privado o patr"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-103",
+      "Artículo 103. Adquisición de títulos representativos de"
     ]
   ],
   "subordinados": [
@@ -181051,6 +181195,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-26",
       "Artículo 26. Autorizaciones para la organización, explo"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones de información y sensibilizació"
     ]
   ],
   "subvencionado": [
@@ -183599,6 +183749,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-38",
       "Artículo 38. De los recursos especiales y reclamaciones"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title4",
+      "art-59",
+      "Artículo 59. Financiación de las actuaciones arqueológi"
     ]
   ],
   "suscripciones": [
@@ -183925,6 +184081,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title2",
+      "art-20",
+      "Artículo 20. Responsabilidad de las asociaciones no ins"
     ]
   ],
   "subsistiendo": [
@@ -184799,6 +184961,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-24",
       "Artículo 24. Laboratorios de control."
+    ],
+    [
+      "BOE-A-2008-14194",
+      "title4",
+      "art-27",
+      "Artículo 27. Obligaciones de los operadores."
     ]
   ],
   "surtiran": [
@@ -186625,6 +186793,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-27",
       "Artículo 27. Supuestos de gratuidad de la prestación."
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title2",
+      "art-28",
+      "Artículo 28. Composición y funciones."
     ]
   ],
   "sustanciacion": [
@@ -187413,6 +187587,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-12",
       "Artículo 12. Modificación de la Ley de Cantabria 2/2001"
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-41",
+      "Artículo 41. Medidas cautelares."
     ]
   ],
   "subseccion": [
@@ -190115,6 +190295,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-123",
       "Artículo 123. Trabajadores/as de la cooperativa."
+    ],
+    [
+      "BOE-A-2008-14194",
+      "title4",
+      "art-32",
+      "Artículo 32. Autorización de los organismos de control."
+    ],
+    [
+      "BOE-A-2008-14194",
+      "title4",
+      "art-37",
+      "Artículo 37. Autorización de los titulares de las estac"
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title5",
+      "art-91",
+      "Artículo 91. Transmisión de títulos concesionales."
     ]
   ],
   "subcontratado": [
@@ -192011,6 +192209,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title14",
       "art-155",
       "Artículo 155. Actas de inspección."
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title3",
+      "art-60",
+      "Artículo 60. Actos inscribibles."
     ]
   ],
   "sufragados": [
@@ -192523,6 +192727,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-18",
       "Artículo 18. Sobrecontratación."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-33",
+      "Artículo 33. Control subsidiario de la Administración."
     ]
   ],
   "sucedan": [
@@ -194831,6 +195041,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-52",
       "Artículo 52. La trazabilidad de los productos agrarios "
+    ],
+    [
+      "BOE-A-2008-11588",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "sufridos": [
@@ -196847,6 +197063,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-15",
       "Artículo 15. Transmisibilidad."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-31",
+      "Artículo 31. Fuerzas y cuerpos de seguridad."
     ]
   ],
   "subcontratos": [
@@ -199927,6 +200149,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-43",
       "Artículo 43. Valoración."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios orientadores en las intervencion"
     ]
   ],
   "sustituiran": [
@@ -206167,6 +206395,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-64",
       "Artículo 64. Procedimiento y resolución."
+    ],
+    [
+      "BOE-A-2008-12493",
+      "title2",
+      "art-9",
+      "Artículo 9. Carencia de recursos económicos."
     ]
   ],
   "suscriptores": [
@@ -211327,6 +211561,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title12",
       "art-60",
       "Artículo 60. Competencia y procedimiento."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-51",
+      "Artículo 51. Mutación demanial interna."
     ]
   ],
   "sucesiones": [
@@ -217855,6 +218095,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-63",
       "Artículo 63. Objetivos generales. Dinamización y desest"
+    ],
+    [
+      "BOE-A-2008-10055",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "sustentan": [
@@ -218157,6 +218403,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-12",
       "Artículo 12. Reservas marinas."
+    ],
+    [
+      "BOE-A-2008-11793",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "subvencionada": [
@@ -220223,6 +220475,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title8",
       "art-113",
       "Artículo 113. Defensa de los bienes y derechos."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title2",
+      "art-31",
+      "Artículo 31. Potestad de deslinde."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title2",
+      "art-36",
+      "Artículo 36. Potestad de recuperación posesoria."
     ]
   ],
   "supiera": [
@@ -220897,6 +221161,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-5",
       "Artículo 5. Conflictos susceptibles de mediación famili"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-79",
+      "Artículo 79. Efectos de la extinción de la concesión."
     ]
   ],
   "surja": [
@@ -221969,6 +222239,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-11",
       "Artículo 11. Procesos electorales y de referendo."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title2",
+      "art-43",
+      "Artículo 43. Colaboración ciudadana, notarial y registr"
     ]
   ],
   "sustanciado": [
@@ -224081,6 +224357,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-15",
       "Artículo 15. Principio de igualdad en la educación."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-41",
+      "Artículo 41. Enajenación de los aprovechamientos."
     ]
   ],
   "surjan": [
@@ -230361,6 +230643,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-31",
       "Artículo 31. Ejecutividad de las sanciones."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title1",
+      "art-8",
+      "Artículo 8. Deberes de los titulares de derechos reales"
     ]
   ],
   "suministre": [
@@ -232673,6 +232961,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-38",
       "Artículo 38. Derechos individuales."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title1",
+      "art-8",
+      "Artículo 8. Deberes de los titulares de derechos reales"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-54",
+      "Artículo 54. Definición y estructura de la Red."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-59",
+      "Artículo 59. Servicios de acogida sustitutoria del hoga"
     ]
   ],
   "suprainsular": [
@@ -240571,6 +240877,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-40",
       "Artículo 40. Modificación del capítulo VII del título X"
+    ],
+    [
+      "BOE-A-2008-12493",
+      "title2",
+      "art-4",
+      "Artículo 4. Carácter subsidiario y complementario."
     ]
   ],
   "sumideros": [
@@ -248139,6 +248451,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title10",
       "art-114",
       "Artículo 114. Objetivos."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de monte."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-32",
+      "Artículo 32. Exigencia de instrumentos de gestión fores"
     ]
   ],
   "sustentaran": [
@@ -255959,6 +256283,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-15",
       "Artículo 15. La cooperativa en constitución."
+    ],
+    [
+      "BOE-A-2008-3309",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación relativa a la reducción en la "
     ]
   ],
   "superstite": [
@@ -257385,6 +257715,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-82",
       "Artículo 82. Ingresos susceptibles de habilitación."
+    ],
+    [
+      "BOE-A-2008-12490",
+      "title4",
+      "art-17",
+      "Artículo 17. Participaciones en sociedades contratistas"
     ]
   ],
   "subalterno": [
@@ -258475,6 +258811,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-14",
       "Artículo 14. Modificación de la Ley 5/2011, de 23 de di"
+    ],
+    [
+      "BOE-A-2008-3309",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificaciones relativas al tipo impositivo"
     ]
   ],
   "subordinara": [
@@ -259599,6 +259941,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title9",
       "art-104",
       "Artículo 104. Infracciones leves."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-52",
+      "Artículo 52. Inicio e instrucción del procedimiento san"
     ]
   ],
   "sustrato": [
@@ -261173,6 +261521,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-59-bis",
       "Artículo 59 bis. Inmuebles vacantes y sin dueño conocid"
+    ],
+    [
+      "BOE-A-2008-3309",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación relativa a las obligaciones fo"
     ]
   ],
   "sucederle": [
@@ -266003,6 +266357,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-3",
       "Artículo 3. Controles."
+    ],
+    [
+      "BOE-A-2008-12493",
+      "title2",
+      "art-10",
+      "Artículo 10. Importe."
     ]
   ],
   "subrogan": [
@@ -266803,6 +267163,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-6",
       "Artículo 6. Perspectiva de género e informe de impacto "
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-61",
+      "Artículo 61. Servicios técnicos de punto de encuentro."
     ]
   ],
   "suministrarla": [
@@ -272429,6 +272795,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-65",
       "Artículo 65. Planes de obras."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title4",
+      "art-59",
+      "Artículo 59. Financiación de las actuaciones arqueológi"
     ]
   ],
   "sufragaran": [
@@ -272569,6 +272941,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-3",
       "Artículo 3. Tribunal Administrativo de Contratación Púb"
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title5",
+      "art-38",
+      "Artículo 38. Situación administrativa del personal de l"
     ]
   ],
   "sustentar": [
@@ -275015,6 +275393,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title1",
+      "art-8",
+      "Artículo 8. Deberes de los titulares de derechos reales"
     ]
   ],
   "suprimidas": [
@@ -275403,6 +275787,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-14",
       "Artículo 14. Modificación de la Ley de Cantabria 6/2002"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title4",
+      "art-58",
+      "Artículo 58. Obligación de comunicación y entrega de ha"
     ]
   ],
   "subacuaticas": [
@@ -275855,6 +276245,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title14",
       "art-146",
       "Artículo 146. Sanciones en materia de actividades náuti"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title4",
+      "art-55",
+      "Artículo 55. Clasificación de actuaciones arqueológicas"
     ]
   ],
   "suplidas": [
@@ -276257,6 +276653,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-141",
       "Artículo 141. Normas complementarias y supletorias."
+    ],
+    [
+      "BOE-A-2008-11793",
+      "title7",
+      "art-30",
+      "Artículo 30."
     ]
   ],
   "suscitaran": [
@@ -276757,6 +277159,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-24",
       "Artículo 24. Prestación en el ámbito de la enseñanza."
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title3",
+      "art-18",
+      "Artículo 18. Asistencia en el ámbito de la enseñanza."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-31",
+      "Artículo 31. Fuerzas y cuerpos de seguridad."
     ]
   ],
   "superpuestos": [
@@ -277471,6 +277885,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-25",
       "Artículo 25. Informes complementarios de impacto de gén"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-51",
+      "Artículo 51. Mutación demanial interna."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-56",
+      "Artículo 56. Adscripciones simultáneas."
     ]
   ],
   "subperiodos": [
@@ -278759,6 +279185,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-64-bis",
       "Artículo 64 bis. Procedimientos de selección de adquire"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-49",
+      "Artículo 49. Modificación de la cubierta vegetal."
     ]
   ],
   "suicidio": [
@@ -278923,6 +279355,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la presente Ley Foral."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de la violencia machista."
     ]
   ],
   "subcuenta": [
@@ -281993,6 +282431,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-11",
       "Artículo 11. Daños en las sedes de los partidos polític"
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title2",
+      "art-11",
+      "Artículo 11. Daños en las viviendas de las personas fís"
     ]
   ],
   "subarrendatario": [
@@ -282483,6 +282927,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-19",
       "Artículo 19. Sucesión universal y particular."
+    ],
+    [
+      "BOE-A-2008-10057",
+      "title1",
+      "art-5",
+      "Artículo 5. Sustitución."
     ]
   ],
   "sujete": [
@@ -282933,6 +283383,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-18",
       "Artículo 18. Reconocimientos públicos."
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title5",
+      "art-23",
+      "Artículo 23. Memoria de las víctimas."
     ]
   ],
   "suscitados": [
@@ -284469,6 +284925,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-61",
       "Artículo 61. Desprotección grave con desamparo."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-74",
+      "Artículo 74. Centros de ejecución penal."
     ]
   ],
   "suprimira": [
@@ -286911,6 +287373,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-19",
       "Artículo 19. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "substancial": [
@@ -287215,6 +287683,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-23-quater",
       "Artículo 23 quater. Prohibiciones."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-25",
+      "Artículo 25. Modalidades."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-27",
+      "Artículo 27. Útiles de pesca."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-113",
+      "Artículo 113. Infracciones graves."
     ]
   ],
   "subdividira": [
@@ -293563,6 +294049,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-43",
       "Artículo 43. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-46",
+      "Artículo 46. Infracciones muy graves."
     ]
   ],
   "substituiran": [
@@ -294415,6 +294907,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-57",
       "Artículo 57. Investigación de la conducta de personal d"
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title4",
+      "art-40",
+      "Artículo 40. Formas y manifestaciones de violencia mach"
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title4",
+      "art-41",
+      "Artículo 41. De las actuaciones específicas en materia "
     ]
   ],
   "subalterna": [
@@ -294819,6 +295323,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title8",
       "art-56",
       "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de monte."
     ]
   ],
   "subdito": [
@@ -299415,6 +299925,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-36",
       "Artículo 36. Relaciones de convivencia de ayuda mutua."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-47",
+      "Artículo 47. Prestación económica única por daños y sec"
     ]
   ],
   "subsahariana": [
@@ -299441,6 +299957,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-5",
       "Artículo 5. Prioridades."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title1",
+      "art-7",
+      "Artículo 7. Prioridades geográficas."
     ]
   ],
   "superable": [
@@ -300639,6 +301161,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-33",
       "Artículo 33. Control de las denominaciones de origen pr"
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-9",
+      "Artículo 9. Superposición de niveles."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-28",
+      "Artículo 28. Control de las denominaciones de origen y "
     ]
   ],
   "subapartados": [
@@ -301837,6 +302371,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-45",
       "Artículo 45. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-80",
+      "Artículo 80. Derechos de adquisición preferente."
     ]
   ],
   "sustantivamente": [
@@ -303287,6 +303827,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-53",
       "Artículo 53. UGP Las Loras (O)."
+    ],
+    [
+      "BOE-A-2008-12584",
+      "title2",
+      "art-9",
+      "Artículo 9. Composición del Consejo Asesor Regional de "
     ]
   ],
   "suroeste": [
@@ -303877,6 +304423,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-21",
       "Artículo 21. Apoyo a las explotaciones calificadas como"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-46",
+      "Artículo 46. Cambio de uso forestal."
     ]
   ],
   "suavizaran": [
@@ -306969,6 +307521,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación obligatoria de canales y exce"
+    ],
+    [
+      "BOE-A-2008-11589",
+      "title2",
+      "art-10",
+      "Artículo 10. La secretaria o secretario."
     ]
   ],
   "subparrafo": [
@@ -307239,6 +307797,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-34",
       "Artículo 34. Artes, modalidades y acciones no autorizad"
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-6",
+      "Artículo 6. Zonas de protección pesquera."
     ]
   ],
   "sucederse": [
@@ -308337,6 +308901,36 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-78",
       "Artículo 78. Identificación de las situaciones de viole"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-4",
+      "Artículo 4. Formas de violencia machista."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de la violencia machista."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-33",
+      "Artículo 33. Identificación de las situaciones de viole"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-57",
+      "Artículo 57. Servicios de atención y acogimiento de urg"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-58",
+      "Artículo 58. Servicios de acogida y recuperación."
     ]
   ],
   "superponerse": [
@@ -309663,6 +310257,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title10",
       "art-48",
       "Artículo 48. Asistencia de la Administración de la Comu"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title4",
+      "art-55",
+      "Artículo 55. Clasificación de actuaciones arqueológicas"
     ]
   ],
   "supieran": [
@@ -311493,6 +312093,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-48",
       "Artículo 48. Infraestructuras científico-tecnológicas."
+    ],
+    [
+      "BOE-A-2008-15147",
+      "title1",
+      "articulo-segundo-modificacion-parcial-de-la-ley-16-1999-de-2",
+      "Artículo segundo. Modificación parcial de la Ley 16/199"
     ]
   ],
   "subparte": [
@@ -312851,6 +313457,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-20",
       "Artículo 20. Expedición de certificados fitosanitarios."
+    ],
+    [
+      "BOE-A-2008-11589",
+      "title2",
+      "art-10",
+      "Artículo 10. La secretaria o secretario."
     ]
   ],
   "suspenderle": [
@@ -314971,6 +315583,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-53",
+      "Artículo 53. Competencias."
     ]
   ],
   "subvencionando": [
@@ -315049,6 +315667,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-6",
       "Artículo 6. Fórmula de reparto del Fondo de Financiació"
+    ],
+    [
+      "BOE-A-2008-9686",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificaciones del ámbito de algunas áreas "
     ]
   ],
   "subalt": [
@@ -315765,6 +316389,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-63",
       "Artículo 63. Titulaciones deportivas."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de la violencia machista."
     ]
   ],
   "suspense": [
@@ -317261,6 +317891,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-21",
       "Artículo 21. Campañas de información."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones de información y sensibilizació"
     ]
   ],
   "subtarifas": [
@@ -318135,6 +318771,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-11",
       "Artículo 11. Prevención en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-12",
+      "Artículo 12. Coeducación."
     ]
   ],
   "supji": [
@@ -318247,6 +318889,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-21",
       "Artículo 21. Programas de prevención del suicidio."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de la violencia machista."
     ]
   ],
   "summa": [

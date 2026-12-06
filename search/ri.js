@@ -1607,6 +1607,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-8",
       "Artículo 8. Usos permitidos en el área de la ría."
+    ],
+    [
+      "BOE-A-2008-9686",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificaciones del ámbito de algunas áreas "
     ]
   ],
   "rios": [
@@ -10225,6 +10231,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "rija": [
@@ -13125,6 +13137,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-27",
       "Artículo 27. Declaración de montes de utilidad pública."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title2",
+      "art-18",
+      "Artículo 18. Declaración de montes protectores."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-33",
+      "Artículo 33. Gestión de los montes catalogados, montes "
     ]
   ],
   "rivales": [
@@ -13869,6 +13893,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de monte."
     ]
   ],
   "rio": [
@@ -16051,6 +16081,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-11",
       "Artículo 11. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-12",
+      "Artículo 12. Coeducación."
     ]
   ],
   "ritmos": [
@@ -16445,6 +16481,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-4",
       "Artículo 4. Autonomía."
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title2",
+      "art-35",
+      "Artículo 35. Efectos."
     ]
   ],
   "rinv": [
@@ -20349,6 +20391,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title7",
       "art-23",
       "Artículo 23. Infracciones."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de monte."
     ]
   ],
   "rigio": [

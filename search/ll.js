@@ -14341,6 +14341,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-4",
       "Artículo 4. Adquisición y reconocimiento de la condició"
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-37",
+      "Artículo 37. Ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-8",
+      "Artículo 8. Fomento, alcance y difusión de la investiga"
     ]
   ],
   "llegasen": [
@@ -18239,6 +18251,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title2",
+      "art-26",
+      "Artículo 26. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-35",
+      "Artículo 35. Declaración de ruina de bienes inmuebles d"
     ]
   ],
   "llengua": [
@@ -23517,6 +23541,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-60",
       "Artículo 60."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-122",
+      "Artículo 122. Permuta por edificios futuros o a constru"
     ]
   ],
   "llevarlos": [
@@ -26695,6 +26725,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-24",
       "Artículo 24. Funciones de la Biblioteca de Castilla-La "
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-8-bis",
+      "Artículo 8 bis. Investigación en violencia machista dig"
     ]
   ],
   "llubi": [
@@ -29701,6 +29737,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-19-bis",
       "Artículo 19 bis. Delegación de competencias."
+    ],
+    [
+      "BOE-A-2008-9686",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificaciones del ámbito de algunas áreas "
     ]
   ],
   "lloret": [
@@ -30073,6 +30115,30 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-14",
       "Artículo 14. Fundación de la Comunitat Valenciana La Ll"
+    ]
+  ],
+  "llentrisca": [
+    [
+      "BOE-A-2008-9686",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificaciones del ámbito de algunas áreas "
+    ]
+  ],
+  "llibrell": [
+    [
+      "BOE-A-2008-9686",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificaciones del ámbito de algunas áreas "
+    ]
+  ],
+  "llamp": [
+    [
+      "BOE-A-2008-9686",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificaciones del ámbito de algunas áreas "
     ]
   ]
 };

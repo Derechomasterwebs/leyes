@@ -8041,6 +8041,18 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title3",
+      "art-56",
+      "Artículo 56. Lugares de desembarque y descarga."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title3",
+      "art-58",
+      "Artículo 58. Primera venta de productos de la pesca."
     ]
   ],
   "ultimandose": [

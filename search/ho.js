@@ -8545,6 +8545,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title10",
       "art-115-bis",
       "Artículo 115 bis. Coordinación de las actuaciones de in"
+    ],
+    [
+      "BOE-A-2008-13954",
+      "title3",
+      "art-7",
+      "Artículo 7. Sistema de información."
     ]
   ],
   "homogeneidad": [
@@ -31125,6 +31131,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-45",
+      "Artículo 45. Uso social y recreativo."
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-6-bis",
+      "Artículo 6 bis. Acreditación de la formación para el ej"
     ]
   ],
   "homologada": [
@@ -32243,6 +32261,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title5",
+      "art-23",
+      "Artículo 23. Memoria de las víctimas."
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title5",
+      "art-24",
+      "Artículo 24. Día de recuerdo a las víctimas."
     ]
   ],
   "hoteleras": [
@@ -41165,6 +41201,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Clases de medidas."
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title1",
+      "art-4",
+      "Artículo 4. Tipos de asistencia."
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title5",
+      "art-25",
+      "Artículo 25. Distinciones honoríficas."
+    ],
+    [
+      "BOE-A-2008-10207",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "honorifico": [
@@ -42227,6 +42281,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto y formas de violencia de género."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title3",
+      "art-22",
+      "Artículo 22. Acoso por razón de sexo o acoso sexual en "
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title4",
+      "art-40",
+      "Artículo 40. Formas y manifestaciones de violencia mach"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de la violencia machista."
     ]
   ],
   "hostiles": [
@@ -44563,6 +44635,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones, reconocimiento y principios rect"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de la violencia machista."
     ]
   ],
   "hormona": [
@@ -45355,6 +45433,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-42",
       "Artículo 42. Definición de los aprovechamientos foresta"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-38",
+      "Artículo 38. Disposiciones generales."
     ]
   ],
   "homologandolo": [
@@ -46125,6 +46209,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Solicitud de aprobación."
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title2",
+      "art-11",
+      "Artículo 11. Daños en las viviendas de las personas fís"
     ]
   ],
   "hormigonado": [
@@ -49093,6 +49183,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-5",
       "Artículo 5. Formas y manifestaciones de la violencia de"
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title4",
+      "art-40",
+      "Artículo 40. Formas y manifestaciones de violencia mach"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de la violencia machista."
     ]
   ],
   "house": [

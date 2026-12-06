@@ -5531,6 +5531,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title6",
       "art-26",
       "Artículo 26. Las organizaciones no gubernamentales para"
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title6",
+      "art-40",
+      "Artículo 40. Los agentes de la cooperación en la Región"
     ]
   ],
   "ona2": [
@@ -5791,6 +5797,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title3",
       "art-24",
       "Artículo 24. Personas con discapacidad."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title1",
+      "art-6",
+      "Artículo 6. Prioridades."
     ]
   ],
   "onobrychis": [

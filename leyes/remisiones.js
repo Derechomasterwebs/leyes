@@ -1,6 +1,6 @@
 // Grafo bidireccional de remisiones y concordancias entre normas y artículos.
 window.BOE_REMISIONES = {
-  "actualizado": "2026-12-06T21:06:38.114257+00:00",
+  "actualizado": "2026-12-06T22:05:00.792158+00:00",
   "normas": {
     "BOE-A-2014-318": {
       "citasSalientes": [],
@@ -771168,7 +771168,3295 @@ window.BOE_REMISIONES = {
       "citasSalientes": [],
       "citadaPor": [],
       "articulos": {}
+    },
+    "BOE-A-2009-813": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {}
+    },
+    "BOE-A-2009-701": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-1": [
+          {
+            "idBoe": "BOE-A-2009-701",
+            "articulo": "art-121",
+            "texto": "artículo 121"
+          }
+        ],
+        "art-2": [
+          {
+            "idBoe": "BOE-A-2009-701",
+            "articulo": "art-123-d",
+            "texto": "artículo 123 d"
+          },
+          {
+            "idBoe": "BOE-A-2009-701",
+            "articulo": "art-121",
+            "texto": "artículo 121"
+          },
+          {
+            "idBoe": "BOE-A-2009-701",
+            "articulo": "art-3-c",
+            "texto": "artículo 3 c"
+          }
+        ],
+        "art-3": [
+          {
+            "idBoe": "BOE-A-2009-701",
+            "articulo": "art-121",
+            "texto": "artículo 121"
+          }
+        ],
+        "art-5": [
+          {
+            "idBoe": "BOE-A-2009-701",
+            "articulo": "art-121-d",
+            "texto": "artículo 121 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2008-20584": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-13": [
+          {
+            "idBoe": "BOE-A-2008-20584",
+            "articulo": "art-7",
+            "texto": "artículo 7"
+          }
+        ],
+        "art-16": [
+          {
+            "idBoe": "BOE-A-2008-20584",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          }
+        ],
+        "art-19": [
+          {
+            "idBoe": "BOE-A-2008-20584",
+            "articulo": "art-13-d",
+            "texto": "artículo 13 d"
+          }
+        ],
+        "art-25": [
+          {
+            "idBoe": "BOE-A-2008-20584",
+            "articulo": "art-27-d",
+            "texto": "artículo 27 d"
+          }
+        ],
+        "art-26": [
+          {
+            "idBoe": "BOE-A-2008-20584",
+            "articulo": "art-36-l",
+            "texto": "artículo 36 l"
+          }
+        ],
+        "art-27": [
+          {
+            "idBoe": "BOE-A-2008-20584",
+            "articulo": "art-39-d",
+            "texto": "artículo 39 d"
+          }
+        ],
+        "art-29": [
+          {
+            "idBoe": "BOE-A-2008-20584",
+            "articulo": "art-118-d",
+            "texto": "artículo 118 d"
+          }
+        ],
+        "art-3": [
+          {
+            "idBoe": "BOE-A-2008-20584",
+            "articulo": "art-221-d",
+            "texto": "artículo 221 d"
+          }
+        ],
+        "art-8": [
+          {
+            "idBoe": "BOE-A-2008-20584",
+            "articulo": "art-92-a",
+            "texto": "artículos 92 a"
+          }
+        ]
+      }
+    },
+    "BOE-A-2008-19735": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-1": [
+          {
+            "idBoe": "BOE-A-2008-19735",
+            "articulo": "art-49",
+            "texto": "artículo 49"
+          }
+        ],
+        "art-20": [
+          {
+            "idBoe": "BOE-A-2008-19735",
+            "articulo": "art-10",
+            "texto": "artículo 10"
+          }
+        ],
+        "art-22": [
+          {
+            "idBoe": "BOE-A-2008-19735",
+            "articulo": "art-21-d",
+            "texto": "artículo 21 d"
+          }
+        ],
+        "art-50": [
+          {
+            "idBoe": "BOE-A-2008-19735",
+            "articulo": "art-17-d",
+            "texto": "artículo 17 d"
+          }
+        ],
+        "art-60": [
+          {
+            "idBoe": "BOE-A-2008-19735",
+            "articulo": "art-28-d",
+            "texto": "artículo 28 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2008-19738": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "articulo-unico": [
+          {
+            "idBoe": "BOE-A-2008-19738",
+            "articulo": "art-30",
+            "texto": "artículo 30"
+          },
+          {
+            "idBoe": "BOE-A-2008-19738",
+            "articulo": "art-58",
+            "texto": "artículo 58"
+          },
+          {
+            "idBoe": "BOE-A-2008-19738",
+            "articulo": "art-112-y",
+            "texto": "artículos 112 y"
+          },
+          {
+            "idBoe": "BOE-A-2008-19738",
+            "articulo": "art-14",
+            "texto": "artículo 14"
+          }
+        ]
+      }
+    },
+    "BOE-A-2008-17894": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-1": [
+          {
+            "idBoe": "BOE-A-2008-17894",
+            "articulo": "art-6-y",
+            "texto": "artículos 6 y"
+          }
+        ],
+        "art-11": [
+          {
+            "idBoe": "BOE-A-2008-17894",
+            "articulo": "art-6-y",
+            "texto": "artículos 6 y"
+          }
+        ]
+      }
+    },
+    "BOE-A-2008-16664": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-15": [
+          {
+            "idBoe": "BOE-A-2008-16664",
+            "articulo": "art-20-d",
+            "texto": "artículo 20 d"
+          }
+        ],
+        "art-16": [
+          {
+            "idBoe": "BOE-A-2008-16664",
+            "articulo": "art-24-d",
+            "texto": "artículo 24 d"
+          }
+        ],
+        "art-17": [
+          {
+            "idBoe": "BOE-A-2008-16664",
+            "articulo": "art-71-d",
+            "texto": "artículo 71 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-16664",
+            "articulo": "art-2-d",
+            "texto": "artículo 2 d"
+          }
+        ],
+        "art-18": [
+          {
+            "idBoe": "BOE-A-2008-16664",
+            "articulo": "art-35-d",
+            "texto": "artículo 35 d"
+          }
+        ],
+        "art-2": [
+          {
+            "idBoe": "BOE-A-2008-16664",
+            "articulo": "art-2-d",
+            "texto": "artículo 2 d"
+          }
+        ],
+        "art-25": [
+          {
+            "idBoe": "BOE-A-2008-16664",
+            "articulo": "art-16",
+            "texto": "artículo 16"
+          }
+        ],
+        "art-27": [
+          {
+            "idBoe": "BOE-A-2008-16664",
+            "articulo": "art-25",
+            "texto": "artículo 25"
+          },
+          {
+            "idBoe": "BOE-A-2008-16664",
+            "articulo": "art-20",
+            "texto": "artículo 20"
+          },
+          {
+            "idBoe": "BOE-A-2008-16664",
+            "articulo": "art-5-d",
+            "texto": "artículo 5 d"
+          }
+        ],
+        "art-29": [
+          {
+            "idBoe": "BOE-A-2008-16664",
+            "articulo": "art-9-d",
+            "texto": "artículo 9 d"
+          }
+        ],
+        "art-31": [
+          {
+            "idBoe": "BOE-A-2008-16664",
+            "articulo": "art-22-d",
+            "texto": "artículo 22 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-16664",
+            "articulo": "art-113-d",
+            "texto": "artículo 113 d"
+          }
+        ],
+        "art-32": [
+          {
+            "idBoe": "BOE-A-2008-16664",
+            "articulo": "art-2-d",
+            "texto": "artículo 2 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-16664",
+            "articulo": "art-22-d",
+            "texto": "artículo 22 d"
+          }
+        ],
+        "art-33": [
+          {
+            "idBoe": "BOE-A-2008-16664",
+            "articulo": "art-34",
+            "texto": "artículos 34"
+          },
+          {
+            "idBoe": "BOE-A-2008-16664",
+            "articulo": "art-111-d",
+            "texto": "artículo 111 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-16664",
+            "articulo": "art-113-d",
+            "texto": "artículo 113 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-16664",
+            "articulo": "art-28-d",
+            "texto": "artículo 28 d"
+          }
+        ],
+        "art-34": [
+          {
+            "idBoe": "BOE-A-2008-16664",
+            "articulo": "art-42-d",
+            "texto": "artículo 42 d"
+          }
+        ],
+        "art-35": [
+          {
+            "idBoe": "BOE-A-2008-16664",
+            "articulo": "art-37-d",
+            "texto": "artículo 37 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-16664",
+            "articulo": "art-48-d",
+            "texto": "artículo 48 d"
+          }
+        ],
+        "art-43": [
+          {
+            "idBoe": "BOE-A-2008-16664",
+            "articulo": "art-15-d",
+            "texto": "artículo 15 d"
+          }
+        ],
+        "art-51": [
+          {
+            "idBoe": "BOE-A-2008-16664",
+            "articulo": "art-37-d",
+            "texto": "artículo 37 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-16664",
+            "articulo": "art-11-d",
+            "texto": "artículo 11 d"
+          }
+        ],
+        "art-53": [
+          {
+            "idBoe": "BOE-A-2008-16664",
+            "articulo": "art-30-d",
+            "texto": "artículo 30 d"
+          }
+        ],
+        "art-6": [
+          {
+            "idBoe": "BOE-A-2008-16664",
+            "articulo": "art-12-d",
+            "texto": "artículo 12 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-16664",
+            "articulo": "art-21-d",
+            "texto": "artículo 21 d"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2008-16664",
+            "articulo": "art-71-d",
+            "texto": "artículo 71 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-16664",
+            "articulo": "art-2-d",
+            "texto": "artículo 2 d"
+          }
+        ],
+        "art-8": [
+          {
+            "idBoe": "BOE-A-2008-16664",
+            "articulo": "art-2-d",
+            "texto": "artículo 2 d"
+          }
+        ],
+        "art-9": [
+          {
+            "idBoe": "BOE-A-2008-16664",
+            "articulo": "art-31-d",
+            "texto": "artículo 31 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2008-15147": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "articulo-primero-modificacion-parcial-de-la-ley-15-1997-de-2": [
+          {
+            "idBoe": "BOE-A-2008-15147",
+            "articulo": "art-15",
+            "texto": "artículo 15"
+          },
+          {
+            "idBoe": "BOE-A-2008-15147",
+            "articulo": "art-16",
+            "texto": "artículo 16"
+          },
+          {
+            "idBoe": "BOE-A-2008-15147",
+            "articulo": "art-19",
+            "texto": "artículo 19"
+          },
+          {
+            "idBoe": "BOE-A-2008-15147",
+            "articulo": "art-20",
+            "texto": "artículo 20"
+          }
+        ],
+        "articulo-segundo-modificacion-parcial-de-la-ley-16-1999-de-2": [
+          {
+            "idBoe": "BOE-A-2008-15147",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          },
+          {
+            "idBoe": "BOE-A-2008-15147",
+            "articulo": "art-2",
+            "texto": "artículo 2"
+          },
+          {
+            "idBoe": "BOE-A-2008-15147",
+            "articulo": "art-4",
+            "texto": "artículo 4"
+          },
+          {
+            "idBoe": "BOE-A-2008-15147",
+            "articulo": "art-13",
+            "texto": "artículo 13"
+          },
+          {
+            "idBoe": "BOE-A-2008-15147",
+            "articulo": "art-16",
+            "texto": "artículo 16"
+          },
+          {
+            "idBoe": "BOE-A-2008-15147",
+            "articulo": "art-17",
+            "texto": "artículo 17"
+          },
+          {
+            "idBoe": "BOE-A-2008-15147",
+            "articulo": "art-18",
+            "texto": "artículo 18"
+          },
+          {
+            "idBoe": "BOE-A-2008-15147",
+            "articulo": "art-19",
+            "texto": "artículo 19"
+          },
+          {
+            "idBoe": "BOE-A-2008-15147",
+            "articulo": "art-20",
+            "texto": "artículo 20"
+          },
+          {
+            "idBoe": "BOE-A-2008-15147",
+            "articulo": "art-21",
+            "texto": "artículo 21"
+          },
+          {
+            "idBoe": "BOE-A-2008-15147",
+            "articulo": "art-26",
+            "texto": "artículo 26"
+          },
+          {
+            "idBoe": "BOE-A-2008-15147",
+            "articulo": "art-28",
+            "texto": "artículo 28"
+          },
+          {
+            "idBoe": "BOE-A-2008-15147",
+            "articulo": "art-46",
+            "texto": "artículo 46"
+          },
+          {
+            "idBoe": "BOE-A-2008-15147",
+            "articulo": "art-42-d",
+            "texto": "artículo 42 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-15147",
+            "articulo": "art-17-d",
+            "texto": "artículo 17 d"
+          }
+        ],
+        "articulo-tercero-modificacion-parcial-de-la-ley-5-2002-de-27": [
+          {
+            "idBoe": "BOE-A-2008-15147",
+            "articulo": "art-61-d",
+            "texto": "artículo 61 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-15147",
+            "articulo": "art-61",
+            "texto": "Artículo 61"
+          },
+          {
+            "idBoe": "BOE-A-2008-15147",
+            "articulo": "art-30-e",
+            "texto": "artículo 30 e"
+          }
+        ]
+      }
+    },
+    "BOE-A-2008-14194": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-25": [
+          {
+            "idBoe": "BOE-A-2008-14194",
+            "articulo": "art-30",
+            "texto": "artículos 30"
+          }
+        ],
+        "art-27": [
+          {
+            "idBoe": "BOE-A-2008-14194",
+            "articulo": "art-37",
+            "texto": "artículo 37"
+          },
+          {
+            "idBoe": "BOE-A-2008-14194",
+            "articulo": "art-29",
+            "texto": "artículo 29"
+          },
+          {
+            "idBoe": "BOE-A-2008-14194",
+            "articulo": "art-35",
+            "texto": "artículo 35"
+          },
+          {
+            "idBoe": "BOE-A-2008-14194",
+            "articulo": "art-26",
+            "texto": "artículo 26"
+          },
+          {
+            "idBoe": "BOE-A-2008-14194",
+            "articulo": "art-5",
+            "texto": "artículo 5"
+          },
+          {
+            "idBoe": "BOE-A-2008-14194",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          },
+          {
+            "idBoe": "BOE-A-2008-14194",
+            "articulo": "art-36",
+            "texto": "artículo 36"
+          }
+        ],
+        "art-30": [
+          {
+            "idBoe": "BOE-A-2008-14194",
+            "articulo": "art-4-d",
+            "texto": "artículo 4 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-14194",
+            "articulo": "art-30-c",
+            "texto": "artículo 30 c"
+          }
+        ],
+        "art-32": [
+          {
+            "idBoe": "BOE-A-2008-14194",
+            "articulo": "art-30",
+            "texto": "artículo 30"
+          }
+        ],
+        "art-33": [
+          {
+            "idBoe": "BOE-A-2008-14194",
+            "articulo": "art-32-s",
+            "texto": "artículo 32 s"
+          },
+          {
+            "idBoe": "BOE-A-2008-14194",
+            "articulo": "art-30",
+            "texto": "artículo 30"
+          },
+          {
+            "idBoe": "BOE-A-2008-14194",
+            "articulo": "art-45",
+            "texto": "artículo 45"
+          }
+        ],
+        "art-36": [
+          {
+            "idBoe": "BOE-A-2008-14194",
+            "articulo": "art-37",
+            "texto": "artículo 37"
+          },
+          {
+            "idBoe": "BOE-A-2008-14194",
+            "articulo": "art-4-d",
+            "texto": "artículo 4 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-14194",
+            "articulo": "art-35",
+            "texto": "artículo 35"
+          }
+        ],
+        "art-37": [
+          {
+            "idBoe": "BOE-A-2008-14194",
+            "articulo": "art-36",
+            "texto": "artículo 36"
+          }
+        ],
+        "art-38": [
+          {
+            "idBoe": "BOE-A-2008-14194",
+            "articulo": "art-37-s",
+            "texto": "artículo 37 s"
+          },
+          {
+            "idBoe": "BOE-A-2008-14194",
+            "articulo": "art-36-o",
+            "texto": "artículo 36 o"
+          },
+          {
+            "idBoe": "BOE-A-2008-14194",
+            "articulo": "art-37",
+            "texto": "artículo 37"
+          },
+          {
+            "idBoe": "BOE-A-2008-14194",
+            "articulo": "art-45",
+            "texto": "artículo 45"
+          }
+        ],
+        "art-39": [
+          {
+            "idBoe": "BOE-A-2008-14194",
+            "articulo": "art-5",
+            "texto": "artículo 5"
+          }
+        ],
+        "art-43": [
+          {
+            "idBoe": "BOE-A-2008-14194",
+            "articulo": "art-5",
+            "texto": "artículo 5"
+          }
+        ],
+        "art-44": [
+          {
+            "idBoe": "BOE-A-2008-14194",
+            "articulo": "art-4",
+            "texto": "artículo 4"
+          },
+          {
+            "idBoe": "BOE-A-2008-14194",
+            "articulo": "art-5",
+            "texto": "artículo 5"
+          },
+          {
+            "idBoe": "BOE-A-2008-14194",
+            "articulo": "art-27",
+            "texto": "artículo 27"
+          }
+        ],
+        "art-46": [
+          {
+            "idBoe": "BOE-A-2008-14194",
+            "articulo": "art-45",
+            "texto": "artículo 45"
+          },
+          {
+            "idBoe": "BOE-A-2008-14194",
+            "articulo": "art-99-d",
+            "texto": "artículo 99 d"
+          }
+        ],
+        "art-5": [
+          {
+            "idBoe": "BOE-A-2008-14194",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-6": [
+          {
+            "idBoe": "BOE-A-2008-14194",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2008-14194",
+            "articulo": "art-8",
+            "texto": "artículo 8"
+          }
+        ],
+        "art-8": [
+          {
+            "idBoe": "BOE-A-2008-14194",
+            "articulo": "art-6-y",
+            "texto": "artículos 6 y"
+          },
+          {
+            "idBoe": "BOE-A-2008-14194",
+            "articulo": "art-7",
+            "texto": "artículo 7"
+          }
+        ]
+      }
+    },
+    "BOE-A-2008-13954": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-2": [
+          {
+            "idBoe": "BOE-A-2008-13954",
+            "articulo": "art-8",
+            "texto": "artículo 8"
+          }
+        ],
+        "art-5": [
+          {
+            "idBoe": "BOE-A-2008-13954",
+            "articulo": "art-3-d",
+            "texto": "artículo 3 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2008-13683": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-9": [
+          {
+            "idBoe": "BOE-A-2008-13683",
+            "articulo": "art-20-d",
+            "texto": "artículo 20 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-13683",
+            "articulo": "art-87",
+            "texto": "artículo 87"
+          }
+        ]
+      }
+    },
+    "BOE-A-2008-13685": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-10": [
+          {
+            "idBoe": "BOE-A-2008-13685",
+            "articulo": "art-11",
+            "texto": "artículo 11"
+          }
+        ],
+        "art-100": [
+          {
+            "idBoe": "BOE-A-2008-13685",
+            "articulo": "art-22-d",
+            "texto": "artículo 22 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-13685",
+            "articulo": "art-31-y",
+            "texto": "artículos 31 y"
+          }
+        ],
+        "art-11": [
+          {
+            "idBoe": "BOE-A-2008-13685",
+            "articulo": "art-18",
+            "texto": "artículo 18"
+          }
+        ],
+        "art-14": [
+          {
+            "idBoe": "BOE-A-2008-13685",
+            "articulo": "art-21",
+            "texto": "artículo 21"
+          }
+        ],
+        "art-17": [
+          {
+            "idBoe": "BOE-A-2008-13685",
+            "articulo": "art-32",
+            "texto": "artículo 32"
+          }
+        ],
+        "art-18": [
+          {
+            "idBoe": "BOE-A-2008-13685",
+            "articulo": "art-29",
+            "texto": "artículo 29"
+          }
+        ],
+        "art-19": [
+          {
+            "idBoe": "BOE-A-2008-13685",
+            "articulo": "art-62",
+            "texto": "artículo 62"
+          },
+          {
+            "idBoe": "BOE-A-2008-13685",
+            "articulo": "art-29",
+            "texto": "artículo 29"
+          }
+        ],
+        "art-2": [
+          {
+            "idBoe": "BOE-A-2008-13685",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          }
+        ],
+        "art-23": [
+          {
+            "idBoe": "BOE-A-2008-13685",
+            "articulo": "art-18-y",
+            "texto": "artículos 18 y"
+          },
+          {
+            "idBoe": "BOE-A-2008-13685",
+            "articulo": "art-25-d",
+            "texto": "artículo 25 d"
+          }
+        ],
+        "art-3": [
+          {
+            "idBoe": "BOE-A-2008-13685",
+            "articulo": "art-49",
+            "texto": "artículo 49"
+          }
+        ],
+        "art-31": [
+          {
+            "idBoe": "BOE-A-2008-13685",
+            "articulo": "art-6",
+            "texto": "artículo 6"
+          }
+        ],
+        "art-32": [
+          {
+            "idBoe": "BOE-A-2008-13685",
+            "articulo": "art-4",
+            "texto": "artículo 4"
+          }
+        ],
+        "art-33": [
+          {
+            "idBoe": "BOE-A-2008-13685",
+            "articulo": "art-9",
+            "texto": "artículos 9"
+          },
+          {
+            "idBoe": "BOE-A-2008-13685",
+            "articulo": "art-19",
+            "texto": "artículo 19"
+          },
+          {
+            "idBoe": "BOE-A-2008-13685",
+            "articulo": "art-39-y",
+            "texto": "artículo 39 y"
+          },
+          {
+            "idBoe": "BOE-A-2008-13685",
+            "articulo": "art-62",
+            "texto": "artículo 62"
+          }
+        ],
+        "art-34": [
+          {
+            "idBoe": "BOE-A-2008-13685",
+            "articulo": "art-32",
+            "texto": "artículo 32"
+          },
+          {
+            "idBoe": "BOE-A-2008-13685",
+            "articulo": "art-2",
+            "texto": "artículo 2"
+          }
+        ],
+        "art-38": [
+          {
+            "idBoe": "BOE-A-2008-13685",
+            "articulo": "art-54-d",
+            "texto": "artículo 54 d"
+          }
+        ],
+        "art-4": [
+          {
+            "idBoe": "BOE-A-2008-13685",
+            "articulo": "art-18-y",
+            "texto": "artículos 18 y"
+          }
+        ],
+        "art-41": [
+          {
+            "idBoe": "BOE-A-2008-13685",
+            "articulo": "art-8",
+            "texto": "artículo 8"
+          }
+        ],
+        "art-42": [
+          {
+            "idBoe": "BOE-A-2008-13685",
+            "articulo": "art-38",
+            "texto": "artículo 38"
+          }
+        ],
+        "art-46": [
+          {
+            "idBoe": "BOE-A-2008-13685",
+            "articulo": "art-11",
+            "texto": "artículo 11"
+          }
+        ],
+        "art-48": [
+          {
+            "idBoe": "BOE-A-2008-13685",
+            "articulo": "art-46",
+            "texto": "artículo 46"
+          }
+        ],
+        "art-49": [
+          {
+            "idBoe": "BOE-A-2008-13685",
+            "articulo": "art-48",
+            "texto": "artículo 48"
+          }
+        ],
+        "art-51": [
+          {
+            "idBoe": "BOE-A-2008-13685",
+            "articulo": "art-8-y",
+            "texto": "artículos 8 y"
+          }
+        ],
+        "art-76": [
+          {
+            "idBoe": "BOE-A-2008-13685",
+            "articulo": "art-62",
+            "texto": "artículo 62"
+          }
+        ],
+        "art-81": [
+          {
+            "idBoe": "BOE-A-2008-13685",
+            "articulo": "art-87-y",
+            "texto": "artículo 87 y"
+          }
+        ],
+        "art-82": [
+          {
+            "idBoe": "BOE-A-2008-13685",
+            "articulo": "art-56-d",
+            "texto": "artículo 56 d"
+          }
+        ],
+        "art-86": [
+          {
+            "idBoe": "BOE-A-2008-13685",
+            "articulo": "art-73",
+            "texto": "artículo 73"
+          }
+        ],
+        "art-87": [
+          {
+            "idBoe": "BOE-A-2008-13685",
+            "articulo": "art-81",
+            "texto": "artículo 81"
+          }
+        ],
+        "art-9": [
+          {
+            "idBoe": "BOE-A-2008-13685",
+            "articulo": "art-18-y",
+            "texto": "artículos 18 y"
+          },
+          {
+            "idBoe": "BOE-A-2008-13685",
+            "articulo": "art-5",
+            "texto": "artículo 5"
+          }
+        ],
+        "art-91": [
+          {
+            "idBoe": "BOE-A-2008-13685",
+            "articulo": "art-81",
+            "texto": "artículo 81"
+          }
+        ]
+      }
+    },
+    "BOE-A-2008-13686": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-3": [
+          {
+            "idBoe": "BOE-A-2008-13686",
+            "articulo": "art-20",
+            "texto": "artículos 20"
+          }
+        ]
+      }
+    },
+    "BOE-A-2008-13419": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-10": [
+          {
+            "idBoe": "BOE-A-2008-13419",
+            "articulo": "art-7-d",
+            "texto": "artículo 7 d"
+          }
+        ],
+        "art-8": [
+          {
+            "idBoe": "BOE-A-2008-13419",
+            "articulo": "art-2-d",
+            "texto": "artículo 2 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2008-12849": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {}
+    },
+    "BOE-A-2008-12588": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-12": [
+          {
+            "idBoe": "BOE-A-2008-12588",
+            "articulo": "art-5-d",
+            "texto": "artículo 5 d"
+          }
+        ],
+        "art-18": [
+          {
+            "idBoe": "BOE-A-2008-12588",
+            "articulo": "art-149",
+            "texto": "artículo 149"
+          },
+          {
+            "idBoe": "BOE-A-2008-12588",
+            "articulo": "art-9-d",
+            "texto": "artículo 9 d"
+          }
+        ],
+        "art-21": [
+          {
+            "idBoe": "BOE-A-2008-12588",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          }
+        ],
+        "art-25": [
+          {
+            "idBoe": "BOE-A-2008-12588",
+            "articulo": "art-29",
+            "texto": "artículo 29"
+          }
+        ],
+        "art-35": [
+          {
+            "idBoe": "BOE-A-2008-12588",
+            "articulo": "art-41-d",
+            "texto": "artículo 41 d"
+          }
+        ],
+        "art-36": [
+          {
+            "idBoe": "BOE-A-2008-12588",
+            "articulo": "art-29-d",
+            "texto": "artículo 29 d"
+          }
+        ],
+        "art-43": [
+          {
+            "idBoe": "BOE-A-2008-12588",
+            "articulo": "art-37-d",
+            "texto": "artículo 37 d"
+          }
+        ],
+        "art-45": [
+          {
+            "idBoe": "BOE-A-2008-12588",
+            "articulo": "art-41",
+            "texto": "artículo 41"
+          }
+        ],
+        "art-49": [
+          {
+            "idBoe": "BOE-A-2008-12588",
+            "articulo": "art-41",
+            "texto": "artículo 41"
+          },
+          {
+            "idBoe": "BOE-A-2008-12588",
+            "articulo": "art-35-d",
+            "texto": "artículo 35 d"
+          }
+        ],
+        "art-6": [
+          {
+            "idBoe": "BOE-A-2008-12588",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2008-12588",
+            "articulo": "art-6",
+            "texto": "artículo 6"
+          }
+        ]
+      }
+    },
+    "BOE-A-2008-12526": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-1": [
+          {
+            "idBoe": "BOE-A-2008-12526",
+            "articulo": "art-2-d",
+            "texto": "artículo 2 d"
+          }
+        ],
+        "art-10": [
+          {
+            "idBoe": "BOE-A-2008-12526",
+            "articulo": "art-8",
+            "texto": "artículos 8"
+          }
+        ],
+        "art-11": [
+          {
+            "idBoe": "BOE-A-2008-12526",
+            "articulo": "art-8",
+            "texto": "artículo 8"
+          }
+        ],
+        "art-13": [
+          {
+            "idBoe": "BOE-A-2008-12526",
+            "articulo": "art-62-d",
+            "texto": "artículo 62 d"
+          }
+        ],
+        "art-16": [
+          {
+            "idBoe": "BOE-A-2008-12526",
+            "articulo": "art-7",
+            "texto": "artículo 7"
+          }
+        ],
+        "art-17": [
+          {
+            "idBoe": "BOE-A-2008-12526",
+            "articulo": "art-2-d",
+            "texto": "artículo 2 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-12526",
+            "articulo": "art-40",
+            "texto": "artículos 40"
+          }
+        ],
+        "art-18": [
+          {
+            "idBoe": "BOE-A-2008-12526",
+            "articulo": "art-13",
+            "texto": "artículo 13"
+          }
+        ],
+        "art-22": [
+          {
+            "idBoe": "BOE-A-2008-12526",
+            "articulo": "art-62-d",
+            "texto": "artículo 62 d"
+          }
+        ],
+        "art-24": [
+          {
+            "idBoe": "BOE-A-2008-12526",
+            "articulo": "art-2-d",
+            "texto": "artículo 2 d"
+          }
+        ],
+        "art-29": [
+          {
+            "idBoe": "BOE-A-2008-12526",
+            "articulo": "art-62-d",
+            "texto": "artículo 62 d"
+          }
+        ],
+        "art-34": [
+          {
+            "idBoe": "BOE-A-2008-12526",
+            "articulo": "art-7",
+            "texto": "artículo 7"
+          }
+        ],
+        "art-35": [
+          {
+            "idBoe": "BOE-A-2008-12526",
+            "articulo": "art-8-d",
+            "texto": "artículo 8 d"
+          }
+        ],
+        "art-36": [
+          {
+            "idBoe": "BOE-A-2008-12526",
+            "articulo": "art-7",
+            "texto": "artículo 7"
+          },
+          {
+            "idBoe": "BOE-A-2008-12526",
+            "articulo": "art-8-d",
+            "texto": "artículo 8 d"
+          }
+        ],
+        "art-37": [
+          {
+            "idBoe": "BOE-A-2008-12526",
+            "articulo": "art-17-d",
+            "texto": "artículo 17 d"
+          }
+        ],
+        "art-38": [
+          {
+            "idBoe": "BOE-A-2008-12526",
+            "articulo": "art-40-d",
+            "texto": "artículo 40 d"
+          }
+        ],
+        "art-39": [
+          {
+            "idBoe": "BOE-A-2008-12526",
+            "articulo": "art-40",
+            "texto": "artículo 40"
+          }
+        ],
+        "art-40": [
+          {
+            "idBoe": "BOE-A-2008-12526",
+            "articulo": "art-44-d",
+            "texto": "artículo 44 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-12526",
+            "articulo": "art-56",
+            "texto": "artículo 56"
+          }
+        ],
+        "art-43": [
+          {
+            "idBoe": "BOE-A-2008-12526",
+            "articulo": "art-40-d",
+            "texto": "artículo 40 d"
+          }
+        ],
+        "art-44": [
+          {
+            "idBoe": "BOE-A-2008-12526",
+            "articulo": "art-37",
+            "texto": "artículo 37"
+          }
+        ],
+        "art-45": [
+          {
+            "idBoe": "BOE-A-2008-12526",
+            "articulo": "art-2-d",
+            "texto": "artículo 2 d"
+          }
+        ],
+        "art-46": [
+          {
+            "idBoe": "BOE-A-2008-12526",
+            "articulo": "art-44-d",
+            "texto": "artículo 44 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-12526",
+            "articulo": "art-56",
+            "texto": "artículo 56"
+          }
+        ],
+        "art-50": [
+          {
+            "idBoe": "BOE-A-2008-12526",
+            "articulo": "art-56-d",
+            "texto": "artículo 56 d"
+          }
+        ],
+        "art-51": [
+          {
+            "idBoe": "BOE-A-2008-12526",
+            "articulo": "art-8",
+            "texto": "artículo 8"
+          }
+        ],
+        "art-52": [
+          {
+            "idBoe": "BOE-A-2008-12526",
+            "articulo": "art-56",
+            "texto": "artículo 56"
+          }
+        ],
+        "art-53": [
+          {
+            "idBoe": "BOE-A-2008-12526",
+            "articulo": "art-8",
+            "texto": "artículo 8"
+          }
+        ],
+        "art-63": [
+          {
+            "idBoe": "BOE-A-2008-12526",
+            "articulo": "art-64",
+            "texto": "artículo 64"
+          },
+          {
+            "idBoe": "BOE-A-2008-12526",
+            "articulo": "art-40-y",
+            "texto": "artículos 40 y"
+          }
+        ],
+        "art-66": [
+          {
+            "idBoe": "BOE-A-2008-12526",
+            "articulo": "art-2-d",
+            "texto": "artículo 2 d"
+          }
+        ],
+        "art-72": [
+          {
+            "idBoe": "BOE-A-2008-12526",
+            "articulo": "art-73",
+            "texto": "artículos 73"
+          }
+        ],
+        "art-73": [
+          {
+            "idBoe": "BOE-A-2008-12526",
+            "articulo": "art-66-p",
+            "texto": "artículo 66 p"
+          }
+        ],
+        "art-9": [
+          {
+            "idBoe": "BOE-A-2008-12526",
+            "articulo": "art-2",
+            "texto": "artículo 2"
+          },
+          {
+            "idBoe": "BOE-A-2008-12526",
+            "articulo": "art-56-d",
+            "texto": "artículo 56 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-12526",
+            "articulo": "art-68-d",
+            "texto": "artículo 68 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2008-12528": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-10": [
+          {
+            "idBoe": "BOE-A-2008-12528",
+            "articulo": "art-137-d",
+            "texto": "artículo 137 d"
+          }
+        ],
+        "art-12": [
+          {
+            "idBoe": "BOE-A-2008-12528",
+            "articulo": "art-3-y",
+            "texto": "artículos 3 y"
+          }
+        ],
+        "art-15": [
+          {
+            "idBoe": "BOE-A-2008-12528",
+            "articulo": "art-7-d",
+            "texto": "artículo 7 d"
+          }
+        ],
+        "art-46": [
+          {
+            "idBoe": "BOE-A-2008-12528",
+            "articulo": "art-48-d",
+            "texto": "artículos 48 d"
+          }
+        ],
+        "art-50": [
+          {
+            "idBoe": "BOE-A-2008-12528",
+            "articulo": "art-48-d",
+            "texto": "artículos 48 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-12528",
+            "articulo": "art-48-j",
+            "texto": "artículo 48 j"
+          }
+        ],
+        "art-51": [
+          {
+            "idBoe": "BOE-A-2008-12528",
+            "articulo": "art-46-y",
+            "texto": "artículos 46 y"
+          }
+        ],
+        "art-52": [
+          {
+            "idBoe": "BOE-A-2008-12528",
+            "articulo": "art-48-d",
+            "texto": "artículo 48 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-12528",
+            "articulo": "art-49-d",
+            "texto": "artículo 49 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2008-12529": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-1": [
+          {
+            "idBoe": "BOE-A-2008-12529",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          }
+        ],
+        "art-13": [
+          {
+            "idBoe": "BOE-A-2008-12529",
+            "articulo": "art-12",
+            "texto": "artículo 12"
+          }
+        ],
+        "art-23": [
+          {
+            "idBoe": "BOE-A-2008-12529",
+            "articulo": "art-3-d",
+            "texto": "artículo 3 d"
+          }
+        ],
+        "art-42": [
+          {
+            "idBoe": "BOE-A-2008-12529",
+            "articulo": "art-8-d",
+            "texto": "artículo 8 d"
+          }
+        ],
+        "art-59": [
+          {
+            "idBoe": "BOE-A-2008-12529",
+            "articulo": "art-41-d",
+            "texto": "artículo 41 d"
+          }
+        ],
+        "art-60": [
+          {
+            "idBoe": "BOE-A-2008-12529",
+            "articulo": "art-48-d",
+            "texto": "artículo 48 d"
+          }
+        ],
+        "art-62": [
+          {
+            "idBoe": "BOE-A-2008-12529",
+            "articulo": "art-57-d",
+            "texto": "artículo 57 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2008-12584": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-1": [
+          {
+            "idBoe": "BOE-A-2008-12584",
+            "articulo": "art-10",
+            "texto": "artículo 10"
+          }
+        ],
+        "art-21": [
+          {
+            "idBoe": "BOE-A-2008-12584",
+            "articulo": "art-10-d",
+            "texto": "artículo 10 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2008-12585": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {}
+    },
+    "BOE-A-2008-12490": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-11": [
+          {
+            "idBoe": "BOE-A-2008-12490",
+            "articulo": "art-17-d",
+            "texto": "artículo 17 d"
+          }
+        ],
+        "art-18": [
+          {
+            "idBoe": "BOE-A-2008-12490",
+            "articulo": "art-4",
+            "texto": "artículo 4"
+          }
+        ],
+        "art-20": [
+          {
+            "idBoe": "BOE-A-2008-12490",
+            "articulo": "art-17-d",
+            "texto": "artículo 17 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-12490",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          }
+        ],
+        "art-21": [
+          {
+            "idBoe": "BOE-A-2008-12490",
+            "articulo": "art-20",
+            "texto": "artículo 20"
+          }
+        ],
+        "art-22": [
+          {
+            "idBoe": "BOE-A-2008-12490",
+            "articulo": "art-24",
+            "texto": "artículo 24"
+          }
+        ],
+        "art-23": [
+          {
+            "idBoe": "BOE-A-2008-12490",
+            "articulo": "art-20",
+            "texto": "artículo 20"
+          }
+        ],
+        "art-25": [
+          {
+            "idBoe": "BOE-A-2008-12490",
+            "articulo": "art-20",
+            "texto": "artículo 20"
+          }
+        ],
+        "art-4": [
+          {
+            "idBoe": "BOE-A-2008-12490",
+            "articulo": "art-8-d",
+            "texto": "artículo 8 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-12490",
+            "articulo": "art-18",
+            "texto": "artículo 18"
+          }
+        ],
+        "art-6": [
+          {
+            "idBoe": "BOE-A-2008-12490",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-9": [
+          {
+            "idBoe": "BOE-A-2008-12490",
+            "articulo": "art-10-y",
+            "texto": "artículos 10 y"
+          }
+        ]
+      }
+    },
+    "BOE-A-2008-12492": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-108": [
+          {
+            "idBoe": "BOE-A-2008-12492",
+            "articulo": "art-99-d",
+            "texto": "artículo 99 d"
+          }
+        ],
+        "art-110": [
+          {
+            "idBoe": "BOE-A-2008-12492",
+            "articulo": "art-132",
+            "texto": "artículo 132"
+          }
+        ],
+        "art-51": [
+          {
+            "idBoe": "BOE-A-2008-12492",
+            "articulo": "art-61-d",
+            "texto": "artículo 61 d"
+          }
+        ],
+        "art-67": [
+          {
+            "idBoe": "BOE-A-2008-12492",
+            "articulo": "art-81-d",
+            "texto": "artículo 81 d"
+          }
+        ],
+        "art-80": [
+          {
+            "idBoe": "BOE-A-2008-12492",
+            "articulo": "art-56-d",
+            "texto": "artículo 56 d"
+          }
+        ],
+        "art-84": [
+          {
+            "idBoe": "BOE-A-2008-12492",
+            "articulo": "art-75",
+            "texto": "artículo 75"
+          }
+        ],
+        "art-85": [
+          {
+            "idBoe": "BOE-A-2008-12492",
+            "articulo": "art-74",
+            "texto": "artículo 74"
+          }
+        ],
+        "art-94": [
+          {
+            "idBoe": "BOE-A-2008-12492",
+            "articulo": "art-105-d",
+            "texto": "artículo 105 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2008-12493": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-12": [
+          {
+            "idBoe": "BOE-A-2008-12493",
+            "articulo": "art-142-d",
+            "texto": "artículo 142 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-12493",
+            "articulo": "art-36-d",
+            "texto": "artículo 36 d"
+          }
+        ],
+        "art-16": [
+          {
+            "idBoe": "BOE-A-2008-12493",
+            "articulo": "art-11-l",
+            "texto": "artículo 11 l"
+          }
+        ],
+        "art-17": [
+          {
+            "idBoe": "BOE-A-2008-12493",
+            "articulo": "art-29",
+            "texto": "artículo 29"
+          }
+        ],
+        "art-19": [
+          {
+            "idBoe": "BOE-A-2008-12493",
+            "articulo": "art-10",
+            "texto": "artículo 10"
+          }
+        ],
+        "art-20": [
+          {
+            "idBoe": "BOE-A-2008-12493",
+            "articulo": "art-38-d",
+            "texto": "artículo 38 d"
+          }
+        ],
+        "art-21": [
+          {
+            "idBoe": "BOE-A-2008-12493",
+            "articulo": "art-4",
+            "texto": "artículo 4"
+          }
+        ],
+        "art-23": [
+          {
+            "idBoe": "BOE-A-2008-12493",
+            "articulo": "art-112",
+            "texto": "artículo 112"
+          }
+        ],
+        "art-26": [
+          {
+            "idBoe": "BOE-A-2008-12493",
+            "articulo": "art-10",
+            "texto": "artículo 10"
+          }
+        ],
+        "art-27": [
+          {
+            "idBoe": "BOE-A-2008-12493",
+            "articulo": "art-142-y",
+            "texto": "artículo 142 y"
+          }
+        ],
+        "art-29": [
+          {
+            "idBoe": "BOE-A-2008-12493",
+            "articulo": "art-11",
+            "texto": "artículo 11"
+          }
+        ],
+        "art-3": [
+          {
+            "idBoe": "BOE-A-2008-12493",
+            "articulo": "art-142-d",
+            "texto": "artículo 142 d"
+          }
+        ],
+        "art-35": [
+          {
+            "idBoe": "BOE-A-2008-12493",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-38": [
+          {
+            "idBoe": "BOE-A-2008-12493",
+            "articulo": "art-11",
+            "texto": "artículo 11"
+          }
+        ],
+        "art-4": [
+          {
+            "idBoe": "BOE-A-2008-12493",
+            "articulo": "art-10",
+            "texto": "artículo 10"
+          }
+        ],
+        "art-40": [
+          {
+            "idBoe": "BOE-A-2008-12493",
+            "articulo": "art-36",
+            "texto": "artículo 36"
+          }
+        ],
+        "art-46": [
+          {
+            "idBoe": "BOE-A-2008-12493",
+            "articulo": "art-44-d",
+            "texto": "artículo 44 d"
+          }
+        ],
+        "art-47": [
+          {
+            "idBoe": "BOE-A-2008-12493",
+            "articulo": "art-1-d",
+            "texto": "artículo 1 d"
+          }
+        ],
+        "art-5": [
+          {
+            "idBoe": "BOE-A-2008-12493",
+            "articulo": "art-7-d",
+            "texto": "artículo 7 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-12493",
+            "articulo": "art-8",
+            "texto": "artículo 8"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2008-12493",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          },
+          {
+            "idBoe": "BOE-A-2008-12493",
+            "articulo": "art-4",
+            "texto": "artículo 4"
+          },
+          {
+            "idBoe": "BOE-A-2008-12493",
+            "articulo": "art-35-d",
+            "texto": "artículo 35 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2008-12527": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {}
+    },
+    "BOE-A-2008-12318": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-5": [
+          {
+            "idBoe": "BOE-A-2008-12318",
+            "articulo": "art-6-d",
+            "texto": "artículo 6 d"
+          }
+        ],
+        "art-9": [
+          {
+            "idBoe": "BOE-A-2008-12318",
+            "articulo": "art-44-d",
+            "texto": "artículo 44 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2008-11792": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-106": [
+          {
+            "idBoe": "BOE-A-2008-11792",
+            "articulo": "art-17",
+            "texto": "artículo 17"
+          }
+        ],
+        "art-108": [
+          {
+            "idBoe": "BOE-A-2008-11792",
+            "articulo": "art-17",
+            "texto": "artículo 17"
+          },
+          {
+            "idBoe": "BOE-A-2008-11792",
+            "articulo": "art-94",
+            "texto": "artículo 94"
+          }
+        ],
+        "art-115": [
+          {
+            "idBoe": "BOE-A-2008-11792",
+            "articulo": "art-160",
+            "texto": "artículo 160"
+          }
+        ],
+        "art-119": [
+          {
+            "idBoe": "BOE-A-2008-11792",
+            "articulo": "art-115-o",
+            "texto": "artículo 115 o"
+          }
+        ],
+        "art-126": [
+          {
+            "idBoe": "BOE-A-2008-11792",
+            "articulo": "art-124-y",
+            "texto": "artículo 124 y"
+          },
+          {
+            "idBoe": "BOE-A-2008-11792",
+            "articulo": "art-125",
+            "texto": "artículo 125"
+          }
+        ],
+        "art-128": [
+          {
+            "idBoe": "BOE-A-2008-11792",
+            "articulo": "art-124-y",
+            "texto": "artículo 124 y"
+          },
+          {
+            "idBoe": "BOE-A-2008-11792",
+            "articulo": "art-125",
+            "texto": "artículo 125"
+          }
+        ],
+        "art-13": [
+          {
+            "idBoe": "BOE-A-2008-11792",
+            "articulo": "art-106-d",
+            "texto": "artículo 106 d"
+          }
+        ],
+        "art-130": [
+          {
+            "idBoe": "BOE-A-2008-11792",
+            "articulo": "art-126",
+            "texto": "artículo 126"
+          },
+          {
+            "idBoe": "BOE-A-2008-11792",
+            "articulo": "art-123",
+            "texto": "artículo 123"
+          }
+        ],
+        "art-145": [
+          {
+            "idBoe": "BOE-A-2008-11792",
+            "articulo": "art-144",
+            "texto": "artículo 144"
+          }
+        ],
+        "art-146": [
+          {
+            "idBoe": "BOE-A-2008-11792",
+            "articulo": "art-142-y",
+            "texto": "artículo 142 y"
+          }
+        ],
+        "art-157": [
+          {
+            "idBoe": "BOE-A-2008-11792",
+            "articulo": "art-17",
+            "texto": "artículo 17"
+          }
+        ],
+        "art-160": [
+          {
+            "idBoe": "BOE-A-2008-11792",
+            "articulo": "art-2-y",
+            "texto": "artículos 2 y"
+          },
+          {
+            "idBoe": "BOE-A-2008-11792",
+            "articulo": "art-25",
+            "texto": "artículo 25"
+          }
+        ],
+        "art-161": [
+          {
+            "idBoe": "BOE-A-2008-11792",
+            "articulo": "art-160",
+            "texto": "artículo 160"
+          }
+        ],
+        "art-164": [
+          {
+            "idBoe": "BOE-A-2008-11792",
+            "articulo": "art-103-s",
+            "texto": "artículo 103 s"
+          },
+          {
+            "idBoe": "BOE-A-2008-11792",
+            "articulo": "art-60",
+            "texto": "artículo 60"
+          },
+          {
+            "idBoe": "BOE-A-2008-11792",
+            "articulo": "art-38-d",
+            "texto": "artículo 38 d"
+          }
+        ],
+        "art-166": [
+          {
+            "idBoe": "BOE-A-2008-11792",
+            "articulo": "art-102",
+            "texto": "artículo 102"
+          }
+        ],
+        "art-167": [
+          {
+            "idBoe": "BOE-A-2008-11792",
+            "articulo": "art-260-d",
+            "texto": "artículo 260 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-11792",
+            "articulo": "art-102",
+            "texto": "artículo 102"
+          }
+        ],
+        "art-168": [
+          {
+            "idBoe": "BOE-A-2008-11792",
+            "articulo": "art-133-d",
+            "texto": "artículo 133 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-11792",
+            "articulo": "art-124-d",
+            "texto": "artículo 124 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-11792",
+            "articulo": "art-58-d",
+            "texto": "artículo 58 d"
+          }
+        ],
+        "art-17": [
+          {
+            "idBoe": "BOE-A-2008-11792",
+            "articulo": "art-16",
+            "texto": "artículo 16"
+          }
+        ],
+        "art-171": [
+          {
+            "idBoe": "BOE-A-2008-11792",
+            "articulo": "art-30",
+            "texto": "artículos 30"
+          },
+          {
+            "idBoe": "BOE-A-2008-11792",
+            "articulo": "art-85",
+            "texto": "artículo 85"
+          }
+        ],
+        "art-177": [
+          {
+            "idBoe": "BOE-A-2008-11792",
+            "articulo": "art-72-y",
+            "texto": "artículos 72 y"
+          }
+        ],
+        "art-22": [
+          {
+            "idBoe": "BOE-A-2008-11792",
+            "articulo": "art-38-y",
+            "texto": "artículos 38 y"
+          }
+        ],
+        "art-24": [
+          {
+            "idBoe": "BOE-A-2008-11792",
+            "articulo": "art-72-d",
+            "texto": "artículo 72 d"
+          }
+        ],
+        "art-25": [
+          {
+            "idBoe": "BOE-A-2008-11792",
+            "articulo": "art-105-d",
+            "texto": "artículo 105 d"
+          }
+        ],
+        "art-26": [
+          {
+            "idBoe": "BOE-A-2008-11792",
+            "articulo": "art-23-s",
+            "texto": "artículo 23 s"
+          }
+        ],
+        "art-34": [
+          {
+            "idBoe": "BOE-A-2008-11792",
+            "articulo": "art-206-d",
+            "texto": "artículo 206 d"
+          }
+        ],
+        "art-42": [
+          {
+            "idBoe": "BOE-A-2008-11792",
+            "articulo": "art-23-d",
+            "texto": "artículo 23 d"
+          }
+        ],
+        "art-47": [
+          {
+            "idBoe": "BOE-A-2008-11792",
+            "articulo": "art-99",
+            "texto": "artículo 99"
+          }
+        ],
+        "art-48": [
+          {
+            "idBoe": "BOE-A-2008-11792",
+            "articulo": "art-45",
+            "texto": "artículo 45"
+          }
+        ],
+        "art-51": [
+          {
+            "idBoe": "BOE-A-2008-11792",
+            "articulo": "art-54",
+            "texto": "artículos 54"
+          }
+        ],
+        "art-53": [
+          {
+            "idBoe": "BOE-A-2008-11792",
+            "articulo": "art-51",
+            "texto": "artículo 51"
+          }
+        ],
+        "art-55": [
+          {
+            "idBoe": "BOE-A-2008-11792",
+            "articulo": "art-48-p",
+            "texto": "artículo 48 p"
+          }
+        ],
+        "art-59": [
+          {
+            "idBoe": "BOE-A-2008-11792",
+            "articulo": "art-23",
+            "texto": "artículo 23"
+          }
+        ],
+        "art-64": [
+          {
+            "idBoe": "BOE-A-2008-11792",
+            "articulo": "art-54-y",
+            "texto": "artículos 54 y"
+          }
+        ],
+        "art-66": [
+          {
+            "idBoe": "BOE-A-2008-11792",
+            "articulo": "art-83-d",
+            "texto": "artículo 83 d"
+          }
+        ],
+        "art-68": [
+          {
+            "idBoe": "BOE-A-2008-11792",
+            "articulo": "art-70",
+            "texto": "artículo 70"
+          }
+        ],
+        "art-70": [
+          {
+            "idBoe": "BOE-A-2008-11792",
+            "articulo": "art-48",
+            "texto": "artículo 48"
+          }
+        ],
+        "art-75": [
+          {
+            "idBoe": "BOE-A-2008-11792",
+            "articulo": "art-115-c",
+            "texto": "artículo 115 c"
+          }
+        ],
+        "art-79": [
+          {
+            "idBoe": "BOE-A-2008-11792",
+            "articulo": "art-70",
+            "texto": "artículo 70"
+          }
+        ],
+        "art-8": [
+          {
+            "idBoe": "BOE-A-2008-11792",
+            "articulo": "art-37-d",
+            "texto": "artículo 37 d"
+          }
+        ],
+        "art-82": [
+          {
+            "idBoe": "BOE-A-2008-11792",
+            "articulo": "art-130",
+            "texto": "artículo 130"
+          }
+        ],
+        "art-96": [
+          {
+            "idBoe": "BOE-A-2008-11792",
+            "articulo": "art-17",
+            "texto": "artículo 17"
+          }
+        ],
+        "art-99": [
+          {
+            "idBoe": "BOE-A-2008-11792",
+            "articulo": "art-54-d",
+            "texto": "artículo 54 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-11792",
+            "articulo": "art-40-d",
+            "texto": "artículo 40 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-11792",
+            "articulo": "art-53",
+            "texto": "artículo 53"
+          }
+        ]
+      }
+    },
+    "BOE-A-2008-11793": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-11": [
+          {
+            "idBoe": "BOE-A-2008-11793",
+            "articulo": "art-7",
+            "texto": "artículo 7"
+          },
+          {
+            "idBoe": "BOE-A-2008-11793",
+            "articulo": "art-8-d",
+            "texto": "artículo 8 d"
+          }
+        ],
+        "art-12": [
+          {
+            "idBoe": "BOE-A-2008-11793",
+            "articulo": "art-7",
+            "texto": "art. 7"
+          }
+        ],
+        "art-16": [
+          {
+            "idBoe": "BOE-A-2008-11793",
+            "articulo": "art-3-d",
+            "texto": "artículo 3 d"
+          }
+        ],
+        "art-18": [
+          {
+            "idBoe": "BOE-A-2008-11793",
+            "articulo": "art-2-d",
+            "texto": "artículo 2 d"
+          }
+        ],
+        "art-26": [
+          {
+            "idBoe": "BOE-A-2008-11793",
+            "articulo": "art-23-d",
+            "texto": "artículo 23 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-11793",
+            "articulo": "art-53-d",
+            "texto": "artículo 53 d"
+          }
+        ],
+        "art-3": [
+          {
+            "idBoe": "BOE-A-2008-11793",
+            "articulo": "art-20-d",
+            "texto": "artículo 20 d"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2008-11793",
+            "articulo": "art-12",
+            "texto": "artículo 12"
+          }
+        ],
+        "art-8": [
+          {
+            "idBoe": "BOE-A-2008-11793",
+            "articulo": "art-2-d",
+            "texto": "artículo 2 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-11793",
+            "articulo": "art-26-d",
+            "texto": "artículo 26 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-11793",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          },
+          {
+            "idBoe": "BOE-A-2008-11793",
+            "articulo": "art-25-d",
+            "texto": "artículo 25 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2008-11588": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-13": [
+          {
+            "idBoe": "BOE-A-2008-11588",
+            "articulo": "art-16",
+            "texto": "artículo 16"
+          }
+        ]
+      }
+    },
+    "BOE-A-2008-11589": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-12": [
+          {
+            "idBoe": "BOE-A-2008-11589",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          }
+        ],
+        "art-15": [
+          {
+            "idBoe": "BOE-A-2008-11589",
+            "articulo": "art-12",
+            "texto": "artículo 12"
+          }
+        ],
+        "art-17": [
+          {
+            "idBoe": "BOE-A-2008-11589",
+            "articulo": "art-12",
+            "texto": "artículo 12"
+          }
+        ],
+        "art-3": [
+          {
+            "idBoe": "BOE-A-2008-11589",
+            "articulo": "art-37",
+            "texto": "artículo 37"
+          },
+          {
+            "idBoe": "BOE-A-2008-11589",
+            "articulo": "art-6-y",
+            "texto": "artículos 6 y"
+          }
+        ],
+        "art-5": [
+          {
+            "idBoe": "BOE-A-2008-11589",
+            "articulo": "art-4",
+            "texto": "artículo 4"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2008-11589",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          }
+        ]
+      }
+    },
+    "BOE-A-2008-11590": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-3": [
+          {
+            "idBoe": "BOE-A-2008-11590",
+            "articulo": "art-2",
+            "texto": "artículo 2"
+          }
+        ],
+        "art-5": [
+          {
+            "idBoe": "BOE-A-2008-11590",
+            "articulo": "art-6-d",
+            "texto": "artículo 6 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2008-10330": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {}
+    },
+    "BOE-A-2008-10055": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-11": [
+          {
+            "idBoe": "BOE-A-2008-10055",
+            "articulo": "art-6",
+            "texto": "artículo 6"
+          }
+        ],
+        "art-12": [
+          {
+            "idBoe": "BOE-A-2008-10055",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          }
+        ],
+        "art-13": [
+          {
+            "idBoe": "BOE-A-2008-10055",
+            "articulo": "art-4",
+            "texto": "artículo 4"
+          }
+        ],
+        "art-18": [
+          {
+            "idBoe": "BOE-A-2008-10055",
+            "articulo": "art-16-d",
+            "texto": "artículo 16 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-10055",
+            "articulo": "art-71-d",
+            "texto": "artículo 71 d"
+          }
+        ],
+        "art-3": [
+          {
+            "idBoe": "BOE-A-2008-10055",
+            "articulo": "art-4",
+            "texto": "artículo 4"
+          }
+        ],
+        "art-6": [
+          {
+            "idBoe": "BOE-A-2008-10055",
+            "articulo": "art-11",
+            "texto": "artículo 11"
+          }
+        ],
+        "art-9": [
+          {
+            "idBoe": "BOE-A-2008-10055",
+            "articulo": "art-8",
+            "texto": "artículo 8"
+          }
+        ]
+      }
+    },
+    "BOE-A-2008-10057": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-5": [
+          {
+            "idBoe": "BOE-A-2008-10057",
+            "articulo": "art-4-d",
+            "texto": "artículo 4 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2008-10058": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-28": [
+          {
+            "idBoe": "BOE-A-2008-10058",
+            "articulo": "art-447-d",
+            "texto": "artículo 447 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-2008-10207": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {}
+    },
+    "BOE-A-2008-9608": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2008-9608",
+            "articulo": "art-4",
+            "texto": "artículos 4"
+          }
+        ]
+      }
+    },
+    "BOE-A-2008-9686": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {}
+    },
+    "BOE-A-2008-9292": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-11": [
+          {
+            "idBoe": "BOE-A-2008-9292",
+            "articulo": "art-9-d",
+            "texto": "artículo 9 d"
+          }
+        ],
+        "art-13": [
+          {
+            "idBoe": "BOE-A-2008-9292",
+            "articulo": "art-74",
+            "texto": "artículo 74"
+          },
+          {
+            "idBoe": "BOE-A-2008-9292",
+            "articulo": "art-77",
+            "texto": "artículo 77"
+          }
+        ],
+        "art-6-bis": [
+          {
+            "idBoe": "BOE-A-2008-9292",
+            "articulo": "art-2-a",
+            "texto": "artículos 2 a"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2008-9292",
+            "articulo": "art-3-a",
+            "texto": "artículos 3 a"
+          }
+        ]
+      }
+    },
+    "BOE-A-2008-9294": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-34": [
+          {
+            "idBoe": "BOE-A-2008-9294",
+            "articulo": "art-33",
+            "texto": "artículo 33"
+          }
+        ],
+        "art-35": [
+          {
+            "idBoe": "BOE-A-2008-9294",
+            "articulo": "art-33",
+            "texto": "artículo 33"
+          }
+        ],
+        "art-36": [
+          {
+            "idBoe": "BOE-A-2008-9294",
+            "articulo": "art-33",
+            "texto": "artículo 33"
+          }
+        ],
+        "art-46": [
+          {
+            "idBoe": "BOE-A-2008-9294",
+            "articulo": "art-7",
+            "texto": "artículos 7"
+          },
+          {
+            "idBoe": "BOE-A-2008-9294",
+            "articulo": "art-30-d",
+            "texto": "artículo 30 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-9294",
+            "articulo": "art-33",
+            "texto": "artículo 33"
+          }
+        ],
+        "art-47": [
+          {
+            "idBoe": "BOE-A-2008-9294",
+            "articulo": "art-71",
+            "texto": "artículos 71"
+          }
+        ],
+        "art-48": [
+          {
+            "idBoe": "BOE-A-2008-9294",
+            "articulo": "art-33",
+            "texto": "artículo 33"
+          }
+        ],
+        "art-49": [
+          {
+            "idBoe": "BOE-A-2008-9294",
+            "articulo": "art-4",
+            "texto": "artículo 4"
+          }
+        ],
+        "art-55": [
+          {
+            "idBoe": "BOE-A-2008-9294",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          }
+        ],
+        "art-64": [
+          {
+            "idBoe": "BOE-A-2008-9294",
+            "articulo": "art-54",
+            "texto": "artículo 54"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2008-9294",
+            "articulo": "art-6",
+            "texto": "artículo 6"
+          },
+          {
+            "idBoe": "BOE-A-2008-9294",
+            "articulo": "art-37-d",
+            "texto": "artículo 37 d"
+          }
+        ],
+        "art-72": [
+          {
+            "idBoe": "BOE-A-2008-9294",
+            "articulo": "art-71-s",
+            "texto": "artículo 71 s"
+          }
+        ],
+        "art-76-bis": [
+          {
+            "idBoe": "BOE-A-2008-9294",
+            "articulo": "art-12",
+            "texto": "artículo 12"
+          }
+        ]
+      }
+    },
+    "BOE-A-2008-8907": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-3": [
+          {
+            "idBoe": "BOE-A-2008-8907",
+            "articulo": "art-10",
+            "texto": "artículo 10"
+          },
+          {
+            "idBoe": "BOE-A-2008-8907",
+            "articulo": "art-52",
+            "texto": "artículos 52"
+          }
+        ]
+      }
+    },
+    "BOE-A-2008-8846": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-10": [
+          {
+            "idBoe": "BOE-A-2008-8846",
+            "articulo": "art-48",
+            "texto": "artículos 48"
+          },
+          {
+            "idBoe": "BOE-A-2008-8846",
+            "articulo": "art-49-d",
+            "texto": "artículo 49 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-8846",
+            "articulo": "art-49",
+            "texto": "Artículo 49"
+          },
+          {
+            "idBoe": "BOE-A-2008-8846",
+            "articulo": "art-64",
+            "texto": "Artículo 64"
+          }
+        ]
+      }
+    },
+    "BOE-A-2008-8847": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-6": [
+          {
+            "idBoe": "BOE-A-2008-8847",
+            "articulo": "art-5",
+            "texto": "artículo 5"
+          }
+        ]
+      }
+    },
+    "BOE-A-2008-5723": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {}
+    },
+    "BOE-A-2008-3309": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-1": [
+          {
+            "idBoe": "BOE-A-2008-3309",
+            "articulo": "art-110",
+            "texto": "artículo 110"
+          }
+        ],
+        "art-10": [
+          {
+            "idBoe": "BOE-A-2008-3309",
+            "articulo": "art-36-d",
+            "texto": "artículo 36 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-3309",
+            "articulo": "art-36",
+            "texto": "Artículo 36"
+          }
+        ],
+        "art-11": [
+          {
+            "idBoe": "BOE-A-2008-3309",
+            "articulo": "art-62-d",
+            "texto": "artículo 62 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-3309",
+            "articulo": "art-62",
+            "texto": "Artículo 62"
+          },
+          {
+            "idBoe": "BOE-A-2008-3309",
+            "articulo": "art-64-d",
+            "texto": "artículo 64 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-3309",
+            "articulo": "art-64",
+            "texto": "Artículo 64"
+          },
+          {
+            "idBoe": "BOE-A-2008-3309",
+            "articulo": "art-66-d",
+            "texto": "artículo 66 d"
+          }
+        ],
+        "art-12": [
+          {
+            "idBoe": "BOE-A-2008-3309",
+            "articulo": "art-111-d",
+            "texto": "artículo 111 d"
+          }
+        ],
+        "art-13": [
+          {
+            "idBoe": "BOE-A-2008-3309",
+            "articulo": "art-116-d",
+            "texto": "artículo 116 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-3309",
+            "articulo": "art-116",
+            "texto": "Artículo 116"
+          }
+        ],
+        "art-14": [
+          {
+            "idBoe": "BOE-A-2008-3309",
+            "articulo": "art-117-d",
+            "texto": "artículo 117 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-3309",
+            "articulo": "art-120-d",
+            "texto": "artículo 120 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-3309",
+            "articulo": "art-121-d",
+            "texto": "artículo 121 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-3309",
+            "articulo": "art-121",
+            "texto": "Artículo 121"
+          }
+        ],
+        "art-15": [
+          {
+            "idBoe": "BOE-A-2008-3309",
+            "articulo": "art-31-d",
+            "texto": "artículo 31 d"
+          }
+        ],
+        "art-16": [
+          {
+            "idBoe": "BOE-A-2008-3309",
+            "articulo": "art-32-d",
+            "texto": "artículo 32 d"
+          }
+        ],
+        "art-2": [
+          {
+            "idBoe": "BOE-A-2008-3309",
+            "articulo": "art-121",
+            "texto": "artículo 121"
+          },
+          {
+            "idBoe": "BOE-A-2008-3309",
+            "articulo": "art-25-d",
+            "texto": "artículo 25 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-3309",
+            "articulo": "art-57-y",
+            "texto": "artículos 57 y"
+          },
+          {
+            "idBoe": "BOE-A-2008-3309",
+            "articulo": "art-122",
+            "texto": "artículo 122"
+          }
+        ],
+        "art-3": [
+          {
+            "idBoe": "BOE-A-2008-3309",
+            "articulo": "art-131",
+            "texto": "artículo 131"
+          },
+          {
+            "idBoe": "BOE-A-2008-3309",
+            "articulo": "art-20-d",
+            "texto": "artículo 20 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-3309",
+            "articulo": "art-4-d",
+            "texto": "artículo 4 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-3309",
+            "articulo": "art-132",
+            "texto": "artículo 132"
+          },
+          {
+            "idBoe": "BOE-A-2008-3309",
+            "articulo": "art-40",
+            "texto": "artículo 40"
+          },
+          {
+            "idBoe": "BOE-A-2008-3309",
+            "articulo": "art-57-y",
+            "texto": "artículos 57 y"
+          }
+        ],
+        "art-4": [
+          {
+            "idBoe": "BOE-A-2008-3309",
+            "articulo": "art-131",
+            "texto": "artículo 131"
+          },
+          {
+            "idBoe": "BOE-A-2008-3309",
+            "articulo": "art-40-d",
+            "texto": "artículo 40 d"
+          }
+        ],
+        "art-5": [
+          {
+            "idBoe": "BOE-A-2008-3309",
+            "articulo": "art-121",
+            "texto": "artículo 121"
+          },
+          {
+            "idBoe": "BOE-A-2008-3309",
+            "articulo": "art-122",
+            "texto": "artículo 122"
+          },
+          {
+            "idBoe": "BOE-A-2008-3309",
+            "articulo": "art-123",
+            "texto": "artículo 123"
+          },
+          {
+            "idBoe": "BOE-A-2008-3309",
+            "articulo": "art-133",
+            "texto": "artículo 133"
+          },
+          {
+            "idBoe": "BOE-A-2008-3309",
+            "articulo": "art-132",
+            "texto": "artículo 132"
+          },
+          {
+            "idBoe": "BOE-A-2008-3309",
+            "articulo": "art-20-d",
+            "texto": "artículo 20 d"
+          }
+        ],
+        "art-6": [
+          {
+            "idBoe": "BOE-A-2008-3309",
+            "articulo": "art-211",
+            "texto": "artículo 211"
+          },
+          {
+            "idBoe": "BOE-A-2008-3309",
+            "articulo": "art-57-d",
+            "texto": "artículo 57 d"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2008-3309",
+            "articulo": "art-213",
+            "texto": "artículo 213"
+          },
+          {
+            "idBoe": "BOE-A-2008-3309",
+            "articulo": "art-53",
+            "texto": "artículo 53"
+          },
+          {
+            "idBoe": "BOE-A-2008-3309",
+            "articulo": "art-254-y",
+            "texto": "artículos 254 y"
+          },
+          {
+            "idBoe": "BOE-A-2008-3309",
+            "articulo": "art-24-y",
+            "texto": "artículos 24 y"
+          }
+        ],
+        "art-8": [
+          {
+            "idBoe": "BOE-A-2008-3309",
+            "articulo": "art-220",
+            "texto": "artículo 220"
+          },
+          {
+            "idBoe": "BOE-A-2008-3309",
+            "articulo": "art-213",
+            "texto": "artículo 213"
+          }
+        ],
+        "art-9": [
+          {
+            "idBoe": "BOE-A-2008-3309",
+            "articulo": "art-20-d",
+            "texto": "artículo 20 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-3309",
+            "articulo": "art-20",
+            "texto": "Artículo 20"
+          }
+        ]
+      }
+    },
+    "BOE-A-2008-3180": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-1": [
+          {
+            "idBoe": "BOE-A-2008-3180",
+            "articulo": "art-181-d",
+            "texto": "artículo 181 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-3180",
+            "articulo": "art-6-d",
+            "texto": "artículo 6 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-3180",
+            "articulo": "art-68",
+            "texto": "artículo 68"
+          }
+        ],
+        "art-10": [
+          {
+            "idBoe": "BOE-A-2008-3180",
+            "articulo": "art-15",
+            "texto": "artículo 15"
+          }
+        ],
+        "art-13": [
+          {
+            "idBoe": "BOE-A-2008-3180",
+            "articulo": "art-30",
+            "texto": "artículo 30"
+          },
+          {
+            "idBoe": "BOE-A-2008-3180",
+            "articulo": "art-181",
+            "texto": "artículo 181"
+          }
+        ],
+        "art-16": [
+          {
+            "idBoe": "BOE-A-2008-3180",
+            "articulo": "art-9",
+            "texto": "artículo 9"
+          }
+        ],
+        "art-18": [
+          {
+            "idBoe": "BOE-A-2008-3180",
+            "articulo": "art-13-d",
+            "texto": "artículo 13 d"
+          }
+        ],
+        "art-2": [
+          {
+            "idBoe": "BOE-A-2008-3180",
+            "articulo": "art-4",
+            "texto": "artículo 4"
+          },
+          {
+            "idBoe": "BOE-A-2008-3180",
+            "articulo": "art-26",
+            "texto": "artículo 26"
+          }
+        ],
+        "art-26": [
+          {
+            "idBoe": "BOE-A-2008-3180",
+            "articulo": "art-85-d",
+            "texto": "artículo 85 d"
+          }
+        ],
+        "art-27": [
+          {
+            "idBoe": "BOE-A-2008-3180",
+            "articulo": "art-89-y",
+            "texto": "artículos 89 y"
+          }
+        ],
+        "art-28": [
+          {
+            "idBoe": "BOE-A-2008-3180",
+            "articulo": "art-217-d",
+            "texto": "artículo 217 d"
+          }
+        ],
+        "art-3": [
+          {
+            "idBoe": "BOE-A-2008-3180",
+            "articulo": "art-25-d",
+            "texto": "artículo 25 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-3180",
+            "articulo": "art-5",
+            "texto": "artículos 5"
+          },
+          {
+            "idBoe": "BOE-A-2008-3180",
+            "articulo": "art-180",
+            "texto": "artículo 180"
+          }
+        ],
+        "art-32": [
+          {
+            "idBoe": "BOE-A-2008-3180",
+            "articulo": "art-181",
+            "texto": "artículo 181"
+          }
+        ],
+        "art-6": [
+          {
+            "idBoe": "BOE-A-2008-3180",
+            "articulo": "art-181",
+            "texto": "artículo 181"
+          },
+          {
+            "idBoe": "BOE-A-2008-3180",
+            "articulo": "art-180",
+            "texto": "artículo 180"
+          }
+        ],
+        "art-7": [
+          {
+            "idBoe": "BOE-A-2008-3180",
+            "articulo": "art-92-a",
+            "texto": "artículos 92 a"
+          }
+        ]
+      }
+    },
+    "BOE-A-2008-2989": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {}
+    },
+    "BOE-A-2008-2990": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {}
+    },
+    "BOE-A-2008-2679": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {}
+    },
+    "BOE-A-2008-2490": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-13": [
+          {
+            "idBoe": "BOE-A-2008-2490",
+            "articulo": "art-6-d",
+            "texto": "artículo 6 d"
+          }
+        ],
+        "art-15": [
+          {
+            "idBoe": "BOE-A-2008-2490",
+            "articulo": "art-8",
+            "texto": "artículo 8"
+          }
+        ],
+        "art-21": [
+          {
+            "idBoe": "BOE-A-2008-2490",
+            "articulo": "art-7",
+            "texto": "artículo 7"
+          }
+        ],
+        "art-27": [
+          {
+            "idBoe": "BOE-A-2008-2490",
+            "articulo": "art-2-d",
+            "texto": "artículo 2 d"
+          }
+        ],
+        "art-30": [
+          {
+            "idBoe": "BOE-A-2008-2490",
+            "articulo": "art-28",
+            "texto": "artículo 28"
+          }
+        ],
+        "art-35": [
+          {
+            "idBoe": "BOE-A-2008-2490",
+            "articulo": "art-6-d",
+            "texto": "artículo 6 d"
+          }
+        ],
+        "art-36": [
+          {
+            "idBoe": "BOE-A-2008-2490",
+            "articulo": "art-18",
+            "texto": "artículo 18"
+          }
+        ],
+        "art-38": [
+          {
+            "idBoe": "BOE-A-2008-2490",
+            "articulo": "art-7-d",
+            "texto": "artículo 7 d"
+          }
+        ],
+        "art-4": [
+          {
+            "idBoe": "BOE-A-2008-2490",
+            "articulo": "art-10",
+            "texto": "artículo 10"
+          }
+        ],
+        "art-41": [
+          {
+            "idBoe": "BOE-A-2008-2490",
+            "articulo": "art-27",
+            "texto": "artículos 27"
+          }
+        ],
+        "art-44": [
+          {
+            "idBoe": "BOE-A-2008-2490",
+            "articulo": "art-10-d",
+            "texto": "artículo 10 d"
+          }
+        ],
+        "art-45": [
+          {
+            "idBoe": "BOE-A-2008-2490",
+            "articulo": "art-3-d",
+            "texto": "artículo 3 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-2490",
+            "articulo": "art-41-d",
+            "texto": "artículo 41 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-2490",
+            "articulo": "art-8-d",
+            "texto": "artículo 8 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-2490",
+            "articulo": "art-41",
+            "texto": "artículo 41"
+          }
+        ],
+        "art-46": [
+          {
+            "idBoe": "BOE-A-2008-2490",
+            "articulo": "art-43",
+            "texto": "artículo 43"
+          },
+          {
+            "idBoe": "BOE-A-2008-2490",
+            "articulo": "art-3-d",
+            "texto": "artículo 3 d"
+          },
+          {
+            "idBoe": "BOE-A-2008-2490",
+            "articulo": "art-11-d",
+            "texto": "artículo 11 d"
+          }
+        ],
+        "art-50": [
+          {
+            "idBoe": "BOE-A-2008-2490",
+            "articulo": "art-43",
+            "texto": "artículo 43"
+          }
+        ]
+      }
     }
   },
-  "totalNormasIndexadas": 4973
+  "totalNormasIndexadas": 5023
 };

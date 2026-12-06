@@ -1339,6 +1339,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title6",
       "art-19",
       "Artículo 19. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title6",
+      "art-75",
+      "Artículo 75. Cooperativas, empresas e industrias forest"
     ]
   ],
   "chocolaterias": [
@@ -1615,6 +1621,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title1",
       "art-6",
       "Artículo 6. Formas de violencia LGBTI-fóbica."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de la violencia machista."
     ]
   ],
   "ch4": [
@@ -5121,6 +5133,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title9",
       "art-25",
       "Artículo 25. Actuaciones en memoria de las víctimas."
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title6",
+      "art-28",
+      "Artículo 28. Educación para la paz y la convivencia."
     ]
   ],
   "chabolistas": [
@@ -5371,6 +5389,14 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title4",
       "art-40",
       "Artículo 40. Directrices específicas sobre la protecció"
+    ]
+  ],
+  "chopin": [
+    [
+      "BOE-A-2008-9686",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificaciones del ámbito de algunas áreas "
     ]
   ]
 };

@@ -2809,6 +2809,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-8",
       "Artículo 8. Usos permitidos en el área de la ría."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title3",
+      "art-56",
+      "Artículo 56. Lugares de desembarque y descarga."
     ]
   ],
   "atribuido": [
@@ -7975,6 +7981,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-16",
       "Artículo 16. Funciones del profesorado y apoyo a la pro"
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title3",
+      "art-15",
+      "Artículo 15. Asistencia psicosocial por secuelas."
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title3",
+      "art-16",
+      "Artículo 16. Asistencia psicopedagógica."
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title5",
+      "art-25",
+      "Artículo 25. Distinciones honoríficas."
     ]
   ],
   "ateniendose": [
@@ -9847,6 +9871,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title14",
       "art-140",
       "Artículo 140. Criterios de graduación."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title8",
+      "art-172",
+      "Artículo 172. Sanciones."
     ]
   ],
   "atender": [
@@ -13419,6 +13449,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-38",
       "Artículo 38. Prestaciones tecnológicas."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios orientadores en las intervencion"
     ]
   ],
   "atiendan": [
@@ -16769,6 +16805,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title2",
+      "art-13",
+      "Artículo 13. Acción humanitaria y ayuda de emergencia."
     ]
   ],
   "atribuir": [
@@ -25277,6 +25319,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-65",
       "Artículo 65. Imagen de las mujeres y de los hombres."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-118",
+      "Artículo 118. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-9",
+      "Artículo 9. Principios y deberes en el ejercicio profes"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-4",
+      "Artículo 4. Formas de violencia machista."
     ]
   ],
   "atmosferico": [
@@ -32499,6 +32559,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-40",
       "Artículo 40. Plan estratégico de servicios sociales."
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title4",
+      "art-21",
+      "Artículo 21. Concesión."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title3",
+      "art-43",
+      "Artículo 43. Comisión Gestora."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones de información y sensibilizació"
     ]
   ],
   "atribuyendola": [
@@ -41213,6 +41291,30 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto y formas de violencia de género."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-42",
+      "Artículo 42. Entorno de los monumentos."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title3",
+      "art-22",
+      "Artículo 22. Acoso por razón de sexo o acoso sexual en "
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title4",
+      "art-40",
+      "Artículo 40. Formas y manifestaciones de violencia mach"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de la violencia machista."
     ]
   ],
   "atane": [
@@ -42039,6 +42141,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-40",
       "Artículo 40. Directrices específicas sobre la protecció"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "atlantic": [
@@ -43651,6 +43759,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-27",
       "Artículo 27. Recuperación posesoria."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title2",
+      "art-38",
+      "Artículo 38. Procedimiento de recuperación posesoria."
     ]
   ],
   "atendiera": [
@@ -43791,6 +43905,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-28",
       "Artículo 28. Desahucio administrativo."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title2",
+      "art-41",
+      "Artículo 41. Procedimiento de desahucio."
     ]
   ],
   "atrasadas": [
@@ -46627,6 +46747,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-9",
       "Artículo 9. Devolución de las cantidades depositadas."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title8",
+      "art-176",
+      "Artículo 176. Ejecución forzosa. Multas coercitivas."
     ]
   ],
   "atributo": [
@@ -48805,6 +48931,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-9",
       "Artículo 9. Acreditación de la violencia sobre la mujer"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-33",
+      "Artículo 33. Identificación de las situaciones de viole"
     ]
   ],
   "atraso": [
@@ -50873,6 +51005,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-83",
       "Artículo 83. Reconocimiento de la potestad y principio "
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-93",
+      "Artículo 93. Adquisiciones a título oneroso."
     ]
   ],
   "atentados": [
@@ -52529,6 +52667,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-25",
       "Artículo 25. Comisión de Coordinación de las Policías L"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title2",
+      "art-9",
+      "Artículo 9. Catálogo de Montes de Utilidad Pública."
     ]
   ],
   "atenido": [
@@ -52697,6 +52841,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-65",
       "Artículo 65. Formas de explotación de los bienes o dere"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-109",
+      "Artículo 109. Normas generales."
     ]
   ],
   "atado": [
@@ -53285,6 +53435,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-27",
       "Artículo 27. Declaración de montes de utilidad pública."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title2",
+      "art-18",
+      "Artículo 18. Declaración de montes protectores."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-54",
+      "Artículo 54. Zonas prioritarias de restauración hidroló"
     ]
   ],
   "aterramientos": [
@@ -53719,6 +53881,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-31",
       "Artículo 31. Vigilancia y comunicación del estado fitos"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-67",
+      "Artículo 67. Planificación y prevención."
     ]
   ],
   "atestaciones": [
@@ -54605,6 +54773,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-46",
       "Artículo 46. Prórroga y cese de la situación de riesgo."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title7",
+      "art-88",
+      "Artículo 88. Proporcionalidad."
     ]
   ],
   "atemorizar": [
@@ -55129,6 +55303,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title12",
       "art-109",
       "Artículo 109. Disposiciones disciplinarias de las feder"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title7",
+      "art-88",
+      "Artículo 88. Proporcionalidad."
     ]
   ],
   "atribuyendosele": [
@@ -55561,6 +55741,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-9",
+      "Artículo 9. Principios y deberes en el ejercicio profes"
     ]
   ],
   "atravesarlos": [
@@ -55829,6 +56015,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title7",
+      "art-80",
+      "Artículo 80. Tipificación de las infracciones."
     ]
   ],
   "atp": [
@@ -56137,6 +56329,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-5",
       "Artículo 5. Derechos y obligaciones de los espectadores"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-4",
+      "Artículo 4. Formas de violencia machista."
     ]
   ],
   "atpc": [

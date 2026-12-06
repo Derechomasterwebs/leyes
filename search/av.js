@@ -15013,6 +15013,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-15",
       "Artículo 15. Financiación."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title1",
+      "art-7",
+      "Artículo 7. Prioridades geográficas."
     ]
   ],
   "avisar": [
@@ -15297,6 +15303,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-59",
+      "Artículo 59. Detección y obligación de aviso."
     ]
   ],
   "avenencia": [
@@ -21639,6 +21651,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-45",
       "Artículo 45. Dispensa."
+    ],
+    [
+      "BOE-A-2008-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "avd": [
@@ -23147,6 +23165,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-16",
       "Artículo 16. Etiquetado obligatorio de los productos ar"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "average": [
@@ -23791,6 +23815,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-26",
       "Artículo 26. Reglas de la evaluación ex post."
+    ],
+    [
+      "BOE-A-2008-8847",
+      "title1",
+      "art-4",
+      "Artículo 4. Homologación de títulos con contenido equiv"
     ]
   ],
   "avsf": [
@@ -24085,6 +24115,22 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-24",
       "Artículo 24. Agencia Valenciana de la Energía (AVEN)."
+    ]
+  ],
+  "avivar": [
+    [
+      "BOE-A-2008-11588",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones."
+    ]
+  ],
+  "avall": [
+    [
+      "BOE-A-2008-9686",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificaciones del ámbito de algunas áreas "
     ]
   ]
 };

@@ -18533,6 +18533,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-21",
       "Artículo 21. Obligaciones de los centros de adiestramie"
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title3",
+      "art-42",
+      "Artículo 42. Normas electorales."
     ]
   ],
   "afectarles": [
@@ -18841,6 +18847,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-13",
       "Artículo 13. Escritura de constitución."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de monte."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-66",
+      "Artículo 66. Competencia."
     ]
   ],
   "afronta": [
@@ -21353,6 +21371,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-6",
       "Artículo 6. Prestaciones en materia de salud pública."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title4",
+      "art-40",
+      "Artículo 40. Formas y manifestaciones de violencia mach"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-31",
+      "Artículo 31. Fuerzas y cuerpos de seguridad."
     ]
   ],
   "afloren": [
@@ -21771,6 +21801,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-9",
       "Artículo 9. Afectaciones secundarias."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-49",
+      "Artículo 49. Afectaciones de carácter secundario."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title5",
+      "art-150",
+      "Artículo 150. Facultades del órgano directivo que tenga"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title6",
+      "art-154",
+      "Artículo 154. Iniciativa de las administraciones para l"
     ]
   ],
   "afectarlo": [
@@ -24185,6 +24233,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title3",
+      "art-39",
+      "Artículo 39. Creación, modificación y disolución."
     ]
   ],
   "afrontar": [
@@ -25215,6 +25269,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-12",
       "Artículo 12. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title3",
+      "art-39",
+      "Artículo 39. Adopción de acuerdos."
     ]
   ],
   "aforo": [
@@ -26677,6 +26737,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-22",
       "Artículo 22. Definición."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-24",
+      "Artículo 24. Concepto."
     ]
   ],
   "afiliarse": [
@@ -30107,6 +30173,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2008-8846",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito."
     ]
   ],
   "afianzar": [
@@ -30451,6 +30523,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-47",
       "Artículo 47. Finalidad."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-39",
+      "Artículo 39. Promoción artística y cultural."
     ]
   ],
   "afinidades": [
@@ -31849,6 +31927,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-12",
       "Artículo 12. Actuaciones en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de la violencia machista."
     ]
   ],
   "afianzando": [
@@ -32257,6 +32341,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-49",
       "Artículo 49. Composición."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title1",
+      "art-7",
+      "Artículo 7. Prioridades geográficas."
     ]
   ],
   "aflore": [
@@ -35475,6 +35565,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-6",
       "Artículo 6. Formas de violencia LGBTI-fóbica."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-4",
+      "Artículo 4. Formas de violencia machista."
     ]
   ],
   "afino": [
@@ -35603,6 +35699,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-54",
       "Artículo 54. Definición, tipología y principios."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-4",
+      "Artículo 4. Formas de violencia machista."
     ]
   ],
   "afectandole": [

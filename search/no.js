@@ -13453,6 +13453,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-7",
       "Artículo 7. Criterios para la catalogación o descatalog"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title1",
+      "art-4",
+      "Artículo 4. Bienes catalogados por su relevancia cultur"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title4",
+      "art-56",
+      "Artículo 56. Autorización de actuaciones arqueológicas "
     ]
   ],
   "notorio": [
@@ -25951,6 +25963,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-12",
       "Artículo 12. Terminales, estaciones, apeaderos de los t"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title2",
+      "art-30",
+      "Artículo 30. Otras normas de la investigación."
     ]
   ],
   "notaria": [
@@ -30367,6 +30385,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-62",
       "Artículo 62. Estructura."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-19",
+      "Artículo 19. Salud."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-27",
+      "Artículo 27. Ocio, tiempo libre y turismo."
     ]
   ],
   "noche": [
@@ -36653,6 +36683,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-22",
       "Artículo 22. Alcance y extensión."
+    ],
+    [
+      "BOE-A-2008-16664",
+      "title2",
+      "art-29",
+      "Artículo 29. Subvenciones nominativas."
     ]
   ],
   "notificaciones": [
@@ -38903,6 +38939,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-9",
       "Artículo 9. Administrador de candidatura y administrado"
+    ],
+    [
+      "BOE-A-2008-11589",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición y designación."
     ]
   ],
   "nominativas": [
@@ -46175,6 +46217,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-31",
       "Artículo 31. Transmisión de la condición de socio."
+    ],
+    [
+      "BOE-A-2008-10057",
+      "title1",
+      "art-4",
+      "Artículo 4. Adquisición."
     ]
   ],
   "notablemente": [
@@ -47121,6 +47169,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-56",
       "Artículo 56. Comisión de la Obra Benéfico-Social."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-91",
+      "Artículo 91. Herencias, legados y donaciones."
     ]
   ],
   "normalizados": [
@@ -48999,6 +49053,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-7",
       "Artículo 7. Funcionamiento."
+    ],
+    [
+      "BOE-A-2009-701",
+      "title1",
+      "art-5",
+      "Artículo 5. Publicación y efectos."
     ]
   ],
   "notoriamente": [
@@ -51675,6 +51735,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-45",
       "Artículo 45. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-80",
+      "Artículo 80. Derechos de adquisición preferente."
     ]
   ],
   "norte": [
@@ -52397,6 +52463,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-16",
       "Artículo 16. Educación para el desarrollo y sensibiliza"
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title1",
+      "art-7",
+      "Artículo 7. Prioridades geográficas."
     ]
   ],
   "noches": [
@@ -55699,6 +55771,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-44",
       "Artículo 44. Financiación de los Servicios Sociales de "
+    ],
+    [
+      "BOE-A-2008-17894",
+      "title2",
+      "art-16",
+      "Artículo 16. Fomento y financiación."
     ]
   ],
   "notoria": [
@@ -58545,6 +58623,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-48",
       "Artículo 48. Tratamiento de la información sobre maltra"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-23",
+      "Artículo 23. Tratamiento de la información."
     ]
   ],
   "nombro": [
@@ -60529,6 +60613,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-11",
       "Artículo 11. El director o directora general."
+    ],
+    [
+      "BOE-A-2008-10055",
+      "title1",
+      "art-6",
+      "Artículo 6. Plenario."
     ]
   ],
   "nominas": [
@@ -65765,6 +65855,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-36",
       "Artículo 36. Relaciones de convivencia de ayuda mutua."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-36",
+      "Artículo 36. Documentación aneja a la solicitud."
     ]
   ],
   "nobiliarios": [
@@ -67949,6 +68045,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-121",
+      "Artículo 121. Infracciones graves."
     ]
   ],
   "novedosos": [
@@ -68375,6 +68477,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-67",
+      "Artículo 67. Planificación y prevención."
     ]
   ],
   "nociva": [
@@ -69045,6 +69153,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-7",
       "Artículo 7. Reserva de terrenos para suelo industrial p"
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-19",
+      "Artículo 19. Salud."
     ]
   ],
   "novedad": [
@@ -71359,6 +71473,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title11",
       "art-110",
       "Artículo 110. Responsabilidad por las infracciones en m"
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-47",
+      "Artículo 47. Responsabilidad por las infracciones."
     ]
   ],
   "novedosa": [
@@ -72721,6 +72841,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-41",
       "Artículo 41. Noción de actividad física y deporte unive"
+    ],
+    [
+      "BOE-A-2008-12490",
+      "title1",
+      "art-2",
+      "Artículo 2. Noción de conflicto de intereses."
+    ],
+    [
+      "BOE-A-2008-12493",
+      "title2",
+      "art-8",
+      "Artículo 8. Unidad de convivencia."
     ]
   ],
   "novatorio": [
@@ -74359,6 +74491,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-8",
       "Artículo 8. Modificación de la Ley 2/2008, de 16 de jun"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-105",
+      "Artículo 105. Arrendamiento de inmuebles."
     ]
   ],
   "nominen": [

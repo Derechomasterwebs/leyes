@@ -6407,6 +6407,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title12",
       "art-119",
       "Artículo 119. Objetivos."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title4",
+      "art-79",
+      "Artículo 79. Competencias del Gobierno."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title4",
+      "art-80",
+      "Artículo 80. Instituto Catalán de las Mujeres."
     ]
   ],
   "lugano": [
@@ -10273,6 +10285,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title14",
       "art-137",
       "Artículo 137. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-27",
+      "Artículo 27. Útiles de pesca."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-116",
+      "Artículo 116. Infracciones leves."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-117",
+      "Artículo 117. Infracciones graves."
     ]
   ],
   "lucernarios": [
@@ -11007,6 +11037,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title4",
       "art-28",
       "Artículo 28. Régimen de publicidad."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de la violencia machista."
     ]
   ],
   "lujo": [
@@ -11399,6 +11435,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-39",
       "Artículo 39. Prohibiciones en todas las aguas."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-113",
+      "Artículo 113. Infracciones graves."
     ]
   ],
   "ludicos": [
@@ -11569,6 +11611,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title10",
       "art-102",
       "Artículo 102. Sanciones."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-37",
+      "Artículo 37. Ocio y tiempo libre."
     ]
   ],
   "lusitania": [
@@ -12615,6 +12663,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-28",
       "Artículo 28. Servicios a los miembros de las comunidade"
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-27",
+      "Artículo 27. Ocio, tiempo libre y turismo."
     ]
   ],
   "lumbreras": [

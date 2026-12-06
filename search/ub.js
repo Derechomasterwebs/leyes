@@ -4925,6 +4925,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title8",
       "art-67",
       "Artículo 67. Clases de autorizaciones administrativas."
+    ],
+    [
+      "BOE-A-2008-14194",
+      "title4",
+      "art-37",
+      "Artículo 37. Autorización de los titulares de las estac"
     ]
   ],
   "ubiquen": [
@@ -8025,6 +8031,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title10",
       "art-155",
       "Artículo 155. Planes de actuación."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de monte."
     ]
   ],
   "ubicado": [

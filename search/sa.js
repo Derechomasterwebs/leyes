@@ -13325,6 +13325,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title11",
       "art-110",
       "Artículo 110. Responsabilidad por las infracciones en m"
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-47",
+      "Artículo 47. Responsabilidad por las infracciones."
     ]
   ],
   "salido": [
@@ -27447,6 +27453,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-126",
       "Artículo 126. Bibliotecas escolares en los centros públ"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-24",
+      "Artículo 24. Obligaciones de servicio público."
     ]
   ],
   "salariales": [
@@ -36517,6 +36529,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-13",
       "Artículo 13. Medidas en materia de recursos humanos de "
+    ],
+    [
+      "BOE-A-2008-3309",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificaciones relativas a los plazos de pr"
     ]
   ],
   "sancionadores": [
@@ -39969,6 +39987,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-9",
       "Artículo 9. Competencias básicas."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-38",
+      "Artículo 38. Reconocimiento."
     ]
   ],
   "sancionaran": [
@@ -51225,6 +51249,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-43",
       "Artículo 43. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-45",
+      "Artículo 45. Infracciones graves."
     ]
   ],
   "sake": [
@@ -54371,6 +54401,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title1",
+      "art-6",
+      "Artículo 6. Deberes de cooperación y colaboración."
     ]
   ],
   "salvoconductos": [
@@ -62131,6 +62167,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title9",
       "art-132",
       "Artículo 132. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-117",
+      "Artículo 117. Infracciones graves."
     ]
   ],
   "saludables": [
@@ -63299,6 +63341,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-53",
       "Artículo 53. Protección frente al acoso sexual y al aco"
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-50",
+      "Artículo 50. Graduación de las sanciones."
     ]
   ],
   "sad": [
@@ -64409,6 +64457,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-12",
       "Artículo 12. Tasa por prestaciones de servicios faculta"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-38",
+      "Artículo 38. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title7",
+      "art-80",
+      "Artículo 80. Tipificación de las infracciones."
     ]
   ],
   "santander": [
@@ -64849,6 +64909,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-50",
       "Artículo 50. Publicidad activa. Principios generales."
+    ],
+    [
+      "BOE-A-2008-12490",
+      "title4",
+      "art-16",
+      "Artículo 16. Registro de Bienes y Derechos Patrimoniale"
     ]
   ],
   "satisfaciendo": [
@@ -65651,6 +65717,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-14",
       "Artículo 14. Las vicepresidencias."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-46",
+      "Artículo 46. Infracciones muy graves."
     ]
   ],
   "sabor": [
@@ -71987,6 +72059,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-41",
       "Artículo 41. Clasificación."
+    ],
+    [
+      "BOE-A-2008-11589",
+      "title1",
+      "art-2",
+      "Artículo 2. Sede."
     ]
   ],
   "salamanca": [
@@ -73559,6 +73637,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-9",
       "Artículo 9. Demarcaciones vegueriales."
+    ],
+    [
+      "BOE-A-2008-9686",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificaciones del ámbito de algunas áreas "
     ]
   ],
   "sahagun": [
@@ -76743,6 +76827,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-71",
       "Artículo 71. Cuotas."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title1",
+      "art-4",
+      "Artículo 4. Aumento artificial de la graduación alcohól"
     ]
   ],
   "saludo": [

@@ -10579,6 +10579,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-44",
       "Artículo 44. Creación de los entes."
+    ],
+    [
+      "BOE-A-2008-20584",
+      "title1",
+      "art-5",
+      "Artículo 5. Contrato de gestión y plan de acción anual."
     ]
   ],
   "logro": [
@@ -12939,6 +12945,48 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title14",
       "art-137",
       "Artículo 137. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title3",
+      "art-57",
+      "Artículo 57. Control administrativo de los productos de"
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title3",
+      "art-58",
+      "Artículo 58. Primera venta de productos de la pesca."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title3",
+      "art-59",
+      "Artículo 59. Declaración de recogida."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title6",
+      "art-94",
+      "Artículo 94. Facultades y funciones de inspección."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title7",
+      "art-100",
+      "Artículo 100. Colaboración del sector."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-102",
+      "Artículo 102. Responsables."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-116",
+      "Artículo 116. Infracciones leves."
     ]
   ],
   "localizados": [
@@ -17379,6 +17427,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-17",
       "Artículo 17. Conservación de las zonas de freza."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-67",
+      "Artículo 67. Planificación y prevención."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de la violencia machista."
     ]
   ],
   "lograre": [
@@ -20603,6 +20663,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-2",
       "Artículo 2. Proyectos de actuación territorial y califi"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-63",
+      "Artículo 63. Mantenimiento y restauración del carácter "
     ]
   ],
   "losas": [
@@ -21677,6 +21743,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-11",
       "Artículo 11. Normas generales."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-35",
+      "Artículo 35. Inventario de Árboles y Ejemplares Singula"
     ]
   ],
   "lon": [
@@ -23439,6 +23511,42 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title14",
       "art-140",
       "Artículo 140. Criterios de graduación."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-24",
+      "Artículo 24. Concepto."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title3",
+      "art-58",
+      "Artículo 58. Primera venta de productos de la pesca."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title3",
+      "art-60",
+      "Artículo 60. El transporte anterior a la primera venta."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-106",
+      "Artículo 106. De los bienes aprehendidos, incautados y "
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-109",
+      "Artículo 109. Graduación de las sanciones."
     ]
   ],
   "logrono": [
@@ -24905,6 +25013,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación de la ley."
+    ],
+    [
+      "BOE-A-2008-12585",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2008-12585",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "loteria": [

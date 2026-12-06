@@ -1987,6 +1987,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-44",
       "Artículo 44. Definición."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title5",
+      "art-75",
+      "Artículo 75. Polígonos de cultivos marinos."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title6",
+      "art-94",
+      "Artículo 94. Facultades y funciones de inspección."
     ]
   ],
   "flote": [
@@ -9039,6 +9051,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-45",
       "Artículo 45. Vigilancia."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title2",
+      "art-18",
+      "Artículo 18. Declaración de montes protectores."
     ]
   ],
   "fletamento": [
@@ -9979,6 +9997,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title9",
       "art-128",
       "Artículo 128. Responsabilidades."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-102",
+      "Artículo 102. Responsables."
     ]
   ],
   "flete": [
@@ -13581,6 +13605,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-43",
       "Artículo 43. Fondo de estabilización."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-137",
+      "Artículo 137. Contraprestación económica."
     ]
   ],
   "fluctuacion": [
@@ -14573,6 +14603,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-8",
       "Artículo 8. Protocolos o acuerdos de actuación coordina"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title4",
+      "art-85",
+      "Artículo 85. Protocolos para una intervención coordinad"
     ]
   ],
   "flexibilizada": [
@@ -14957,6 +14993,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title6",
       "art-77-bis",
       "Artículo 77 bis. Adecuación de la flota al estado de lo"
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title7",
+      "art-98",
+      "Artículo 98. Objetivos."
     ]
   ],
   "flojamente": [

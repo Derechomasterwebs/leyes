@@ -7355,6 +7355,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-36",
       "Artículo 36. Prestaciones de servicio."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title5",
+      "art-145",
+      "Artículo 145. Consejo Gestor de Edificios Administrativ"
     ]
   ],
   "elaboracion": [
@@ -29487,6 +29493,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-132",
       "Artículo 132. Régimen de los socios."
+    ],
+    [
+      "BOE-A-2008-20584",
+      "title2",
+      "art-12",
+      "Artículo 12. Del Consejo Rector."
     ]
   ],
   "electorales": [
@@ -39567,6 +39579,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-49",
       "Artículo 49. Plan Anual de Aprovechamientos."
+    ],
+    [
+      "BOE-A-2008-12493",
+      "title3",
+      "art-38",
+      "Artículo 38. Duración de los proyectos."
     ]
   ],
   "elevada": [
@@ -41427,6 +41445,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-9",
       "Artículo 9. Demarcaciones vegueriales."
+    ],
+    [
+      "BOE-A-2008-9686",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificaciones del ámbito de algunas áreas "
     ]
   ],
   "elijan": [
@@ -53597,6 +53621,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-62",
       "Artículo 62. Funciones."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-22",
+      "Artículo 22. Medio ambiente."
     ]
   ],
   "electas": [
@@ -57287,6 +57317,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-18",
       "Artículo 18. Materiales curriculares y libros de texto."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-17",
+      "Artículo 17. Ámbito de la enseñanza universitaria."
     ]
   ],
   "eliminando": [
@@ -58767,6 +58803,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-21",
       "Artículo 21. Condiciones de elegibilidad y causas de in"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-17",
+      "Artículo 17. Ámbito de la enseñanza universitaria."
     ]
   ],
   "elusion": [
@@ -60267,6 +60309,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title11",
       "art-110",
       "Artículo 110. Responsabilidad por las infracciones en m"
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-45",
+      "Artículo 45. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-47",
+      "Artículo 47. Responsabilidad por las infracciones."
     ]
   ],
   "electroliticos": [
@@ -61027,6 +61081,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-3",
       "Artículo 3. Procedimiento."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title3",
+      "art-23",
+      "Artículo 23. Consejería competente en materia de cooper"
     ]
   ],
   "elevarla": [
@@ -61161,6 +61221,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-24",
       "Artículo 24. Elaboración y tramitación."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title3",
+      "art-23",
+      "Artículo 23. Consejería competente en materia de cooper"
     ]
   ],
   "elevarlas": [
@@ -64025,6 +64091,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-25",
+      "Artículo 25. Configuración de los Consejos Reguladores."
     ]
   ],
   "elprimer": [
@@ -64259,6 +64331,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-4",
       "Artículo 4. Promoción y fomento de la calidad."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title1",
+      "art-3",
+      "Artículo 3. Información y promoción."
     ]
   ],
   "electromovilidad": [
@@ -65795,6 +65873,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-12",
       "Artículo 12. Naturaleza, régimen jurídico y ámbito de c"
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-35",
+      "Artículo 35. Solicitudes."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-45",
+      "Artículo 45. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-46",
+      "Artículo 46. Infracciones muy graves."
     ]
   ],
   "elevo": [

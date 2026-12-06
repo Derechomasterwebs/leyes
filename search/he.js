@@ -20679,6 +20679,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-75",
       "Artículo 75. Roturaciones en montes catalogados de util"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de monte."
     ]
   ],
   "heterogeneo": [
@@ -22023,6 +22029,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de monte."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de monte."
     ]
   ],
   "henificado": [
@@ -22099,6 +22111,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-16",
       "Artículo 16. Cofradías, hermandades o mutualidades."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title1",
+      "art-6",
+      "Artículo 6. Deberes de cooperación y colaboración."
     ]
   ],
   "hermandad": [

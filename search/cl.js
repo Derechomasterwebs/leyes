@@ -20295,6 +20295,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-34",
       "Artículo 34. Actuación sobre los medios de comunicación"
+    ],
+    [
+      "BOE-A-2008-12584",
+      "title2",
+      "art-14",
+      "Artículo 14. El Sistema Regional de Ciencia, Tecnología"
     ]
   ],
   "clave": [
@@ -21457,6 +21463,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title7",
       "art-61-ter",
       "Artículo 61 ter. El concierto social."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-68",
+      "Artículo 68. Resolución de autorización o concesión dem"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-104",
+      "Artículo 104. Adquisición de derechos de propiedad inco"
     ]
   ],
   "claras": [
@@ -33203,6 +33221,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-19",
       "Artículo 19. Ahorro energético y sostenibilidad."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-66",
+      "Artículo 66. Competencia."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-15",
+      "Artículo 15. Vinos con denominación de origen."
     ]
   ],
   "climaticamente": [
@@ -36259,6 +36289,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-67",
+      "Artículo 67. Planificación y prevención."
     ]
   ],
   "cloro": [

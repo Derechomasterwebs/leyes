@@ -301,6 +301,36 @@ window.BOE_SEARCH_SHARDS["uv"] = {
       "title5",
       "art-55",
       "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-9",
+      "Artículo 9. Superposición de niveles."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-14",
+      "Artículo 14. Vinos de calidad con indicación geográfica"
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-15",
+      "Artículo 15. Vinos con denominación de origen."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-44",
+      "Artículo 44. Infracciones leves."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-45",
+      "Artículo 45. Infracciones graves."
     ]
   ],
   "uva": [
@@ -981,6 +1011,66 @@ window.BOE_SEARCH_SHARDS["uv"] = {
       "title11",
       "art-106",
       "Artículo 106. Infracciones en materia alimentaria."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title1",
+      "art-3",
+      "Artículo 3. Información y promoción."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title1",
+      "art-4",
+      "Artículo 4. Aumento artificial de la graduación alcohól"
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-14",
+      "Artículo 14. Vinos de calidad con indicación geográfica"
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-16",
+      "Artículo 16. Vinos con denominación de origen calificad"
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-17",
+      "Artículo 17. Vinos de pagos."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-21",
+      "Artículo 21. Fines y funciones de los órganos de gestió"
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-36",
+      "Artículo 36. Documentación aneja a la solicitud."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-37",
+      "Artículo 37. Tramitación."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-45",
+      "Artículo 45. Infracciones graves."
     ]
   ],
   "uve": [

@@ -29569,6 +29569,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-21",
       "Artículo 21. Funciones."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title3",
+      "art-37",
+      "Artículo 37. Funciones."
     ]
   ],
   "empleen": [
@@ -43441,6 +43447,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-56",
       "Artículo 56. Derecho al embarazo y la maternidad."
+    ],
+    [
+      "BOE-A-2009-813",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2009-813",
+      "title1",
+      "art-2",
+      "Artículo 2. Destinatarios."
+    ],
+    [
+      "BOE-A-2009-813",
+      "title1",
+      "art-5",
+      "Artículo 5. Atención a colectivos especialmente vulnera"
     ]
   ],
   "embriaguez": [
@@ -56187,6 +56211,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-57",
       "Artículo 57. Prescripción y caducidad."
+    ],
+    [
+      "BOE-A-2008-14194",
+      "title5",
+      "art-47",
+      "Artículo 47. Prescripción de las infracciones y de las "
     ]
   ],
   "emiten": [
@@ -58505,6 +58535,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-24",
       "Artículo 24. Comunicación entre las entidades del secto"
+    ],
+    [
+      "BOE-A-2008-11793",
+      "title3",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-2008-3309",
+      "title3",
+      "art-15",
+      "Artículo 15. Modificación relativa al método de estimac"
     ]
   ],
   "emisor": [
@@ -64291,6 +64333,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-29",
       "Artículo 29. Principios generales."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-6",
+      "Artículo 6. Órganos consultivos y de participación."
     ]
   ],
   "emprestitos": [
@@ -66997,6 +67045,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title8",
       "art-64",
       "Artículo 64. Colaboración con la red de oficinas comerc"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-66",
+      "Artículo 66. Inmigración."
     ]
   ],
   "empresaria": [
@@ -69289,6 +69343,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title9",
       "art-128",
       "Artículo 128. Responsabilidades."
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title3",
+      "art-55",
+      "Artículo 55. Asociaciones infantiles y juveniles."
     ]
   ],
   "empadronamiento": [
@@ -71683,6 +71743,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-49",
       "Artículo 49. Mujeres mayores."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-4",
+      "Artículo 4. Formas de violencia machista."
     ]
   ],
   "emblemas": [
@@ -72147,6 +72213,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-43",
       "Artículo 43. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-11",
+      "Artículo 11. Protección."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-46",
+      "Artículo 46. Infracciones muy graves."
     ]
   ],
   "emblema": [
@@ -75681,6 +75759,48 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-56",
       "Artículo 56. Derecho al embarazo y la maternidad."
+    ],
+    [
+      "BOE-A-2009-813",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2009-813",
+      "title1",
+      "art-3",
+      "Artículo 3. Información."
+    ],
+    [
+      "BOE-A-2009-813",
+      "title1",
+      "art-5",
+      "Artículo 5. Atención a colectivos especialmente vulnera"
+    ],
+    [
+      "BOE-A-2009-813",
+      "title1",
+      "art-6",
+      "Artículo 6. Sistema Sanitario."
+    ],
+    [
+      "BOE-A-2009-813",
+      "title1",
+      "art-7",
+      "Artículo 7. Sistema Educativo."
+    ],
+    [
+      "BOE-A-2009-813",
+      "title1",
+      "art-9",
+      "Artículo 9. Confidencialidad de las actuaciones."
+    ],
+    [
+      "BOE-A-2009-813",
+      "title1",
+      "art-10",
+      "Artículo 10. Plan integral de Apoyo a la Mujer embaraza"
     ]
   ],
   "empadronado": [
@@ -75881,6 +76001,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-12",
       "Artículo 12. Excepciones al cumplimiento de determinado"
+    ],
+    [
+      "BOE-A-2008-12493",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos de los titulares."
     ]
   ],
   "embotellado": [
@@ -76087,6 +76213,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-24",
       "Artículo 24. Régimen de protección."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-11",
+      "Artículo 11. Protección."
     ]
   ],
   "embotelladas": [
@@ -77121,6 +77259,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-26",
       "Artículo 26. Deslinde y amojonamiento."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title2",
+      "art-14",
+      "Artículo 14. Deslinde de montes de titularidad pública."
     ]
   ],
   "emplazados": [
@@ -80787,6 +80931,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title3",
+      "art-18",
+      "Artículo 18. Acceso al empleo."
     ]
   ],
   "empezaran": [
@@ -81217,6 +81367,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-45",
       "Artículo 45. Perspectiva de género en el Sistema Sanita"
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-19",
+      "Artículo 19. Salud."
     ]
   ],
   "emigracion": [
@@ -82281,6 +82437,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-16",
       "Artículo 16. Cese."
+    ],
+    [
+      "BOE-A-2008-13954",
+      "title2",
+      "art-3",
+      "Artículo 3. Plazos máximos de espera."
     ]
   ],
   "embajador": [
@@ -83145,6 +83307,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-12584",
+      "title4",
+      "art-28",
+      "Artículo 28. Promoción de la investigación, el desarrol"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-40",
+      "Artículo 40. Obligación de confidencialidad."
     ]
   ],
   "emancipado": [
@@ -87161,6 +87335,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-14",
       "Artículo 14. Consentimiento informado y decisión compar"
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title3",
+      "art-55",
+      "Artículo 55. Asociaciones infantiles y juveniles."
     ]
   ],
   "emprenderse": [
@@ -88059,6 +88239,30 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title1",
+      "art-8",
+      "Artículo 8. Prioridades sectoriales."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title2",
+      "art-14",
+      "Artículo 14. Educación y sensibilización para el desarr"
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title2",
+      "art-20",
+      "Artículo 20. Seguimiento, control y evaluación de la co"
     ]
   ],
   "emporda": [
@@ -88569,6 +88773,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-27",
       "Artículo 27. Norma específica reguladora de los vinos d"
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-16",
+      "Artículo 16. Vinos con denominación de origen calificad"
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-17",
+      "Artículo 17. Vinos de pagos."
     ]
   ],
   "embotellador": [
@@ -88671,6 +88887,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2008-14194",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "embriogenesis": [
@@ -89269,6 +89491,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-6",
       "Artículo 6. De la promoción y defensa de las personas m"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-53",
+      "Artículo 53. Competencias."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title7",
+      "art-77",
+      "Artículo 77. Órganos competentes."
     ]
   ],
   "emulsionar": [
@@ -91911,6 +92145,14 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-6",
       "Artículo 6. Hecho imponible."
+    ]
+  ],
+  "embotelle": [
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-16",
+      "Artículo 16. Vinos con denominación de origen calificad"
     ]
   ]
 };

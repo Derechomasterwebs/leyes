@@ -26577,6 +26577,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-5",
       "Artículo 5. Recursos económicos."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title3",
+      "art-40",
+      "Artículo 40. Estatutos."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title2",
+      "art-43",
+      "Artículo 43. Colaboración ciudadana, notarial y registr"
     ]
   ],
   "publicado": [
@@ -30739,6 +30751,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-126",
+      "Artículo 126. Cesiones gratuitas de bienes muebles."
     ]
   ],
   "puntual": [
@@ -33399,6 +33417,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-41",
       "Artículo 41. Instrucción."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title2",
+      "art-29",
+      "Artículo 29. Procedimiento de declaración de los bienes"
     ]
   ],
   "publicaciones": [
@@ -36519,6 +36543,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-106",
       "Artículo 106. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title2",
+      "art-26",
+      "Artículo 26. Comunicación de hechos punibles."
     ]
   ],
   "pueblos": [
@@ -38469,6 +38499,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-51",
       "Artículo 51. Calendario, expediciones y horarios."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title7",
+      "art-80",
+      "Artículo 80. Tipificación de las infracciones."
     ]
   ],
   "pubica": [
@@ -52063,6 +52099,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2008-9686",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificaciones del ámbito de algunas áreas "
     ]
   ],
   "publiciten": [
@@ -55017,6 +55059,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-19",
       "Artículo 19. Infraestructuras de transporte viario. Los"
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title3",
+      "art-20",
+      "Artículo 20. Ayudas en el ámbito del empleo."
     ]
   ],
   "pusieren": [
@@ -55355,6 +55403,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-25",
+      "Artículo 25. Modalidades."
     ]
   ],
   "puntilleros": [
@@ -55463,6 +55517,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-80",
       "Artículo 80. Plazo máximo del procedimiento para la apr"
+    ],
+    [
+      "BOE-A-2009-701",
+      "title1",
+      "art-5",
+      "Artículo 5. Publicación y efectos."
     ]
   ],
   "puntualizar": [

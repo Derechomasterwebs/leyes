@@ -21053,6 +21053,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-64",
       "Artículo 64. Infracciones leves."
+    ],
+    [
+      "BOE-A-2008-12490",
+      "title2",
+      "art-4",
+      "Artículo 4. Fiscalización parlamentaria y denuncias de "
+    ],
+    [
+      "BOE-A-2008-12490",
+      "title4",
+      "art-18",
+      "Artículo 18. Obsequios y donaciones a altos cargos."
+    ],
+    [
+      "BOE-A-2008-12490",
+      "title5",
+      "art-20",
+      "Artículo 20. Infracciones."
     ]
   ],
   "obtendra": [
@@ -29479,6 +29497,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-21",
       "Artículo 21. Catálogo de datos y documentos interoperab"
+    ],
+    [
+      "BOE-A-2008-12490",
+      "title4",
+      "art-16",
+      "Artículo 16. Registro de Bienes y Derechos Patrimoniale"
     ]
   ],
   "obstaculos": [
@@ -47265,6 +47289,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-12",
       "Artículo 12. Composición."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-35",
+      "Artículo 35. Declaración de ruina de bienes inmuebles d"
     ]
   ],
   "obren": [
@@ -54817,6 +54847,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-96",
       "Artículo 96. Actas de conformidad con la normativa turí"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title5",
+      "art-74",
+      "Artículo 74. Extensión, policía y custodia forestal."
     ]
   ],
   "obli": [
@@ -56569,6 +56605,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-5",
       "Artículo 5. Competencias de la Administración de la Com"
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title6",
+      "art-96",
+      "Artículo 96. Otros órganos de inspección."
     ]
   ],
   "obre": [
@@ -61185,6 +61227,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-29",
       "Artículo 29. Constancia del doble precio."
+    ],
+    [
+      "BOE-A-2008-8846",
+      "title1",
+      "art-3",
+      "Artículo 3. Declaración de situación de «suministro ins"
     ]
   ],
   "obstaculizada": [
@@ -64075,6 +64123,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-34",
       "Artículo 34. Artes, modalidades y acciones no autorizad"
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title4",
+      "art-40",
+      "Artículo 40. Formas y manifestaciones de violencia mach"
     ]
   ],
   "obstaculicen": [
@@ -65771,6 +65825,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-11",
       "Artículo 11. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title4",
+      "art-40",
+      "Artículo 40. Formas y manifestaciones de violencia mach"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-4",
+      "Artículo 4. Formas de violencia machista."
     ]
   ],
   "obtuviere": [
@@ -70189,6 +70255,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-9",
       "Artículo 9. Registro de infracciones."
+    ],
+    [
+      "BOE-A-2008-12493",
+      "title2",
+      "art-21",
+      "Artículo 21. Instrucción."
+    ],
+    [
+      "BOE-A-2008-3309",
+      "title3",
+      "art-16",
+      "Artículo 16. Modificación relativa al método de estimac"
     ]
   ],
   "objetivadas": [
@@ -71379,6 +71457,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-63",
+      "Artículo 63. Mantenimiento y restauración del carácter "
     ]
   ],
   "obtendria": [
@@ -73325,6 +73409,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-54",
       "Artículo 54. Definición, tipología y principios."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-4",
+      "Artículo 4. Formas de violencia machista."
     ]
   ],
   "obtentor": [
@@ -74071,6 +74161,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-7",
       "Artículo 7. Sensibilización, divulgación y participació"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-67",
+      "Artículo 67. Planificación y prevención."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-17",
+      "Artículo 17. Ámbito de la enseñanza universitaria."
     ]
   ],
   "obteniendose": [
@@ -74289,6 +74391,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-14",
       "Artículo 14. Derecho a la protección de la salud y a la"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-4",
+      "Artículo 4. Formas de violencia machista."
     ]
   ],
   "objetores": [
@@ -75221,6 +75329,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-47",
       "Artículo 47. Zonas de protección acústica especial (ZPA"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title5",
+      "art-142",
+      "Artículo 142. Gestión de edificios administrativos."
     ]
   ],
   "obtenerlo": [
@@ -76985,6 +77099,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-32",
       "Artículo 32. Requisitos."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-118",
+      "Artículo 118. Enajenación de bienes muebles."
     ]
   ],
   "obvio": [
@@ -77529,6 +77649,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-108",
       "Artículo 108. Endeudamiento."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-29",
+      "Artículo 29. Planes de ordenación de los recursos fores"
     ]
   ],
   "obstetras": [
@@ -77865,6 +77991,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-6",
       "Artículo 6. Funciones del presidente o presidenta."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-31",
+      "Artículo 31. Fuerzas y cuerpos de seguridad."
     ]
   ],
   "obstaculizasen": [
@@ -79835,6 +79967,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-38",
       "Artículo 38. Mujeres con discapacidad."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-71",
+      "Artículo 71. Discapacidad."
     ]
   ],
   "objetan": [
@@ -79851,6 +79989,22 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios informadores."
+    ]
+  ],
+  "obsequiado": [
+    [
+      "BOE-A-2008-12490",
+      "title4",
+      "art-18",
+      "Artículo 18. Obsequios y donaciones a altos cargos."
+    ]
+  ],
+  "objetualmente": [
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-22",
+      "Artículo 22. Contenidos y publicidad con relación a la "
     ]
   ]
 };

@@ -559,6 +559,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-26",
+      "Artículo 26. Deporte."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-105",
+      "Artículo 105. Arrendamiento de inmuebles."
     ]
   ],
   "ceuta": [
@@ -27981,6 +27993,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-30",
       "Artículo 30. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title5",
+      "art-91",
+      "Artículo 91. Transmisión de títulos concesionales."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-124",
+      "Artículo 124. Cesiones gratuitas de propiedad de bienes"
     ]
   ],
   "celeridad": [
@@ -29623,6 +29647,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-23",
       "Artículo 23. Modificación de los artículos 76 y 77 del "
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-124",
+      "Artículo 124. Cesiones gratuitas de propiedad de bienes"
     ]
   ],
   "cedente": [
@@ -34057,6 +34087,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-4",
       "Artículo 4. Composición del Consejo Social de la Univer"
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title3",
+      "art-44",
+      "Artículo 44. Elección, duración y separación del cargo."
     ]
   ],
   "cerradas": [
@@ -40387,6 +40423,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-7",
       "Artículo 7. Designación de los consejeros y constitució"
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title4",
+      "art-40",
+      "Artículo 40. Formas y manifestaciones de violencia mach"
     ]
   ],
   "celebrarlo": [
@@ -43007,6 +43049,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-5",
       "Artículo 5. Provisión de vacantes en el Consejo."
+    ],
+    [
+      "BOE-A-2008-11793",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "cesa": [
@@ -45781,6 +45829,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-75",
       "Artículo 75. Modificación del capital social."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title7",
+      "art-96",
+      "Artículo 96. Registro Regional de Infractores."
     ]
   ],
   "centrales": [
@@ -57821,6 +57875,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-26",
       "Artículo 26. Clases y alcance de las cartas ciudadanas."
+    ],
+    [
+      "BOE-A-2008-3309",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificación de la Tasa 05 por servicios en"
     ]
   ],
   "cesionarios": [
@@ -58525,6 +58585,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-5",
       "Artículo 5. Cesión de los terrenos desafectados."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title5",
+      "art-91",
+      "Artículo 91. Transmisión de títulos concesionales."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-80",
+      "Artículo 80. Derechos de adquisición preferente."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-123",
+      "Artículo 123. Concepto."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-124",
+      "Artículo 124. Cesiones gratuitas de propiedad de bienes"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-125",
+      "Artículo 125. Cesiones gratuitas de uso de bienes inmue"
     ]
   ],
   "cedan": [
@@ -63271,6 +63361,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines y funciones."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title6",
+      "art-44",
+      "Artículo 44. Las universidades y otras instituciones de"
     ]
   ],
   "cesaran": [
@@ -67529,6 +67625,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-25",
       "Artículo 25. Cese."
+    ],
+    [
+      "BOE-A-2008-10055",
+      "title1",
+      "art-11",
+      "Artículo 11. Cese."
     ]
   ],
   "centralizara": [
@@ -69073,6 +69175,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-4",
       "Artículo 4. Constitución."
+    ],
+    [
+      "BOE-A-2008-16664",
+      "title1",
+      "art-5",
+      "Artículo 5. Convenios de colaboración con entidades col"
     ]
   ],
   "cerebrales": [
@@ -70267,6 +70375,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-14",
       "Artículo 14. Cesiones."
+    ],
+    [
+      "BOE-A-2009-813",
+      "title1",
+      "art-9",
+      "Artículo 9. Confidencialidad de las actuaciones."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title1",
+      "art-11",
+      "Artículo 11. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-124",
+      "Artículo 124. Cesiones gratuitas de propiedad de bienes"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title4",
+      "art-78",
+      "Artículo 78. Cesión de datos."
     ]
   ],
   "cercanas": [
@@ -71525,6 +71657,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-40",
       "Artículo 40. Instalación de cerramientos cinegéticos en"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-61",
+      "Artículo 61. Trabajos de extinción."
     ]
   ],
   "centimetros": [
@@ -76749,6 +76887,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-39",
       "Artículo 39. Planificación general."
+    ],
+    [
+      "BOE-A-2008-3309",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificaciones relativas a las deducciones "
     ]
   ],
   "certificable": [
@@ -79943,6 +80087,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title9",
       "art-132",
       "Artículo 132. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-18",
+      "Artículo 18. Artes de pesca."
     ]
   ],
   "centrado": [
@@ -80197,6 +80347,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "centesimas": [
@@ -80553,6 +80709,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Promoción de las políticas de juventud."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-37",
+      "Artículo 37. Ocio y tiempo libre."
     ]
   ],
   "cesantes": [
@@ -80995,6 +81157,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-56",
       "Artículo 56. Turismo marinero."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title5",
+      "art-90",
+      "Artículo 90. Limitaciones y prohibiciones."
     ]
   ],
   "cerbere": [
@@ -82303,6 +82471,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title10",
       "art-140",
       "Artículo 140. Verificación del cumplimiento del pliego "
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-28",
+      "Artículo 28. Control de las denominaciones de origen y "
     ]
   ],
   "centrifugacion": [
@@ -85091,6 +85265,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-15",
       "Artículo 15. Órganos necesarios de las asociaciones."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-84",
+      "Artículo 84. Formalización."
     ]
   ],
   "cevhc": [
@@ -87303,6 +87483,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-33",
+      "Artículo 33. La formación."
     ]
   ],
   "cercenadas": [
@@ -94965,6 +95151,14 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "cebas": [
+    [
+      "BOE-A-2008-12584",
+      "title2",
+      "art-9",
+      "Artículo 9. Composición del Consejo Asesor Regional de "
     ]
   ]
 };

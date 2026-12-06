@@ -751,6 +751,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-1",
       "Artículo 1. Texto Refundido de las disposiciones dictad"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-77",
+      "Artículo 77. Transmisión de derechos reales."
     ]
   ],
   "historico": [
@@ -25549,6 +25555,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-7",
       "Artículo 7. Comunicaciones comerciales y publicidad."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-77",
+      "Artículo 77. Transmisión de derechos reales."
     ]
   ],
   "historial": [
@@ -28255,6 +28267,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-48",
       "Artículo 48. Tipología."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-78",
+      "Artículo 78. Titulización de derechos de cobro."
     ]
   ],
   "hipotecado": [
@@ -28467,6 +28485,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-9",
       "Artículo 9. Información precontractual."
+    ],
+    [
+      "BOE-A-2008-11793",
+      "title3",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "hipotecante": [
@@ -30001,6 +30025,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-62",
       "Artículo 62. Responsabilidad."
+    ],
+    [
+      "BOE-A-2008-16664",
+      "title4",
+      "art-51",
+      "Artículo 51. Obligados al reintegro."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-120",
+      "Artículo 120. Enajenación de títulos valores."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-47",
+      "Artículo 47. Responsabilidad por las infracciones."
     ]
   ],
   "hitos": [
@@ -32047,6 +32089,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-5",
       "Artículo 5. Beneficiarias."
+    ],
+    [
+      "BOE-A-2008-16664",
+      "title2",
+      "art-19",
+      "Artículo 19. Subsanación."
     ]
   ],
   "hipocarbonicos": [
@@ -42801,6 +42849,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-104-bis",
       "Artículo 104 bis. Promoción de los servicios ecosistémi"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-53",
+      "Artículo 53. Competencias."
     ]
   ],
   "hidromorfologicas": [
@@ -43899,6 +43953,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-23-bis",
       "Artículo 23 bis. Artes."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-27",
+      "Artículo 27. Útiles de pesca."
     ]
   ],
   "hidratantes": [
@@ -47797,6 +47857,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title2",
+      "art-15",
+      "Artículo 15. Cooperación Internacional."
     ]
   ],
   "hispasat": [
@@ -50059,6 +50125,14 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title8",
       "art-48",
       "Artículo 48. Documentación para la autorización de las "
+    ]
+  ],
+  "hidrotecnias": [
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-55",
+      "Artículo 55. Proyectos de restauración hidrológico-fore"
     ]
   ]
 };

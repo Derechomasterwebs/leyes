@@ -50223,6 +50223,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title1",
+      "art-8",
+      "Artículo 8. Prioridades sectoriales."
+    ],
+    [
+      "BOE-A-2008-12493",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos de los titulares."
+    ],
+    [
+      "BOE-A-2008-8846",
+      "title4",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "discriminacion": [
@@ -84705,6 +84723,30 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-4",
       "Artículo 4. Promoción y fomento de la calidad."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones de información y sensibilizació"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-18",
+      "Artículo 18. Programas de formación específica sobre la"
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-11",
+      "Artículo 11. Protección."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-46",
+      "Artículo 46. Infracciones muy graves."
     ]
   ],
   "diferenciando": [
@@ -85451,6 +85493,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title10",
       "art-82",
       "Artículo 82. Registro de Entidades, Centros y Servicios"
+    ],
+    [
+      "BOE-A-2008-12584",
+      "title2",
+      "art-12",
+      "Artículo 12. Unidad de gestión del plan regional de cie"
     ]
   ],
   "diploma": [
@@ -90167,6 +90215,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title11",
       "art-111",
       "Artículo 111. Aportación económica de la persona usuari"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title1",
+      "art-8",
+      "Artículo 8. Deberes de los titulares de derechos reales"
     ]
   ],
   "discriminadas": [
@@ -98999,6 +99053,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-9",
       "Artículo 9. Planeamiento general municipal. Objeto, det"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de monte."
     ]
   ],
   "discontinua": [
@@ -114335,6 +114395,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-17",
       "Artículo 17. Naturaleza y composición."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-106",
+      "Artículo 106. De los bienes aprehendidos, incautados y "
     ]
   ],
   "distribuye": [
@@ -116573,6 +116639,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-46",
       "Artículo 46. Alcance."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-34",
+      "Artículo 34. Evaluación de la Administración."
     ]
   ],
   "disciplinario": [
@@ -119915,6 +119987,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-15",
       "Artículo 15. Ayuda humanitaria y de emergencia."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title2",
+      "art-13",
+      "Artículo 13. Acción humanitaria y ayuda de emergencia."
     ]
   ],
   "distribuira": [
@@ -130699,6 +130777,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-87",
       "Artículo 87. Principios generales."
+    ],
+    [
+      "BOE-A-2008-12493",
+      "title3",
+      "art-37",
+      "Artículo 37. Contenido."
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-9",
+      "Artículo 9. Principios y deberes en el ejercicio profes"
     ]
   ],
   "dirigirla": [
@@ -135353,6 +135443,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-7",
       "Artículo 7. Obligaciones del voluntario."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title7",
+      "art-168",
+      "Artículo 168. Tutela funcional de las sociedades mercan"
     ]
   ],
   "dirige": [
@@ -144455,6 +144551,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-17",
       "Artículo 17. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2008-11793",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2008-10207",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "disuelta": [
@@ -145081,6 +145189,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-56",
       "Artículo 56. Creación, modificación, transformación, fu"
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title3",
+      "art-52",
+      "Artículo 52. Liquidación."
     ]
   ],
   "discurra": [
@@ -146905,6 +147019,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-15",
       "Artículo 15. Duración."
+    ],
+    [
+      "BOE-A-2008-3309",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación relativa al procedimiento de t"
     ]
   ],
   "dificulta": [
@@ -147425,6 +147545,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title2",
+      "art-13",
+      "Artículo 13. Acción humanitaria y ayuda de emergencia."
     ]
   ],
   "diari": [
@@ -150057,6 +150183,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-92",
       "Artículo 92. Fondo de Reserva Voluntario."
+    ],
+    [
+      "BOE-A-2008-11588",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines."
     ]
   ],
   "distribuidoras": [
@@ -151369,6 +151501,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "distritos": [
@@ -156019,6 +156157,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-4",
       "Artículo 4. Promoción y fomento de la calidad."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title1",
+      "art-3",
+      "Artículo 3. Información y promoción."
     ]
   ],
   "diligencias": [
@@ -159893,6 +160037,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-3",
       "Artículo 3. Derecho de información."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title5",
+      "art-72",
+      "Artículo 72. Formación y divulgación forestal."
     ]
   ],
   "dirija": [
@@ -161565,6 +161715,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-71",
       "Artículo 71. Principios generales."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title7",
+      "art-98",
+      "Artículo 98. Objetivos."
     ]
   ],
   "dificulte": [
@@ -164599,6 +164755,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-4",
       "Artículo 4. Finalidad."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title3",
+      "art-37",
+      "Artículo 37. Igualdad de oportunidades en el marco de l"
     ]
   ],
   "diferidas": [
@@ -169329,6 +169491,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-118",
       "Artículo 118. La formación permanente en centros públic"
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title3",
+      "art-37",
+      "Artículo 37. Igualdad de oportunidades en el marco de l"
     ]
   ],
   "dispuestos": [
@@ -172321,6 +172489,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-16",
       "Artículo 16. Educación para el desarrollo y sensibiliza"
+    ],
+    [
+      "BOE-A-2008-11588",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines."
     ]
   ],
   "diferenciable": [
@@ -182791,6 +182965,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title7",
       "art-65",
       "Artículo 65. Derechos en relación con el contenido de l"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios relativos a los bienes y derecho"
     ]
   ],
   "diere": [
@@ -184231,6 +184411,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-8",
       "Artículo 8. Prohibición de limitar la adquisición de ar"
+    ],
+    [
+      "BOE-A-2008-15147",
+      "title1",
+      "articulo-segundo-modificacion-parcial-de-la-ley-16-1999-de-2",
+      "Artículo segundo. Modificación parcial de la Ley 16/199"
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title5",
+      "art-85",
+      "Artículo 85. Tramitación de concesiones y autorizacione"
     ]
   ],
   "distinguiendo": [
@@ -187139,6 +187331,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-11",
       "Artículo 11. Coordinación de servicios urbanos e interu"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title2",
+      "art-15",
+      "Artículo 15. Efectos del acuerdo de incoación del proce"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-46",
+      "Artículo 46. Autorización de obras en los conjuntos his"
     ]
   ],
   "discrecionalmente": [
@@ -187855,6 +188059,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-62-bis",
       "Artículo 62 bis. Otorgamiento de la concesión en el sup"
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title5",
+      "art-86",
+      "Artículo 86. Resolución."
     ]
   ],
   "disenara": [
@@ -188625,6 +188841,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-53",
       "Artículo 53. Sistema Aragonés de Información de Servici"
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-34",
+      "Artículo 34. Escuela Regional de Animación y Tiempo Lib"
     ]
   ],
   "disfunciones": [
@@ -191517,6 +191739,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la presente Ley Foral."
+    ],
+    [
+      "BOE-A-2008-12318",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-12318",
+      "title1",
+      "art-7",
+      "Artículo 7. Comisiones de Evaluación."
     ]
   ],
   "diplomatico": [
@@ -192823,6 +193057,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-3",
       "Artículo 3. Actuaciones y convenios."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-66",
+      "Artículo 66. Inmigración."
     ]
   ],
   "difunto": [
@@ -194223,6 +194463,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-20",
       "Artículo 20. Tiendas de conveniencia."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-39",
+      "Artículo 39. Obligaciones de las personas interesadas."
     ]
   ],
   "disenos": [
@@ -195865,6 +196111,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title4",
+      "art-66",
+      "Artículo 66. Principios generales de la identificación."
     ]
   ],
   "diapositivas": [
@@ -197053,6 +197305,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-55",
       "Artículo 55. Requisitos."
+    ],
+    [
+      "BOE-A-2008-3309",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificaciones relativas a las reducciones "
     ]
   ],
   "diversa": [
@@ -202859,6 +203117,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-28",
       "Artículo 28. Servicios a los miembros de las comunidade"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-38",
+      "Artículo 38. Disposiciones generales."
     ]
   ],
   "divisor": [
@@ -205175,6 +205439,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-36",
       "Artículo 36. Prestaciones de servicio."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title1",
+      "art-8",
+      "Artículo 8. Prioridades sectoriales."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title6",
+      "art-46",
+      "Artículo 46. Participación de los sindicatos en la coop"
     ]
   ],
   "diagonal": [
@@ -208135,6 +208411,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title14",
       "art-130",
       "Artículo 130. Concurrencia de responsabilidades."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title7",
+      "art-168",
+      "Artículo 168. Tutela funcional de las sociedades mercan"
     ]
   ],
   "dispensaran": [
@@ -208287,6 +208569,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-14",
       "Artículo 14. Residencias para personas mayores."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title4",
+      "art-48",
+      "Artículo 48. Dispositivos de atención urgente, de acogi"
     ]
   ],
   "disciplinariamente": [
@@ -215777,6 +216065,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title7",
       "art-56",
       "Artículo 56. Ejes estratégicos de dinamización (B)."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-17",
+      "Artículo 17. Vinos de pagos."
     ]
   ],
   "dictaron": [
@@ -221863,6 +222157,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-102",
       "Artículo 102. Proyecto de fusión."
+    ],
+    [
+      "BOE-A-2008-16664",
+      "title4",
+      "art-51",
+      "Artículo 51. Obligados al reintegro."
     ]
   ],
   "diputada": [
@@ -223591,6 +223891,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-32",
       "Artículo 32. Subrogación."
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title2",
+      "art-33",
+      "Artículo 33. Declaración."
     ]
   ],
   "distorsionadores": [
@@ -224167,6 +224473,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-55",
       "Artículo 55. Creación del artículo 22 bis de la Ley 5/2"
+    ],
+    [
+      "BOE-A-2008-16664",
+      "title3",
+      "art-40",
+      "Artículo 40. Retención de pagos."
     ]
   ],
   "dilatar": [
@@ -228627,6 +228939,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-14",
       "Artículo 14. Competencias."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title5",
+      "art-59",
+      "Artículo 59. Infracciones leves."
+    ],
+    [
+      "BOE-A-2008-11793",
+      "title4",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-2008-11588",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "diferenciarse": [
@@ -229105,6 +229435,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-55",
       "Artículo 55. Disolución."
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title3",
+      "art-50",
+      "Artículo 50. Causas de disolución de la asociación."
     ]
   ],
   "distinguen": [
@@ -229701,6 +230037,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-28",
       "Artículo 28. Coordinación de Infraestructuras para el d"
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-17",
+      "Artículo 17. Vinos de pagos."
     ]
   ],
   "dictan": [
@@ -230995,6 +231337,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-26",
       "Artículo 26. Concesión."
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title5",
+      "art-25",
+      "Artículo 25. Distinciones honoríficas."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title3",
+      "art-23",
+      "Artículo 23. Conciliación de la vida laboral, familiar "
     ]
   ],
   "disponente": [
@@ -231153,6 +231507,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-56",
       "Artículo 56. Adquisiciones a título gratuito."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-91",
+      "Artículo 91. Herencias, legados y donaciones."
     ]
   ],
   "dividiendo": [
@@ -234625,6 +234985,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-16",
+      "Artículo 16. Empleo."
     ]
   ],
   "digitalizaran": [
@@ -241009,6 +241375,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-48",
       "Artículo 48. Derechos de los profesionales de los centr"
+    ],
+    [
+      "BOE-A-2008-13954",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley Foral."
+    ],
+    [
+      "BOE-A-2008-13954",
+      "title2",
+      "art-3",
+      "Artículo 3. Plazos máximos de espera."
+    ],
+    [
+      "BOE-A-2008-13954",
+      "title3",
+      "art-7",
+      "Artículo 7. Sistema de información."
     ]
   ],
   "distingan": [
@@ -248277,6 +248661,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-10",
       "Artículo 10. Derechos de las personas en situaciones de"
+    ],
+    [
+      "BOE-A-2008-12493",
+      "title2",
+      "art-30",
+      "Artículo 30. Gradación de las sanciones."
     ]
   ],
   "discutido": [
@@ -251685,6 +252075,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-8",
       "Artículo 8. Bienes de interés cultural."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title1",
+      "art-3",
+      "Artículo 3. Bienes de interés cultural."
     ]
   ],
   "diferenciandose": [
@@ -254217,6 +254613,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-32",
       "Artículo 32. Oficina de Atención a la Víctima del Delit"
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-19",
+      "Artículo 19. Salud."
     ]
   ],
   "diametro": [
@@ -255349,6 +255751,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-25",
       "Artículo 25. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title2",
+      "art-12",
+      "Artículo 12. Competencias."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-65",
+      "Artículo 65. Medidas para facilitar la detección de la "
     ]
   ],
   "distinguirse": [
@@ -258453,6 +258867,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-29",
       "Artículo 29. Registro de Pacientes en Espera de Galicia"
+    ],
+    [
+      "BOE-A-2008-13954",
+      "title2",
+      "art-6",
+      "Artículo 6. Causas de pérdida o de suspensión de la gar"
     ]
   ],
   "distintivas": [
@@ -260585,6 +261005,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-18",
       "Artículo 18. Descripción."
+    ],
+    [
+      "BOE-A-2008-11793",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "dinamizar": [
@@ -261385,6 +261811,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-94",
       "Artículo 94. Principios generales."
+    ],
+    [
+      "BOE-A-2008-12584",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-56",
+      "Artículo 56. Servicios de información y atención a las "
     ]
   ],
   "didactica": [
@@ -265587,6 +266025,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-10",
       "Artículo 10. Funciones en materia de Educación."
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title6",
+      "art-29",
+      "Artículo 29. Difusión del conocimiento sobre el terrori"
+    ],
+    [
+      "BOE-A-2008-10058",
+      "title4",
+      "art-12",
+      "Artículo 12. Fines."
     ]
   ],
   "disenadas": [
@@ -266309,6 +266759,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-20",
       "Artículo 20. Áreas de servicio."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title2",
+      "art-11",
+      "Artículo 11. Planes de Igualdad de Oportunidades entre "
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title2",
+      "art-15",
+      "Artículo 15. Planes municipales de igualdad de oportuni"
     ]
   ],
   "difunden": [
@@ -267395,6 +267857,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-27",
       "Artículo 27. Régimen de acceso y derechos económicos po"
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title3",
+      "art-26",
+      "Artículo 26. Integración social de mujeres en riesgo de"
     ]
   ],
   "distribuirlos": [
@@ -268043,6 +268511,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-17",
       "Artículo 17. Instrumentos para facilitar el uso de los "
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "dismenorrea": [
@@ -269041,6 +269515,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title10",
       "art-19",
       "Artículo 19. Formación y divulgación."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title3",
+      "art-35",
+      "Artículo 35. Mujer y cultura."
     ]
   ],
   "diverso": [
@@ -270067,6 +270547,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-26",
       "Artículo 26. Modificación de la Directriz 63 del texto "
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-63",
+      "Artículo 63. Mantenimiento y restauración del carácter "
     ]
   ],
   "diversificar": [
@@ -271391,6 +271877,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-22",
       "Artículo 22. Infracciones."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de la violencia machista."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-8-bis",
+      "Artículo 8 bis. Investigación en violencia machista dig"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title4",
+      "art-76-ter",
+      "Artículo 76 ter. Responsabilidad de las administracione"
     ]
   ],
   "divorcios": [
@@ -272679,6 +273183,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-24",
       "Artículo 24. Modificación parcial de la Ley 9/1995, de "
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title2",
+      "art-9",
+      "Artículo 9. Observatorio Regional de la Juventud."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios orientadores en las intervencion"
     ]
   ],
   "distribuirlas": [
@@ -272775,6 +273291,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-74",
       "Artículo 74. El capital social."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title2",
+      "art-24",
+      "Artículo 24. Límite a la segregación de montes."
     ]
   ],
   "disidente": [
@@ -273679,6 +274201,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-13",
       "Artículo 13. Infracciones."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios orientadores en las intervencion"
     ]
   ],
   "diferira": [
@@ -277193,6 +277721,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-7",
       "Artículo 7. Consejo del Patrimonio Cultural de Asturias"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title1",
+      "art-6",
+      "Artículo 6. Deberes de cooperación y colaboración."
     ]
   ],
   "disenadores": [
@@ -282073,6 +282607,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-5",
       "Artículo 5. Relaciones con la administración."
+    ],
+    [
+      "BOE-A-2008-13686",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito Personal."
+    ],
+    [
+      "BOE-A-2008-10330",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2008-2989",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "diluyente": [
@@ -283539,6 +284091,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-18",
       "Artículo 18. Emisión de votos particulares."
+    ],
+    [
+      "BOE-A-2008-11589",
+      "title2",
+      "art-7",
+      "Artículo 7. El Pleno."
+    ],
+    [
+      "BOE-A-2008-11589",
+      "title2",
+      "art-8",
+      "Artículo 8. La Comisión Permanente."
     ]
   ],
   "dinamismo": [
@@ -283873,6 +284437,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-140",
       "Artículo 140. Disolución por muerte de uno de los cónyu"
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title3",
+      "art-51",
+      "Artículo 51. Modos de disolución."
     ]
   ],
   "distintiva": [
@@ -284463,6 +285033,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-28",
       "Artículo 28. Régimen de otorgamiento."
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title4",
+      "art-21",
+      "Artículo 21. Concesión."
     ]
   ],
   "diposicion": [
@@ -287829,6 +288405,72 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-5",
       "Artículo 5. Relaciones con la administración."
+    ],
+    [
+      "BOE-A-2008-13686",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2008-13686",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2008-13686",
+      "title1",
+      "art-3",
+      "Articulo 3. Fines y funciones."
+    ],
+    [
+      "BOE-A-2008-13686",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito Personal."
+    ],
+    [
+      "BOE-A-2008-13686",
+      "title1",
+      "art-6",
+      "Artículo 6. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2008-2989",
+      "title1",
+      "art-1",
+      "Artículo 1. Constitución y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2008-2989",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2008-2989",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2008-2989",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligatoriedad de la colegiación."
+    ],
+    [
+      "BOE-A-2008-2989",
+      "title1",
+      "art-5",
+      "Artículo 5. Normativa reguladora."
+    ],
+    [
+      "BOE-A-2008-2989",
+      "title1",
+      "art-6",
+      "Artículo 6. Relaciones con la Administración."
     ]
   ],
   "discreta": [
@@ -289549,6 +290191,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2008-11793",
+      "title2",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "diferenciaciones": [
@@ -294327,6 +294975,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-41",
       "Artículo 41. Plan Nacional de Actuaciones Prioritarias "
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title4",
+      "art-42",
+      "Artículo 42. Concepto."
     ]
   ],
   "dilataran": [
@@ -295323,6 +295977,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-26",
       "Artículo 26. Deslinde y amojonamiento."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title2",
+      "art-14",
+      "Artículo 14. Deslinde de montes de titularidad pública."
     ]
   ],
   "diagnosticable": [
@@ -296001,6 +296661,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-8-bis",
+      "Artículo 8 bis. Investigación en violencia machista dig"
     ]
   ],
   "disponerla": [
@@ -296529,6 +297195,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-22",
       "Artículo 22. Competencias del Vicepresidente."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title3",
+      "art-43",
+      "Artículo 43. Comisión Gestora."
     ]
   ],
   "dispersarlos": [
@@ -297197,6 +297869,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-77",
       "Artículo 77. Obligaciones de los titulares de documento"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-47",
+      "Artículo 47. Autorización de intervenciones en bienes m"
     ]
   ],
   "diligenciacion": [
@@ -298481,6 +299159,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2008-13686",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito Personal."
     ]
   ],
   "disfuncionalidad": [
@@ -298731,6 +299415,28 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-45",
       "Artículo 45. Criterios y coordinación de las inspeccion"
+    ]
+  ],
+  "didacticamente": [
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-38",
+      "Artículo 38. Instalaciones en bienes inmuebles de inter"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-43",
+      "Artículo 43. Instalaciones en los conjuntos históricos,"
+    ]
+  ],
+  "dificultarlos": [
+    [
+      "BOE-A-2008-12490",
+      "title3",
+      "art-5",
+      "Artículo 5. Principios de actuación."
     ]
   ]
 };

@@ -655,6 +655,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-17",
       "Artículo 17. Otras medidas."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title8",
+      "art-175",
+      "Artículo 175. Reparación e indemnización de daños y per"
     ]
   ],
   "iran": [
@@ -3883,6 +3889,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title7",
       "art-59",
       "Artículo 59. Principios disciplinarios."
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title2",
+      "art-24",
+      "Artículo 24. Infracciones."
     ]
   ],
   "irregulares": [
@@ -8049,6 +8061,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-40",
       "Artículo 40. Concesiones demaniales."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-68",
+      "Artículo 68. Resolución de autorización o concesión dem"
     ]
   ],
   "irroguen": [
@@ -9333,6 +9351,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title2",
+      "art-10",
+      "Artículo 10. Desafectación de montes demaniales."
     ]
   ],
   "irrogarian": [

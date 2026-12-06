@@ -906,5 +906,13 @@ window.BOE_SEARCH_SHARDS["cs"] = {
       "art-19",
       "Artículo 19. Centro Superior de Investigación en Salud "
     ]
+  ],
+  "cstc": [
+    [
+      "BOE-A-2008-12584",
+      "title2",
+      "art-9",
+      "Artículo 9. Composición del Consejo Asesor Regional de "
+    ]
   ]
 };

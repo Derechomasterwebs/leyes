@@ -2099,6 +2099,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title5",
       "art-56",
       "Artículo 56. Coordinación con otros planes de investiga"
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title1",
+      "art-7",
+      "Artículo 7. Prioridades geográficas."
     ]
   ],
   "iberoamericana": [

@@ -3855,6 +3855,30 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-23-quater",
       "Artículo 23 quater. Prohibiciones."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-28",
+      "Artículo 28. Prohibiciones."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title5",
+      "art-74",
+      "Artículo 74. Zonas de interés para cultivos marinos."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title5",
+      "art-75",
+      "Artículo 75. Polígonos de cultivos marinos."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-113",
+      "Artículo 113. Infracciones graves."
     ]
   ],
   "nauticas": [
@@ -10876,6 +10900,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
     ],
     [
       "BOE-A-2026-14659",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-9608",
       "title1",
       "art-1",
       "Artículo 1. Objeto."
@@ -24161,6 +24191,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-33",
       "Artículo 33. Medidas de protección a los deportistas en"
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title2",
+      "art-12",
+      "Artículo 12. Constitución de la asociación."
     ]
   ],
   "nacientes": [
@@ -25601,6 +25637,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-50",
+      "Artículo 50. Derecho a obtener las prestaciones del Fon"
     ]
   ],
   "navegado": [
@@ -28395,6 +28437,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-84",
       "Artículo 84. Actuación ante un riesgo de salud pública."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-51",
+      "Artículo 51. Mutación demanial interna."
     ]
   ],
   "narraran": [
@@ -29871,6 +29919,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición del Consejo."
+    ],
+    [
+      "BOE-A-2008-20584",
+      "title2",
+      "art-12",
+      "Artículo 12. Del Consejo Rector."
     ]
   ],
   "nasas": [
@@ -31161,6 +31215,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title14",
       "art-138",
       "Artículo 138. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-27",
+      "Artículo 27. Útiles de pesca."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-114",
+      "Artículo 114. Infracciones muy graves."
     ]
   ],
   "naeo": [
@@ -34269,6 +34335,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-37",
       "Artículo 37. Modalidades."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-25",
+      "Artículo 25. Modalidades."
     ]
   ],
   "nacra": [
@@ -34421,6 +34493,38 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "naturals": [
+    [
+      "BOE-A-2008-9686",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificaciones del ámbito de algunas áreas "
+    ]
+  ],
+  "naturalicen": [
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-16",
+      "Artículo 16. Análisis e interpretación de la cultura de"
+    ]
+  ],
+  "nalidad": [
+    [
+      "BOE-A-2008-2990",
+      "title1",
+      "art-1",
+      "Artículo 1. Constitución y naturaleza jurídica."
+    ]
+  ],
+  "nara": [
+    [
+      "BOE-A-2008-2990",
+      "title1",
+      "art-6",
+      "Artículo 6. Relaciones con la Administración."
     ]
   ]
 };

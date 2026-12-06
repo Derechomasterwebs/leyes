@@ -12413,6 +12413,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-15",
       "Artículo 15. Ayuda humanitaria y de emergencia."
+    ],
+    [
+      "BOE-A-2008-12584",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios informadores."
     ]
   ],
   "vinculado": [
@@ -15921,6 +15927,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title14",
       "art-136",
       "Artículo 136. Infracciones leves."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-117",
+      "Artículo 117. Infracciones graves."
     ]
   ],
   "violencia": [
@@ -29209,6 +29221,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-7",
       "Artículo 7. Derechos de las personas usuarias de servic"
+    ],
+    [
+      "BOE-A-2008-12493",
+      "title2",
+      "art-8",
+      "Artículo 8. Unidad de convivencia."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-2",
+      "Artículo 2. Garantía de los derechos de las mujeres."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios orientadores en las intervencion"
     ]
   ],
   "viceversa": [
@@ -51025,6 +51055,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title14",
       "art-131",
       "Artículo 131. Vinculación con el orden jurisdiccional p"
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-2",
+      "Artículo 2. Profesiones propias del deporte y ámbito fu"
     ]
   ],
   "viviendas": [
@@ -59481,6 +59517,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-74",
       "Artículo 74. Requisitos para la creación de entidades l"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-115",
+      "Artículo 115. Enajenación directa."
     ]
   ],
   "viables": [
@@ -60853,6 +60895,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2008-8846",
+      "title4",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "violentamente": [
@@ -71379,6 +71427,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos de los viales destinados a los i"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title4",
+      "art-55",
+      "Artículo 55. Clasificación de actuaciones arqueológicas"
     ]
   ],
   "vistos": [
@@ -72225,6 +72279,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-37",
       "Artículo 37. Contenedores."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title7",
+      "art-80",
+      "Artículo 80. Tipificación de las infracciones."
     ]
   ],
   "videomagneticos": [
@@ -75867,6 +75927,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-5",
       "Artículo 5. Derechos y obligaciones de los espectadores"
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-18",
+      "Artículo 18. Educación."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title4",
+      "art-43",
+      "Artículo 43. Prevención en el ámbito educativo."
     ]
   ],
   "viven": [
@@ -77659,6 +77731,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-6",
       "Artículo 6. Prestaciones en materia de salud pública."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de la violencia machista."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios orientadores en las intervencion"
     ]
   ],
   "vizcaya": [
@@ -81687,6 +81771,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-7",
       "Artículo 7. Confidencialidad de otros datos especialmen"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-59",
+      "Artículo 59. Necesidad de título habilitante."
     ]
   ],
   "vive": [
@@ -82795,6 +82885,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. De la mediación familiar y su finalidad."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title3",
+      "art-31",
+      "Artículo 31. Dimensión educativa."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title4",
+      "art-43",
+      "Artículo 43. Prevención en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-17",
+      "Artículo 17. Ámbito de la enseñanza universitaria."
     ]
   ],
   "virus": [
@@ -83349,6 +83457,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-23",
       "Artículo 23. La Red de Vigilancia Epidemiológica de Cas"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-72",
+      "Artículo 72. Virus de la inmunodeficiencia humana."
     ]
   ],
   "visibilidad": [
@@ -88319,6 +88433,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-20",
       "Artículo 20. Tiendas de conveniencia."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title5",
+      "art-74",
+      "Artículo 74. Extensión, policía y custodia forestal."
     ]
   ],
   "victimizacion": [
@@ -88939,6 +89059,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-45",
       "Artículo 45. Protocolos de Intervención."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios orientadores en las intervencion"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title4",
+      "art-76-bis",
+      "Artículo 76 bis. Responsabilidad de las administracione"
     ]
   ],
   "visibilizando": [
@@ -91563,6 +91701,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-27",
       "Artículo 27. Derechos de las mujeres viudas."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title3",
+      "art-26",
+      "Artículo 26. Integración social de mujeres en riesgo de"
     ]
   ],
   "vitalicio": [
@@ -92141,6 +92285,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-5",
       "Artículo 5. Titulares del derecho."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-31",
+      "Artículo 31. Fuerzas y cuerpos de seguridad."
     ]
   ],
   "vivieran": [
@@ -93273,6 +93423,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-69",
       "Artículo 69. Sanciones disciplinarias en el ámbito doce"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-79",
+      "Artículo 79. Efectos de la extinción de la concesión."
     ]
   ],
   "viudo": [
@@ -96471,6 +96627,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-43",
       "Artículo 43. Principios generales sobre los aprovechami"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-30",
+      "Artículo 30. La gestión forestal sostenible."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-67",
+      "Artículo 67. Planificación y prevención."
     ]
   ],
   "vitaminas": [
@@ -97991,6 +98159,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title14",
       "art-137",
       "Artículo 137. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-69",
+      "Artículo 69. Recursos genéticos forestales."
     ]
   ],
   "vid": [
@@ -98461,6 +98635,42 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-16",
       "Artículo 16. Fines y funciones de los órganos de gestió"
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title1",
+      "art-3",
+      "Artículo 3. Información y promoción."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-7",
+      "Artículo 7. Normativa específica para cada nivel."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-8",
+      "Artículo 8. Caracterización de cada nivel de protección"
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-12",
+      "Artículo 12. Vinos de mesa con derecho a la mención «vi"
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-15",
+      "Artículo 15. Vinos con denominación de origen."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-36",
+      "Artículo 36. Documentación aneja a la solicitud."
     ]
   ],
   "visitados": [
@@ -99373,6 +99583,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title14",
       "art-137",
       "Artículo 137. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de monte."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-67",
+      "Artículo 67. Planificación y prevención."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-68",
+      "Artículo 68. Lucha y control."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-69",
+      "Artículo 69. Recursos genéticos forestales."
     ]
   ],
   "visitan": [
@@ -99949,6 +100183,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-23",
       "Artículo 23. La Red de Vigilancia Epidemiológica de Cas"
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-19",
+      "Artículo 19. Salud."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-4",
+      "Artículo 4. Formas de violencia machista."
     ]
   ],
   "visor": [
@@ -101951,6 +102197,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-34",
       "Artículo 34. Equipos y maquinaria."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title4",
+      "art-40",
+      "Artículo 40. Formas y manifestaciones de violencia mach"
     ]
   ],
   "visitara": [
@@ -102553,6 +102805,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-68",
       "Artículo 68. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-9",
+      "Artículo 9. Superposición de niveles."
     ]
   ],
   "vitivinicola": [
@@ -103305,6 +103563,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title8",
       "art-89",
       "Artículo 89. Asociaciones de productores de Euskadi."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-11",
+      "Artículo 11. Protección."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-21",
+      "Artículo 21. Fines y funciones de los órganos de gestió"
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-50",
+      "Artículo 50. Graduación de las sanciones."
     ]
   ],
   "vinedos": [
@@ -103577,6 +103859,42 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-8",
       "Artículo 8. Contenido mínimo de las ordenanzas de pasto"
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-13",
+      "Artículo 13. Vinos de calidad producidos en regiones de"
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-16",
+      "Artículo 16. Vinos con denominación de origen calificad"
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-17",
+      "Artículo 17. Vinos de pagos."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-18",
+      "Artículo 18. Órganos de gestión."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-39",
+      "Artículo 39. Obligaciones de las personas interesadas."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-40",
+      "Artículo 40. Inspección."
     ]
   ],
   "viticola": [
@@ -104041,6 +104359,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen del suelo rústico."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-9",
+      "Artículo 9. Superposición de niveles."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-12",
+      "Artículo 12. Vinos de mesa con derecho a la mención «vi"
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-45",
+      "Artículo 45. Infracciones graves."
     ]
   ],
   "viticolas": [
@@ -104881,6 +105217,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen del suelo rústico."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-21",
+      "Artículo 21. Fines y funciones de los órganos de gestió"
     ]
   ],
   "vigiladas": [
@@ -106633,6 +106975,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-15",
       "Artículo 15. Obligaciones y efectos de los museos y col"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-64",
+      "Artículo 64. Uso privativo."
     ]
   ],
   "viceconsejeria": [
@@ -107031,6 +107379,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-34",
       "Artículo 34. Inspección y control."
+    ],
+    [
+      "BOE-A-2008-3180",
+      "title2",
+      "art-11",
+      "Artículo 11. La Presidencia."
     ]
   ],
   "visceras": [
@@ -107717,6 +108071,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-50",
       "Artículo 50. Infracciones leves."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title1",
+      "art-4",
+      "Artículo 4. Aumento artificial de la graduación alcohól"
     ]
   ],
   "viticultora": [
@@ -108199,6 +108559,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-45",
+      "Artículo 45. Infracciones graves."
     ]
   ],
   "vinilos": [
@@ -108623,6 +108989,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-9",
       "Artículo 9. Requisitos para la autorización deportiva d"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title2",
+      "art-18",
+      "Artículo 18. Declaración de montes protectores."
     ]
   ],
   "viticultoras": [
@@ -108667,6 +109039,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-16",
       "Artículo 16. Inscripción."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-35",
+      "Artículo 35. Solicitudes."
     ]
   ],
   "viticultores": [
@@ -109061,6 +109439,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-21",
+      "Artículo 21. Fines y funciones de los órganos de gestió"
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-39",
+      "Artículo 39. Obligaciones de las personas interesadas."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-40",
+      "Artículo 40. Inspección."
     ]
   ],
   "viejas": [
@@ -109333,6 +109729,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-43",
       "Artículo 43. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-45",
+      "Artículo 45. Infracciones graves."
     ]
   ],
   "videollamadas": [
@@ -111873,6 +112275,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-40",
       "Artículo 40. Notificación de enfermedades y procesos pa"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-62",
+      "Artículo 62. Zonas de alto riesgo de incendio."
     ]
   ],
   "vigi": [
@@ -113081,6 +113489,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. Formas y manifestaciones de la violencia de"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-4",
+      "Artículo 4. Formas de violencia machista."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-47",
+      "Artículo 47. Prestación económica única por daños y sec"
     ]
   ],
   "vibracion": [
@@ -114599,6 +115019,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-16",
       "Artículo 16. Fines y funciones de los órganos de gestió"
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title1",
+      "art-4",
+      "Artículo 4. Aumento artificial de la graduación alcohól"
     ]
   ],
   "victorias": [
@@ -120935,6 +121361,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-73",
       "Artículo 73. Resolución del expediente."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-44",
+      "Artículo 44. Infracciones leves."
     ]
   ],
   "visbreaking": [
@@ -121065,6 +121497,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-44",
       "Artículo 44. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-46",
+      "Artículo 46. Infracciones muy graves."
     ]
   ],
   "viciadas": [
@@ -121765,6 +122203,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-38",
       "Artículo 38. Infracciones leves."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-44",
+      "Artículo 44. Infracciones leves."
     ]
   ],
   "violines": [
@@ -122011,6 +122455,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-93",
       "Artículo 93. Sobre la atención de emergencia y especial"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "vidual": [
@@ -122513,6 +122963,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-12",
       "Artículo 12. Transportes."
+    ],
+    [
+      "BOE-A-2008-9608",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-9608",
+      "title2",
+      "art-2",
+      "Artículo 2. Creación del registro y obligatoriedad de l"
+    ],
+    [
+      "BOE-A-2008-9608",
+      "title3",
+      "art-4",
+      "Artículo 4. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2008-9608",
+      "title3",
+      "art-5",
+      "Artículo 5. Infracciones graves."
     ]
   ],
   "vincularlos": [
@@ -124289,6 +124763,22 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-25",
       "Artículo 25. Principios pedagógicos."
+    ]
+  ],
+  "viu": [
+    [
+      "BOE-A-2008-11590",
+      "title1",
+      "art-1",
+      "Artículo 1. Reconocimiento de la Universitat Internacio"
+    ]
+  ],
+  "vict": [
+    [
+      "BOE-A-2008-9686",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificaciones del ámbito de algunas áreas "
     ]
   ]
 };

@@ -422,5 +422,55 @@ window.BOE_SEARCH_SHARDS["lr"] = {
       "art-7",
       "Artículo 7."
     ]
+  ],
+  "lrm": [
+    [
+      "BOE-A-2008-12588",
+      "title2",
+      "art-20",
+      "Artículo 20. Seguimiento, control y evaluación de la co"
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title5",
+      "art-38",
+      "Artículo 38. Situación administrativa del personal de l"
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title6",
+      "art-47",
+      "Artículo 47. Los voluntarios."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-26",
+      "Artículo 26. Deporte."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title2",
+      "art-6",
+      "Artículo 6. Consejo Asesor Regional de la Mujer."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title2",
+      "art-10",
+      "Artículo 10. Informes de impacto de género."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title3",
+      "art-31",
+      "Artículo 31. Dimensión educativa."
+    ],
+    [
+      "BOE-A-2008-12584",
+      "title2",
+      "art-10",
+      "Artículo 10. Funcionamiento."
+    ]
   ]
 };

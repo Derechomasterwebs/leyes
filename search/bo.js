@@ -9161,6 +9161,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-51",
       "Artículo 51. UGP Montaña de Palencia (O)."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title1",
+      "art-3",
+      "Artículo 3. Bienes de interés cultural."
     ]
   ],
   "botella": [
@@ -10167,6 +10173,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-37",
+      "Artículo 37. Certificación forestal y compra responsabl"
     ]
   ],
   "botanica": [
@@ -11077,6 +11089,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-15",
       "Artículo 15. Derecho de acceso a la información pública"
+    ],
+    [
+      "BOE-A-2008-11589",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "borrara": [
@@ -13363,6 +13381,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title7",
       "art-99",
       "Artículo 99. Adición de una disposición adicional a la "
+    ],
+    [
+      "BOE-A-2008-8846",
+      "title4",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "bocas": [
@@ -16263,6 +16287,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-56",
       "Artículo 56. T5: Tasa a embarcaciones deportivas y de r"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title6",
+      "art-79",
+      "Artículo 79. Créditos."
     ]
   ],
   "boca": [
@@ -17937,6 +17967,30 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen del suelo rústico."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-13",
+      "Artículo 13. Vinos de calidad producidos en regiones de"
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-16",
+      "Artículo 16. Vinos con denominación de origen calificad"
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-17",
+      "Artículo 17. Vinos de pagos."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-18",
+      "Artículo 18. Órganos de gestión."
     ]
   ],
   "bolsos": [
@@ -18267,6 +18321,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-11",
       "Artículo 11. Exenciones y bonificaciones en tasas auton"
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-11",
+      "Artículo 11. Protección."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-45",
+      "Artículo 45. Infracciones graves."
     ]
   ],
   "boyas": [
@@ -18443,6 +18509,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title14",
       "art-136",
       "Artículo 136. Infracciones leves."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-117",
+      "Artículo 117. Infracciones graves."
     ]
   ],
   "boya": [
@@ -22229,6 +22301,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2008-8846",
+      "title4",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "borrado": [
@@ -25089,6 +25167,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-62",
       "Artículo 62. Supuestos especiales de cambio de activida"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de monte."
     ]
   ],
   "bosch": [
@@ -25737,6 +25821,14 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title8",
       "art-90",
       "Artículo 90. Directrices en materia de prevención de ri"
+    ]
+  ],
+  "bollarines": [
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-121",
+      "Artículo 121. Infracciones graves."
     ]
   ]
 };

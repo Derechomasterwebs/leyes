@@ -1345,6 +1345,12 @@ window.BOE_SEARCH_SHARDS["xe"] = {
       "title3",
       "art-47",
       "Artículo 47. Acciones y medidas de prevención."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-18",
+      "Artículo 18. Educación."
     ]
   ],
   "xerostomia": [

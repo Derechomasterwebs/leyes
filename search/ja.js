@@ -1295,6 +1295,30 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title5",
       "art-58",
       "Artículo 58. Objetivo."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title5",
+      "art-75",
+      "Artículo 75. Polígonos de cultivos marinos."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title5",
+      "art-87",
+      "Artículo 87. Modificación y revisión."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title5",
+      "art-90",
+      "Artículo 90. Limitaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-121",
+      "Artículo 121. Infracciones graves."
     ]
   ],
   "jardin": [
@@ -1585,6 +1609,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title2",
       "art-8",
       "Artículo 8. Bienes de interés cultural."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title1",
+      "art-3",
+      "Artículo 3. Bienes de interés cultural."
     ]
   ],
   "jardineria": [

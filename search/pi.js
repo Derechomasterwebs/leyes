@@ -3723,6 +3723,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-73",
       "Artículo 73. Supuestos de creación de entidades locales"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title2",
+      "art-10",
+      "Artículo 10. Desafectación de montes demaniales."
     ]
   ],
   "pierdan": [
@@ -4229,6 +4235,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-4",
       "Artículo 4. Pérdida de la condición de miembro del Cons"
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title3",
+      "art-55",
+      "Artículo 55. Asociaciones infantiles y juveniles."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-69",
+      "Artículo 69. Pérdida de la condición demanial."
     ]
   ],
   "piden": [
@@ -5759,6 +5777,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-36",
       "Artículo 36. Concepto."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title4",
+      "art-48",
+      "Artículo 48. Dispositivos de atención urgente, de acogi"
     ]
   ],
   "pignoraticios": [
@@ -6899,6 +6923,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-4",
       "Artículo 4. Pérdida de la condición de miembro del Cons"
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title3",
+      "art-55",
+      "Artículo 55. Asociaciones infantiles y juveniles."
     ]
   ],
   "pignoracion": [
@@ -7771,6 +7801,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-26",
       "Artículo 26. Declaración responsable."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title4",
+      "art-55",
+      "Artículo 55. Clasificación de actuaciones arqueológicas"
     ]
   ],
   "pintados": [
@@ -18027,6 +18063,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-60",
       "Artículo 60. Del uso social y educativo en los montes."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-44",
+      "Artículo 44. Acceso público a los montes."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title7",
+      "art-80",
+      "Artículo 80. Tipificación de las infracciones."
     ]
   ],
   "pignorado": [
@@ -18065,6 +18113,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-10",
       "Artículo 10. Estructura de Radio Televisión Madrid."
+    ],
+    [
+      "BOE-A-2008-11793",
+      "title3",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "pignorarse": [
@@ -19633,6 +19687,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "picadas": [
@@ -22307,6 +22367,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-14",
       "Artículo 14. Ejercicio de los derechos de los usuarios "
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de monte."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-39",
+      "Artículo 39. Supervisión administrativa de los aprovech"
     ]
   ],
   "piezometrica": [

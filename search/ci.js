@@ -30443,6 +30443,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title8",
       "art-86",
       "Artículo 86. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title7",
+      "art-80",
+      "Artículo 80. Tipificación de las infracciones."
     ]
   ],
   "circunscripciones": [
@@ -32513,6 +32519,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-13",
       "Artículo 13. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title2",
+      "art-33",
+      "Artículo 33. Declaración."
     ]
   ],
   "civica": [
@@ -36645,6 +36657,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación de categorías."
+    ],
+    [
+      "BOE-A-2008-13954",
+      "title2",
+      "art-3",
+      "Artículo 3. Plazos máximos de espera."
     ]
   ],
   "circulares": [
@@ -42405,6 +42423,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title8",
       "art-86",
       "Artículo 86. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title7",
+      "art-80",
+      "Artículo 80. Tipificación de las infracciones."
     ]
   ],
   "cientificos": [
@@ -48169,6 +48193,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-143",
       "Artículo 143. Residencias escolares públicas."
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title2",
+      "art-33",
+      "Artículo 33. Declaración."
+    ],
+    [
+      "BOE-A-2008-11793",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "circuito": [
@@ -49671,6 +49707,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-62",
       "Artículo 62. Responsabilidad."
+    ],
+    [
+      "BOE-A-2008-12493",
+      "title2",
+      "art-3",
+      "Artículo 3. Finalidad y naturaleza jurídica."
     ]
   ],
   "cia": [
@@ -59575,6 +59617,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-59",
       "Artículo 59. Actuación para víctimas de acoso a través "
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de la violencia machista."
     ]
   ],
   "cinta": [
@@ -60109,6 +60157,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-6",
+      "Artículo 6. Los directores deportivos."
     ]
   ],
   "cierres": [
@@ -63765,6 +63819,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-12",
       "Artículo 12. Concepto y contenidos."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-58",
+      "Artículo 58. Prevención."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title7",
+      "art-80",
+      "Artículo 80. Tipificación de las infracciones."
     ]
   ],
   "cinematograficos": [
@@ -68977,6 +69043,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-2008-10330",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "cis": [

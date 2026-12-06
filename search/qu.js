@@ -9671,6 +9671,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-26",
       "Artículo 26. Contenido de la historia clínica."
+    ],
+    [
+      "BOE-A-2008-13954",
+      "title2",
+      "art-6",
+      "Artículo 6. Causas de pérdida o de suspensión de la gar"
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title4",
+      "art-40",
+      "Artículo 40. Formas y manifestaciones de violencia mach"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-75",
+      "Artículo 75. Mutilaciones genitales femeninas."
     ]
   ],
   "quinientos": [
@@ -15567,6 +15585,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-3",
       "Artículo 3. Composición del Consejo y designación de lo"
+    ],
+    [
+      "BOE-A-2008-11793",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "queja": [
@@ -18235,6 +18259,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-19",
       "Artículo 19. Cese."
+    ],
+    [
+      "BOE-A-2008-11793",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "quieran": [
@@ -25441,6 +25471,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-10",
       "Artículo 10. Contenido material del Servicio."
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title2",
+      "art-26",
+      "Artículo 26. Procedimiento disciplinario."
     ]
   ],
   "quebrantamiento": [
@@ -26325,6 +26361,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-86",
       "Artículo 86. Resolución."
+    ],
+    [
+      "BOE-A-2008-12490",
+      "title5",
+      "art-20",
+      "Artículo 20. Infracciones."
     ]
   ],
   "quebrantado": [
@@ -30517,6 +30559,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-4",
       "Artículo 4. Derecho a la intimidad."
+    ],
+    [
+      "BOE-A-2008-13954",
+      "title2",
+      "art-3",
+      "Artículo 3. Plazos máximos de espera."
+    ],
+    [
+      "BOE-A-2008-13954",
+      "title3",
+      "art-7",
+      "Artículo 7. Sistema de información."
     ]
   ],
   "quirurgicas": [
@@ -30987,6 +31041,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-45",
       "Artículo 45. Perspectiva de género en el Sistema Sanita"
+    ],
+    [
+      "BOE-A-2008-13954",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley Foral."
+    ],
+    [
+      "BOE-A-2008-13954",
+      "title2",
+      "art-3",
+      "Artículo 3. Plazos máximos de espera."
+    ],
+    [
+      "BOE-A-2008-13954",
+      "title3",
+      "art-8",
+      "Artículo 8. Registro."
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title3",
+      "art-13",
+      "Artículo 13. Asistencia sanitaria."
     ]
   ],
   "queriendo": [
@@ -32341,6 +32419,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-23",
       "Artículo 23. Infracciones."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-61",
+      "Artículo 61. Trabajos de extinción."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title7",
+      "art-80",
+      "Artículo 80. Tipificación de las infracciones."
     ]
   ],
   "quieren": [
@@ -35891,6 +35981,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-6",
       "Artículo 6. Exclusiones."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-63",
+      "Artículo 63. Mantenimiento y restauración del carácter "
     ]
   ],
   "quitar": [
@@ -36011,6 +36107,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-78",
       "Artículo 78. Restauración de zonas forestales incendiad"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-65",
+      "Artículo 65. Indemnizaciones, daños y perjuicios."
     ]
   ],
   "quitanieves": [
@@ -36333,6 +36435,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-63",
+      "Artículo 63. Mantenimiento y restauración del carácter "
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-64",
+      "Artículo 64. Aprovechamientos de productos forestales a"
     ]
   ],
   "quemas": [
@@ -37905,6 +38019,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-48",
       "Artículo 48. Extinción, remate, vigilancia, investigaci"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-63",
+      "Artículo 63. Mantenimiento y restauración del carácter "
     ]
   ],
   "quiosco": [

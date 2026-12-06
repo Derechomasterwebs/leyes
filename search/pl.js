@@ -17493,6 +17493,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios de actuación pública."
     ]
   ],
   "planteadas": [
@@ -20747,6 +20753,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-11",
       "Artículo 11. Órgano de planificación y seguimiento."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title2",
+      "art-11",
+      "Artículo 11. Demanialidad prevalente."
     ]
   ],
   "planteara": [
@@ -21765,6 +21777,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-43",
       "Artículo 43. Instrumento de planificación contra la vio"
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title2",
+      "art-15",
+      "Artículo 15. La formación especializada, la investigaci"
     ]
   ],
   "plantearse": [
@@ -27481,6 +27499,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-12",
       "Artículo 12. Derecho a la propuesta de iniciativa regla"
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title2",
+      "art-5",
+      "Artículo 5. Instituto de la Mujer."
     ]
   ],
   "plenaria": [
@@ -36081,6 +36105,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title3",
+      "art-23",
+      "Artículo 23. Consejería competente en materia de cooper"
     ]
   ],
   "plasmaticas": [
@@ -43741,6 +43771,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-21",
       "Artículo 21. Competencias del Presidente."
+    ],
+    [
+      "BOE-A-2008-11588",
+      "title2",
+      "art-8",
+      "Artículo 8. Consejo de dirección."
     ]
   ],
   "placa": [
@@ -46635,6 +46671,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-118",
       "Artículo 118. La formación permanente en centros públic"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title5",
+      "art-61",
+      "Artículo 61. Planificación del patrimonio cultural."
     ]
   ],
   "plenario": [
@@ -47369,6 +47411,72 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-6",
       "Artículo 6. Creación, modificación o supresión de vegue"
+    ],
+    [
+      "BOE-A-2009-701",
+      "title1",
+      "art-3",
+      "Artículo 3. Solicitud."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title4",
+      "art-49",
+      "Artículo 49. Órganos."
+    ],
+    [
+      "BOE-A-2008-10055",
+      "title1",
+      "art-5",
+      "Artículo 5. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-2008-10055",
+      "title1",
+      "art-6",
+      "Artículo 6. Plenario."
+    ],
+    [
+      "BOE-A-2008-10055",
+      "title1",
+      "art-7",
+      "Artículo 7. Presidencia y vicepresidencia."
+    ],
+    [
+      "BOE-A-2008-10055",
+      "title1",
+      "art-8",
+      "Artículo 8. Funcionamiento del Plenario."
+    ],
+    [
+      "BOE-A-2008-10055",
+      "title1",
+      "art-9",
+      "Artículo 9. Estatuto personal de los miembros del Plena"
+    ],
+    [
+      "BOE-A-2008-10055",
+      "title1",
+      "art-10",
+      "Artículo 10. Inelegibilidad."
+    ],
+    [
+      "BOE-A-2008-10055",
+      "title1",
+      "art-11",
+      "Artículo 11. Cese."
+    ],
+    [
+      "BOE-A-2008-10055",
+      "title1",
+      "art-12",
+      "Artículo 12. Dirección."
+    ],
+    [
+      "BOE-A-2008-10055",
+      "title1",
+      "art-13",
+      "Artículo 13. Participación en los órganos de la Oficina"
     ]
   ],
   "plural": [
@@ -50773,6 +50881,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-31",
       "Artículo 31. Funciones de las diferentes escalas y cate"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-32",
+      "Artículo 32. Exigencia de instrumentos de gestión fores"
     ]
   ],
   "pluviales": [
@@ -51785,6 +51899,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-17",
       "Artículo 17. Destino."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title2",
+      "art-8",
+      "Artículo 8. Comisión de Coordinación de la Política de "
     ]
   ],
   "planificador": [
@@ -54381,6 +54501,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title8",
       "art-131",
       "Artículo 131. Organización y funcionamiento."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title3",
+      "art-36",
+      "Artículo 36. Mujer y deporte."
     ]
   ],
   "plurinacionales": [
@@ -55979,6 +56105,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-87",
       "Artículo 87. Red de corredores verdes (B)."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-4",
+      "Artículo 4. Formas de violencia machista."
     ]
   ],
   "planificados": [
@@ -56263,6 +56395,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-15",
       "Artículo 15. Establecimientos comerciales colectivos."
+    ],
+    [
+      "BOE-A-2008-15147",
+      "title1",
+      "articulo-segundo-modificacion-parcial-de-la-ley-16-1999-de-2",
+      "Artículo segundo. Modificación parcial de la Ley 16/199"
     ]
   ],
   "pleamar": [
@@ -57323,6 +57461,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-114",
       "Artículo 114. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-66",
+      "Artículo 66. Competencia."
     ]
   ],
   "plasmen": [
@@ -59863,6 +60007,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-25",
       "Artículo 25. Resultados de los procesos del Servicio de"
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title2",
+      "art-12",
+      "Artículo 12. Constitución de la asociación."
     ]
   ],
   "placebo": [
@@ -61273,6 +61423,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-57",
       "Artículo 57. Vivienda, urbanismo y planeamiento."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-37",
+      "Artículo 37. Relación con el planeamiento urbanístico."
     ]
   ],
   "plantearen": [
@@ -63517,6 +63673,14 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-66",
       "Artículo 66. Escuelas oficiales de idiomas."
+    ]
+  ],
+  "plantearles": [
+    [
+      "BOE-A-2008-11589",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ]
 };

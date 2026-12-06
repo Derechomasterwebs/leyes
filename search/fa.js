@@ -23641,6 +23641,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-65",
       "Artículo 65. Uso privativo. Régimen de la concesión dem"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-39",
+      "Artículo 39. Supervisión administrativa de los aprovech"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-40",
+      "Artículo 40. Planes de aprovechamiento."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-45",
+      "Artículo 45. Uso social y recreativo."
     ]
   ],
   "fase": [
@@ -43517,6 +43535,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-5",
       "Artículo 5. Creación del Registro de Instalaciones Aero"
+    ],
+    [
+      "BOE-A-2008-8847",
+      "title1",
+      "art-6",
+      "Artículo 6. Certificaciones emitidas por Institutos de "
     ]
   ],
   "facil": [
@@ -46375,6 +46399,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-30",
       "Artículo 30. Inspección, vigilancia y control administr"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title2",
+      "art-43",
+      "Artículo 43. Colaboración ciudadana, notarial y registr"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-6",
+      "Artículo 6. Finalidades."
     ]
   ],
   "favoreceran": [
@@ -54049,6 +54085,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-16",
       "Artículo 16. Adopción de la decisión previa de evaluaci"
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title2",
+      "art-10",
+      "Artículo 10. Reparación por daños materiales."
     ]
   ],
   "favorecera": [
@@ -62703,6 +62745,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title11",
       "art-106-quater",
       "Artículo 106 quáter. Infracciones muy graves en materia"
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-46",
+      "Artículo 46. Infracciones muy graves."
     ]
   ],
   "favorezca": [
@@ -64495,6 +64543,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-76",
       "Artículo 76. Medidas de carácter provisional."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-46",
+      "Artículo 46. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-47",
+      "Artículo 47. Responsabilidad por las infracciones."
     ]
   ],
   "factico": [
@@ -65655,6 +65715,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-45",
       "Artículo 45. Responsabilidad por las infracciones."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-47",
+      "Artículo 47. Responsabilidad por las infracciones."
     ]
   ],
   "falsas": [
@@ -73227,6 +73293,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-144",
       "Artículo 144. Factores de calidad educativa."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title4",
+      "art-42",
+      "Artículo 42. Concepto."
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-9",
+      "Artículo 9. Principios y deberes en el ejercicio profes"
     ]
   ],
   "falseando": [
@@ -74937,6 +75015,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-28",
       "Artículo 28. Criterios de intervención en bienes inmueb"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-40",
+      "Artículo 40. Autorización de intervenciones sobre biene"
     ]
   ],
   "falsea": [
@@ -75157,6 +75241,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-43",
       "Artículo 43. Informe anual de seguimiento."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "facilitarlo": [
@@ -76751,6 +76841,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-67",
       "Artículo 67. Otros accesos."
+    ],
+    [
+      "BOE-A-2008-3309",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificaciones relativas a las reducciones "
     ]
   ],
   "fallecido": [
@@ -78391,6 +78487,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-1",
       "Artículo 1. Normas sancionadoras en materia de industri"
+    ],
+    [
+      "BOE-A-2008-14194",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-14194",
+      "title5",
+      "art-44",
+      "Artículo 44. Clasificación de las infracciones."
     ]
   ],
   "fabricarse": [
@@ -80093,6 +80201,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-53",
       "Artículo 53. Creación del artículo 19 quáter de la Ley "
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-115",
+      "Artículo 115. Enajenación directa."
     ]
   ],
   "falso": [
@@ -81299,6 +81413,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-45",
       "Artículo 45. Perspectiva de género en el Sistema Sanita"
+    ],
+    [
+      "BOE-A-2008-11588",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines."
     ]
   ],
   "facultarse": [
@@ -87461,6 +87581,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-125",
       "Artículo 125. Los centros de educación especial."
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-9",
+      "Artículo 9. Principios y deberes en el ejercicio profes"
     ]
   ],
   "facilitadores": [
@@ -88209,6 +88335,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-9",
+      "Artículo 9. Principios y deberes en el ejercicio profes"
     ]
   ],
   "favorecedora": [
@@ -89569,6 +89701,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-115",
       "Artículo 115. Finalidades."
+    ],
+    [
+      "BOE-A-2008-14194",
+      "title1",
+      "art-5",
+      "Artículo 5. Responsabilidad de los agentes."
     ]
   ],
   "facilitarlos": [
@@ -90385,6 +90523,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-19",
       "Artículo 19. Permiso de pesca especial."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-15",
+      "Artículo 15. Autorización de la actividad."
     ]
   ],
   "faenan": [
@@ -90453,6 +90597,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title3",
+      "art-52",
+      "Artículo 52. Concepto de puerto base."
     ]
   ],
   "faena": [
@@ -91099,6 +91249,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-10",
       "Artículo 10. La propuesta de actuación."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-39",
+      "Artículo 39. Obligaciones de las personas interesadas."
     ]
   ],
   "facto": [
@@ -92047,6 +92203,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title14",
       "art-138",
       "Artículo 138. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-28",
+      "Artículo 28. Prohibiciones."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title3",
+      "art-56",
+      "Artículo 56. Lugares de desembarque y descarga."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-116",
+      "Artículo 116. Infracciones leves."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-117",
+      "Artículo 117. Infracciones graves."
     ]
   ],
   "facsimiles": [
@@ -92557,6 +92737,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-34",
       "Artículo 34. Acciones y medidas principales."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title5",
+      "art-59",
+      "Artículo 59. Infracciones leves."
     ]
   ],
   "fallecieran": [
@@ -94003,6 +94189,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del Texto Refundido de las Dis"
+    ],
+    [
+      "BOE-A-2008-3309",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificaciones relativas a las reducciones "
     ]
   ],
   "fallezcan": [
@@ -94297,6 +94489,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-23",
       "Artículo 23. Testamento en peligro de muerte o «hilburu"
+    ],
+    [
+      "BOE-A-2008-3309",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificaciones relativas a las reducciones "
     ]
   ],
   "fallecio": [
@@ -95443,6 +95641,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2008-8846",
+      "title4",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "farmacoeconomica": [
@@ -97051,6 +97255,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-10",
       "Artículo 10. Principios generales del etiquetado, la pr"
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title4",
+      "art-66",
+      "Artículo 66. Principios generales de la identificación."
     ]
   ],
   "falsearen": [

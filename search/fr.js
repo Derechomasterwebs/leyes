@@ -457,6 +457,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "frecuencias": [
@@ -4923,6 +4929,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title8",
       "art-98",
       "Artículo 98. Transporte anterior a la primera venta."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title3",
+      "art-56",
+      "Artículo 56. Lugares de desembarque y descarga."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title3",
+      "art-57",
+      "Artículo 57. Control administrativo de los productos de"
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title3",
+      "art-58",
+      "Artículo 58. Primera venta de productos de la pesca."
     ]
   ],
   "frontera": [
@@ -8843,6 +8873,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-10",
       "Artículo 10. Modificación de la Ley 11/2002, de 18 de d"
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-45",
+      "Artículo 45. Infracciones graves."
     ]
   ],
   "francas": [
@@ -16049,6 +16085,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-29",
       "Artículo 29. Estadísticas y estudios de la Administraci"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-33",
+      "Artículo 33. Gestión de los montes catalogados, montes "
     ]
   ],
   "frutas": [
@@ -21417,6 +21459,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-55",
       "Artículo 55. Creación del artículo 22 bis de la Ley 5/2"
+    ],
+    [
+      "BOE-A-2008-16664",
+      "title3",
+      "art-40",
+      "Artículo 40. Retención de pagos."
     ]
   ],
   "fraccionado": [
@@ -27513,6 +27561,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones generales."
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title2",
+      "art-10",
+      "Artículo 10. Actividades económicas."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title4",
+      "art-40",
+      "Artículo 40. Formas y manifestaciones de violencia mach"
     ]
   ],
   "fracturacion": [
@@ -29489,6 +29549,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-60",
       "Artículo 60. Del uso social y educativo en los montes."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-44",
+      "Artículo 44. Acceso público a los montes."
     ]
   ],
   "franquicias": [
@@ -30931,6 +30997,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title14",
       "art-137",
       "Artículo 137. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title4",
+      "art-65",
+      "Artículo 65. Normalización."
     ]
   ],
   "franquista": [
@@ -32991,6 +33063,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-12",
       "Artículo 12. Exención del pago del canon del agua y del"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-61",
+      "Artículo 61. Trabajos de extinción."
     ]
   ],
   "freatica": [
@@ -34939,6 +35017,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-70",
       "Artículo 70. Zonas preferentes para los polígonos de in"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-67",
+      "Artículo 67. Planificación y prevención."
     ]
   ],
   "fragmentar": [

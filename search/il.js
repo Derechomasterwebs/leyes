@@ -5419,6 +5419,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title14",
       "art-148",
       "Artículo 148. Sanciones en materia de comercialización "
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title7",
+      "art-94",
+      "Artículo 94. Decomiso."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-119",
+      "Artículo 119. Sanciones accesorias."
     ]
   ],
   "ilicitos": [
@@ -6273,6 +6285,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-71",
       "Artículo 71. Extinción del permiso de actividad."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-109",
+      "Artículo 109. Graduación de las sanciones."
     ]
   ],
   "ilustrisima": [
@@ -10063,6 +10081,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-17",
       "Artículo 17. Derecho al honor, a la intimidad y a la pr"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title2",
+      "art-30",
+      "Artículo 30. Otras normas de la investigación."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-4",
+      "Artículo 4. Formas de violencia machista."
     ]
   ],
   "ilmo": [

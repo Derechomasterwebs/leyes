@@ -1757,6 +1757,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-15",
       "Artículo 15. Conectividad del curso."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-27",
+      "Artículo 27. Útiles de pesca."
     ]
   ],
   "arsenales": [
@@ -8867,6 +8873,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación de las Tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "armador": [
@@ -10509,6 +10521,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-93",
       "Artículo 93. Entidades asociativas."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title3",
+      "art-36",
+      "Artículo 36. Concepto."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title3",
+      "art-49",
+      "Artículo 49. Entidades asociativas y organizaciones sin"
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-102",
+      "Artículo 102. Responsables."
+    ],
+    [
+      "BOE-A-2008-9608",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "armas": [
@@ -13939,6 +13975,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-55",
       "Artículo 55. Garantía de la participación ciudadana."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title1",
+      "art-6",
+      "Artículo 6. Prioridades."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title2",
+      "art-11",
+      "Artículo 11. Cooperación técnica."
     ]
   ],
   "articule": [
@@ -14181,6 +14229,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title6",
+      "art-46",
+      "Artículo 46. Participación de los sindicatos en la coop"
     ]
   ],
   "arbolada": [
@@ -18141,6 +18195,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. El Sistema Riojano de Servicios Sociales."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title2",
+      "art-15",
+      "Artículo 15. La formación especializada, la investigaci"
     ]
   ],
   "articularan": [
@@ -37163,6 +37223,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-95",
       "Artículo 95. Medidas de fomento."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title1",
+      "art-3",
+      "Artículo 3. Información y promoción."
     ]
   ],
   "archiveros": [
@@ -38669,6 +38735,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-14",
       "Artículo 14. Contrato-programa."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title2",
+      "art-10",
+      "Artículo 10. Instrumentos."
     ]
   ],
   "aranceles": [
@@ -39181,6 +39253,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-32",
       "Artículo 32. Aplicación del régimen fiscal del patrimon"
+    ],
+    [
+      "BOE-A-2008-10057",
+      "title1",
+      "art-6",
+      "Artículo 6. Efectos de la reestructuración interna del "
     ]
   ],
   "arbitrarse": [
@@ -39405,6 +39483,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-40",
       "Artículo 40. Plan estratégico de servicios sociales."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-124",
+      "Artículo 124. Cesiones gratuitas de propiedad de bienes"
     ]
   ],
   "arbitrara": [
@@ -39929,6 +40013,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-86",
       "Artículo 86. Planes y programas específicos para el alu"
+    ],
+    [
+      "BOE-A-2009-813",
+      "title1",
+      "art-7",
+      "Artículo 7. Sistema Educativo."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-44",
+      "Artículo 44. Emancipación juvenil."
     ]
   ],
   "armonizadas": [
@@ -41325,6 +41421,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-22",
       "Artículo 22. Garantía de los derechos de los pacientes."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title2",
+      "art-7",
+      "Artículo 7. Instituto de la Juventud de la Región de Mu"
     ]
   ],
   "armonizada": [
@@ -55539,6 +55641,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-48",
       "Artículo 48. Expropiación de la finca."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-105",
+      "Artículo 105. Arrendamiento de inmuebles."
     ]
   ],
   "argumento": [
@@ -61229,6 +61337,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-17",
       "Artículo 17. El secretario o la secretaria general."
+    ],
+    [
+      "BOE-A-2008-3309",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación relativa a las obligaciones fo"
     ]
   ],
   "archivarse": [
@@ -63569,6 +63683,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title8",
       "art-105",
       "Artículo 105. Promoción."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title1",
+      "art-8",
+      "Artículo 8. Prioridades sectoriales."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-18",
+      "Artículo 18. Artes de pesca."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title4",
+      "art-70",
+      "Artículo 70. Promoción de los productos pesqueros."
     ]
   ],
   "artesanas": [
@@ -65701,6 +65833,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-9",
       "Artículo 9. Instrumentos de planificación."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title2",
+      "art-11",
+      "Artículo 11. Demanialidad prevalente."
     ]
   ],
   "aragones": [
@@ -71545,6 +71683,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-21",
       "Artículo 21. Programas de promoción industrial."
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-9",
+      "Artículo 9. Principios y deberes en el ejercicio profes"
     ]
   ],
   "arroje": [
@@ -72323,6 +72467,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-116",
+      "Artículo 116. Enajenaciones a colindantes."
     ]
   ],
   "arrastren": [
@@ -73029,6 +73179,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-13",
       "Artículo 13. Otras medidas de protección."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title7",
+      "art-80",
+      "Artículo 80. Tipificación de las infracciones."
     ]
   ],
   "arborea": [
@@ -73223,6 +73379,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-73",
       "Artículo 73. Modificación del suelo y de la cubierta ve"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de monte."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-50",
+      "Artículo 50. Concentración parcelaria."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-63",
+      "Artículo 63. Mantenimiento y restauración del carácter "
     ]
   ],
   "arbustiva": [
@@ -73423,6 +73597,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-53",
       "Artículo 53. UGP Las Loras (O)."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de monte."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-50",
+      "Artículo 50. Concentración parcelaria."
     ]
   ],
   "armada": [
@@ -77031,6 +77217,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title14",
       "art-138",
       "Artículo 138. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-18",
+      "Artículo 18. Artes de pesca."
     ]
   ],
   "arboladas": [
@@ -80195,6 +80387,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-63",
       "Artículo 63. Resolución anticipada del contrato."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-105",
+      "Artículo 105. Arrendamiento de inmuebles."
     ]
   ],
   "arrendaticia": [
@@ -82153,6 +82351,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-95",
       "Artículo 95. Estatuto jurídico y funciones de los liqui"
+    ],
+    [
+      "BOE-A-2008-11589",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "aridas": [
@@ -82179,6 +82383,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-53",
+      "Artículo 53. Competencias."
     ]
   ],
   "aromatizante": [
@@ -85905,6 +86115,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-20",
       "Artículo 20. Ámbitos de actuación en materia de desarro"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-38",
+      "Artículo 38. Instalaciones en bienes inmuebles de inter"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-43",
+      "Artículo 43. Instalaciones en los conjuntos históricos,"
     ]
   ],
   "articulando": [
@@ -88709,6 +88931,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Financiación."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title1",
+      "art-6",
+      "Artículo 6. Prioridades."
     ]
   ],
   "arrendar": [
@@ -89287,6 +89515,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-7",
       "Artículo 7. Régimen patrimonial."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-105",
+      "Artículo 105. Arrendamiento de inmuebles."
     ]
   ],
   "arrendando": [
@@ -89501,6 +89735,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de monte."
     ]
   ],
   "arada": [
@@ -90121,6 +90361,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-42",
       "Artículo 42. Definición de los aprovechamientos foresta"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-38",
+      "Artículo 38. Disposiciones generales."
     ]
   ],
   "armino": [
@@ -92197,6 +92443,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-10",
       "Artículo 10. Áreas de acondicionamiento marino."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-8",
+      "Artículo 8. Zonas de acondicionamiento marino."
     ]
   ],
   "armados": [
@@ -92829,6 +93081,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Denominación y naturaleza jurídica de los C"
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y beneficiarios."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de la violencia machista."
     ]
   ],
   "armazon": [
@@ -92965,6 +93229,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-51",
       "Artículo 51. Infracciones leves."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-27",
+      "Artículo 27. Útiles de pesca."
     ]
   ],
   "archivistico": [
@@ -93893,6 +94163,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "arrumaje": [
@@ -93919,6 +94195,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title11",
       "art-79",
       "Artículo 79. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-117",
+      "Artículo 117. Infracciones graves."
     ]
   ],
   "aritmeticas": [
@@ -94281,6 +94563,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title9",
       "art-132",
       "Artículo 132. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-35",
+      "Artículo 35. Inventario de Árboles y Ejemplares Singula"
     ]
   ],
   "arrancado": [
@@ -95869,6 +96157,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-26",
       "Artículo 26. Presentación y registro interno."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-8-bis",
+      "Artículo 8 bis. Investigación en violencia machista dig"
     ]
   ],
   "argumental": [
@@ -97189,6 +97483,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-11",
       "Artículo 11. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "articulo102": [
@@ -98079,6 +98379,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-39",
       "Artículo 39. Infracciones."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title7",
+      "art-80",
+      "Artículo 80. Tipificación de las infracciones."
     ]
   ],
   "arbitrarias": [
@@ -100751,6 +101057,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title9",
       "art-179",
       "Artículo 179. Cuota."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de monte."
     ]
   ],
   "argumentado": [
@@ -101503,6 +101815,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de monte."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de monte."
     ]
   ],
   "arboreas": [
@@ -101961,6 +102279,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-104-bis",
       "Artículo 104 bis. Promoción de los servicios ecosistémi"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de monte."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-32",
+      "Artículo 32. Exigencia de instrumentos de gestión fores"
     ]
   ],
   "arboreo": [
@@ -102241,6 +102571,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-113",
       "Artículo 113. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-31",
+      "Artículo 31. Instrumentos de gestión forestal sostenibl"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-39",
+      "Artículo 39. Supervisión administrativa de los aprovech"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title7",
+      "art-80",
+      "Artículo 80. Tipificación de las infracciones."
     ]
   ],
   "arpsis": [
@@ -103911,6 +104259,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-8",
       "Artículo 8. Contenido mínimo de las ordenanzas de pasto"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-39",
+      "Artículo 39. Supervisión administrativa de los aprovech"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title7",
+      "art-80",
+      "Artículo 80. Tipificación de las infracciones."
     ]
   ],
   "arpcc": [
@@ -104799,6 +105159,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-104-bis",
       "Artículo 104 bis. Promoción de los servicios ecosistémi"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de monte."
     ]
   ],
   "aridez": [
@@ -105003,6 +105369,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-77",
       "Artículo 77. Normas comunes al balance, la cuenta de pé"
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title1",
+      "art-7",
+      "Artículo 7. Prioridades geográficas."
     ]
   ],
   "articulas": [
@@ -106629,6 +107001,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-124",
       "Artículo 124. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title7",
+      "art-80",
+      "Artículo 80. Tipificación de las infracciones."
     ]
   ],
   "arrendare": [
@@ -108061,6 +108439,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-52",
       "Artículo 52. UGP Piedemonte (O)."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-63",
+      "Artículo 63. Mantenimiento y restauración del carácter "
     ]
   ],
   "armilla": [
@@ -110473,6 +110857,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-23-bis",
       "Artículo 23 bis. Artes."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-27",
+      "Artículo 27. Útiles de pesca."
     ]
   ],
   "artificialidad": [
@@ -111961,6 +112351,14 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "arraigar": [
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-39",
+      "Artículo 39. Promoción artística y cultural."
     ]
   ]
 };

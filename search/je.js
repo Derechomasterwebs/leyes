@@ -9189,6 +9189,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title2",
       "art-15",
       "Artículo 15. Personal."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title3",
+      "art-30",
+      "Artículo 30. Objetivos generales."
     ]
   ],
   "jeria": [

@@ -6485,6 +6485,18 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-50",
       "Artículo 50. Cuidadoras y cuidadores de personas depend"
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-29",
+      "Artículo 29. La información juvenil."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title4",
+      "art-42",
+      "Artículo 42. Concepto."
     ]
   ],
   "ayudara": [
@@ -7047,6 +7059,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-5",
+      "Artículo 5. Los entrenadores profesionales."
     ]
   ],
   "ayegui": [
@@ -7125,6 +7143,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-33",
       "Artículo 33. Derecho a decidir sobre la maternidad."
+    ],
+    [
+      "BOE-A-2009-813",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
     ]
   ],
   "aya": [

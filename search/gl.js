@@ -655,6 +655,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title3",
       "art-45",
       "Artículo 45. Fines y contenido de los planes."
+    ],
+    [
+      "BOE-A-2008-15147",
+      "title1",
+      "articulo-segundo-modificacion-parcial-de-la-ley-16-1999-de-2",
+      "Artículo segundo. Modificación parcial de la Ley 16/199"
     ]
   ],
   "globales": [
@@ -4457,6 +4463,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title4",
       "art-45",
       "Artículo 45. De la producción forestal."
+    ],
+    [
+      "BOE-A-2008-11588",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines."
     ]
   ],
   "glicinuria": [
@@ -4615,6 +4627,14 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title3",
       "art-49",
       "Artículo 49. Áreas."
+    ]
+  ],
+  "gloria": [
+    [
+      "BOE-A-2008-12526",
+      "title1",
+      "art-6",
+      "Artículo 6. Deberes de cooperación y colaboración."
     ]
   ]
 };

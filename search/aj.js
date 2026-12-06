@@ -16675,6 +16675,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-35",
       "Artículo 35. Actividades de carga, descarga y reparto."
+    ],
+    [
+      "BOE-A-2008-11589",
+      "title3",
+      "art-16",
+      "Artículo 16. Contratación."
     ]
   ],
   "ajustarla": [

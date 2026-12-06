@@ -41269,6 +41269,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-22",
       "Artículo 22. Planes y programas con incidencia exterior"
+    ],
+    [
+      "BOE-A-2008-12527",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "firmeza": [
@@ -46303,6 +46309,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-10",
       "Artículo 10. Contratación."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title2",
+      "art-9",
+      "Artículo 9. Observatorio Regional de la Juventud."
     ]
   ],
   "fiel": [
@@ -58735,6 +58747,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-109",
       "Artículo 109. Plan Anual de Mejoras."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title3",
+      "art-45",
+      "Artículo 45. Federación de Cofradías."
     ]
   ],
   "finalizadas": [
@@ -62743,6 +62761,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-47",
       "Artículo 47. Campaña informativa."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title4",
+      "art-64",
+      "Artículo 64. Concepto."
     ]
   ],
   "fijando": [
@@ -70999,6 +71029,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-8",
       "Artículo 8. Derecho al rechazo y a la retirada de una i"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-48",
+      "Artículo 48. Desafectación."
     ]
   ],
   "fiscalizador": [
@@ -85215,6 +85251,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title1",
+      "art-7",
+      "Artículo 7. Utilización de las nuevas tecnologías de la"
     ]
   ],
   "financien": [
@@ -96131,6 +96173,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-94",
       "Artículo 94. Resolución finalizadora."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title2",
+      "art-19",
+      "Artículo 19. Notificación y publicación de la resolució"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title2",
+      "art-26",
+      "Artículo 26. Notificación y publicación de la resolució"
     ]
   ],
   "fisonomicos": [
@@ -100273,6 +100327,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-41",
       "Artículo 41. Directrices para la recuperación y conserv"
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-7",
+      "Artículo 7. Normativa específica para cada nivel."
     ]
   ],
   "fideicomiso": [
@@ -101335,6 +101395,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-30",
       "Artículo 30. Créditos, anteproyecto de presupuestos y c"
+    ],
+    [
+      "BOE-A-2008-11590",
+      "title1",
+      "art-6",
+      "Artículo 6. Financiación de la Universitat Internaciona"
     ]
   ],
   "finalizando": [
@@ -101765,6 +101831,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-72",
       "Artículo 72. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-55",
+      "Artículo 55. Desadscripción."
     ]
   ],
   "filas": [
@@ -110621,6 +110693,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-83",
       "Artículo 83. Competencias."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-66",
+      "Artículo 66. Competencia."
     ]
   ],
   "ficticia": [
@@ -118973,6 +119051,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2008-11793",
+      "title2",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "fibromialgia": [
@@ -119225,6 +119309,22 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-23-bis",
       "Artículo 23 bis. Artes."
+    ]
+  ],
+  "fitogeograficas": [
+    [
+      "BOE-A-2008-13685",
+      "title7",
+      "art-80",
+      "Artículo 80. Tipificación de las infracciones."
+    ]
+  ],
+  "figuera": [
+    [
+      "BOE-A-2008-9686",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificaciones del ámbito de algunas áreas "
     ]
   ]
 };

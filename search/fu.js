@@ -24439,6 +24439,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-15",
       "Artículo 15. Limitaciones del derecho de acceso al ento"
+    ],
+    [
+      "BOE-A-2008-15147",
+      "title1",
+      "articulo-segundo-modificacion-parcial-de-la-ley-16-1999-de-2",
+      "Artículo segundo. Modificación parcial de la Ley 16/199"
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title2",
+      "art-13",
+      "Artículo 13. Acción humanitaria y ayuda de emergencia."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligación de intervención y comunicación."
     ]
   ],
   "fundamento": [
@@ -30159,6 +30177,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-14",
       "Artículo 14. Modificación parcial de la Ley 9/1995, de "
+    ],
+    [
+      "BOE-A-2008-11589",
+      "title2",
+      "art-7",
+      "Artículo 7. El Pleno."
+    ],
+    [
+      "BOE-A-2008-11589",
+      "title2",
+      "art-8",
+      "Artículo 8. La Comisión Permanente."
     ]
   ],
   "futura": [
@@ -33843,6 +33873,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-16",
       "Artículo 16. Inscripción registral. Sociedad irregular."
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title2",
+      "art-12",
+      "Artículo 12. Constitución de la asociación."
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title2",
+      "art-13",
+      "Artículo 13. Estatutos de la asociación."
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title2",
+      "art-20",
+      "Artículo 20. Responsabilidad de las asociaciones no ins"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title7",
+      "art-160",
+      "Artículo 160. Delimitación del sector público de la Com"
     ]
   ],
   "funcionalidades": [
@@ -36385,6 +36439,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-9",
       "Artículo 9. Prohibiciones."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title7",
+      "art-80",
+      "Artículo 80. Tipificación de las infracciones."
     ]
   ],
   "funiculares": [
@@ -48661,6 +48721,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-76",
       "Artículo 76. Obligación de aportación al capital social"
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title2",
+      "art-20",
+      "Artículo 20. Responsabilidad de las asociaciones no ins"
     ]
   ],
   "fundicion": [
@@ -51029,6 +51095,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-38",
       "Artículo 38. Denuncias."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title5",
+      "art-70",
+      "Artículo 70. Procedimiento."
     ]
   ],
   "fundamentarlo": [
@@ -51249,6 +51321,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title10",
       "art-134",
       "Artículo 134. Reparos de fiscalización."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-85",
+      "Artículo 85. Valoración."
     ]
   ],
   "funcionarias": [
@@ -55907,6 +55985,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-5",
       "Artículo 5. Gastos subvencionables e intensidad de la a"
+    ],
+    [
+      "BOE-A-2008-12490",
+      "title4",
+      "art-18",
+      "Artículo 18. Obsequios y donaciones a altos cargos."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title2",
+      "art-16",
+      "Artículo 16. Obligación de formar Inventario."
     ]
   ],
   "fusiones": [
@@ -56677,6 +56767,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-59",
       "Artículo 59. Creación, modificación, extinción y fusión"
+    ],
+    [
+      "BOE-A-2008-14194",
+      "title4",
+      "art-27",
+      "Artículo 27. Obligaciones de los operadores."
     ]
   ],
   "funcionariado": [
@@ -57247,6 +57343,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-78",
       "Artículo 78. Trabajo temporero."
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-2",
+      "Artículo 2. Profesiones propias del deporte y ámbito fu"
     ]
   ],
   "funebres": [
@@ -61339,6 +61441,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-16",
       "Artículo 16. Reorganización de los instrumentos de gest"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title7",
+      "art-169",
+      "Artículo 169. Representación en los órganos sociales y "
     ]
   ],
   "fusione": [
@@ -63189,6 +63297,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title10",
       "art-110",
       "Artículo 110. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-113",
+      "Artículo 113. Infracciones graves."
     ]
   ],
   "fuenterrabia": [

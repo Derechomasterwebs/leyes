@@ -13905,6 +13905,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-14",
       "Artículo 14. Residencia legal."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title2",
+      "art-13",
+      "Artículo 13. Acción humanitaria y ayuda de emergencia."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title4",
+      "art-34",
+      "Artículo 34. Fondo regional para ayuda de emergencia y "
     ]
   ],
   "huevos": [
@@ -15653,6 +15665,30 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-18",
       "Artículo 18. Modificaciones de la Ley 10/2006, de 17 de"
+    ],
+    [
+      "BOE-A-2008-16664",
+      "title2",
+      "art-31",
+      "Artículo 31. Subvenciones concedidas directamente por l"
+    ],
+    [
+      "BOE-A-2008-16664",
+      "title2",
+      "art-32",
+      "Artículo 32. Subvenciones concedidas directamente por o"
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title2",
+      "art-13",
+      "Artículo 13. Acción humanitaria y ayuda de emergencia."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title2",
+      "art-14",
+      "Artículo 14. Educación y sensibilización para el desarr"
     ]
   ],
   "humanidad": [
@@ -16183,6 +16219,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-17",
       "Artículo 17. Currículo."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title2",
+      "art-13",
+      "Artículo 13. Acción humanitaria y ayuda de emergencia."
     ]
   ],
   "humillen": [
@@ -22035,6 +22077,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto y formas de violencia de género."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title3",
+      "art-22",
+      "Artículo 22. Acoso por razón de sexo o acoso sexual en "
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title4",
+      "art-40",
+      "Artículo 40. Formas y manifestaciones de violencia mach"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de la violencia machista."
     ]
   ],
   "huertas": [
@@ -23119,6 +23179,30 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-4",
       "Artículo 4. Dignidad."
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title5",
+      "art-23",
+      "Artículo 23. Memoria de las víctimas."
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title5",
+      "art-27",
+      "Artículo 27. Acción popular."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title4",
+      "art-40",
+      "Artículo 40. Formas y manifestaciones de violencia mach"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-4",
+      "Artículo 4. Formas de violencia machista."
     ]
   ],
   "huerfana": [
@@ -24861,6 +24945,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto y formas de violencia de género."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-4",
+      "Artículo 4. Formas de violencia machista."
     ]
   ],
   "hunter": [
@@ -25095,6 +25185,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-4",
       "Artículo 4. Agentes."
+    ],
+    [
+      "BOE-A-2008-12584",
+      "title4",
+      "art-22",
+      "Artículo 22. Promoción de la cultura científico-tecnoló"
     ]
   ]
 };

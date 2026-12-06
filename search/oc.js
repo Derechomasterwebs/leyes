@@ -18789,6 +18789,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-56",
       "Artículo 56. Personas responsables."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title4",
+      "art-76-ter",
+      "Artículo 76 ter. Responsabilidad de las administracione"
     ]
   ],
   "ocurra": [
@@ -24865,6 +24871,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-57",
       "Artículo 57. Normativa aplicable y ámbito de aplicación"
+    ],
+    [
+      "BOE-A-2008-11588",
+      "title3",
+      "art-13",
+      "Artículo 13. Personal de la Agadic."
     ]
   ],
   "oculten": [
@@ -28747,6 +28759,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-27",
       "Artículo 27. Recuperación posesoria."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title2",
+      "art-38",
+      "Artículo 38. Procedimiento de recuperación posesoria."
     ]
   ],
   "ocde": [
@@ -29199,6 +29217,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-8",
       "Artículo 8. Contribuyentes."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title2",
+      "art-13",
+      "Artículo 13. Acción humanitaria y ayuda de emergencia."
     ]
   ],
   "ocurrencia": [
@@ -34625,6 +34655,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title10",
       "art-85",
       "Artículo 85. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2008-12493",
+      "title2",
+      "art-27",
+      "Artículo 27. Infracciones graves."
     ]
   ],
   "ocultado": [
@@ -37571,6 +37607,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title11",
       "art-93",
       "Artículo 93. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2008-14194",
+      "title5",
+      "art-44",
+      "Artículo 44. Clasificación de las infracciones."
     ]
   ],
   "ocasionara": [
@@ -39201,6 +39243,36 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title10",
       "art-114-bis",
       "Artículo 114 bis. Definiciones."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title7",
+      "art-97",
+      "Artículo 97. Fomento de la investigación."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title7",
+      "art-98",
+      "Artículo 98. Objetivos."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title7",
+      "art-99",
+      "Artículo 99. Planificación y programación."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title7",
+      "art-100",
+      "Artículo 100. Colaboración del sector."
     ]
   ],
   "oceanos": [
@@ -39617,6 +39689,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-6",
       "Artículo 6. Criterios para la catalogación o descatalog"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de la violencia machista."
     ]
   ],
   "ocana": [

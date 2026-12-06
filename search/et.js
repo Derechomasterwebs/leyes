@@ -10703,6 +10703,90 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title1",
+      "art-3",
+      "Artículo 3. Bienes de interés cultural."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title2",
+      "art-16",
+      "Artículo 16. Trámites preceptivos del procedimiento de "
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title2",
+      "art-18",
+      "Artículo 18. Plazo de resolución del procedimiento de d"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-37",
+      "Artículo 37. Relación con el planeamiento urbanístico."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-39",
+      "Artículo 39. Justificación de proyectos de intervención"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-43",
+      "Artículo 43. Instalaciones en los conjuntos históricos,"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-44",
+      "Artículo 44. Planes especiales, u otro instrumento de p"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-45",
+      "Artículo 45. Contenido de los planes especiales de prot"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-46",
+      "Artículo 46. Autorización de obras en los conjuntos his"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title5",
+      "art-61",
+      "Artículo 61. Planificación del patrimonio cultural."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title6",
+      "art-65",
+      "Artículo 65. Concepto."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title6",
+      "art-66",
+      "Artículo 66. Protección."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title7",
+      "art-73",
+      "Artículo 73. Infracciones leves."
     ]
   ],
   "etias": [
@@ -12313,6 +12397,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios de actuación."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-8-ter",
+      "Artículo 8 ter. Investigación y debate público sobre la"
     ]
   ],
   "etnicidad": [
@@ -12791,6 +12881,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de las Tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title6",
+      "art-47",
+      "Artículo 47. Los voluntarios."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-20",
+      "Artículo 20. Consumo."
     ]
   ],
   "etanol": [
@@ -13783,6 +13885,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-8",
       "Artículo 8. Derechos de las personas usuarias."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-73",
+      "Artículo 73. Etnia gitana."
     ]
   ],
   "etnicos": [

@@ -11413,6 +11413,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-12",
       "Artículo 12. Control Parlamentario."
+    ],
+    [
+      "BOE-A-2008-12584",
+      "title2",
+      "art-12",
+      "Artículo 12. Unidad de gestión del plan regional de cie"
+    ],
+    [
+      "BOE-A-2008-12490",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "geograficos": [
@@ -20195,6 +20207,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-8",
       "Artículo 8. Reconocimiento del derecho a la identidad d"
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title4",
+      "art-40",
+      "Artículo 40. Formas y manifestaciones de violencia mach"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de la violencia machista."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-75",
+      "Artículo 75. Mutilaciones genitales femeninas."
     ]
   ],
   "genetico": [
@@ -31017,6 +31047,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-47",
       "Artículo 47. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-13",
+      "Artículo 13. Vinos de calidad producidos en regiones de"
     ]
   ],
   "generada": [
@@ -32647,6 +32683,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-13",
       "Artículo 13. Igualdad entre géneros."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title3",
+      "art-28",
+      "Artículo 28. Participación en órganos directivos y cole"
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title4",
+      "art-43",
+      "Artículo 43. Prevención en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2008-11793",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "geotermicos": [
@@ -49667,6 +49721,42 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Manifestaciones de la violencia sobre la mu"
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title4",
+      "art-40",
+      "Artículo 40. Formas y manifestaciones de violencia mach"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-4",
+      "Artículo 4. Formas de violencia machista."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de la violencia machista."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-57",
+      "Artículo 57. Servicios de atención y acogimiento de urg"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-58",
+      "Artículo 58. Servicios de acogida y recuperación."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-59",
+      "Artículo 59. Servicios de acogida sustitutoria del hoga"
     ]
   ],
   "genocidio": [
@@ -52051,6 +52141,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-21",
       "Artículo 21. Áreas de servicio de titularidad pública."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-33",
+      "Artículo 33. Gestión de los montes catalogados, montes "
+    ],
+    [
+      "BOE-A-2008-11793",
+      "title5",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "gestoria": [
@@ -59615,6 +59717,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-33",
       "Artículo 33. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title5",
+      "art-65",
+      "Artículo 65. Infracciones graves."
     ]
   ],
   "geometricos": [
@@ -60861,6 +60969,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-32",
       "Artículo 32. Pluralismo democrático y derecho de acceso"
+    ],
+    [
+      "BOE-A-2008-11793",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "generalizacion": [
@@ -65619,6 +65733,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-11",
       "Artículo 11. La consejería o las consejerías competente"
+    ],
+    [
+      "BOE-A-2008-10055",
+      "title1",
+      "art-6",
+      "Artículo 6. Plenario."
     ]
   ],
   "gelificadas": [
@@ -67029,6 +67149,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-3",
       "Artículo 3. Naturaleza jurídica y competencia."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title4",
+      "art-55",
+      "Artículo 55. Clasificación de actuaciones arqueológicas"
     ]
   ],
   "geometria": [
@@ -67689,6 +67815,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-49",
       "Artículo 49. Régimen jurídico de los convenios para la "
+    ],
+    [
+      "BOE-A-2008-16664",
+      "title3",
+      "art-33",
+      "Artículo 33. Aprobación y compromiso del gasto."
     ]
   ],
   "gestalgar": [
@@ -69111,6 +69243,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-19",
       "Artículo 19. Principios rectores."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-25",
+      "Artículo 25. Medio rural."
     ]
   ],
   "genica": [
@@ -72285,6 +72423,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios de actuación."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios de actuación pública."
     ]
   ],
   "geras": [

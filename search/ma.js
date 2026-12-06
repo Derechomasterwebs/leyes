@@ -61839,6 +61839,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-38",
       "Artículo 38. Composición del Consejo de Comunidades Ext"
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title3",
+      "art-45",
+      "Artículo 45. Federación de Cofradías."
     ]
   ],
   "mandatarios": [
@@ -73329,6 +73335,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-49",
       "Artículo 49. Zonas acústicamente saturadas (ZAS)."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title2",
+      "art-8",
+      "Artículo 8. Observatorio de Igualdad."
     ]
   ],
   "manifestadas": [
@@ -75955,6 +75967,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-6",
       "Artículo 6. Capacidad."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title4",
+      "art-53",
+      "Artículo 53. Constitución y reconocimiento de Consejos "
     ]
   ],
   "manifestado": [
@@ -78307,6 +78325,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-31",
       "Artículo 31. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2008-12493",
+      "title2",
+      "art-9",
+      "Artículo 9. Carencia de recursos económicos."
     ]
   ],
   "madres": [
@@ -93759,6 +93783,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-17",
       "Artículo 17. Fomento de la responsabilidad social empre"
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title2",
+      "art-18",
+      "Artículo 18. Articulación de la cooperación internacion"
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title2",
+      "art-19",
+      "Artículo 19. Coordinación de la política de cooperación"
     ]
   ],
   "manifestados": [
@@ -99555,6 +99591,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title14",
       "art-41",
       "Artículo 41."
+    ],
+    [
+      "BOE-A-2008-8846",
+      "title4",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "mapas": [
@@ -100558,6 +100600,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
     ],
     [
       "BOE-A-2014-8899",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-14194",
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
@@ -103159,6 +103207,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores de la actuación adminis"
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-23",
+      "Artículo 23. Políticas sociales."
     ]
   ],
   "maltratadas": [
@@ -105293,6 +105347,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-1",
       "Artículo 1. Texto Refundido de las disposiciones dictad"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-4",
+      "Artículo 4. Formas de violencia machista."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de la violencia machista."
     ]
   ],
   "masiva": [
@@ -109723,6 +109789,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title14",
       "art-151",
       "Artículo 151. Suspensión condicional y remisión de la s"
+    ],
+    [
+      "BOE-A-2008-16664",
+      "title4",
+      "art-53",
+      "Artículo 53. Prescripción."
     ]
   ],
   "mantenida": [
@@ -118613,6 +118685,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title14",
       "art-137",
       "Artículo 137. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-117",
+      "Artículo 117. Infracciones graves."
     ]
   ],
   "mancomunada": [
@@ -119311,6 +119389,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-36",
       "Artículo 36. Funciones del Presidente de la mancomunida"
+    ],
+    [
+      "BOE-A-2008-20584",
+      "title4",
+      "art-28",
+      "Artículo 28. Ejecución del Presupuesto y Pago material "
+    ],
+    [
+      "BOE-A-2008-12493",
+      "title3",
+      "art-44",
+      "Artículo 44. Planes para la Inclusión Social."
     ]
   ],
   "materializaciones": [
@@ -120315,6 +120405,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Ley 4/1988, de 5 de julio, de Tasas y Preci"
+    ],
+    [
+      "BOE-A-2008-11590",
+      "title1",
+      "art-6",
+      "Artículo 6. Financiación de la Universitat Internaciona"
     ]
   ],
   "marquesinas": [
@@ -127125,6 +127221,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-41",
       "Artículo 41. La atención educativa."
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-4",
+      "Artículo 4. Los animadores o monitores deportivos profe"
     ]
   ],
   "maestros": [
@@ -129225,6 +129327,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-56",
       "Artículo 56. Principios generales."
+    ],
+    [
+      "BOE-A-2008-14194",
+      "title5",
+      "art-41",
+      "Artículo 41. Facultades del personal inspector."
     ]
   ],
   "manipular": [
@@ -129989,6 +130097,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title14",
       "art-137",
       "Artículo 137. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-117",
+      "Artículo 117. Infracciones graves."
     ]
   ],
   "marquista": [
@@ -132079,6 +132193,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-30",
       "Artículo 30. Financiación y actividades económicas y me"
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title2",
+      "art-35",
+      "Artículo 35. Efectos."
     ]
   ],
   "mantenerlas": [
@@ -133091,6 +133211,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito material de la Estadística de la Com"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-68",
+      "Artículo 68. Lucha y control."
     ]
   ],
   "macro": [
@@ -135135,6 +135261,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title10",
       "art-58",
       "Artículo 58. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-35",
+      "Artículo 35. Inventario de Árboles y Ejemplares Singula"
     ]
   ],
   "manuscritos": [
@@ -136585,6 +136717,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-115",
       "Artículo 115. Régimen de prescripción de las infraccion"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de la violencia machista."
     ]
   ],
   "matroneria": [
@@ -138953,6 +139097,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-58",
       "Artículo 58. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2008-3309",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificaciones relativas a las reducciones "
     ]
   ],
   "manipulen": [
@@ -140293,6 +140443,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-33",
       "Artículo 33. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title5",
+      "art-65",
+      "Artículo 65. Infracciones graves."
     ]
   ],
   "manipuladas": [
@@ -141653,6 +141809,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-25",
       "Artículo 25. Modificación del artículo 8 de la Ley 12/1"
+    ],
+    [
+      "BOE-A-2008-14194",
+      "title4",
+      "art-25",
+      "Artículo 25. Operadores de la inspección en materia de "
     ]
   ],
   "marea": [
@@ -155253,6 +155415,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-92",
       "Artículo 92. Actuaciones de sensibilización, prevención"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-23",
+      "Artículo 23. Tratamiento de la información."
     ]
   ],
   "mantequilla": [
@@ -155997,6 +156165,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-88",
       "Artículo 88. Planificación para la prevención y defensa"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-31",
+      "Artículo 31. Instrumentos de gestión forestal sostenibl"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-38",
+      "Artículo 38. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-39",
+      "Artículo 39. Supervisión administrativa de los aprovech"
     ]
   ],
   "materializando": [
@@ -156635,6 +156821,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de monte."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de monte."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-49",
+      "Artículo 49. Modificación de la cubierta vegetal."
     ]
   ],
   "matachispas": [
@@ -159885,6 +160083,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-93",
       "Artículo 93. Sobre la atención de emergencia y especial"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-23",
+      "Artículo 23. Tratamiento de la información."
     ]
   ],
   "martos": [
@@ -160457,6 +160661,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-12",
       "Artículo 12. Registro General de Artesanía de Galicia."
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-4",
+      "Artículo 4. Los animadores o monitores deportivos profe"
     ]
   ],
   "matallana": [
@@ -164569,6 +164779,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-22",
+      "Artículo 22. Licencias."
     ]
   ],
   "madereras": [
@@ -164967,6 +165183,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-31",
       "Artículo 31. Actuaciones de información sensibilización"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones de información y sensibilizació"
     ]
   ],
   "matorralizacion": [
@@ -165337,6 +165559,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-39",
       "Artículo 39. Aulas matinales."
+    ],
+    [
+      "BOE-A-2008-10058",
+      "title4",
+      "art-12",
+      "Artículo 12. Fines."
     ]
   ],
   "marisqueros": [
@@ -165491,6 +165719,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-6",
       "Artículo 6. Vehículos de alquiler."
+    ],
+    [
+      "BOE-A-2008-14194",
+      "title4",
+      "art-35",
+      "Artículo 35. Funciones de los titulares de las estacion"
     ]
   ],
   "masculinizacion": [
@@ -165989,6 +166223,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2008-11793",
+      "title2",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "matxitxako": [
@@ -166137,6 +166377,14 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "martinet": [
+    [
+      "BOE-A-2008-9686",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificaciones del ámbito de algunas áreas "
     ]
   ]
 };

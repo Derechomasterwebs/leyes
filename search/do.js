@@ -21229,6 +21229,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-20",
       "Artículo 20. Personal investigador en formación."
+    ],
+    [
+      "BOE-A-2008-12584",
+      "title4",
+      "art-28",
+      "Artículo 28. Promoción de la investigación, el desarrol"
     ]
   ],
   "dobles": [
@@ -24557,6 +24563,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-65",
       "Artículo 65. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-13954",
+      "title2",
+      "art-3",
+      "Artículo 3. Plazos máximos de espera."
     ]
   ],
   "domingo": [
@@ -24901,6 +24913,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-18",
       "Artículo 18. Régimen de domingos y días festivos."
+    ],
+    [
+      "BOE-A-2008-15147",
+      "title1",
+      "articulo-segundo-modificacion-parcial-de-la-ley-16-1999-de-2",
+      "Artículo segundo. Modificación parcial de la Ley 16/199"
+    ],
+    [
+      "BOE-A-2008-3309",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificaciones relativas a los plazos de pr"
     ]
   ],
   "domiciliario": [
@@ -27873,6 +27897,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-21",
       "Artículo 21. Catálogo de datos y documentos interoperab"
+    ],
+    [
+      "BOE-A-2008-11590",
+      "title1",
+      "art-2",
+      "Artículo 2. Enseñanzas y organización."
     ]
   ],
   "dotada": [
@@ -32963,6 +32993,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-10",
       "Artículo 10. Reglamento."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-17",
+      "Artículo 17. Ámbito de la enseñanza universitaria."
     ]
   ],
   "documentar": [
@@ -43433,6 +43469,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-95",
       "Artículo 95. Responsables de las infracciones."
+    ],
+    [
+      "BOE-A-2008-14194",
+      "title5",
+      "art-44",
+      "Artículo 44. Clasificación de las infracciones."
     ]
   ],
   "dotandola": [
@@ -43919,6 +43961,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-23",
       "Artículo 23. Obligaciones de los organismos de evaluaci"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-40",
+      "Artículo 40. Autorización de intervenciones sobre biene"
     ]
   ],
   "donativos": [
@@ -45129,6 +45177,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del Texto Refundido de las dis"
+    ],
+    [
+      "BOE-A-2008-3309",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificaciones relativas al tipo impositivo"
     ]
   ],
   "dominante": [
@@ -51251,6 +51305,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-6",
       "Artículo 6. Fondos museísticos, bibliográficos, archiví"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-68",
+      "Artículo 68. Lucha y control."
     ]
   ],
   "dominada": [
@@ -51827,6 +51887,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-26",
       "Artículo 26. Personal investigador no contratado."
+    ],
+    [
+      "BOE-A-2008-12584",
+      "title4",
+      "art-28",
+      "Artículo 28. Promoción de la investigación, el desarrol"
+    ],
+    [
+      "BOE-A-2008-5723",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-5723",
+      "title1",
+      "art-2",
+      "Artículo 2. Profesionales colegiados."
+    ],
+    [
+      "BOE-A-2008-5723",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de actuación del Colegio Profesional"
     ]
   ],
   "doctoras": [
@@ -53275,6 +53359,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de monte."
     ]
   ],
   "donatario": [
@@ -54087,6 +54177,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2008-3309",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificaciones relativas a las reducciones "
     ]
   ],
   "donativo": [
@@ -55547,6 +55643,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-17",
       "Artículo 17. Promoción de la permuta de suelos agrarios"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title1",
+      "art-8",
+      "Artículo 8. Competencias."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title1",
+      "art-11",
+      "Artículo 11. Autonomía patrimonial de la Asamblea y otr"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-51",
+      "Artículo 51. Mutación demanial interna."
     ]
   ],
   "documentes": [
@@ -58523,6 +58637,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-38",
       "Artículo 38. Fuentes sonoras domésticas."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "donantes": [
@@ -59323,6 +59443,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title2",
+      "art-19",
+      "Artículo 19. Coordinación de la política de cooperación"
     ]
   ],
   "dote": [
@@ -60069,6 +60201,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-4",
       "Artículo 4. Órganos metropolitanos de gobierno y admini"
+    ],
+    [
+      "BOE-A-2008-17894",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title4",
+      "art-40",
+      "Artículo 40. Formas y manifestaciones de violencia mach"
     ]
   ],
   "dor": [
@@ -61363,6 +61507,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-82",
+      "Artículo 82. Régimen jurídico de los negocios patrimoni"
     ]
   ],
   "dotacional": [
@@ -64689,6 +64839,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-70",
       "Artículo 70. Investigación."
+    ],
+    [
+      "BOE-A-2008-12584",
+      "title4",
+      "art-24",
+      "Artículo 24. Formación."
     ]
   ],
   "dominios": [
@@ -64973,6 +65129,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-31",
       "Artículo 31. Refundición de dominios."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-38",
+      "Artículo 38. Disposiciones generales."
     ]
   ],
   "dorso": [
@@ -70551,6 +70713,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-26",
       "Artículo 26. Zonas rurales periurbanas."
+    ],
+    [
+      "BOE-A-2008-14194",
+      "title4",
+      "art-37",
+      "Artículo 37. Autorización de los titulares de las estac"
     ]
   ],
   "donadores": [

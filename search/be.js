@@ -6007,6 +6007,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-37",
       "Artículo 37. Criterios generales para la aplicación de "
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title5",
+      "art-37",
+      "Artículo 37. Personal de la Administración pública de l"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title8",
+      "art-172",
+      "Artículo 172. Sanciones."
     ]
   ],
   "bellas": [
@@ -7313,6 +7325,48 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-13",
       "Artículo 13. Salas de bingo."
+    ],
+    [
+      "BOE-A-2008-12490",
+      "title4",
+      "art-11",
+      "Artículo 11. Compatibilidad del cargo público con activ"
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-24",
+      "Artículo 24. Concepto."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-106",
+      "Artículo 106. De los bienes aprehendidos, incautados y "
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-123",
+      "Artículo 123. Concepto."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-126",
+      "Artículo 126. Cesiones gratuitas de bienes muebles."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-127",
+      "Artículo 127. Cesiones en precario de bienes inmuebles."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-128",
+      "Artículo 128. Cesión gratuita de derechos incorporales."
     ]
   ],
   "benefico": [
@@ -7837,6 +7891,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title14",
       "art-157",
       "Artículo 157. Destino de los productos y bienes incauta"
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencia."
     ]
   ],
   "becas": [
@@ -10845,6 +10911,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title2",
+      "art-8",
+      "Artículo 8. Comisión de Coordinación de la Política de "
     ]
   ],
   "beneficiarse": [
@@ -13441,6 +13513,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-15",
       "Artículo 15. Ayuda humanitaria y de emergencia."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title2",
+      "art-13",
+      "Artículo 13. Acción humanitaria y ayuda de emergencia."
     ]
   ],
   "beneficia": [
@@ -13593,6 +13671,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-20",
       "Artículo 20. Deberes de las personas destinatarias de l"
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title2",
+      "art-13",
+      "Artículo 13. Acción humanitaria y ayuda de emergencia."
     ]
   ],
   "becada": [
@@ -15057,6 +15141,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-3",
       "Artículo 3. Actuaciones y convenios."
+    ],
+    [
+      "BOE-A-2008-3309",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificaciones relativas a las reducciones "
     ]
   ],
   "beneficiadas": [
@@ -15579,6 +15669,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title6",
       "art-59",
       "Artículo 59. Intervención de los ejemplares capturados "
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title2",
+      "art-20",
+      "Artículo 20. Responsabilidad de las asociaciones no ins"
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-24",
+      "Artículo 24. Concepto."
     ]
   ],
   "beca": [
@@ -16869,6 +16971,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-33",
       "Artículo 33. Tasas sobre rifas, tómbolas, apuestas y co"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-115",
+      "Artículo 115. Enajenación directa."
     ]
   ],
   "belicismo": [
@@ -18367,6 +18475,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-104-bis",
       "Artículo 104 bis. Promoción de los servicios ecosistémi"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-35",
+      "Artículo 35. Inventario de Árboles y Ejemplares Singula"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-23",
+      "Artículo 23. Tratamiento de la información."
     ]
   ],
   "becario": [
@@ -18799,6 +18919,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-22",
       "Artículo 22. Derecho a la protección de la salud."
+    ],
+    [
+      "BOE-A-2008-12493",
+      "title2",
+      "art-18",
+      "Artículo 18. Conservación de otras medidas."
     ]
   ],
   "betillas": [
@@ -22589,6 +22715,22 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-10",
       "Artículo 10. Vivienda libre de precio limitado."
+    ]
+  ],
+  "benirr": [
+    [
+      "BOE-A-2008-9686",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificaciones del ámbito de algunas áreas "
+    ]
+  ],
+  "bens": [
+    [
+      "BOE-A-2008-9686",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificaciones del ámbito de algunas áreas "
     ]
   ]
 };

@@ -9503,6 +9503,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-13",
       "Artículo 13. Prohibiciones generales."
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title2",
+      "art-11",
+      "Artículo 11. Daños en las viviendas de las personas fís"
     ]
   ],
   "dueno": [
@@ -12737,6 +12743,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-12",
       "Artículo 12. Modificación de la Ley de Cantabria 2/2001"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-47",
+      "Artículo 47. Prestación económica única por daños y sec"
     ]
   ],
   "duplicadas": [
@@ -14761,6 +14773,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title8",
       "art-91",
       "Artículo 91. Decomiso."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title7",
+      "art-94",
+      "Artículo 94. Decomiso."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title2",
+      "art-31",
+      "Artículo 31. Potestad de deslinde."
     ]
   ],
   "duplicaran": [
@@ -18695,6 +18719,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen de protección, uso y gestión."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title2",
+      "art-18",
+      "Artículo 18. Declaración de montes protectores."
     ]
   ],
   "dup": [
@@ -19075,6 +19105,14 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "dunes": [
+    [
+      "BOE-A-2008-9686",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificaciones del ámbito de algunas áreas "
     ]
   ]
 };

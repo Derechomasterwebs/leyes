@@ -41285,6 +41285,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-34",
       "Artículo 34. Datos inscribibles en el Registro Oficial "
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-42",
+      "Artículo 42. Entorno de los monumentos."
     ]
   ],
   "telematico": [
@@ -46847,6 +46853,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title8",
       "art-70",
       "Artículo 70. Investigación."
+    ],
+    [
+      "BOE-A-2008-12584",
+      "title4",
+      "art-28",
+      "Artículo 28. Promoción de la investigación, el desarrol"
     ]
   ],
   "tematica": [
@@ -61953,6 +61965,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-61",
+      "Artículo 61. Trabajos de extinción."
     ]
   ],
   "terminando": [
@@ -69227,6 +69245,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-7",
       "Artículo 7. Actuaciones susceptibles de ser financiadas"
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title1",
+      "art-7",
+      "Artículo 7. Utilización de las nuevas tecnologías de la"
     ]
   ],
   "tenerse": [
@@ -72477,6 +72501,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-7",
       "Artículo 7. Criterios para la catalogación o descatalog"
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores de las políticas de juv"
     ]
   ],
   "tendranla": [
@@ -74453,6 +74483,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-26",
       "Artículo 26. Medidas relacionadas con la aplicación del"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title7",
+      "art-71",
+      "Artículo 71. Sujetos responsables."
     ]
   ],
   "terreno": [
@@ -84557,6 +84593,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-20",
       "Artículo 20. Profesoras y profesores agregados."
+    ],
+    [
+      "BOE-A-2008-17894",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
     ]
   ],
   "termica": [
@@ -103597,6 +103639,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-17",
       "Artículo 17. Alternativas a los aprovechamientos urbaní"
+    ],
+    [
+      "BOE-A-2008-11793",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "tensiones": [
@@ -104671,6 +104719,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-24",
       "Artículo 24. Depósitos de bienes del Patrimonio Cultura"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title5",
+      "art-70",
+      "Artículo 70. Investigación forestal."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title5",
+      "art-71",
+      "Artículo 71. Redes temáticas, parcelas de seguimiento y"
     ]
   ],
   "tenian": [
@@ -105285,6 +105345,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-92",
       "Artículo 92. Supuestos de reposición."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-80",
+      "Artículo 80. Derechos de adquisición preferente."
     ]
   ],
   "tenderse": [
@@ -109957,6 +110023,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-9",
       "Artículo 9. Determinaciones mínimas de los instrumentos"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-58",
+      "Artículo 58. Prevención."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title7",
+      "art-80",
+      "Artículo 80. Tipificación de las infracciones."
     ]
   ],
   "tendria": [
@@ -117439,6 +117517,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "teleformacion": [
@@ -122209,6 +122293,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-24",
       "Artículo 24. Reglas de la evaluación ex ante."
+    ],
+    [
+      "BOE-A-2008-12584",
+      "title2",
+      "art-9",
+      "Artículo 9. Composición del Consejo Asesor Regional de "
+    ],
+    [
+      "BOE-A-2008-12584",
+      "title4",
+      "art-24",
+      "Artículo 24. Formación."
+    ],
+    [
+      "BOE-A-2008-12584",
+      "title4",
+      "art-28",
+      "Artículo 28. Promoción de la investigación, el desarrol"
+    ],
+    [
+      "BOE-A-2008-12584",
+      "title4",
+      "art-34",
+      "Artículo 34. Innovación y servicios públicos."
     ]
   ],
   "telemedidas": [
@@ -124827,6 +124935,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-10",
       "Artículo 10. Vedados de pesca."
+    ],
+    [
+      "BOE-A-2008-15147",
+      "title1",
+      "articulo-segundo-modificacion-parcial-de-la-ley-16-1999-de-2",
+      "Artículo segundo. Modificación parcial de la Ley 16/199"
     ]
   ],
   "telescopicas": [
@@ -127403,6 +127517,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-11",
       "Artículo 11. Tipos de áreas acústicas."
+    ],
+    [
+      "BOE-A-2008-12584",
+      "title4",
+      "art-35",
+      "Artículo 35. Iniciativas de desarrollo local e innovaci"
     ]
   ],
   "televisivos": [
@@ -129383,6 +129503,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-100",
       "Artículo 100. Estructura y funcionamiento."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title3",
+      "art-32",
+      "Artículo 32. Materiales didácticos."
     ]
   ],
   "temporeros": [
@@ -133601,6 +133727,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-11",
       "Artículo 11. Preparador Físico."
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-5",
+      "Artículo 5. Los entrenadores profesionales."
     ]
   ],
   "tentaderos": [
@@ -133967,6 +134099,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-57",
       "Artículo 57. Remoción."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-117",
+      "Artículo 117. Infracciones graves."
     ]
   ],
   "temple": [
@@ -137547,6 +137685,14 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Naturaleza y funciones del Consejo."
+    ]
+  ],
+  "televisadas": [
+    [
+      "BOE-A-2008-11793",
+      "title4",
+      "art-22",
+      "Artículo 22."
     ]
   ]
 };

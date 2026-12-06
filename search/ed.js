@@ -16283,6 +16283,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "art-56",
       "Artículo 56. Funcionarios en prácticas."
+    ],
+    [
+      "BOE-A-2008-15147",
+      "title1",
+      "articulo-primero-modificacion-parcial-de-la-ley-15-1997-de-2",
+      "Artículo primero. Modificación parcial de la Ley 15/199"
     ]
   ],
   "edictal": [
@@ -17797,6 +17803,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-18",
       "Artículo 18. Materiales curriculares y libros de texto."
+    ],
+    [
+      "BOE-A-2008-11793",
+      "title2",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "editara": [
@@ -19841,6 +19853,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-21",
       "Artículo 21. Contenido urbanístico legal de la propieda"
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-15",
+      "Artículo 15. Vinos con denominación de origen."
     ]
   ],
   "editadas": [
@@ -22139,6 +22157,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-11",
       "Artículo 11. Planeamiento urbanístico y prevención de r"
+    ],
+    [
+      "BOE-A-2008-14194",
+      "title2",
+      "art-7",
+      "Artículo 7. Planeamiento urbanístico y prevención de ri"
     ]
   ],
   "edificaren": [
@@ -23161,6 +23185,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-52",
       "Artículo 52. Adquisición de edificios en construcción."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-95",
+      "Artículo 95. Adquisición de edificios en construcción."
     ]
   ],
   "edifico": [
@@ -24247,6 +24277,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-29",
       "Artículo 29. Documentación aneja a la solicitud."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-36",
+      "Artículo 36. Documentación aneja a la solicitud."
     ]
   ],
   "educacionfpydeportes": [
@@ -24705,6 +24741,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "art-36",
       "Artículo 36. Bienes sujetos a depósito bibliográfico de"
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title1",
+      "art-8",
+      "Artículo 8. Informatización y presencia en Internet de "
     ]
   ],
   "edifact": [
@@ -26023,6 +26065,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-18",
       "Artículo 18. Cooperación en la prestación del servicio "
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-12",
+      "Artículo 12. Coeducación."
     ]
   ],
   "edulcorado": [

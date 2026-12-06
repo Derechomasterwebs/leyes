@@ -13843,6 +13843,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-17",
       "Artículo 17. Control de las condiciones de accesibilida"
+    ],
+    [
+      "BOE-A-2008-12493",
+      "title2",
+      "art-21",
+      "Artículo 21. Instrucción."
     ]
   ],
   "verificacion": [
@@ -22843,6 +22849,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Cuotas y tarifas."
+    ],
+    [
+      "BOE-A-2008-12493",
+      "title2",
+      "art-21",
+      "Artículo 21. Instrucción."
     ]
   ],
   "velaran": [
@@ -23851,6 +23863,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-30",
       "Artículo 30. Fomento de las plataformas ciudadanas y lo"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-22",
+      "Artículo 22. Contenidos y publicidad con relación a la "
     ]
   ],
   "vehiculan": [
@@ -23975,6 +23993,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-80",
       "Artículo 80. Libertad de enajenación de bienes troncale"
+    ],
+    [
+      "BOE-A-2008-16664",
+      "title4",
+      "art-53",
+      "Artículo 53. Prescripción."
     ]
   ],
   "vecindad": [
@@ -38531,6 +38555,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-34",
       "Artículo 34. Venta de saldos."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title6",
+      "art-94",
+      "Artículo 94. Facultades y funciones de inspección."
     ]
   ],
   "veintisiete": [
@@ -51331,6 +51361,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-3",
       "Artículo 3. Minoración retributiva ejercicio 2012 de lo"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title7",
+      "art-168",
+      "Artículo 168. Tutela funcional de las sociedades mercan"
     ]
   ],
   "venido": [
@@ -53641,6 +53677,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title9",
       "art-141",
       "Artículo 141. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-102",
+      "Artículo 102. Responsables."
     ]
   ],
   "ventajosa": [
@@ -59357,6 +59399,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-66",
       "Artículo 66. Composición y designación de cargos."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-46",
+      "Artículo 46. Renta garantizada de ciudadanía, ayudas ec"
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-7",
+      "Artículo 7. Normativa específica para cada nivel."
     ]
   ],
   "verifiquen": [
@@ -60815,6 +60869,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-16",
       "Artículo 16. La Comisión Permanente."
+    ],
+    [
+      "BOE-A-2008-10055",
+      "title1",
+      "art-6",
+      "Artículo 6. Plenario."
     ]
   ],
   "verificarse": [
@@ -62133,6 +62193,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-13",
       "Artículo 13. Contratación pública."
+    ],
+    [
+      "BOE-A-2008-19738",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ],
+    [
+      "BOE-A-2008-11588",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "verbal": [
@@ -65119,6 +65191,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-126",
+      "Artículo 126. Cesiones gratuitas de bienes muebles."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "vegetales": [
@@ -77119,6 +77203,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title10",
       "art-342",
       "Artículo 342."
+    ],
+    [
+      "BOE-A-2008-3309",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificaciones relativas a los plazos de pr"
     ]
   ],
   "vecindario": [
@@ -81447,6 +81537,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Catálogo Canario de Especi"
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-11",
+      "Artículo 11. Protección."
     ]
   ],
   "verificando": [
@@ -84955,6 +85051,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-8",
       "Artículo 8. Líneas estratégicas de las prestaciones de "
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-69",
+      "Artículo 69. Vejez."
     ]
   ],
   "veda": [
@@ -85509,6 +85611,36 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title8",
       "art-102",
       "Artículo 102. Prohibiciones."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-5",
+      "Artículo 5. Medidas de conservación."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-23",
+      "Artículo 23. Desarrollo reglamentario."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title3",
+      "art-62",
+      "Artículo 62. Medidas reglamentarias."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title5",
+      "art-81",
+      "Artículo 81. Comercialización y transformación de los p"
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-117",
+      "Artículo 117. Infracciones graves."
     ]
   ],
   "vendido": [
@@ -86681,6 +86813,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-11",
       "Artículo 11. Estadísticas e investigaciones con perspec"
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-40",
+      "Artículo 40. Definición."
     ]
   ],
   "verazmente": [
@@ -91351,6 +91489,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-26",
       "Artículo 26. Modificación de la Directriz 63 del texto "
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-35",
+      "Artículo 35. Inventario de Árboles y Ejemplares Singula"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-68",
+      "Artículo 68. Lucha y control."
     ]
   ],
   "vegetativa": [
@@ -91825,6 +91975,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-36",
       "Artículo 36. La educación en valores."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title4",
+      "art-80",
+      "Artículo 80. Instituto Catalán de las Mujeres."
     ]
   ],
   "verificadas": [
@@ -94957,6 +95113,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-15",
       "Artículo 15. Modificación de la Ley de Cantabria 7/2002"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-74",
+      "Artículo 74. Centros de ejecución penal."
     ]
   ],
   "vertidas": [
@@ -95561,6 +95723,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-18-ter",
       "Artículo 18 ter. Obligaciones de las personas titulares"
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-31",
+      "Artículo 31. Ordenaciones específicas."
     ]
   ],
   "vestigios": [
@@ -95827,6 +95995,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-9",
       "Artículo 9. Bienes de interés patrimonial."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title4",
+      "art-54",
+      "Artículo 54. Patrimonio arqueológico y paleontológico."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title4",
+      "art-58",
+      "Artículo 58. Obligación de comunicación y entrega de ha"
     ]
   ],
   "versa": [
@@ -96169,6 +96349,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-18",
       "Artículo 18. Gastos de conservación a cargo del arrenda"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-69",
+      "Artículo 69. Pérdida de la condición demanial."
     ]
   ],
   "venden": [
@@ -99039,6 +99225,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-7",
       "Artículo 7. Confidencialidad de otros datos especialmen"
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title4",
+      "art-40",
+      "Artículo 40. Formas y manifestaciones de violencia mach"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-4",
+      "Artículo 4. Formas de violencia machista."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de la violencia machista."
     ]
   ],
   "velez": [
@@ -99693,6 +99897,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-12",
       "Artículo 12. Publicidad."
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title5",
+      "art-23",
+      "Artículo 23. Memoria de las víctimas."
     ]
   ],
   "vector": [
@@ -101449,6 +101659,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-22",
       "Artículo 22. Publicidad."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-22",
+      "Artículo 22. Contenidos y publicidad con relación a la "
     ]
   ],
   "vertebrar": [
@@ -102007,6 +102223,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-33",
+      "Artículo 33. Identificación de las situaciones de viole"
     ]
   ],
   "vegas": [
@@ -104293,6 +104515,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title14",
       "art-138",
       "Artículo 138. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-27",
+      "Artículo 27. Útiles de pesca."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-114",
+      "Artículo 114. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-118",
+      "Artículo 118. Infracciones muy graves."
     ]
   ],
   "venturimetricos": [
@@ -104855,6 +105095,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-47",
       "Artículo 47. Función inspectora."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-40",
+      "Artículo 40. Inspección."
     ]
   ],
   "vendibles": [
@@ -105197,6 +105443,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-108",
       "Artículo 108. Fondo de Mejoras."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-33",
+      "Artículo 33. Gestión de los montes catalogados, montes "
     ]
   ],
   "verum": [
@@ -105619,6 +105871,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de monte."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de monte."
     ]
   ],
   "vedras": [
@@ -106143,6 +106401,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title14",
       "art-157",
       "Artículo 157. Destino de los productos y bienes incauta"
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-19",
+      "Artículo 19. De las capturas."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-28",
+      "Artículo 28. Prohibiciones."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-113",
+      "Artículo 113. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-117",
+      "Artículo 117. Infracciones graves."
     ]
   ],
   "vecindarios": [
@@ -107603,6 +107885,14 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-29",
       "Artículo 29. Tramitación de los dictámenes relativos a "
+    ]
+  ],
+  "verger": [
+    [
+      "BOE-A-2008-9686",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificaciones del ámbito de algunas áreas "
     ]
   ]
 };

@@ -583,6 +583,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-8",
       "Artículo 8. Materias y competencias."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title3",
+      "art-56",
+      "Artículo 56. Lugares de desembarque y descarga."
     ]
   ],
   "municipal": [
@@ -13289,6 +13295,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-7",
       "Articulo 7. Obligaciones de los promotores de actividad"
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title2",
+      "art-9",
+      "Artículo 9. Observatorio Regional de la Juventud."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title3",
+      "art-38",
+      "Artículo 38. Erradicación del uso sexista del lenguaje "
     ]
   ],
   "multidisciplinares": [
@@ -25655,6 +25673,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-23",
       "Artículo 23. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-61",
+      "Artículo 61. Trabajos de extinción."
     ]
   ],
   "multilaterales": [
@@ -28271,6 +28295,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-8",
       "Artículo 8. Imparcialidad y neutralidad."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title4",
+      "art-78",
+      "Artículo 78. Cesión de datos."
     ]
   ],
   "mutua": [
@@ -35975,6 +36005,48 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-6",
       "Artículo 6. Reanillado, pérdida de la anilla de nido o "
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title4",
+      "art-40",
+      "Artículo 40. Formas y manifestaciones de violencia mach"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-4",
+      "Artículo 4. Formas de violencia machista."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de la violencia machista."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-57",
+      "Artículo 57. Servicios de atención y acogimiento de urg"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-58",
+      "Artículo 58. Servicios de acogida y recuperación."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-59",
+      "Artículo 59. Servicios de acogida sustitutoria del hoga"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-75",
+      "Artículo 75. Mutilaciones genitales femeninas."
     ]
   ],
   "mutualismo": [
@@ -40815,6 +40887,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-11",
       "Artículo 11. Personal."
+    ],
+    [
+      "BOE-A-2008-14194",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title7",
+      "art-82",
+      "Artículo 82. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title2",
+      "art-18",
+      "Artículo 18. Plazo de resolución del procedimiento de d"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-47",
+      "Artículo 47. Autorización de intervenciones en bienes m"
     ]
   ],
   "mutualista": [
@@ -42135,6 +42231,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title36",
       "art-108",
       "Artículo 108."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-75",
+      "Artículo 75. Mutilaciones genitales femeninas."
     ]
   ],
   "muface": [
@@ -50075,6 +50177,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-46",
       "Artículo 46. Garantías del sistema de voto electrónico."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-63",
+      "Artículo 63. Uso común especial."
     ]
   ],
   "multidimensional": [
@@ -50185,6 +50293,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-9",
       "Artículo 9. Sensibilización."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios orientadores en las intervencion"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones de información y sensibilizació"
     ]
   ],
   "multiplicaran": [
@@ -54173,6 +54293,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-74",
       "Artículo 74. Ferias de oportunidades."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title5",
+      "art-149",
+      "Artículo 149. Proyectos de Actuación."
     ]
   ],
   "musculatura": [
@@ -55385,6 +55511,48 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-25",
       "Artículo 25. Mutación demanial a favor de otras adminis"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-50",
+      "Artículo 50. Mutaciones demaniales."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-51",
+      "Artículo 51. Mutación demanial interna."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-52",
+      "Artículo 52. Mutación demanial externa."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-53",
+      "Artículo 53. Procedimiento para la mutación."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-57",
+      "Artículo 57. Constancia en el Inventario."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-88",
+      "Artículo 88. Contratos de obras en inmuebles de la Comu"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-99",
+      "Artículo 99. Adquisición de bienes por ejercicio de la "
     ]
   ],
   "mutilado": [
@@ -56251,6 +56419,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-34",
       "Artículo 34. Instrumentos para la Internacionalización."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title2",
+      "art-11",
+      "Artículo 11. Planes de Igualdad de Oportunidades entre "
+    ],
+    [
+      "BOE-A-2008-12584",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
     ]
   ],
   "murcianas": [
@@ -56295,6 +56475,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-80",
       "Artículo 80. Medidas de apoyo y condiciones."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios ordenadores."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title2",
+      "art-19",
+      "Artículo 19. Coordinación de la política de cooperación"
     ]
   ],
   "murciano": [
@@ -56525,6 +56723,78 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-28",
       "Artículo 28. Retribución aplicable a las sustituciones "
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title3",
+      "art-31",
+      "Artículo 31. Dimensión educativa."
+    ],
+    [
+      "BOE-A-2008-12493",
+      "title2",
+      "art-6",
+      "Artículo 6. Perceptores."
+    ],
+    [
+      "BOE-A-2008-12493",
+      "title2",
+      "art-21",
+      "Artículo 21. Instrucción."
+    ],
+    [
+      "BOE-A-2008-12493",
+      "title2",
+      "art-22",
+      "Artículo 22. Valoración y resolución."
+    ],
+    [
+      "BOE-A-2008-12493",
+      "title2",
+      "art-33",
+      "Artículo 33. Órganos competentes en el procedimiento sa"
+    ],
+    [
+      "BOE-A-2008-12493",
+      "title3",
+      "art-35",
+      "Artículo 35. Definición."
+    ],
+    [
+      "BOE-A-2008-12493",
+      "title3",
+      "art-39",
+      "Artículo 39. Colaboración entre administraciones públic"
+    ],
+    [
+      "BOE-A-2008-12493",
+      "title3",
+      "art-40",
+      "Artículo 40. Registro de los proyectos."
+    ],
+    [
+      "BOE-A-2008-12493",
+      "title3",
+      "art-41",
+      "Artículo 41. Programas de integración social."
+    ],
+    [
+      "BOE-A-2008-12493",
+      "title3",
+      "art-42",
+      "Artículo 42. Programas de integración laboral."
+    ],
+    [
+      "BOE-A-2008-12493",
+      "title3",
+      "art-43",
+      "Artículo 43. Medidas complementarias de carácter económ"
+    ],
+    [
+      "BOE-A-2008-12493",
+      "title4",
+      "art-47",
+      "Artículo 47. Competencias de los ayuntamientos."
     ]
   ],
   "multipantalla": [
@@ -56693,6 +56963,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-74",
       "Artículo 74. Prohibiciones y obligaciones de aplicación"
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title4",
+      "art-40",
+      "Artículo 40. Formas y manifestaciones de violencia mach"
     ]
   ],
   "muere": [
@@ -57131,6 +57407,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2008-8846",
+      "title4",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "mucosas": [
@@ -57953,6 +58235,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title9",
       "art-128",
       "Artículo 128. Actos de comunicación."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-50",
+      "Artículo 50. Mutaciones demaniales."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-52",
+      "Artículo 52. Mutación demanial externa."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-53",
+      "Artículo 53. Procedimiento para la mutación."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title6",
+      "art-154",
+      "Artículo 154. Iniciativa de las administraciones para l"
     ]
   ],
   "musicas": [
@@ -59941,6 +60247,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-11",
       "Artículo 11. Juventud, salud y deporte."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-53",
+      "Artículo 53. Modelos de intervención y políticas públic"
     ]
   ],
   "musico": [
@@ -62811,6 +63123,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-66",
       "Artículo 66. Creación de la categoría estatutaria de in"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-54",
+      "Artículo 54. Definición y estructura de la Red."
     ]
   ],
   "multicausal": [
@@ -62825,6 +63143,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-31",
       "Artículo 31. Derecho a un nivel básico de bienestar mat"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios orientadores en las intervencion"
     ]
   ],
   "muflones": [
@@ -63279,6 +63603,78 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-80",
       "Artículo 80. Medidas de apoyo y condiciones."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios ordenadores."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title1",
+      "art-8",
+      "Artículo 8. Prioridades sectoriales."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title3",
+      "art-22",
+      "Artículo 22. El Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title3",
+      "art-29",
+      "Artículo 29. La Comisión Interterritorial de Cooperació"
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title4",
+      "art-33",
+      "Artículo 33. Fondos de cooperación para el desarrollo."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title4",
+      "art-34",
+      "Artículo 34. Fondo regional para ayuda de emergencia y "
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title6",
+      "art-40",
+      "Artículo 40. Los agentes de la cooperación en la Región"
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title2",
+      "art-15",
+      "Artículo 15. Cooperación Internacional."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title4",
+      "art-47",
+      "Artículo 47. Funciones."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-30",
+      "Artículo 30. Concursos de pesca."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title3",
+      "art-39",
+      "Artículo 39. Creación, modificación y disolución."
     ]
   ],
   "multicanales": [

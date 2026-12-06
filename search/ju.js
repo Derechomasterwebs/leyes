@@ -32729,6 +32729,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-110",
       "Artículo 110. Comisión Territorial de Mejoras."
+    ],
+    [
+      "BOE-A-2008-20584",
+      "title2",
+      "art-13",
+      "Artículo 13. La Dirección."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-118",
+      "Artículo 118. Enajenación de bienes muebles."
     ]
   ],
   "juntas": [
@@ -49119,6 +49131,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-24",
       "Artículo 24. Funciones."
+    ],
+    [
+      "BOE-A-2008-10055",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "jurada": [
@@ -64713,6 +64731,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title12",
       "art-112",
       "Artículo 112. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "justificaren": [

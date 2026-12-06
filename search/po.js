@@ -18319,6 +18319,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-135",
       "Artículo 135. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-115",
+      "Artículo 115. Enajenación directa."
     ]
   ],
   "poseerse": [
@@ -32565,6 +32571,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-5",
       "Artículo 5. Soportes y formas de difusión."
+    ],
+    [
+      "BOE-A-2008-17894",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias."
     ]
   ],
   "porcinos": [
@@ -33625,6 +33637,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos, competencias y funciones."
+    ],
+    [
+      "BOE-A-2009-813",
+      "title1",
+      "art-7",
+      "Artículo 7. Sistema Educativo."
     ]
   ],
   "porciones": [
@@ -42001,6 +42019,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-9",
       "Artículo 9. Atribuciones del presidente o presidenta."
+    ],
+    [
+      "BOE-A-2008-12490",
+      "title4",
+      "art-11",
+      "Artículo 11. Compatibilidad del cargo público con activ"
     ]
   ],
   "posibilitan": [
@@ -43477,6 +43501,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-64",
       "Artículo 64. Organización de las enseñanzas artísticas "
+    ],
+    [
+      "BOE-A-2008-12584",
+      "title4",
+      "art-28",
+      "Artículo 28. Promoción de la investigación, el desarrol"
+    ],
+    [
+      "BOE-A-2008-11590",
+      "title1",
+      "art-2",
+      "Artículo 2. Enseñanzas y organización."
     ]
   ],
   "porcentajes": [
@@ -50163,6 +50199,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-39",
       "Artículo 39. Planificación general."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-30",
+      "Artículo 30. El Centro Regional de Información y Docume"
     ]
   ],
   "polizas": [
@@ -63805,6 +63847,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-36",
       "Artículo 36. Prestaciones de servicio."
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-9",
+      "Artículo 9. Principios y deberes en el ejercicio profes"
     ]
   ],
   "potestativa": [
@@ -64467,6 +64515,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-27",
       "Artículo 27. Plan de ordenación urbanística metropolita"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title2",
+      "art-21",
+      "Artículo 21. Obligatoriedad de la inscripción."
     ]
   ],
   "ponderara": [
@@ -89249,6 +89303,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-39",
       "Artículo 39."
+    ],
+    [
+      "BOE-A-2008-11793",
+      "title3",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "portugues": [
@@ -89955,6 +90015,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-13",
       "Artículo 13. Los servicios sociales generales."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-40",
+      "Artículo 40. Definición."
     ]
   ],
   "policial": [
@@ -93159,6 +93225,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-126",
       "Artículo 126. Bibliotecas escolares en los centros públ"
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-19",
+      "Artículo 19. Salud."
     ]
   ],
   "potencialmente": [
@@ -94413,6 +94485,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-5",
       "Artículo 5. El aprendizaje a lo largo de la vida."
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title3",
+      "art-18",
+      "Artículo 18. Asistencia en el ámbito de la enseñanza."
     ]
   ],
   "pospuesta": [
@@ -95265,6 +95343,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-27",
       "Artículo 27. Recuperación posesoria."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title2",
+      "art-14",
+      "Artículo 14. Deslinde de montes de titularidad pública."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-70",
+      "Artículo 70. Extinción."
     ]
   ],
   "poblado": [
@@ -98687,6 +98777,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-21",
       "Artículo 21. Becas y ayudas al estudio."
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-3",
+      "Artículo 3. Los profesores de educación física."
     ]
   ],
   "polos": [
@@ -101277,6 +101373,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-3",
       "Artículo 3. Hecho imponible."
+    ],
+    [
+      "BOE-A-2008-11588",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "potencien": [
@@ -101771,6 +101873,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-21",
       "Artículo 21. El informe de sostenibilidad ambiental de "
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-20",
+      "Artículo 20. Consumo."
+    ],
+    [
+      "BOE-A-2008-11588",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "potencialidades": [
@@ -102543,6 +102657,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-12",
       "Artículo 12. Concepto de entidad que gestiona un patrim"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title2",
+      "art-13",
+      "Artículo 13. Investigación y recuperación posesoria de "
     ]
   ],
   "poseidas": [
@@ -102671,6 +102791,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-30",
       "Art. 30."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-109",
+      "Artículo 109. Graduación de las sanciones."
     ]
   ],
   "polideportivo": [
@@ -102703,6 +102829,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-46",
       "Artículo 46. Exclusividad."
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-6",
+      "Artículo 6. Los directores deportivos."
     ]
   ],
   "polideportivas": [
@@ -105105,6 +105237,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-52",
       "Artículo 52. De las fases del deslinde."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title2",
+      "art-13",
+      "Artículo 13. Investigación y recuperación posesoria de "
     ]
   ],
   "portadas": [
@@ -105567,6 +105705,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-22",
       "Artículo 22. Cotos Privados de Caza."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de monte."
     ]
   ],
   "pondere": [
@@ -109779,6 +109923,36 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-28",
       "Artículo 28. Desahucio administrativo."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title2",
+      "art-13",
+      "Artículo 13. Investigación y recuperación posesoria de "
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title2",
+      "art-36",
+      "Artículo 36. Potestad de recuperación posesoria."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title2",
+      "art-38",
+      "Artículo 38. Procedimiento de recuperación posesoria."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title2",
+      "art-41",
+      "Artículo 41. Procedimiento de desahucio."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-100",
+      "Artículo 100. Adjudicación en pago."
     ]
   ],
   "poseyera": [
@@ -112523,6 +112697,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-34",
       "Artículo 34. Modificación del artículo 14 del texto úni"
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-6-bis",
+      "Artículo 6 bis. Acreditación de la formación para el ej"
     ]
   ],
   "porosos": [
@@ -114195,6 +114375,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-9",
       "Artículo 9. Composición."
+    ],
+    [
+      "BOE-A-2008-10055",
+      "title1",
+      "art-7",
+      "Artículo 7. Presidencia y vicepresidencia."
     ]
   ],
   "potencialidad": [
@@ -114545,6 +114731,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-43",
       "Artículo 43. Principios generales sobre los aprovechami"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-30",
+      "Artículo 30. La gestión forestal sostenible."
     ]
   ],
   "postcombustion": [
@@ -115031,6 +115223,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-67",
       "Artículo 67. Ejes estratégicos de dinamización turístic"
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-27",
+      "Artículo 27. Ocio, tiempo libre y turismo."
     ]
   ],
   "posteriori": [
@@ -115615,6 +115813,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-13",
       "Artículo 13. Transparencia política."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-21",
+      "Artículo 21. Protocolos de los medios de comunicación."
     ]
   ],
   "poderdantes": [
@@ -115853,6 +116057,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones de la salud pública."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title3",
+      "art-30",
+      "Artículo 30. Objetivos generales."
     ]
   ],
   "portatil": [
@@ -119973,6 +120183,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title10",
       "art-86",
       "Artículo 86. Estructura organizativa y medios personale"
+    ],
+    [
+      "BOE-A-2008-14194",
+      "title4",
+      "art-29",
+      "Artículo 29. Funciones de los organismos de control."
     ]
   ],
   "pollen": [
@@ -121973,6 +122189,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title8",
       "art-176",
       "Artículo 176. Modificación del anexo 2 de la Ley 4/1998"
+    ],
+    [
+      "BOE-A-2008-9686",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificaciones del ámbito de algunas áreas "
     ]
   ],
   "pormenor": [
@@ -124799,6 +125021,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title9",
       "art-85",
       "Artículo 85. Prioridades de la Cooperación Gallega."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title1",
+      "art-8",
+      "Artículo 8. Prioridades sectoriales."
     ]
   ],
   "portantes": [
@@ -125733,6 +125961,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-7",
       "Artículo 7. La afectación y sus formas."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-46",
+      "Artículo 46. De la afectación presunta."
     ]
   ],
   "portadora": [
@@ -126839,6 +127073,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-84",
       "Artículo 84. Recuperación de construcciones tradicional"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-29",
+      "Artículo 29. Planes de ordenación de los recursos fores"
     ]
   ],
   "porrino": [
@@ -128379,6 +128619,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title8",
       "art-93",
       "Artículo 93. Masas forestales sometidas a peligro de in"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-39",
+      "Artículo 39. Supervisión administrativa de los aprovech"
     ]
   ],
   "poseerlas": [
@@ -128623,6 +128869,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-108",
       "Artículo 108. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title4",
+      "art-40",
+      "Artículo 40. Formas y manifestaciones de violencia mach"
     ]
   ],
   "postproduccion": [
@@ -129535,6 +129787,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-38",
+      "Artículo 38. Turismo joven."
     ]
   ],
   "pompas": [
@@ -129929,6 +130187,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-34",
       "Artículo 34. Actuación sobre los medios de comunicación"
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title4",
+      "art-40",
+      "Artículo 40. Formas y manifestaciones de violencia mach"
     ]
   ],
   "podcast": [
@@ -132435,6 +132699,60 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-56",
       "Artículo 56. Aprovechamientos maderables y leñosos en m"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-29",
+      "Artículo 29. Planes de ordenación de los recursos fores"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-31",
+      "Artículo 31. Instrumentos de gestión forestal sostenibl"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-32",
+      "Artículo 32. Exigencia de instrumentos de gestión fores"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-38",
+      "Artículo 38. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-39",
+      "Artículo 39. Supervisión administrativa de los aprovech"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-62",
+      "Artículo 62. Zonas de alto riesgo de incendio."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-63",
+      "Artículo 63. Mantenimiento y restauración del carácter "
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title6",
+      "art-76",
+      "Artículo 76. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title7",
+      "art-80",
+      "Artículo 80. Tipificación de las infracciones."
     ]
   ],
   "postadoptivas": [
@@ -134115,6 +134433,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-18",
       "Artículo 18. Personal de la investigación del Sistema R"
+    ],
+    [
+      "BOE-A-2008-12584",
+      "title4",
+      "art-24",
+      "Artículo 24. Formación."
     ]
   ],
   "posconsumo": [

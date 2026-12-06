@@ -10493,6 +10493,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-16",
       "Artículo 16. Planes de seguridad vial."
+    ],
+    [
+      "BOE-A-2008-10055",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "biblioteca": [
@@ -26517,6 +26523,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales que informan la actuac"
+    ],
+    [
+      "BOE-A-2008-12584",
+      "title2",
+      "art-9",
+      "Artículo 9. Composición del Consejo Asesor Regional de "
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title7",
+      "art-98",
+      "Artículo 98. Objetivos."
     ]
   ],
   "biopsicosocial": [
@@ -29797,6 +29815,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Delimitación y declaración de utilidad públ"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title2",
+      "art-19",
+      "Artículo 19. Montes singulares."
     ]
   ],
   "bilbao": [
@@ -33845,6 +33869,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-39",
       "Artículo 39. Régimen de caudales ecológicos."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-68",
+      "Artículo 68. Lucha y control."
     ]
   ],
   "bigamia": [

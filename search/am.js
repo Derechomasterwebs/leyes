@@ -13275,6 +13275,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-12",
+      "Artículo 12. Vinos de mesa con derecho a la mención «vi"
     ]
   ],
   "ampliando": [
@@ -14011,6 +14017,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-17",
       "Artículo 17. Abstención y recusación."
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "ampliables": [
@@ -15395,6 +15407,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-45",
+      "Artículo 45. Infracciones graves."
     ]
   ],
   "ampliaciones": [
@@ -30167,6 +30185,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-41",
       "Artículo 41. Medidas de prevención."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-62",
+      "Artículo 62. Zonas de alto riesgo de incendio."
     ]
   ],
   "amojonamiento": [
@@ -30655,6 +30679,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-26",
       "Artículo 26. Deslinde y amojonamiento."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title2",
+      "art-15",
+      "Artículo 15. Amojonamiento de montes de titularidad púb"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title2",
+      "art-33",
+      "Artículo 33. Procedimiento de deslinde."
     ]
   ],
   "amarres": [
@@ -32131,6 +32167,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title4",
+      "art-55",
+      "Artículo 55. Clasificación de actuaciones arqueológicas"
     ]
   ],
   "amplian": [
@@ -32367,6 +32409,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-18",
       "Artículo 18. Reconocimientos públicos."
+    ],
+    [
+      "BOE-A-2008-9686",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificaciones del ámbito de algunas áreas "
     ]
   ],
   "amparen": [
@@ -36125,6 +36173,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-36",
       "Artículo 36. Red de recursos."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-124",
+      "Artículo 124. Cesiones gratuitas de propiedad de bienes"
     ]
   ],
   "ambulatorio": [
@@ -45447,6 +45501,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title9",
       "art-166",
       "Artículo 166. Facultades y prerrogativas."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title2",
+      "art-23",
+      "Artículo 23. Potestades para la defensa del Patrimonio."
     ]
   ],
   "amuradas": [
@@ -47979,6 +48039,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-45",
       "Artículo 45. Emisión de comunicados y recomendaciones."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios orientadores en las intervencion"
     ]
   ],
   "aminoraciones": [
@@ -48509,6 +48575,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-6",
       "Artículo 6. Formas de violencia LGBTI-fóbica."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-4",
+      "Artículo 4. Formas de violencia machista."
     ]
   ],
   "ambulatorias": [
@@ -49501,6 +49573,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2008-9686",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificaciones del ámbito de algunas áreas "
     ]
   ],
   "amortiguacion": [
@@ -50021,6 +50099,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-23-quater",
       "Artículo 23 quater. Prohibiciones."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-25",
+      "Artículo 25. Modalidades."
     ]
   ]
 };

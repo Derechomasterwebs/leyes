@@ -605,6 +605,12 @@ window.BOE_SEARCH_SHARDS["nc"] = {
       "title5",
       "art-26",
       "Artículo 26. Reglas de la evaluación ex post."
+    ],
+    [
+      "BOE-A-2008-8847",
+      "title1",
+      "art-4",
+      "Artículo 4. Homologación de títulos con contenido equiv"
     ]
   ],
   "nca": [

@@ -727,6 +727,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación de las Tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title5",
+      "art-75",
+      "Artículo 75. Polígonos de cultivos marinos."
     ]
   ],
   "fondeados": [
@@ -14115,6 +14121,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title14",
       "art-136",
       "Artículo 136. Infracciones leves."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-117",
+      "Artículo 117. Infracciones graves."
     ]
   ],
   "formulados": [
@@ -51697,6 +51709,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-12",
       "Artículo 12. Derecho a la información epidemiológica."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2008-12584",
+      "title2",
+      "art-14",
+      "Artículo 14. El Sistema Regional de Ciencia, Tecnología"
+    ],
+    [
+      "BOE-A-2008-11588",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines."
     ]
   ],
   "formalizados": [
@@ -56551,6 +56581,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-14",
       "Artículo 14. Formación en el ámbito judicial."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-19",
+      "Artículo 19. Formación de profesionales."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-31",
+      "Artículo 31. Fuerzas y cuerpos de seguridad."
     ]
   ],
   "foros": [
@@ -64157,6 +64199,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-8",
       "Artículo 8. Objeto."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-17",
+      "Artículo 17. Ámbito de la enseñanza universitaria."
     ]
   ],
   "fortuitas": [
@@ -69147,6 +69195,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-34",
       "Artículo 34. Equipos y maquinaria."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title4",
+      "art-40",
+      "Artículo 40. Formas y manifestaciones de violencia mach"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-4",
+      "Artículo 4. Formas de violencia machista."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de la violencia machista."
     ]
   ],
   "fotografia": [
@@ -70215,6 +70281,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-23",
       "Artículo 23. Aplicación del derecho internacional."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de la violencia machista."
     ]
   ],
   "forzada": [
@@ -70595,6 +70667,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-4",
+      "Artículo 4. Formas de violencia machista."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de la violencia machista."
     ]
   ],
   "forenses": [
@@ -72295,6 +72379,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-78",
       "Artículo 78. Valoración del bien raíz."
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title6",
+      "art-28",
+      "Artículo 28. Educación para la paz y la convivencia."
     ]
   ],
   "formentera": [
@@ -76461,6 +76551,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-20",
       "Artículo 20. Escuela Oficial de Tiempo Libre."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-34",
+      "Artículo 34. Escuela Regional de Animación y Tiempo Lib"
     ]
   ],
   "fotogrametria": [
@@ -81607,6 +81703,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-49",
       "Artículo 49. Intervenciones arqueológicas y paleontológ"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title1",
+      "art-3",
+      "Artículo 3. Bienes de interés cultural."
     ]
   ],
   "formador": [
@@ -82205,6 +82307,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title7",
       "art-156",
       "Artículo 156. El Plan de formación permanente."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-40",
+      "Artículo 40. Obligación de confidencialidad."
     ]
   ],
   "focos": [
@@ -82789,6 +82897,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-50",
       "Artículo 50. Medidas de restauración de la legalidad."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-113",
+      "Artículo 113. Infracciones graves."
     ]
   ],
   "foco": [
@@ -83663,6 +83777,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-43",
       "Artículo 43. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-46",
+      "Artículo 46. Infracciones muy graves."
     ]
   ],
   "forzosamente": [
@@ -87153,6 +87273,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-6",
       "Artículo 6. Participación ciudadana."
+    ],
+    [
+      "BOE-A-2008-12584",
+      "title4",
+      "art-29",
+      "Artículo 29. Centros tecnológicos."
     ]
   ],
   "folclore": [
@@ -87381,6 +87507,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-3",
       "Artículo 3. Manifestaciones de la violencia sobre la mu"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-4",
+      "Artículo 4. Formas de violencia machista."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de la violencia machista."
     ]
   ],
   "fotografica": [
@@ -88921,6 +89059,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title11",
       "art-113",
       "Artículo 113. Registro de personas foráneas con interes"
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-9",
+      "Artículo 9. Zonas de repoblación marina."
     ]
   ],
   "formalizandose": [
@@ -89881,6 +90025,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-101",
       "Artículo 101. Convenios de gestión forestal suscritos p"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-56",
+      "Artículo 56. Forestación de tierras agrarias."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-69",
+      "Artículo 69. Recursos genéticos forestales."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title7",
+      "art-80",
+      "Artículo 80. Tipificación de las infracciones."
     ]
   ],
   "forppa": [
@@ -91151,6 +91313,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-53",
       "Artículo 53. Cerramientos cinegéticos y cerramientos es"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-46",
+      "Artículo 46. Cambio de uso forestal."
     ]
   ],
   "forestar": [
@@ -91223,6 +91391,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-9",
       "Artículo 9. Bienes de interés patrimonial."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title4",
+      "art-54",
+      "Artículo 54. Patrimonio arqueológico y paleontológico."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title4",
+      "art-58",
+      "Artículo 58. Obligación de comunicación y entrega de ha"
     ]
   ],
   "fobia": [
@@ -92297,6 +92477,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-65",
       "Artículo 65. Faltas muy graves en el ámbito docente."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "forfait": [
@@ -92573,6 +92759,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-6",
       "Artículo 6. Adaptación de estatutos sociales."
+    ],
+    [
+      "BOE-A-2008-12318",
+      "title1",
+      "art-4",
+      "Artículo 4. Niveles de carrera profesional."
+    ],
+    [
+      "BOE-A-2008-12318",
+      "title1",
+      "art-5",
+      "Artículo 5. Retribución de la carrera profesional."
     ]
   ],
   "fomap": [
@@ -92675,6 +92873,14 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-18",
       "Artículo 18. Clasificación de las especies de peces y d"
+    ]
+  ],
+  "fosiliferas": [
+    [
+      "BOE-A-2008-12526",
+      "title4",
+      "art-54",
+      "Artículo 54. Patrimonio arqueológico y paleontológico."
     ]
   ]
 };

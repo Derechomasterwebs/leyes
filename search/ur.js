@@ -12701,6 +12701,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-14",
       "Artículo 14. Cesiones."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de monte."
     ]
   ],
   "url": [
@@ -13641,6 +13647,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-18",
       "Artículo 18. Financiación."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-58",
+      "Artículo 58. Prevención."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title7",
+      "art-80",
+      "Artículo 80. Tipificación de las infracciones."
     ]
   ],
   "urbanas": [
@@ -16535,6 +16553,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-74",
       "Artículo 74. Modificación de la Ley 4/1980."
+    ],
+    [
+      "BOE-A-2008-15147",
+      "title1",
+      "articulo-segundo-modificacion-parcial-de-la-ley-16-1999-de-2",
+      "Artículo segundo. Modificación parcial de la Ley 16/199"
     ]
   ],
   "urbanizables": [
@@ -17221,6 +17245,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-22",
       "Artículo 22. Modificación del artículo 27 de la Ley 2/2"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de monte."
+    ],
+    [
+      "BOE-A-2008-9686",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificaciones del ámbito de algunas áreas "
     ]
   ],
   "urbanisticamente": [
@@ -17609,6 +17645,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-9",
       "Artículo 9. Objetivos de calidad acústica."
+    ],
+    [
+      "BOE-A-2008-14194",
+      "title2",
+      "art-7",
+      "Artículo 7. Planeamiento urbanístico y prevención de ri"
     ]
   ],
   "urbanizada": [
@@ -20167,6 +20209,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-13",
       "Artículo 13. Ejecución de la urbanización."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de monte."
     ]
   ],
   "urgel": [

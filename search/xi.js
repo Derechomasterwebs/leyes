@@ -2207,6 +2207,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title4",
       "art-24",
       "Artículo 24. Empresas de juegos de azar en los Centros "
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title3",
+      "art-22",
+      "Artículo 22. Acoso por razón de sexo o acoso sexual en "
     ]
   ],
   "xiphias": [

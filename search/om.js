@@ -5049,6 +5049,18 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title2",
       "art-11",
       "Artículo 11. Información sobre altos cargos y personas "
+    ],
+    [
+      "BOE-A-2008-12490",
+      "title4",
+      "art-16",
+      "Artículo 16. Registro de Bienes y Derechos Patrimoniale"
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title4",
+      "art-66",
+      "Artículo 66. Principios generales de la identificación."
     ]
   ],
   "omc": [

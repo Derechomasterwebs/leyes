@@ -1167,6 +1167,12 @@ window.BOE_SEARCH_SHARDS["we"] = {
       "title2",
       "art-15",
       "Artículo 15. Información sobre relaciones con los ciuda"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-4",
+      "Artículo 4. Formas de violencia machista."
     ]
   ],
   "western": [

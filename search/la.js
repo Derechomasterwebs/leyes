@@ -10155,6 +10155,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-17",
       "Artículo 17. Horario global."
+    ],
+    [
+      "BOE-A-2008-15147",
+      "title1",
+      "articulo-segundo-modificacion-parcial-de-la-ley-16-1999-de-2",
+      "Artículo segundo. Modificación parcial de la Ley 16/199"
     ]
   ],
   "laborable": [
@@ -12033,6 +12039,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-12",
       "Artículo 12. Determinación de los lugares, locales, est"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de monte."
     ]
   ],
   "lagunas": [
@@ -12635,6 +12647,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen de protección, uso y gestión."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de monte."
     ]
   ],
   "laboratorio": [
@@ -15689,6 +15707,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-22",
       "Artículo 22. Requisitos para el reconocimiento."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title2",
+      "art-15",
+      "Artículo 15. Cooperación Internacional."
     ]
   ],
   "lamina": [
@@ -18869,6 +18893,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-126",
       "Artículo 126. Procedimiento, prescripción y ejecución."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title7",
+      "art-92",
+      "Artículo 92. Multas coercitivas y ejecución subsidiaria"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title8",
+      "art-176",
+      "Artículo 176. Ejecución forzosa. Multas coercitivas."
     ]
   ],
   "laboratoriales": [
@@ -23581,6 +23617,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-17",
       "Artículo 17. Régimen del personal del Consejo."
+    ],
+    [
+      "BOE-A-2008-9686",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificaciones del ámbito de algunas áreas "
     ]
   ],
   "laguna": [
@@ -26263,6 +26305,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-59",
       "Artículo 59. Declaración de utilidad pública del derrib"
+    ],
+    [
+      "BOE-A-2008-9686",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificaciones del ámbito de algunas áreas "
     ]
   ],
   "lantejuela": [
@@ -26857,6 +26905,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-99",
       "Artículo 99. Régimen de los valores representativos de "
+    ],
+    [
+      "BOE-A-2008-2990",
+      "title1",
+      "art-5",
+      "Artículo 5. Normativa reguladora."
     ]
   ],
   "laringe": [

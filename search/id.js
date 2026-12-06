@@ -25735,6 +25735,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2008-11588",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-19",
+      "Artículo 19. Formación de profesionales."
     ]
   ],
   "identificadores": [
@@ -31777,6 +31789,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-50",
       "Artículo 50. Sanciones por la comisión de faltas muy gr"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-34",
+      "Artículo 34. Concesión de ayudas para el acceso a una v"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-35",
+      "Artículo 35. Acceso prioritario a las viviendas de prom"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-36",
+      "Artículo 36. Residencias públicas."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-48",
+      "Artículo 48. Ayudas escolares."
     ]
   ],
   "identification": [
@@ -33147,6 +33183,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-8",
       "Artículo 8. Derechos de las personas usuarias."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2008-11793",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "identificarlas": [
@@ -33811,6 +33859,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-5",
       "Artículo 5. Acreditación e identificación de los perros"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-48",
+      "Artículo 48. Ayudas escolares."
     ]
   ],
   "idem": [
@@ -33947,6 +34001,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios orientadores en las intervencion"
     ]
   ],
   "identificadoras": [
@@ -34178,6 +34238,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
     ],
     [
       "BOE-A-2012-11413",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2008-12588",
       "title1",
       "art-3",
       "Artículo 3. Principios rectores."

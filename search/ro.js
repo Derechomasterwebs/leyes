@@ -3135,6 +3135,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-17",
       "Artículo 17. Currículo."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title3",
+      "art-31",
+      "Artículo 31. Dimensión educativa."
     ]
   ],
   "rodeado": [
@@ -4803,6 +4809,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title7",
       "art-115",
       "Artículo 115. Modificación del artículo 97 de la Ley 12"
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-9",
+      "Artículo 9. Principios y deberes en el ejercicio profes"
     ]
   ],
   "ropas": [
@@ -5233,6 +5245,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-13",
       "Artículo 13. Medidas en materia de recursos humanos de "
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title2",
+      "art-12",
+      "Artículo 12. Cooperación económica y financiera."
     ]
   ],
   "rotatorio": [
@@ -5559,6 +5577,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-16",
       "Artículo 16. Organización."
+    ],
+    [
+      "BOE-A-2008-8846",
+      "title4",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "rotulacion": [
@@ -5903,6 +5927,24 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-27",
       "Artículo 27. Publicidad en las carreteras."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-38",
+      "Artículo 38. Instalaciones en bienes inmuebles de inter"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-43",
+      "Artículo 43. Instalaciones en los conjuntos históricos,"
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-45",
+      "Artículo 45. Infracciones graves."
     ]
   ],
   "roca": [
@@ -10423,6 +10465,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición de fractura hidráulica."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title2",
+      "art-18",
+      "Artículo 18. Declaración de montes protectores."
     ]
   ],
   "roj": [
@@ -12531,6 +12579,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-75",
       "Artículo 75. Roturaciones en montes catalogados de util"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-49",
+      "Artículo 49. Modificación de la cubierta vegetal."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title4",
+      "art-55",
+      "Artículo 55. Clasificación de actuaciones arqueológicas"
     ]
   ],
   "romfea": [
@@ -14361,6 +14421,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-104-bis",
       "Artículo 104 bis. Promoción de los servicios ecosistémi"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-35",
+      "Artículo 35. Inventario de Árboles y Ejemplares Singula"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-36",
+      "Artículo 36. Áreas de reserva."
     ]
   ],
   "rodeados": [
@@ -15233,6 +15305,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de monte."
     ]
   ],
   "romanones": [
@@ -15381,6 +15459,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-75",
       "Artículo 75. Roturaciones en montes catalogados de util"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-48",
+      "Artículo 48. Roturaciones agrícolas."
     ]
   ],
   "romafobia": [

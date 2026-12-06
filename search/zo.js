@@ -4443,6 +4443,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-4",
       "Artículo 4. Redes de carreteras de entidades locales."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-31",
+      "Artículo 31. Ordenaciones específicas."
     ]
   ],
   "zoonosis": [

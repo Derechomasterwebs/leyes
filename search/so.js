@@ -19323,6 +19323,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-15",
       "Artículo 15. Ayuda humanitaria y de emergencia."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title2",
+      "art-13",
+      "Artículo 13. Acción humanitaria y ayuda de emergencia."
     ]
   ],
   "solidos": [
@@ -46993,6 +46999,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-53",
       "Artículo 53. Aprovechamientos para uso propio de los ve"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title2",
+      "art-32",
+      "Artículo 32. Órganos competentes."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title2",
+      "art-35",
+      "Artículo 35. Sobrantes de deslindes de dominio público."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-99",
+      "Artículo 99. Adquisición de bienes por ejercicio de la "
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-115",
+      "Artículo 115. Enajenación directa."
     ]
   ],
   "sola": [
@@ -74769,6 +74799,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-24",
       "Artículo 24. Forma y contenido de las solicitudes de di"
+    ],
+    [
+      "BOE-A-2008-12490",
+      "title4",
+      "art-12",
+      "Artículo 12. Limitaciones al ejercicio de actividades c"
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-35",
+      "Artículo 35. Solicitudes."
     ]
   ],
   "societarios": [
@@ -75329,6 +75371,36 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación de la empresa pública Extremadura "
+    ],
+    [
+      "BOE-A-2008-10057",
+      "title1",
+      "art-2",
+      "Artículo 2. Títulos societarios autonómicos."
+    ],
+    [
+      "BOE-A-2008-10057",
+      "title1",
+      "art-3",
+      "Artículo 3. Corporación Empresarial Pública de Aragón."
+    ],
+    [
+      "BOE-A-2008-10057",
+      "title1",
+      "art-4",
+      "Artículo 4. Adquisición."
+    ],
+    [
+      "BOE-A-2008-10057",
+      "title1",
+      "art-5",
+      "Artículo 5. Sustitución."
+    ],
+    [
+      "BOE-A-2008-10057",
+      "title1",
+      "art-6",
+      "Artículo 6. Efectos de la reestructuración interna del "
     ]
   ],
   "solucionar": [
@@ -79279,6 +79351,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-27",
       "Artículo 27. Derecho de consulta."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title4",
+      "art-55",
+      "Artículo 55. Clasificación de actuaciones arqueológicas"
     ]
   ],
   "solicitase": [
@@ -81915,6 +81993,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-11",
       "Artículo 11. Adjudicación directa."
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title3",
+      "art-52",
+      "Artículo 52. Liquidación."
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title3",
+      "art-53",
+      "Artículo 53. Operaciones de liquidación."
     ]
   ],
   "soportaron": [
@@ -85945,6 +86035,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-19",
       "Artículo 19. Planes de autoprotección."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title2",
+      "art-20",
+      "Artículo 20. Registros de montes protectores y de monte"
     ]
   ],
   "sobraron": [
@@ -87109,6 +87205,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-116",
+      "Artículo 116. Enajenaciones a colindantes."
     ]
   ],
   "solemne": [
@@ -95539,6 +95641,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Criterios de representatividad y participac"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-62",
+      "Artículo 62. Zonas de alto riesgo de incendio."
     ]
   ],
   "sobreexplotados": [
@@ -97311,6 +97419,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-32",
       "Artículo 32. Períodos hábiles para la pesca en aguas co"
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-25",
+      "Artículo 25. Modalidades."
     ]
   ],
   "solemnidades": [
@@ -97839,6 +97953,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-55",
       "Artículo 55. Procedimiento de aprobación de los instrum"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title8",
+      "art-180",
+      "Artículo 180. Hechos constitutivos de delito o falta."
     ]
   ],
   "someten": [
@@ -102859,6 +102979,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación parcial del Texto Refundido de"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title1",
+      "art-3",
+      "Artículo 3. Bienes de interés cultural."
     ]
   ],
   "solemnidad": [
@@ -104001,6 +104127,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-15",
       "Artículo 15. Funciones del centro de servicios sociales"
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-28",
+      "Artículo 28. Del Instituto de la Juventud de la Región "
     ]
   ],
   "sofia": [
@@ -104903,6 +105035,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title8",
       "art-128",
       "Artículo 128. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-28",
+      "Artículo 28. Del Instituto de la Juventud de la Región "
     ]
   ],
   "socioeducativas": [
@@ -112925,6 +113063,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-5",
       "Artículo 5. Proceso de selección y requisitos de las co"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title4",
+      "art-55",
+      "Artículo 55. Clasificación de actuaciones arqueológicas"
     ]
   ],
   "someterlos": [
@@ -113299,6 +113443,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-8",
       "Artículo 8. Planes y programas sometidos a evaluación a"
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "solventes": [
@@ -117215,6 +117365,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-23",
       "Artículo 23. Modificación de los artículos 76 y 77 del "
+    ],
+    [
+      "BOE-A-2008-8846",
+      "title4",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "sobrepeso": [
@@ -119737,6 +119893,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-11",
       "Artículo 11. Aprobación de los Proyectos de Ordenación."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-51",
+      "Artículo 51. Minas y canteras."
     ]
   ],
   "sobreelevaciones": [
@@ -119895,6 +120057,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-54",
       "Artículo 54. Protección de la estructura tradicional de"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de monte."
     ]
   ],
   "soponizacion": [
@@ -122011,6 +122179,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-28",
       "Artículo 28. Régimen de otorgamiento."
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title4",
+      "art-21",
+      "Artículo 21. Concesión."
     ]
   ],
   "solia": [
@@ -125677,6 +125851,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-108",
       "Artículo 108. Unidad mínima de cultivo y forestal."
+    ],
+    [
+      "BOE-A-2008-9686",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificaciones del ámbito de algunas áreas "
     ]
   ],
   "solsona": [
@@ -125919,6 +126099,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title14",
       "art-138",
       "Artículo 138. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-118",
+      "Artículo 118. Infracciones muy graves."
     ]
   ],
   "sorban": [
@@ -126247,6 +126433,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-72",
       "Artículo 72. Contenido del plan director de infraestruc"
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-23",
+      "Artículo 23. Políticas sociales."
     ]
   ],
   "sobrevivido": [

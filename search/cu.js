@@ -29845,6 +29845,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-17",
+      "Artículo 17. Vinos de pagos."
     ]
   ],
   "cubierto": [
@@ -53679,6 +53685,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-5",
       "Artículo 5. Beneficiarias."
+    ],
+    [
+      "BOE-A-2009-813",
+      "title1",
+      "art-7",
+      "Artículo 7. Sistema Educativo."
     ]
   ],
   "cumplimentaran": [
@@ -56959,6 +56971,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-10",
       "Artículo 10. Tramitación de los Proyectos de Ordenación"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-82",
+      "Artículo 82. Régimen jurídico de los negocios patrimoni"
     ]
   ],
   "cuantificables": [
@@ -58993,6 +59011,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title9",
       "art-105",
       "Artículo 105. Entidades colaboradoras de adopción inter"
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-20",
+      "Artículo 20. Estructura y funcionamiento."
     ]
   ],
   "cumpliran": [
@@ -67503,6 +67527,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-22",
       "Artículo 22. La cualidad de socio de la cooperativa."
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-9",
+      "Artículo 9. Principios y deberes en el ejercicio profes"
     ]
   ],
   "culpa": [
@@ -76021,6 +76051,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-108",
       "Artículo 108."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title7",
+      "art-76",
+      "Artículo 76. Sanciones."
     ]
   ],
   "cubiertos": [
@@ -88811,6 +88847,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-15",
       "Artículo 15. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2008-11793",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "curva": [
@@ -90633,6 +90675,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-30",
       "Artículo 30. Modificación de la Ley 24/2003, de 26 de d"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-133",
+      "Artículo 133. Publicidad de la cesión."
     ]
   ],
   "cubrirse": [
@@ -93485,6 +93533,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-14",
       "Artículo 14. Educación infantil, primaria y secundaria "
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-50",
+      "Artículo 50. Derecho a obtener las prestaciones del Fon"
     ]
   ],
   "cuidar": [
@@ -95199,6 +95253,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-103",
       "Artículo 103. Información a los socios sobre la fusión."
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos para su concesión."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title8",
+      "art-178",
+      "Artículo 178. Ejecución subsidiaria."
     ]
   ],
   "cuantificandolos": [
@@ -98113,6 +98179,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title14",
       "art-140",
       "Artículo 140. Criterios de graduación."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title5",
+      "art-78",
+      "Artículo 78. Comunicación de la información y control a"
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title5",
+      "art-79",
+      "Artículo 79. Control de las especies cultivadas."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-109",
+      "Artículo 109. Graduación de las sanciones."
     ]
   ],
   "cuarter": [
@@ -103361,6 +103445,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-15",
       "Artículo 15. Vacantes."
+    ],
+    [
+      "BOE-A-2008-11793",
+      "title2",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "cubre": [
@@ -104217,6 +104307,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title8",
       "art-108",
       "Artículo 108. Custodia de títulos."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-87",
+      "Artículo 87. Rendimientos del patrimonio y custodia de "
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-103",
+      "Artículo 103. Adquisición de títulos representativos de"
     ]
   ],
   "curacion": [
@@ -104729,6 +104831,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-41",
       "Artículo 41. Personas especialmente protegidas."
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title1",
+      "art-6",
+      "Artículo 6. Solicitudes."
     ]
   ],
   "cultiven": [
@@ -107563,6 +107671,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-89",
       "Artículo 89. Otras enseñanzas de idiomas."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-27",
+      "Artículo 27. Ocio, tiempo libre y turismo."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-38",
+      "Artículo 38. Turismo joven."
     ]
   ],
   "cuidando": [
@@ -108101,6 +108221,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-48",
       "Artículo 48. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2008-20584",
+      "title3",
+      "art-25",
+      "Artículo 25. Recursos económicos."
     ]
   ],
   "cubicos": [
@@ -114223,6 +114349,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-27",
       "Artículo 27. Funciones de inspección."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title5",
+      "art-59",
+      "Artículo 59. Funciones de inspección."
     ]
   ],
   "curativos": [
@@ -115543,6 +115675,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-118",
       "Artículo 118. Conciliación y Subsanación."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title7",
+      "art-76",
+      "Artículo 76. Sanciones."
     ]
   ],
   "cualitativamente": [
@@ -116895,6 +117033,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-27",
       "Artículo 27. Publicidad en las carreteras."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-53",
+      "Artículo 53. Procedimiento para la mutación."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-100",
+      "Artículo 100. Adjudicación en pago."
     ]
   ],
   "cualificar": [
@@ -121221,6 +121371,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-10",
       "Artículo 10. Funciones del Consejo Rector."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title1",
+      "art-6",
+      "Artículo 6. Prioridades."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios orientadores en las intervencion"
     ]
   ],
   "cumplimentando": [
@@ -122345,6 +122507,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cultivadores": [
@@ -124401,6 +124569,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-23",
       "Artículo 23. Medidas para la adaptación del sistema de "
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-8",
+      "Artículo 8. Fomento, alcance y difusión de la investiga"
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-15",
+      "Artículo 15. Vinos con denominación de origen."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-16",
+      "Artículo 16. Vinos con denominación de origen calificad"
     ]
   ],
   "cuatrocientos": [
@@ -124493,6 +124679,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
+    ],
+    [
+      "BOE-A-2008-13683",
+      "title1",
+      "art-4",
+      "Artículo 4. Capital social."
     ]
   ],
   "cubricion": [
@@ -127951,6 +128143,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title9",
       "art-138",
       "Artículo 138. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title5",
+      "art-86",
+      "Artículo 86. Resolución."
     ]
   ],
   "cultivan": [
@@ -128153,6 +128351,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-8",
       "Artículo 8. Coordinación de políticas de apoyo a empren"
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title2",
+      "art-9",
+      "Artículo 9. Planificación."
     ]
   ],
   "cumeno": [
@@ -130637,6 +130841,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-3",
       "Artículo 3. Derecho de información."
+    ],
+    [
+      "BOE-A-2009-813",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
     ]
   ],
   "cuidada": [
@@ -131993,6 +132203,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-26",
       "Artículo 26. Obligaciones de las personas titulares de "
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title1",
+      "art-8",
+      "Artículo 8. Deberes de los titulares de derechos reales"
     ]
   ],
   "cuorums": [
@@ -133203,6 +133419,14 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-9",
       "Artículo 9. Requisitos para la autorización deportiva d"
+    ]
+  ],
+  "cuestionamientos": [
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-9",
+      "Artículo 9. Principios y deberes en el ejercicio profes"
     ]
   ]
 };

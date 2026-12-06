@@ -24555,6 +24555,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-7",
       "Artículo 7. Actuaciones susceptibles de ser financiadas"
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-16",
+      "Artículo 16. Empleo."
     ]
   ],
   "participar": [
@@ -31253,6 +31259,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-30",
       "Artículo 30. Supervisión."
+    ],
+    [
+      "BOE-A-2008-11589",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "paleta": [
@@ -44131,6 +44143,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-31",
       "Artículo 31. Garantías de la explotación."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios orientadores en las intervencion"
     ]
   ],
   "pasara": [
@@ -49503,6 +49521,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title12",
       "art-116",
       "Artículo 116. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-95",
+      "Artículo 95. Adquisición de edificios en construcción."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-105",
+      "Artículo 105. Arrendamiento de inmuebles."
     ]
   ],
   "parientes": [
@@ -59901,6 +59931,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-5",
       "Artículo 5. Regulación de la relación y régimen económi"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-122",
+      "Artículo 122. Permuta por edificios futuros o a constru"
     ]
   ],
   "pactaran": [
@@ -63743,6 +63779,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title9",
       "art-146",
       "Artículo 146. Tipos de sanciones."
+    ],
+    [
+      "BOE-A-2008-3309",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificaciones relativas a los plazos de pr"
     ]
   ],
   "pagandose": [
@@ -69177,6 +69219,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-37",
       "Artículo 37. Base liquidable."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-104",
+      "Artículo 104. Adquisición de derechos de propiedad inco"
     ]
   ],
   "papeletas": [
@@ -91917,6 +91965,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-7",
       "Artículo 7. Incompatibilidades y deberes."
+    ],
+    [
+      "BOE-A-2008-12490",
+      "title4",
+      "art-16",
+      "Artículo 16. Registro de Bienes y Derechos Patrimoniale"
+    ],
+    [
+      "BOE-A-2008-10207",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "paliativo": [
@@ -103327,6 +103387,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-52",
       "Artículo 52. Vigencia de las autorizaciones y concesion"
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title5",
+      "art-86",
+      "Artículo 86. Resolución."
+    ],
+    [
+      "BOE-A-2008-12493",
+      "title2",
+      "art-21",
+      "Artículo 21. Instrucción."
+    ],
+    [
+      "BOE-A-2008-12493",
+      "title2",
+      "art-22",
+      "Artículo 22. Valoración y resolución."
     ]
   ],
   "paraiso": [
@@ -109533,6 +109611,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-19",
       "Artículo 19. Secretario de la fundación."
+    ],
+    [
+      "BOE-A-2008-12490",
+      "title4",
+      "art-11",
+      "Artículo 11. Compatibilidad del cargo público con activ"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title7",
+      "art-169",
+      "Artículo 169. Representación en los órganos sociales y "
     ]
   ],
   "patriotica": [
@@ -110095,6 +110185,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-123",
+      "Artículo 123. Concepto."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-126",
+      "Artículo 126. Cesiones gratuitas de bienes muebles."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-127",
+      "Artículo 127. Cesiones en precario de bienes inmuebles."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-128",
+      "Artículo 128. Cesión gratuita de derechos incorporales."
     ]
   ],
   "paralimpico": [
@@ -113029,6 +113143,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-48",
       "Artículo 48. Recuperación de cantidades pagadas."
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos para su concesión."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-52",
+      "Artículo 52. Derecho de repetición."
     ]
   ],
   "participaba": [
@@ -114217,6 +114343,54 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto y funciones de los museos y colecc"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title1",
+      "art-9",
+      "Artículo 9. Suspensión y ejecución de intervenciones."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-39",
+      "Artículo 39. Justificación de proyectos de intervención"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title4",
+      "art-54",
+      "Artículo 54. Patrimonio arqueológico y paleontológico."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title4",
+      "art-55",
+      "Artículo 55. Clasificación de actuaciones arqueológicas"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title4",
+      "art-57",
+      "Artículo 57. Órdenes de ejecución de actuaciones paleon"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title4",
+      "art-59",
+      "Artículo 59. Financiación de las actuaciones arqueológi"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title5",
+      "art-61",
+      "Artículo 61. Planificación del patrimonio cultural."
     ]
   ],
   "pague": [
@@ -118141,6 +118315,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-15",
       "Artículo 15. Ayuda humanitaria y de emergencia."
+    ],
+    [
+      "BOE-A-2008-12493",
+      "title3",
+      "art-44",
+      "Artículo 44. Planes para la Inclusión Social."
     ]
   ],
   "parada": [
@@ -135611,6 +135791,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-82",
       "Artículo 82. Procedimiento."
+    ],
+    [
+      "BOE-A-2008-16664",
+      "title3",
+      "art-40",
+      "Artículo 40. Retención de pagos."
     ]
   ],
   "particional": [
@@ -148913,6 +149099,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title6",
+      "art-75",
+      "Artículo 75. Cooperativas, empresas e industrias forest"
     ]
   ],
   "parafrasis": [
@@ -149373,6 +149565,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-104",
       "Artículo 104. Infracciones muy graves"
+    ],
+    [
+      "BOE-A-2008-8847",
+      "title1",
+      "art-5",
+      "Artículo 5. Acreditaciones de formación académico-profe"
+    ],
+    [
+      "BOE-A-2008-8847",
+      "title1",
+      "art-6",
+      "Artículo 6. Certificaciones emitidas por Institutos de "
     ]
   ],
   "paralelos": [
@@ -154341,6 +154545,36 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-67",
       "Artículo 67. Ejes estratégicos de dinamización turístic"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title4",
+      "art-54",
+      "Artículo 54. Patrimonio arqueológico y paleontológico."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title4",
+      "art-55",
+      "Artículo 55. Clasificación de actuaciones arqueológicas"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title5",
+      "art-61",
+      "Artículo 61. Planificación del patrimonio cultural."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title5",
+      "art-63",
+      "Artículo 63. Protección de parques arqueológicos y pale"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title7",
+      "art-74",
+      "Artículo 74. Infracciones graves."
     ]
   ],
   "parpadeo": [
@@ -155495,6 +155729,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title8",
       "art-176",
       "Artículo 176. Modificación del anexo 2 de la Ley 4/1998"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title1",
+      "art-3",
+      "Artículo 3. Bienes de interés cultural."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-17",
+      "Artículo 17. Vinos de pagos."
     ]
   ],
   "parajes": [
@@ -156729,6 +156975,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title2",
+      "art-15",
+      "Artículo 15. Efectos del acuerdo de incoación del proce"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-46",
+      "Artículo 46. Autorización de obras en los conjuntos his"
     ]
   ],
   "patronatos": [
@@ -157645,6 +157903,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-26",
       "Artículo 26. Contenido de la historia clínica."
+    ],
+    [
+      "BOE-A-2008-13954",
+      "title2",
+      "art-3",
+      "Artículo 3. Plazos máximos de espera."
+    ],
+    [
+      "BOE-A-2008-10330",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "papiloma": [
@@ -159527,6 +159797,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-21",
+      "Artículo 21. Protocolos de los medios de comunicación."
     ]
   ],
   "pac": [
@@ -161703,6 +161979,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-122",
       "Artículo 122. Decomiso."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-63",
+      "Artículo 63. Mantenimiento y restauración del carácter "
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title7",
+      "art-80",
+      "Artículo 80. Tipificación de las infracciones."
     ]
   ],
   "pasten": [
@@ -169729,6 +170017,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de monte."
     ]
   ],
   "patogeno": [
@@ -172315,6 +172609,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-19",
       "Artículo 19. Prestaciones esenciales."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title4",
+      "art-48",
+      "Artículo 48. Dispositivos de atención urgente, de acogi"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-59",
+      "Artículo 59. Servicios de acogida sustitutoria del hoga"
     ]
   ],
   "parcelarias": [
@@ -176429,6 +176735,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-70",
       "Artículo 70. Protección y conservación activa."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de monte."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-29",
+      "Artículo 29. Planes de ordenación de los recursos fores"
     ]
   ],
   "patrocino": [
@@ -181537,6 +181855,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-38",
       "Artículo 38. Profesiones turísticas."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title1",
+      "art-3",
+      "Artículo 3. Bienes de interés cultural."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-37",
+      "Artículo 37. Relación con el planeamiento urbanístico."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-44",
+      "Artículo 44. Planes especiales, u otro instrumento de p"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title4",
+      "art-57",
+      "Artículo 57. Órdenes de ejecución de actuaciones paleon"
     ]
   ],
   "padeciera": [
@@ -182223,6 +182565,102 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-47",
       "Artículo 47."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title2",
+      "art-18",
+      "Artículo 18. Plazo de resolución del procedimiento de d"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-40",
+      "Artículo 40. Autorización de intervenciones sobre biene"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-43",
+      "Artículo 43. Instalaciones en los conjuntos históricos,"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-44",
+      "Artículo 44. Planes especiales, u otro instrumento de p"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-45",
+      "Artículo 45. Contenido de los planes especiales de prot"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-46",
+      "Artículo 46. Autorización de obras en los conjuntos his"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-50",
+      "Artículo 50. Autorización de intervenciones en bienes c"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-52",
+      "Artículo 52. Autorización de intervenciones en bienes i"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title4",
+      "art-54",
+      "Artículo 54. Patrimonio arqueológico y paleontológico."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title4",
+      "art-55",
+      "Artículo 55. Clasificación de actuaciones arqueológicas"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title4",
+      "art-56",
+      "Artículo 56. Autorización de actuaciones arqueológicas "
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title4",
+      "art-57",
+      "Artículo 57. Órdenes de ejecución de actuaciones paleon"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title4",
+      "art-59",
+      "Artículo 59. Financiación de las actuaciones arqueológi"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title4",
+      "art-60",
+      "Artículo 60. Coordinación de las actuaciones arqueológi"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title5",
+      "art-63",
+      "Artículo 63. Protección de parques arqueológicos y pale"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title7",
+      "art-74",
+      "Artículo 74. Infracciones graves."
     ]
   ],
   "parcbit": [
@@ -185325,6 +185763,22 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ]
+  ],
+  "particularizados": [
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-35",
+      "Artículo 35. Inventario de Árboles y Ejemplares Singula"
+    ]
+  ],
+  "pasionarias": [
+    [
+      "BOE-A-2008-12526",
+      "title1",
+      "art-6",
+      "Artículo 6. Deberes de cooperación y colaboración."
     ]
   ]
 };

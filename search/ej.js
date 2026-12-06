@@ -4625,6 +4625,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-10",
       "Artículo 10. Competencias municipales. Principios gener"
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title3",
+      "art-62",
+      "Artículo 62. Asociaciones no inscritas."
     ]
   ],
   "ejecucion": [
@@ -32281,6 +32287,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-29",
       "Artículo 29. Acciones judiciales."
+    ],
+    [
+      "BOE-A-2008-11793",
+      "title4",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "ejecutoriedad": [
@@ -38047,6 +38059,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-14",
       "Artículo 14. Funciones del Jefe del Servicio de Gestión"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title5",
+      "art-146",
+      "Artículo 146. Coordinación y colaboración."
     ]
   ],
   "ejecutase": [
@@ -39301,6 +39319,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title9",
       "art-146",
       "Artículo 146. Ejecución subsidiaria."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title1",
+      "art-9",
+      "Artículo 9. Suspensión y ejecución de intervenciones."
     ]
   ],
   "ejecute": [
@@ -44657,6 +44681,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-53",
       "Artículo 53. Publicidad de la conducta infractora."
+    ],
+    [
+      "BOE-A-2008-12490",
+      "title3",
+      "art-5",
+      "Artículo 5. Principios de actuación."
     ]
   ],
   "ejercientes": [
@@ -46355,6 +46385,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-49",
       "Artículo 49. Derecho de voto."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-100",
+      "Artículo 100. Adjudicación en pago."
     ]
   ],
   "ejercitasen": [
@@ -46939,6 +46975,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-4",
       "Artículo 4. Competencias de la Administración de la Com"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-59",
+      "Artículo 59. Necesidad de título habilitante."
     ]
   ],
   "ejecutoriados": [
@@ -47111,6 +47153,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title8",
+      "art-175",
+      "Artículo 175. Reparación e indemnización de daños y per"
     ]
   ],
   "ejecutaba": [
@@ -49703,6 +49751,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-15",
       "Artículo 15. Subrogación en el ejercicio de competencia"
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "ejecutor": [
@@ -49843,6 +49897,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title8",
       "art-78",
       "Artículo 78. Responsabilidad en la comisión de infracci"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title7",
+      "art-83",
+      "Artículo 83. Responsables de las infracciones."
     ]
   ],
   "ejecutores": [
@@ -53223,6 +53283,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-39",
       "Artículo 39."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title2",
+      "art-16",
+      "Artículo 16. Gestión de los montes privados."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title4",
+      "art-85",
+      "Artículo 85. Protocolos para una intervención coordinad"
     ]
   ],
   "ejercitan": [

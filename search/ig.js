@@ -4247,6 +4247,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-4",
       "Artículo 4. Actividades excluidas."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-116",
+      "Artículo 116. Enajenaciones a colindantes."
     ]
   ],
   "igualitario": [
@@ -4759,6 +4765,18 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-6",
       "Artículo 6. Uso esporádico de equipamientos o espacios "
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-62",
+      "Artículo 62. Uso común general."
     ]
   ],
   "iglesia": [
@@ -5511,6 +5529,18 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-9",
       "Artículo 9. Otorgamiento de la licencia municipal de ap"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title1",
+      "art-6",
+      "Artículo 6. Deberes de cooperación y colaboración."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-115",
+      "Artículo 115. Enajenación directa."
     ]
   ],
   "ignorancia": [
@@ -6689,6 +6719,18 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-4",
       "Artículo 4. Evaluación de los riesgos de explosión."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-58",
+      "Artículo 58. Prevención."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title7",
+      "art-80",
+      "Artículo 80. Tipificación de las infracciones."
     ]
   ],
   "igualacion": [
@@ -7605,6 +7647,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-13",
       "Artículo 13. Contratación pública."
+    ],
+    [
+      "BOE-A-2008-12493",
+      "title2",
+      "art-10",
+      "Artículo 10. Importe."
     ]
   ],
   "igd": [
@@ -9549,6 +9597,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title5",
       "art-61",
       "Artículo 61. Comité Técnico de Fondos de Recuperación."
+    ],
+    [
+      "BOE-A-2008-11588",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "igvs": [

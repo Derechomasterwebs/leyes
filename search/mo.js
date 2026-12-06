@@ -33745,6 +33745,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-11",
       "Artículo 11. Tramitación de solicitudes de la prestació"
+    ],
+    [
+      "BOE-A-2008-16664",
+      "title1",
+      "art-10",
+      "Artículo 10. Contenido de las resoluciones."
     ]
   ],
   "monotono": [
@@ -37367,6 +37373,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-22",
       "Artículo 22. Funciones institucionales y de representac"
+    ],
+    [
+      "BOE-A-2008-17894",
+      "title1",
+      "art-7",
+      "Artículo 7. El Presidente."
+    ],
+    [
+      "BOE-A-2008-11793",
+      "title2",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-2008-11589",
+      "title2",
+      "art-9",
+      "Artículo 9. La presidenta o presidente."
     ]
   ],
   "motivar": [
@@ -39995,6 +40019,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-103",
       "Artículo 103. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-32",
+      "Artículo 32. Exigencia de instrumentos de gestión fores"
     ]
   ],
   "montante": [
@@ -50739,6 +50769,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-unico-adicion-de-una-nueva-disposicion-transitoria-",
       "Artículo único. Adición de una nueva disposición transi"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-31",
+      "Artículo 31. Fuerzas y cuerpos de seguridad."
     ]
   ],
   "modificarlos": [
@@ -51533,6 +51569,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-62",
       "Artículo 62. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-61",
+      "Artículo 61. Trabajos de extinción."
     ]
   ],
   "modifiquen": [
@@ -53669,6 +53711,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-83",
       "Artículo 83. Modalidades de financiación no integrantes"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title2",
+      "art-17",
+      "Artículo 17. Contenido del Inventario del Patrimonio."
     ]
   ],
   "motivados": [
@@ -57397,6 +57445,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-29",
       "Artículo 29. Facultades de inspección."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title5",
+      "art-60",
+      "Artículo 60. Facultades de inspección."
     ]
   ],
   "montadas": [
@@ -67377,6 +67431,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-11",
       "Artículo 11. Tipos de actuaciones estadísticas."
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title5",
+      "art-25",
+      "Artículo 25. Distinciones honoríficas."
     ]
   ],
   "monitores": [
@@ -67727,6 +67787,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-46",
       "Artículo 46. Funciones."
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-2",
+      "Artículo 2. Profesiones propias del deporte y ámbito fu"
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-4",
+      "Artículo 4. Los animadores o monitores deportivos profe"
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-6-bis",
+      "Artículo 6 bis. Acreditación de la formación para el ej"
     ]
   ],
   "monitor": [
@@ -68239,6 +68323,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-6",
       "Artículo 6. Impuesto sobre la contaminación atmosférica"
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-4",
+      "Artículo 4. Los animadores o monitores deportivos profe"
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-7",
+      "Artículo 7. Reserva de denominaciones."
     ]
   ],
   "monitoras": [
@@ -68585,6 +68681,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-14",
       "Artículo 14. Cualificación necesaria para el ejercicio "
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-4",
+      "Artículo 4. Los animadores o monitores deportivos profe"
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-7",
+      "Artículo 7. Reserva de denominaciones."
     ]
   ],
   "montreal": [
@@ -69799,6 +69907,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-79",
       "Artículo 79. Concepto."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-58",
+      "Artículo 58. Prevención."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-8-ter",
+      "Artículo 8 ter. Investigación y debate público sobre la"
     ]
   ],
   "mojones": [
@@ -69999,6 +70119,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title2",
+      "art-15",
+      "Artículo 15. Amojonamiento de montes de titularidad púb"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title7",
+      "art-80",
+      "Artículo 80. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title7",
+      "art-81",
+      "Artículo 81. Calificación de las infracciones."
     ]
   ],
   "morado": [
@@ -76627,6 +76765,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title1",
+      "art-3",
+      "Artículo 3. Bienes de interés cultural."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-41",
+      "Artículo 41. Cambio de uso de los monumentos."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-42",
+      "Artículo 42. Entorno de los monumentos."
     ]
   ],
   "modularse": [
@@ -77101,6 +77257,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-20",
       "Artículo 20. Etiquetado."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "molturados": [
@@ -78349,6 +78511,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-13",
       "Artículo 13. Asamblea de aprobación provisional de los "
+    ],
+    [
+      "BOE-A-2008-11589",
+      "title2",
+      "art-11",
+      "Artículo 11. Comisiones de trabajo."
     ]
   ],
   "modificaran": [
@@ -86431,6 +86599,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title14",
       "art-137",
       "Artículo 137. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-21",
+      "Artículo 21. Definición."
     ]
   ],
   "molido": [
@@ -86909,6 +87083,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-118",
       "Artículo 118. Objeto y normativa aplicable."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-36",
+      "Artículo 36. Demolición de bienes de interés cultural."
     ]
   ],
   "mostraren": [
@@ -90165,6 +90345,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-61",
       "Artículo 61. Prestaciones económicas."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-47",
+      "Artículo 47. Prestación económica única por daños y sec"
     ]
   ],
   "monomarentales": [
@@ -91357,6 +91543,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Promoción."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title1",
+      "art-3",
+      "Artículo 3. Información y promoción."
     ]
   ],
   "motociclismo": [
@@ -91453,6 +91645,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-71",
       "Artículo 71. Medios de comunicación."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-23",
+      "Artículo 23. Tratamiento de la información."
     ]
   ],
   "mortem": [
@@ -92707,6 +92905,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-87",
       "Artículo 87. Red de corredores verdes (B)."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-44",
+      "Artículo 44. Acceso público a los montes."
     ]
   ],
   "monitorizado": [
@@ -96169,6 +96373,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-76",
       "Artículo 76. Autorización de construcción."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title3",
+      "art-33",
+      "Artículo 33. Instrumentos de la política de ordenación "
     ]
   ],
   "monografia": [
@@ -97175,6 +97385,42 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-55",
       "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title1",
+      "art-3",
+      "Artículo 3. Información y promoción."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title1",
+      "art-4",
+      "Artículo 4. Aumento artificial de la graduación alcohól"
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-16",
+      "Artículo 16. Vinos con denominación de origen calificad"
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-44",
+      "Artículo 44. Infracciones leves."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-45",
+      "Artículo 45. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-46",
+      "Artículo 46. Infracciones muy graves."
     ]
   ],
   "monetizarse": [
@@ -100579,6 +100825,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto y formas de violencia de género."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title4",
+      "art-40",
+      "Artículo 40. Formas y manifestaciones de violencia mach"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de la violencia machista."
     ]
   ],
   "morsas": [
@@ -103447,6 +103705,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "mostrandoles": [
+    [
+      "BOE-A-2008-13419",
+      "title5",
+      "art-23",
+      "Artículo 23. Memoria de las víctimas."
+    ]
+  ],
+  "morunas": [
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-18",
+      "Artículo 18. Artes de pesca."
+    ]
+  ],
+  "monport": [
+    [
+      "BOE-A-2008-9686",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificaciones del ámbito de algunas áreas "
     ]
   ]
 };

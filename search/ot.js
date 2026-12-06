@@ -7261,6 +7261,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-47",
       "Artículo 47. Títulos administrativos habilitantes."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-25",
+      "Artículo 25. Autorizaciones para la prestación de servi"
     ]
   ],
   "otorgue": [
@@ -10937,6 +10943,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-14",
       "Artículo 14. Modificación de los artículos 1, 2 y 3 de "
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-70",
+      "Artículo 70. Extinción."
     ]
   ],
   "otorgaron": [
@@ -11907,6 +11919,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title7",
       "art-61-ter",
       "Artículo 61 ter. El concierto social."
+    ],
+    [
+      "BOE-A-2008-16664",
+      "title1",
+      "art-12",
+      "Artículo 12. Plazo para resolver."
     ]
   ],
   "otorgandole": [
@@ -14949,6 +14967,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-64",
       "Artículo 64. Procedimiento."
+    ],
+    [
+      "BOE-A-2008-16664",
+      "title2",
+      "art-24",
+      "Artículo 24. Reformulación de solicitudes."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title5",
+      "art-85",
+      "Artículo 85. Tramitación de concesiones y autorizacione"
     ]
   ],
   "otan": [
@@ -15315,6 +15345,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de un proyecto y efectos adver"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title6",
+      "art-159",
+      "Artículo 159. Régimen urbanístico de la desafectación d"
     ]
   ],
   "otorgasen": [
@@ -16953,6 +16989,24 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-31",
       "Artículo 31. Controles y revisiones."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-40",
+      "Artículo 40. Autorización de intervenciones sobre biene"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-50",
+      "Artículo 50. Autorización de intervenciones en bienes c"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-52",
+      "Artículo 52. Autorización de intervenciones en bienes i"
     ]
   ],
   "otorgare": [
@@ -17097,6 +17151,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title10",
       "art-44",
       "Artículo 44. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title7",
+      "art-90",
+      "Artículo 90. Reducción de la sanción."
     ]
   ],
   "otorgandoles": [
@@ -17263,6 +17323,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-28",
       "Artículo 28. Desahucio administrativo."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title2",
+      "art-41",
+      "Artículo 41. Procedimiento de desahucio."
     ]
   ],
   "otor": [

@@ -19407,6 +19407,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-6",
       "Artículo 6. Compensaciones económicas."
+    ],
+    [
+      "BOE-A-2008-10058",
+      "title4",
+      "art-12",
+      "Artículo 12. Fines."
     ]
   ],
   "listado": [
@@ -21909,6 +21915,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-28",
       "Artículo 28. Vallados y cercados de terrenos."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de monte."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title7",
+      "art-80",
+      "Artículo 80. Tipificación de las infracciones."
     ]
   ],
   "liderazgo": [
@@ -22733,6 +22751,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title10",
       "art-116",
       "Artículo 116. Colaboración del sector."
+    ],
+    [
+      "BOE-A-2008-12490",
+      "title3",
+      "art-5",
+      "Artículo 5. Principios de actuación."
     ]
   ],
   "ligados": [
@@ -31779,6 +31803,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-22",
       "Artículo 22. Profesoras y profesores colaboradores."
+    ],
+    [
+      "BOE-A-2008-20584",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2008-5723",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-5723",
+      "title1",
+      "art-2",
+      "Artículo 2. Profesionales colegiados."
+    ],
+    [
+      "BOE-A-2008-5723",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de actuación del Colegio Profesional"
     ]
   ],
   "limiten": [
@@ -36515,6 +36563,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title8",
       "art-49-quater",
       "Artículo 49 quater. Adopción de medidas preventivas en "
+    ],
+    [
+      "BOE-A-2008-13683",
+      "title1",
+      "art-3",
+      "Artículo 3. Objeto y funciones de la empresa pública."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title7",
+      "art-80",
+      "Artículo 80. Medidas cautelares."
     ]
   ],
   "liquidar": [
@@ -54425,6 +54485,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-29",
       "Artículo 29. Actividades compatibles."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-18",
+      "Artículo 18. Educación."
+    ],
+    [
+      "BOE-A-2008-12490",
+      "title4",
+      "art-11",
+      "Artículo 11. Compatibilidad del cargo público con activ"
     ]
   ],
   "litigiosas": [
@@ -56667,6 +56739,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-54",
       "Artículo 54. Consignación de la deuda tributaria."
+    ],
+    [
+      "BOE-A-2008-3309",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación relativa a los requisitos de a"
     ]
   ],
   "licitar": [
@@ -64239,6 +64317,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-73",
       "Artículo 73. Aplazamiento y fraccionamiento por los órg"
+    ],
+    [
+      "BOE-A-2008-16664",
+      "title4",
+      "art-51",
+      "Artículo 51. Obligados al reintegro."
     ]
   ],
   "literatura": [
@@ -65319,6 +65403,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-68",
       "Artículo 68. Competencia."
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title3",
+      "art-53",
+      "Artículo 53. Operaciones de liquidación."
     ]
   ],
   "limitrofe": [
@@ -65609,6 +65699,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-14",
       "Artículo 14. Consecuencias de un funcionamiento defectu"
+    ],
+    [
+      "BOE-A-2008-8846",
+      "title4",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "limitados": [
@@ -72371,6 +72467,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title8",
       "art-118",
       "Artículo 118. Justificación de los libramientos provisi"
+    ],
+    [
+      "BOE-A-2008-16664",
+      "title3",
+      "art-35",
+      "Artículo 35. Del procedimiento general de pago."
+    ],
+    [
+      "BOE-A-2008-16664",
+      "title3",
+      "art-40",
+      "Artículo 40. Retención de pagos."
     ]
   ],
   "librados": [
@@ -72643,6 +72751,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-5",
       "Artículo 5. Obligaciones y compromisos de las personas "
+    ],
+    [
+      "BOE-A-2008-16664",
+      "title3",
+      "art-37",
+      "Artículo 37. Pagos anticipados en las subvenciones con "
     ]
   ],
   "limita": [
@@ -74689,6 +74803,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-6",
       "Artículo 6. Condiciones higiénicas y sanitarias de los "
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-9",
+      "Artículo 9. Principios y deberes en el ejercicio profes"
     ]
   ],
   "ligas": [
@@ -76273,6 +76393,36 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-13",
       "Artículo 13. La Secretaría General."
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-4",
+      "Artículo 4. Los animadores o monitores deportivos profe"
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-5",
+      "Artículo 5. Los entrenadores profesionales."
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-6",
+      "Artículo 6. Los directores deportivos."
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-8",
+      "Artículo 8. Inscripción en el Registro Oficial de Profe"
+    ],
+    [
+      "BOE-A-2008-5723",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para el ejercicio de la profesió"
     ]
   ],
   "liquidan": [
@@ -79851,6 +80001,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-20",
       "Artículo 20. Permutas de montes catalogados de utilidad"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-50",
+      "Artículo 50. Concentración parcelaria."
     ]
   ],
   "limitativos": [
@@ -81701,6 +81857,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title14",
       "art-157",
       "Artículo 157. Destino de los productos y bienes incauta"
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-106",
+      "Artículo 106. De los bienes aprehendidos, incautados y "
     ]
   ],
   "limito": [
@@ -88409,6 +88571,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos para el acceso."
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-6",
+      "Artículo 6. Los directores deportivos."
     ]
   ],
   "licenciaturas": [
@@ -89409,6 +89577,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-14194",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "liciten": [
@@ -91859,6 +92033,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title12",
       "art-145",
       "Artículo 145. Destino de los productos y bienes decomis"
+    ],
+    [
+      "BOE-A-2008-3309",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación relativa a los requisitos de a"
     ]
   ],
   "librado": [
@@ -93303,6 +93483,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title8",
       "art-55",
       "Artículo 55. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de monte."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title7",
+      "art-81",
+      "Artículo 81. Calificación de las infracciones."
     ]
   ],
   "liso": [
@@ -94709,6 +94901,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-45",
       "Artículo 45. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-80",
+      "Artículo 80. Derechos de adquisición preferente."
     ]
   ],
   "ligadura": [
@@ -98873,6 +99071,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-19",
       "Artículo 19. Cotos Regionales de Caza."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "lietor": [
@@ -99737,6 +99941,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-54",
       "Artículo 54. Definición, tipología y principios."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title6",
+      "art-46",
+      "Artículo 46. Participación de los sindicatos en la coop"
     ]
   ],
   "limitandolos": [
@@ -100155,6 +100365,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-95",
       "Artículo 95. Formación de profesionales e investigación"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-8",
+      "Artículo 8. Fomento, alcance y difusión de la investiga"
     ]
   ],
   "lidere": [
@@ -100337,6 +100553,22 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-3",
       "Artículo 3. Principio in dubio pro apertura o favor lib"
+    ]
+  ],
+  "lindando": [
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de monte."
+    ]
+  ],
+  "lindazos": [
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de monte."
     ]
   ]
 };

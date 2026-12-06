@@ -11485,6 +11485,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-62",
       "Artículo 62. Medidas provisionales previas a la apertur"
+    ],
+    [
+      "BOE-A-2008-14194",
+      "title5",
+      "art-44",
+      "Artículo 44. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-62",
+      "Artículo 62. Zonas de alto riesgo de incendio."
     ]
   ],
   "negarse": [
@@ -12575,6 +12587,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen de protección, uso y gestión."
+    ],
+    [
+      "BOE-A-2008-9686",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificaciones del ámbito de algunas áreas "
     ]
   ],
   "negro": [
@@ -14691,6 +14709,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-71",
       "Artículo 71. Cambio de uso forestal."
+    ],
+    [
+      "BOE-A-2008-16664",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencia para resolver los procedimiento"
     ]
   ],
   "negociados": [
@@ -16791,6 +16815,42 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-24",
       "Artículo 24. Colaboración con otros territorios de leng"
+    ],
+    [
+      "BOE-A-2008-17894",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias."
+    ],
+    [
+      "BOE-A-2008-17894",
+      "title1",
+      "art-5",
+      "Artículo 5. Órganos del Consejo del Diálogo Social."
+    ],
+    [
+      "BOE-A-2008-17894",
+      "title1",
+      "art-8",
+      "Artículo 8. Comisión Permanente."
+    ],
+    [
+      "BOE-A-2008-17894",
+      "title1",
+      "art-9",
+      "Artículo 9. Comisiones Especializadas y Comisiones Nego"
+    ],
+    [
+      "BOE-A-2008-17894",
+      "title1",
+      "art-10",
+      "Artículo 10. Oficina Técnica."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title3",
+      "art-21",
+      "Artículo 21. Negociación colectiva."
     ]
   ],
   "negociacion": [
@@ -25181,6 +25241,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-24",
       "Artículo 24. Licencias y autorizaciones de pesca de rec"
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title3",
+      "art-42",
+      "Artículo 42. Competencia y estructura."
     ]
   ],
   "negociadores": [
@@ -25999,6 +26065,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-29",
       "Artículo 29. Servicio de alojamiento turístico."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title6",
+      "art-40",
+      "Artículo 40. Los agentes de la cooperación en la Región"
     ]
   ],
   "negociara": [
@@ -26243,6 +26315,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-18",
       "Artículo 18. Responsabilidad de los órganos de represen"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "neutral": [
@@ -26551,6 +26629,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-4",
       "Artículo 4. Los principios rectores del sistema educati"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-61",
+      "Artículo 61. Servicios técnicos de punto de encuentro."
     ]
   ],
   "negocian": [
@@ -31785,6 +31869,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-17",
       "Artículo 17. Adopción de medidas cautelares en supuesto"
+    ],
+    [
+      "BOE-A-2008-3309",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificaciones relativas a las reducciones "
     ]
   ],
   "negativas": [
@@ -36659,6 +36749,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-4",
       "Artículo 4. Propiedad de las piezas."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-46",
+      "Artículo 46. Infracciones muy graves."
     ]
   ],
   "negrita": [
@@ -38831,6 +38927,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-3",
       "Artículo 3. Determinación de la cuota."
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title2",
+      "art-35",
+      "Artículo 35. Efectos."
     ]
   ],
   "necesitase": [
@@ -41199,6 +41301,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-49",
       "Artículo 49. Régimen jurídico de los convenios para la "
+    ],
+    [
+      "BOE-A-2008-16664",
+      "title3",
+      "art-33",
+      "Artículo 33. Aprobación y compromiso del gasto."
     ]
   ],
   "nep": [
@@ -42623,6 +42731,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-8",
       "Artículo 8. Flexibilización de forma temporal del uso d"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-105",
+      "Artículo 105. Arrendamiento de inmuebles."
     ]
   ],
   "nextgenerationeu": [

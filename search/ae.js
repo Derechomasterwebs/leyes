@@ -21473,6 +21473,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-10",
       "Artículo 10. Coordinación de la política de cooperación"
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title2",
+      "art-19",
+      "Artículo 19. Coordinación de la política de cooperación"
     ]
   ],
   "aeroes": [
@@ -21601,6 +21607,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-11",
       "Artículo 11. La Agencia Extremeña de Cooperación Intern"
+    ],
+    [
+      "BOE-A-2008-10058",
+      "title5",
+      "art-16",
+      "Artículo 16. Fines."
     ]
   ],
   "aeroports": [

@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2008-2990 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2008-2990"] = {
+  "idBoe": "BOE-A-2008-2990",
+  "titulo": "Ley 6/2007, de 17 de diciembre, de creación del Colegio Profesional de Ortopédicos de Aragón.",
+  "rango": "Ley",
+  "ambito": "Autonómico",
+  "fechaDisposicion": "20071217",
+  "fechaPublicacion": "20080219",
+  "fechaVigencia": "20080101",
+  "fechaActualizacionBoe": "20251219T114501Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es-ar/l/2007/12/17/6",
+  "actualizadoLocal": "2026-12-06",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Constitución y naturaleza jurídica.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-2990/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Ámbito territorial.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-2990/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Ámbito personal.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-2990/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Obligatoriedad de la colegiación.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-2990/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Normativa reguladora.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-2990/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Relaciones con la Administración.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-2990/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

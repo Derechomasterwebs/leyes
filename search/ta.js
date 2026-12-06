@@ -10947,6 +10947,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-60",
       "Artículo 60. Órganos competentes para el arrendamiento "
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-47",
+      "Artículo 47. De la afectación tácita."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-22",
+      "Artículo 22. Contenidos y publicidad con relación a la "
     ]
   ],
   "tablon": [
@@ -18537,6 +18549,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-49",
       "Artículo 49. Tasaciones, valoraciones e informes técnic"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-85",
+      "Artículo 85. Valoración."
     ]
   ],
   "tarifa": [
@@ -19831,6 +19849,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title4",
+      "art-40",
+      "Artículo 40. Formas y manifestaciones de violencia mach"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de la violencia machista."
     ]
   ],
   "tasador": [
@@ -23485,6 +23515,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-30",
       "Artículo 30. Infraestructuras viarias en los Espacios N"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title7",
+      "art-80",
+      "Artículo 80. Tipificación de las infracciones."
     ]
   ],
   "tampones": [
@@ -26353,6 +26389,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-102",
       "Artículo 102. Registro de Empresas del Sector Forestal."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title6",
+      "art-75",
+      "Artículo 75. Cooperativas, empresas e industrias forest"
     ]
   ],
   "tara": [
@@ -35337,6 +35379,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-15",
       "Artículo 15. Requisitos para el reconocimiento como col"
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title3",
+      "art-32",
+      "Artículo 32. Materiales didácticos."
     ]
   ],
   "tacitos": [
@@ -37193,6 +37241,66 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title14",
       "art-137",
       "Artículo 137. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-9",
+      "Artículo 9. Zonas de repoblación marina."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-19",
+      "Artículo 19. De las capturas."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title3",
+      "art-62",
+      "Artículo 62. Medidas reglamentarias."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title4",
+      "art-67",
+      "Artículo 67. Prohibiciones."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title5",
+      "art-81",
+      "Artículo 81. Comercialización y transformación de los p"
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-102",
+      "Artículo 102. Responsables."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-106",
+      "Artículo 106. De los bienes aprehendidos, incautados y "
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-113",
+      "Artículo 113. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-117",
+      "Artículo 117. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-119",
+      "Artículo 119. Sanciones accesorias."
     ]
   ],
   "tallas": [
@@ -37321,6 +37429,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-7",
       "Artículo 7. Medidas de conservación y gestión."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-5",
+      "Artículo 5. Medidas de conservación."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-31",
+      "Artículo 31. Ordenaciones específicas."
     ]
   ],
   "tacos": [
@@ -39541,6 +39661,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title12",
       "art-56",
       "Artículo 56. Infracciones leves."
+    ],
+    [
+      "BOE-A-2008-3309",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificación de la Tasa 05 por servicios en"
     ]
   ],
   "taludes": [
@@ -41043,6 +41169,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title10",
       "art-99",
       "Artículo 99. Régimen de autorizaciones y licencias."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-37",
+      "Artículo 37. Certificación forestal y compra responsabl"
     ]
   ],
   "tablero": [
@@ -43413,6 +43545,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-66",
       "Artículo 66. Cuantificación de los coeficientes de la t"
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-117",
+      "Artículo 117. Infracciones graves."
     ]
   ],
   "taqu": [
@@ -44773,6 +44911,14 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ]
+  ],
+  "talaiassa": [
+    [
+      "BOE-A-2008-9686",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificaciones del ámbito de algunas áreas "
     ]
   ]
 };

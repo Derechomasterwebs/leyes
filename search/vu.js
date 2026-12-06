@@ -2743,6 +2743,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-62",
       "Artículo 62. Medidas provisionales previas a la apertur"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-97",
+      "Artículo 97. Transferencias de funciones y servicios."
     ]
   ],
   "vulnera": [
@@ -4237,6 +4243,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-33",
       "Artículo 33. Derecho a acudir al Procurador del Común."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios orientadores en las intervencion"
     ]
   ],
   "vulnerables": [
@@ -7871,6 +7883,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-67",
       "Artículo 67. Procedimiento para la adopción de acuerdos"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title7",
+      "art-91",
+      "Artículo 91. Reparación del daño e indemnización."
     ]
   ],
   "vulnerabilidad": [
@@ -12009,6 +12027,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title6",
       "art-52",
       "Artículo 52. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title7",
+      "art-80",
+      "Artículo 80. Tipificación de las infracciones."
     ]
   ],
   "vuelto": [
@@ -12735,6 +12759,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-3",
       "Artículo 3. Criterios para el desarrollo."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-31",
+      "Artículo 31. Fuerzas y cuerpos de seguridad."
     ]
   ],
   "vulvectomia": [

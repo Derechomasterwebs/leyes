@@ -5015,6 +5015,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-27",
       "Artículo 27. Publicidad en las carreteras."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title5",
+      "art-75",
+      "Artículo 75. Polígonos de cultivos marinos."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-121",
+      "Artículo 121. Infracciones graves."
     ]
   ],
   "bancarios": [
@@ -7765,6 +7777,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-35",
       "Artículo 35. Señalización de los límites de la autoriza"
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-28",
+      "Artículo 28. Prohibiciones."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-113",
+      "Artículo 113. Infracciones graves."
     ]
   ],
   "bano": [
@@ -8585,6 +8609,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title14",
       "art-136",
       "Artículo 136. Infracciones leves."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-112",
+      "Artículo 112. Infracciones leves."
     ]
   ],
   "bandera": [
@@ -43423,6 +43453,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-14",
       "Artículo 14. Competencias generales."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title6",
+      "art-40",
+      "Artículo 40. Los agentes de la cooperación en la Región"
+    ],
+    [
+      "BOE-A-2008-12584",
+      "title4",
+      "art-35",
+      "Artículo 35. Iniciativas de desarrollo local e innovaci"
     ]
   ],
   "baile": [
@@ -48057,6 +48099,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-13",
       "Artículo 13. Cooperación técnica."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title2",
+      "art-9",
+      "Artículo 9. Planificación."
     ]
   ],
   "bar": [
@@ -49255,6 +49303,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-19",
       "Artículo 19. Ejercicio de la función inspectora."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-31",
+      "Artículo 31. Ordenaciones específicas."
     ]
   ],
   "baremada": [
@@ -50939,6 +50993,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de monte."
     ]
   ],
   "barril": [
@@ -54649,6 +54709,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-59",
       "Artículo 59. Clasificación de ilícitos urbanísticos."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-116",
+      "Artículo 116. Enajenaciones a colindantes."
     ]
   ],
   "barias": [
@@ -56485,6 +56551,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title14",
       "art-136",
       "Artículo 136. Infracciones leves."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-117",
+      "Artículo 117. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-121",
+      "Artículo 121. Infracciones graves."
     ]
   ],
   "balizaje": [
@@ -57633,6 +57711,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-5",
       "Artículo 5. Accesos a la finca Planícia."
+    ],
+    [
+      "BOE-A-2008-9686",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificaciones del ámbito de algunas áreas "
     ]
   ],
   "barber": [
@@ -58327,6 +58411,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-10",
       "Artículo 10. Prohibiciones."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-22",
+      "Artículo 22. Contenidos y publicidad con relación a la "
     ]
   ],
   "baserca": [
@@ -59871,6 +59961,22 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen de protección, uso y gestión."
+    ]
+  ],
+  "baseen": [
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-17",
+      "Artículo 17. Registro de actividades, medios y personas"
+    ]
+  ],
+  "bassa": [
+    [
+      "BOE-A-2008-9686",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificaciones del ámbito de algunas áreas "
     ]
   ]
 };

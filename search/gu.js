@@ -1605,6 +1605,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title6",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2008-11793",
+      "title3",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "guias": [

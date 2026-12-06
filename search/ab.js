@@ -7871,6 +7871,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-122",
       "Artículo 122. Decomiso."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-18",
+      "Artículo 18. Educación."
+    ],
+    [
+      "BOE-A-2008-12490",
+      "title5",
+      "art-20",
+      "Artículo 20. Infracciones."
     ]
   ],
   "abandono": [
@@ -9453,6 +9465,60 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-85",
       "Artículo 85. Comisión Permanente para la Prevención y E"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de la violencia machista."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios orientadores en las intervencion"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-8",
+      "Artículo 8. Fomento, alcance y difusión de la investiga"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-12",
+      "Artículo 12. Coeducación."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-17",
+      "Artículo 17. Ámbito de la enseñanza universitaria."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-29",
+      "Artículo 29. Subvenciones a empresas."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-31",
+      "Artículo 31. Fuerzas y cuerpos de seguridad."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title4",
+      "art-76-bis",
+      "Artículo 76 bis. Responsabilidad de las administracione"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title4",
+      "art-82",
+      "Artículo 82. Comisión Nacional para una Intervención Co"
     ]
   ],
   "abusiva": [
@@ -32369,6 +32435,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-43",
       "Artículo 43. Intervención de la Sindicatura de Cuentas."
+    ],
+    [
+      "BOE-A-2008-3309",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación relativa al procedimiento de t"
     ]
   ],
   "abarcar": [
@@ -33211,6 +33283,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-81",
       "Artículo 81. Concepto."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title5",
+      "art-149",
+      "Artículo 149. Proyectos de Actuación."
     ]
   ],
   "abonado": [
@@ -40593,6 +40671,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación de las Tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2008-16664",
+      "title4",
+      "art-50",
+      "Artículo 50. Exigencia del reintegro."
     ]
   ],
   "abonables": [
@@ -42785,6 +42869,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-7",
       "Artículo 7. Derechos y obligaciones de los artistas, in"
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title3",
+      "art-26",
+      "Artículo 26. Integración social de mujeres en riesgo de"
     ]
   ],
   "abreviado": [
@@ -44253,6 +44343,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-38",
       "Artículo 38. Supuestos de inadmisión de quejas y solici"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title7",
+      "art-80",
+      "Artículo 80. Tipificación de las infracciones."
     ]
   ],
   "absolucion": [
@@ -44959,6 +45055,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-7",
       "Artículo 7. Información obligatoria."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title4",
+      "art-40",
+      "Artículo 40. Formas y manifestaciones de violencia mach"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-4",
+      "Artículo 4. Formas de violencia machista."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de la violencia machista."
     ]
   ],
   "abusos": [
@@ -45615,6 +45729,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-12",
       "Artículo 12. Contenido de los informes."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title4",
+      "art-40",
+      "Artículo 40. Formas y manifestaciones de violencia mach"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de la violencia machista."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-8-bis",
+      "Artículo 8 bis. Investigación en violencia machista dig"
     ]
   ],
   "abstendra": [
@@ -47247,6 +47379,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-16-ter",
       "Artículo 16 ter. Recusación."
+    ],
+    [
+      "BOE-A-2008-12490",
+      "title4",
+      "art-19",
+      "Artículo 19. Deberes de inhibición y abstención."
     ]
   ],
   "abstenido": [
@@ -48105,6 +48243,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-7",
       "Artículo 7. Causas de incompatibilidad."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-43",
+      "Artículo 43. Servicios de guardia permanente y turnos d"
     ]
   ],
   "absteniendose": [
@@ -48587,6 +48731,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-61",
       "Artículo 61. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title5",
+      "art-58",
+      "Artículo 58. Concurrencia con otras infracciones."
     ]
   ],
   "abstracta": [
@@ -50295,6 +50445,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-30",
       "Artículo 30. Otros accesos."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-29",
+      "Artículo 29. Planes de ordenación de los recursos fores"
     ]
   ],
   "abreviados": [
@@ -53767,6 +53923,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-2",
       "Artículo 2. Clases de medidas."
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title1",
+      "art-4",
+      "Artículo 4. Tipos de asistencia."
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title3",
+      "art-12",
+      "Artículo 12. Ámbito."
     ]
   ],
   "abogadas": [
@@ -54783,6 +54951,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-8",
       "Artículo 8. Fusión y absorción de las Cajas de Ahorros."
+    ],
+    [
+      "BOE-A-2008-14194",
+      "title4",
+      "art-27",
+      "Artículo 27. Obligaciones de los operadores."
     ]
   ],
   "abastecidas": [
@@ -60485,6 +60659,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-8",
       "Artículo 8. Procedimiento de elección."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title2",
+      "art-29",
+      "Artículo 29. Procedimiento de declaración de los bienes"
     ]
   ],
   "abastecidos": [
@@ -62711,6 +62891,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-625-11",
       "Artículo 625-11. Indemnizaciones de la Administración."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de la violencia machista."
     ]
   ],
   "abejas": [
@@ -66531,6 +66717,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-11",
       "Artículo 11. Concepto exportación."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title3",
+      "art-33",
+      "Artículo 33. Instrumentos de la política de ordenación "
     ]
   ],
   "abeja": [
@@ -67673,6 +67865,22 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ]
+  ],
+  "abusar": [
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de la violencia machista."
+    ]
+  ],
+  "abasteciera": [
+    [
+      "BOE-A-2008-8846",
+      "title1",
+      "art-3",
+      "Artículo 3. Declaración de situación de «suministro ins"
     ]
   ]
 };

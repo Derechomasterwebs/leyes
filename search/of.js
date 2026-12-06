@@ -14435,6 +14435,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-28",
       "Artículo 28. Oferta de plazas y gratuidad."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones de información y sensibilizació"
     ]
   ],
   "ofertadas": [
@@ -24745,6 +24751,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2008-8846",
+      "title4",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "oferte": [
@@ -24951,6 +24963,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-15",
       "Artículo 15. Formación en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2008-13954",
+      "title2",
+      "art-6",
+      "Artículo 6. Causas de pérdida o de suspensión de la gar"
     ]
   ],
   "ofendida": [
@@ -29017,6 +29035,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-62-bis",
       "Artículo 62 bis. Otorgamiento de la concesión en el sup"
+    ],
+    [
+      "BOE-A-2008-13954",
+      "title2",
+      "art-4",
+      "Artículo 4. Elección del centro."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-38",
+      "Artículo 38. Turismo joven."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title3",
+      "art-33",
+      "Artículo 33. Formación."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title5",
+      "art-85",
+      "Artículo 85. Tramitación de concesiones y autorizacione"
     ]
   ],
   "ofrecerles": [
@@ -29741,6 +29783,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto y formas de violencia de género."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title3",
+      "art-22",
+      "Artículo 22. Acoso por razón de sexo o acoso sexual en "
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title4",
+      "art-40",
+      "Artículo 40. Formas y manifestaciones de violencia mach"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de la violencia machista."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title4",
+      "art-76-ter",
+      "Artículo 76 ter. Responsabilidad de las administracione"
     ]
   ],
   "off": [
@@ -30731,6 +30797,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-84",
       "Artículo 84. Clasificación de las agencias de viajes."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ofimatica": [

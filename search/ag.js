@@ -3223,6 +3223,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-24",
       "Artículo 24. Reglas de la evaluación ex ante."
+    ],
+    [
+      "BOE-A-2008-10058",
+      "title6",
+      "art-23",
+      "Artículo 23. Régimen jurídico-administrativo."
     ]
   ],
   "agrupar": [
@@ -9407,6 +9413,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones generales."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-44",
+      "Artículo 44. Acceso público a los montes."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-63",
+      "Artículo 63. Mantenimiento y restauración del carácter "
     ]
   ],
   "agricolas": [
@@ -10947,6 +10965,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-141",
       "Artículo 141. Departamentos de coordinación didáctica."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title3",
+      "art-47",
+      "Artículo 47. Concepto."
     ]
   ],
   "agroalimentaria": [
@@ -12283,6 +12307,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen del suelo rústico."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-26",
+      "Artículo 26. Información forestal."
     ]
   ],
   "agregados": [
@@ -17937,6 +17967,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-164",
       "Artículo 164. Uniones, federaciones y confederaciones."
+    ],
+    [
+      "BOE-A-2008-11793",
+      "title2",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "agilidad": [
@@ -20199,6 +20235,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-35",
       "Artículo 35. Estatutos."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title4",
+      "art-57",
+      "Artículo 57. Régimen jurídico y recursos."
+    ],
+    [
+      "BOE-A-2008-3180",
+      "title5",
+      "art-28",
+      "Artículo 28. Revisión en vía administrativa."
     ]
   ],
   "agrupaciones": [
@@ -21517,6 +21565,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title14",
       "art-157",
       "Artículo 157. Destino de los productos y bienes incauta"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title2",
+      "art-14",
+      "Artículo 14. Deslinde de montes de titularidad pública."
     ]
   ],
   "agrupacion": [
@@ -26879,6 +26933,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-61",
       "Artículo 61. Desprotección grave con desamparo."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title7",
+      "art-80",
+      "Artículo 80. Medidas cautelares."
     ]
   ],
   "agrupados": [
@@ -28161,6 +28221,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-53",
       "Artículo 53. Personas prostituidas."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-53",
+      "Artículo 53. Modelos de intervención y políticas públic"
     ]
   ],
   "agregadas": [
@@ -29203,6 +29269,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-47",
       "Artículo 47. Agilización de los procedimientos de enaje"
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title3",
+      "art-63",
+      "Artículo 63. Tratamiento informático y transmisión de d"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title8",
+      "art-98",
+      "Artículo 98. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title8",
+      "art-100",
+      "Artículo 100. Requisitos para la autorización."
     ]
   ],
   "agrupa": [
@@ -29613,6 +29697,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2008-10330",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2008-5723",
+      "title1",
+      "art-2",
+      "Artículo 2. Profesionales colegiados."
     ]
   ],
   "agenda": [
@@ -34993,6 +35089,36 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-40",
       "Artículo 40. Actuaciones de colaboración."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-4",
+      "Artículo 4. Formas de violencia machista."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-17",
+      "Artículo 17. Ámbito de la enseñanza universitaria."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-31",
+      "Artículo 31. Fuerzas y cuerpos de seguridad."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-47",
+      "Artículo 47. Prestación económica única por daños y sec"
     ]
   ],
   "agresiones": [
@@ -40143,6 +40269,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title2",
+      "art-15",
+      "Artículo 15. Efectos del acuerdo de incoación del proce"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-46",
+      "Artículo 46. Autorización de obras en los conjuntos his"
     ]
   ],
   "agil": [
@@ -43637,6 +43775,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen jurídico de los actos dictados por "
+    ],
+    [
+      "BOE-A-2008-20584",
+      "title2",
+      "art-10",
+      "Artículo 10. Órganos de la Agencia."
     ]
   ],
   "agruparan": [
@@ -43915,6 +44059,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-28",
       "Artículo 28. Normas comunes de los estatutos jurídicos "
+    ],
+    [
+      "BOE-A-2008-3309",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación relativa al procedimiento de t"
     ]
   ],
   "agilizara": [
@@ -44093,6 +44243,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-8",
       "Artículo 8. Modelo de atención y de intervención."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title7",
+      "art-88",
+      "Artículo 88. Proporcionalidad."
     ]
   ],
   "agravado": [
@@ -44137,6 +44293,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-46",
       "Artículo 46. Prórroga y cese de la situación de riesgo."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios orientadores en las intervencion"
     ]
   ],
   "agravacion": [
@@ -44445,6 +44607,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-35",
       "Artículo 35. Infracciones leves."
+    ],
+    [
+      "BOE-A-2008-9608",
+      "title3",
+      "art-7",
+      "Artículo 7. Sanciones."
     ]
   ],
   "agotar": [
@@ -51323,6 +51491,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbito personal."
+    ],
+    [
+      "BOE-A-2008-13686",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito Personal."
+    ],
+    [
+      "BOE-A-2008-12527",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "age": [
@@ -53401,6 +53581,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidad."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "agotando": [
@@ -55311,6 +55497,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-23",
       "Artículo 23. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones de información y sensibilizació"
     ]
   ],
   "agresividad": [
@@ -55793,6 +55985,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-6",
       "Artículo 6. Formas de violencia LGBTI-fóbica."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-4",
+      "Artículo 4. Formas de violencia machista."
     ]
   ],
   "agronomia": [
@@ -56025,6 +56223,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Definición de situación de vulnerabilidad y"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "agroseguro": [
@@ -57361,6 +57565,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-28",
       "Artículo 28. Concepto."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-4",
+      "Artículo 4. Formas de violencia machista."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones de información y sensibilizació"
     ]
   ],
   "agroclimaticas": [
@@ -58599,6 +58815,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-139",
       "Artículo 139. Proporcionalidad."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title7",
+      "art-88",
+      "Artículo 88. Proporcionalidad."
     ]
   ],
   "agredieren": [
@@ -59553,6 +59775,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-75",
       "Artículo 75. Roturaciones en montes catalogados de util"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "agravando": [
@@ -60563,6 +60791,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-29",
       "Artículo 29. Principios de intervención y uso de armas."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title4",
+      "art-40",
+      "Artículo 40. Formas y manifestaciones de violencia mach"
     ]
   ],
   "agar": [
@@ -60781,6 +61015,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-6",
       "Artículo 6. Formas de violencia LGBTI-fóbica."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de la violencia machista."
     ]
   ],
   "agresiva": [
@@ -61797,6 +62037,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-18",
       "Artículo 18. Responsabilidad y obligaciones de las pers"
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "aglutinen": [
@@ -62121,6 +62367,126 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ]
+  ],
+  "agadic": [
+    [
+      "BOE-A-2008-11588",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y adscripción."
+    ],
+    [
+      "BOE-A-2008-11588",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2008-11588",
+      "title1",
+      "art-3",
+      "Artículo 3. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2008-11588",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines."
+    ],
+    [
+      "BOE-A-2008-11588",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2008-11588",
+      "title2",
+      "art-6",
+      "Artículo 6. Estructura."
+    ],
+    [
+      "BOE-A-2008-11588",
+      "title2",
+      "art-7",
+      "Artículo 7. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-2008-11588",
+      "title2",
+      "art-8",
+      "Artículo 8. Consejo de dirección."
+    ],
+    [
+      "BOE-A-2008-11588",
+      "title2",
+      "art-9",
+      "Artículo 9. Dirección."
+    ],
+    [
+      "BOE-A-2008-11588",
+      "title2",
+      "art-10",
+      "Artículo 10. Consejo asesor."
+    ],
+    [
+      "BOE-A-2008-11588",
+      "title2",
+      "art-11",
+      "Artículo 11. Departamentos."
+    ],
+    [
+      "BOE-A-2008-11588",
+      "title3",
+      "art-13",
+      "Artículo 13. Personal de la Agadic."
+    ],
+    [
+      "BOE-A-2008-11588",
+      "title3",
+      "art-14",
+      "Artículo 14. Procedimientos de selección."
+    ],
+    [
+      "BOE-A-2008-11588",
+      "title3",
+      "art-15",
+      "Artículo 15. Ordenación de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2008-11588",
+      "title3",
+      "art-16",
+      "Artículo 16. Personal directivo."
+    ],
+    [
+      "BOE-A-2008-11588",
+      "title4",
+      "art-17",
+      "Artículo 17. Régimen económico y financiero."
+    ],
+    [
+      "BOE-A-2008-11588",
+      "title4",
+      "art-18",
+      "Artículo 18. Patrimonio."
+    ]
+  ],
+  "agora": [
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de la violencia machista."
+    ]
+  ],
+  "agroclimaticos": [
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-7",
+      "Artículo 7. Normativa específica para cada nivel."
     ]
   ]
 };

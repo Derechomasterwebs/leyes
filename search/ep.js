@@ -4955,6 +4955,42 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title14",
       "art-137",
       "Artículo 137. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-44",
+      "Artículo 44. Acceso público a los montes."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-62",
+      "Artículo 62. Zonas de alto riesgo de incendio."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title7",
+      "art-80",
+      "Artículo 80. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-40",
+      "Artículo 40. Autorización de intervenciones sobre biene"
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-23",
+      "Artículo 23. Desarrollo reglamentario."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title3",
+      "art-62",
+      "Artículo 62. Medidas reglamentarias."
     ]
   ],
   "epidemiologicas": [

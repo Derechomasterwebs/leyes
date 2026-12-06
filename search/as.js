@@ -57933,6 +57933,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-41",
       "Artículo 41."
+    ],
+    [
+      "BOE-A-2008-12493",
+      "title2",
+      "art-8",
+      "Artículo 8. Unidad de convivencia."
     ]
   ],
   "asistenciales": [
@@ -76833,6 +76839,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-6",
       "Artículo 6. La comisión local de pastos."
+    ],
+    [
+      "BOE-A-2008-10058",
+      "title4",
+      "art-12",
+      "Artículo 12. Fines."
     ]
   ],
   "asamblearios": [
@@ -91539,6 +91551,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2008-3309",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificaciones relativas a las deducciones "
     ]
   ],
   "asegurarles": [
@@ -96499,6 +96517,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-10",
       "Artículo 10. Obligaciones de los pacientes inscritos en"
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "asocios": [
@@ -105253,6 +105277,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title5",
+      "art-141",
+      "Artículo 141. Concepto de edificios administrativos."
     ]
   ],
   "asistent": [
@@ -105861,6 +105891,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-22",
       "Artículo 22. Del informador o informadora juvenil y del"
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-29",
+      "Artículo 29. La información juvenil."
     ]
   ],
   "asesoro": [
@@ -108331,6 +108367,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title3",
+      "art-53",
+      "Artículo 53. Establecimiento de puerto base."
     ]
   ],
   "astrakanes": [
@@ -112083,6 +112125,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-10",
       "Artículo 10. Promoción y fomento de la actividad comerc"
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title1",
+      "art-5",
+      "Artículo 5. Cooperación y auxilio interadministrativo."
     ]
   ],
   "aspiracion": [
@@ -112851,6 +112905,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title2",
+      "art-25",
+      "Artículo 25. Agrupación de montes."
     ]
   ],
   "asesoraran": [
@@ -117955,6 +118015,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-83",
       "Artículo 83. Imagen de las mujeres y hombres."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title4",
+      "art-40",
+      "Artículo 40. Formas y manifestaciones de violencia mach"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de la violencia machista."
     ]
   ],
   "ascension": [
@@ -119833,6 +119905,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-24",
       "Artículo 24. Grandes infraestructuras."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de monte."
     ]
   ],
   "asnos": [
@@ -120947,6 +121025,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-5",
       "Artículo 5. Formas y manifestaciones de la violencia de"
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title4",
+      "art-40",
+      "Artículo 40. Formas y manifestaciones de violencia mach"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de la violencia machista."
     ]
   ],
   "asociadamente": [

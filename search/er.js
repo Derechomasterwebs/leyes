@@ -8069,6 +8069,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title4",
+      "art-79",
+      "Artículo 79. Competencias del Gobierno."
     ]
   ],
   "erosionabilidad": [
@@ -8779,6 +8791,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-88",
       "Artículo 88. Efectos de la aprobación o, en su caso, re"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-45",
+      "Artículo 45. Contenido de los planes especiales de prot"
     ]
   ],
   "erosiones": [
@@ -8939,6 +8957,30 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title5",
       "art-104-bis",
       "Artículo 104 bis. Promoción de los servicios ecosistémi"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-48",
+      "Artículo 48. Roturaciones agrícolas."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-54",
+      "Artículo 54. Zonas prioritarias de restauración hidroló"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-56",
+      "Artículo 56. Forestación de tierras agrarias."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title7",
+      "art-80",
+      "Artículo 80. Tipificación de las infracciones."
     ]
   ],
   "erosiva": [

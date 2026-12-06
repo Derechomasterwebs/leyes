@@ -7451,6 +7451,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-14",
       "Artículo 14. Traspaso de medios."
+    ],
+    [
+      "BOE-A-2008-10058",
+      "title6",
+      "art-24",
+      "Artículo 24. Contratación."
     ]
   ],
   "ostentaria": [
@@ -10703,6 +10709,90 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title11",
       "art-85",
       "Artículo 85. Órganos sancionadores competentes."
+    ],
+    [
+      "BOE-A-2008-13954",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley Foral."
+    ],
+    [
+      "BOE-A-2008-13954",
+      "title2",
+      "art-3",
+      "Artículo 3. Plazos máximos de espera."
+    ],
+    [
+      "BOE-A-2008-13954",
+      "title2",
+      "art-4",
+      "Artículo 4. Elección del centro."
+    ],
+    [
+      "BOE-A-2008-13954",
+      "title2",
+      "art-5",
+      "Artículo 5. Sistema de garantías."
+    ],
+    [
+      "BOE-A-2008-13954",
+      "title2",
+      "art-6",
+      "Artículo 6. Causas de pérdida o de suspensión de la gar"
+    ],
+    [
+      "BOE-A-2008-13954",
+      "title3",
+      "art-7",
+      "Artículo 7. Sistema de información."
+    ],
+    [
+      "BOE-A-2008-13954",
+      "title3",
+      "art-8",
+      "Artículo 8. Registro."
+    ],
+    [
+      "BOE-A-2008-12318",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-12318",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-12318",
+      "title1",
+      "art-4",
+      "Artículo 4. Niveles de carrera profesional."
+    ],
+    [
+      "BOE-A-2008-12318",
+      "title1",
+      "art-5",
+      "Artículo 5. Retribución de la carrera profesional."
+    ],
+    [
+      "BOE-A-2008-12318",
+      "title1",
+      "art-6",
+      "Artículo 6. Sistema de evaluación."
+    ],
+    [
+      "BOE-A-2008-12318",
+      "title1",
+      "art-7",
+      "Artículo 7. Comisiones de Evaluación."
+    ],
+    [
+      "BOE-A-2008-12318",
+      "title1",
+      "art-8",
+      "Artículo 8. Acreditación."
     ]
   ],
   "oseas": [

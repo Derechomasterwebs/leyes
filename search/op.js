@@ -3567,6 +3567,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-31",
       "Artículo 31. Obligaciones de los ayuntamientos."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title3",
+      "art-56",
+      "Artículo 56. Lugares de desembarque y descarga."
     ]
   ],
   "optimizacion": [
@@ -19455,6 +19461,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-32",
       "Artículo 32. Infracciones."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-41",
+      "Artículo 41. Medidas cautelares."
     ]
   ],
   "optar": [
@@ -42481,6 +42493,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-11",
       "Artículo 11. Establecimientos habilitados."
+    ],
+    [
+      "BOE-A-2008-9608",
+      "title2",
+      "art-2",
+      "Artículo 2. Creación del registro y obligatoriedad de l"
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-30",
+      "Artículo 30. Elección del organismo independiente de co"
     ]
   ],
   "optima": [
@@ -47437,6 +47461,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-18",
       "Artículo 18. Tramitación unificada."
+    ],
+    [
+      "BOE-A-2008-8847",
+      "title1",
+      "art-5",
+      "Artículo 5. Acreditaciones de formación académico-profe"
     ]
   ],
   "optativa": [
@@ -47969,6 +47999,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title8",
       "art-120",
       "Artículo 120. Renuncia."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-53",
+      "Artículo 53. Procedimiento para la mutación."
     ]
   ],
   "operantes": [
@@ -48001,6 +48037,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-12",
       "Artículo 12. Mesa del Diálogo Civil del Tercer Sector S"
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title1",
+      "art-7",
+      "Artículo 7. Aprobación."
     ]
   ],
   "optando": [
@@ -49045,6 +49087,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-19",
       "Artículo 19. Planificación de Áreas Turísticas de Acció"
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios de actuación pública."
     ]
   ],
   "opiaceos": [
@@ -51427,6 +51475,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "opcionalidad": [

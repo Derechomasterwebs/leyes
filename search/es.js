@@ -83235,6 +83235,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-20",
       "Artículo 20. Vías pecuarias."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de monte."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title7",
+      "art-81",
+      "Artículo 81. Calificación de las infracciones."
     ]
   ],
   "escalamiento": [
@@ -83857,6 +83869,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-14",
       "Artículo 14. Tipos de procedimientos."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-101",
+      "Artículo 101. Objeto y régimen jurídico."
     ]
   ],
   "estudiantado": [
@@ -89047,6 +89065,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-38",
       "Artículo 38. Principios generales."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title2",
+      "art-23",
+      "Artículo 23. Trámites preceptivos del procedimiento de "
     ]
   ],
   "estudiantil": [
@@ -89415,6 +89439,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-4",
       "Artículo 4. Composición del Consejo Social de la Univer"
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-18",
+      "Artículo 18. Educación."
     ]
   ],
   "especificar": [
@@ -109557,6 +109587,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-126",
       "Artículo 126. Personas socias trabajadoras a prueba."
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title2",
+      "art-11",
+      "Artículo 11. Régimen jurídico."
     ]
   ],
   "escision": [
@@ -113847,6 +113883,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-43",
       "Artículo 43. Directrices para la gestión forestal (B)."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones de información y sensibilizació"
     ]
   ],
   "estricto": [
@@ -125393,6 +125435,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title7",
       "art-87",
       "Artículo 87. Presupuesto."
+    ],
+    [
+      "BOE-A-2008-20584",
+      "title4",
+      "art-27",
+      "Artículo 27. Estructura, contenido y modificación del p"
     ]
   ],
   "estatutaria": [
@@ -131071,6 +131119,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-86",
       "Artículo 86. Resolución."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-91",
+      "Artículo 91. Herencias, legados y donaciones."
     ]
   ],
   "estella": [
@@ -141625,6 +141679,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "articulo-unico-adicion-de-una-nueva-disposicion-transitoria-",
       "Artículo único. Adición de una nueva disposición transi"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-31",
+      "Artículo 31. Fuerzas y cuerpos de seguridad."
     ]
   ],
   "estandarizada": [
@@ -142647,6 +142707,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-24",
       "Artículo 24. Requisitos exigibles para el régimen de co"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-95",
+      "Artículo 95. Adquisición de edificios en construcción."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-138",
+      "Artículo 138. Verificación de las condiciones de explot"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-4",
+      "Artículo 4. Formas de violencia machista."
     ]
   ],
   "estipulados": [
@@ -147683,6 +147761,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-95",
       "Artículo 95. Niveles de actuación."
+    ],
+    [
+      "BOE-A-2008-11588",
+      "title2",
+      "art-11",
+      "Artículo 11. Departamentos."
+    ],
+    [
+      "BOE-A-2008-3180",
+      "title2",
+      "art-10",
+      "Artículo 10. Estructura."
     ]
   ],
   "estimarse": [
@@ -151147,6 +151237,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-90",
       "Artículo 90. Servicio de centro de día."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-60",
+      "Artículo 60. Organización de la extinción."
     ]
   ],
   "estimar": [
@@ -158575,6 +158671,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-14",
       "Artículo 14. Modificación de los artículos 1, 2 y 3 de "
+    ],
+    [
+      "BOE-A-2008-11588",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "estandolo": [
@@ -160237,6 +160339,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-11",
       "Artículo 11. Tramitación del planeamiento."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de la violencia machista."
     ]
   ],
   "estacionamientos": [
@@ -170833,6 +170941,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-127",
       "Artículo 127. La atención educativa en los centros de r"
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title3",
+      "art-18",
+      "Artículo 18. Asistencia en el ámbito de la enseñanza."
+    ],
+    [
+      "BOE-A-2008-10058",
+      "title4",
+      "art-12",
+      "Artículo 12. Fines."
     ]
   ],
   "especificidades": [
@@ -179571,6 +179691,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-4",
       "Artículo 4. Concepto de colección museográfica permanen"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-63",
+      "Artículo 63. Uso común especial."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-94",
+      "Artículo 94. Adquisición de inmuebles o derechos sobre "
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-105",
+      "Artículo 105. Arrendamiento de inmuebles."
     ]
   ],
   "estimulen": [
@@ -182375,6 +182513,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title10",
       "art-158",
       "Artículo 158. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-12318",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "especificarse": [
@@ -186481,6 +186625,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title8",
       "art-92",
       "Artículo 92. Peligro de movimientos de ladera y desliza"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-55",
+      "Artículo 55. Proyectos de restauración hidrológico-fore"
     ]
   ],
   "estuario": [
@@ -187465,6 +187615,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de monte."
     ]
   ],
   "estribo": [
@@ -188103,6 +188259,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de monte."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de monte."
     ]
   ],
   "estadio": [
@@ -188689,6 +188851,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-22",
+      "Artículo 22. Contenidos y publicidad con relación a la "
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-23",
+      "Artículo 23. Tratamiento de la información."
     ]
   ],
   "especifican": [
@@ -189869,6 +190043,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-55",
       "Artículo 55. Ejercicio de la actividad comercial."
+    ],
+    [
+      "BOE-A-2008-15147",
+      "title1",
+      "articulo-segundo-modificacion-parcial-de-la-ley-16-1999-de-2",
+      "Artículo segundo. Modificación parcial de la Ley 16/199"
     ]
   ],
   "estacionado": [
@@ -191463,6 +191643,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-40",
       "Artículo 40. Notificación de enfermedades y procesos pa"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-38",
+      "Artículo 38. Disposiciones generales."
     ]
   ],
   "espontaneo": [
@@ -195169,6 +195355,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-121",
       "Artículo 121. Las necesidades educativas del alumnado."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-38",
+      "Artículo 38. Turismo joven."
     ]
   ],
   "esfuercen": [
@@ -195907,6 +196099,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-17",
       "Artículo 17. Instrumentos para facilitar el uso de los "
+    ],
+    [
+      "BOE-A-2008-10055",
+      "title1",
+      "art-7",
+      "Artículo 7. Presidencia y vicepresidencia."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-36",
+      "Artículo 36. Residencias públicas."
     ]
   ],
   "estimulantes": [
@@ -196691,6 +196895,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-12",
       "Artículo 12. Derecho a la información epidemiológica."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-11",
+      "Artículo 11. Protección."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-46",
+      "Artículo 46. Infracciones muy graves."
     ]
   ],
   "escapes": [
@@ -200053,6 +200269,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-92",
       "Artículo 92. Modificación de la Ley 17/1990."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title5",
+      "art-61",
+      "Artículo 61. Planificación del patrimonio cultural."
     ]
   ],
   "escolarizarse": [
@@ -200371,6 +200593,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación parcial de la Ley 15/2001, de "
+    ],
+    [
+      "BOE-A-2008-12493",
+      "title2",
+      "art-12",
+      "Artículo 12. Obligaciones de los titulares."
     ]
   ],
   "escolariza": [
@@ -201029,6 +201257,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-12",
       "Artículo 12. Régimen horario del alumbrado exterior."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title1",
+      "art-3",
+      "Artículo 3. Bienes de interés cultural."
     ]
   ],
   "estudiados": [
@@ -201235,6 +201469,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-33",
       "Artículo 33. Fomento de energías renovables (B)."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title1",
+      "art-3",
+      "Artículo 3. Bienes de interés cultural."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title4",
+      "art-54",
+      "Artículo 54. Patrimonio arqueológico y paleontológico."
     ]
   ],
   "espirituales": [
@@ -201817,6 +202063,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-65",
       "Artículo 65. Imagen de las mujeres y de los hombres."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title3",
+      "art-37",
+      "Artículo 37. Igualdad de oportunidades en el marco de l"
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title3",
+      "art-38",
+      "Artículo 38. Erradicación del uso sexista del lenguaje "
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title5",
+      "art-59",
+      "Artículo 59. Infracciones leves."
     ]
   ],
   "estigmatizantes": [
@@ -202409,6 +202673,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-7",
       "Artículo 7. Responsables del perro de asistencia."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-4",
+      "Artículo 4. Formas de violencia machista."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de la violencia machista."
     ]
   ],
   "espaciamiento": [
@@ -206049,6 +206325,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-47",
       "Artículo 47. Modalidades."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "escayola": [
@@ -206427,6 +206709,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title7",
       "art-63",
       "Artículo 63. Objetivos generales. Dinamización y desest"
+    ],
+    [
+      "BOE-A-2008-12584",
+      "title4",
+      "art-20",
+      "Artículo 20. Registro de Centros e Instituciones de inv"
     ]
   ],
   "escalona": [
@@ -209123,6 +209411,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-51",
       "Artículo 51. UGP Montaña de Palencia (O)."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de monte."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-58",
+      "Artículo 58. Prevención."
     ]
   ],
   "esperan": [
@@ -209221,6 +209521,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-57",
       "Artículo 57. Evaluación, calidad y excelencia."
+    ],
+    [
+      "BOE-A-2008-13683",
+      "title1",
+      "art-10",
+      "Artículo 10. Memoria de actividades."
     ]
   ],
   "estimarlo": [
@@ -210816,6 +211122,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
     ],
     [
       "BOE-A-2017-2424",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-12492",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -213005,6 +213317,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-11",
       "Artículo 11. Límites a la autonomía financiera en los i"
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title2",
+      "art-17",
+      "Artículo 17. Obligaciones contables, fiscales y patrimo"
     ]
   ],
   "escorada": [
@@ -213767,6 +214085,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-9",
+      "Artículo 9. Principios y deberes en el ejercicio profes"
     ]
   ],
   "esponjas": [
@@ -217567,6 +217891,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-51",
       "Artículo 51. Otorgamiento del consentimiento por repres"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de la violencia machista."
     ]
   ],
   "estacionados": [
@@ -218239,6 +218569,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title9",
       "art-67",
       "Artículo 67. Objetivos y obligaciones."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-32",
+      "Artículo 32. Obligaciones de los servicios de informaci"
     ]
   ],
   "estrechar": [
@@ -218289,6 +218625,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2008-11588",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines."
     ]
   ],
   "estimulan": [
@@ -221541,6 +221883,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-58",
+      "Artículo 58. Prevención."
     ]
   ],
   "estuarinos": [
@@ -221871,6 +222219,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-47",
       "Artículo 47. Modalidades."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-48",
+      "Artículo 48. Ayudas escolares."
+    ],
+    [
+      "BOE-A-2008-8847",
+      "title1",
+      "art-5",
+      "Artículo 5. Acreditaciones de formación académico-profe"
     ]
   ],
   "estivella": [
@@ -226145,6 +226505,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-39",
+      "Artículo 39. Supervisión administrativa de los aprovech"
     ]
   ],
   "escalable": [
@@ -227265,6 +227631,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-9",
       "Artículo 9. Características del censo de víctimas y per"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de la violencia machista."
     ]
   ],
   "estafa": [
@@ -231211,6 +231583,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-5",
       "Artículo 5. Accesos a la finca Planícia."
+    ],
+    [
+      "BOE-A-2008-9686",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificaciones del ámbito de algunas áreas "
     ]
   ],
   "eskoriatza": [
@@ -231325,6 +231703,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-108",
       "Artículo 108. Unidad mínima de cultivo y forestal."
+    ],
+    [
+      "BOE-A-2008-9686",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificaciones del ámbito de algunas áreas "
     ]
   ],
   "esplugues": [
@@ -231615,6 +231999,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "esqueje": [
@@ -233613,6 +234003,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "estratigrafico": [
@@ -233743,6 +234139,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-94",
       "Artículo 94. Prohibiciones."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-9",
+      "Artículo 9. Zonas de repoblación marina."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title3",
+      "art-62",
+      "Artículo 62. Medidas reglamentarias."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title5",
+      "art-81",
+      "Artículo 81. Comercialización y transformación de los p"
     ]
   ],
   "escolarizara": [
@@ -234007,6 +234421,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-8",
       "Artículo 8. Del aprendizaje en la Enseñanza Reglada."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-19",
+      "Artículo 19. Salud."
     ]
   ],
   "estigmatizadas": [
@@ -236387,6 +236807,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-49",
       "Artículo 49. Intervenciones arqueológicas y paleontológ"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title4",
+      "art-55",
+      "Artículo 55. Clasificación de actuaciones arqueológicas"
     ]
   ],
   "estadias": [
@@ -236989,6 +237415,14 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ]
+  ],
+  "escapistas": [
+    [
+      "BOE-A-2008-11793",
+      "title4",
+      "art-18",
+      "Artículo 18."
     ]
   ]
 };

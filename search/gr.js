@@ -13377,6 +13377,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-8",
       "Artículo 8. Atribuciones del Consejo Metropolitano."
+    ],
+    [
+      "BOE-A-2008-14194",
+      "title5",
+      "art-41",
+      "Artículo 41. Facultades del personal inspector."
     ]
   ],
   "grabacion": [
@@ -19859,6 +19865,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-76",
       "Artículo 76. Calificación de las sanciones."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title7",
+      "art-81",
+      "Artículo 81. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title7",
+      "art-87",
+      "Artículo 87. Importe de las multas."
     ]
   ],
   "gravedad": [
@@ -21351,6 +21369,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title14",
       "art-130",
       "Artículo 130. Concurrencia de responsabilidades."
+    ],
+    [
+      "BOE-A-2008-16664",
+      "title1",
+      "art-6",
+      "Artículo 6. Bases reguladoras de la concesión de subven"
     ]
   ],
   "graduaran": [
@@ -22199,6 +22223,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-55",
       "Artículo 55. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2008-12493",
+      "title2",
+      "art-30",
+      "Artículo 30. Gradación de las sanciones."
     ]
   ],
   "grandes": [
@@ -34411,6 +34441,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-32",
       "Artículo 32. Extinción de servidumbres o redención de g"
+    ],
+    [
+      "BOE-A-2008-11793",
+      "title3",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "graven": [
@@ -38525,6 +38561,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-5",
       "Artículo 5. Prerrogativas, competencias y potestades de"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title2",
+      "art-14",
+      "Artículo 14. Requisitos para gravar bienes o derechos p"
     ]
   ],
   "gravimetrica": [
@@ -39273,6 +39315,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-16",
       "Artículo 16. Objetivos medioambientales para las aguas "
+    ],
+    [
+      "BOE-A-2008-10058",
+      "title5",
+      "art-18",
+      "Artículo 18. Normas específicas."
     ]
   ],
   "granjas": [
@@ -40055,6 +40103,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title8",
       "art-86",
       "Artículo 86. Infracciones graves y sus sanciones."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-58",
+      "Artículo 58. Prevención."
     ]
   ],
   "gravan": [
@@ -40315,6 +40369,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-27",
       "Artículo 27. Información para la venta en primera trans"
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-17",
+      "Artículo 17. Vivienda."
     ]
   ],
   "grad": [
@@ -45899,6 +45959,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4. Actividades de las empresas de alquiler de "
+    ],
+    [
+      "BOE-A-2008-12493",
+      "title2",
+      "art-30",
+      "Artículo 30. Gradación de las sanciones."
     ]
   ],
   "grifos": [
@@ -46633,6 +46699,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-36",
       "Artículo 36. Prestaciones de servicio."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title4",
+      "art-48",
+      "Artículo 48. Dispositivos de atención urgente, de acogi"
     ]
   ],
   "grupaje": [

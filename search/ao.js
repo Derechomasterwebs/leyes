@@ -131,6 +131,12 @@ window.BOE_SEARCH_SHARDS["ao"] = {
       "title3",
       "art-12",
       "Artículo 12. La Administración de la Comunidad Autónoma"
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
     ]
   ],
   "aotds": [

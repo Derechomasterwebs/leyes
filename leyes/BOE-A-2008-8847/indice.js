@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2008-8847 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2008-8847"] = {
+  "idBoe": "BOE-A-2008-8847",
+  "titulo": "Ley 2/2008, de 17 de abril, del Sistema Valenciano de Títulos y Acreditaciones de Educación Superior.",
+  "rango": "Ley",
+  "ambito": "Autonómico",
+  "fechaDisposicion": "20080417",
+  "fechaPublicacion": "20080522",
+  "fechaVigencia": "20080425",
+  "fechaActualizacionBoe": "20251219T114536Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es-vc/l/2008/04/17/2",
+  "actualizadoLocal": "2026-12-06",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Objeto de la ley.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-8847/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. El Sistema Valenciano de Títulos y Acreditaciones de Educación Superior.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-8847/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Validez de los títulos y diplomas propios de las universidades, reconocidos por la Generalitat.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-8847/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Homologación de títulos con contenido equivalente a otros títulos oficiales expedidos por universidades extranjeras.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-8847/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Acreditaciones de formación académico-profesional de diseño personal.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-8847/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Certificaciones emitidas por Institutos de Investigación e Institutos Tecnológicos.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-8847/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

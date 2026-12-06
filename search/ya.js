@@ -1311,6 +1311,12 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title2",
       "art-18",
       "Artículo 18. Financiación."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title7",
+      "art-71",
+      "Artículo 71. Sujetos responsables."
     ]
   ],
   "yacente": [
@@ -1945,6 +1951,12 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title3",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title4",
+      "art-55",
+      "Artículo 55. Clasificación de actuaciones arqueológicas"
     ]
   ],
   "yacijas": [

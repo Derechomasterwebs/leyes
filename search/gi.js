@@ -1401,6 +1401,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title4",
       "art-79",
       "Artículo 79. Sociedad de la información y del conocimie"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-73",
+      "Artículo 73. Etnia gitana."
     ]
   ],
   "gire": [
@@ -1785,6 +1791,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2008-3309",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación relativa al procedimiento de t"
     ]
   ],
   "girada": [
@@ -1861,6 +1873,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2008-3309",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación relativa al procedimiento de t"
     ]
   ],
   "gigajulios": [
@@ -2745,6 +2763,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-4",
       "Artículo 4. Derechos de las personas cooperantes."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-4",
+      "Artículo 4. Formas de violencia machista."
     ]
   ],
   "ginecologicos": [
@@ -3593,6 +3617,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title5",
       "art-49",
       "Artículo 49. Inclusión social."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-73",
+      "Artículo 73. Etnia gitana."
     ]
   ],
   "gipuzkoa": [
@@ -4087,6 +4117,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title5",
       "art-42",
       "Artículo 42. Registro de Instalaciones Deportivas de la"
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-4",
+      "Artículo 4. Los animadores o monitores deportivos profe"
     ]
   ],
   "gimnasia": [

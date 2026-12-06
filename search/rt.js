@@ -405,6 +405,12 @@ window.BOE_SEARCH_SHARDS["rt"] = {
       "title2",
       "art-17",
       "Artículo 17. Estatuto personal."
+    ],
+    [
+      "BOE-A-2008-11793",
+      "title2",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "rtc": [

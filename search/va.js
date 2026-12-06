@@ -16013,6 +16013,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-14",
       "Artículo 14. Rejas y sistemas de protección de canales "
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-38",
+      "Artículo 38. Instalaciones en bienes inmuebles de inter"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-43",
+      "Artículo 43. Instalaciones en los conjuntos históricos,"
     ]
   ],
   "valores": [
@@ -32465,6 +32477,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-79",
       "Artículo 79. Personal del CICYTEX."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-31",
+      "Artículo 31. Fuerzas y cuerpos de seguridad."
     ]
   ],
   "variar": [
@@ -41169,6 +41187,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Sede."
+    ],
+    [
+      "BOE-A-2008-11590",
+      "title1",
+      "art-1",
+      "Artículo 1. Reconocimiento de la Universitat Internacio"
+    ],
+    [
+      "BOE-A-2008-11590",
+      "title1",
+      "art-2",
+      "Artículo 2. Enseñanzas y organización."
     ]
   ],
   "valenciana": [
@@ -46407,6 +46437,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-12",
+      "Artículo 12. Coeducación."
     ]
   ],
   "vacacional": [
@@ -48275,6 +48311,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2008-17894",
+      "title2",
+      "art-16",
+      "Artículo 16. Fomento y financiación."
     ]
   ],
   "vacios": [
@@ -60039,6 +60081,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title8",
       "art-81",
       "Artículo 81. Condiciones de las estaciones de viajeros."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-40",
+      "Artículo 40. Autorización de intervenciones sobre biene"
     ]
   ],
   "vale": [
@@ -68297,6 +68345,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title12",
       "art-126",
       "Artículo 126. Sistema registral forestal de Galicia."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de monte."
     ]
   ],
   "vaqueros": [
@@ -69749,6 +69803,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-108",
       "Artículo 108. Unidad mínima de cultivo y forestal."
+    ],
+    [
+      "BOE-A-2008-9686",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificaciones del ámbito de algunas áreas "
     ]
   ],
   "valencina": [
@@ -71403,6 +71463,14 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "valencian": [
+    [
+      "BOE-A-2008-11590",
+      "title1",
+      "art-1",
+      "Artículo 1. Reconocimiento de la Universitat Internacio"
     ]
   ]
 };

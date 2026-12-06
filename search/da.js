@@ -7249,6 +7249,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-9",
       "Artículo 9. Reparación por daños materiales."
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title1",
+      "art-3",
+      "Artículo 3. Caracteres de las indemnizaciones, ayudas y"
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title2",
+      "art-8",
+      "Artículo 8. Contenido de las indemnizaciones y reparaci"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "dato": [
@@ -11741,6 +11759,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-64",
       "Artículo 64. Procedimiento y resolución."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title2",
+      "art-29",
+      "Artículo 29. Procedimiento de investigación."
     ]
   ],
   "dada": [
@@ -13295,6 +13319,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-68",
       "Artículo 68. Responsabilidad patrimonial por daños prod"
+    ],
+    [
+      "BOE-A-2008-14194",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "danza": [
@@ -14795,6 +14825,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-18",
       "Artículo 18. Derecho a la información."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-68",
+      "Artículo 68. Lucha y control."
     ]
   ],
   "dados": [
@@ -16239,6 +16275,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-6",
       "Artículo 6. Competencias de las Entidades Locales de Na"
+    ],
+    [
+      "BOE-A-2008-11589",
+      "title2",
+      "art-10",
+      "Artículo 10. La secretaria o secretario."
     ]
   ],
   "dacion": [
@@ -17917,6 +17959,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-39",
       "Artículo 39. Infracciones."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-117",
+      "Artículo 117. Infracciones graves."
     ]
   ],
   "danando": [
@@ -20053,6 +20101,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-24",
       "Artículo 24. Alojamiento provisional."
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title2",
+      "art-11",
+      "Artículo 11. Daños en las viviendas de las personas fís"
     ]
   ],
   "danado": [
@@ -20379,6 +20433,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-124",
       "Artículo 124. Obligación de restauración del monte daña"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title7",
+      "art-81",
+      "Artículo 81. Calificación de las infracciones."
     ]
   ],
   "damasquinados": [
@@ -20647,6 +20707,30 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-38",
       "Artículo 38. Instrumentos de ordenación forestal."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title2",
+      "art-21",
+      "Artículo 21. Montes protectores y montes singulares de "
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-31",
+      "Artículo 31. Instrumentos de gestión forestal sostenibl"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-40",
+      "Artículo 40. Planes de aprovechamiento."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title7",
+      "art-80",
+      "Artículo 80. Tipificación de las infracciones."
     ]
   ],
   "dades": [
@@ -21609,6 +21693,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-16",
       "Artículo 16. Daños en establecimientos industriales y c"
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title3",
+      "art-20",
+      "Artículo 20. Ayudas en el ámbito del empleo."
     ]
   ],
   "dactilologico": [
@@ -21983,6 +22073,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-18",
       "Artículo 18. Salud en el trabajo."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-4",
+      "Artículo 4. Formas de violencia machista."
     ]
   ],
   "damnificado": [
@@ -23185,6 +23281,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-30",
       "Artículo 30."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title2",
+      "art-21",
+      "Artículo 21. Montes protectores y montes singulares de "
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-31",
+      "Artículo 31. Instrumentos de gestión forestal sostenibl"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-33",
+      "Artículo 33. Gestión de los montes catalogados, montes "
     ]
   ],
   "daciones": [

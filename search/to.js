@@ -9775,6 +9775,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-99",
       "Artículo 99. Otros recursos de atención a la infancia y"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios orientadores en las intervencion"
     ]
   ],
   "toma": [
@@ -14657,6 +14663,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title8",
       "art-77",
       "Artículo 77. Consejo Asesor."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de la violencia machista."
     ]
   ],
   "totalitarismos": [
@@ -16731,6 +16743,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-21",
       "Artículo 21. Deber de secreto."
+    ],
+    [
+      "BOE-A-2008-10055",
+      "title1",
+      "art-8",
+      "Artículo 8. Funcionamiento del Plenario."
     ]
   ],
   "tomadora": [
@@ -25921,6 +25939,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title14",
       "art-137",
       "Artículo 137. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-117",
+      "Artículo 117. Infracciones graves."
     ]
   ],
   "toxicidad": [
@@ -28915,6 +28939,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-48",
       "Artículo 48. Faltas graves."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-27",
+      "Artículo 27. Actuaciones de sensibilización y formación"
     ]
   ],
   "torre": [
@@ -29463,6 +29493,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "totalizaran": [
@@ -30469,6 +30505,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-15",
       "Artículo 15. Actuaciones en el ámbito judicial."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones de información y sensibilizació"
     ]
   ],
   "toledo": [
@@ -30797,6 +30839,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title7",
       "art-74-ter",
       "Artículo 74 ter. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title5",
+      "art-90",
+      "Artículo 90. Limitaciones y prohibiciones."
     ]
   ],
   "tonos": [
@@ -32047,6 +32095,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-335",
       "Artículo 335 (1)."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-27",
+      "Artículo 27. Útiles de pesca."
     ]
   ],
   "totalizandolas": [
@@ -36247,6 +36301,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-81",
       "Artículo 81. Situaciones e indicadores de riesgo."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de la violencia machista."
     ]
   ],
   "tomelloso": [

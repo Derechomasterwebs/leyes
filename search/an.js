@@ -18151,6 +18151,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-10",
       "Artículo 10. Contenido de los instrumentos de ordenació"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-46",
+      "Artículo 46. Cambio de uso forestal."
     ]
   ],
   "animo": [
@@ -26939,6 +26945,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-79",
       "Artículo 79. Registro de adopciones."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title7",
+      "art-96",
+      "Artículo 96. Registro Regional de Infractores."
     ]
   ],
   "anuncio": [
@@ -36977,6 +36989,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Tramitación de la solicitud."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-36",
+      "Artículo 36. Documentación aneja a la solicitud."
     ]
   ],
   "analogica": [
@@ -50427,6 +50445,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios de actuación de la Administració"
+    ],
+    [
+      "BOE-A-2008-16664",
+      "title3",
+      "art-38",
+      "Artículo 38. Pagos anticipados en las subvenciones nomi"
     ]
   ],
   "anticipado": [
@@ -62441,6 +62465,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-6",
       "Artículo 6. Derechos y obligaciones de los organizadore"
+    ],
+    [
+      "BOE-A-2008-16664",
+      "title2",
+      "art-16",
+      "Artículo 16. Convocatoria de subvenciones."
     ]
   ],
   "antecedente": [
@@ -63495,6 +63525,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-26",
       "Artículo 26. Reglas de la evaluación ex post."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-68",
+      "Artículo 68. Mundo rural."
     ]
   ],
   "anualizado": [
@@ -67419,6 +67455,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-45",
       "Artículo 45. Protección ante la victimización secundari"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones de información y sensibilizació"
     ]
   ],
   "anticonceptivos": [
@@ -67505,6 +67547,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-61",
       "Artículo 61. Políticas de salud."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-4",
+      "Artículo 4. Formas de violencia machista."
     ]
   ],
   "anadiran": [
@@ -68397,6 +68445,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-26",
       "Artículo 26. Contenido de la historia clínica."
+    ],
+    [
+      "BOE-A-2008-10330",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "anadira": [
@@ -72671,6 +72725,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-36",
       "Artículo 36. Transmisión."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-124",
+      "Artículo 124. Cesiones gratuitas de propiedad de bienes"
     ]
   ],
   "andalucia": [
@@ -78987,6 +79047,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-12",
       "Artículo 12. Funciones del Observatorio."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title3",
+      "art-17",
+      "Artículo 17. Servicios de empleo."
     ]
   ],
   "anticipen": [
@@ -82207,6 +82273,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-40",
       "Artículo 40. Concesiones demaniales."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-68",
+      "Artículo 68. Resolución de autorización o concesión dem"
     ]
   ],
   "ancianos": [
@@ -82599,6 +82671,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2008-8846",
+      "title4",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "anonimizar": [
@@ -91897,6 +91975,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto y funciones de los museos y colecc"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title5",
+      "art-61",
+      "Artículo 61. Planificación del patrimonio cultural."
     ]
   ],
   "antenas": [
@@ -92289,6 +92373,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-6",
       "Artículo 6. Coubicación y uso compartido de las infraes"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-38",
+      "Artículo 38. Instalaciones en bienes inmuebles de inter"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-43",
+      "Artículo 43. Instalaciones en los conjuntos históricos,"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title7",
+      "art-73",
+      "Artículo 73. Infracciones leves."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title7",
+      "art-74",
+      "Artículo 74. Infracciones graves."
     ]
   ],
   "anilla": [
@@ -94091,6 +94199,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos para su concesión."
+    ],
+    [
+      "BOE-A-2009-701",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title1",
+      "art-3",
+      "Artículo 3. Información y promoción."
     ]
   ],
   "andaluza": [
@@ -96927,6 +97053,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-5",
       "Artículo 5. Derechos y obligaciones de los espectadores"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-115",
+      "Artículo 115. Enajenación directa."
     ]
   ],
   "anada": [
@@ -97037,6 +97169,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-16",
       "Artículo 16. Fines y funciones de los órganos de gestió"
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-21",
+      "Artículo 21. Fines y funciones de los órganos de gestió"
     ]
   ],
   "anonimos": [
@@ -98021,6 +98159,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-51",
       "Artículo 51. Infracciones leves."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-27",
+      "Artículo 27. Útiles de pesca."
     ]
   ],
   "anticiclicos": [
@@ -98495,6 +98639,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-23-bis",
       "Artículo 23 bis. Artes."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-18",
+      "Artículo 18. Artes de pesca."
     ]
   ],
   "anclaje": [
@@ -98999,6 +99149,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-11",
       "Artículo 11. Competencias del Instituto Aragonés de la "
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-4",
+      "Artículo 4. Los animadores o monitores deportivos profe"
     ]
   ],
   "antartico": [
@@ -101647,6 +101803,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-45",
       "Artículo 45. Perspectiva de género en el Sistema Sanita"
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-19",
+      "Artículo 19. Salud."
     ]
   ],
   "analitos": [
@@ -105899,6 +106061,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-6",
       "Artículo 6. Administración de radiofármacos."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title2",
+      "art-17",
+      "Artículo 17. Contenido del Inventario del Patrimonio."
     ]
   ],
   "analizador": [
@@ -106387,6 +106555,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-81",
       "Artículo 81. Símbolo distintivo."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title4",
+      "art-66",
+      "Artículo 66. Principios generales de la identificación."
     ]
   ],
   "anularen": [
@@ -107813,6 +107987,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title14",
       "art-157",
       "Artículo 157. Destino de los productos y bienes incauta"
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-106",
+      "Artículo 106. De los bienes aprehendidos, incautados y "
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-113",
+      "Artículo 113. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-117",
+      "Artículo 117. Infracciones graves."
     ]
   ],
   "antequera": [
@@ -108537,6 +108729,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-108",
       "Artículo 108. Unidad mínima de cultivo y forestal."
+    ],
+    [
+      "BOE-A-2008-9686",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificaciones del ámbito de algunas áreas "
     ]
   ],
   "anchuelo": [
@@ -109059,6 +109257,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-37",
       "Artículo 37. Consejería competente en materia de protec"
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-8",
+      "Artículo 8. Caracterización de cada nivel de protección"
     ]
   ],
   "antenupciales": [
@@ -109123,6 +109327,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-7",
       "Artículo 7. Principios informadores."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-23",
+      "Artículo 23. Tratamiento de la información."
     ]
   ],
   "androcentrista": [
@@ -109855,6 +110065,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-55",
       "Artículo 55. Marca de Excelencia en Igualdad."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-12",
+      "Artículo 12. Coeducación."
     ]
   ],
   "anularlo": [
@@ -111073,6 +111289,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title11",
       "art-97",
       "Artículo 97. Medidas previas."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-19",
+      "Artículo 19. De las capturas."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-106",
+      "Artículo 106. De los bienes aprehendidos, incautados y "
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-113",
+      "Artículo 113. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-119",
+      "Artículo 119. Sanciones accesorias."
     ]
   ],
   "antitiroideos": [
@@ -111141,6 +111381,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-41",
       "Artículo 41. Información en instalaciones deportivas."
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-4",
+      "Artículo 4. Los animadores o monitores deportivos profe"
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-7",
+      "Artículo 7. Reserva de denominaciones."
     ]
   ],
   "antepasados": [
@@ -111499,6 +111751,28 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-24",
       "Artículo 24. Forma y contenido de las solicitudes de di"
+    ]
+  ],
+  "antifouling": [
+    [
+      "BOE-A-2008-12492",
+      "title5",
+      "art-90",
+      "Artículo 90. Limitaciones y prohibiciones."
+    ]
+  ],
+  "animadora": [
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-4",
+      "Artículo 4. Los animadores o monitores deportivos profe"
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-7",
+      "Artículo 7. Reserva de denominaciones."
     ]
   ]
 };

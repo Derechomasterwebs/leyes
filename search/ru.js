@@ -6863,6 +6863,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-11",
       "Artículo 11. Tramitación del planeamiento."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-35",
+      "Artículo 35. Declaración de ruina de bienes inmuebles d"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-36",
+      "Artículo 36. Demolición de bienes de interés cultural."
     ]
   ],
   "ruptura": [
@@ -12555,6 +12567,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-18",
       "Artículo 18. Financiación."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-115",
+      "Artículo 115. Enajenación directa."
     ]
   ],
   "ruinas": [
@@ -12877,6 +12895,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-72",
       "Artículo 72. Obligación."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title2",
+      "art-16",
+      "Artículo 16. Obligación de formar Inventario."
     ]
   ],
   "ruidos": [
@@ -13965,6 +13989,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title4",
+      "art-55",
+      "Artículo 55. Clasificación de actuaciones arqueológicas"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title4",
+      "art-56",
+      "Artículo 56. Autorización de actuaciones arqueológicas "
     ]
   ],
   "ruralidad": [
@@ -16377,6 +16413,14 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen de protección, uso y gestión."
+    ]
+  ],
+  "rul": [
+    [
+      "BOE-A-2008-9686",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificaciones del ámbito de algunas áreas "
     ]
   ]
 };

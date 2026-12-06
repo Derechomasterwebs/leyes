@@ -55293,6 +55293,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-19",
       "Artículo 19. La aplicación de los objetivos ambientales"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-124",
+      "Artículo 124. Cesiones gratuitas de propiedad de bienes"
     ]
   ],
   "exigido": [
@@ -57597,6 +57603,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title14",
       "art-138",
       "Artículo 138. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-27",
+      "Artículo 27. Útiles de pesca."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-114",
+      "Artículo 114. Infracciones muy graves."
     ]
   ],
   "externos": [
@@ -74259,6 +74277,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-49",
       "Artículo 49. Supuestos de concesión."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-63",
+      "Artículo 63. Mantenimiento y restauración del carácter "
     ]
   ],
   "examinar": [
@@ -78445,6 +78469,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title9",
       "art-54",
       "Artículo 54. Guardas de Pesca."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-106",
+      "Artículo 106. De los bienes aprehendidos, incautados y "
     ]
   ],
   "extracto": [
@@ -112379,6 +112409,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-17",
       "Artículo 17. Inicio del procedimiento de evaluación amb"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title4",
+      "art-76-bis",
+      "Artículo 76 bis. Responsabilidad de las administracione"
     ]
   ],
   "excedencia": [
@@ -117585,6 +117621,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-124",
       "Artículo 124. Régimen de prestación del trabajo."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title3",
+      "art-23",
+      "Artículo 23. Conciliación de la vida laboral, familiar "
     ]
   ],
   "externalizaciones": [
@@ -136799,6 +136841,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-5",
       "Artículo 5. Programa anual de fiscalización."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-33",
+      "Artículo 33. Identificación de las situaciones de viole"
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-12",
+      "Artículo 12. Vinos de mesa con derecho a la mención «vi"
     ]
   ],
   "excepcionado": [
@@ -139021,6 +139075,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-102",
+      "Artículo 102. Adquisición de bienes por reducción de ca"
     ]
   ],
   "excluido": [
@@ -140129,6 +140189,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-38",
       "Artículo 38. Capacidad técnica y responsabilidad del au"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title7",
+      "art-168",
+      "Artículo 168. Tutela funcional de las sociedades mercan"
     ]
   ],
   "extingue": [
@@ -145393,6 +145459,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title8",
       "art-34",
       "Artículo 34. Instrumentos para la Internacionalización."
+    ],
+    [
+      "BOE-A-2008-11588",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "exenta": [
@@ -155391,6 +155463,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidad."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-51",
+      "Artículo 51. Minas y canteras."
     ]
   ],
   "expropiaciones": [
@@ -161241,6 +161319,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-8",
       "Artículo 8. Documentos públicos y privados."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title2",
+      "art-15",
+      "Artículo 15. Transacción y arbitraje."
     ]
   ],
   "expedirse": [
@@ -163745,6 +163829,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-45",
       "Artículo 45. Obligación de restitución."
+    ],
+    [
+      "BOE-A-2008-20584",
+      "title2",
+      "art-12",
+      "Artículo 12. Del Consejo Rector."
     ]
   ],
   "externalizacion": [
@@ -171797,6 +171887,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-6",
       "Artículo 6. Derecho a la información asistencial."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-12",
+      "Artículo 12. Coeducación."
     ]
   ],
   "excesos": [
@@ -178569,6 +178665,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-65",
       "Artículo 65. Concesiones experimentales."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title5",
+      "art-84",
+      "Artículo 84. Ejercicio de la actividad."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title5",
+      "art-86",
+      "Artículo 86. Resolución."
     ]
   ],
   "explotar": [
@@ -180337,6 +180445,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-29",
       "Artículo 29. Clasificación de las zonas de explotación "
+    ],
+    [
+      "BOE-A-2008-14194",
+      "title4",
+      "art-27",
+      "Artículo 27. Obligaciones de los operadores."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title5",
+      "art-86",
+      "Artículo 86. Resolución."
     ]
   ],
   "exima": [
@@ -187417,6 +187537,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-105",
+      "Artículo 105. Arrendamiento de inmuebles."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-115",
+      "Artículo 115. Enajenación directa."
     ]
   ],
   "externalidades": [
@@ -187821,6 +187953,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-104-bis",
       "Artículo 104 bis. Promoción de los servicios ecosistémi"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title6",
+      "art-78",
+      "Artículo 78. Incentivos por las externalidades ambienta"
     ]
   ],
   "excluirla": [
@@ -188205,6 +188343,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title12",
       "art-56",
       "Artículo 56. Infracciones leves."
+    ],
+    [
+      "BOE-A-2008-11588",
+      "title2",
+      "art-8",
+      "Artículo 8. Consejo de dirección."
     ]
   ],
   "examinen": [
@@ -189601,6 +189745,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-7",
       "Artículo 7. De los itinerarios peatonales."
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title3",
+      "art-42",
+      "Artículo 42. Competencia y estructura."
     ]
   ],
   "extendiendose": [
@@ -194001,6 +194151,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-56",
       "Artículo 56. Principios generales."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title2",
+      "art-8",
+      "Artículo 8. Régimen de usos en el dominio público fores"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-64",
+      "Artículo 64. Uso privativo."
     ]
   ],
   "expresiva": [
@@ -196565,6 +196727,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-8",
       "Artículo 8. Clasificación de las zonas de producción."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title4",
+      "art-54",
+      "Artículo 54. Patrimonio arqueológico y paleontológico."
     ]
   ],
   "excluiran": [
@@ -197371,6 +197539,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-12",
       "Artículo 12. Representación equilibrada de los órganos "
+    ],
+    [
+      "BOE-A-2008-3180",
+      "title2",
+      "art-13",
+      "Artículo 13. El Consejo Rector."
     ]
   ],
   "expidieron": [
@@ -203565,6 +203739,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-28",
       "Artículo 28. Condiciones acústicas."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-121",
+      "Artículo 121. Permuta de bienes y derechos."
     ]
   ],
   "exacciones": [
@@ -212009,6 +212189,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-5",
       "Artículo 5. Voluntariedad."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title4",
+      "art-40",
+      "Artículo 40. Formas y manifestaciones de violencia mach"
     ]
   ],
   "exonerara": [
@@ -216791,6 +216977,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-181",
       "Artículo 181. Constitución de servidumbres."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title1",
+      "art-10",
+      "Artículo 10. Expropiación."
     ]
   ],
   "extracontractuales": [
@@ -220691,6 +220883,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-81",
       "Artículo 81. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-44",
+      "Artículo 44. Planes especiales, u otro instrumento de p"
     ]
   ],
   "extravagantes": [
@@ -228921,6 +229119,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-8",
       "Artículo 8. Accesibilidad."
+    ],
+    [
+      "BOE-A-2008-16664",
+      "title2",
+      "art-25",
+      "Artículo 25. Propuesta de resolución."
+    ],
+    [
+      "BOE-A-2008-12490",
+      "title4",
+      "art-15",
+      "Artículo 15. Declaración de bienes y derechos patrimoni"
     ]
   ],
   "explicaciones": [
@@ -231437,6 +231647,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-39",
       "Artículo 39. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-41",
+      "Artículo 41. Medidas cautelares."
     ]
   ],
   "expresan": [
@@ -232165,6 +232381,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-21",
       "Artículo 21. Adopción de acuerdos del Consejo."
+    ],
+    [
+      "BOE-A-2008-17894",
+      "title2",
+      "art-13",
+      "Artículo 13. Criterios de participación."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title5",
+      "art-145",
+      "Artículo 145. Consejo Gestor de Edificios Administrativ"
     ]
   ],
   "explosion": [
@@ -241571,6 +241799,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-9",
       "Artículo 9. Principios de fomento y colaboración."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title7",
+      "art-162",
+      "Artículo 162. Fondos propios de la Comunidad Autónoma."
     ]
   ],
   "exactor": [
@@ -245377,6 +245611,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-90",
       "Artículo 90. Uso del fuego."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title4",
+      "art-58",
+      "Artículo 58. Obligación de comunicación y entrega de ha"
     ]
   ],
   "exponiendose": [
@@ -251069,6 +251309,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2008-12493",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos de los titulares."
     ]
   ],
   "extremadamente": [
@@ -253401,6 +253647,24 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen del suelo rústico."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title4",
+      "art-54",
+      "Artículo 54. Patrimonio arqueológico y paleontológico."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title4",
+      "art-55",
+      "Artículo 55. Clasificación de actuaciones arqueológicas"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title4",
+      "art-58",
+      "Artículo 58. Obligación de comunicación y entrega de ha"
     ]
   ],
   "expropiatorio": [
@@ -255871,6 +256135,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-49",
       "Artículo 49. Prevención de la discriminación por razón "
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title4",
+      "art-76-ter",
+      "Artículo 76 ter. Responsabilidad de las administracione"
     ]
   ],
   "exigente": [
@@ -258325,6 +258595,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-25",
       "Artículo 25. Zona de afección."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-71",
+      "Artículo 71. Reservas demaniales."
     ]
   ],
   "exteriormente": [
@@ -259469,6 +259745,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-7",
       "Artículo 7. Colecciones museográficas."
+    ],
+    [
+      "BOE-A-2008-15147",
+      "title1",
+      "articulo-segundo-modificacion-parcial-de-la-ley-16-1999-de-2",
+      "Artículo segundo. Modificación parcial de la Ley 16/199"
     ]
   ],
   "extensivos": [
@@ -259651,6 +259933,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-22",
       "Artículo 22. Cotos Privados de Caza."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-72",
+      "Artículo 72. Virus de la inmunodeficiencia humana."
     ]
   ],
   "extracoste": [
@@ -262535,6 +262823,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-113",
       "Artículo 113. Incorporación a la docencia en centros pú"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-124",
+      "Artículo 124. Cesiones gratuitas de propiedad de bienes"
     ]
   ],
   "expoliado": [
@@ -265763,6 +266057,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-84",
       "Artículo 84. Obligaciones."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-68",
+      "Artículo 68. Lucha y control."
     ]
   ],
   "extrapolar": [
@@ -266583,6 +266883,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-48",
       "Artículo 48. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-50",
+      "Artículo 50. Graduación de las sanciones."
     ]
   ],
   "excursion": [
@@ -268411,6 +268717,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title8",
       "art-84",
       "Artículo 84. Establecimiento de estaciones de transport"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-134",
+      "Artículo 134. Criterio de rentabilidad."
     ]
   ],
   "explanadas": [
@@ -269075,6 +269387,42 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title14",
       "art-137",
       "Artículo 137. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-18",
+      "Artículo 18. Artes de pesca."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-21",
+      "Artículo 21. Definición."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-24",
+      "Artículo 24. Concepto."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title7",
+      "art-98",
+      "Artículo 98. Objetivos."
     ]
   ],
   "extracomunitarios": [
@@ -269405,6 +269753,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-24",
       "Artículo 24. Expropiación forzosa de bienes y derechos."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title5",
+      "art-86",
+      "Artículo 86. Resolución."
     ]
   ],
   "expropiante": [
@@ -270675,6 +271029,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-14194",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "exhibidores": [
@@ -271311,6 +271671,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title8",
       "art-105",
       "Artículo 105. Promoción."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title4",
+      "art-69",
+      "Artículo 69. Fomento de la transformación."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title4",
+      "art-70",
+      "Artículo 70. Promoción de los productos pesqueros."
     ]
   ],
   "exploratorias": [
@@ -271913,6 +272285,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-11",
       "Artículo 11. Excepciones y modulación de los criterios."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-124",
+      "Artículo 124. Cesiones gratuitas de propiedad de bienes"
     ]
   ],
   "excombatientes": [
@@ -272333,6 +272711,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-16",
       "Artículo 16. Cambios de adscripción por reestructuració"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-53",
+      "Artículo 53. Procedimiento para la mutación."
     ]
   ],
   "exigiesen": [
@@ -278181,6 +278565,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-47",
       "Artículo 47. Tratados y acuerdos internacionales."
+    ],
+    [
+      "BOE-A-2008-11793",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2008-11793",
+      "title2",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "extremeno": [
@@ -280363,6 +280759,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-47",
       "Artículo 47. Campaña informativa."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-38",
+      "Artículo 38. Instalaciones en bienes inmuebles de inter"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-43",
+      "Artículo 43. Instalaciones en los conjuntos históricos,"
     ]
   ],
   "excreciones": [
@@ -282643,6 +283051,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-25",
       "Artículo 25. Supuestos de exención de los procedimiento"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title4",
+      "art-55",
+      "Artículo 55. Clasificación de actuaciones arqueológicas"
     ]
   ],
   "exii": [
@@ -283911,6 +284325,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-4",
       "Artículo 4. Dignidad."
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title5",
+      "art-23",
+      "Artículo 23. Memoria de las víctimas."
     ]
   ],
   "exterminio": [
@@ -284209,6 +284629,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-77",
       "Artículo 77. Enajenación por adjudicación directa."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-115",
+      "Artículo 115. Enajenación directa."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-116",
+      "Artículo 116. Enajenaciones a colindantes."
     ]
   ],
   "expolio": [
@@ -286631,6 +287063,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title14",
       "art-136",
       "Artículo 136. Infracciones leves."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-112",
+      "Artículo 112. Infracciones leves."
     ]
   ],
   "expectante": [
@@ -287213,6 +287651,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-22",
       "Artículo 22. Obligaciones de las entidades titulares de"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-135",
+      "Artículo 135. Explotación por medio de organismo públic"
     ]
   ],
   "exhibiendo": [
@@ -290041,6 +290485,24 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-6",
       "Artículo 6. Actuaciones de interés general."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title3",
+      "art-36",
+      "Artículo 36. Concepto."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title4",
+      "art-69",
+      "Artículo 69. Fomento de la transformación."
     ]
   ],
   "exageradas": [

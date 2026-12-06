@@ -17839,6 +17839,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-51",
       "Artículo 51. Inspección."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-45",
+      "Artículo 45. Infracciones graves."
     ]
   ],
   "numericas": [
@@ -18185,6 +18191,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-120",
       "Artículo 120. Reserva a favor de los hijos del cónyuge "
+    ],
+    [
+      "BOE-A-2008-3309",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificaciones relativas a las reducciones "
     ]
   ],
   "nuestro": [
@@ -26493,6 +26505,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2008-12584",
+      "title4",
+      "art-24",
+      "Artículo 24. Formación."
     ]
   ],
   "numeraciones": [
@@ -27697,6 +27715,72 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-5",
       "Artículo 5. Relaciones con la administración."
+    ],
+    [
+      "BOE-A-2008-13686",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2008-13686",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2008-13686",
+      "title1",
+      "art-3",
+      "Articulo 3. Fines y funciones."
+    ],
+    [
+      "BOE-A-2008-13686",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito Personal."
+    ],
+    [
+      "BOE-A-2008-13686",
+      "title1",
+      "art-6",
+      "Artículo 6. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2008-2989",
+      "title1",
+      "art-1",
+      "Artículo 1. Constitución y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2008-2989",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2008-2989",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2008-2989",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligatoriedad de la colegiación."
+    ],
+    [
+      "BOE-A-2008-2989",
+      "title1",
+      "art-5",
+      "Artículo 5. Normativa reguladora."
+    ],
+    [
+      "BOE-A-2008-2989",
+      "title1",
+      "art-6",
+      "Artículo 6. Relaciones con la Administración."
     ]
   ],
   "nutrir": [
@@ -28427,6 +28511,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2008-13686",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito Personal."
     ]
   ],
   "nutriendose": [

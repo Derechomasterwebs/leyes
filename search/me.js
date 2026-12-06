@@ -3067,6 +3067,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-13",
       "Artículo 13. Máquinas y sistemas de juego y permisos de"
+    ],
+    [
+      "BOE-A-2008-14194",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "media": [
@@ -41905,6 +41911,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-4",
       "Artículo 4. Modalidades de venta local."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-4",
+      "Artículo 4. Formas de violencia machista."
     ]
   ],
   "mensajes": [
@@ -44013,6 +44025,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-114",
       "Artículo 114. Objeto y contenido."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-15",
+      "Artículo 15. Formación y capacitación del profesorado."
     ]
   ],
   "memorias": [
@@ -45775,6 +45793,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title1",
+      "art-4",
+      "Artículo 4. Bienes catalogados por su relevancia cultur"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title1",
+      "art-5",
+      "Artículo 5. Bienes inventariados."
     ]
   ],
   "mediacion": [
@@ -56015,6 +56045,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-56",
       "Artículo 56. Servicios de la Administración y concesion"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-38",
+      "Artículo 38. Disposiciones generales."
     ]
   ],
   "mesas": [
@@ -66087,6 +66123,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title1",
+      "art-4",
+      "Artículo 4. Aumento artificial de la graduación alcohól"
     ]
   ],
   "meteorologia": [
@@ -71749,6 +71791,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-53",
       "Artículo 53. Infracciones."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title2",
+      "art-30",
+      "Artículo 30. Otras normas de la investigación."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-64",
+      "Artículo 64. Uso privativo."
     ]
   ],
   "meramente": [
@@ -77033,6 +77087,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-50",
       "Artículo 50. Pruebas analíticas."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title5",
+      "art-61",
+      "Artículo 61. Planificación del patrimonio cultural."
     ]
   ],
   "mediando": [
@@ -77665,6 +77725,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-28",
       "Artículo 28. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title5",
+      "art-67",
+      "Artículo 67. Sanciones."
     ]
   ],
   "mencionar": [
@@ -82989,6 +83055,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-21",
       "Artículo 21. Catálogo de juegos de azar autorizados en "
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title4",
+      "art-55",
+      "Artículo 55. Clasificación de actuaciones arqueológicas"
     ]
   ],
   "mentalmente": [
@@ -85795,6 +85867,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-41",
       "Artículo 41. Personas especialmente protegidas."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones de información y sensibilizació"
     ]
   ],
   "mezclados": [
@@ -86735,6 +86813,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-42",
       "Artículo 42. Definición de los aprovechamientos foresta"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de monte."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-38",
+      "Artículo 38. Disposiciones generales."
     ]
   ],
   "metodologica": [
@@ -88529,6 +88619,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-5",
       "Artículo 5. Soportes y formas de difusión."
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title1",
+      "art-7",
+      "Artículo 7. Utilización de las nuevas tecnologías de la"
     ]
   ],
   "mencione": [
@@ -88711,6 +88807,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-9",
       "Artículo 9. Reutilización de la información pública."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias de las Administraciones."
     ]
   ],
   "mediare": [
@@ -90111,6 +90213,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-9",
       "Artículo 9. Grupos de familias de especial consideració"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "mensualidad": [
@@ -93323,6 +93431,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-74",
       "Artículo 74. Requisitos para la creación de entidades l"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-38",
+      "Artículo 38. Instalaciones en bienes inmuebles de inter"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-43",
+      "Artículo 43. Instalaciones en los conjuntos históricos,"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title7",
+      "art-73",
+      "Artículo 73. Infracciones leves."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title7",
+      "art-74",
+      "Artículo 74. Infracciones graves."
     ]
   ],
   "merman": [
@@ -94895,6 +95027,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-5",
       "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-38",
+      "Artículo 38. Instalaciones en bienes inmuebles de inter"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-43",
+      "Artículo 43. Instalaciones en los conjuntos históricos,"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-70",
+      "Artículo 70. Extinción."
     ]
   ],
   "medioambiente": [
@@ -97639,6 +97789,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-12",
       "Artículo 12. Cooperación técnica y científica."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title2",
+      "art-11",
+      "Artículo 11. Cooperación técnica."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2008-11588",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines."
     ]
   ],
   "mejoraran": [
@@ -99265,6 +99433,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-39",
       "Artículo 39. Planificación general."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title1",
+      "art-6",
+      "Artículo 6. Prioridades."
     ]
   ],
   "mediatica": [
@@ -107207,6 +107381,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-10",
       "Artículo 10. Lenguaje no sexista e imagen pública en me"
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title2",
+      "art-16",
+      "Artículo 16. Obligaciones documentales."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title3",
+      "art-38",
+      "Artículo 38. Erradicación del uso sexista del lenguaje "
     ]
   ],
   "menoscabara": [
@@ -108903,6 +109089,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-85",
       "Artículo 85. Infrautilización del suelo agrario."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
     ]
   ],
   "mezclaran": [
@@ -115267,6 +115459,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title1",
+      "art-3",
+      "Artículo 3. Información y promoción."
     ]
   ],
   "medallones": [
@@ -117687,6 +117885,36 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Sede."
+    ],
+    [
+      "BOE-A-2008-10058",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación, naturaleza, adscripción y sede."
+    ],
+    [
+      "BOE-A-2008-10058",
+      "title2",
+      "art-5",
+      "Artículo 5. Creación, naturaleza, adscripción y sede."
+    ],
+    [
+      "BOE-A-2008-10058",
+      "title3",
+      "art-8",
+      "Artículo 8. Creación, naturaleza, adscripción y sede."
+    ],
+    [
+      "BOE-A-2008-10058",
+      "title4",
+      "art-11",
+      "Artículo 11. Creación, naturaleza, adscripción y sede."
+    ],
+    [
+      "BOE-A-2008-10058",
+      "title5",
+      "art-15",
+      "Artículo 15. Creación, naturaleza, adscripción y sede."
     ]
   ],
   "medina": [
@@ -118287,6 +118515,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-4",
       "Artículo 4. Dignidad."
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title5",
+      "art-27",
+      "Artículo 27. Acción popular."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-4",
+      "Artículo 4. Formas de violencia machista."
     ]
   ],
   "mercadotecnia": [
@@ -123737,6 +123977,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-15",
       "Artículo 15. Duración."
+    ],
+    [
+      "BOE-A-2008-11589",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "mezquitas": [

@@ -3267,6 +3267,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "militar": [
@@ -16071,6 +16077,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-25",
       "Artículo 25. Acciones informativas y de sensibilización"
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title1",
+      "art-7",
+      "Artículo 7. Prioridades geográficas."
     ]
   ],
   "migratoria": [
@@ -16367,6 +16379,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-22",
       "Artículo 22. Desarrollo del principio de interseccional"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios orientadores en las intervencion"
     ]
   ],
   "migratorios": [
@@ -35171,6 +35189,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-6",
       "Artículo 6. Prioridades sectoriales."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title1",
+      "art-8",
+      "Artículo 8. Prioridades sectoriales."
+    ],
+    [
+      "BOE-A-2008-11793",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "microfilmes": [
@@ -35917,6 +35947,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Optimización de los recursos públicos en lo"
+    ],
+    [
+      "BOE-A-2008-20584",
+      "title3",
+      "art-25",
+      "Artículo 25. Recursos económicos."
     ]
   ],
   "milesimas": [
@@ -47295,6 +47331,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-15",
       "Artículo 15. Composición, estructura y funcionamiento d"
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-20",
+      "Artículo 20. Estructura y funcionamiento."
     ]
   ],
   "minorando": [
@@ -48771,6 +48813,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-48",
       "Artículo 48. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-50",
+      "Artículo 50. Graduación de las sanciones."
     ]
   ],
   "mililitros": [
@@ -53213,6 +53261,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito y extensión del control."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title3",
+      "art-35",
+      "Artículo 35. Mujer y cultura."
     ]
   ],
   "mida": [
@@ -54095,6 +54149,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-19",
       "Artículo 19. Medios de radiodifusión y televisión."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title7",
+      "art-160",
+      "Artículo 160. Delimitación del sector público de la Com"
     ]
   ],
   "minimizaran": [
@@ -54543,6 +54603,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-78",
       "Artículo 78. Proporcionalidad y duración."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-68",
+      "Artículo 68. Lucha y control."
     ]
   ],
   "mimeticas": [
@@ -54617,6 +54683,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-28",
       "Artículo 28. Criterios de intervención en bienes inmueb"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-40",
+      "Artículo 40. Autorización de intervenciones sobre biene"
     ]
   ],
   "mitades": [
@@ -55645,6 +55717,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-92",
       "Artículo 92. Actuaciones de sensibilización, prevención"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones de información y sensibilizació"
     ]
   ],
   "minera": [
@@ -57227,6 +57305,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-20",
       "Artículo 20. Microcréditos."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title2",
+      "art-12",
+      "Artículo 12. Cooperación económica y financiera."
     ]
   ],
   "midan": [
@@ -62757,6 +62841,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos del Fondo y principios que lo ins"
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title1",
+      "art-6",
+      "Artículo 6. Prioridades."
     ]
   ],
   "miranda": [
@@ -63103,6 +63193,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-17",
+      "Artículo 17. Vinos de pagos."
     ]
   ],
   "minimum": [
@@ -64957,6 +65053,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-7",
       "Artículo 7. Juventud y educación."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-4",
+      "Artículo 4. Formas de violencia machista."
     ]
   ],
   "mios": [
@@ -65131,6 +65233,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-68",
       "Artículo 68. Contenidos sexistas difundidos a través de"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-22",
+      "Artículo 22. Contenidos y publicidad con relación a la "
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title4",
+      "art-76-ter",
+      "Artículo 76 ter. Responsabilidad de las administracione"
     ]
   ],
   "microscopica": [
@@ -66143,6 +66257,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-74",
       "Artículo 74. Especializaciones."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-38",
+      "Artículo 38. Disposiciones generales."
     ]
   ],
   "microfinanciacion": [
@@ -66431,6 +66551,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-11",
       "Artículo 11. Del lenguaje."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title4",
+      "art-42",
+      "Artículo 42. Concepto."
     ]
   ],
   "miseria": [
@@ -67211,6 +67337,14 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-4",
       "Artículo 4. Agentes."
+    ]
+  ],
+  "mitjana": [
+    [
+      "BOE-A-2008-9686",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificaciones del ámbito de algunas áreas "
     ]
   ]
 };

@@ -703,6 +703,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-9",
       "Artículo 9. Colaboración y cooperación entre empresas d"
+    ],
+    [
+      "BOE-A-2008-14194",
+      "title4",
+      "art-26",
+      "Artículo 26. Régimen de prestación de los servicios de "
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-5",
+      "Artículo 5. Principios generales."
     ]
   ],
   "lecho": [
@@ -1101,6 +1113,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-11",
       "Artículo 11. Cuota tributaria y tipo de gravamen."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "les": [
@@ -17679,6 +17697,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-33",
       "Artículo 33. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-5",
+      "Artículo 5. Los entrenadores profesionales."
     ]
   ],
   "legitimados": [
@@ -28169,6 +28193,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title11",
       "art-27",
       "Artículo 27. Revisión de oficio."
+    ],
+    [
+      "BOE-A-2008-20584",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2008-16664",
+      "title4",
+      "art-50",
+      "Artículo 50. Exigencia del reintegro."
     ]
   ],
   "legados": [
@@ -29295,6 +29331,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-10",
       "Artículo 10. Acciones de ordenación y fomento."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title7",
+      "art-168",
+      "Artículo 168. Tutela funcional de las sociedades mercan"
     ]
   ],
   "lenguas": [
@@ -31833,6 +31875,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-8",
       "Artículo 8. Cese y designación de sustitutos."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title2",
+      "art-11",
+      "Artículo 11. Planes de Igualdad de Oportunidades entre "
+    ],
+    [
+      "BOE-A-2008-11793",
+      "title2",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "legitimos": [
@@ -36025,6 +36079,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-36",
       "Artículo 36. Transmisión."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-41",
+      "Artículo 41. Medidas cautelares."
     ]
   ],
   "levantarse": [
@@ -36555,6 +36615,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title11",
       "art-99",
       "Artículo 99. Medidas cautelares en el procedimiento san"
+    ],
+    [
+      "BOE-A-2008-16664",
+      "title3",
+      "art-40",
+      "Artículo 40. Retención de pagos."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title3",
+      "art-41",
+      "Artículo 41. Medidas cautelares."
     ]
   ],
   "levantandose": [
@@ -36955,6 +37027,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-10",
       "Artículo 10. Usos permitidos en el área de encinares ca"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de monte."
     ]
   ],
   "legitimado": [
@@ -38087,6 +38165,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-22",
       "Artículo 22. Infracciones."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-11",
+      "Artículo 11. Protección."
     ]
   ],
   "legumbres": [
@@ -43775,6 +43859,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-17",
       "Artículo 17. Personal del Servicio Jurídico Central del"
+    ],
+    [
+      "BOE-A-2008-3180",
+      "title5",
+      "art-29",
+      "Artículo 29. Asesoramiento jurídico y representación y "
     ]
   ],
   "leera": [
@@ -45245,6 +45335,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-65",
       "Artículo 65. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de la violencia machista."
     ]
   ],
   "legitime": [
@@ -46997,6 +47093,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-29",
       "Artículo 29. Principios generales."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-26",
+      "Artículo 26. Deporte."
     ]
   ],
   "lesionan": [
@@ -49015,6 +49117,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-28",
       "Artículo 28. Actas de la Inspección del Juego."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title7",
+      "art-82",
+      "Artículo 82. Medidas cautelares."
     ]
   ],
   "legatarios": [
@@ -52853,6 +52961,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-28",
       "Artículo 28. Infracciones del mediador o la mediadora."
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title2",
+      "art-17",
+      "Artículo 17. Obligaciones contables, fiscales y patrimo"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title2",
+      "art-42",
+      "Artículo 42. Colaboración de los empleados públicos."
     ]
   ],
   "lento": [
@@ -53495,6 +53615,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-10",
       "Artículo 10. Daños en las viviendas."
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title2",
+      "art-11",
+      "Artículo 11. Daños en las viviendas de las personas fís"
     ]
   ],
   "legitiman": [
@@ -56189,6 +56315,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-88",
       "Artículo 88. Planificación para la prevención y defensa"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-38",
+      "Artículo 38. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-39",
+      "Artículo 39. Supervisión administrativa de los aprovech"
     ]
   ],
   "lenosas": [
@@ -56311,6 +56449,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de monte."
     ]
   ],
   "legibles": [
@@ -57047,6 +57191,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-25",
       "Artículo 25. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2008-11588",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "lecto": [
@@ -57693,6 +57843,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-18",
       "Artículo 18. Modificación de la Ley 10/1998, de 9 de ju"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-48",
+      "Artículo 48. Comercio de bienes muebles de interés cult"
     ]
   ],
   "lex": [
@@ -58387,6 +58543,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-42",
       "Artículo 42. Ejercicio de la actividad de inspección."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title5",
+      "art-89",
+      "Artículo 89. Inicio de la actividad."
     ]
   ],
   "leader": [
@@ -59201,6 +59363,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-39",
+      "Artículo 39. Supervisión administrativa de los aprovech"
     ]
   ],
   "ley38": [
@@ -60557,6 +60725,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto y formas de violencia de género."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title4",
+      "art-40",
+      "Artículo 40. Formas y manifestaciones de violencia mach"
     ]
   ],
   "letristas": [
@@ -61097,6 +61271,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto y formas de violencia de género."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title4",
+      "art-40",
+      "Artículo 40. Formas y manifestaciones de violencia mach"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title2",
+      "art-30",
+      "Artículo 30. Otras normas de la investigación."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de la violencia machista."
     ]
   ],
   "lema": [
@@ -62833,6 +63025,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-62",
       "Artículo 62. Títulos administrativos habilitantes."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title2",
+      "art-39",
+      "Artículo 39. Potestad de desahucio administrativo."
     ]
   ],
   "legionaria": [
@@ -63109,6 +63307,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-36",
       "Artículo 36. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-68",
+      "Artículo 68. Mundo rural."
     ]
   ],
   "lera": [
@@ -66039,6 +66243,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-8",
       "Artículo 8. Cese, suspensión y suplencia de las vocales"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-47",
+      "Artículo 47. Prestación económica única por daños y sec"
     ]
   ],
   "letizia": [
@@ -66167,6 +66377,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-106",
       "Artículo 106. Entrada en vigor de normas reglamentarias"
+    ],
+    [
+      "BOE-A-2008-2990",
+      "title1",
+      "art-5",
+      "Artículo 5. Normativa reguladora."
     ]
   ],
   "leg": [

@@ -6903,6 +6903,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-23",
       "Artículo 23. Acceso a los servicios sociales."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title1",
+      "art-8",
+      "Artículo 8. Competencias."
     ]
   ],
   "sector": [
@@ -33387,6 +33393,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-39",
       "Artículo 39. Modificación del capítulo I del título XXI"
+    ],
+    [
+      "BOE-A-2008-10055",
+      "title1",
+      "art-11",
+      "Artículo 11. Cese."
     ]
   ],
   "sexies": [
@@ -39295,6 +39307,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-1",
       "Artículo 1. Texto Refundido de las disposiciones dictad"
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-14",
+      "Artículo 14. Vinos de calidad con indicación geográfica"
     ]
   ],
   "separar": [
@@ -40185,6 +40203,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-11",
       "Artículo 11. El presidente o presidenta y los vicepresi"
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title3",
+      "art-36",
+      "Artículo 36. Competencias."
     ]
   ],
   "semana": [
@@ -49985,6 +50009,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-14",
       "Artículo 14. Transportes de viajeros por carretera."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title3",
+      "art-56",
+      "Artículo 56. Lugares de desembarque y descarga."
     ]
   ],
   "secundarias": [
@@ -50811,6 +50841,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2008-12490",
+      "title3",
+      "art-7",
+      "Artículo 7. Acciones formativas."
     ]
   ],
   "septiembre": [
@@ -61899,6 +61935,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-16",
       "Artículo 16. Descripción."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title5",
+      "art-85",
+      "Artículo 85. Tramitación de concesiones y autorizacione"
     ]
   ],
   "sesgos": [
@@ -65149,6 +65191,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-11",
       "Artículo 11. Derechos, deberes e incompatibilidades."
+    ],
+    [
+      "BOE-A-2008-10207",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "seriamente": [
@@ -86521,6 +86569,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-56",
       "Artículo 56. Separación voluntaria."
+    ],
+    [
+      "BOE-A-2008-16664",
+      "title2",
+      "art-22",
+      "Artículo 22. Órgano instructor."
     ]
   ],
   "separase": [
@@ -98007,6 +98061,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-19",
       "Artículo 19. Asistencia psicosocial de secuelas."
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title1",
+      "art-6",
+      "Artículo 6. Solicitudes."
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title3",
+      "art-15",
+      "Artículo 15. Asistencia psicosocial por secuelas."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-47",
+      "Artículo 47. Prestación económica única por daños y sec"
     ]
   ],
   "sensorial": [
@@ -110163,6 +110235,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-78",
       "Artículo 78. Selección de las personas adoptantes y pro"
+    ],
+    [
+      "BOE-A-2008-11588",
+      "title3",
+      "art-14",
+      "Artículo 14. Procedimientos de selección."
     ]
   ],
   "seguidos": [
@@ -112491,6 +112569,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title4",
+      "art-55",
+      "Artículo 55. Clasificación de actuaciones arqueológicas"
     ]
   ],
   "seleccionadas": [
@@ -114067,6 +114151,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-21",
       "Artículo 21. Declaración de zonas de gran afluencia tur"
+    ],
+    [
+      "BOE-A-2008-3309",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificaciones relativas a las reducciones "
+    ],
+    [
+      "BOE-A-2008-3309",
+      "title2",
+      "art-13",
+      "Artículo 13. Modificación de la Tasa 27 por acreditació"
     ]
   ],
   "secuestro": [
@@ -120723,6 +120819,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-1",
       "Artículo 1. Hecho imponible."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-31",
+      "Artículo 31. Instrumentos de gestión forestal sostenibl"
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-11",
+      "Artículo 11. Protección."
     ]
   ],
   "selladas": [
@@ -121129,6 +121237,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-35",
       "Artículo 35. Renta."
+    ],
+    [
+      "BOE-A-2008-12493",
+      "title3",
+      "art-38",
+      "Artículo 38. Duración de los proyectos."
     ]
   ],
   "servi": [
@@ -122947,6 +123061,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-25",
       "Artículo 25. Otras contingencias."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-52-bis",
+      "Artículo 52 bis. Gastos de sepelio, traslado o repatria"
     ]
   ],
   "sedicion": [
@@ -126731,6 +126851,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-141",
       "Artículo 141. Garantías especiales."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title2",
+      "art-20",
+      "Artículo 20. Registros de montes protectores y de monte"
     ]
   ],
   "seleccionaran": [
@@ -130939,6 +131065,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-45",
       "Artículo 45. Sector forestal."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-62",
+      "Artículo 62. Zonas de alto riesgo de incendio."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title5",
+      "art-72",
+      "Artículo 72. Formación y divulgación forestal."
     ]
   ],
   "seittsa": [
@@ -133387,6 +133525,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-22",
       "Artículo 22. Publicidad."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-17",
+      "Artículo 17. Ámbito de la enseñanza universitaria."
     ]
   ],
   "sedentarismo": [
@@ -134623,6 +134767,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-15",
       "Artículo 15. Objetivos generales de la Administración."
+    ],
+    [
+      "BOE-A-2008-11793",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "sepa": [
@@ -134847,6 +134997,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-22",
       "Artículo 22. Régimen de personal."
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-9",
+      "Artículo 9. Principios y deberes en el ejercicio profes"
     ]
   ],
   "sesf": [
@@ -139011,6 +139167,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-20",
       "Artículo 20. Funciones de la Junta Técnico-Asistencial."
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title2",
+      "art-22",
+      "Artículo 22. Derechos de las personas asociadas."
     ]
   ],
   "sentenciar": [
@@ -139867,6 +140029,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-9",
       "Artículo 9. Actuación del Servicio Técnico de Vehículos"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-91",
+      "Artículo 91. Herencias, legados y donaciones."
     ]
   ],
   "senal": [
@@ -142303,6 +142471,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-9",
       "Artículo 9. Pliegos de recogida de firmas."
+    ],
+    [
+      "BOE-A-2008-3309",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación relativa a los requisitos de a"
     ]
   ],
   "sectorizado": [
@@ -144415,6 +144589,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title14",
       "art-137",
       "Artículo 137. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-68",
+      "Artículo 68. Lucha y control."
     ]
   ],
   "seleccionador": [
@@ -145867,6 +146047,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-56",
       "Artículo 56. Derecho al embarazo y la maternidad."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-19",
+      "Artículo 19. Salud."
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-9",
+      "Artículo 9. Principios y deberes en el ejercicio profes"
     ]
   ],
   "seriado": [
@@ -147141,6 +147333,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title8",
       "art-132",
       "Artículo 132. Proyecto educativo."
+    ],
+    [
+      "BOE-A-2008-11793",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "semipresenciales": [
@@ -152479,6 +152677,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title9",
       "art-132",
       "Artículo 132. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-117",
+      "Artículo 117. Infracciones graves."
     ]
   ],
   "semipelagico": [
@@ -152638,6 +152842,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
     ],
     [
       "BOE-A-2014-8899",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-14194",
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
@@ -154327,6 +154537,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-51",
       "Artículo 51. Infracciones leves."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-38",
+      "Artículo 38. Instalaciones en bienes inmuebles de inter"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-43",
+      "Artículo 43. Instalaciones en los conjuntos históricos,"
     ]
   ],
   "sedimentacion": [
@@ -157087,6 +157309,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-44",
       "Artículo 44. Advertencia previa."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title2",
+      "art-38",
+      "Artículo 38. Procedimiento de recuperación posesoria."
     ]
   ],
   "sena": [
@@ -157915,6 +158143,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-6",
       "Artículo 6. Principios de conducta individual."
+    ],
+    [
+      "BOE-A-2008-10207",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "serral": [
@@ -159567,6 +159801,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios orientadores en las intervencion"
     ]
   ],
   "seroconversion": [
@@ -160575,6 +160821,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-45",
       "Artículo 45. Concepto."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-44",
+      "Artículo 44. Acceso público a los montes."
     ]
   ],
   "semiequipadas": [
@@ -162053,6 +162305,48 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-103-bis",
       "Artículo 103 bis. Entidades Selvícolas de Colaboración."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-33",
+      "Artículo 33. Gestión de los montes catalogados, montes "
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-55",
+      "Artículo 55. Proyectos de restauración hidrológico-fore"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-58",
+      "Artículo 58. Prevención."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-62",
+      "Artículo 62. Zonas de alto riesgo de incendio."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-67",
+      "Artículo 67. Planificación y prevención."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-68",
+      "Artículo 68. Lucha y control."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title6",
+      "art-78",
+      "Artículo 78. Incentivos por las externalidades ambienta"
     ]
   ],
   "selecta": [
@@ -165351,6 +165645,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title14",
       "art-137",
       "Artículo 137. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-27",
+      "Artículo 27. Útiles de pesca."
     ]
   ],
   "sensor": [
@@ -166609,6 +166909,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-53",
+      "Artículo 53. Competencias."
     ]
   ],
   "sent": [
@@ -167317,6 +167623,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-7",
       "Artículo 7. Apoyo y protección a colectivos vulnerables"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-4",
+      "Artículo 4. Formas de violencia machista."
     ]
   ],
   "selenio": [
@@ -167351,6 +167663,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title8",
       "art-176",
       "Artículo 176. Modificación del anexo 2 de la Ley 4/1998"
+    ],
+    [
+      "BOE-A-2008-9686",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificaciones del ámbito de algunas áreas "
     ]
   ],
   "sensoras": [
@@ -168795,6 +169113,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-5",
       "Artículo 5. Formas y manifestaciones de la violencia de"
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title4",
+      "art-40",
+      "Artículo 40. Formas y manifestaciones de violencia mach"
     ]
   ],
   "sesgadas": [
@@ -169759,6 +170083,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-19",
       "Artículo 19. Cooperación con la Unión Europea."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title2",
+      "art-15",
+      "Artículo 15. Cooperación Internacional."
     ]
   ],
   "separandolo": [
@@ -170287,6 +170617,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-4",
       "Artículo 4. Dotaciones iniciales y financiación de los "
+    ],
+    [
+      "BOE-A-2008-12584",
+      "title2",
+      "art-14",
+      "Artículo 14. El Sistema Regional de Ciencia, Tecnología"
+    ],
+    [
+      "BOE-A-2008-12584",
+      "title4",
+      "art-33",
+      "Artículo 33. Observatorio Regional de Ciencia y Tecnolo"
     ]
   ],
   "semiintensiva": [
@@ -170621,6 +170963,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-62",
       "Artículo 62. Plan de formación."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-72",
+      "Artículo 72. Virus de la inmunodeficiencia humana."
     ]
   ],
   "semicerradas": [
@@ -170672,6 +171020,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
   "semitratado": [
     [
       "BOE-A-2014-8899",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-14194",
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
@@ -171011,6 +171365,32 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-49",
       "Artículo 49. Supuestos de concesión."
+    ]
+  ],
+  "sepad": [
+    [
+      "BOE-A-2008-10058",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación, naturaleza, adscripción y sede."
+    ],
+    [
+      "BOE-A-2008-10058",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines y funciones."
+    ],
+    [
+      "BOE-A-2008-10058",
+      "title1",
+      "art-3",
+      "Artículo 3. Órganos."
+    ],
+    [
+      "BOE-A-2008-10058",
+      "title1",
+      "art-4",
+      "Artículo 4. Otras normas específicas del régimen jurídi"
     ]
   ]
 };

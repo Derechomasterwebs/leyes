@@ -16949,6 +16949,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title6",
       "art-39",
       "Artículo 39. Procedimiento."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title5",
+      "art-70",
+      "Artículo 70. Procedimiento."
+    ],
+    [
+      "BOE-A-2008-12493",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos de los titulares."
     ]
   ],
   "tudela": [
@@ -17757,6 +17769,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title8",
       "art-87",
       "Artículo 87. Infracciones muy graves y sus sanciones."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title4",
+      "art-48",
+      "Artículo 48. Dispositivos de atención urgente, de acogi"
+    ],
+    [
+      "BOE-A-2008-12493",
+      "title2",
+      "art-8",
+      "Artículo 8. Unidad de convivencia."
     ]
   ],
   "turistico": [
@@ -21981,6 +22005,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-95",
       "Artículo 95. Dificultades específicas y actuaciones en "
+    ],
+    [
+      "BOE-A-2008-12490",
+      "title4",
+      "art-17",
+      "Artículo 17. Participaciones en sociedades contratistas"
     ]
   ],
   "tutelando": [
@@ -24767,6 +24797,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title7",
       "art-101",
       "Artículo 101. Modificación del artículo 3 de la Ley 25/"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-126",
+      "Artículo 126. Cesiones gratuitas de bienes muebles."
     ]
   ],
   "tutelante": [
@@ -25689,6 +25725,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-28",
       "Artículo 28. Voto por correo."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title7",
+      "art-168",
+      "Artículo 168. Tutela funcional de las sociedades mercan"
     ]
   ],
   "turbinas": [
@@ -26377,6 +26419,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title8",
       "art-133",
       "Artículo 133. Proyecto curricular."
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title6",
+      "art-28",
+      "Artículo 28. Educación para la paz y la convivencia."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-38",
+      "Artículo 38. Derecho al empleo y la formación ocupacion"
     ]
   ],
   "tutoras": [
@@ -29879,6 +29933,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-57",
       "Artículo 57. Determinaciones en suelo rústico."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title7",
+      "art-168",
+      "Artículo 168. Tutela funcional de las sociedades mercan"
     ]
   ],
   "tuberculina": [
@@ -31003,6 +31063,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-27",
       "Artículo 27. Definición."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-21",
+      "Artículo 21. Definición."
     ]
   ],
   "tubuladura": [
@@ -31659,6 +31725,22 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "tuent": [
+    [
+      "BOE-A-2008-9686",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificaciones del ámbito de algunas áreas "
+    ]
+  ],
+  "tutorar": [
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-3",
+      "Artículo 3. Los profesores de educación física."
     ]
   ]
 };

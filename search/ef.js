@@ -12591,6 +12591,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-4",
       "Artículo 4. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-75",
+      "Artículo 75. Mutilaciones genitales femeninas."
     ]
   ],
   "efectuara": [
@@ -23341,6 +23347,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-114",
       "Artículo 114. Liquidación."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-102",
+      "Artículo 102. Adquisición de bienes por reducción de ca"
     ]
   ],
   "efectuarla": [
@@ -23991,6 +24003,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-21",
       "Artículo 21. Formas de provisión de las prestaciones de"
+    ],
+    [
+      "BOE-A-2008-16664",
+      "title2",
+      "art-25",
+      "Artículo 25. Propuesta de resolución."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-92",
+      "Artículo 92. Cesiones administrativas."
     ]
   ],
   "eficazmente": [

@@ -22545,6 +22545,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-25",
       "Artículo 25. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2008-11588",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "crueldad": [
@@ -29841,6 +29847,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-27",
       "Artículo 27. Criterios de prestación de la asistencia."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "criminalidad": [
@@ -30889,6 +30901,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-6",
       "Artículo 6. Proclamación de los senadores."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title5",
+      "art-60",
+      "Artículo 60. Facultades de inspección."
     ]
   ],
   "creaciones": [
@@ -31281,6 +31299,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-28",
       "Artículo 28. Modificación del artículo 2 de la Ley 2/19"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title1",
+      "art-3",
+      "Artículo 3. Bienes de interés cultural."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-21",
+      "Artículo 21. Cultura."
     ]
   ],
   "creibles": [
@@ -32297,6 +32327,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-119",
       "Artículo 119. Reconocimiento y apoyo al profesorado."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-5",
+      "Artículo 5. Principios generales."
     ]
   ],
   "cruzadas": [
@@ -32787,6 +32823,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-11",
       "Artículo 11. Tutela del derecho de acceso a la cultura "
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-39",
+      "Artículo 39. Promoción artística y cultural."
+    ],
+    [
+      "BOE-A-2008-11588",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2008-10055",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "critica": [
@@ -34131,6 +34185,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-55",
       "Artículo 55. Solicitud y documentación técnica."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title5",
+      "art-74",
+      "Artículo 74. Extensión, policía y custodia forestal."
     ]
   ],
   "crediticio": [
@@ -34901,6 +34961,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-27",
       "Artículo 27. Plan de apoyo a emprendedores."
+    ],
+    [
+      "BOE-A-2008-12584",
+      "title3",
+      "art-17",
+      "Artículo 17. Contenido necesario del Plan."
     ]
   ],
   "cruzado": [
@@ -36915,6 +36981,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title10",
       "art-100",
       "Artículo 100. Infracciones."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title2",
+      "art-10",
+      "Artículo 10. Competencias de las corporaciones locales."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-4",
+      "Artículo 4. Formas de violencia machista."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de la violencia machista."
     ]
   ],
   "creativa": [
@@ -37157,6 +37241,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-32",
       "Artículo 32. Concepto de apoyo familiar."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-36",
+      "Artículo 36. Animación juvenil."
     ]
   ],
   "criticamente": [
@@ -38875,6 +38965,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title1",
+      "art-3",
+      "Artículo 3. Información y promoción."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-37",
+      "Artículo 37. Tramitación."
     ]
   ],
   "criminalizacion": [
@@ -40871,6 +40979,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title14",
       "art-138",
       "Artículo 138. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-21",
+      "Artículo 21. Definición."
     ]
   ],
   "cruciales": [
@@ -42267,6 +42381,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definición de artesanía y de artesano."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-32",
+      "Artículo 32. Obligaciones de los servicios de informaci"
     ]
   ],
   "crien": [
@@ -42673,6 +42793,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-79",
       "Artículo 79. Sociedad de la información y del conocimie"
+    ],
+    [
+      "BOE-A-2008-11588",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "cristalizacion": [
@@ -42847,6 +42973,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title11",
       "art-54",
       "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title7",
+      "art-80",
+      "Artículo 80. Tipificación de las infracciones."
     ]
   ],
   "creyese": [
@@ -44761,6 +44893,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Crímenes contra la Humanidad."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title4",
+      "art-40",
+      "Artículo 40. Formas y manifestaciones de violencia mach"
     ]
   ],
   "crearla": [
@@ -44899,6 +45037,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title4",
+      "art-40",
+      "Artículo 40. Formas y manifestaciones de violencia mach"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de la violencia machista."
     ]
   ],
   "criptograficas": [
@@ -47561,6 +47711,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-2",
       "Artículo 2. Restricciones sobre las especies exóticas i"
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-17",
+      "Artículo 17. Vinos de pagos."
     ]
   ],
   "crematorios": [
@@ -48829,6 +48985,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title4",
+      "art-40",
+      "Artículo 40. Formas y manifestaciones de violencia mach"
     ]
   ],
   "cr2o7k2": [
@@ -49117,6 +49279,14 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-99",
       "Artículo 99. Definición, clasificación y denominación d"
+    ]
+  ],
+  "croem": [
+    [
+      "BOE-A-2008-12584",
+      "title2",
+      "art-9",
+      "Artículo 9. Composición del Consejo Asesor Regional de "
     ]
   ]
 };

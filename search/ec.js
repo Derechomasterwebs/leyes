@@ -9813,6 +9813,24 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-70",
       "Artículo 70. Protección y conservación activa."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title2",
+      "art-21",
+      "Artículo 21. Montes protectores y montes singulares de "
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-29",
+      "Artículo 29. Planes de ordenación de los recursos fores"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-30",
+      "Artículo 30. La gestión forestal sostenible."
     ]
   ],
   "ecologicos": [
@@ -11111,6 +11129,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-33",
       "Artículo 33. Cambios de titularidad: supuestos especial"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title1",
+      "art-11",
+      "Artículo 11. Derechos de tanteo y retracto."
     ]
   ],
   "eclesiastica": [
@@ -13559,6 +13583,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title5",
       "art-104-bis",
       "Artículo 104 bis. Promoción de los servicios ecosistémi"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-38",
+      "Artículo 38. Disposiciones generales."
     ]
   ],
   "ecoinnovacion": [
@@ -18987,6 +19017,30 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title8",
+      "art-98",
+      "Artículo 98. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title8",
+      "art-99",
+      "Artículo 99. Funciones."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title8",
+      "art-100",
+      "Artículo 100. Requisitos para la autorización."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title8",
+      "art-101",
+      "Artículo 101. Autorización e inscripción en el Registro"
     ]
   ],
   "ectopica": [
@@ -19707,6 +19761,14 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title6",
       "art-52",
       "Artículo 52. UGP Piedemonte (O)."
+    ]
+  ],
+  "economicosociales": [
+    [
+      "BOE-A-2008-8847",
+      "title1",
+      "art-5",
+      "Artículo 5. Acreditaciones de formación académico-profe"
     ]
   ]
 };

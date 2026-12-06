@@ -18421,6 +18421,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title14",
       "art-140",
       "Artículo 140. Criterios de graduación."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title5",
+      "art-82",
+      "Artículo 82. Transporte de productos acuícolas."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-109",
+      "Artículo 109. Graduación de las sanciones."
     ]
   ],
   "transmita": [
@@ -43017,6 +43029,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-9",
       "Artículo 9. Naturaleza."
+    ],
+    [
+      "BOE-A-2008-17894",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "trazabilidad": [
@@ -51463,6 +51481,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title8",
       "art-93",
       "Artículo 93. Masas forestales sometidas a peligro de in"
+    ],
+    [
+      "BOE-A-2008-20584",
+      "title1",
+      "art-2",
+      "Artículo 2. Adscripción y control."
     ]
   ],
   "tripa": [
@@ -69407,6 +69431,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-18",
       "Artículo 18. Órganos de inspección."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title6",
+      "art-96",
+      "Artículo 96. Otros órganos de inspección."
     ]
   ],
   "trimestre": [
@@ -77051,6 +77081,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-35",
       "Artículo 35. Sanciones."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-96",
+      "Artículo 96. Adquisición de bienes muebles a título one"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-118",
+      "Artículo 118. Enajenación de bienes muebles."
     ]
   ],
   "transmisiones": [
@@ -91529,6 +91571,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title3",
+      "art-60",
+      "Artículo 60. El transporte anterior a la primera venta."
     ]
   ],
   "transformarse": [
@@ -96283,6 +96331,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-31",
       "Artículo 31. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2008-12493",
+      "title2",
+      "art-9",
+      "Artículo 9. Carencia de recursos económicos."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de la violencia machista."
     ]
   ],
   "transborden": [
@@ -98885,6 +98945,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-13",
       "Artículo 13. Plan Territorial de Protección Civil de La"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-42",
+      "Artículo 42. Fondo de mejoras."
     ]
   ],
   "tradicional": [
@@ -115917,6 +115983,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-28",
       "Artículo 28. Publicidad de los planes y programas que h"
+    ],
+    [
+      "BOE-A-2008-17894",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias."
     ]
   ],
   "transposicion": [
@@ -124943,6 +125015,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-14",
       "Artículo 14. Expediente único."
+    ],
+    [
+      "BOE-A-2008-16664",
+      "title2",
+      "art-25",
+      "Artículo 25. Propuesta de resolución."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title1",
+      "art-9",
+      "Artículo 9. Suspensión y ejecución de intervenciones."
     ]
   ],
   "trazado": [
@@ -126309,6 +126393,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-64",
       "Artículo 64. Acción social e individual de responsabili"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title2",
+      "art-15",
+      "Artículo 15. Transacción y arbitraje."
     ]
   ],
   "traspasa": [
@@ -128127,6 +128217,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-36",
       "Artículo 36. Transmisión."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title1",
+      "art-11",
+      "Artículo 11. Derechos de tanteo y retracto."
     ]
   ],
   "tributacion": [
@@ -131849,6 +131945,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de monte."
+    ],
+    [
+      "BOE-A-2008-14194",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de monte."
     ]
   ],
   "transeuntes": [
@@ -133271,6 +133379,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-79",
       "Artículo 79. Investigación e innovación en el ámbito de"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-54",
+      "Artículo 54. Adscripción."
     ]
   ],
   "trofeos": [
@@ -138871,6 +138985,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-66",
       "Artículo 66. Relación de las estaciones de transporte d"
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-19",
+      "Artículo 19. De las capturas."
     ]
   ],
   "transportista": [
@@ -143717,6 +143837,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-60",
       "Artículo 60. Comunicación al Síndic de Greuges de las i"
+    ],
+    [
+      "BOE-A-2008-16664",
+      "title1",
+      "art-12",
+      "Artículo 12. Plazo para resolver."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-30",
+      "Artículo 30. Concursos de pesca."
     ]
   ],
   "transitos": [
@@ -145845,6 +145977,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-6",
       "Artículo 6. Los objetivos del sistema educativo."
+    ],
+    [
+      "BOE-A-2008-12584",
+      "title4",
+      "art-25",
+      "Artículo 25. La actividad investigadora."
     ]
   ],
   "tramitarlas": [
@@ -146281,6 +146419,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-11",
       "Artículo 11. Medidas de sensibilización, promoción y fo"
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title2",
+      "art-9",
+      "Artículo 9. Planificación."
     ]
   ],
   "traducida": [
@@ -154955,6 +155099,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-48",
       "Artículo 48. Medios de comunicación de titularidad públ"
+    ],
+    [
+      "BOE-A-2008-16664",
+      "title4",
+      "art-51",
+      "Artículo 51. Obligados al reintegro."
     ]
   ],
   "trasladarlas": [
@@ -159929,6 +160079,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-74",
       "Artículo 74. El capital social."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-66",
+      "Artículo 66. Condiciones generales."
     ]
   ],
   "traspasen": [
@@ -165077,6 +165233,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-6",
       "Artículo 6. Suspensión de la aplicación de determinados"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios orientadores en las intervencion"
     ]
   ],
   "transcritas": [
@@ -169519,6 +169681,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-119",
       "Artículo 119. Extinción."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title4",
+      "art-64",
+      "Artículo 64. Concepto."
     ]
   ],
   "tratare": [
@@ -170469,6 +170637,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-62",
       "Artículo 62. Utilización del bien arrendado."
+    ],
+    [
+      "BOE-A-2008-11793",
+      "title2",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "trascender": [
@@ -172085,6 +172259,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-23",
       "Artículo 23. La Administración pública inversora."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "transformadora": [
@@ -176013,6 +176193,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-30",
       "Artículo 30. Contenido y condiciones técnicas."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones de información y sensibilizació"
     ]
   ],
   "transmitirlas": [
@@ -176939,6 +177131,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title9",
       "art-141",
       "Artículo 141. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-14194",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title3",
+      "art-56",
+      "Artículo 56. Lugares de desembarque y descarga."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title3",
+      "art-58",
+      "Artículo 58. Primera venta de productos de la pesca."
     ]
   ],
   "traumatologia": [
@@ -179053,6 +179263,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-8",
+      "Artículo 8. Fomento, alcance y difusión de la investiga"
     ]
   ],
   "trasteros": [
@@ -181607,6 +181823,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-59",
       "Artículo 59. Medidas para garantizar la accesibilidad e"
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title4",
+      "art-40",
+      "Artículo 40. Formas y manifestaciones de violencia mach"
     ]
   ],
   "transferirla": [
@@ -182181,6 +182403,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-6",
       "Artículo 6. Fomento de la participación."
+    ],
+    [
+      "BOE-A-2008-12490",
+      "title4",
+      "art-10",
+      "Artículo 10. Compatibilidad con el ejercicio de activid"
     ]
   ],
   "transversa": [
@@ -183003,6 +183231,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-18",
+      "Artículo 18. Artes de pesca."
     ]
   ],
   "trasmallos": [
@@ -184687,6 +184921,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-17",
       "Artículo 17. Protección."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-11",
+      "Artículo 11. Protección."
     ]
   ],
   "transcurriese": [
@@ -186297,6 +186537,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-55",
       "Artículo 55. Relación con la conselleria competente en "
+    ],
+    [
+      "BOE-A-2008-20584",
+      "title1",
+      "art-6",
+      "Artículo 6. Organización y competencias de la Administr"
     ]
   ],
   "transcrita": [
@@ -186343,6 +186589,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-414",
       "Artículo 414."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-117",
+      "Artículo 117. Infracciones graves."
     ]
   ],
   "troquelacion": [
@@ -188349,6 +188601,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-22",
       "Artículo 22. Control de la transmisión y ocupación de v"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-109",
+      "Artículo 109. Normas generales."
     ]
   ],
   "transparencias": [
@@ -190411,6 +190669,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-44",
       "Artículo 44. Uso del catalán en los procedimientos admi"
+    ],
+    [
+      "BOE-A-2008-10058",
+      "title5",
+      "art-18",
+      "Artículo 18. Normas específicas."
     ]
   ],
   "trasferencias": [
@@ -190655,6 +190919,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-33",
       "Artículo 33. Terrenos excluidos."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-33",
+      "Artículo 33. Gestión de los montes catalogados, montes "
     ]
   ],
   "traumatismos": [
@@ -192427,6 +192697,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-9",
       "Artículo 9. Fusión, integración y disolución."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title6",
+      "art-159",
+      "Artículo 159. Régimen urbanístico de la desafectación d"
     ]
   ],
   "transgenero": [
@@ -192729,6 +193005,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-22",
       "Artículo 22. Inclusión de la realidad LGTBI en los plan"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-2",
+      "Artículo 2. Garantía de los derechos de las mujeres."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-70",
+      "Artículo 70. Mujeres transgénero y diversidad de género"
     ]
   ],
   "transexuales": [
@@ -194031,6 +194319,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title14",
       "art-129",
       "Artículo 129. Responsabilidad."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-102",
+      "Artículo 102. Responsables."
     ]
   ],
   "trashumantes": [
@@ -194849,6 +195143,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-56",
       "Artículo 56. Graduación."
+    ],
+    [
+      "BOE-A-2008-8846",
+      "title3",
+      "art-9",
+      "Artículo 9. Sanciones."
     ]
   ],
   "trla": [
@@ -195839,6 +196139,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-25",
       "Artículo 25. Impuestos cedidos a la Comunidad Autónoma "
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title2",
+      "art-23",
+      "Artículo 23. Derecho de adquisición preferente. Tanteo "
     ]
   ],
   "triasico": [
@@ -197453,6 +197759,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Valores fundamentales y principios inspirad"
+    ],
+    [
+      "BOE-A-2008-10057",
+      "title1",
+      "art-5",
+      "Artículo 5. Sustitución."
     ]
   ],
   "trasmitan": [
@@ -201173,6 +201485,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-60",
       "Artículo 60. Embarazo, maternidad y paternidad."
+    ],
+    [
+      "BOE-A-2008-14194",
+      "title4",
+      "art-32",
+      "Artículo 32. Autorización de los organismos de control."
+    ],
+    [
+      "BOE-A-2008-14194",
+      "title4",
+      "art-37",
+      "Artículo 37. Autorización de los titulares de las estac"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-104",
+      "Artículo 104. Adquisición de derechos de propiedad inco"
     ]
   ],
   "trikitixa": [
@@ -206841,6 +207171,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-11",
       "Artículo 11. Educación infantil."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title7",
+      "art-80",
+      "Artículo 80. Tipificación de las infracciones."
     ]
   ],
   "trasterminancia": [
@@ -207321,6 +207657,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-43",
       "Artículo 43."
+    ],
+    [
+      "BOE-A-2008-9686",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificaciones del ámbito de algunas áreas "
     ]
   ],
   "traumatico": [
@@ -208499,6 +208841,14 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-53-bis",
       "Artículo 53 bis. Aprovechamientos resineros."
+    ]
+  ],
+  "transmisorio": [
+    [
+      "BOE-A-2008-12492",
+      "title5",
+      "art-91",
+      "Artículo 91. Transmisión de títulos concesionales."
     ]
   ]
 };

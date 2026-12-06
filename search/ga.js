@@ -34063,6 +34063,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title8",
       "art-105",
       "Artículo 105. Promoción."
+    ],
+    [
+      "BOE-A-2008-11588",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "gallegas": [
@@ -35485,6 +35491,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-4",
       "Artículo 4. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2008-12490",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "garantista": [
@@ -44565,6 +44577,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-67",
       "Artículo 67. Declaraciones de interés turístico de Cast"
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title1",
+      "art-3",
+      "Artículo 3. Información y promoción."
     ]
   ],
   "gana": [

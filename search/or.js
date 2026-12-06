@@ -23867,6 +23867,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Ley 4/1988, de 5 de julio, de Tasas y Preci"
+    ],
+    [
+      "BOE-A-2008-3309",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificación de la Tasa 05 por servicios en"
     ]
   ],
   "ordenadas": [
@@ -25877,6 +25883,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-7",
+      "Artículo 7. Normativa específica para cada nivel."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-12",
+      "Artículo 12. Vinos de mesa con derecho a la mención «vi"
     ]
   ],
   "ordena": [
@@ -28301,6 +28319,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-43",
       "Artículo 43. Directrices para la gestión forestal (B)."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title5",
+      "art-61",
+      "Artículo 61. Planificación del patrimonio cultural."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios orientadores en las intervencion"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-21",
+      "Artículo 21. Protocolos de los medios de comunicación."
     ]
   ],
   "ordenara": [
@@ -32733,6 +32769,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-13",
       "Artículo 13. Efectos de la integración en el Sistema de"
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "organizarse": [
@@ -34195,6 +34237,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-33",
       "Artículo 33. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-4",
+      "Artículo 4. Los animadores o monitores deportivos profe"
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-6",
+      "Artículo 6. Los directores deportivos."
     ]
   ],
   "ordenando": [
@@ -42879,6 +42933,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-23",
       "Artículo 23. Consultas e información pública sobre el i"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-140",
+      "Artículo 140. Explotación por particulares."
+    ],
+    [
+      "BOE-A-2008-11793",
+      "title4",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "ordenarle": [
@@ -42911,6 +42977,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-28",
       "Artículo 28. Deberes de abstención y lealtad."
+    ],
+    [
+      "BOE-A-2008-12490",
+      "title4",
+      "art-19",
+      "Artículo 19. Deberes de inhibición y abstención."
     ]
   ],
   "originario": [
@@ -52523,6 +52595,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-7",
       "Artículo 7. Transferencias de derechos de replantación."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-13",
+      "Artículo 13. Vinos de calidad producidos en regiones de"
     ]
   ],
   "oro": [
@@ -58431,6 +58509,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios ordenadores."
     ]
   ],
   "originar": [
@@ -63903,6 +63987,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-47",
       "Artículo 47. Procedimiento de autorización ambiental se"
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-29",
+      "Artículo 29. Pesca recreativa colectiva."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-105",
+      "Artículo 105. Arrendamiento de inmuebles."
     ]
   ],
   "ordenaran": [
@@ -66245,6 +66341,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores del sistema de servicio"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-6",
+      "Artículo 6. Finalidades."
     ]
   ],
   "ortopedias": [
@@ -71893,6 +71995,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-11",
       "Artículo 11. Retirada de símbolos, leyendas y menciones"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title7",
+      "art-83",
+      "Artículo 83. Responsables de las infracciones."
     ]
   ],
   "ordinales": [
@@ -73263,6 +73371,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-37",
       "Artículo 37. Actuaciones de defensa de las carreteras."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-31",
+      "Artículo 31. Ordenaciones específicas."
     ]
   ],
   "organizadoras": [
@@ -74905,6 +75019,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title7",
       "art-19",
       "Artículo 19. Sanciones."
+    ],
+    [
+      "BOE-A-2008-15147",
+      "title1",
+      "articulo-primero-modificacion-parcial-de-la-ley-15-1997-de-2",
+      "Artículo primero. Modificación parcial de la Ley 15/199"
     ]
   ],
   "organizada": [
@@ -77291,6 +77411,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title7",
       "art-64",
       "Artículo 64. Informe anual."
+    ],
+    [
+      "BOE-A-2008-16664",
+      "title3",
+      "art-40",
+      "Artículo 40. Retención de pagos."
     ]
   ],
   "ordeno": [
@@ -82401,6 +82527,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-12",
       "Artículo 12. Régimen horario del alumbrado exterior."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de monte."
     ]
   ],
   "orientarse": [
@@ -82835,6 +82967,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-10",
       "Artículo 10. Fines."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-8-bis",
+      "Artículo 8 bis. Investigación en violencia machista dig"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title2",
+      "art-8-ter",
+      "Artículo 8 ter. Investigación y debate público sobre la"
     ]
   ],
   "ortogonal": [
@@ -83943,6 +84087,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidad."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title1",
+      "art-7",
+      "Artículo 7. Prioridades geográficas."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-29",
+      "Artículo 29. La información juvenil."
     ]
   ],
   "ortopedica": [
@@ -84833,6 +84989,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-65",
       "Artículo 65. Cultura."
+    ],
+    [
+      "BOE-A-2008-11589",
+      "title2",
+      "art-12",
+      "Artículo 12. Observatorio Gallego para la Negociación C"
     ]
   ],
   "orquestas": [
@@ -87635,6 +87797,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-16",
       "Artículo 16. Código ético."
+    ],
+    [
+      "BOE-A-2008-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "ortoprotesicos": [
@@ -90523,6 +90691,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title31",
       "art-165",
       "Artículo 165."
+    ],
+    [
+      "BOE-A-2008-10330",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2008-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "ortoprotesicas": [
@@ -90617,6 +90797,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-17",
       "Artículo 17. Asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title3",
+      "art-13",
+      "Artículo 13. Asistencia sanitaria."
     ]
   ],
   "ortopedicos": [
@@ -90673,6 +90859,36 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-38",
       "Artículo 38. Requisitos específicos de la persona benef"
+    ],
+    [
+      "BOE-A-2008-2990",
+      "title1",
+      "art-1",
+      "Artículo 1. Constitución y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2008-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2008-2990",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligatoriedad de la colegiación."
+    ],
+    [
+      "BOE-A-2008-2990",
+      "title1",
+      "art-5",
+      "Artículo 5. Normativa reguladora."
+    ],
+    [
+      "BOE-A-2008-2990",
+      "title1",
+      "art-6",
+      "Artículo 6. Relaciones con la Administración."
     ]
   ],
   "oria": [
@@ -91113,6 +91329,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por la prestación de servicios de aná"
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-15",
+      "Artículo 15. Vinos con denominación de origen."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-16",
+      "Artículo 16. Vinos con denominación de origen calificad"
     ]
   ],
   "orientarlo": [
@@ -92951,6 +93179,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2008-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "orientandolos": [
@@ -93689,6 +93923,14 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-10",
       "Artículo 10. Vivienda libre de precio limitado."
+    ]
+  ],
+  "orinques": [
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-121",
+      "Artículo 121. Infracciones graves."
     ]
   ]
 };

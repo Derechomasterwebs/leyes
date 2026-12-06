@@ -20359,6 +20359,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-39",
       "Artículo 39. Procedimiento."
+    ],
+    [
+      "BOE-A-2008-13419",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos para su concesión."
     ]
   ],
   "ratificar": [
@@ -21135,6 +21141,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title11",
       "art-99",
       "Artículo 99. Medidas cautelares en el procedimiento san"
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title3",
+      "art-36",
+      "Artículo 36. Competencias."
     ]
   ],
   "rastrojeras": [
@@ -27821,6 +27833,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title9",
       "art-155",
       "Artículo 155. Suspensión condicional de las sanciones."
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title3",
+      "art-37",
+      "Artículo 37. Convocatoria."
     ]
   ],
   "ratificase": [
@@ -28197,6 +28215,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-19",
       "Artículo 19. Medios de radiodifusión y televisión."
+    ],
+    [
+      "BOE-A-2008-11793",
+      "title2",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "radiofonica": [
@@ -29167,6 +29191,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-28",
       "Artículo 28. Artículos promocionados."
+    ],
+    [
+      "BOE-A-2008-12527",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "razonadamente": [
@@ -31405,6 +31435,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title11",
       "art-92",
       "Artículo 92. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-53",
+      "Artículo 53. Modelos de intervención y políticas públic"
     ]
   ],
   "rangos": [
@@ -36627,6 +36663,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-24",
       "Artículo 24. Máquinas de juego."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-18",
+      "Artículo 18. Educación."
     ]
   ],
   "rapido": [
@@ -44489,6 +44531,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2-2",
       "Artículo 2. Principios generales de actuación."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-122",
+      "Artículo 122. Permuta por edificios futuros o a constru"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title5",
+      "art-143",
+      "Artículo 143. Gestión conjunta de los edificios."
     ]
   ],
   "ratificando": [
@@ -53463,6 +53517,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title2",
+      "art-15",
+      "Artículo 15. Efectos del acuerdo de incoación del proce"
+    ],
+    [
+      "BOE-A-2008-12526",
+      "title3",
+      "art-46",
+      "Artículo 46. Autorización de obras en los conjuntos his"
     ]
   ],
   "ratificandolo": [
@@ -57041,6 +57107,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-5",
       "Artículo 5. Hacia un modelo territorial más articulado."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-17",
+      "Artículo 17. Vinos de pagos."
     ]
   ],
   "ratificandola": [
@@ -59289,6 +59361,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-7",
       "Artículo 7. Criterios para la catalogación o descatalog"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title3",
+      "art-35",
+      "Artículo 35. Inventario de Árboles y Ejemplares Singula"
     ]
   ],
   "radicase": [
@@ -62085,6 +62163,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-9",
       "Artículo 9. Ordenación e inspección sanitaria."
+    ],
+    [
+      "BOE-A-2008-10330",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "raimundo": [
@@ -62689,6 +62773,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Usos autorizados de las obras huérfanas."
+    ],
+    [
+      "BOE-A-2008-11793",
+      "title4",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "radiodifusoras": [
@@ -63175,6 +63265,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-96",
       "Artículo 96. Participación en los ingresos del municipi"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-89",
+      "Artículo 89. Adquisición y enajenación de inmuebles en "
     ]
   ],
   "ramillas": [
@@ -63813,6 +63909,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-9",
       "Artículo 9. Ordenación e inspección sanitaria."
+    ],
+    [
+      "BOE-A-2008-10330",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "razonaran": [
@@ -63899,6 +64001,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-5",
       "Artículo 5. Formas y manifestaciones de la violencia de"
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title4",
+      "art-40",
+      "Artículo 40. Formas y manifestaciones de violencia mach"
     ]
   ],
   "ralentizar": [
@@ -67219,6 +67327,14 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ]
+  ],
+  "rafalbetx": [
+    [
+      "BOE-A-2008-9686",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificaciones del ámbito de algunas áreas "
     ]
   ]
 };

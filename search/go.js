@@ -3109,6 +3109,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-2",
       "Artículo 2. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title6",
+      "art-93",
+      "Artículo 93. Disposiciones generales."
     ]
   ],
   "gozar": [

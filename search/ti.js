@@ -15803,6 +15803,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-3",
       "Artículo 3. Ejercicio de las funciones de Consejo Profe"
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-11",
+      "Artículo 11. Seguro de responsabilidad civil."
     ]
   ],
   "tipificacion": [
@@ -18875,6 +18881,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title9",
       "art-124",
       "Artículo 124. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-40",
+      "Artículo 40. Definición."
     ]
   ],
   "tiendan": [
@@ -19669,6 +19681,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-3",
       "Artículo 3. Actuaciones preliminares."
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title2",
+      "art-33",
+      "Artículo 33. Declaración."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title2",
+      "art-24",
+      "Artículo 24. Adopción de medidas cautelares."
     ]
   ],
   "ticu": [
@@ -22125,6 +22149,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-19",
       "Artículo 19. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-93",
+      "Artículo 93. Adquisiciones a título oneroso."
     ]
   ],
   "tic": [
@@ -22703,6 +22733,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-24",
+      "Artículo 24. Sociedad de la información."
     ]
   ],
   "tipifique": [
@@ -29927,6 +29963,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-31",
       "Artículo 31. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2008-9608",
+      "title3",
+      "art-3",
+      "Artículo 3. Concepto y clasificación de las infraccione"
+    ],
+    [
+      "BOE-A-2008-8846",
+      "title3",
+      "art-8",
+      "Artículo 8. Infracciones."
     ]
   ],
   "titularidades": [
@@ -30595,6 +30643,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-6",
       "Artículo 6. Fondos museísticos, bibliográficos, archiví"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title2",
+      "art-30",
+      "Artículo 30. Otras normas de la investigación."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-88",
+      "Artículo 88. Contratos de obras en inmuebles de la Comu"
     ]
   ],
   "tireostatico": [
@@ -30981,6 +31041,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-65",
       "Artículo 65. Formas de explotación de los bienes o dere"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-109",
+      "Artículo 109. Normas generales."
     ]
   ],
   "tipifi": [
@@ -33925,6 +33991,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-56",
       "Artículo 56. Personas responsables."
+    ],
+    [
+      "BOE-A-2008-14194",
+      "title5",
+      "art-43",
+      "Artículo 43. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2008-14194",
+      "title5",
+      "art-44",
+      "Artículo 44. Clasificación de las infracciones."
     ]
   ],
   "tirfaa": [

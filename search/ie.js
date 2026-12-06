@@ -487,6 +487,12 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-28",
+      "Artículo 28. Control de las denominaciones de origen y "
     ]
   ],
   "iet": [

@@ -21023,6 +21023,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-71",
       "Artículo 71. Autorización de residencia para profesiona"
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-2",
+      "Artículo 2. Profesiones propias del deporte y ámbito fu"
     ]
   ],
   "equidistante": [
@@ -21783,6 +21789,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-10",
       "Artículo 10. De los instrumentos de planificación singu"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title3",
+      "art-70",
+      "Artículo 70. Mujeres transgénero y diversidad de género"
     ]
   ],
   "equino": [
@@ -26225,6 +26237,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-27",
       "Artículo 27. Definición."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-21",
+      "Artículo 21. Definición."
     ]
   ],
   "equipe": [

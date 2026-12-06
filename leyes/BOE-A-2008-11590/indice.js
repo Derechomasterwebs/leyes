@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2008-11590 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2008-11590"] = {
+  "idBoe": "BOE-A-2008-11590",
+  "titulo": "Ley 7/2008, de 13 de junio, de reconocimiento de la Universitat Internacional Valenciana.",
+  "rango": "Ley",
+  "ambito": "Autonómico",
+  "fechaDisposicion": "20080613",
+  "fechaPublicacion": "20080709",
+  "fechaVigencia": "20080620",
+  "fechaActualizacionBoe": "20251219T114550Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es-vc/l/2008/06/13/7",
+  "actualizadoLocal": "2026-12-06",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Reconocimiento de la Universitat Internacional Valenciana.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-11590/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Enseñanzas y organización.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-11590/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Implantación e impartición de enseñanzas.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-11590/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Evaluación y control de la Universitat Internacional Valenciana.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-11590/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Normas de organización y funcionamiento de la Universitat Internacional Valenciana.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-11590/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Financiación de la Universitat Internacional Valenciana.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-11590/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

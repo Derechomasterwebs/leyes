@@ -1701,6 +1701,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-25",
       "Artículo 25. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title7",
+      "art-81",
+      "Artículo 81. Calificación de las infracciones."
     ]
   ],
   "apoyado": [
@@ -16279,6 +16285,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-38",
       "Artículo 38. Supuestos de aplicación."
+    ],
+    [
+      "BOE-A-2008-12490",
+      "title4",
+      "art-9",
+      "Artículo 9. Dedicación exclusiva."
     ]
   ],
   "aprecie": [
@@ -28421,6 +28433,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-65",
       "Artículo 65. Cultura."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title6",
+      "art-49",
+      "Artículo 49. Actividades de fomento e impulso."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-21",
+      "Artículo 21. Cultura."
     ]
   ],
   "aprendizaje": [
@@ -44491,6 +44515,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "aparejada": [
@@ -48833,6 +48863,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-46",
       "Artículo 46. Forma y contenido de las resoluciones."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-103",
+      "Artículo 103. Concurrencia de responsabilidades."
     ]
   ],
   "aprendizajes": [
@@ -51203,6 +51239,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-51",
       "Artículo 51. Vinculación con el orden jurisdiccional pe"
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-106",
+      "Artículo 106. De los bienes aprehendidos, incautados y "
     ]
   ],
   "aprecien": [
@@ -60559,6 +60601,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-80",
       "Artículo 80. Principios generales de actuación."
+    ],
+    [
+      "BOE-A-2008-12490",
+      "title4",
+      "art-8",
+      "Artículo 8. Informe previo de la Inspección General de "
     ]
   ],
   "aplicarse": [
@@ -76145,6 +76193,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-52",
       "Artículo 52. Acta de la asamblea."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title3",
+      "art-59",
+      "Artículo 59. Declaración de recogida."
     ]
   ],
   "aplazado": [
@@ -80945,6 +80999,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-137",
       "Artículo 137. Disposiciones específicas sobre los socio"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-110",
+      "Artículo 110. Negocios jurídicos de enajenación."
     ]
   ],
   "apreciaran": [
@@ -82883,6 +82943,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-20",
       "Artículo 20. Fines y contenido de los mapas."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title7",
+      "art-88",
+      "Artículo 88. Proporcionalidad."
     ]
   ],
   "aparicion": [
@@ -84255,6 +84321,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores del sistema de servicio"
+    ],
+    [
+      "BOE-A-2009-701",
+      "title1",
+      "art-3",
+      "Artículo 3. Solicitud."
     ]
   ],
   "aproximado": [
@@ -85595,6 +85667,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title7",
       "art-8-2",
       "Artículo 8. Funcionamiento del Consejo General."
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title3",
+      "art-46",
+      "Artículo 46. Delegaciones."
     ]
   ],
   "aparejador": [
@@ -87043,6 +87121,24 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-58",
       "Artículo 58. Efectos de la separación."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title5",
+      "art-150",
+      "Artículo 150. Facultades del órgano directivo que tenga"
+    ],
+    [
+      "BOE-A-2008-11793",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2008-11793",
+      "title4",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "aprovisionamiento": [
@@ -87741,6 +87837,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-14",
       "Artículo 14. Funciones del Jefe del Servicio de Gestión"
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title4",
+      "art-61",
+      "Artículo 61. Trabajos de extinción."
     ]
   ],
   "aperitivos": [
@@ -92281,6 +92383,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-19",
       "Artículo 19. Cese."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-85",
+      "Artículo 85. Valoración."
     ]
   ],
   "aparentemente": [
@@ -99359,6 +99467,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title7",
       "art-121",
       "Artículo 121. Fomento de la capacidad de absorción de c"
+    ],
+    [
+      "BOE-A-2008-3309",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificaciones relativas a las reducciones "
     ]
   ],
   "aportaran": [
@@ -101151,6 +101265,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-26",
       "Artículo 26. Las organizaciones no gubernamentales para"
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title3",
+      "art-24",
+      "Artículo 24. Objetivos generales."
     ]
   ],
   "aportarlo": [
@@ -102067,6 +102187,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-30",
       "Artículo 30. Supervisión."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-99",
+      "Artículo 99. Adquisición de bienes por ejercicio de la "
     ]
   ],
   "aportarlos": [
@@ -103839,6 +103965,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-106",
       "Artículo 106. Participación, implicación y colaboración"
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-26",
+      "Artículo 26. Deporte."
     ]
   ],
   "aporofobia": [
@@ -106025,6 +106157,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-52",
       "Artículo 52. Adquisición de edificios en construcción."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-95",
+      "Artículo 95. Adquisición de edificios en construcción."
     ]
   ],
   "aplicabilidad": [
@@ -107455,6 +107593,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-26",
       "Artículo 26. Deslinde y amojonamiento."
+    ],
+    [
+      "BOE-A-2008-13685",
+      "title2",
+      "art-14",
+      "Artículo 14. Deslinde de montes de titularidad pública."
     ]
   ],
   "aprovechadas": [
@@ -108529,6 +108673,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-63",
       "Artículo 63."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-105",
+      "Artículo 105. Medidas provisionales."
     ]
   ],
   "aprovechen": [
@@ -109783,6 +109933,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "aparentes": [
@@ -110001,6 +110157,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-42",
       "Artículo 42. Igualdad en el trabajo."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-116",
+      "Artículo 116. Enajenaciones a colindantes."
     ]
   ],
   "aportarla": [
@@ -112827,6 +112989,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-42",
       "Artículo 42. Principios generales."
+    ],
+    [
+      "BOE-A-2008-10330",
+      "title1",
+      "art-4",
+      "Artículo 4. Normativa reguladora."
     ]
   ],
   "aprehendidos": [
@@ -112925,6 +113093,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title10",
       "art-119",
       "Artículo 119. Destino de los productos y bienes decomis"
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-106",
+      "Artículo 106. De los bienes aprehendidos, incautados y "
     ]
   ],
   "aparecieren": [
@@ -114773,6 +114947,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-15",
       "Artículo 15. Criterios para la incorporación de los med"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-4",
+      "Artículo 4. Formas de violencia machista."
     ]
   ],
   "aprehendidas": [
@@ -115885,6 +116065,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-21",
       "Artículo 21. Programas de cooperación territorial."
+    ],
+    [
+      "BOE-A-2008-12584",
+      "title2",
+      "art-14",
+      "Artículo 14. El Sistema Regional de Ciencia, Tecnología"
     ]
   ],
   "apego": [
@@ -116807,6 +116993,24 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-113",
       "Artículo 113. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2008-12588",
+      "title6",
+      "art-41",
+      "Artículo 41. Condiciones para actuar en el ámbito de la"
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-4",
+      "Artículo 4. Formas de violencia machista."
+    ],
+    [
+      "BOE-A-2008-2490",
+      "title2",
+      "art-10",
+      "Artículo 10. Titularidad, uso y gestión de los bienes p"
     ]
   ],
   "aprovecharan": [
@@ -118967,6 +119171,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-16",
       "Artículo 16. Información oficial y pública."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title2",
+      "art-34",
+      "Artículo 34. Inscripción."
     ]
   ],
   "aparecidos": [
@@ -119741,6 +119951,66 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title14",
       "art-157",
       "Artículo 157. Destino de los productos y bienes incauta"
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-18",
+      "Artículo 18. Artes de pesca."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-27",
+      "Artículo 27. Útiles de pesca."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-28",
+      "Artículo 28. Prohibiciones."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-105",
+      "Artículo 105. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-106",
+      "Artículo 106. De los bienes aprehendidos, incautados y "
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-112",
+      "Artículo 112. Infracciones leves."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-115",
+      "Artículo 115. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-117",
+      "Artículo 117. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title8",
+      "art-119",
+      "Artículo 119. Sanciones accesorias."
     ]
   ],
   "aproximar": [
@@ -120421,6 +120691,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-77",
       "Artículo 77. Participaciones obligatorias."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-6",
+      "Artículo 6. Finalidades."
     ]
   ],
   "aprovecharse": [
@@ -120795,6 +121071,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-15",
       "Artículo 15. Expediente patrimonial."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-83",
+      "Artículo 83. Expediente patrimonial."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-97",
+      "Artículo 97. Transferencias de funciones y servicios."
     ]
   ],
   "aprobatorias": [
@@ -121657,6 +121945,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title2",
+      "art-27",
+      "Artículo 27. Útiles de pesca."
     ]
   ],
   "apendices": [
@@ -123481,6 +123781,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-231",
       "Artículo 231. Graduación de la responsabilidad."
+    ],
+    [
+      "BOE-A-2008-9294",
+      "title1",
+      "art-4",
+      "Artículo 4. Formas de violencia machista."
     ]
   ],
   "apruba": [
@@ -126861,6 +127167,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title7",
       "art-63",
       "Artículo 63. Objetivos generales. Dinamización y desest"
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title2",
+      "art-15",
+      "Artículo 15. Cooperación Internacional."
     ]
   ],
   "apartadero": [
@@ -130803,6 +131115,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-26",
       "Artículo 26. Medidas relacionadas con la aplicación del"
+    ],
+    [
+      "BOE-A-2008-8847",
+      "title1",
+      "art-5",
+      "Artículo 5. Acreditaciones de formación académico-profe"
     ]
   ],
   "apacentado": [
@@ -130939,6 +131257,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-18",
       "Artículo 18. Técnicos profesionales."
+    ],
+    [
+      "BOE-A-2008-9292",
+      "title1",
+      "art-4",
+      "Artículo 4. Los animadores o monitores deportivos profe"
     ]
   ],
   "aparentar": [
@@ -131875,6 +132199,34 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones generales."
+    ]
+  ],
+  "apelando": [
+    [
+      "BOE-A-2008-19738",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ]
+  ],
+  "apndl": [
+    [
+      "BOE-A-2008-12588",
+      "title2",
+      "art-18",
+      "Artículo 18. Articulación de la cooperación internacion"
+    ],
+    [
+      "BOE-A-2008-12529",
+      "title2",
+      "art-7",
+      "Artículo 7. Consejo Asesor Regional contra la Violencia"
+    ],
+    [
+      "BOE-A-2008-12492",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

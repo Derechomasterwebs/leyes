@@ -2333,6 +2333,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-13",
       "Artículo 13. Deberes de los turistas."
+    ],
+    [
+      "BOE-A-2008-19735",
+      "title2",
+      "art-14",
+      "Artículo 14. Denominación de la asociación."
     ]
   ],
   "uso": [
@@ -5629,6 +5635,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title5",
       "art-81",
       "Artículo 81. Actuaciones protegidas."
+    ],
+    [
+      "BOE-A-2008-12528",
+      "title3",
+      "art-17",
+      "Artículo 17. Vivienda."
     ]
   ],
   "usados": [
@@ -10869,6 +10881,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-4",
       "Artículo 4. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-14194",
+      "title1",
+      "art-5",
+      "Artículo 5. Responsabilidad de los agentes."
     ]
   ],
   "usufructuario": [
@@ -12551,6 +12569,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del artículo 67 del texto refu"
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-68",
+      "Artículo 68. Resolución de autorización o concesión dem"
     ]
   ],
   "usual": [
@@ -12943,6 +12967,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-134",
       "Artículo 134. Régimen económico."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-110",
+      "Artículo 110. Negocios jurídicos de enajenación."
     ]
   ],
   "usura": [
@@ -15267,6 +15297,30 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "art-113",
       "Artículo 113. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title2",
+      "art-31",
+      "Artículo 31. Potestad de deslinde."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title2",
+      "art-36",
+      "Artículo 36. Potestad de recuperación posesoria."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title2",
+      "art-38",
+      "Artículo 38. Procedimiento de recuperación posesoria."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title8",
+      "art-171",
+      "Artículo 171. Tipificación de las infracciones."
     ]
   ],
   "usurpados": [
@@ -15311,6 +15365,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-27",
       "Artículo 27. Recuperación posesoria."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title2",
+      "art-38",
+      "Artículo 38. Procedimiento de recuperación posesoria."
     ]
   ],
   "usucapion": [
@@ -15517,6 +15577,24 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-39",
       "Artículo 39. Forma de la afectación."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title3",
+      "art-46",
+      "Artículo 46. De la afectación presunta."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-90",
+      "Artículo 90. Modos de adquirir."
+    ],
+    [
+      "BOE-A-2008-11792",
+      "title4",
+      "art-98",
+      "Artículo 98. Adquisición por usucapión, accesión u ocup"
     ]
   ],
   "usuj": [

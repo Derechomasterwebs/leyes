@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2008-13686 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2008-13686"] = {
+  "idBoe": "BOE-A-2008-13686",
+  "titulo": "Ley 4/2008, de 12 de junio, de creación del Colegio Oficial de Dietistas-Nutricionistas de Castilla-La Mancha.",
+  "rango": "Ley",
+  "ambito": "Autonómico",
+  "fechaDisposicion": "20080612",
+  "fechaPublicacion": "20080811",
+  "fechaVigencia": "20080713",
+  "fechaActualizacionBoe": "20251219T114600Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es-cm/l/2008/06/12/4",
+  "actualizadoLocal": "2026-12-06",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Objeto de la Ley.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-13686/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Naturaleza y régimen jurídico.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-13686/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Articulo 3. Fines y funciones.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-13686/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Ámbito territorial.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-13686/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Ámbito Personal.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-13686/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Relaciones con la Administración.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2008-13686/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};
